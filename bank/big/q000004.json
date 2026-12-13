@@ -1,23 +1,36 @@
 {
- "question": "I'm an MS student in Signal and Information Processing and want to use 332:539 Advanced Topics in Digital Signal Processing as a restricted elective. Is it guaranteed to count, or do I need to check anything first?",
- "answer": "It is not guaranteed; check with the Graduate Director first. 332:539 is on the SIP restricted elective list. However, it is an Advanced Topics course, and its content and title can change each semester. Appendix B says Advanced Topics courses may qualify for specialization credit, and students should ask the Graduate Director whether that semester's topic aligns with their concentration.",
+ "question": "I'm an MS student in Signal and Information Processing. Can I count 332:539 Advanced Topics in Digital Signal Processing as one of my restricted electives?",
+ "answer": "Yes, 332:539 appears on the SIP restricted elective list. However, it is an Advanced Topics course, and its content and title may change each semester. Appendix B tells students to check with the Graduate Director whether a particular Advanced Topics course topic aligns with their concentration, so you should confirm that semester's topic with the GD.",
  "key_points": [
   "332:539 is listed as an SIP restricted elective",
-  "Advanced Topics course content/title can vary each semester, so credit is not guaranteed",
-  "Confirm with the Graduate Director that the semester's topic aligns with the specialization"
+  "Advanced Topics course content/title varies by semester, so topic fit should be confirmed",
+  "Confirm with the Graduate Director that the course topic aligns with the specialization"
  ],
  "evidence": [
   {
+   "page": 36,
+   "quote": "332:539 Advanced Topics in Digital Signal Processing",
+   "found_pages": [
+    35,
+    36,
+    37,
+    39,
+    40
+   ]
+  },
+  {
    "page": 34,
-   "quote": "the content and titles of these courses may vary with each semester to reflect the evolving nature of the field."
+   "quote": "the content and titles of these courses may vary with each semester to reflect the evolving nature of the field.",
+   "found_pages": [
+    34
+   ]
   },
   {
    "page": 35,
-   "quote": "For certain specializations, some “Advanced Topics” courses—explicitly highlighted below—may qualify for credit towards that specialization. Students should liaise with the Graduate Director (GD) to determine if a particular course topic aligns with the intended concentration."
-  },
-  {
-   "page": 36,
-   "quote": "332:539 Advanced Topics in Digital Signal Processing"
+   "quote": "For certain specializations, some “Advanced Topics” courses—explicitly highlighted below—may qualify for credit towards that specialization. Students should liaise with the Graduate Director (GD) to determine if a particular course topic aligns with the intended concentration.",
+   "found_pages": [
+    35
+   ]
   }
  ],
  "sections": [
@@ -30,8 +43,8 @@
  "difficulty": "medium",
  "persona": "MS student (Signal and Information Processing)",
  "id": "q000004",
- "status": "in_review",
- "revisions": 2,
+ "status": "final",
+ "revisions": 3,
  "review_errors": 0,
  "feedback": [],
  "created": "2026-12-12T19:55:04",
@@ -225,29 +238,231 @@
    "event": "in_review",
    "why": "revised: Removed the leading wording ('automatically', 'no matter what topic') and asked neutrally whether the course is guaranteed to count. The answer now says that 332:539 is on the SIP restricted elective list, and that because Advanced Topics content varies each semester, the student should confirm with the Graduate Director that the semester's topic fits the specialization. Key points were u",
    "at": "2026-12-12T19:56:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T20:03:36",
+   "version": {
+    "id": "q000004",
+    "question": "I'm an MS student in Signal and Information Processing and want to use 332:539 Advanced Topics in Digital Signal Processing as a restricted elective. Is it guaranteed to count, or do I need to check anything first?",
+    "answer": "It is not guaranteed; check with the Graduate Director first. 332:539 is on the SIP restricted elective list. However, it is an Advanced Topics course, and its content and title can change each semester. Appendix B says Advanced Topics courses may qualify for specialization credit, and students should ask the Graduate Director whether that semester's topic aligns with their concentration.",
+    "key_points": [
+     "332:539 is listed as an SIP restricted elective",
+     "Advanced Topics course content/title can vary each semester, so credit is not guaranteed",
+     "Confirm with the Graduate Director that the semester's topic aligns with the specialization"
+    ],
+    "evidence": [
+     {
+      "page": 34,
+      "quote": "the content and titles of these courses may vary with each semester to reflect the evolving nature of the field.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "For certain specializations, some “Advanced Topics” courses—explicitly highlighted below—may qualify for credit towards that specialization. Students should liaise with the Graduate Director (GD) to determine if a particular course topic aligns with the intended concentration.",
+      "found_pages": [
+       35
+      ]
+     },
+     {
+      "page": 36,
+      "quote": "332:539 Advanced Topics in Digital Signal Processing",
+      "found_pages": [
+       35,
+       36,
+       37,
+       39,
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix A.2",
+     "Appendix B",
+     "Appendix B.2"
+    ],
+    "topic": "Advanced Topics specialization credit",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS student (Signal and Information Processing)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000004",
+     "answer": "Not guaranteed. In Signal and Information Processing, 332:539 is listed as a restricted elective on page 36, but the Appendix B intro says some 'Advanced Topics' courses may qualify for a specialization only after you check with the Graduate Director (GD) to confirm the specific course topic aligns with your concentration. Because the content and title of Advanced Topics courses change each semester, confirm the topic with the GD before registering. If it does not fit, you can petition the Graduate Program Office for a substitution, with a rationale and advisor endorsement if applicable.",
+     "pages": [
+      35,
+      36,
+      34,
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 'explicitly highlighted below' Advanced Topics courses may qualify, but the lists do not visibly mark which ones are highlighted (formatting was lost), so it is unclear whether the GD check is required for every listed 332:539 entry. The safe reading is to check with the GD. The handbook does not say how the approval is documented."
+    },
+    "fact_checker": {
+     "id": "q000004",
+     "my_answer": "332:539 is on the SIP restricted elective list, but Advanced Topics content changes each semester and Appendix B tells students to check with the Graduate Director that the topic fits their concentration, so confirm with the GD first.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Minor imprecision: the reference says 'Appendix B says Advanced Topics courses may qualify'. Appendix B (p.35) actually says 'some \"Advanced Topics\" courses—explicitly highlighted below—may qualify'. The listing of 332:539 under SIP (p.36) is that highlighting, so the conclusion still holds."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The 'explicitly highlighted' marking was lost in extraction, so the handbook text could be read either way: the listing alone confers credit, or the GD check is still required. However, the p.35 instruction to liaise with the GD about whether 'a particular course topic aligns' covers this case, and both the reference and the solver reach the same safe conclusion. This is not material."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000004",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Leading: 'Is it guaranteed to count, or do I need to check anything first?' signals that the answer is 'no, check first'.",
+      "The reference answer treats 332:539 as conditionally counting, but the handbook lists it outright under SIP restricted electives. Appendix B only says that 'explicitly highlighted' Advanced Topics courses may need Graduate Director confirmation. The highlighting was lost in extraction, so we cannot tell whether 332:539 is one of them. The answer should not assert more certainty than the source supports.",
+      "Key point 2 ('credit is not guaranteed') goes beyond what the handbook states outright. It is an inference from the Advanced Topics description on p. 34 combined with the Appendix B note.",
+      "The question_type of multi_hop is reasonable, since the answer combines the SIP list, the Advanced Topics description, and the Appendix B note. The medium difficulty is also fine."
+     ],
+     "verdict": "revise",
+     "fix": "Make the question neutral, e.g. 'I'm an MS student in Signal and Information Processing. Can I count 332:539 Advanced Topics in Digital Signal Processing as one of my restricted electives?' Rewrite the reference answer to say that 332:539 is on the SIP restricted elective list, that Advanced Topics courses change content and title by semester, and that Appendix B tells students to confirm with the Graduate Director whether a given Advanced Topics course aligns with their specialization. Soften key point 2 to something like 'Advanced Topics content/title varies by semester, so topic fit should be confirmed with the Graduate Director'. Drop the word 'guaranteed' and the claim that credit is definitively not guaranteed.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Rewrote the question neutrally as the reviewer suggested, so it no longer implies the answer is 'check first'. Removed 'guaranteed' and the claim that credit is definitely not guaranteed. The answer now says only what the handbook supports: 332:539 is on the SIP restricted elective list, Advanced Topics content and titles vary by semester, and Appendix B tells students to confirm topic fi",
+   "at": "2026-12-12T20:03:46"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:03:59",
+   "version": {
+    "id": "q000004",
+    "question": "I'm an MS student in Signal and Information Processing. Can I count 332:539 Advanced Topics in Digital Signal Processing as one of my restricted electives?",
+    "answer": "Yes, 332:539 appears on the SIP restricted elective list. However, it is an Advanced Topics course, and its content and title may change each semester. Appendix B tells students to check with the Graduate Director whether a particular Advanced Topics course topic aligns with their concentration, so you should confirm that semester's topic with the GD.",
+    "key_points": [
+     "332:539 is listed as an SIP restricted elective",
+     "Advanced Topics course content/title varies by semester, so topic fit should be confirmed",
+     "Confirm with the Graduate Director that the course topic aligns with the specialization"
+    ],
+    "evidence": [
+     {
+      "page": 36,
+      "quote": "332:539 Advanced Topics in Digital Signal Processing",
+      "found_pages": [
+       35,
+       36,
+       37,
+       39,
+       40
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "the content and titles of these courses may vary with each semester to reflect the evolving nature of the field.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "For certain specializations, some “Advanced Topics” courses—explicitly highlighted below—may qualify for credit towards that specialization. Students should liaise with the Graduate Director (GD) to determine if a particular course topic aligns with the intended concentration.",
+      "found_pages": [
+       35
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix A.2",
+     "Appendix B",
+     "Appendix B.2"
+    ],
+    "topic": "Advanced Topics specialization credit",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS student (Signal and Information Processing)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000004",
+     "answer": "Yes. 332:539 Advanced Topics in Digital Signal Processing is on the Restricted Elective list for the MS Signal and Information Processing specialization (Appendix B.2). It is a 332 course, so it also counts toward ECE residency credits. You need at least 3 restricted electives from that list. The appendix says some Advanced Topics courses may qualify for a specialization, and students should check with the Graduate Director whether a particular course topic fits the intended concentration. Because 332:539 content and titles vary by semester, confirm with the Graduate Director that the specific topic offered counts.",
+     "pages": [
+      35,
+      36,
+      11,
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The list placement is clear. The only wrinkle is the Appendix B preface, which says Advanced Topics courses 'explicitly highlighted' may qualify and that students should liaise with the Graduate Director to check topic alignment. Since bold formatting was lost in extraction, it is unclear whether 332:539 is highlighted. 332:539 is listed explicitly as a restricted elective in B.2, so a direct yes is reasonable, but Graduate Director confirmation of the semester topic is prudent. Section 3.2 also notes that Advanced Topics course content changes each semester (A.2, p.34)."
+    },
+    "fact_checker": {
+     "id": "q000004",
+     "my_answer": "Yes. 332:539 is on the B.2 Signal and Information Processing restricted elective list, but because it is an Advanced Topics course whose content varies by semester, you should confirm with the Graduate Director that the specific topic fits your concentration.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000004",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Minor: the answer combines the SIP restricted elective list, the Appendix B note on Advanced Topics courses, and the Advanced Topics description in Appendix A.2. This is a modest multi-passage synthesis, but the 'multi_hop' label holds.",
+      "Minor: the handbook says the relevant Advanced Topics courses are 'explicitly highlighted' (formatting lost in extraction), so the exact scope of the Graduate Director check is slightly uncertain. The answer reasonably hedges by telling the student to confirm with the GD."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-12T20:03:59"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:04:18"
   }
  ],
- "updated": "2026-12-12T19:56:54",
+ "updated": "2026-12-12T20:04:18",
  "reviews": {
   "solver": {
    "id": "q000004",
-   "answer": "No, not automatically. 332:539 is on the Restricted Elective list for Signal and Information Processing, but Appendix B says 'Advanced Topics' courses may qualify only for certain specializations, and students should check with the Graduate Director (GD) to determine whether a particular semester's topic aligns with the intended concentration. Advanced Topics course content and titles vary each semester, so get the GD's confirmation for the specific topic before counting it.",
+   "answer": "Yes. 332:539 Advanced Topics in Digital Signal Processing is on the Restricted Elective list for the MS Signal and Information Processing specialization (Appendix B.2). It is a 332 course, so it also counts toward ECE residency credits. You need at least 3 restricted electives from that list. The appendix says some Advanced Topics courses may qualify for a specialization, and students should check with the Graduate Director whether a particular course topic fits the intended concentration. Because 332:539 content and titles vary by semester, confirm with the Graduate Director that the specific topic offered counts.",
    "pages": [
-    34,
     35,
-    36
+    36,
+    11,
+    12
    ],
    "confidence": "medium",
-   "notes": "Appendix B says 'explicitly highlighted' Advanced Topics courses may qualify, but the extracted text lost bold/highlighting, so it can't be verified which are highlighted. 332:539 is listed in B.2 restricted electives, so listing plus GD check is the best reading. If a topic isn't approved, a substitution petition to the Graduate Program Office is the fallback."
+   "notes": "The list placement is clear. The only wrinkle is the Appendix B preface, which says Advanced Topics courses 'explicitly highlighted' may qualify and that students should liaise with the Graduate Director to check topic alignment. Since bold formatting was lost in extraction, it is unclear whether 332:539 is highlighted. 332:539 is listed explicitly as a restricted elective in B.2, so a direct yes is reasonable, but Graduate Director confirmation of the semester topic is prudent. Section 3.2 also notes that Advanced Topics course content changes each semester (A.2, p.34)."
   },
   "fact_checker": {
    "id": "q000004",
-   "my_answer": "No. 332:539 is on the SIP restricted elective list, but Appendix B says Advanced Topics courses only \"may\" qualify and that students should check with the Graduate Director whether a given semester's topic aligns with their concentration.",
+   "my_answer": "Yes. 332:539 is on the B.2 Signal and Information Processing restricted elective list, but because it is an Advanced Topics course whose content varies by semester, you should confirm with the Graduate Director that the specific topic fits your concentration.",
    "solver_agreement": "agree",
    "unsupported_or_wrong": [],
-   "missing_conditions_or_conflicts": [
-    "Minor interpretive note, not disqualifying: B.2 lists 332:539 generically, unlike B.8, which names a topic for 332:579. Someone could argue any topic counts. However, the Appendix B preamble (p.35) explicitly says Advanced Topics courses 'may qualify' and that students should liaise with the GD to determine whether 'a particular course topic aligns.' That directly supports 'not automatic.'"
-   ],
+   "missing_conditions_or_conflicts": [],
    "evidence_ok": true,
    "verdict": "pass",
    "fix": ""
@@ -255,19 +470,37 @@
   "quality": {
    "id": "q000004",
    "scores": {
-    "clarity": 3,
-    "realism": 3,
+    "clarity": 5,
+    "realism": 5,
     "value": 4
    },
    "issues": [
-    "Leading: 'automatically' and 'no matter what topic' signal that the answer is no.",
-    "Labelled scenario, but it has no concrete situation to apply rules to. It combines the Advanced Topics description (content/title varies by semester) with the Appendix B guidance to check with the Graduate Director, so it is multi_hop.",
-    "The handbook says only 'certain' Advanced Topics courses, 'explicitly highlighted', may qualify, and that formatting was lost in extraction. 332:539 is also plainly on the SIP restricted elective list. The answer does not say that the listing exists but is conditional on topic and Graduate Director confirmation, and it does not flag that it cannot tell from the text whether 332:539 is one of the highlighted courses."
+    "Minor: the answer combines the SIP restricted elective list, the Appendix B note on Advanced Topics courses, and the Advanced Topics description in Appendix A.2. This is a modest multi-passage synthesis, but the 'multi_hop' label holds.",
+    "Minor: the handbook says the relevant Advanced Topics courses are 'explicitly highlighted' (formatting lost in extraction), so the exact scope of the Graduate Director check is slightly uncertain. The answer reasonably hedges by telling the student to confirm with the GD."
    ],
-   "verdict": "revise",
-   "fix": "Rephrase neutrally, e.g. 'I'm an MS student in Signal and Information Processing and want to use 332:539 Advanced Topics in Digital Signal Processing as a restricted elective. Is it guaranteed to count, or do I need to check anything first?' In the answer, acknowledge that 332:539 is on the SIP restricted elective list but that Advanced Topics content varies each semester, so students should confirm with the Graduate Director that the semester's topic fits the specialization. Keep the key points consistent with that.",
+   "verdict": "pass",
+   "fix": "",
    "question_type": "multi_hop",
    "difficulty": "medium"
   }
+ },
+ "label": {
+  "category": "MS restricted electives by specialization; Advanced Topics courses",
+  "theme": "Whether a specific Advanced Topics course counts as a restricted elective for a given MS specialization, and what caveat applies to variable-topic courses.",
+  "tests": "332:539 Advanced Topics in Digital Signal Processing is on the Signal and Information Processing (SIP) restricted elective list. Advanced Topics course content and titles can change from semester to semester. Some Advanced Topics courses are marked as possibly counting toward a specialization, but the student must confirm with the Graduate Director that the particular semester's topic fits the concentration.",
+  "skill": "look up a list entry and apply a conditional caveat",
+  "text": "MS restricted electives by specialization; Advanced Topics courses. Whether a specific Advanced Topics course counts as a restricted elective for a given MS specialization, and what caveat applies to variable-topic courses. Tests: 332:539 Advanced Topics in Digital Signal Processing is on the Signal and Information Processing (SIP) restricted elective list. Advanced Topics course content and titles can change from semester to semester. Some Advanced Topics courses are marked as possibly counting toward a specialization, but the student must confirm with the Graduate Director that the particular semester's topic fits the concentration. Skill: look up a list entry and apply a conditional caveat."
+ },
+ "audit": {
+  "id": "q000004",
+  "my_answer": "Yes. 332:539 Advanced Topics in Digital Signal Processing is on the Signal and Information Processing restricted elective list (B.2). Because it is an Advanced Topics course, its content and title can change each semester (A.2). Appendix B says Advanced Topics courses 'may qualify' for credit towards a specialization and that students should check with the Graduate Director that the particular topic aligns with their concentration. So it can count, but the student should confirm that semester's topic with the Graduate Director.",
+  "pages": [
+   34,
+   35,
+   36
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
  }
 }
