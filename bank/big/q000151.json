@@ -154,7 +154,7 @@
    "at": "2026-12-12T20:57:05"
   }
  ],
- "updated": "2026-12-12T20:57:05",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000151",
@@ -195,10 +195,10 @@
  },
  "label": {
   "category": "MS ECE residency credit requirement",
-  "theme": "Computes how many remaining credits must be ECE department graduate courses to meet the non-thesis MS residency minimum.",
-  "tests": "Non-thesis MS requires at least 21 ECE residency credits. Residency credits are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx). Non-332 courses such as 198 courses do not count toward residency, even if they are approved electives.",
+  "theme": "How many remaining credits must be ECE 332 graduate courses for a non-thesis MS student to meet the residency minimum.",
+  "tests": "Non-thesis MS requires a minimum of 21 ECE residency credits. Only 16:332:5xx or 6xx graduate courses count, so 198 courses do not count. Five 332 courses give 15 credits, leaving 6 that must be 332.",
   "skill": "count credits",
-  "text": "MS ECE residency credit requirement. Computes how many remaining credits must be ECE department graduate courses to meet the non-thesis MS residency minimum. Tests: Non-thesis MS requires at least 21 ECE residency credits. Residency credits are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx). Non-332 courses such as 198 courses do not count toward residency, even if they are approved electives. Skill: count credits."
+  "text": "MS ECE residency credit requirement. How many remaining credits must be ECE 332 graduate courses for a non-thesis MS student to meet the residency minimum. Tests: Non-thesis MS requires a minimum of 21 ECE residency credits. Only 16:332:5xx or 6xx graduate courses count, so 198 courses do not count. Five 332 courses give 15 credits, leaving 6 that must be 332. Skill: count credits."
  },
  "audit": {
   "id": "q000151",
@@ -211,5 +211,10 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ]
 }

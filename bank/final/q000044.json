@@ -29,12 +29,17 @@
  "question_type": "numeric",
  "difficulty": "medium",
  "persona": "PhD student",
+ "key_point_roles": [
+  "required",
+  "optional",
+  "optional"
+ ],
  "label": {
   "category": "PhD credit requirements",
-  "theme": "Calculating the minimum dissertation research credits needed given a student's coursework credit total.",
-  "tests": "The PhD requires a minimum of 72 credits: at least 36 coursework credits, at least 24 dissertation research credits (16:332:701/702), and the remaining 12 from either; coursework may range from 36 to 48 credits; with 42 coursework credits, 72 - 42 = 30 research credits are needed.",
+  "theme": "Computing the minimum number of dissertation research credits (701/702) needed to reach the PhD credit total, given a fixed amount of coursework.",
+  "tests": "The PhD requires at least 72 credits: at least 36 from coursework, at least 24 from dissertation research (16:332:701/702), and the remaining 12 from either. Coursework may range from 36 to 48 credits. With 42 coursework credits, 72 − 42 = 30 research credits are needed.",
   "skill": "count credits",
-  "text": "PhD credit requirements. Calculating the minimum dissertation research credits needed given a student's coursework credit total. Tests: The PhD requires a minimum of 72 credits: at least 36 coursework credits, at least 24 dissertation research credits (16:332:701/702), and the remaining 12 from either; coursework may range from 36 to 48 credits; with 42 coursework credits, 72 - 42 = 30 research credits are needed. Skill: count credits."
+  "text": "PhD credit requirements. Computing the minimum number of dissertation research credits (701/702) needed to reach the PhD credit total, given a fixed amount of coursework. Tests: The PhD requires at least 72 credits: at least 36 from coursework, at least 24 from dissertation research (16:332:701/702), and the remaining 12 from either. Coursework may range from 36 to 48 credits. With 42 coursework credits, 72 − 42 = 30 research credits are needed. Skill: count credits."
  },
  "approved_by": "final_auditor",
  "added": "2026-12-12T20:27:28"

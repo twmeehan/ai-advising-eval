@@ -155,7 +155,7 @@
    "at": "2026-12-12T20:57:05"
   }
  ],
- "updated": "2026-12-12T20:57:05",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000156",
@@ -196,11 +196,11 @@
   }
  },
  "label": {
-  "category": "BS/MS cross-listed Topics courses",
-  "theme": "Checks whether an undergraduate Topics course cross-listed with a graduate core satisfies that requirement without being transferred.",
-  "tests": "If an undergraduate Topics course aligns with a graduate Core or Restricted Elective course for the student's specialization, that course requirement is deemed met even if the course was not transferred to the MS. Students should not re-enroll in the graduate version of a cross-listed course. The Software Engineering MS requires 3 Core courses.",
+  "category": "BS/MS cross-listed Topics courses toward MS requirements",
+  "theme": "Whether an undergraduate Topics course cross-listed with a graduate core satisfies that core without transfer, and whether to retake the graduate version.",
+  "tests": "A Topics course that aligns with a listed Core or Restricted Elective counts as meeting that course requirement even if it was not transferred to the MS. Students are advised not to re-enroll in the graduate version of the cross-listed course. At least 3 core courses are required, so 2 more are needed.",
   "skill": "combine two rules",
-  "text": "BS/MS cross-listed Topics courses. Checks whether an undergraduate Topics course cross-listed with a graduate core satisfies that requirement without being transferred. Tests: If an undergraduate Topics course aligns with a graduate Core or Restricted Elective course for the student's specialization, that course requirement is deemed met even if the course was not transferred to the MS. Students should not re-enroll in the graduate version of a cross-listed course. The Software Engineering MS requires 3 Core courses. Skill: combine two rules."
+  "text": "BS/MS cross-listed Topics courses toward MS requirements. Whether an undergraduate Topics course cross-listed with a graduate core satisfies that core without transfer, and whether to retake the graduate version. Tests: A Topics course that aligns with a listed Core or Restricted Elective counts as meeting that course requirement even if it was not transferred to the MS. Students are advised not to re-enroll in the graduate version of the cross-listed course. At least 3 core courses are required, so 2 more are needed. Skill: combine two rules."
  },
  "audit": {
   "id": "q000156",
@@ -213,5 +213,10 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ]
 }

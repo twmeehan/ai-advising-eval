@@ -171,7 +171,7 @@
    "at": "2026-12-12T20:37:38"
   }
  ],
- "updated": "2026-12-12T20:37:38",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000054",
@@ -212,11 +212,11 @@
   }
  },
  "label": {
-  "category": "MS ECE residency credit requirement",
-  "theme": "Counting whether a non-thesis Computer Engineering MS course plan reaches the minimum number of ECE residency credits.",
-  "tests": "Non-thesis MS requires at least 21 ECE residency credits from 16:332:5xx/6xx courses. The MS requires 30 credits. Non-thesis Computer Engineering requires at least 4 Restricted Electives. 198 courses do not count toward residency. The plan's maximum is 18 residency credits, so a 198 course must be swapped for a 332 course.",
+  "category": "MS ECE residency credits, non-thesis",
+  "theme": "Whether a non-thesis Computer Engineering course plan reaches the minimum ECE residency credits.",
+  "tests": "Non-thesis MS students need at least 21 ECE residency credits from 16:332:5xx/6xx graduate courses. The MS requires 30 credits. Non-thesis Computer Engineering requires at least 4 Restricted Electives. Only 332-prefixed courses count, so this plan reaches at most 18 credits, 3 short.",
   "skill": "count credits",
-  "text": "MS ECE residency credit requirement. Counting whether a non-thesis Computer Engineering MS course plan reaches the minimum number of ECE residency credits. Tests: Non-thesis MS requires at least 21 ECE residency credits from 16:332:5xx/6xx courses. The MS requires 30 credits. Non-thesis Computer Engineering requires at least 4 Restricted Electives. 198 courses do not count toward residency. The plan's maximum is 18 residency credits, so a 198 course must be swapped for a 332 course. Skill: count credits."
+  "text": "MS ECE residency credits, non-thesis. Whether a non-thesis Computer Engineering course plan reaches the minimum ECE residency credits. Tests: Non-thesis MS students need at least 21 ECE residency credits from 16:332:5xx/6xx graduate courses. The MS requires 30 credits. Non-thesis Computer Engineering requires at least 4 Restricted Electives. Only 332-prefixed courses count, so this plan reaches at most 18 credits, 3 short. Skill: count credits."
  },
  "audit": {
   "id": "q000054",
@@ -232,5 +232,11 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional",
+  "optional"
+ ]
 }

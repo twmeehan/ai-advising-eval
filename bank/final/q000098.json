@@ -30,12 +30,17 @@
  "question_type": "scenario",
  "difficulty": "medium",
  "persona": "pre-qualifying PhD student (Machine Learning)",
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
  "label": {
-  "category": "PhD qualifying exam eligibility: Machine Learning math elective grade",
-  "theme": "Whether a below-B+ math elective grade blocks qualifying exam eligibility even when the core courses qualify.",
-  "tests": "ML qualifying eligibility requires four C.5 core courses with a collective GPA of at least 3.75 plus one math elective from the list with a grade of B+ or higher. A B in 711:685 Convex Analysis fails the B+ minimum, so the student is not yet eligible.",
+  "category": "PhD qualifying exam eligibility: math elective grade",
+  "theme": "Whether a B in the math elective makes a Machine Learning PhD student ineligible for the qualifying exam despite strong core grades.",
+  "tests": "Qualifying exam eligibility requires four specialization core courses with a collective GPA of at least 3.75 and one math elective from the specialization list with a grade of B+ or higher. A B in the math elective (here 711:685) does not satisfy the requirement, so the student is not yet eligible.",
   "skill": "apply a rule to a case",
-  "text": "PhD qualifying exam eligibility: Machine Learning math elective grade. Whether a below-B+ math elective grade blocks qualifying exam eligibility even when the core courses qualify. Tests: ML qualifying eligibility requires four C.5 core courses with a collective GPA of at least 3.75 plus one math elective from the list with a grade of B+ or higher. A B in 711:685 Convex Analysis fails the B+ minimum, so the student is not yet eligible. Skill: apply a rule to a case."
+  "text": "PhD qualifying exam eligibility: math elective grade. Whether a B in the math elective makes a Machine Learning PhD student ineligible for the qualifying exam despite strong core grades. Tests: Qualifying exam eligibility requires four specialization core courses with a collective GPA of at least 3.75 and one math elective from the specialization list with a grade of B+ or higher. A B in the math elective (here 711:685) does not satisfy the requirement, so the student is not yet eligible. Skill: apply a rule to a case."
  },
  "approved_by": "final_auditor",
  "added": "2026-12-12T20:37:39"

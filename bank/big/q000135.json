@@ -190,7 +190,7 @@
    "at": "2026-12-12T20:51:05"
   }
  ],
- "updated": "2026-12-12T20:51:05",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000135",
@@ -227,10 +227,10 @@
  },
  "label": {
   "category": "PhD proposal defense voting and attempts",
-  "theme": "Whether a proposal defense with two non-approval votes passes, and whether a retake is allowed.",
-  "tests": "A successful proposal defense permits only one non-approval vote; each student gets two chances to defend the proposal successfully.",
+  "theme": "Whether a proposal defense with two non-approval votes passes, and whether the student can try again.",
+  "tests": "A successful proposal defense allows at most one non-approval vote. Each student gets two chances to defend the proposal, so after one failure one more attempt remains.",
   "skill": "apply a rule to a case",
-  "text": "PhD proposal defense voting and attempts. Whether a proposal defense with two non-approval votes passes, and whether a retake is allowed. Tests: A successful proposal defense permits only one non-approval vote; each student gets two chances to defend the proposal successfully. Skill: apply a rule to a case."
+  "text": "PhD proposal defense voting and attempts. Whether a proposal defense with two non-approval votes passes, and whether the student can try again. Tests: A successful proposal defense allows at most one non-approval vote. Each student gets two chances to defend the proposal, so after one failure one more attempt remains. Skill: apply a rule to a case."
  },
  "audit": {
   "id": "q000135",
@@ -241,5 +241,10 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ]
 }

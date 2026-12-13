@@ -201,7 +201,7 @@
    "at": "2026-12-12T20:37:39"
   }
  ],
- "updated": "2026-12-12T20:37:39",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000090",
@@ -239,11 +239,11 @@
   }
  },
  "label": {
-  "category": "Degree availability by specialization area",
-  "theme": "Whether a given specialization (Networking) is offered at the MS level or only at the PhD level.",
-  "tests": "Networking and Computational Sensing are offered only as PhD specializations. No MS is available in these areas.",
+  "category": "Degree specializations offered by level",
+  "theme": "Whether Networking is available as an MS specialization.",
+  "tests": "Networking and Computational Sensing are offered only as PhD specializations. There is no MS in Networking.",
   "skill": "single fact lookup",
-  "text": "Degree availability by specialization area. Whether a given specialization (Networking) is offered at the MS level or only at the PhD level. Tests: Networking and Computational Sensing are offered only as PhD specializations. No MS is available in these areas. Skill: single fact lookup."
+  "text": "Degree specializations offered by level. Whether Networking is available as an MS specialization. Tests: Networking and Computational Sensing are offered only as PhD specializations. There is no MS in Networking. Skill: single fact lookup."
  },
  "audit": {
   "id": "q000090",
@@ -255,5 +255,9 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ]
 }

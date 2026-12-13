@@ -166,7 +166,7 @@
    "at": "2026-12-12T20:51:05"
   }
  ],
- "updated": "2026-12-12T20:51:05",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000136",
@@ -207,10 +207,10 @@
  },
  "label": {
   "category": "PhD proposal committee composition",
-  "theme": "Whether Affiliate Members of the graduate faculty count toward the proposal committee's Full/Associate member requirement.",
-  "tests": "Proposal committee has at least four members including the advisor; at least three must be Full or Associate Members of ECE Graduate Faculty; one or two members may come from outside ECE Graduate Faculty; Affiliate Members are a separate tier (they can co-advise MS theses only) and do not count as Full/Associate.",
-  "skill": "combine two rules across sections",
-  "text": "PhD proposal committee composition. Whether Affiliate Members of the graduate faculty count toward the proposal committee's Full/Associate member requirement. Tests: Proposal committee has at least four members including the advisor; at least three must be Full or Associate Members of ECE Graduate Faculty; one or two members may come from outside ECE Graduate Faculty; Affiliate Members are a separate tier (they can co-advise MS theses only) and do not count as Full/Associate. Skill: combine two rules across sections."
+  "theme": "Whether a proposal committee made up of the advisor, two Affiliate Members and one outside member meets the faculty-rank requirement.",
+  "tests": "The proposal committee needs at least four members, including the advisor. At least three members must be Full or Associate Members of the ECE Graduate Faculty. Affiliate Members are a separate, lower tier and do not count toward that requirement. One or two members from outside the ECE Graduate Faculty are permitted.",
+  "skill": "combine two rules",
+  "text": "PhD proposal committee composition. Whether a proposal committee made up of the advisor, two Affiliate Members and one outside member meets the faculty-rank requirement. Tests: The proposal committee needs at least four members, including the advisor. At least three members must be Full or Associate Members of the ECE Graduate Faculty. Affiliate Members are a separate, lower tier and do not count toward that requirement. One or two members from outside the ECE Graduate Faculty are permitted. Skill: combine two rules."
  },
  "audit": {
   "id": "q000136",
@@ -222,5 +222,11 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "optional"
+ ]
 }

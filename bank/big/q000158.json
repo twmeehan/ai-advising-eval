@@ -278,7 +278,7 @@
    "at": "2026-12-12T20:57:05"
   }
  ],
- "updated": "2026-12-12T20:57:05",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000158",
@@ -318,11 +318,11 @@
   }
  },
  "label": {
-  "category": "PhD qualifying exam coursework – Cybersecurity area",
-  "theme": "Whether a given Computer Science course is on the Cybersecurity qual core list, and whether the remaining courses meet the requirement.",
-  "tests": "Cybersecurity qual requires 4 core courses with collective GPA >= 3.75 plus 1 math elective with B+ or higher; 198:546 Computer System Security is on the core list but 198:544 Computer Security is not; 332:507, 332:565, 332:542 are core courses; 642:5xx Applied Mathematics courses count as the math elective.",
+  "category": "PhD qualifying exam coursework: Cybersecurity area",
+  "theme": "Whether a non-listed CS course (198:544) counts as a Cybersecurity qual core course, which leaves the student one core course short.",
+  "tests": "Cybersecurity qual requires 4 core courses with a collective GPA of at least 3.75 plus 1 math elective with B+ or higher. The only 198 course on the core list is 198:546 Computer System Security, not 198:544. A 642 course at the 500 level or above counts as the math elective.",
   "skill": "apply a rule to a case",
-  "text": "PhD qualifying exam coursework – Cybersecurity area. Whether a given Computer Science course is on the Cybersecurity qual core list, and whether the remaining courses meet the requirement. Tests: Cybersecurity qual requires 4 core courses with collective GPA >= 3.75 plus 1 math elective with B+ or higher; 198:546 Computer System Security is on the core list but 198:544 Computer Security is not; 332:507, 332:565, 332:542 are core courses; 642:5xx Applied Mathematics courses count as the math elective. Skill: apply a rule to a case."
+  "text": "PhD qualifying exam coursework: Cybersecurity area. Whether a non-listed CS course (198:544) counts as a Cybersecurity qual core course, which leaves the student one core course short. Tests: Cybersecurity qual requires 4 core courses with a collective GPA of at least 3.75 plus 1 math elective with B+ or higher. The only 198 course on the core list is 198:546 Computer System Security, not 198:544. A 642 course at the 500 level or above counts as the math elective. Skill: apply a rule to a case."
  },
  "audit": {
   "id": "q000158",
@@ -335,5 +335,11 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "optional"
+ ]
 }

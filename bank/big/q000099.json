@@ -275,7 +275,7 @@
    "at": "2026-12-12T20:39:44"
   }
  ],
- "updated": "2026-12-12T20:39:44",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000099",
@@ -320,11 +320,11 @@
   }
  },
  "label": {
-  "category": "PhD qualifying exam coursework requirement, Computer Engineering",
-  "theme": "Whether a given set of courses and grades satisfies the Computer Engineering PhD qualifying-exam coursework requirement.",
-  "tests": "Computer Engineering PhD qual coursework needs 3 Core courses, 1 Restricted Elective and 1 Restricted Mathematics Elective. The combined GPA of the 3 Core courses plus the Restricted Elective must be at least 3.75. The Restricted Mathematics Elective needs a grade of B+ or higher. For Computer Engineering, 332:563, 332:566 and 332:573 are Core and 332:530 is a Restricted Elective. Any 642 Applied Mathematics course at the 500 level or above counts as the math elective. Here A, A, A, B gives a GPA of exactly 3.75, which meets the minimum.",
-  "skill": "classify courses and compute GPA against threshold",
-  "text": "PhD qualifying exam coursework requirement, Computer Engineering. Whether a given set of courses and grades satisfies the Computer Engineering PhD qualifying-exam coursework requirement. Tests: Computer Engineering PhD qual coursework needs 3 Core courses, 1 Restricted Elective and 1 Restricted Mathematics Elective. The combined GPA of the 3 Core courses plus the Restricted Elective must be at least 3.75. The Restricted Mathematics Elective needs a grade of B+ or higher. For Computer Engineering, 332:563, 332:566 and 332:573 are Core and 332:530 is a Restricted Elective. Any 642 Applied Mathematics course at the 500 level or above counts as the math elective. Here A, A, A, B gives a GPA of exactly 3.75, which meets the minimum. Skill: classify courses and compute GPA against threshold."
+  "category": "PhD qualifying exam coursework requirements (Computer Engineering)",
+  "theme": "Whether a given set of Computer Engineering courses and grades meets the coursework prerequisite for taking the PhD qualifying exam.",
+  "tests": "Computer Engineering PhD qual coursework requires 3 Core courses, 1 Restricted Elective and 1 Restricted Mathematics Elective. The combined GPA of the 3 Core courses plus the Restricted Elective must be at least 3.75. The Restricted Mathematics Elective requires a grade of B+ or higher. 332:563, 332:566 and 332:573 are Core and 332:530 is a Restricted Elective. Any Applied Mathematics (642) course at the 500 level or above counts as the math elective.",
+  "skill": "apply rules to a case and compute GPA",
+  "text": "PhD qualifying exam coursework requirements (Computer Engineering). Whether a given set of Computer Engineering courses and grades meets the coursework prerequisite for taking the PhD qualifying exam. Tests: Computer Engineering PhD qual coursework requires 3 Core courses, 1 Restricted Elective and 1 Restricted Mathematics Elective. The combined GPA of the 3 Core courses plus the Restricted Elective must be at least 3.75. The Restricted Mathematics Elective requires a grade of B+ or higher. 332:563, 332:566 and 332:573 are Core and 332:530 is a Restricted Elective. Any Applied Mathematics (642) course at the 500 level or above counts as the math elective. Skill: apply rules to a case and compute GPA."
  },
  "audit": {
   "id": "q000099",
@@ -341,5 +341,11 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required",
+  "required"
+ ]
 }

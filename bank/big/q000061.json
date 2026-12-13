@@ -392,7 +392,7 @@
    "at": "2026-12-12T20:37:38"
   }
  ],
- "updated": "2026-12-12T20:37:38",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000061",
@@ -434,10 +434,10 @@
  },
  "label": {
   "category": "International student full-time enrollment",
-  "theme": "Whether F-1/J-1 students may enroll part-time, and whether employment justifies a reduced credit load.",
-  "tests": "Part-time status is only for US citizens and permanent residents. International (F-1/J-1) students must be full-time, meaning at least 9 credits each fall and spring. Fewer than 9 credits requires an approved Reduced Credit Load (Appendix G.3). Allowed RCL circumstances: completing the course of study, academic difficulty, completed coursework, mandatory course unavailable, medical. Outside employment is not one of them.",
-  "skill": "combine multiple rules",
-  "text": "International student full-time enrollment. Whether F-1/J-1 students may enroll part-time, and whether employment justifies a reduced credit load. Tests: Part-time status is only for US citizens and permanent residents. International (F-1/J-1) students must be full-time, meaning at least 9 credits each fall and spring. Fewer than 9 credits requires an approved Reduced Credit Load (Appendix G.3). Allowed RCL circumstances: completing the course of study, academic difficulty, completed coursework, mandatory course unavailable, medical. Outside employment is not one of them. Skill: combine multiple rules."
+  "theme": "Whether an F-1 MS student may enroll part-time (6 credits) because of outside employment.",
+  "tests": "Part-time status is available only to US citizens and permanent residents. International (F-1/J-1) students must be full-time, meaning at least 9 credits each fall and spring. Taking fewer than 9 credits requires an approved Reduced Credit Load (RCL). The listed RCL circumstances are completing the course of study, academic difficulty, completed coursework, an unavailable mandatory course, and medical reasons. Employment is not among them.",
+  "skill": "combine two rules",
+  "text": "International student full-time enrollment. Whether an F-1 MS student may enroll part-time (6 credits) because of outside employment. Tests: Part-time status is available only to US citizens and permanent residents. International (F-1/J-1) students must be full-time, meaning at least 9 credits each fall and spring. Taking fewer than 9 credits requires an approved Reduced Credit Load (RCL). The listed RCL circumstances are completing the course of study, academic difficulty, completed coursework, an unavailable mandatory course, and medical reasons. Employment is not among them. Skill: combine two rules."
  },
  "audit": {
   "id": "q000061",
@@ -451,5 +451,10 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ]
 }

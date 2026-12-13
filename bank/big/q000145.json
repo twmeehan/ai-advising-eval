@@ -169,7 +169,7 @@
    "at": "2026-12-12T20:51:05"
   }
  ],
- "updated": "2026-12-12T20:51:05",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000145",
@@ -212,11 +212,11 @@
   }
  },
  "label": {
-  "category": "MS internship credit and Special Problems credit limits",
-  "theme": "How many internship credits a non-thesis MS student can still count after already using some Special Problems credits.",
-  "tests": "Internship credit is registered as 1-3 credits of 16:332:601/602 Special Problems. At most 6 Special Problems credits count toward the MS (9 for the PhD). At most 6 internship credits count for an MS student. Internship credits count as general electives. So 6 - 3 used = 3 credits remain.",
-  "skill": "combine rules and count credits",
-  "text": "MS internship credit and Special Problems credit limits. How many internship credits a non-thesis MS student can still count after already using some Special Problems credits. Tests: Internship credit is registered as 1-3 credits of 16:332:601/602 Special Problems. At most 6 Special Problems credits count toward the MS (9 for the PhD). At most 6 internship credits count for an MS student. Internship credits count as general electives. So 6 - 3 used = 3 credits remain. Skill: combine rules and count credits."
+  "category": "MS internship credit and Special Problems cap",
+  "theme": "How many internship credits an MS student can still count after already using some Special Problems credits.",
+  "tests": "Internship credit is taken as 1-3 credits of 16:332:601/602 Special Problems. At most 6 Special Problems credits apply to the MS (9 for the PhD). At most 6 internship credits are given to an MS student. Internship credits count as general electives. With 3 Special Problems credits already used, 3 remain.",
+  "skill": "combine two rules and count credits",
+  "text": "MS internship credit and Special Problems cap. How many internship credits an MS student can still count after already using some Special Problems credits. Tests: Internship credit is taken as 1-3 credits of 16:332:601/602 Special Problems. At most 6 Special Problems credits apply to the MS (9 for the PhD). At most 6 internship credits are given to an MS student. Internship credits count as general electives. With 3 Special Problems credits already used, 3 remain. Skill: combine two rules and count credits."
  },
  "audit": {
   "id": "q000145",
@@ -229,5 +229,11 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "optional",
+  "optional"
+ ]
 }

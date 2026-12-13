@@ -24,12 +24,17 @@
  "question_type": "numeric",
  "difficulty": "medium",
  "persona": "post-qualifying PhD student",
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
  "label": {
-  "category": "PhD proposal defense scheduling deadlines",
-  "theme": "Working back from a defense date to the deadlines for the proposal scheduling application and for distributing the proposal document.",
-  "tests": "The PhD Proposal Scheduling Application must reach the Graduate Program Office at least three weeks before the proposal defense. The written proposal must go to the committee members and the ECE Graduate Program Office at least two weeks before the defense.",
-  "skill": "date arithmetic from two deadlines",
-  "text": "PhD proposal defense scheduling deadlines. Working back from a defense date to the deadlines for the proposal scheduling application and for distributing the proposal document. Tests: The PhD Proposal Scheduling Application must reach the Graduate Program Office at least three weeks before the proposal defense. The written proposal must go to the committee members and the ECE Graduate Program Office at least two weeks before the defense. Skill: date arithmetic from two deadlines."
+  "category": "PhD proposal defense deadlines",
+  "theme": "Computing the deadlines for the proposal scheduling application and for distributing the proposal, from the defense date.",
+  "tests": "The PhD Proposal Scheduling Application goes to the Graduate Program Office at least three weeks before the defense. The proposal must reach the committee members and the ECE Graduate Program Office at least two weeks before the defense.",
+  "skill": "date calculation",
+  "text": "PhD proposal defense deadlines. Computing the deadlines for the proposal scheduling application and for distributing the proposal, from the defense date. Tests: The PhD Proposal Scheduling Application goes to the Graduate Program Office at least three weeks before the defense. The proposal must reach the committee members and the ECE Graduate Program Office at least two weeks before the defense. Skill: date calculation."
  },
  "approved_by": "final_auditor",
  "added": "2026-12-12T21:23:55"

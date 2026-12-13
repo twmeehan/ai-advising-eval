@@ -38,12 +38,18 @@
  "question_type": "numeric",
  "difficulty": "medium",
  "persona": "MS teaching assistant",
+ "key_point_roles": [
+  "required",
+  "optional",
+  "optional",
+  "required"
+ ],
  "label": {
-  "category": "TA/GA registration and full-time credit load",
-  "theme": "How a full-time TA registers the appointment and how many extra coursework credits reach full-time status.",
-  "tests": "Full-time TA registers as 16:332:877 (part-time 16:332:878) with the 'E' credit prefix for 6 credits; full-time study is 9 credits; TA appointment credits count toward full-time; so 3 additional credits needed.",
-  "skill": "combine two rules and compute credits",
-  "text": "TA/GA registration and full-time credit load. How a full-time TA registers the appointment and how many extra coursework credits reach full-time status. Tests: Full-time TA registers as 16:332:877 (part-time 16:332:878) with the 'E' credit prefix for 6 credits; full-time study is 9 credits; TA appointment credits count toward full-time; so 3 additional credits needed. Skill: combine two rules and compute credits."
+  "category": "TA registration and full-time credit load",
+  "theme": "Which course number a full-time TA registers under, and how many additional coursework credits are needed to reach full-time status.",
+  "tests": "A full-time TA registers for 16:332:877 with the E credit prefix, for 6 credits. Full-time status is 9 credits, and TA appointment credits count toward it, so 3 additional coursework credits are needed.",
+  "skill": "combine two rules and count credits",
+  "text": "TA registration and full-time credit load. Which course number a full-time TA registers under, and how many additional coursework credits are needed to reach full-time status. Tests: A full-time TA registers for 16:332:877 with the E credit prefix, for 6 credits. Full-time status is 9 credits, and TA appointment credits count toward it, so 3 additional coursework credits are needed. Skill: combine two rules and count credits."
  },
  "approved_by": "final_auditor",
  "added": "2026-12-12T20:51:05"

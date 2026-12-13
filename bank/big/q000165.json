@@ -135,7 +135,7 @@
    "at": "2026-12-12T20:57:05"
   }
  ],
- "updated": "2026-12-12T20:57:05",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000165",
@@ -174,11 +174,11 @@
   }
  },
  "label": {
-  "category": "MS course eligibility: online sections and restricted electives",
-  "theme": "Whether an online section of a listed restricted elective counts toward MS course requirements.",
-  "tests": "137:541 Enterprise Software Architecture counts as a Software Engineering restricted elective only in its in-person section; online courses taken outside the ECE department (and short courses such as winter/spring break or two-week courses) cannot satisfy MS course requirements.",
-  "skill": "combine two rules",
-  "text": "MS course eligibility: online sections and restricted electives. Whether an online section of a listed restricted elective counts toward MS course requirements. Tests: 137:541 Enterprise Software Architecture counts as a Software Engineering restricted elective only in its in-person section; online courses taken outside the ECE department (and short courses such as winter/spring break or two-week courses) cannot satisfy MS course requirements. Skill: combine two rules."
+  "category": "MS Software Engineering restricted electives / online courses",
+  "theme": "Whether an online section of a restricted elective listed as in-person only counts toward the MS restricted elective requirement.",
+  "tests": "137:541 Enterprise Software Architecture counts as a Software Engineering restricted elective only in its in-person section; online courses taken outside the ECE department (and short courses) cannot satisfy MS course requirements.",
+  "skill": "apply a rule to a case",
+  "text": "MS Software Engineering restricted electives / online courses. Whether an online section of a restricted elective listed as in-person only counts toward the MS restricted elective requirement. Tests: 137:541 Enterprise Software Architecture counts as a Software Engineering restricted elective only in its in-person section; online courses taken outside the ECE department (and short courses) cannot satisfy MS course requirements. Skill: apply a rule to a case."
  },
  "audit": {
   "id": "q000165",
@@ -190,5 +190,10 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ]
 }

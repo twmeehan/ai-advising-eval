@@ -139,7 +139,7 @@
    "at": "2026-12-12T20:51:05"
   }
  ],
- "updated": "2026-12-12T20:51:05",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000124",
@@ -182,11 +182,11 @@
   }
  },
  "label": {
-  "category": "Incomplete grades and internship eligibility",
-  "theme": "Whether an outstanding Incomplete grade blocks for-credit internship eligibility even when the other criteria are met.",
-  "tests": "Students with IN (Incomplete) grades are not eligible for for-credit internships or practical training, nor for TA/GA/Fellowship support. This applies even when the GPA is at least 3.0, two semesters are completed, and the internship is full-time, at least 10 weeks, and in the student's field.",
-  "skill": "combine two rules, apply to case",
-  "text": "Incomplete grades and internship eligibility. Whether an outstanding Incomplete grade blocks for-credit internship eligibility even when the other criteria are met. Tests: Students with IN (Incomplete) grades are not eligible for for-credit internships or practical training, nor for TA/GA/Fellowship support. This applies even when the GPA is at least 3.0, two semesters are completed, and the internship is full-time, at least 10 weeks, and in the student's field. Skill: combine two rules, apply to case."
+  "category": "For-credit internship eligibility",
+  "theme": "Whether an outstanding Incomplete (IN) grade blocks for-credit internship approval when the other eligibility criteria are met.",
+  "tests": "Students with IN grades are not eligible for for-credit internships or practical training (also not eligible for TA/GA/Fellowship support); internship eligibility otherwise requires GPA >= 3.0 and at least two completed semesters of coursework.",
+  "skill": "combine two rules",
+  "text": "For-credit internship eligibility. Whether an outstanding Incomplete (IN) grade blocks for-credit internship approval when the other eligibility criteria are met. Tests: Students with IN grades are not eligible for for-credit internships or practical training (also not eligible for TA/GA/Fellowship support); internship eligibility otherwise requires GPA >= 3.0 and at least two completed semesters of coursework. Skill: combine two rules."
  },
  "audit": {
   "id": "q000124",
@@ -198,5 +198,10 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ]
 }

@@ -133,7 +133,7 @@
    "at": "2026-12-12T20:37:38"
   }
  ],
- "updated": "2026-12-12T20:37:38",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000073",
@@ -172,11 +172,11 @@
   }
  },
  "label": {
-  "category": "Non-degree student credit limit",
-  "theme": "How many more credits a non-degree student may take before switching to degree status.",
-  "tests": "Non-degree students may take at most 12 credits. With 9 completed, only 3 more are allowed. After 12 graduate credits with at least a B in each, a non-degree student may apply to transition to matriculated (degree) status.",
-  "skill": "count credits",
-  "text": "Non-degree student credit limit. How many more credits a non-degree student may take before switching to degree status. Tests: Non-degree students may take at most 12 credits. With 9 completed, only 3 more are allowed. After 12 graduate credits with at least a B in each, a non-degree student may apply to transition to matriculated (degree) status. Skill: count credits."
+  "category": "Non-degree student credit limit and transition to degree status",
+  "theme": "How many credits a non-degree student can still take before reaching the cap and applying for matriculation.",
+  "tests": "Non-degree students may take at most 12 credits. After 12 graduate credits with at least a B in each, they may apply to transition to matriculated (degree) status.",
+  "skill": "count credits against a limit",
+  "text": "Non-degree student credit limit and transition to degree status. How many credits a non-degree student can still take before reaching the cap and applying for matriculation. Tests: Non-degree students may take at most 12 credits. After 12 graduate credits with at least a B in each, they may apply to transition to matriculated (degree) status. Skill: count credits against a limit."
  },
  "audit": {
   "id": "q000073",
@@ -187,5 +187,10 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ]
 }

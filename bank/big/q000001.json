@@ -149,7 +149,7 @@
    "at": "2026-12-12T19:57:39"
   }
  ],
- "updated": "2026-12-12T19:57:39",
+ "updated": "2026-12-12T22:22:10",
  "reviews": {
   "solver": {
    "id": "q000001",
@@ -188,11 +188,11 @@
   }
  },
  "label": {
-  "category": "Graduate faculty advising eligibility (PhD)",
-  "theme": "Whether an Associate Member of the ECE graduate faculty may solely advise a PhD student and chair the dissertation committee.",
-  "tests": "Associate Members may only co-advise PhD theses (they may directly advise MS theses); Full Members may advise PhD and MS theses; the PhD research advisor chairs the dissertation committee and must be a Full Member of the ECE Graduate Faculty; an Associate Member may co-advise alongside a Full Member.",
+  "category": "PhD advisor eligibility by graduate faculty membership level",
+  "theme": "Whether an Associate Member of the ECE graduate faculty can be a PhD student's sole research advisor and dissertation committee chair.",
+  "tests": "Associate Members may only co-advise PhD theses (they may directly advise MS theses). Full Members may advise both PhD and MS theses. The PhD research advisor, who chairs the dissertation committee, must be a Full Member of the ECE Graduate Faculty.",
   "skill": "combine two rules",
-  "text": "Graduate faculty advising eligibility (PhD). Whether an Associate Member of the ECE graduate faculty may solely advise a PhD student and chair the dissertation committee. Tests: Associate Members may only co-advise PhD theses (they may directly advise MS theses); Full Members may advise PhD and MS theses; the PhD research advisor chairs the dissertation committee and must be a Full Member of the ECE Graduate Faculty; an Associate Member may co-advise alongside a Full Member. Skill: combine two rules."
+  "text": "PhD advisor eligibility by graduate faculty membership level. Whether an Associate Member of the ECE graduate faculty can be a PhD student's sole research advisor and dissertation committee chair. Tests: Associate Members may only co-advise PhD theses (they may directly advise MS theses). Full Members may advise both PhD and MS theses. The PhD research advisor, who chairs the dissertation committee, must be a Full Member of the ECE Graduate Faculty. Skill: combine two rules."
  },
  "audit": {
   "id": "q000001",
@@ -205,5 +205,10 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
- }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ]
 }
