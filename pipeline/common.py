@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import subprocess
 import tempfile
@@ -109,30 +110,71 @@ class Agents:
             with open(self.run_dir / "calls.jsonl", "a") as f:
                 f.write(json.dumps(rec) + "\n")
 
-    def _raw(self, role: str, system: str, prompt: str) -> str:
-        model = self.models[role]
+    def _claude(self, model: str, system: str, prompt: str) -> tuple[str | None, dict, str]:
+        """One `claude -p` call. Returns (reply or None, usage record, error text)."""
         cmd = ["claude", "-p", "--model", model, "--system-prompt-file", str(self._sys_file(system)),
                "--tools", "", "--strict-mcp-config", "--disable-slash-commands",
                "--no-session-persistence", "--setting-sources", "", "--output-format", "json"]
+        p = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=self.timeout, cwd=self._cwd)
+        try:
+            out = json.loads(p.stdout)
+        except json.JSONDecodeError:
+            return None, {}, (p.stdout or p.stderr)[:500]
+        if out.get("is_error") or not out.get("result"):
+            return None, {}, str(out.get("result") or out)[:500]
+        return out["result"], {"cost_usd": out.get("total_cost_usd"), "usage": {
+            k: out.get("usage", {}).get(k) for k in
+            ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")}}, ""
+
+    def _codex(self, model: str, system: str, prompt: str) -> tuple[str | None, dict, str]:
+        """One `codex exec` call (OpenAI models through the Codex CLI's ChatGPT sign-in). A seat uses this
+        when its model is "codex" (Codex's default model) or "codex:<model name>". Codex has no separate
+        system prompt and is an agent with a shell, so the system text leads the prompt, it is told to
+        answer from the text alone, and it runs read-only in an empty folder. It reports tokens, not cost."""
+        fd, out_path = tempfile.mkstemp(prefix="codex-reply-", suffix=".txt", dir=self._cwd)
+        os.close(fd)
+        name = model.partition(":")[2]
+        cmd = ["codex", "exec", "--skip-git-repo-check", "--sandbox", "read-only", "--ephemeral", "--color", "never",
+               "--json", "-o", out_path] + (["-m", name] if name else []) + ["-"]
+        text = (system + "\n\nAnswer from the text in this message alone. Do not run commands, read files or search; "
+                "reply with your answer only.\n\n" + prompt)
+        try:
+            p = subprocess.run(cmd, input=text, capture_output=True, text=True, timeout=self.timeout, cwd=self._cwd)
+            reply = Path(out_path).read_text().strip()
+        finally:
+            Path(out_path).unlink(missing_ok=True)
+        usage, err = {}, ""
+        for line in p.stdout.splitlines():
+            try:
+                ev = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(ev, dict) and isinstance(ev.get("usage"), dict):
+                u = ev["usage"]
+                cached = u.get("cached_input_tokens") or 0
+                usage = {"input_tokens": (u.get("input_tokens") or 0) - cached, "cache_creation_input_tokens": 0,
+                         "cache_read_input_tokens": cached, "output_tokens": u.get("output_tokens")}
+            if isinstance(ev, dict) and "error" in str(ev.get("type", "")):
+                err = json.dumps(ev)[:500]
+        if p.returncode != 0 or not reply:
+            return None, {}, err or (p.stderr or p.stdout)[-500:] or "no reply"
+        return reply, {"cost_usd": None, "usage": usage}, ""
+
+    def _raw(self, role: str, system: str, prompt: str) -> str:
+        model = self.models[role]
+        backend = self._codex if model.split(":")[0] == "codex" else self._claude
         err = ""
         for attempt in range(40):
             t0 = time.time()
             try:
-                p = subprocess.run(cmd, input=prompt, capture_output=True, text=True,
-                                   timeout=self.timeout, cwd=self._cwd)
-                out = json.loads(p.stdout)
-                if not out.get("is_error") and out.get("result"):
-                    self._log({"role": role, "model": model, "secs": round(time.time() - t0, 1),
-                               "cost_usd": out.get("total_cost_usd"), "usage": {
-                                   k: out.get("usage", {}).get(k) for k in
-                                   ("input_tokens", "cache_creation_input_tokens",
-                                    "cache_read_input_tokens", "output_tokens")}})
-                    return out["result"]
-                err = str(out.get("result") or out)[:500]
+                reply, usage, err = backend(model, system, prompt)
+                if reply:
+                    self._log({"role": role, "model": model, "secs": round(time.time() - t0, 1), **usage})
+                    return reply
             except subprocess.TimeoutExpired:
                 err = "timeout"
-            except json.JSONDecodeError:
-                err = (p.stdout or p.stderr)[:500]
+            except OSError as e:
+                err = f"could not run the model command: {e}"
             limited = re.search(r"limit|overloaded|429|529|quota", err, re.I)
             wait = 600 if limited else min(30 * (attempt + 1), 300)
             self._log({"role": role, "model": model, "error": err, "retry_in": wait})

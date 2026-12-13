@@ -29,10 +29,10 @@ whatever was part-way through.
 ## Pipeline
 
 ```
- Idea Scout (haiku) ─► ideas scored against the bank's labels ─► the most novel third go to the Generator
+ Idea Scout (codex) ─► ideas scored against the bank's labels ─► the most novel third go to the Generator
 
  Generator ─► quote check ─► Blind Solver ─► Fact-Checker ─┐
-  (sonnet)       (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Final Auditor
+  (codex)        (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Final Auditor
                                              Quality Reviewer ┘               (sonnet)     (opus)
                                                (haiku)                                        │
                                                   │ revise                          pass ─► final bank
@@ -72,7 +72,10 @@ The UI's Publish tab (`pipeline/publish.py`) builds a fixed benchmark from the f
 4. Publish writes the ticked questions to `benchmark/vN/` (`benchmark.jsonl`, `benchmark.json`,
    `manifest.json`). Each key point carries its `required` / `optional` role. The final bank is unchanged.
 
-Agents are one-shot, tool-less `claude -p` calls (no API key needed; uses the Claude Code login). The
+Agents are one-shot, tool-less `claude -p` calls (no API key needed; uses the Claude Code login). A seat whose
+model in `MODELS` (`pipeline/flow.py`) is `codex` or `codex:<model>` instead runs through OpenAI's Codex CLI
+(`codex exec`, using its ChatGPT sign-in); the idea scout and generator do, for variety. Codex reports tokens but
+no cost, so those seats show $0 in the usage figures. The
 handbook sits in a shared system prompt so it is prompt-cached. Models per seat are at the top of
 `pipeline/flow.py`; all agent instructions are in `pipeline/prompts.py`.
 
