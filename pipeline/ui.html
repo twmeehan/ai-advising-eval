@@ -438,14 +438,14 @@ function renderSimilarity(){
     <p style="color:var(--muted);font-size:12px;margin:10px 4px">Scores compare what the labeler says each question tests, from 0 (unrelated) to 1 (the same). Nothing is removed from the final bank; this only shows what a threshold would do.</p>`;
   const q = Object.fromEntries(fin.map(x => [x.id, x.question]));
   const draw = () => {
-    const pairs = sim.pairs.filter(p => p[2] >= simT), left = distinctAt(simT);
+    const pairs = sim.pairs.filter(p => p[2] >= simT).sort((x,y) => x[2] - y[2]), left = distinctAt(simT);   // closest to the threshold first
     $("#simV").textContent = simT.toFixed(2);
     $("#simSum").textContent = `${pairs.length} pairs at or above · ${left} of ${fin.length} questions stay distinct`;
     $("#simTable").innerHTML = pairs.length ? `<table><thead><tr><th>Score</th><th>Question</th><th>Similar to</th></tr></thead><tbody>${
       pairs.slice(0,300).map(([a,b,s]) => `<tr style="cursor:default"><td><b>${s.toFixed(3)}</b></td>
         <td class="q open" data-id="${esc(a)}" style="cursor:pointer"><span class="mono">${esc(a)}</span><br>${esc(q[a]||"")}</td>
         <td class="q open" data-id="${esc(b)}" style="cursor:pointer"><span class="mono">${esc(b)}</span><br>${esc(q[b]||"")}</td></tr>`).join("")
-    }</tbody></table>${pairs.length > 300 ? `<div class="empty">Showing the 300 most similar of ${pairs.length} pairs.</div>` : ""}` : `<div class="empty">No pairs score this high.</div>`;
+    }</tbody></table>${pairs.length > 300 ? `<div class="empty">Showing the 300 pairs closest to the threshold, of ${pairs.length}. Higher-scoring pairs are cut off; raise the threshold to see them.</div>` : ""}` : `<div class="empty">No pairs score this high.</div>`;
     document.querySelectorAll("td.open").forEach(td => td.onclick = () => openItem(td.dataset.id));
   };
   $("#simT").oninput = e => { simT = parseFloat(e.target.value); draw(); };
