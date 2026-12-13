@@ -43,8 +43,8 @@ from .common import HANDBOOK_PAGES, HANDBOOK_SYSTEM, ROOT, AgentError, Agents, f
 
 # Different models in different seats so that one model's blind spot is not shared by the whole chain.
 MODELS = {
-    "scout": "codex",          # OpenAI, through the Codex CLI; "codex:<model>" picks a model
-    "generator": "codex",
+    "scout": "codex:gpt-6.2-sol",          # OpenAI, through the Codex CLI; "codex:<model>" picks a model
+    "generator": "codex:gpt-6.2-sol",
     "solver": "sonnet",
     "fact_checker": "opus",
     "quality_reviewer": "haiku",

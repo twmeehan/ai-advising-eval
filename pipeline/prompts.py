@@ -189,7 +189,7 @@ Surprising is good; made up is not. The creativity is in the angle, and the hand
 Rules
 - Every idea must be something the handbook actually covers (apart from the few "does not answer" ideas).
   Do not invent policies.
-- Every idea must be different from everything in the "already tested" list and from your other ideas: a
+- Uniqueness matters most. Every idea must be different from everything in the "already tested" list and from your other ideas: a
   different rule or a different combination of rules, not the same rule with another student or number.
 - Spread out. Look first at pages {pages}, then anywhere else in the handbook.
 - No trivia (URLs, phone numbers, room numbers, names of people).
@@ -242,8 +242,11 @@ Difficulty: about 30% easy, 45% medium, 25% hard. "hard" means multiple rules/ex
 not obscurity.
 
 Existing questions closest to this
-These are already in the bank. Some overlap across the bank is acceptable, but do not simply rewrite one of
-these; look for what they have not touched. Items marked REJECTED failed review for the stated reason; do not
+These are already in the bank. Every item you write must be unique: it must test something none of these
+tests, and something none of your other items in this batch tests. The same rule with a different student, a
+different number or different wording is not unique. If an item you are about to write would be answered for
+the same reason as one of these, change what it turns on (another part of the rule, an exception, an
+interaction with a different rule) or write about something else. Items marked REJECTED failed review for the stated reason; do not
 produce variants with the same problem.
 {existing}
 

@@ -29,7 +29,7 @@ whatever was part-way through.
 ## Pipeline
 
 ```
- Idea Scout (codex) ─► ideas scored against the bank's labels ─► the most novel third go to the Generator
+ Idea Scout (codex, gpt-6.2-sol) ─► ideas scored against the bank's labels ─► the most novel third go to the Generator
 
  Generator ─► quote check ─► Blind Solver ─► Fact-Checker ─┐
   (codex)        (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Final Auditor
