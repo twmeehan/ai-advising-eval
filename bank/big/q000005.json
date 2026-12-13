@@ -9,19 +9,57 @@
  "evidence": [
   {
    "page": 36,
-   "quote": "to take at least 3 Core courses and 3 Restricted Elective courses from the subsequent lists."
+   "quote": "to take at least 3 Core courses and 3 Restricted Elective courses from the subsequent lists.",
+   "found_pages": [
+    35,
+    36,
+    37,
+    41,
+    42
+   ]
   },
   {
    "page": 36,
-   "quote": "332:509 Convex Optimization for Engineering Applications"
+   "quote": "332:509 Convex Optimization for Engineering Applications",
+   "found_pages": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    44,
+    45,
+    46,
+    47,
+    48
+   ]
   },
   {
    "page": 36,
-   "quote": "332:561 Machine Vision"
+   "quote": "332:561 Machine Vision",
+   "found_pages": [
+    36,
+    37,
+    47,
+    48,
+    50,
+    53
+   ]
   },
   {
    "page": 36,
-   "quote": "332:542 Information Theory and Coding"
+   "quote": "332:542 Information Theory and Coding",
+   "found_pages": [
+    35,
+    36,
+    37,
+    38,
+    42,
+    44,
+    46,
+    51,
+    53
+   ]
   }
  ],
  "sections": [
@@ -32,7 +70,7 @@
  "difficulty": "medium",
  "persona": "MS student (Signal and Information Processing)",
  "id": "q000005",
- "status": "generated",
+ "status": "final",
  "revisions": 0,
  "review_errors": 0,
  "feedback": [],
@@ -48,7 +86,183 @@
    "event": "generated",
    "why": "focus pages 34-36",
    "at": "2026-12-12T19:55:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T19:55:45",
+   "version": {
+    "id": "q000005",
+    "question": "I'm an MS student specializing in Signal and Information Processing. I've completed 332:509 Convex Optimization, 332:542 Information Theory and Coding, and 332:561 Machine Vision. Does that satisfy my 3-core-course requirement?",
+    "answer": "No. For Signal and Information Processing, 332:509 and 332:561 are core courses, but 332:542 is on the restricted elective list. You have 2 of the 3 required core courses and need one more SIP core course. 332:542 can count toward your 3 restricted electives instead.",
+    "key_points": [
+     "No, the core requirement is not yet met",
+     "332:542 is a restricted elective, not a core course, for Signal and Information Processing",
+     "One more SIP core course is needed"
+    ],
+    "evidence": [
+     {
+      "page": 36,
+      "quote": "to take at least 3 Core courses and 3 Restricted Elective courses from the subsequent lists.",
+      "found_pages": [
+       35,
+       36,
+       37,
+       41,
+       42
+      ]
+     },
+     {
+      "page": 36,
+      "quote": "332:509 Convex Optimization for Engineering Applications",
+      "found_pages": [
+       35,
+       36,
+       37,
+       38,
+       39,
+       44,
+       45,
+       46,
+       47,
+       48
+      ]
+     },
+     {
+      "page": 36,
+      "quote": "332:561 Machine Vision",
+      "found_pages": [
+       36,
+       37,
+       47,
+       48,
+       50,
+       53
+      ]
+     },
+     {
+      "page": 36,
+      "quote": "332:542 Information Theory and Coding",
+      "found_pages": [
+       35,
+       36,
+       37,
+       38,
+       42,
+       44,
+       46,
+       51,
+       53
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix B.2"
+    ],
+    "topic": "SIP MS core courses",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student (Signal and Information Processing)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000005",
+     "answer": "No. Only 332:509 and 332:561 are on the Signal and Information Processing core list. 332:542 Information Theory and Coding is a restricted elective for this specialization, so it counts toward your 3 restricted electives instead. You still need one more core course, such as 332:521, 525, 530, 541, 549 or 557.",
+     "pages": [
+      36,
+      11
+     ],
+     "confidence": "high",
+     "notes": "Appendix B.2 lists the course as 332:561 Machine Vision. The '322:561' typo appears only in other appendices."
+    },
+    "fact_checker": {
+     "id": "q000005",
+     "my_answer": "No. In B.2, 332:509 and 332:561 are SIP core courses, but 332:542 is a SIP restricted elective, so you still need one more SIP core course; 332:542 counts toward your restricted electives instead.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000005",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T19:55:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T19:57:39"
   }
  ],
- "updated": "2026-12-12T19:55:04"
+ "updated": "2026-12-12T19:57:39",
+ "reviews": {
+  "solver": {
+   "id": "q000005",
+   "answer": "No. Only 332:509 and 332:561 are on the Signal and Information Processing core list. 332:542 Information Theory and Coding is a restricted elective for this specialization, so it counts toward your 3 restricted electives instead. You still need one more core course, such as 332:521, 525, 530, 541, 549 or 557.",
+   "pages": [
+    36,
+    11
+   ],
+   "confidence": "high",
+   "notes": "Appendix B.2 lists the course as 332:561 Machine Vision. The '322:561' typo appears only in other appendices."
+  },
+  "fact_checker": {
+   "id": "q000005",
+   "my_answer": "No. In B.2, 332:509 and 332:561 are SIP core courses, but 332:542 is a SIP restricted elective, so you still need one more SIP core course; 332:542 counts toward your restricted electives instead.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000005",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "MS specialization core vs restricted electives",
+  "theme": "Whether a given set of courses satisfies the three-core-course requirement for the Signal and Information Processing specialization.",
+  "tests": "Each MS specialization requires at least 3 core and 3 restricted elective courses from its lists; for SIP, 332:509 and 332:561 are core while 332:542 is a restricted elective, so only 2 core courses are complete and one more SIP core course is needed.",
+  "skill": "apply a rule to a case",
+  "text": "MS specialization core vs restricted electives. Whether a given set of courses satisfies the three-core-course requirement for the Signal and Information Processing specialization. Tests: Each MS specialization requires at least 3 core and 3 restricted elective courses from its lists; for SIP, 332:509 and 332:561 are core while 332:542 is a restricted elective, so only 2 core courses are complete and one more SIP core course is needed. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000005",
+  "my_answer": "No. On the Signal and Information Processing MS lists (p. 36), 332:509 and 332:561 are core courses but 332:542 is a restricted elective. The student has 2 of the 3 required core courses and needs one more from the SIP core list (332:521, 525, 530, 541, 549 or 557). 332:542 can count toward the 3 restricted electives.",
+  "pages": [
+   11,
+   36
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
 }

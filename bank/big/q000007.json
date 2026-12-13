@@ -9,15 +9,24 @@
  "evidence": [
   {
    "page": 34,
-   "quote": "comprehensive range of courses is recognized for the ECE program, it is important to note that only a select"
+   "quote": "comprehensive range of courses is recognized for the ECE program, it is important to note that only a select",
+   "found_pages": [
+    34
+   ]
   },
   {
    "page": 34,
-   "quote": "For the latest information on upcoming course offerings, it is"
+   "quote": "For the latest information on upcoming course offerings, it is",
+   "found_pages": [
+    34
+   ]
   },
   {
    "page": 34,
-   "quote": "recommended that students check the Schedule of Classes"
+   "quote": "recommended that students check the Schedule of Classes",
+   "found_pages": [
+    34
+   ]
   }
  ],
  "sections": [
@@ -28,7 +37,7 @@
  "difficulty": "easy",
  "persona": "MS student",
  "id": "q000007",
- "status": "generated",
+ "status": "final",
  "revisions": 0,
  "review_errors": 0,
  "feedback": [],
@@ -44,7 +53,147 @@
    "event": "generated",
    "why": "focus pages 34-36",
    "at": "2026-12-12T19:55:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T19:55:45",
+   "version": {
+    "id": "q000007",
+    "question": "Is 332:530 Introduction to Deep Learning going to be offered in the spring semester? I need to plan my schedule.",
+    "answer": "The handbook doesn't say which semesters specific courses are offered. It notes that only a subset of approved courses is offered each semester. For upcoming offerings, check the Schedule of Classes.",
+    "key_points": [
+     "The handbook does not specify when 332:530 is offered",
+     "Only a subset of approved courses is offered each semester",
+     "Check the Schedule of Classes for upcoming offerings"
+    ],
+    "evidence": [
+     {
+      "page": 34,
+      "quote": "comprehensive range of courses is recognized for the ECE program, it is important to note that only a select",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "For the latest information on upcoming course offerings, it is",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "recommended that students check the Schedule of Classes",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix A.2"
+    ],
+    "topic": "Course offering schedule",
+    "question_type": "unanswerable",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000007",
+     "answer": "The handbook does not say. It does not publish a course-offering schedule. It notes that only a select subset of approved graduate courses is offered each semester, and it directs students to the Schedule of Classes (https://sis.rutgers.edu/soc/) for current and upcoming offerings. Check there, or ask the Graduate Program Office or Graduate Director. 332:530 is listed in several specializations (e.g., core in Signal and Information Processing and Machine Learning), so you can plan around alternatives if it is not offered.",
+     "pages": [
+      34
+     ],
+     "confidence": "high",
+     "notes": "The question can't be answered from the handbook. It only lists the course in the appendices and points to the Schedule of Classes."
+    },
+    "fact_checker": {
+     "id": "q000007",
+     "my_answer": "The handbook does not give semester offerings for 332:530; it says only a subset of approved courses is offered each semester and directs students to the Schedule of Classes (p.34).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000007",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T19:55:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T19:57:39"
   }
  ],
- "updated": "2026-12-12T19:55:04"
+ "updated": "2026-12-12T19:57:39",
+ "reviews": {
+  "solver": {
+   "id": "q000007",
+   "answer": "The handbook does not say. It does not publish a course-offering schedule. It notes that only a select subset of approved graduate courses is offered each semester, and it directs students to the Schedule of Classes (https://sis.rutgers.edu/soc/) for current and upcoming offerings. Check there, or ask the Graduate Program Office or Graduate Director. 332:530 is listed in several specializations (e.g., core in Signal and Information Processing and Machine Learning), so you can plan around alternatives if it is not offered.",
+   "pages": [
+    34
+   ],
+   "confidence": "high",
+   "notes": "The question can't be answered from the handbook. It only lists the course in the appendices and points to the Schedule of Classes."
+  },
+  "fact_checker": {
+   "id": "q000007",
+   "my_answer": "The handbook does not give semester offerings for 332:530; it says only a subset of approved courses is offered each semester and directs students to the Schedule of Classes (p.34).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000007",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "unanswerable",
+   "difficulty": "easy"
+  }
+ },
+ "label": {
+  "category": "Course offering schedule",
+  "theme": "Whether the handbook states which semester a specific course (332:530) is offered.",
+  "tests": "Handbook does not list semester offerings for specific courses; only a subset of approved courses is offered each semester; students should check the Schedule of Classes.",
+  "skill": "recognise the document is silent",
+  "text": "Course offering schedule. Whether the handbook states which semester a specific course (332:530) is offered. Tests: Handbook does not list semester offerings for specific courses; only a subset of approved courses is offered each semester; students should check the Schedule of Classes. Skill: recognise the document is silent."
+ },
+ "audit": {
+  "id": "q000007",
+  "my_answer": "The handbook does not say which semester 332:530 (or any specific course) is offered. It says only a select subset of the approved courses is offered each semester, and it recommends checking the Schedule of Classes (https://sis.rutgers.edu/soc/) for upcoming offerings.",
+  "pages": [
+   34
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
 }

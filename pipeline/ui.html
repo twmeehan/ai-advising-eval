@@ -146,7 +146,7 @@ blockquote{margin:6px 0 0;padding:6px 10px;border-left:3px solid var(--line);col
     <div class="track" id="track"></div>
     <div class="side">
       <span>Sent back by a reviewer →</span><div id="n-reviser" class="node"></div>
-      <span>→ reviewed again (at most 2 revisions)</span>
+      <span id="revnote">→ reviewed again</span>
       <span class="spacer"></span>
       <div id="n-rejected" class="node store clickable"></div>
     </div>
@@ -201,9 +201,9 @@ function paint(){
   const c = S.counts, m = S.models, now = S.now;
   const act = r => S.running && (S.active[r] || (S.last[r] && now - S.last[r] < 1.5));
   const sub = (r, idle) => S.active[r] ? `working on ${S.active[r].items}…` : idle;
-  const waitingReview = c.generated + c.in_review;
   node("generator","Generator", sub("generator", m.generator||""), S.running ? `${S.made}/${S.target}` : c.generated, S.running ? "written this run" : "not reviewed yet", act("generator"));
-  node("quote_check","Quote check", sub("quote_check","code"), waitingReview, "waiting for review", act("quote_check"));
+  node("quote_check","Quote check", sub("quote_check","code"), null, "", act("quote_check"));
+  $("#revnote").textContent = `→ reviewed again (at most ${S.max_revisions} revisions)`;
   node("solver","Blind Solver", sub("solver", m.solver||""), null, "", act("solver"));
   node("fact_checker","Fact-Checker", sub("fact_checker", m.fact_checker||""), null, "", act("fact_checker"));
   node("quality_reviewer","Quality Reviewer", sub("quality_reviewer", m.quality_reviewer||""), null, "", act("quality_reviewer"));

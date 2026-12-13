@@ -9,19 +9,38 @@
  "evidence": [
   {
    "page": 12,
-   "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same"
+   "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same",
+   "found_pages": [
+    12
+   ]
   },
   {
    "page": 12,
-   "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)"
+   "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+   "found_pages": [
+    12
+   ]
   },
   {
    "page": 35,
-   "quote": "courses from the ECE department, which count towards the ECE residency requirement, are bolded."
+   "quote": "courses from the ECE department, which count towards the ECE residency requirement, are bolded.",
+   "found_pages": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ]
   },
   {
    "page": 11,
-   "quote": "Non-thesis Option: For this program, candidates need to complete 30 credits of coursework while"
+   "quote": "Non-thesis Option: For this program, candidates need to complete 30 credits of coursework while",
+   "found_pages": [
+    11
+   ]
   }
  ],
  "sections": [
@@ -31,10 +50,10 @@
  ],
  "topic": "ECE residency credits",
  "question_type": "numeric",
- "difficulty": "hard",
+ "difficulty": "medium",
  "persona": "non-thesis MS student (Communications)",
  "id": "q000003",
- "status": "generated",
+ "status": "final",
  "revisions": 0,
  "review_errors": 0,
  "feedback": [],
@@ -50,7 +69,178 @@
    "event": "generated",
    "why": "focus pages 34-36",
    "at": "2026-12-12T19:55:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T19:55:45",
+   "version": {
+    "id": "q000003",
+    "question": "I'm a non-thesis MS student in Communications and all my courses are 3 credits. For core I'm taking 332:541, 332:545 and 332:546. For restricted electives I'm taking 640:411, 642:550 and 643:573. That leaves four general electives. How many of those four have to be ECE (16:332) graduate courses to meet the residency requirement?",
+    "answer": "All four. The non-thesis option requires at least 21 ECE residency credits, which come only from 16:332:5xx/6xx courses. Your three core courses give you 9 residency credits. Your three restricted electives are from outside departments, so they give you 0. You need 12 more credits, which means all four 3-credit general electives must be ECE graduate courses.",
+    "key_points": [
+     "All four general electives must be 16:332 (ECE) graduate courses",
+     "Non-thesis option requires at least 21 ECE residency credits",
+     "Only 9 residency credits come from the three 332 core courses; the 640/642/643 electives give none"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "courses from the ECE department, which count towards the ECE residency requirement, are bolded.",
+      "found_pages": [
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41,
+       42
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "Non-thesis Option: For this program, candidates need to complete 30 credits of coursework while",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.2",
+     "Appendix B.1"
+    ],
+    "topic": "ECE residency credits",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "non-thesis MS student (Communications)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000003",
+     "answer": "All four. The non-thesis option requires at least 21 ECE residency credits (16:332:5xx or 6xx graduate courses). Your three core courses give 9. The 640, 642 and 643 restricted electives give 0. You need 12 more, which is four 3-credit courses, so all four general electives must be 16:332 5xx/6xx courses.",
+     "pages": [
+      12,
+      11,
+      35,
+      36
+     ],
+     "confidence": "high",
+     "notes": "This assumes the 3 core and 3 restricted courses plus 4 general electives are the entire 30 credits and that 0-credit colloquium adds nothing. The non-ECE restricted electives are listed in regular type in Appendix B.1, so they do not count toward residency."
+    },
+    "fact_checker": {
+     "id": "q000003",
+     "my_answer": "All four: you need 21 ECE residency credits, the three 332 core courses give 9, the 640/642/643 restricted electives give 0, so the remaining 12 credits (four 3-credit general electives) must all be 16:332 graduate courses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000003",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Given the stated 30 credits and the course lists, the arithmetic is correct: 9 residency credits come from core, 0 from the outside-department electives, and 21 are required, so all four general electives must be ECE.",
+      "The difficulty is more medium than hard: it is two or three steps of arithmetic plus identifying which course codes count as ECE."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T19:55:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T19:57:39"
   }
  ],
- "updated": "2026-12-12T19:55:04"
+ "updated": "2026-12-12T19:57:39",
+ "reviews": {
+  "solver": {
+   "id": "q000003",
+   "answer": "All four. The non-thesis option requires at least 21 ECE residency credits (16:332:5xx or 6xx graduate courses). Your three core courses give 9. The 640, 642 and 643 restricted electives give 0. You need 12 more, which is four 3-credit courses, so all four general electives must be 16:332 5xx/6xx courses.",
+   "pages": [
+    12,
+    11,
+    35,
+    36
+   ],
+   "confidence": "high",
+   "notes": "This assumes the 3 core and 3 restricted courses plus 4 general electives are the entire 30 credits and that 0-credit colloquium adds nothing. The non-ECE restricted electives are listed in regular type in Appendix B.1, so they do not count toward residency."
+  },
+  "fact_checker": {
+   "id": "q000003",
+   "my_answer": "All four: you need 21 ECE residency credits, the three 332 core courses give 9, the 640/642/643 restricted electives give 0, so the remaining 12 credits (four 3-credit general electives) must all be 16:332 graduate courses.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000003",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "Given the stated 30 credits and the course lists, the arithmetic is correct: 9 residency credits come from core, 0 from the outside-department electives, and 21 are required, so all four general electives must be ECE.",
+    "The difficulty is more medium than hard: it is two or three steps of arithmetic plus identifying which course codes count as ECE."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "MS non-thesis ECE residency credits",
+  "theme": "How many general electives must be ECE 16:332 graduate courses to reach the residency credit minimum under the non-thesis MS option.",
+  "tests": "Non-thesis MS requires 30 credits with at least 21 ECE residency credits; only 16:332:5xx/6xx courses count toward residency; non-332 courses (e.g., 640, 642, 643) contribute zero; 3 core 332 courses = 9 credits, so 12 more credits = all four 3-credit general electives must be 332 courses.",
+  "skill": "count credits",
+  "text": "MS non-thesis ECE residency credits. How many general electives must be ECE 16:332 graduate courses to reach the residency credit minimum under the non-thesis MS option. Tests: Non-thesis MS requires 30 credits with at least 21 ECE residency credits; only 16:332:5xx/6xx courses count toward residency; non-332 courses (e.g., 640, 642, 643) contribute zero; 3 core 332 courses = 9 credits, so 12 more credits = all four 3-credit general electives must be 332 courses. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000003",
+  "my_answer": "All four. The non-thesis option needs 30 coursework credits and at least 21 ECE residency credits from 16:332:5xx/6xx courses (pp. 11-12). The three 332 core courses give 9 credits; 640:411, 642:550 and 643:573 are valid Communications restricted electives but come from outside departments and give 0 (pp. 35-36). The remaining 12 residency credits require all four 3-credit general electives to be ECE graduate courses.",
+  "pages": [
+   11,
+   12,
+   35,
+   36
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
 }

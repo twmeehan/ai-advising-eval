@@ -8,18 +8,21 @@
  "evidence": [
   {
    "page": 34,
-   "quote": "Affiliate Members: Can co-advise MS theses only."
+   "quote": "Affiliate Members: Can co-advise MS theses only.",
+   "found_pages": [
+    34
+   ]
   }
  ],
  "sections": [
   "Appendix A.1"
  ],
  "topic": "MS thesis advisor eligibility",
- "question_type": "scenario",
+ "question_type": "direct",
  "difficulty": "easy",
  "persona": "thesis-option MS student",
  "id": "q000002",
- "status": "generated",
+ "status": "final",
  "revisions": 0,
  "review_errors": 0,
  "feedback": [],
@@ -35,7 +38,145 @@
    "event": "generated",
    "why": "focus pages 34-36",
    "at": "2026-12-12T19:55:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T19:55:45",
+   "version": {
+    "id": "q000002",
+    "question": "I'm doing the MS thesis option, and the faculty member I've been talking to is an Affiliate Member of the ECE graduate faculty. Can they be my thesis advisor on their own?",
+    "answer": "No. Affiliate Members of the ECE Graduate Faculty can only co-advise MS theses. They cannot advise one on their own.",
+    "key_points": [
+     "No, an Affiliate Member cannot be the sole MS thesis advisor",
+     "Affiliate Members can only co-advise MS theses"
+    ],
+    "evidence": [
+     {
+      "page": 34,
+      "quote": "Affiliate Members: Can co-advise MS theses only.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix A.1"
+    ],
+    "topic": "MS thesis advisor eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "thesis-option MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000002",
+     "answer": "No. Affiliate Members can only co-advise MS theses, so they cannot be your sole thesis advisor. You would need a Full or Associate Member as the main advisor. The advisor chairs the thesis committee.",
+     "pages": [
+      34,
+      12
+     ],
+     "confidence": "medium",
+     "notes": "Page 12 says all thesis committee members must be members or associate members of the graduate faculty, which seems to exclude Affiliates from the committee entirely. That is in tension with page 34, which lets Affiliates co-advise. The handbook does not say how an Affiliate co-advisor fits on the committee. Ask the Graduate Director."
+    },
+    "fact_checker": {
+     "id": "q000002",
+     "my_answer": "No: Affiliate Members of the ECE Graduate Faculty can only co-advise MS theses, so they cannot be your thesis advisor on their own.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Page 12 requires all thesis committee members to be 'members or associate members' of the graduate faculty. This is in possible tension with Affiliates co-advising (p.34), but it does not change the answer to the question asked: either way an Affiliate cannot be the sole advisor."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000002",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Answerable from a single membership-tier lookup, so 'scenario' is the wrong label; it is a direct question.",
+      "The handbook is somewhat in tension here: the MS thesis committee section says all committee members must be Members or Associate Members, yet Affiliates are allowed to co-advise. The reference answer sidesteps this, which is acceptable for the question as asked."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T19:55:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T19:57:39"
   }
  ],
- "updated": "2026-12-12T19:55:04"
+ "updated": "2026-12-12T19:57:39",
+ "reviews": {
+  "solver": {
+   "id": "q000002",
+   "answer": "No. Affiliate Members can only co-advise MS theses, so they cannot be your sole thesis advisor. You would need a Full or Associate Member as the main advisor. The advisor chairs the thesis committee.",
+   "pages": [
+    34,
+    12
+   ],
+   "confidence": "medium",
+   "notes": "Page 12 says all thesis committee members must be members or associate members of the graduate faculty, which seems to exclude Affiliates from the committee entirely. That is in tension with page 34, which lets Affiliates co-advise. The handbook does not say how an Affiliate co-advisor fits on the committee. Ask the Graduate Director."
+  },
+  "fact_checker": {
+   "id": "q000002",
+   "my_answer": "No: Affiliate Members of the ECE Graduate Faculty can only co-advise MS theses, so they cannot be your thesis advisor on their own.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Page 12 requires all thesis committee members to be 'members or associate members' of the graduate faculty. This is in possible tension with Affiliates co-advising (p.34), but it does not change the answer to the question asked: either way an Affiliate cannot be the sole advisor."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000002",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Answerable from a single membership-tier lookup, so 'scenario' is the wrong label; it is a direct question.",
+    "The handbook is somewhat in tension here: the MS thesis committee section says all committee members must be Members or Associate Members, yet Affiliates are allowed to co-advise. The reference answer sidesteps this, which is acceptable for the question as asked."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "label": {
+  "category": "Graduate faculty advising eligibility (MS thesis)",
+  "theme": "Whether an Affiliate Member of the ECE graduate faculty may solely advise an MS thesis.",
+  "tests": "Affiliate Members of the ECE Graduate Faculty may only co-advise MS theses; they cannot be the sole MS thesis advisor.",
+  "skill": "single fact lookup",
+  "text": "Graduate faculty advising eligibility (MS thesis). Whether an Affiliate Member of the ECE graduate faculty may solely advise an MS thesis. Tests: Affiliate Members of the ECE Graduate Faculty may only co-advise MS theses; they cannot be the sole MS thesis advisor. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000002",
+  "my_answer": "No. Affiliate Members can co-advise MS theses only (p. 34), so they cannot be the sole thesis advisor. Section 3.3 (p. 12) also says the advisor chairs the thesis committee and that committee members must be members or associate members of the ECE graduate faculty, which is consistent with needing a Full or Associate Member as (co-)advisor.",
+  "pages": [
+   12,
+   34
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
 }

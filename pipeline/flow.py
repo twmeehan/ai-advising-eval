@@ -6,7 +6,7 @@ into the final bank.
                                                      │ revise                                 │
                                                      ▼                              pass ─► final bank
                                                Reviser ─► reviewed again            fail ─► rejected
-                                               (max 2 revisions, else rejected)   unsure ─► a person decides (web UI)
+                                               (max 4 revisions, else rejected)   unsure ─► a person decides (web UI)
 
 There is no duplicate screen: the labeler writes a description of what each question tests, which is
 stored with the question so that similarity can be computed (from an embedding of it) when a benchmark
@@ -54,7 +54,7 @@ MODELS = {
 TYPE_MIX = [("scenario", .34), ("direct", .18), ("multi_hop", .16), ("procedural", .14), ("numeric", .10), ("unanswerable", .08)]
 TYPES = [t for t, _ in TYPE_MIX]
 DIFFS = ["easy", "medium", "hard"]
-MAX_REVISIONS = 2          # a question is rejected if it still fails review after this many revisions
+MAX_REVISIONS = 4          # a question is rejected if it still fails review after this many revisions
 PER_GENERATOR_CALL = 8     # questions asked of the generator in one call
 FOCUS_WINDOW = 3           # handbook pages the generator is pointed at in one call
 
@@ -140,9 +140,10 @@ class Flow:
         with self.working(role, n):
             return self.agents.call_json(role, prompt, system)
 
-    def run_batched(self, role: str, items: list[dict], size: int, render, system: str = HANDBOOK_SYSTEM) -> dict[str, dict]:
+    def run_batched(self, role: str, items: list[dict], size: int, render, system: str = HANDBOOK_SYSTEM,
+                    valid=None, retry: bool = False) -> dict[str, dict]:
         """Fan a role out over batches of items; returns {item_id: agent result}. Items the agent
-        skipped are retried once individually."""
+        skipped, or answered without what `valid` requires (e.g. a verdict), are asked again one at a time."""
         def work(batch):
             try:
                 out = self.call(role, render(batch), system, n=len(batch))
@@ -150,14 +151,18 @@ class Flow:
                 log(f"  ! {role} batch failed: {e}")
                 return {}
             ids = {it["id"] for it in batch}
-            return {r["id"]: r for r in out if isinstance(r, dict) and r.get("id") in ids} if isinstance(out, list) else {}
+            return {r["id"]: r for r in out if isinstance(r, dict) and r.get("id") in ids
+                    and (valid is None or valid(r))} if isinstance(out, list) else {}
 
         results: dict[str, dict] = {}
         for r in self.pool.map(work, chunks(items, size)):
             results.update(r)
         missing = [it for it in items if it["id"] not in results]
-        if missing and size > 1:
-            results.update(self.run_batched(role, missing, 1, render, system))
+        if missing and not retry:
+            log(f"  {role}: asking again for {len(missing)} incomplete or missing answer(s)")
+            # the reminder also makes this a different prompt, so a cached incomplete reply is not reused
+            again = lambda b: render(b) + "\n\n(Reminder: return one object per item with every field of the output format filled in.)"
+            results.update(self.run_batched(role, missing, 1, again, system, valid, retry=True))
         return results
 
     # ------------------------------------------------------------------ stage 1: generate
@@ -231,7 +236,7 @@ class Flow:
         return bad
 
     def review(self) -> None:
-        for _ in range(MAX_REVISIONS + 1):
+        while True:   # ends because every pass settles, revises (limited) or counts an error (limited) for each question
             cands = self.by("generated", "in_review")
             if not cands:
                 break
@@ -257,9 +262,10 @@ class Flow:
                     k: it[k] for k in ("id", "question", "answer", "key_points", "question_type", "difficulty", "persona")
                 }, ensure_ascii=False, indent=1) for it in batch))
 
+            has_verdict = lambda r: r.get("verdict") in ("pass", "revise", "reject")
             res: dict[str, dict] = {}
-            ths = [threading.Thread(target=lambda: res.__setitem__("fc", self.run_batched("fact_checker", cands, 4, fc_render))),
-                   threading.Thread(target=lambda: res.__setitem__("ql", self.run_batched("quality_reviewer", cands, 8, ql_render)))]
+            ths = [threading.Thread(target=lambda: res.__setitem__("fc", self.run_batched("fact_checker", cands, 4, fc_render, valid=has_verdict))),
+                   threading.Thread(target=lambda: res.__setitem__("ql", self.run_batched("quality_reviewer", cands, 8, ql_render, valid=has_verdict)))]
             [t.start() for t in ths]
             [t.join() for t in ths]
 
@@ -271,6 +277,8 @@ class Flow:
                     it["review_errors"] += 1
                     if it["review_errors"] >= 2:
                         self.set_status(it, "rejected", "reviewers failed to return a verdict twice")
+                    else:
+                        self.bank.save(it)
                     continue
                 it["reviews"] = {"solver": s, "fact_checker": f, "quality": q}
                 fv, qv = f["verdict"], q["verdict"]
@@ -351,7 +359,7 @@ class Flow:
         log(f"audit: {len(picks)} questions")
         out = self.run_batched("auditor", picks, 4, lambda b: P.AUDITOR_BANK.format(items="\n\n".join(
             json.dumps({k: it[k] for k in ("id", "question", "answer", "key_points", "evidence", "question_type")},
-                       ensure_ascii=False, indent=1) for it in b)))
+                       ensure_ascii=False, indent=1) for it in b)), valid=lambda r: r.get("verdict") in ("pass", "fail", "unsure"))
         for it in picks:
             r = out.get(it["id"])
             if not r or r.get("verdict") not in ("pass", "fail", "unsure"):
@@ -461,10 +469,14 @@ class FakeAgents:
                  "fix": "demo: tighten the answer" if v == "revise" else ""} for i in self._ids(prompt)]
 
     def _quality_reviewer(self, prompt: str) -> list[dict]:
-        return [{"id": i, "scores": {"clarity": 4, "realism": 4, "value": 4}, "issues": [],
-                 "verdict": (v := random.choices(["pass", "revise", "reject"], [82, 16, 2])[0]),
-                 "fix": "demo: narrow the question" if v == "revise" else "",
-                 "question_type": "scenario", "difficulty": "medium"} for i in self._ids(prompt)]
+        out = [{"id": i, "scores": {"clarity": 4, "realism": 4, "value": 4}, "issues": [],
+                "verdict": (v := random.choices(["pass", "revise", "reject"], [82, 16, 2])[0]),
+                "fix": "demo: narrow the question" if v == "revise" else "",
+                "question_type": "scenario", "difficulty": "medium"} for i in self._ids(prompt)]
+        for r in out:   # real reviewers sometimes leave the verdict out; imitate that so the retry is exercised
+            if random.random() < 0.15 and "(Reminder:" not in prompt:
+                del r["verdict"]
+        return out
 
     def _reviser(self, prompt: str) -> list[dict]:
         out = []

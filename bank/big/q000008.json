@@ -1,27 +1,23 @@
 {
- "question": "I'm a regular MS student (not BS/MS) in Communications. 640:411 Mathematical Analysis I is on my restricted elective list, but it's an undergraduate course. Can I just sign up for it, and will its credits count toward my ECE residency requirement?",
- "answer": "You cannot just sign up. To enroll in an undergraduate course, you must first get approval from the ECE Graduate Program Office. Graduate credit for undergraduate courses requires explicit prior approval for non-BS/MS students. Even then, 640:411 is from an outside department (not 16:332), so it does not count toward ECE residency credits.",
+ "question": "I'm a regular MS student (not BS/MS) in Communications. 640:411 Mathematical Analysis I is on my restricted elective list, and it's an undergraduate course. Do I need approval before enrolling in it, and would it count toward my ECE residency credits?",
+ "answer": "Yes, you need approval, and no, it won't count toward residency. Students must get approval from the ECE Graduate Program Office before enrolling in undergraduate courses. ECE residency credits must come from Rutgers ECE graduate courses (16:332:5xx or 16:332:6xx), and 640:411 is not one of them.",
  "key_points": [
-  "Must get ECE Graduate Program Office approval before enrolling in the undergraduate course",
-  "Non-BS/MS students get graduate credit for undergraduate courses only with explicit prior approval",
-  "640:411 does not count toward ECE residency credits because it is not a 16:332 course"
+  "Must obtain ECE Graduate Program Office approval before enrolling in an undergraduate course",
+  "640:411 does not count toward ECE residency credits",
+  "Residency credits must be Rutgers ECE graduate courses (16:332:5xx or 16:332:6xx)"
  ],
  "evidence": [
   {
-   "page": 35,
+   "page": 36,
    "quote": "640:411 Mathematical Analysis I"
   },
   {
    "page": 32,
-   "quote": "undergraduate courses, students must first seek approval from the ECE Graduate Program Office."
+   "quote": "To enroll in undergraduate courses, students must first seek approval from the ECE Graduate Program Office."
   },
   {
-   "page": 32,
-   "quote": "Typically, graduate credit is not awarded for undergraduate courses unless the student is part of the BS/MS"
-  },
-  {
-   "page": 35,
-   "quote": "Meanwhile, courses from outside departments are presented in regular typeface."
+   "page": 12,
+   "quote": "Students must accumulate at least 15 ECE residency credits, which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)."
   }
  ],
  "sections": [
@@ -30,12 +26,12 @@
   "3.2"
  ],
  "topic": "Undergraduate restricted electives",
- "question_type": "scenario",
- "difficulty": "hard",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
  "persona": "MS student (Communications)",
  "id": "q000008",
- "status": "generated",
- "revisions": 0,
+ "status": "in_review",
+ "revisions": 2,
  "review_errors": 0,
  "feedback": [],
  "created": "2026-12-12T19:55:04",
@@ -50,7 +46,280 @@
    "event": "generated",
    "why": "focus pages 34-36",
    "at": "2026-12-12T19:55:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T19:55:45",
+   "version": {
+    "id": "q000008",
+    "question": "I'm a regular MS student (not BS/MS) in Communications. 640:411 Mathematical Analysis I is on my restricted elective list, but it's an undergraduate course. Can I just sign up for it, and will its credits count toward my ECE residency requirement?",
+    "answer": "You cannot just sign up. To enroll in an undergraduate course, you must first get approval from the ECE Graduate Program Office. Graduate credit for undergraduate courses requires explicit prior approval for non-BS/MS students. Even then, 640:411 is from an outside department (not 16:332), so it does not count toward ECE residency credits.",
+    "key_points": [
+     "Must get ECE Graduate Program Office approval before enrolling in the undergraduate course",
+     "Non-BS/MS students get graduate credit for undergraduate courses only with explicit prior approval",
+     "640:411 does not count toward ECE residency credits because it is not a 16:332 course"
+    ],
+    "evidence": [
+     {
+      "page": 36,
+      "quote": "640:411 Mathematical Analysis I",
+      "found_pages": [
+       36,
+       44,
+       45,
+       46,
+       47,
+       48
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "undergraduate courses, students must first seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Typically, graduate credit is not awarded for undergraduate courses unless the student is part of the BS/MS",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "Meanwhile, courses from outside departments are presented in regular typeface.",
+      "found_pages": [
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41,
+       42
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix B.1",
+     "12.5",
+     "3.2"
+    ],
+    "topic": "Undergraduate restricted electives",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "MS student (Communications)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000008",
+     "answer": "Not as a simple sign-up. Undergraduate courses generally do not earn graduate credit for regular MS students. The handbook says to enroll in undergraduate courses you must first get approval from the ECE Graduate Program Office, and graduate credit is typically awarded only for BS/MS students or with explicit prior approval. Even though 640:411 is on your Communications restricted elective list, get approval before registering. It will not count toward ECE residency: residency credits must be 16:332:5xx or 6xx ECE graduate courses, and 640 is an outside department. Residency needs 15 credits (thesis) or 21 (non-thesis) from ECE courses, so 640:411 can only count as a restricted elective, not toward residency.",
+     "pages": [
+      11,
+      12,
+      32,
+      35,
+      36
+     ],
+     "confidence": "medium",
+     "notes": "Tension: Appendix B lists 640:411 (an undergraduate-level course) as a restricted elective, while Section 12.5 says graduate credit is typically not awarded for undergraduate courses without prior approval. The handbook doesn't say whether listing on the appendix counts as that approval, so it is safest to confirm with the Graduate Program Office before registering. Section 7 says BS/MS students may use 400-level credits, which suggests the list item is mainly meant for them, but this is not stated explicitly."
+    },
+    "fact_checker": {
+     "id": "q000008",
+     "my_answer": "No. You must first get ECE Graduate Program Office approval to enroll in an undergraduate course, and a non-BS/MS student gets graduate credit for it only with explicit prior approval (p.32). As a 640 (outside-department) course it never counts toward ECE residency, which requires 16:332:5xx/6xx courses (p.12).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Appendix B lists 640:411 as a restricted elective with no stated approval condition, while Section 12.5 requires prior approval. This is mild tension, but the reference's conservative reading follows 12.5's explicit text, so the answer stands."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Evidence only; the answer and key points are fine. (1) Add the p.12 quote defining residency credits: 'Students must accumulate at least 15 ECE residency credits, which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)'. This directly supports the residency claim, which the 'regular typeface' quote does only indirectly. (2) Add the p.32 continuation 'Program or has obtained explicit prior approval from the ECE Graduate Program Office.' so that the explicit-prior-approval claim is quoted."
+    },
+    "quality": {
+     "id": "q000008",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The question asserts that 640:411 is an undergraduate course. This is inferred from the 400-level number, not stated in the handbook, though it is reasonable.",
+      "The answer combines the undergraduate-course approval rule with the definition of residency credits (16:332 only). That makes it multi_hop rather than a single-situation scenario.",
+      "The difficulty is medium rather than hard."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed the evidence only, as the fact checker requested. Added the p.12 quote that defines ECE residency credits as 16:332:5xx/6xx. Replaced the split p.32 credit quote with the full sentence, which includes the 'explicit prior approval' clause. Removed the indirect 'regular typeface' quote. The answer wording now names the 16:332:5xx/6xx definition; otherwise the answer and key points a",
+   "at": "2026-12-12T19:56:07"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T19:56:29",
+   "version": {
+    "id": "q000008",
+    "question": "I'm a regular MS student (not BS/MS) in Communications. 640:411 Mathematical Analysis I is on my restricted elective list, but it's an undergraduate course. Can I just sign up for it, and will its credits count toward my ECE residency requirement?",
+    "answer": "No to both. You must get ECE Graduate Program Office approval before enrolling in an undergraduate course. As a non-BS/MS student, you get graduate credit for it only with explicit prior approval. Even then, 640:411 is an outside-department course, so it does not count toward ECE residency credits, which must be 16:332:5xx or 16:332:6xx courses.",
+    "key_points": [
+     "Must get ECE Graduate Program Office approval before enrolling in the undergraduate course",
+     "Non-BS/MS students get graduate credit for undergraduate courses only with explicit prior approval",
+     "640:411 does not count toward ECE residency credits because it is not a 16:332 course"
+    ],
+    "evidence": [
+     {
+      "page": 36,
+      "quote": "640:411 Mathematical Analysis I",
+      "found_pages": [
+       36,
+       44,
+       45,
+       46,
+       47,
+       48
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "undergraduate courses, students must first seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Typically, graduate credit is not awarded for undergraduate courses unless the student is part of the BS/MS Program or has obtained explicit prior approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Students must accumulate at least 15 ECE residency credits, which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix B.1",
+     "12.5",
+     "3.2"
+    ],
+    "topic": "Undergraduate restricted electives",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "MS student (Communications)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000008",
+     "answer": "Not simply. Undergraduate courses generally do not earn graduate credit for regular MS students unless the student has explicit prior approval from the ECE Graduate Program Office (the BS/MS exception does not apply to you), and you must get approval before enrolling. Even if approved, 640:411 is a Math Department course, not a 16:332 course, so it does not count toward the ECE residency requirement (15 credits for thesis, 21 for non-thesis), which requires 16:332:5xx or 6xx courses.",
+     "pages": [
+      11,
+      12,
+      32,
+      35,
+      36
+     ],
+     "confidence": "medium",
+     "notes": "Tension: Appendix B lists 640:411 as a Communications restricted elective, suggesting it can count toward the specialization, while Section 12.5 says graduate credit for undergraduate courses is typically not awarded without prior approval. The handbook does not explicitly say whether listing in Appendix B counts as that approval; advise confirming with the Graduate Program Office. Residency answer is clear: only 332:5xx/6xx courses count."
+    },
+    "fact_checker": {
+     "id": "q000008",
+     "my_answer": "No to both. You need ECE Graduate Program Office approval before enrolling in an undergraduate course, and graduate credit is typically not awarded to non-BS/MS students without explicit prior approval. Even if approved, 640:411 is not a 16:332:5xx/6xx course, so it never counts toward ECE residency.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Answer sentence 'you get graduate credit for it only with explicit prior approval' and key point 2 ('only with explicit prior approval') overstate p.32. Section 12.5 says 'Typically, graduate credit is not awarded for undergraduate courses unless...', which is hedged, not absolute."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Mild tension: Appendix B.1 (p.36) lists 640:411 as a Communications restricted elective, while 12.5 requires prior approval for undergraduate courses. The handbook doesn't say whether the listing itself counts as approval. This doesn't change the enrollment-approval or residency answers."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the answer, replace 'As a non-BS/MS student, you get graduate credit for it only with explicit prior approval' with 'As a non-BS/MS student, graduate credit for undergraduate courses is typically not awarded without explicit prior approval from that office.' Change key point 2 to 'Non-BS/MS students typically do not receive graduate credit for undergraduate courses without explicit prior approval from the ECE Graduate Program Office.' Optionally, add p.35 evidence: 'courses from the ECE department, which count towards the ECE residency requirement, are bolded. Meanwhile, courses from outside departments are presented in regular typeface.'"
+    },
+    "quality": {
+     "id": "q000008",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook does not say that 640:411 is an undergraduate course. The question supplies this as an assumption, inferred only from the 400 level.",
+      "There is unresolved tension. 640:411 is explicitly listed as a Communications restricted elective, yet the general rule says graduate credit for undergraduate courses requires explicit prior approval. The answer states that 'you get graduate credit only with explicit prior approval' without acknowledging the listing, so it may mislead the student into thinking a listed course will not count at all.",
+      "It is labelled scenario with difficulty hard, but it combines the undergraduate-course rule, the residency definition and the Appendix B listing, so it is multi_hop. The difficulty is medium, since both parts are fairly direct lookups.",
+      "The question asks whether the student 'can just sign up', but the answer does not say whether the course would be accepted as a restricted elective once approved."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the question, but have the answer state both facts. First, the course is on the Communications restricted elective list, but as an undergraduate-level course the student must still get ECE Graduate Program Office approval before enrolling, and graduate credit for undergraduate courses is otherwise only given with that approval. Second, because it is a 640 (Mathematics) course, it does not count toward the ECE residency credits, which must be 16:332:5xx/6xx. Revise key point 2 so it does not contradict the listing. Note in the answer that the handbook does not explicitly resolve how the listing interacts with the approval rule, or have the question ask only about the approval and residency points.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to two points with clear answers: whether approval is needed before enrolling, and whether the course counts toward ECE residency. I dropped the graduate-credit claim, which overstated Section 12.5's hedged 'typically' and conflicted with the Appendix B.1 listing in a way the handbook leaves unresolved. The undergraduate status is now stated as the asker's own premis",
+   "at": "2026-12-12T19:56:54"
   }
  ],
- "updated": "2026-12-12T19:55:04"
+ "updated": "2026-12-12T19:56:54",
+ "reviews": {
+  "solver": {
+   "id": "q000008",
+   "answer": "Not simply. Undergraduate courses generally do not earn graduate credit for regular MS students unless the student has explicit prior approval from the ECE Graduate Program Office (the BS/MS exception does not apply to you), and you must get approval before enrolling. Even if approved, 640:411 is a Math Department course, not a 16:332 course, so it does not count toward the ECE residency requirement (15 credits for thesis, 21 for non-thesis), which requires 16:332:5xx or 6xx courses.",
+   "pages": [
+    11,
+    12,
+    32,
+    35,
+    36
+   ],
+   "confidence": "medium",
+   "notes": "Tension: Appendix B lists 640:411 as a Communications restricted elective, suggesting it can count toward the specialization, while Section 12.5 says graduate credit for undergraduate courses is typically not awarded without prior approval. The handbook does not explicitly say whether listing in Appendix B counts as that approval; advise confirming with the Graduate Program Office. Residency answer is clear: only 332:5xx/6xx courses count."
+  },
+  "fact_checker": {
+   "id": "q000008",
+   "my_answer": "No to both. You need ECE Graduate Program Office approval before enrolling in an undergraduate course, and graduate credit is typically not awarded to non-BS/MS students without explicit prior approval. Even if approved, 640:411 is not a 16:332:5xx/6xx course, so it never counts toward ECE residency.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [
+    "Answer sentence 'you get graduate credit for it only with explicit prior approval' and key point 2 ('only with explicit prior approval') overstate p.32. Section 12.5 says 'Typically, graduate credit is not awarded for undergraduate courses unless...', which is hedged, not absolute."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Mild tension: Appendix B.1 (p.36) lists 640:411 as a Communications restricted elective, while 12.5 requires prior approval for undergraduate courses. The handbook doesn't say whether the listing itself counts as approval. This doesn't change the enrollment-approval or residency answers."
+   ],
+   "evidence_ok": true,
+   "verdict": "revise",
+   "fix": "In the answer, replace 'As a non-BS/MS student, you get graduate credit for it only with explicit prior approval' with 'As a non-BS/MS student, graduate credit for undergraduate courses is typically not awarded without explicit prior approval from that office.' Change key point 2 to 'Non-BS/MS students typically do not receive graduate credit for undergraduate courses without explicit prior approval from the ECE Graduate Program Office.' Optionally, add p.35 evidence: 'courses from the ECE department, which count towards the ECE residency requirement, are bolded. Meanwhile, courses from outside departments are presented in regular typeface.'"
+  },
+  "quality": {
+   "id": "q000008",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook does not say that 640:411 is an undergraduate course. The question supplies this as an assumption, inferred only from the 400 level.",
+    "There is unresolved tension. 640:411 is explicitly listed as a Communications restricted elective, yet the general rule says graduate credit for undergraduate courses requires explicit prior approval. The answer states that 'you get graduate credit only with explicit prior approval' without acknowledging the listing, so it may mislead the student into thinking a listed course will not count at all.",
+    "It is labelled scenario with difficulty hard, but it combines the undergraduate-course rule, the residency definition and the Appendix B listing, so it is multi_hop. The difficulty is medium, since both parts are fairly direct lookups.",
+    "The question asks whether the student 'can just sign up', but the answer does not say whether the course would be accepted as a restricted elective once approved."
+   ],
+   "verdict": "revise",
+   "fix": "Keep the question, but have the answer state both facts. First, the course is on the Communications restricted elective list, but as an undergraduate-level course the student must still get ECE Graduate Program Office approval before enrolling, and graduate credit for undergraduate courses is otherwise only given with that approval. Second, because it is a 640 (Mathematics) course, it does not count toward the ECE residency credits, which must be 16:332:5xx/6xx. Revise key point 2 so it does not contradict the listing. Note in the answer that the handbook does not explicitly resolve how the listing interacts with the approval rule, or have the question ask only about the approval and residency points.",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ }
 }

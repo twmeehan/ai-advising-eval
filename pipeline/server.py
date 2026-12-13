@@ -26,6 +26,7 @@ from .common import ROOT
 
 UI = Path(__file__).with_name("ui.html")
 MODELS: dict[str, str] = {}
+MAX_REVISIONS = [0]
 
 
 class App:
@@ -79,7 +80,7 @@ class App:
         return {"now": time.time(), "running": bool(pid), "demo": self.demo, "models": MODELS,
                 "stage": act.get("stage", "idle"), "active": act.get("active", {}), "last": act.get("last", {}),
                 "target": act.get("target", 0), "made": act.get("made", 0),
-                "counts": self.bank.counts(), "final_count": len(list(self.bank.final.glob("q*.json"))),
+                "counts": self.bank.counts(), "max_revisions": MAX_REVISIONS[0], "final_count": len(list(self.bank.final.glob("q*.json"))),
                 "events": self.bank.events(80), "cost": self.cost(), "bank_dir": str(self.bank.root)}
 
     def rows(self) -> list[dict]:
@@ -188,7 +189,8 @@ def main() -> None:
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--demo", action="store_true", help="made-up questions, no model calls, separate bank_demo folder")
     a = ap.parse_args()
-    from .flow import MODELS as flow_models
+    from .flow import MAX_REVISIONS as limit, MODELS as flow_models
+    MAX_REVISIONS[0] = limit
     MODELS.update({r: ("demo" if a.demo else m) for r, m in flow_models.items()})
     bank_dir = Path(a.bank_dir or ("bank_demo" if a.demo else "bank"))
     app = App(bank_dir if bank_dir.is_absolute() else ROOT / bank_dir, a.demo)

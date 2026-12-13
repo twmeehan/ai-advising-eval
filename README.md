@@ -18,7 +18,7 @@ Status of a question in the big bank:
 |---|---|
 | `generated` | written, not reviewed yet |
 | `in_review` | a reviewer sent it back and it was revised; waiting to be reviewed again |
-| `passed` | the fact-checker and the quality reviewer both passed it (within 2 revisions) |
+| `passed` | the fact-checker and the quality reviewer both passed it (within 4 revisions) |
 | `needs_human` | the final auditor was unsure; waiting for you in the UI |
 | `final` | in the final bank |
 | `rejected` | failed review, failed the final audit, or you rejected it |
@@ -36,7 +36,7 @@ whatever was part-way through.
                                                   │ revise                          pass ─► final bank
                                                   ▼                                 fail ─► rejected
                                              Reviser (opus) ─► reviewed again     unsure ─► you decide in the UI
-                                             (max 2 revisions, else rejected)
+                                             (max 4 revisions, else rejected)
 ```
 
 | Agent | What it does |

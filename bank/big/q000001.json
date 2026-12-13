@@ -9,15 +9,24 @@
  "evidence": [
   {
    "page": 34,
-   "quote": "Associate Members: Can co-advise PhD theses and directly advise MS theses."
+   "quote": "Associate Members: Can co-advise PhD theses and directly advise MS theses.",
+   "found_pages": [
+    34
+   ]
   },
   {
    "page": 34,
-   "quote": "Full Members: Can advise both PhD and MS theses."
+   "quote": "Full Members: Can advise both PhD and MS theses.",
+   "found_pages": [
+    34
+   ]
   },
   {
    "page": 24,
-   "quote": "The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the"
+   "quote": "The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the",
+   "found_pages": [
+    24
+   ]
   }
  ],
  "sections": [
@@ -29,7 +38,7 @@
  "difficulty": "medium",
  "persona": "pre-qualifying PhD student",
  "id": "q000001",
- "status": "generated",
+ "status": "final",
  "revisions": 0,
  "review_errors": 0,
  "feedback": [],
@@ -45,7 +54,156 @@
    "event": "generated",
    "why": "focus pages 34-36",
    "at": "2026-12-12T19:55:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T19:55:45",
+   "version": {
+    "id": "q000001",
+    "question": "The professor I want to work with for my PhD is listed as an Associate Member of the ECE graduate faculty. Can they be my sole PhD research advisor and chair my dissertation committee?",
+    "answer": "No. Associate Members can only co-advise PhD theses. The dissertation committee chair, who is the research advisor, must be a Full Member of the ECE Graduate Faculty. An Associate Member could serve as a co-advisor alongside a Full Member.",
+    "key_points": [
+     "No, an Associate Member cannot be the sole PhD advisor",
+     "Associate Members can only co-advise PhD theses",
+     "The research advisor who chairs the dissertation committee must be a Full Member of the ECE Graduate Faculty"
+    ],
+    "evidence": [
+     {
+      "page": 34,
+      "quote": "Associate Members: Can co-advise PhD theses and directly advise MS theses.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Full Members: Can advise both PhD and MS theses.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix A.1",
+     "4.4.1"
+    ],
+    "topic": "PhD advisor faculty tier",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000001",
+     "answer": "No, not on their own. An Associate Member can only co-advise a PhD thesis. The dissertation committee chair must be the research advisor, and that person must be a Full member of the ECE Graduate Faculty. You would need a Full member to serve as advisor and chair, with your professor as co-advisor.",
+     "pages": [
+      34,
+      24
+     ],
+     "confidence": "high",
+     "notes": "Page 18 says only that the research advisor must be a 'member of the graduate faculty', which is looser. The specific rules on pages 34 and 24 (Associate = co-advise PhD; advisor/chair must be Full) govern. The handbook does not spell out a co-advisor arrangement for committee chairing."
+    },
+    "fact_checker": {
+     "id": "q000001",
+     "my_answer": "No: an Associate Member can only co-advise a PhD thesis, and the research advisor who chairs the dissertation committee must be a Full Member of the ECE Graduate Faculty.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Page 18 describes the research advisor only as 'a member of the graduate faculty'. This is looser wording, not a contradiction: pages 24 and 34 give the specific requirement (advisor/chair must be a Full Member; Associate Members co-advise PhD theses). The reference's inference that the co-advisor works alongside a Full Member follows from the p.24 rule."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000001",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T19:55:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T19:57:39"
   }
  ],
- "updated": "2026-12-12T19:55:04"
+ "updated": "2026-12-12T19:57:39",
+ "reviews": {
+  "solver": {
+   "id": "q000001",
+   "answer": "No, not on their own. An Associate Member can only co-advise a PhD thesis. The dissertation committee chair must be the research advisor, and that person must be a Full member of the ECE Graduate Faculty. You would need a Full member to serve as advisor and chair, with your professor as co-advisor.",
+   "pages": [
+    34,
+    24
+   ],
+   "confidence": "high",
+   "notes": "Page 18 says only that the research advisor must be a 'member of the graduate faculty', which is looser. The specific rules on pages 34 and 24 (Associate = co-advise PhD; advisor/chair must be Full) govern. The handbook does not spell out a co-advisor arrangement for committee chairing."
+  },
+  "fact_checker": {
+   "id": "q000001",
+   "my_answer": "No: an Associate Member can only co-advise a PhD thesis, and the research advisor who chairs the dissertation committee must be a Full Member of the ECE Graduate Faculty.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Page 18 describes the research advisor only as 'a member of the graduate faculty'. This is looser wording, not a contradiction: pages 24 and 34 give the specific requirement (advisor/chair must be a Full Member; Associate Members co-advise PhD theses). The reference's inference that the co-advisor works alongside a Full Member follows from the p.24 rule."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000001",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "Graduate faculty advising eligibility (PhD)",
+  "theme": "Whether an Associate Member of the ECE graduate faculty may solely advise a PhD student and chair the dissertation committee.",
+  "tests": "Associate Members may only co-advise PhD theses (they may directly advise MS theses); Full Members may advise PhD and MS theses; the PhD research advisor chairs the dissertation committee and must be a Full Member of the ECE Graduate Faculty; an Associate Member may co-advise alongside a Full Member.",
+  "skill": "combine two rules",
+  "text": "Graduate faculty advising eligibility (PhD). Whether an Associate Member of the ECE graduate faculty may solely advise a PhD student and chair the dissertation committee. Tests: Associate Members may only co-advise PhD theses (they may directly advise MS theses); Full Members may advise PhD and MS theses; the PhD research advisor chairs the dissertation committee and must be a Full Member of the ECE Graduate Faculty; an Associate Member may co-advise alongside a Full Member. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000001",
+  "my_answer": "No. Associate Members can co-advise PhD theses but not advise them alone (p. 34), and the research advisor who chairs the PhD Dissertation Committee must be a full member of the ECE Graduate Faculty (p. 24). The professor could at most co-advise, with a Full Member as advisor and chair.",
+  "pages": [
+   18,
+   24,
+   34
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
 }
