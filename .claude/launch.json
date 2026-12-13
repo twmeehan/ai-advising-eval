@@ -2,16 +2,16 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "question-bank-demo",
-      "runtimeExecutable": ".venv/bin/python",
-      "runtimeArgs": ["-m", "pipeline.server", "--demo", "--port", "8766"],
-      "port": 8766
+      "name": "question-bank",
+      "runtimeExecutable": "/bin/bash",
+      "runtimeArgs": ["-c", "cd /Users/timothy/Repos/ai-advising-eval && exec .venv/bin/python -m pipeline.server --port 8765"],
+      "port": 8765
     },
     {
-      "name": "question-bank",
-      "runtimeExecutable": ".venv/bin/python",
-      "runtimeArgs": ["-m", "pipeline.server"],
-      "port": 8765
+      "name": "question-bank-demo",
+      "runtimeExecutable": "/bin/bash",
+      "runtimeArgs": ["-c", "cd /Users/timothy/Repos/ai-advising-eval && exec .venv/bin/python -m pipeline.server --demo --port 8766"],
+      "port": 8766
     }
   ]
 }
