@@ -1,0 +1,329 @@
+{
+ "question": "I'm starting the MS thesis option this fall on a new TA appointment. I was planning to wait until spring to look for a thesis advisor so I can settle in first. Is that okay?",
+ "answer": "Not advisable. New TAs are reviewed after their first semester, and thesis-option TAs should have secured a research advisor by the end of that first semester. Waiting until spring would miss that expectation. The example MS thesis timelines show securing an advisor in Year 1 Spring, but those are only illustrative plans. As a new TA, the stricter first-semester expectation applies to you.",
+ "key_points": [
+  "Thesis-option TAs should have secured a research advisor by the end of their first semester",
+  "New TAs are reviewed after their first semester",
+  "The spring advisor milestone in the example thesis timelines does not override the TA expectation"
+ ],
+ "evidence": [
+  {
+   "page": 31,
+   "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "thesis option or a PhD, they should have secured a research advisor by the end of their first semester.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "Secure thesis advisor",
+   "found_pages": [
+    15,
+    16
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "it is essential to recognize that these examples represent only a few among many viable approaches",
+   "found_pages": [
+    15
+   ]
+  }
+ ],
+ "sections": [
+  "11",
+  "3.6"
+ ],
+ "topic": "New TA advisor expectation",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "incoming MS thesis-option TA",
+ "id": "q000106",
+ "status": "rejected",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:45:56",
+ "source": {
+  "focus_pages": [
+   31,
+   33
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 31-33",
+   "at": "2026-12-12T20:45:56"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T20:47:57",
+   "version": {
+    "id": "q000106",
+    "question": "I'm starting the MS thesis option this fall on a new TA appointment. I was planning to wait until spring to look for a thesis advisor so I can settle in first. Is that okay?",
+    "answer": "No, that is not advisable. New TAs are reviewed after their first semester. TAs pursuing the MS thesis option are expected to have secured a research advisor by the end of that first semester. They must also show satisfactory academic progress.",
+    "key_points": [
+     "New TAs are reviewed after their first semester",
+     "Thesis-option TAs should have a research advisor by the end of the first semester",
+     "Waiting until spring would miss that expectation"
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "thesis option or a PhD, they should have secured a research advisor by the end of their first semester.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "11"
+    ],
+    "topic": "New TA advisor expectation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "incoming MS thesis-option TA"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000106",
+     "answer": "Not advisable. New TAs and Fellows are reviewed after their first semester, and those pursuing the MS thesis or PhD are expected to have secured a research advisor by the end of their first semester. Waiting until spring would put your TA reappointment at risk. The handbook also advises meeting faculty in your first semester to identify an advisor.",
+     "pages": [
+      31,
+      6
+     ],
+     "confidence": "medium",
+     "notes": "Tension: the sample thesis timelines (p.15-16) show securing the advisor in Year 1 spring, which conflicts with the end-of-first-semester expectation for TAs/Fellows (p.31). The TA expectation applies to your situation since you hold a TA appointment. Ambiguity on how 'secured' is enforced."
+    },
+    "fact_checker": {
+     "id": "q000106",
+     "my_answer": "Not advisable: new TAs are reviewed after their first semester, and thesis-option TAs should have secured a research advisor by the end of that first semester.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'They must also show satisfactory academic progress' overstates the wording. P.31 says new TAs and Fellows 'are expected to demonstrate satisfactory academic progress', not 'must'. The sentence is also extraneous to the advisor-timing question."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The illustrative thesis timelines (pp.15-16) list 'Secure thesis advisor' in Year 1 Spring. They are general examples, and the TA-specific expectation on p.31 governs this asker, so the reference answer is still correct."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final sentence 'They must also show satisfactory academic progress.' Alternatively, reword it to 'They are also expected to demonstrate satisfactory academic progress.' Make no other changes."
+    },
+    "quality": {
+     "id": "q000106",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The handbook is in tension with itself here. The example MS thesis timelines say 'secure thesis advisor' in Year 1 Spring, while the TA/Fellow rule says a thesis-option TA should have an advisor by the end of the first semester. The reference answer does not acknowledge this.",
+      "The yes/no framing 'Is that okay?' with the reference answer 'not advisable' is slightly soft. The handbook says 'should have secured', not 'must'."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the question. Add to the reference answer and key points that the example thesis timeline shows securing an advisor in the spring, but for a new TA the first-semester expectation applies and is stricter. Phrase the verdict as 'should have an advisor by the end of the first semester, per the TA review expectation' rather than a flat 'No'.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the overstated, off-topic 'must show satisfactory academic progress' sentence. Changed the verdict from a flat 'No' to the handbook's 'should have secured' wording. Acknowledged the tension with the example thesis timelines, which show securing an advisor in Year 1 Spring, and explained that the TA expectation governs. Added evidence for the timeline and its illustrative status, a",
+   "at": "2026-12-12T20:48:26"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:49:17",
+   "version": {
+    "id": "q000106",
+    "question": "I'm starting the MS thesis option this fall on a new TA appointment. I was planning to wait until spring to look for a thesis advisor so I can settle in first. Is that okay?",
+    "answer": "Not advisable. New TAs are reviewed after their first semester, and thesis-option TAs should have secured a research advisor by the end of that first semester. Waiting until spring would miss that expectation. The example MS thesis timelines show securing an advisor in Year 1 Spring, but those are only illustrative plans. As a new TA, the stricter first-semester expectation applies to you.",
+    "key_points": [
+     "Thesis-option TAs should have secured a research advisor by the end of their first semester",
+     "New TAs are reviewed after their first semester",
+     "The spring advisor milestone in the example thesis timelines does not override the TA expectation"
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "thesis option or a PhD, they should have secured a research advisor by the end of their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "Secure thesis advisor",
+      "found_pages": [
+       15,
+       16
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "it is essential to recognize that these examples represent only a few among many viable approaches",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "11",
+     "3.6"
+    ],
+    "topic": "New TA advisor expectation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "incoming MS thesis-option TA"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000106",
+     "answer": "Not really. New TAs and Fellows are reviewed after their first semester, and if they are pursuing the MS thesis option or a PhD they are expected to have secured a research advisor by the end of their first semester. The handbook also tells students to meet faculty in the first semester to identify an advisor. The example thesis timelines show securing an advisor in the spring, but the TA rule requires it by the end of the first semester. So waiting until spring risks your TA reappointment.",
+     "pages": [
+      6,
+      7,
+      31,
+      15
+     ],
+     "confidence": "high",
+     "notes": "The typical-timeline tables (secure advisor in Year 1 Spring) are in tension with the TA first-semester-review expectation. The TA rule governs for a TA."
+    },
+    "fact_checker": {
+     "id": "q000106",
+     "my_answer": "No. New TAs are reviewed after their first semester, and thesis-option TAs should have secured a research advisor by the end of that semester, so waiting until spring misses that expectation.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000106",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The question works because the TA-reviews rule conflicts with the illustrative MS thesis timelines, and the answer resolves that conflict. Key point 3 goes slightly beyond the question, but it is justified by this tension."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:49:17"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: The answer and key points 1–2 are correct and supported by p.31. Check whether key point 3 should be mandatory for graders; I would keep the item but make that point optional or drop it, since the question does not raise the timelines.",
+   "at": "2026-12-12T20:51:05"
+  },
+  {
+   "event": "rejected",
+   "why": "human review",
+   "at": "2026-12-12T21:22:30"
+  }
+ ],
+ "updated": "2026-12-12T21:22:30",
+ "reviews": {
+  "solver": {
+   "id": "q000106",
+   "answer": "Not really. New TAs and Fellows are reviewed after their first semester, and if they are pursuing the MS thesis option or a PhD they are expected to have secured a research advisor by the end of their first semester. The handbook also tells students to meet faculty in the first semester to identify an advisor. The example thesis timelines show securing an advisor in the spring, but the TA rule requires it by the end of the first semester. So waiting until spring risks your TA reappointment.",
+   "pages": [
+    6,
+    7,
+    31,
+    15
+   ],
+   "confidence": "high",
+   "notes": "The typical-timeline tables (secure advisor in Year 1 Spring) are in tension with the TA first-semester-review expectation. The TA rule governs for a TA."
+  },
+  "fact_checker": {
+   "id": "q000106",
+   "my_answer": "No. New TAs are reviewed after their first semester, and thesis-option TAs should have secured a research advisor by the end of that semester, so waiting until spring misses that expectation.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000106",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "The question works because the TA-reviews rule conflicts with the illustrative MS thesis timelines, and the answer resolves that conflict. Key point 3 goes slightly beyond the question, but it is justified by this tension."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "TA/Fellow first-semester review and advisor deadline",
+  "theme": "When a thesis-option MS student on a TA appointment must secure a research advisor.",
+  "tests": "New TAs and Fellows are reviewed after their first semester; thesis-option MS and PhD TAs/Fellows should have a research advisor by end of first semester; example MS thesis timelines (advisor in Year 1 Spring) are illustrative only and do not override this.",
+  "skill": "resolve conflict between two sections",
+  "text": "TA/Fellow first-semester review and advisor deadline. When a thesis-option MS student on a TA appointment must secure a research advisor. Tests: New TAs and Fellows are reviewed after their first semester; thesis-option MS and PhD TAs/Fellows should have a research advisor by end of first semester; example MS thesis timelines (advisor in Year 1 Spring) are illustrative only and do not override this. Skill: resolve conflict between two sections."
+ },
+ "audit": {
+  "id": "q000106",
+  "my_answer": "No, waiting until spring is not advisable. New TAs are reviewed after their first semester, and those on the MS thesis option should have secured a research advisor by the end of that semester. The handbook also urges all students to get to know faculty and identify a potential advisor in the first semester. The example thesis timelines list \"Secure thesis advisor\" in Year 1 Spring, but they are explicitly illustrative.",
+  "pages": [
+   6,
+   7,
+   15,
+   16,
+   31
+  ],
+  "problems": [
+   "Key point 3 requires the answer to mention the example thesis timelines, which the question never raises. A response that correctly cites the first-semester TA review and advisor expectation would be marked incomplete.",
+   "The statement that the timeline \"does not override\" the TA expectation is a reasonable inference, but the handbook does not say it. It only calls the timelines illustrative."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "The answer and key points 1–2 are correct and supported by p.31. Check whether key point 3 should be mandatory for graders; I would keep the item but make that point optional or drop it, since the question does not raise the timelines."
+ },
+ "human": {
+  "decision": "reject",
+  "note": "",
+  "at": "2026-12-12T21:22:30"
+ }
+}

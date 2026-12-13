@@ -1,0 +1,298 @@
+{
+ "question": "I'm a BS/MS student and two courses show as 'unused' in my Degree Navigator: 01:640:350 Linear Algebra, a regular lecture course I got an A in, and my 400-level ECE capstone design course. Is each one the kind of course that can be transferred to my MS?",
+ "answer": "Only Linear Algebra qualifies. It is an 01:640 Mathematics course at the 300 level or above, and your A meets the B-or-higher grade rule. The capstone does not qualify, even though it is 400-level and shows as unused. Only lecture-based courses can transfer, and design-centric courses such as capstone design are excluded.",
+ "key_points": [
+  "01:640:350 is eligible (01:640 math courses at 300-level or above qualify)",
+  "The capstone design course is not eligible",
+  "Only lecture-based courses transfer; design-centric/capstone courses are excluded"
+ ],
+ "evidence": [
+  {
+   "page": 57,
+   "quote": "Mathematics Courses: For the Department of Mathematics, courses coded as 01:640 that are 300-level or above qualify for transfer.",
+   "found_pages": [
+    57
+   ]
+  },
+  {
+   "page": 57,
+   "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars, design-centric courses (like capstone design), independent studies, internships, and similar formats are not considered.",
+   "found_pages": [
+    57
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Only courses that are relevant to the ECE Graduate Program and have grades of B or above will be considered for transfer; grades of B- are not accepted.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix F.1",
+  "7"
+ ],
+ "topic": "Unused undergrad credit eligibility",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "BS/MS student",
+ "id": "q000010",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:15:07",
+ "source": {
+  "focus_pages": [
+   55,
+   57
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 55-57",
+   "at": "2026-12-12T20:15:07"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T20:16:11",
+   "version": {
+    "id": "q000010",
+    "question": "I'm a BS/MS student and two courses show as 'unused' in my Degree Navigator: 01:640:350 Linear Algebra, a regular lecture course, and my 400-level ECE capstone design course. Can I transfer either of them to my MS?",
+    "answer": "Only the math course is eligible. 01:640 Mathematics courses at the 300 level or above qualify for transfer. The capstone does not qualify, even though it is 400-level and shows as unused, because only lecture-based courses can transfer and design-centric courses such as capstone design are excluded.",
+    "key_points": [
+     "01:640:350 is eligible (01:640 math courses at 300-level or above qualify)",
+     "The capstone design course is not eligible",
+     "Only lecture-based courses transfer; design-centric/capstone courses are excluded"
+    ],
+    "evidence": [
+     {
+      "page": 57,
+      "quote": "Mathematics Courses: For the Department of Mathematics, courses coded as 01:640 that are 300-level or above qualify for transfer.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 57,
+      "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars, design-centric courses (like capstone design), independent studies, internships, and similar formats are not considered.",
+      "found_pages": [
+       57
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix F.1",
+     "7"
+    ],
+    "topic": "Unused undergrad credit eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000010",
+     "answer": "Linear Algebra, yes; the capstone, no. 01:640:350 is a lecture-based math course at the 300 level or above, so it is eligible (assuming it shows as unused). The capstone design course is not eligible, because design-centric courses such as capstone design are excluded even if they are 400-level and show as unused.",
+     "pages": [
+      26,
+      57,
+      14
+     ],
+     "confidence": "high",
+     "notes": "The Degree Navigator 'unused' status is necessary but not sufficient. Total undergraduate transfer is capped at 12 credits. Transfer of Credit paperwork applies; check with the Graduate Director before relying on it."
+    },
+    "fact_checker": {
+     "id": "q000010",
+     "my_answer": "Only 01:640:350 can transfer, and only if you earned a B or higher (B- is not accepted). The capstone is excluded because only lecture-based courses transfer and design-centric courses such as capstone design do not.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 7 General Policies (p.26) apply to all students, including BS/MS. Only courses with grades of B or above are considered, and B- is not accepted. The answer calls the math course 'eligible' without this condition, and the asker did not state a grade, so the unqualified 'eligible' could mislead."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, change the first sentence to: 'Only the math course is eligible, provided you earned a B or higher (B- is not accepted).' Add a matching qualifier to key point 1. Add the p.26 evidence quote: 'Only courses that are relevant to the ECE Graduate Program and have grades of B or above will be considered for transfer; grades of B- are not accepted.'"
+    },
+    "quality": {
+     "id": "q000010",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The labels are correct. The question needs both the math-course level rule and the lecture-only rule, which is a reasonable scenario."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The fact checker noted that the reference answer called the math course eligible without the B-or-higher grade condition. Instead of lengthening the answer, I narrowed the question: the asker now says they earned an A in 01:640:350, so the grade condition is met. The question also now asks whether each is 'the kind of course' that can count, which avoids timing and paperwork conditions. I",
+   "at": "2026-12-12T20:16:44"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:17:29",
+   "version": {
+    "id": "q000010",
+    "question": "I'm a BS/MS student and two courses show as 'unused' in my Degree Navigator: 01:640:350 Linear Algebra, a regular lecture course I got an A in, and my 400-level ECE capstone design course. Is each one the kind of course that can be transferred to my MS?",
+    "answer": "Only Linear Algebra qualifies. It is an 01:640 Mathematics course at the 300 level or above, and your A meets the B-or-higher grade rule. The capstone does not qualify, even though it is 400-level and shows as unused. Only lecture-based courses can transfer, and design-centric courses such as capstone design are excluded.",
+    "key_points": [
+     "01:640:350 is eligible (01:640 math courses at 300-level or above qualify)",
+     "The capstone design course is not eligible",
+     "Only lecture-based courses transfer; design-centric/capstone courses are excluded"
+    ],
+    "evidence": [
+     {
+      "page": 57,
+      "quote": "Mathematics Courses: For the Department of Mathematics, courses coded as 01:640 that are 300-level or above qualify for transfer.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 57,
+      "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars, design-centric courses (like capstone design), independent studies, internships, and similar formats are not considered.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Only courses that are relevant to the ECE Graduate Program and have grades of B or above will be considered for transfer; grades of B- are not accepted.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix F.1",
+     "7"
+    ],
+    "topic": "Unused undergrad credit eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000010",
+     "answer": "Linear Algebra (01:640:350) can be transferred; the capstone design course cannot. Linear Algebra is a lecture-based 01:640 math course at 300-level or above, and it is unused. The capstone is excluded because the handbook rules out design-centric courses (it names capstone design). Other limits: at most 12 undergraduate credits can count toward the 30 MS credits, and the courses must show as 'unused' in the Degree Navigator. Check with the Graduate Director before relying on this.",
+     "pages": [
+      14,
+      26,
+      57
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'not all courses marked unused are eligible'. Math courses are eligible at 300-level and above, while other departments need 400-level and relevance to ECE. The handbook doesn't explicitly say that a math course must also be relevant to ECE."
+    },
+    "fact_checker": {
+     "id": "q000010",
+     "my_answer": "01:640:350 Linear Algebra can transfer because it is a lecture-based 01:640 math course at the 300 level or above with a grade of B or higher; the capstone cannot, because design-centric courses such as capstone design are excluded even when they are 400-level and unused.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000010",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Minor: the answer cites the B-or-higher grade rule, which is not in the key points. This is harmless because it is not what the question hinges on.",
+      "Minor: describing the courses as 'a regular lecture course' and 'capstone design' slightly signals the lecture-based and design-centric rule, but a concrete scenario needs those details."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:17:29"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:18:27"
+  }
+ ],
+ "updated": "2026-12-12T20:18:27",
+ "reviews": {
+  "solver": {
+   "id": "q000010",
+   "answer": "Linear Algebra (01:640:350) can be transferred; the capstone design course cannot. Linear Algebra is a lecture-based 01:640 math course at 300-level or above, and it is unused. The capstone is excluded because the handbook rules out design-centric courses (it names capstone design). Other limits: at most 12 undergraduate credits can count toward the 30 MS credits, and the courses must show as 'unused' in the Degree Navigator. Check with the Graduate Director before relying on this.",
+   "pages": [
+    14,
+    26,
+    57
+   ],
+   "confidence": "high",
+   "notes": "The handbook says 'not all courses marked unused are eligible'. Math courses are eligible at 300-level and above, while other departments need 400-level and relevance to ECE. The handbook doesn't explicitly say that a math course must also be relevant to ECE."
+  },
+  "fact_checker": {
+   "id": "q000010",
+   "my_answer": "01:640:350 Linear Algebra can transfer because it is a lecture-based 01:640 math course at the 300 level or above with a grade of B or higher; the capstone cannot, because design-centric courses such as capstone design are excluded even when they are 400-level and unused.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000010",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Minor: the answer cites the B-or-higher grade rule, which is not in the key points. This is harmless because it is not what the question hinges on.",
+    "Minor: describing the courses as 'a regular lecture course' and 'capstone design' slightly signals the lecture-based and design-centric rule, but a concrete scenario needs those details."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "BS/MS course transfer eligibility criteria",
+  "theme": "Which undergraduate courses are eligible for transfer to the MS based on course format, department code, level and grade.",
+  "tests": "Only lecture-based courses are eligible for transfer. Labs, seminars, design-centric courses (such as capstone design), independent studies and internships are excluded. 01:640 Mathematics courses at the 300 level or above qualify. A grade of B or above is required, and B- is not accepted.",
+  "skill": "apply a rule to a case",
+  "text": "BS/MS course transfer eligibility criteria. Which undergraduate courses are eligible for transfer to the MS based on course format, department code, level and grade. Tests: Only lecture-based courses are eligible for transfer. Labs, seminars, design-centric courses (such as capstone design), independent studies and internships are excluded. 01:640 Mathematics courses at the 300 level or above qualify. A grade of B or above is required, and B- is not accepted. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000010",
+  "my_answer": "Linear Algebra (01:640:350) is an eligible kind of course: it is an 01:640 math course at 300-level or above, lecture-based, shows as unused, and the A clears the B-or-above rule. The capstone design course is not eligible despite being 400-level and unused, because only lecture-based courses transfer and design-centric courses such as capstone design are excluded.",
+  "pages": [
+   26,
+   57
+  ],
+  "problems": [
+   "Minor, not disqualifying: the answer omits the 12-credit undergraduate cap and the rule that transfer is possible only after 9 Rutgers graduate credits at B or higher. The question asks only whether each is 'the kind of course' that can transfer, so these are out of scope."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

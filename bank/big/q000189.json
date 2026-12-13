@@ -1,0 +1,294 @@
+{
+ "question": "I'm a full-time ECE PhD student who just finished my first semester, and I'd like to take a course at another school this coming spring. Am I eligible for the Inter-University Doctoral Consortium exchange? What about the Rutgers–Princeton exchange?",
+ "answer": "You can't use the Doctoral Consortium this spring. It opens only after you complete at least a full year of full-time PhD studies. The Rutgers–Princeton exchange is open to all ECE graduate students, so you can use it, with conditions. The course must be fundamental to your degree program and unavailable at Rutgers, and there is a per-semester cap on the number of courses.",
+ "key_points": [
+  "Not yet eligible for the Doctoral Consortium; it requires completing at least a full year of full-time PhD studies",
+  "Eligible for the Rutgers–Princeton exchange, which is open to all ECE graduate students",
+  "A Princeton course must be fundamental to the degree program and unavailable at Rutgers"
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Reserved for doctoral students in the ECE Graduate Program, this program becomes available after one has completed at least a full year of full-time PhD studies.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "This partnership between Princeton University and Rutgers University is open to all graduate students in the ECE Graduate Program.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "any chosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "6"
+ ],
+ "topic": "Inter-university exchange eligibility",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "first-year PhD student",
+ "id": "q000189",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:52:30",
+ "source": {
+  "focus_pages": [
+   25,
+   27
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 25-27",
+   "at": "2026-12-12T20:52:30"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T20:54:32",
+   "version": {
+    "id": "q000189",
+    "question": "I'm a full-time first-year ECE PhD student, halfway through my second semester. I'd like to take a course at another school next semester. Am I eligible yet for the Inter-University Doctoral Consortium exchange? What about the Rutgers–Princeton exchange?",
+    "answer": "You can't use the Doctoral Consortium yet. It opens only after you complete at least a full year of full-time PhD studies. The Rutgers–Princeton exchange is open to all ECE graduate students, so you can use it now, with conditions. The course must be fundamental to your degree program and unavailable at Rutgers, and there is a per-semester cap on the number of courses.",
+    "key_points": [
+     "Not yet eligible for the Doctoral Consortium; it requires completing at least a full year of full-time PhD studies",
+     "Eligible for the Rutgers–Princeton exchange, which is open to all ECE graduate students",
+     "A Princeton course must be fundamental to the degree program and unavailable at Rutgers"
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Reserved for doctoral students in the ECE Graduate Program, this program becomes available after one has completed at least a full year of full-time PhD studies.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "This partnership between Princeton University and Rutgers University is open to all graduate students in the ECE Graduate Program.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "any chosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "6"
+    ],
+    "topic": "Inter-university exchange eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "first-year PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000189",
+     "answer": "Inter-University Doctoral Consortium: not yet. It is available only after completing at least a full year of full-time PhD studies, and you are only halfway through your second semester. Rutgers–Princeton exchange: yes, it is open to all graduate students in the ECE program, with no stated waiting period, but the course must be fundamental to your degree program and unavailable at Rutgers, and there is a cap on courses per semester.",
+     "pages": [
+      26
+     ],
+     "confidence": "high",
+     "notes": "Handbook doesn't define exactly when the 'full year' is complete (e.g., after two semesters vs. a summer). Registration details are on the SGS website."
+    },
+    "fact_checker": {
+     "id": "q000189",
+     "my_answer": "Not yet for the Doctoral Consortium, which needs at least a full year of full-time PhD study; yes for Rutgers–Princeton, which is open to all ECE grad students, if the course is fundamental to the degree and unavailable at Rutgers, subject to a per-semester course cap.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'You can't use the Doctoral Consortium yet' is debatable for the stated scenario. The student wants the course NEXT semester. By then two full-time semesters will be done, which is arguably 'a full year of full-time PhD studies' (p.26). The handbook does not define when a full year is complete, and the blind solver flagged exactly this."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Timing ambiguity: being eligible now differs from being eligible when the course is taken next semester. The handbook does not settle whether two semesters equal a full year."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the timing ambiguity. Change the question to: 'I'm a full-time first-year ECE PhD student, halfway through my FIRST semester. I'd like to take a course at another school next semester (my second semester). Am I eligible for the Inter-University Doctoral Consortium exchange? What about the Rutgers–Princeton exchange?' Change the answer's first sentence to 'You can't use the Doctoral Consortium next semester.' Keep the rest of the answer, key points and evidence."
+    },
+    "quality": {
+     "id": "q000189",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The timing is ambiguous. 'Halfway through my second semester' plus 'a course next semester' could mean the student will already have finished a full year when the course starts. Eligibility for the Doctoral Consortium then depends on whether it is measured now or at the time of the course, and the handbook does not say.",
+      "The reference answer assumes a 'not yet' verdict that the stated facts do not clearly support."
+     ],
+     "verdict": "revise",
+     "fix": "Make the timeline unambiguous. For example: 'I'm a full-time PhD student who just finished my first semester, and I'd like to take a course at another school this coming spring. Am I eligible for the Inter-University Doctoral Consortium exchange? What about the Rutgers–Princeton exchange?' The answer and key points can stay the same.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the timing ambiguity, as both reviewers asked. The student has now just finished the first semester and wants a course this coming spring, so they will not have completed a full year when the course is taken. The answer's first sentence now says 'this spring'. Key points and evidence are unchanged.",
+   "at": "2026-12-12T20:55:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:55:56",
+   "version": {
+    "id": "q000189",
+    "question": "I'm a full-time ECE PhD student who just finished my first semester, and I'd like to take a course at another school this coming spring. Am I eligible for the Inter-University Doctoral Consortium exchange? What about the Rutgers–Princeton exchange?",
+    "answer": "You can't use the Doctoral Consortium this spring. It opens only after you complete at least a full year of full-time PhD studies. The Rutgers–Princeton exchange is open to all ECE graduate students, so you can use it, with conditions. The course must be fundamental to your degree program and unavailable at Rutgers, and there is a per-semester cap on the number of courses.",
+    "key_points": [
+     "Not yet eligible for the Doctoral Consortium; it requires completing at least a full year of full-time PhD studies",
+     "Eligible for the Rutgers–Princeton exchange, which is open to all ECE graduate students",
+     "A Princeton course must be fundamental to the degree program and unavailable at Rutgers"
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Reserved for doctoral students in the ECE Graduate Program, this program becomes available after one has completed at least a full year of full-time PhD studies.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "This partnership between Princeton University and Rutgers University is open to all graduate students in the ECE Graduate Program.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "any chosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "6"
+    ],
+    "topic": "Inter-university exchange eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "first-year PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000189",
+     "answer": "Doctoral Consortium: not yet. It opens only after you have completed at least a full year of full-time PhD studies, and you've finished just one semester, so you won't be eligible this spring. Rutgers–Princeton: yes, it is open to all graduate students in the ECE program, including you. However, the course must be fundamental to your degree program and unavailable at Rutgers, and there is a cap on the number of courses per semester. Details and forms are on the SGS inter-university exchange website.",
+     "pages": [
+      26
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not state the exact per-semester cap on Princeton courses. It points to the SGS website."
+    },
+    "fact_checker": {
+     "id": "q000189",
+     "my_answer": "You are not eligible for the Inter-University Doctoral Consortium until you have completed at least a full year of full-time PhD study. The Rutgers–Princeton exchange is open to all ECE graduate students, subject to a per-semester course cap and the rule that the course be fundamental to your degree and unavailable at Rutgers.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000189",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "Two parallel, related asks. The answer is accurate and concise."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:55:56"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:57:05"
+  }
+ ],
+ "updated": "2026-12-12T20:57:05",
+ "reviews": {
+  "solver": {
+   "id": "q000189",
+   "answer": "Doctoral Consortium: not yet. It opens only after you have completed at least a full year of full-time PhD studies, and you've finished just one semester, so you won't be eligible this spring. Rutgers–Princeton: yes, it is open to all graduate students in the ECE program, including you. However, the course must be fundamental to your degree program and unavailable at Rutgers, and there is a cap on the number of courses per semester. Details and forms are on the SGS inter-university exchange website.",
+   "pages": [
+    26
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not state the exact per-semester cap on Princeton courses. It points to the SGS website."
+  },
+  "fact_checker": {
+   "id": "q000189",
+   "my_answer": "You are not eligible for the Inter-University Doctoral Consortium until you have completed at least a full year of full-time PhD study. The Rutgers–Princeton exchange is open to all ECE graduate students, subject to a per-semester course cap and the rule that the course be fundamental to your degree and unavailable at Rutgers.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000189",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "Two parallel, related asks. The answer is accurate and concise."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "Inter-university exchange programs eligibility",
+  "theme": "Whether a first-year PhD student qualifies for the Doctoral Consortium versus the Rutgers–Princeton exchange.",
+  "tests": "Inter-University Doctoral Consortium is for ECE doctoral students only after completing at least one full year of full-time PhD study; Rutgers–Princeton exchange is open to all ECE graduate students; Princeton course must be fundamental to the degree and unavailable at Rutgers; per-semester course cap exists.",
+  "skill": "apply eligibility rules to a case, compare two programs",
+  "text": "Inter-university exchange programs eligibility. Whether a first-year PhD student qualifies for the Doctoral Consortium versus the Rutgers–Princeton exchange. Tests: Inter-University Doctoral Consortium is for ECE doctoral students only after completing at least one full year of full-time PhD study; Rutgers–Princeton exchange is open to all ECE graduate students; Princeton course must be fundamental to the degree and unavailable at Rutgers; per-semester course cap exists. Skill: apply eligibility rules to a case, compare two programs."
+ },
+ "audit": {
+  "id": "q000189",
+  "my_answer": "Not eligible for the Inter-University Doctoral Consortium this spring: it becomes available only after at least a full year of full-time PhD studies, and the student has completed one semester. Eligible for the Rutgers–Princeton exchange, which is open to all ECE graduate students, provided the course is fundamental to the degree program and unavailable at Rutgers, and subject to a per-semester cap on the number of courses.",
+  "pages": [
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

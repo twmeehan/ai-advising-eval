@@ -1,0 +1,242 @@
+{
+ "question": "I'm a non-thesis MS student in Computer Engineering. My plan is three core courses (332:516 Cloud Computing and Big Data, 332:563 Computer Architecture I, and 332:573 Data Structures and Algorithms) and three restricted electives (332:566 Parallel and Distributed Computing, 332:574 Computer Aided Digital VLSI Design, and 332:578 Deep Submicron VLSI Design). Does this satisfy my core and restricted elective requirements?",
+ "answer": "No, it fails on both counts. All three of your cores are from Core List A, but Computer Engineering requires at least 1 core from List B, such as 332:501 System Analysis or 332:509 Convex Optimization. Non-thesis Computer Engineering students also need at least 4 Restricted Electives, so you need one more beyond your three.",
+ "key_points": [
+  "The plan does not satisfy the requirements",
+  "At least 1 core course must come from Core List B, and all three planned cores are List A",
+  "Non-thesis students need at least 4 Restricted Electives, so one more is needed"
+ ],
+ "evidence": [
+  {
+   "page": 39,
+   "quote": "All students are required to take a minimum of 3 Core courses. Among these, at least 2 courses should be selected from List A of Core courses, and at least 1 course must be chosen from List B of Core courses.",
+   "found_pages": [
+    39
+   ]
+  },
+  {
+   "page": 39,
+   "quote": "On the other hand, students pursuing the non-thesis option are required to take at least 4 Restricted Elective courses.",
+   "found_pages": [
+    38,
+    39
+   ]
+  },
+  {
+   "page": 39,
+   "quote": "332:501 System Analysis",
+   "found_pages": [
+    35,
+    36,
+    38,
+    39,
+    43,
+    48
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "332:574 Computer Aided Digital VLSI Design",
+   "found_pages": [
+    40,
+    42,
+    43,
+    52
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix B.5"
+ ],
+ "topic": "Computer Engineering MS core lists",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000149",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:52:12",
+ "source": {
+  "focus_pages": [
+   40,
+   42
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 40-42",
+   "at": "2026-12-12T20:52:12"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:54:32",
+   "version": {
+    "id": "q000149",
+    "question": "I'm a non-thesis MS student in Computer Engineering. My plan is three core courses (332:516 Cloud Computing and Big Data, 332:563 Computer Architecture I, and 332:573 Data Structures and Algorithms) and three restricted electives (332:566 Parallel and Distributed Computing, 332:574 Computer Aided Digital VLSI Design, and 332:578 Deep Submicron VLSI Design). Does this satisfy my core and restricted elective requirements?",
+    "answer": "No, it fails on both counts. All three of your cores are from Core List A, but Computer Engineering requires at least 1 core from List B, such as 332:501 System Analysis or 332:509 Convex Optimization. Non-thesis Computer Engineering students also need at least 4 Restricted Electives, so you need one more beyond your three.",
+    "key_points": [
+     "The plan does not satisfy the requirements",
+     "At least 1 core course must come from Core List B, and all three planned cores are List A",
+     "Non-thesis students need at least 4 Restricted Electives, so one more is needed"
+    ],
+    "evidence": [
+     {
+      "page": 39,
+      "quote": "All students are required to take a minimum of 3 Core courses. Among these, at least 2 courses should be selected from List A of Core courses, and at least 1 course must be chosen from List B of Core courses.",
+      "found_pages": [
+       39
+      ]
+     },
+     {
+      "page": 39,
+      "quote": "On the other hand, students pursuing the non-thesis option are required to take at least 4 Restricted Elective courses.",
+      "found_pages": [
+       38,
+       39
+      ]
+     },
+     {
+      "page": 39,
+      "quote": "332:501 System Analysis",
+      "found_pages": [
+       35,
+       36,
+       38,
+       39,
+       43,
+       48
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "332:574 Computer Aided Digital VLSI Design",
+      "found_pages": [
+       40,
+       42,
+       43,
+       52
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix B.5"
+    ],
+    "topic": "Computer Engineering MS core lists",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000149",
+     "answer": "No, this plan does not satisfy the requirements. For Computer Engineering, the 3 core courses must include at least 2 from Core List A and at least 1 from Core List B. Your three cores (332:516, 332:563, 332:573) are all List A, so you still need a List B core such as 332:501 or 332:509. The non-thesis option also requires at least 4 restricted electives, and you have 3 (332:566, 332:574 and 332:578 are valid restricted electives). You need one more restricted elective.",
+     "pages": [
+      39,
+      40,
+      11
+     ],
+     "confidence": "high",
+     "notes": "The 4-restricted-elective minimum for the non-thesis option is stated in the B.5 intro. The general section 3.2 says 'at least 3', so the area-specific rule governs. The 21 ECE residency credits are not a problem for this plan."
+    },
+    "fact_checker": {
+     "id": "q000149",
+     "my_answer": "No: all three planned cores are from CE Core List A, but at least one core must come from List B (e.g., 332:501 or 332:509), and non-thesis CE students need at least 4 restricted electives, not 3.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000149",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "Handbook facts check out: 516, 563 and 573 are all Core List A, at least 1 List B core is required, and non-thesis needs at least 4 restricted electives.",
+      "Difficulty 'hard' is overstated. It takes two rule lookups, with no tension or multi-step reasoning."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T20:54:32"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:57:05"
+  }
+ ],
+ "updated": "2026-12-12T20:57:05",
+ "reviews": {
+  "solver": {
+   "id": "q000149",
+   "answer": "No, this plan does not satisfy the requirements. For Computer Engineering, the 3 core courses must include at least 2 from Core List A and at least 1 from Core List B. Your three cores (332:516, 332:563, 332:573) are all List A, so you still need a List B core such as 332:501 or 332:509. The non-thesis option also requires at least 4 restricted electives, and you have 3 (332:566, 332:574 and 332:578 are valid restricted electives). You need one more restricted elective.",
+   "pages": [
+    39,
+    40,
+    11
+   ],
+   "confidence": "high",
+   "notes": "The 4-restricted-elective minimum for the non-thesis option is stated in the B.5 intro. The general section 3.2 says 'at least 3', so the area-specific rule governs. The 21 ECE residency credits are not a problem for this plan."
+  },
+  "fact_checker": {
+   "id": "q000149",
+   "my_answer": "No: all three planned cores are from CE Core List A, but at least one core must come from List B (e.g., 332:501 or 332:509), and non-thesis CE students need at least 4 restricted electives, not 3.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000149",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "Handbook facts check out: 516, 563 and 573 are all Core List A, at least 1 List B core is required, and non-thesis needs at least 4 restricted electives.",
+    "Difficulty 'hard' is overstated. It takes two rule lookups, with no tension or multi-step reasoning."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "MS Computer Engineering core and restricted elective requirements",
+  "theme": "Checks whether a proposed course plan meets the Computer Engineering MS core-list distribution and the non-thesis restricted elective count.",
+  "tests": "Computer Engineering MS requires at least 3 Core courses: at least 2 from Core List A and at least 1 from Core List B (e.g., 332:501 System Analysis, 332:509 Convex Optimization). Non-thesis students must take at least 4 Restricted Elective courses.",
+  "skill": "apply multiple rules to a course plan",
+  "text": "MS Computer Engineering core and restricted elective requirements. Checks whether a proposed course plan meets the Computer Engineering MS core-list distribution and the non-thesis restricted elective count. Tests: Computer Engineering MS requires at least 3 Core courses: at least 2 from Core List A and at least 1 from Core List B (e.g., 332:501 System Analysis, 332:509 Convex Optimization). Non-thesis students must take at least 4 Restricted Elective courses. Skill: apply multiple rules to a course plan."
+ },
+ "audit": {
+  "id": "q000149",
+  "my_answer": "No. All three planned cores (332:516, 332:563, 332:573) are on Computer Engineering Core List A, but at least 1 of the 3 cores must come from List B (e.g. 332:501, 332:509). The three electives (332:566, 332:574, 332:578) are all on the Restricted Elective list, but a non-thesis Computer Engineering student needs at least 4, so one more is required.",
+  "pages": [
+   39,
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

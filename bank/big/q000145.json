@@ -1,0 +1,233 @@
+{
+ "question": "I'm a non-thesis MS student and I already used 3 credits of 16:332:601 Special Problems for an independent study. I have a for-credit internship this summer. What's the most internship credits I can still count toward my MS?",
+ "answer": "3 credits. Internship credit is earned by registering for 16:332:601/602 Special Problems, and at most 6 Special Problems credits can apply to the MS. Your 3 existing credits leave 3. You also need 3 credits of unused general elective room, because internship credits count as general electives.",
+ "key_points": [
+  "Answer: 3 credits",
+  "Internship credits are registered as 16:332:601/602 Special Problems",
+  "At most 6 Special Problems credits can apply to the MS degree",
+  "Internship credits count toward general electives, so general elective room is needed"
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "Students seeking to get credit must register for 1 to 3 credits of 16:332:601 or",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Note: A maximum of 6 credits from Special Problems can be applied to the Master’s degree, while the limit is 9 credits for the PhD degree.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 14,
+   "quote": "Internship credits will count towards the general elective course requirements",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "Please note that no more than 6 total internship credits will be given to an MS student.",
+   "found_pages": [
+    15
+   ]
+  }
+ ],
+ "sections": [
+  "3.5",
+  "12.4"
+ ],
+ "topic": "Internship and Special Problems cap",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000145",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:46:01",
+ "source": {
+  "focus_pages": [
+   4,
+   6
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 4-6",
+   "at": "2026-12-12T20:46:01"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:47:57",
+   "version": {
+    "id": "q000145",
+    "question": "I'm a non-thesis MS student and I already used 3 credits of 16:332:601 Special Problems for an independent study. I have a for-credit internship this summer. What's the most internship credits I can still count toward my MS?",
+    "answer": "3 credits. Internship credit is earned by registering for 16:332:601/602 Special Problems, and at most 6 Special Problems credits can apply to the MS. Your 3 existing credits leave 3. You also need 3 credits of unused general elective room, because internship credits count as general electives.",
+    "key_points": [
+     "Answer: 3 credits",
+     "Internship credits are registered as 16:332:601/602 Special Problems",
+     "At most 6 Special Problems credits can apply to the MS degree",
+     "Internship credits count toward general electives, so general elective room is needed"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "Students seeking to get credit must register for 1 to 3 credits of 16:332:601 or",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Note: A maximum of 6 credits from Special Problems can be applied to the Master’s degree, while the limit is 9 credits for the PhD degree.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 14,
+      "quote": "Internship credits will count towards the general elective course requirements",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "Please note that no more than 6 total internship credits will be given to an MS student.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "12.4"
+    ],
+    "topic": "Internship and Special Problems cap",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000145",
+     "answer": "At most 3 more credits. Internship credits are taken as 16:332:601/602 Special Problems, and a maximum of 6 Special Problems credits can be applied to the Master's degree. Your 3 independent-study credits use half of that, leaving 3. The internship rules also cap internship credits at 6 total and require registering for 1 to 3 credits, which is consistent with 3.",
+     "pages": [
+      14,
+      15,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says outright that internship credits and independent-study credits share the 6-credit Special Problems cap. That is inferred from internships being registered under 601/602 and from the 6-credit cap in 12.4. Internship credits also count only toward general electives, so you need enough general elective room."
+    },
+    "fact_checker": {
+     "id": "q000145",
+     "my_answer": "At most 3 more credits: internship credit is taken as 1–3 credits of 16:332:601/602 Special Problems, MS students can apply at most 6 Special Problems credits and 3 are already used, and you need enough unused general elective room.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Sharing the 6-credit Special Problems cap (p.32) between independent study and internship is an inference from internships being registered as 601/602 (p.14). The answer of 3 still holds because a single internship registration is limited to 1–3 credits (p.14), so the inference does not change the result."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000145",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer depends on an unstated assumption that enough general-elective room remains; the answer acknowledges this, but the question does not say so.",
+      "The reasoning is two simple steps (6-credit Special Problems cap minus 3 used), so hard is too high."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T20:47:57"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:51:05"
+  }
+ ],
+ "updated": "2026-12-12T20:51:05",
+ "reviews": {
+  "solver": {
+   "id": "q000145",
+   "answer": "At most 3 more credits. Internship credits are taken as 16:332:601/602 Special Problems, and a maximum of 6 Special Problems credits can be applied to the Master's degree. Your 3 independent-study credits use half of that, leaving 3. The internship rules also cap internship credits at 6 total and require registering for 1 to 3 credits, which is consistent with 3.",
+   "pages": [
+    14,
+    15,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never says outright that internship credits and independent-study credits share the 6-credit Special Problems cap. That is inferred from internships being registered under 601/602 and from the 6-credit cap in 12.4. Internship credits also count only toward general electives, so you need enough general elective room."
+  },
+  "fact_checker": {
+   "id": "q000145",
+   "my_answer": "At most 3 more credits: internship credit is taken as 1–3 credits of 16:332:601/602 Special Problems, MS students can apply at most 6 Special Problems credits and 3 are already used, and you need enough unused general elective room.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Sharing the 6-credit Special Problems cap (p.32) between independent study and internship is an inference from internships being registered as 601/602 (p.14). The answer of 3 still holds because a single internship registration is limited to 1–3 credits (p.14), so the inference does not change the result."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000145",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer depends on an unstated assumption that enough general-elective room remains; the answer acknowledges this, but the question does not say so.",
+    "The reasoning is two simple steps (6-credit Special Problems cap minus 3 used), so hard is too high."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "MS internship credit and Special Problems credit limits",
+  "theme": "How many internship credits a non-thesis MS student can still count after already using some Special Problems credits.",
+  "tests": "Internship credit is registered as 1-3 credits of 16:332:601/602 Special Problems. At most 6 Special Problems credits count toward the MS (9 for the PhD). At most 6 internship credits count for an MS student. Internship credits count as general electives. So 6 - 3 used = 3 credits remain.",
+  "skill": "combine rules and count credits",
+  "text": "MS internship credit and Special Problems credit limits. How many internship credits a non-thesis MS student can still count after already using some Special Problems credits. Tests: Internship credit is registered as 1-3 credits of 16:332:601/602 Special Problems. At most 6 Special Problems credits count toward the MS (9 for the PhD). At most 6 internship credits count for an MS student. Internship credits count as general electives. So 6 - 3 used = 3 credits remain. Skill: combine rules and count credits."
+ },
+ "audit": {
+  "id": "q000145",
+  "my_answer": "3 credits. Internship credit is earned by registering for 1 to 3 credits of 16:332:601/602 Special Problems, and at most 6 Special Problems credits can apply to the MS, so 3 already used leaves 3. This is also within the 6-credit internship cap and the 1-to-3 credit range per registration. The credits count as general electives, so you need that much general elective room left.",
+  "pages": [
+   14,
+   15,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

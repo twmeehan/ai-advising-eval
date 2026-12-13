@@ -1,0 +1,378 @@
+{
+ "question": "I'm a Machine Learning PhD student and I'm not proposing a cross-cutting specialization. Could the CS department's 198:536 Machine Learning be approved as a substitute for one of the Machine Learning core courses in my qualifying exam prerequisites?",
+ "answer": "No. Section 4.1 requires substitutions for PhD qualifying-exam prerequisite courses to be Rutgers ECE courses. 198:536 is a Computer Science (198) course, not an ECE (332) course, so it cannot be substituted.",
+ "key_points": [
+  "No, 198:536 cannot be used as a substitution",
+  "Substitutions for PhD qualifying exam coursework must be Rutgers ECE courses"
+ ],
+ "evidence": [
+  {
+   "page": 19,
+   "quote": "If students consider substituting any core or elective courses in their specialization with an unlisted course, they must seek approval from the ECE Graduate Program Office.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Also, the substitutions must be Rutgers ECE courses.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1"
+ ],
+ "topic": "PhD QE course substitution",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "pre-qualifying PhD student",
+ "id": "q000027",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:22:22",
+ "source": {
+  "focus_pages": [
+   19,
+   21
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 19-21",
+   "at": "2026-12-12T20:22:22"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T20:23:33",
+   "version": {
+    "id": "q000027",
+    "question": "I'm a Machine Learning PhD student. Could I petition to have the CS department's 198:536 Machine Learning count in place of one of the core courses for my qualifying exam prerequisites?",
+    "answer": "No. A substitution for a qualifying-exam prerequisite has to be a Rutgers ECE course, so a 198 (Computer Science) course cannot be used. Any permitted substitution must also be approved by the ECE Graduate Program Office before you enroll in the course.",
+    "key_points": [
+     "No, it cannot be used as a substitution",
+     "Substitutions for PhD qualifying exam coursework must be Rutgers ECE courses",
+     "Substitutions require approval from the ECE Graduate Program Office before enrolling"
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers ECE courses.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Importantly, students should secure this approval before enrolling in the intended course.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1"
+    ],
+    "topic": "PhD QE course substitution",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000027",
+     "answer": "Very unlikely. 198:536 is not on the Machine Learning PhD core list (it appears only on the Computational Sensing core list in Appendix C.4). Substitutions need advance approval from the Graduate Program Office, and Section 4.1 says substitutions must be Rutgers ECE courses. 198:536 is a Computer Science course, so it does not qualify. Any petition must be approved before you enroll in the course.",
+     "pages": [
+      19,
+      44,
+      47,
+      48
+     ],
+     "confidence": "medium",
+     "notes": "Appendix C's substitution paragraph (p.44) does not mention the ECE-only restriction. Section 4.1 (p.19) states it explicitly. The 198:536 listing under Computational Sensing might suggest it could be argued for, but the ECE-only rule still governs. Also, 198:536 is listed as an MS restricted elective in B.3, which is a different context."
+    },
+    "fact_checker": {
+     "id": "q000027",
+     "my_answer": "No. Section 4.1 (p.19) says substitutions for the qualifying-exam coursework must be Rutgers ECE courses, so a 198 (Computer Science) course cannot substitute for an ML core course.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The sentence 'Any permitted substitution must also be approved by the ECE Graduate Program Office before you enroll in the course' and key point 3 are correct (p.19, p.44) but extraneous. The question asks only whether 198:536 can substitute, and the answer is no, so pre-approval does not apply."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 4.1 and Appendix C (p.19, p.44) offer a separate route: a cross-cutting five-course list approved by the Graduate Program Office. 198:536 is a core course in Computational Sensing (C.4, p.47), so it could plausibly appear in an approved cross-cutting list. This is a different mechanism from substitution, but the flat 'No' could mislead unless the question is scoped to substitution within the ML specialization. The Appendix C substitution paragraph (p.44) omits the ECE-only restriction; it does not contradict Section 4.1."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the second sentence of the reference answer and key point 3. Scope the question to the ML specialization, e.g., '...count as a substitution for one of the Machine Learning core courses (I'm not proposing a cross-cutting specialization)...'. Keep the answer: 'No. Substitutions for PhD qualifying-exam prerequisite courses must be Rutgers ECE courses, and 198:536 is a Computer Science course.'"
+    },
+    "quality": {
+     "id": "q000027",
+     "scores": {
+      "clarity": 3,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The flat 'cannot be used' is too strong. The handbook says unlisted substitutions must be Rutgers ECE courses and need prior approval. But 198:536 is itself a listed core course for Computational Sensing (Appendix C.4), and cross-cutting specialization lists are allowed with approval.",
+      "The handbook does not say whether a cross-cutting list may include a non-ECE course, so an absolute 'No' is not fully supported.",
+      "The question says 'petition', while the handbook says 'seek approval' (minor)."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the answer to say that, as a substitution for an unlisted course in the ML list, it would not qualify because substitutions must be Rutgers ECE courses and need Graduate Program Office approval before enrolling. Also note that 198:536 appears only in the Computational Sensing core list, and that a cross-cutting five-course plan would need prior Graduate Program Office approval. Add a key point that the handbook's rule is limited to substitutions. Set difficulty to medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to a substitution within the Machine Learning specialization and excluded a cross-cutting plan, so the separate cross-cutting route does not make the 'No' ambiguous. Changed 'petition' to the handbook's wording ('seek approval'). Removed the pre-approval sentence and key point because they do not apply when the answer is no. Replaced the pre-approval evidence with th",
+   "at": "2026-12-12T20:24:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T20:24:49",
+   "version": {
+    "id": "q000027",
+    "question": "I'm a Machine Learning PhD student and I'm not proposing a cross-cutting specialization. Could I seek approval to substitute the CS department's 198:536 Machine Learning for one of the Machine Learning core courses in my qualifying exam prerequisites?",
+    "answer": "No. Section 4.1 requires substitutions for PhD qualifying-exam prerequisite courses to be Rutgers ECE courses. 198:536 is a Computer Science (198) course, not an ECE (332) course, so it cannot be substituted.",
+    "key_points": [
+     "No, 198:536 cannot be used as a substitution",
+     "Substitutions for PhD qualifying exam coursework must be Rutgers ECE courses"
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "If students consider substituting any core or elective courses in their specialization with an unlisted course, they must seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers ECE courses.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1"
+    ],
+    "topic": "PhD QE course substitution",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000027",
+     "answer": "Possibly, but only through a petition, and the substitute must be a Rutgers ECE course. Section 4.1 says substitutions with an unlisted course need approval from the ECE Graduate Program Office, with a justification and possibly advisor support, and approval must come before enrolling in the course. 198:536 is a CS course (subject code 198), not an ECE course, so under the rule that substitutions must be Rutgers ECE courses it would not qualify. Note that 198:536 appears in the Computational Sensing core list, but not in the Machine Learning core list.",
+     "pages": [
+      19,
+      44,
+      47,
+      48
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is in tension on this point. Page 19 says substitutions 'must be Rutgers ECE courses', while Appendix C (page 44) says only that substitutions need prior approval and does not mention the ECE-only restriction. The question says 'seek approval', and the handbook allows petitions in general but the ECE-only rule points to denial. The reference answer may be 'no' (not ECE) or 'can petition'."
+    },
+    "fact_checker": {
+     "id": "q000027",
+     "my_answer": "No. Section 4.1 (p.19) says PhD qualifying-exam substitutions must be Rutgers ECE courses, and 198:536 is a Computer Science course, so it cannot be approved as a substitute for a Machine Learning core course.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The question asks whether the student 'could seek approval', but the answer replies 'No... it cannot be substituted'. A student can still submit a petition; it just cannot be approved under the ECE-only rule on p.19. Because the question and answer address slightly different things, the solver hedged with 'Possibly, but...'."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Appendix C (p.44) says only that substitutions need prior approval and does not repeat the ECE-only rule. It is silent rather than contradictory, so p.19 governs. 198:536 is a listed core course only in Computational Sensing (C.4, p.47), and the asker has ruled out a cross-cutting plan, so that route does not apply."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the question to ask whether the substitution could be approved, e.g. '...Could the CS department's 198:536 Machine Learning be approved as a substitute for one of the Machine Learning core courses in my qualifying exam prerequisites?' Keep the answer, key points and evidence as they are."
+    },
+    "quality": {
+     "id": "q000027",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Tests a single rule (PhD substitutions must be Rutgers ECE courses), so 'medium' is a bit high.",
+      "The odd phrase 'not proposing a cross-cutting specialization' is harmless but unnecessary.",
+      "The answer says 198 is a Computer Science course. The handbook only says 198 is an outside department, so the CS label is an inference.",
+      "The answer cites 'Section 4.1', which is acceptable in an answer but should not appear in the question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the question from 'Could I seek approval to substitute...' to 'Could ... be approved as a substitute...'. A student can always submit a petition, so the old wording made 'No' arguable. The new wording asks whether approval is possible, which matches the reference answer. I rechecked the handbook. The p.19 rule that substitutions 'must be Rutgers ECE courses' governs. Appendix C (",
+   "at": "2026-12-12T20:25:26"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:26:09",
+   "version": {
+    "id": "q000027",
+    "question": "I'm a Machine Learning PhD student and I'm not proposing a cross-cutting specialization. Could the CS department's 198:536 Machine Learning be approved as a substitute for one of the Machine Learning core courses in my qualifying exam prerequisites?",
+    "answer": "No. Section 4.1 requires substitutions for PhD qualifying-exam prerequisite courses to be Rutgers ECE courses. 198:536 is a Computer Science (198) course, not an ECE (332) course, so it cannot be substituted.",
+    "key_points": [
+     "No, 198:536 cannot be used as a substitution",
+     "Substitutions for PhD qualifying exam coursework must be Rutgers ECE courses"
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "If students consider substituting any core or elective courses in their specialization with an unlisted course, they must seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers ECE courses.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1"
+    ],
+    "topic": "PhD QE course substitution",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000027",
+     "answer": "No. 198:536 Machine Learning is not on the PhD Machine Learning (C.5) core list. It appears only in the Computational Sensing core list and in the MS ML restricted electives. A PhD substitution needs prior approval from the ECE Graduate Program Office, and the handbook says substitutions must be Rutgers ECE courses. A CS (198) course therefore does not qualify.",
+     "pages": [
+      19,
+      44,
+      47,
+      48
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says substitutions 'must be Rutgers ECE courses'. This could be read as meaning 332 courses only, or as any course in the ECE graduate program. The Appendix C intro says only that substitutions need advance approval. Appendix C itself lists non-332 courses (e.g., 198:546, 650:504) as core, so the rule applies to substitutions rather than listed courses. Retrospective requests may be declined."
+    },
+    "fact_checker": {
+     "id": "q000027",
+     "my_answer": "No. Section 4.1 requires PhD qualifying-exam substitutions to be Rutgers ECE courses, and 198:536 is a 198 (non-ECE) course that is not on the C.5 Machine Learning core list.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver's alternative reading, that 'Rutgers ECE courses' means any course in the ECE program, is weak. The handbook consistently uses 'ECE' courses to mean the department's 16:332 courses (residency rule, p.12). The Appendix C intro (p.44) is silent on the ECE-only restriction but does not contradict it. 198:536 being core in C.4 is relevant only to cross-cutting plans, which the question excludes."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000027",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer cites 'Section 4.1', which is acceptable in a reference answer but should not carry into the question.",
+      "Appendix C lists some non-ECE courses (198, 650) as core courses for certain specializations. The answer correctly limits the ECE-only rule to substitutions, but graders should not read it as 'non-ECE courses never count'."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-12T20:26:09"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:27:28"
+  }
+ ],
+ "updated": "2026-12-12T20:27:28",
+ "reviews": {
+  "solver": {
+   "id": "q000027",
+   "answer": "No. 198:536 Machine Learning is not on the PhD Machine Learning (C.5) core list. It appears only in the Computational Sensing core list and in the MS ML restricted electives. A PhD substitution needs prior approval from the ECE Graduate Program Office, and the handbook says substitutions must be Rutgers ECE courses. A CS (198) course therefore does not qualify.",
+   "pages": [
+    19,
+    44,
+    47,
+    48
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says substitutions 'must be Rutgers ECE courses'. This could be read as meaning 332 courses only, or as any course in the ECE graduate program. The Appendix C intro says only that substitutions need advance approval. Appendix C itself lists non-332 courses (e.g., 198:546, 650:504) as core, so the rule applies to substitutions rather than listed courses. Retrospective requests may be declined."
+  },
+  "fact_checker": {
+   "id": "q000027",
+   "my_answer": "No. Section 4.1 requires PhD qualifying-exam substitutions to be Rutgers ECE courses, and 198:536 is a 198 (non-ECE) course that is not on the C.5 Machine Learning core list.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver's alternative reading, that 'Rutgers ECE courses' means any course in the ECE program, is weak. The handbook consistently uses 'ECE' courses to mean the department's 16:332 courses (residency rule, p.12). The Appendix C intro (p.44) is silent on the ECE-only restriction but does not contradict it. 198:536 being core in C.4 is relevant only to cross-cutting plans, which the question excludes."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000027",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer cites 'Section 4.1', which is acceptable in a reference answer but should not carry into the question.",
+    "Appendix C lists some non-ECE courses (198, 650) as core courses for certain specializations. The answer correctly limits the ECE-only rule to substitutions, but graders should not read it as 'non-ECE courses never count'."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "PhD qualifying exam course substitutions",
+  "theme": "Whether a non-ECE department course can substitute for a core course in the qualifying exam prerequisites.",
+  "tests": "Substituting unlisted core/elective courses for PhD QE prerequisites requires ECE Graduate Program Office approval, and substitutions must be Rutgers ECE (332) courses; courses from other departments (e.g., CS 198) are not allowed.",
+  "skill": "apply a rule to a case",
+  "text": "PhD qualifying exam course substitutions. Whether a non-ECE department course can substitute for a core course in the qualifying exam prerequisites. Tests: Substituting unlisted core/elective courses for PhD QE prerequisites requires ECE Graduate Program Office approval, and substitutions must be Rutgers ECE (332) courses; courses from other departments (e.g., CS 198) are not allowed. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000027",
+  "my_answer": "No. 198:536 is not on the Machine Learning PhD core list (C.5), so using it would be a substitution with an unlisted course. Section 4.1 says such substitutions need prior Graduate Program Office approval and must be Rutgers ECE courses; 198:536 is a Computer Science course. It appears as a core course only under Computational Sensing (C.4), and the question rules out a cross-cutting plan.",
+  "pages": [
+   19,
+   44,
+   47,
+   48
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

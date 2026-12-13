@@ -1,0 +1,234 @@
+{
+ "question": "Besides what's in the ECE handbook, which university-level graduate school's policies am I also responsible for following as an ECE grad student?",
+ "answer": "The Rutgers School of Graduate Studies (SGS). The handbook states that ECE graduate students must also follow SGS policies, and it points students to the SGS website (grad.rutgers.edu) for SGS's general policies and procedures.",
+ "key_points": [
+  "Students must also follow the policies of the Rutgers School of Graduate Studies (SGS)"
+ ],
+ "evidence": [
+  {
+   "page": 6,
+   "quote": "Note that students in the graduate program must also adhere to the policies of the Rutgers School of Graduate Studies (SGS).",
+   "found_pages": [
+    6
+   ]
+  }
+ ],
+ "sections": [
+  "1"
+ ],
+ "topic": "SGS policy applicability",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "incoming MS student",
+ "id": "q000197",
+ "status": "rejected",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:58:04",
+ "source": {
+  "focus_pages": [
+   4,
+   6
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 4-6",
+   "at": "2026-12-12T20:58:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T20:58:43",
+   "version": {
+    "id": "q000197",
+    "question": "As an ECE grad student, are the ECE department's own rules the only academic policies I have to follow, or does another university body's policy apply to me too?",
+    "answer": "Another body's policies also apply. ECE graduate students must follow the policies of the Rutgers School of Graduate Studies (SGS) in addition to the ECE Graduate Program's policies.",
+    "key_points": [
+     "Students must also follow the policies of the Rutgers School of Graduate Studies (SGS)"
+    ],
+    "evidence": [
+     {
+      "page": 6,
+      "quote": "Note that students in the graduate program must also adhere to the policies of the Rutgers School of Graduate Studies (SGS).",
+      "found_pages": [
+       6
+      ]
+     }
+    ],
+    "sections": [
+     "1"
+    ],
+    "topic": "SGS policy applicability",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "incoming MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000197",
+     "answer": "No. The ECE department's rules are not the only ones that apply. You must also follow the policies of the Rutgers School of Graduate Studies (SGS). Immigration matters for international students are handled by Rutgers Global. You must also follow the Rutgers–New Brunswick Academic Integrity Policy, and breaches can lead to expulsion.",
+     "pages": [
+      6,
+      28
+     ],
+     "confidence": "high",
+     "notes": "The question says 'another university body'. SGS is the clearest answer, but Rutgers Global and the academic integrity policy are also mentioned."
+    },
+    "fact_checker": {
+     "id": "q000197",
+     "my_answer": "No. ECE graduate students must also follow the policies of the Rutgers School of Graduate Studies (SGS), not only the ECE program's rules.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000197",
+     "scores": {
+      "clarity": 2,
+      "realism": 2,
+      "value": 2
+     },
+     "issues": [
+      "Question is leading: it hints that another body's policy applies, and the answer is nearly given away.",
+      "Ambiguous scope: 'another university body' could mean SGS, Rutgers Global (immigration), or the Rutgers-NB academic integrity policy. The handbook names all three, but the reference answer and key points credit only SGS.",
+      "Unnatural phrasing and low advising value; it reads as a reading-comprehension check on one sentence."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite it neutrally and with a single gradeable target, e.g. 'Besides what's in the ECE handbook, which university-level graduate school's policies am I also responsible for following as an ECE grad student?' Then accept SGS as the key point. If the Rutgers Global (immigration) and academic integrity policies are meant to count, add them to the answer and key points. Otherwise keep the question narrow.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Rewrote the question in neutral terms and narrowed it to a 'university-level graduate school' as the reviewer suggested. It no longer hints at the answer, and it can no longer be read as asking about Rutgers Global or the academic integrity policy. SGS is the single gradeable target. The answer now leads with SGS.",
+   "at": "2026-12-12T20:59:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: reject",
+   "at": "2026-12-12T20:59:27",
+   "version": {
+    "id": "q000197",
+    "question": "Besides what's in the ECE handbook, which university-level graduate school's policies am I also responsible for following as an ECE grad student?",
+    "answer": "The Rutgers School of Graduate Studies (SGS). The handbook states that ECE graduate students must also follow SGS policies, and it points students to the SGS website (grad.rutgers.edu) for SGS's general policies and procedures.",
+    "key_points": [
+     "Students must also follow the policies of the Rutgers School of Graduate Studies (SGS)"
+    ],
+    "evidence": [
+     {
+      "page": 6,
+      "quote": "Note that students in the graduate program must also adhere to the policies of the Rutgers School of Graduate Studies (SGS).",
+      "found_pages": [
+       6
+      ]
+     }
+    ],
+    "sections": [
+     "1"
+    ],
+    "topic": "SGS policy applicability",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "incoming MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000197",
+     "answer": "The Rutgers School of Graduate Studies (SGS). ECE grad students must follow SGS policies in addition to the ECE handbook; the handbook points to https://grad.rutgers.edu for SGS general policies and procedures. (Immigration matters for international students are handled by Rutgers Global, which is separate from SGS.) SGS also gives final admission approval, confers degrees, and sets thesis/dissertation style rules.",
+     "pages": [
+      6,
+      7,
+      11,
+      25
+     ],
+     "confidence": "high",
+     "notes": "Question asks for a 'university-level graduate school'; the answer is SGS. Rutgers Global is mentioned too but is not a graduate school."
+    },
+    "fact_checker": {
+     "id": "q000197",
+     "my_answer": "You must also follow the policies of the Rutgers School of Graduate Studies (SGS); the handbook points to grad.rutgers.edu for its general policies and procedures.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000197",
+     "scores": {
+      "clarity": 3,
+      "realism": 2,
+      "value": 1
+     },
+     "issues": [
+      "Low-value trivia: the answer is a single organizational name and tests no advising policy or reasoning.",
+      "Awkward phrasing ('which university-level graduate school's policies'); a real student would not ask it this way.",
+      "The answer adds a URL pointer, which is the kind of detail the benchmark should not test.",
+      "The question is vague about scope: it never says which kind of policies the student is asking about."
+     ],
+     "verdict": "reject",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "quality reviewer: [\"Low-value trivia: the answer is a single organizational name and tests no advising policy or reasoning.\", \"Awkward phrasing ('which university-level graduate school's policies'); a real student would not ask it this way.\", \"The answer adds a URL pointer, which is the kind of detail the benchmark should not test.\", \"The question is vague about scope: it never says which kind of policies the stude",
+   "at": "2026-12-12T20:59:27"
+  }
+ ],
+ "updated": "2026-12-12T20:59:27",
+ "reviews": {
+  "solver": {
+   "id": "q000197",
+   "answer": "The Rutgers School of Graduate Studies (SGS). ECE grad students must follow SGS policies in addition to the ECE handbook; the handbook points to https://grad.rutgers.edu for SGS general policies and procedures. (Immigration matters for international students are handled by Rutgers Global, which is separate from SGS.) SGS also gives final admission approval, confers degrees, and sets thesis/dissertation style rules.",
+   "pages": [
+    6,
+    7,
+    11,
+    25
+   ],
+   "confidence": "high",
+   "notes": "Question asks for a 'university-level graduate school'; the answer is SGS. Rutgers Global is mentioned too but is not a graduate school."
+  },
+  "fact_checker": {
+   "id": "q000197",
+   "my_answer": "You must also follow the policies of the Rutgers School of Graduate Studies (SGS); the handbook points to grad.rutgers.edu for its general policies and procedures.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000197",
+   "scores": {
+    "clarity": 3,
+    "realism": 2,
+    "value": 1
+   },
+   "issues": [
+    "Low-value trivia: the answer is a single organizational name and tests no advising policy or reasoning.",
+    "Awkward phrasing ('which university-level graduate school's policies'); a real student would not ask it this way.",
+    "The answer adds a URL pointer, which is the kind of detail the benchmark should not test.",
+    "The question is vague about scope: it never says which kind of policies the student is asking about."
+   ],
+   "verdict": "reject",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ }
+}

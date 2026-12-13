@@ -1,0 +1,289 @@
+{
+ "question": "I'm continuing in the BS/MS program. Senior year I took a graduate course that wasn't used for my BS degree. To transfer it to my MS, what proof do I need that it's unused, and is there a time limit on getting that proof?",
+ "answer": "You need a screenshot from your Degree Navigator showing the credits as \"unused,\" submitted with your transfer request. There is a time limit: save a copy of your Degree Navigator page within three semesters after graduating from the BS program, or the record may be deleted.",
+ "key_points": [
+  "Provide a Degree Navigator screenshot showing the credits as unused",
+  "Save the Degree Navigator page within three semesters after BS graduation, or the record may be deleted"
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "BS/MS students should provide a screenshot from the Degree Navigator, showing the “unused” credits for their undergraduate degree.",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 57,
+   "quote": "Students must save a copy of their degree navigator page within three semesters after graduating from the BS program to avoid record deletion.",
+   "found_pages": [
+    57
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix F.1",
+  "7"
+ ],
+ "topic": "BS/MS transfer documentation",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "BS/MS student",
+ "id": "q000013",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:15:07",
+ "source": {
+  "focus_pages": [
+   55,
+   57
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 55-57",
+   "at": "2026-12-12T20:15:07"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T20:16:11",
+   "version": {
+    "id": "q000013",
+    "question": "I got my BS in May and I'm continuing in the BS/MS program. Senior year I took a graduate course that wasn't used for my BS degree. To transfer it to my MS, what proof do I need that it's unused, is there a time limit on getting that proof, and who approves the transfer?",
+    "answer": "You need a screenshot of your Degree Navigator showing the credits as \"unused,\" submitted with the Transfer of Credit Application. Save a copy of your Degree Navigator page within three semesters after your BS graduation, because the record can be deleted after that. The ECE Graduate Program Office gives initial approval, and the School of Graduate Studies gives final approval.",
+    "key_points": [
+     "Provide a Degree Navigator screenshot showing the credits as unused",
+     "Save the Degree Navigator page within three semesters after BS graduation, or the record may be deleted",
+     "Submit the Transfer of Credit Application to the ECE Graduate Program Office for initial approval",
+     "The School of Graduate Studies gives final approval"
+    ],
+    "evidence": [
+     {
+      "page": 57,
+      "quote": "Students must save a copy of their degree navigator page within three semesters after graduating from the BS program to avoid record deletion.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "BS/MS students should provide a screenshot from the Degree Navigator, showing the “unused” credits for their undergraduate degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Once filled out, it should be submitted to the ECE Graduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for final approval.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix F.1",
+     "7"
+    ],
+    "topic": "BS/MS transfer documentation",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000013",
+     "answer": "You need a screenshot of your Degree Navigator page showing the course as 'unused' for your undergraduate degree, together with official transcripts from Rutgers and your Transfer of Credit Application. Save a copy of your Degree Navigator page within three semesters after graduating from the BS program, or the record may be deleted. The ECE Graduate Program Office approves first, then the School of Graduate Studies gives final approval.",
+     "pages": [
+      26,
+      27,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says BS/MS students can transfer any number of Rutgers graduate courses not counted toward the BS. The General Policies say credits are eligible only after 9 graduate credits at Rutgers with B or higher, and that transferred courses need a B or better. Whether the 9-credit rule applies to BS/MS students is not stated explicitly. The three-semester window is a record-retention deadline, not a transfer deadline."
+    },
+    "fact_checker": {
+     "id": "q000013",
+     "my_answer": "Provide a Degree Navigator screenshot showing the credits as 'unused' with the Transfer of Credit Application, save your Degree Navigator page within three semesters after BS graduation to avoid record deletion, and expect initial approval from the ECE Graduate Program Office and final approval from the School of Graduate Studies.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The general rule that transfers are eligible only after 9 Rutgers graduate credits with B or higher (p.26) concerns eligibility timing, which the question does not ask about. Transcripts (p.27) are also required, but they are not proof that the credits are unused. Neither omission makes the answer wrong for this asker."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000013",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question bundles three sub-questions (proof, time limit, approver), which exceeds the two-part limit.",
+      "The difficulty 'hard' is overstated. The answer is a lookup across two passages (the transfer procedure and the BS/MS guidelines).",
+      "The detail 'I got my BS in May' is not needed for the answer."
+     ],
+     "verdict": "revise",
+     "fix": "Drop the 'who approves the transfer' part. Ask only about the proof needed and the time limit on obtaining it, which are the two parts that combine separate passages. Remove the approval key point and the approval sentence from the answer. Set the difficulty to medium.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: I removed the 'who approves the transfer' sub-question, along with its answer sentence, key points, and evidence, so the question has two parts. I dropped the unneeded 'I got my BS in May' detail and lowered the difficulty from hard to medium.",
+   "at": "2026-12-12T20:16:44"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:17:29",
+   "version": {
+    "id": "q000013",
+    "question": "I'm continuing in the BS/MS program. Senior year I took a graduate course that wasn't used for my BS degree. To transfer it to my MS, what proof do I need that it's unused, and is there a time limit on getting that proof?",
+    "answer": "You need a screenshot from your Degree Navigator showing the credits as \"unused,\" submitted with your transfer request. There is a time limit: save a copy of your Degree Navigator page within three semesters after graduating from the BS program, or the record may be deleted.",
+    "key_points": [
+     "Provide a Degree Navigator screenshot showing the credits as unused",
+     "Save the Degree Navigator page within three semesters after BS graduation, or the record may be deleted"
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "BS/MS students should provide a screenshot from the Degree Navigator, showing the “unused” credits for their undergraduate degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 57,
+      "quote": "Students must save a copy of their degree navigator page within three semesters after graduating from the BS program to avoid record deletion.",
+      "found_pages": [
+       57
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix F.1",
+     "7"
+    ],
+    "topic": "BS/MS transfer documentation",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000013",
+     "answer": "You need a Degree Navigator screenshot or page showing the course as 'unused' for your undergraduate degree, submitted with the Transfer of Credit Application and transcripts. Yes, there is a time limit: save a copy of your Degree Navigator page within three semesters after graduating from the BS program, or the record may be deleted. Graduate courses taken as an undergraduate are transferable if they were not used for the BS requirements.",
+     "pages": [
+      26,
+      27,
+      57
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether the three-semester count includes summer terms."
+    },
+    "fact_checker": {
+     "id": "q000013",
+     "my_answer": "Submit a Degree Navigator screenshot showing the credits as 'unused' (p.27). You must save a copy of your Degree Navigator page within three semesters after graduating from the BS program to avoid record deletion (p.57).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000013",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The phrase 'is there a time limit' hints that a deadline exists. This is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:17:29"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:18:27"
+  }
+ ],
+ "updated": "2026-12-12T20:18:27",
+ "reviews": {
+  "solver": {
+   "id": "q000013",
+   "answer": "You need a Degree Navigator screenshot or page showing the course as 'unused' for your undergraduate degree, submitted with the Transfer of Credit Application and transcripts. Yes, there is a time limit: save a copy of your Degree Navigator page within three semesters after graduating from the BS program, or the record may be deleted. Graduate courses taken as an undergraduate are transferable if they were not used for the BS requirements.",
+   "pages": [
+    26,
+    27,
+    57
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether the three-semester count includes summer terms."
+  },
+  "fact_checker": {
+   "id": "q000013",
+   "my_answer": "Submit a Degree Navigator screenshot showing the credits as 'unused' (p.27). You must save a copy of your Degree Navigator page within three semesters after graduating from the BS program to avoid record deletion (p.57).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000013",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The phrase 'is there a time limit' hints that a deadline exists. This is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "BS/MS transfer documentation: Degree Navigator unused credits",
+  "theme": "The proof required that undergraduate graduate-level credits were unused for the BS, and the deadline for preserving that record.",
+  "tests": "BS/MS students must submit a Degree Navigator screenshot showing the credits as 'unused' with the transfer request. A copy of the Degree Navigator page must be saved within three semesters after BS graduation, or the record may be deleted.",
+  "skill": "combine two rules",
+  "text": "BS/MS transfer documentation: Degree Navigator unused credits. The proof required that undergraduate graduate-level credits were unused for the BS, and the deadline for preserving that record. Tests: BS/MS students must submit a Degree Navigator screenshot showing the credits as 'unused' with the transfer request. A copy of the Degree Navigator page must be saved within three semesters after BS graduation, or the record may be deleted. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000013",
+  "my_answer": "Submit a Degree Navigator screenshot showing the credits as \"unused\" for the undergraduate degree with the Transfer of Credit Application. Graduate-level courses taken during undergraduate study are transferable if they were not used for BS requirements, and this is verified through Degree Navigator. The student must save a copy of the Degree Navigator page within three semesters after graduating from the BS program to avoid record deletion.",
+  "pages": [
+   26,
+   27,
+   57
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

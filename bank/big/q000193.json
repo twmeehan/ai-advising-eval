@@ -1,0 +1,408 @@
+{
+ "question": "I'm a PhD student specializing in Computer Engineering. I transferred in credit for a Computer Architecture course from my previous MS, and it was approved as equivalent to 332:563. Can that count as one of the core courses I need for the qualifying exam? If not, what replacement mix does the handbook allow me to take instead?",
+ "answer": "No. In Computer Engineering, transfer credits cannot be used toward the qualifying exam course requirement. The handbook instead lets you replace that core with an additional Restricted Elective. With transfer credit for 1 Core course, you can take 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective course.",
+ "key_points": [
+  "The transferred course cannot count toward the qualifying exam requirement",
+  "Permitted alternative mix: 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective"
+ ],
+ "evidence": [
+  {
+   "page": 49,
+   "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these credits cannot be used towards the Qualifying Exam requirement.",
+   "found_pages": [
+    49,
+    51
+   ]
+  },
+  {
+   "page": 49,
+   "quote": "However, students can replace them with additional Restricted Elective courses.",
+   "found_pages": [
+    49,
+    51
+   ]
+  },
+  {
+   "page": 49,
+   "quote": "A student with transfer credit for 1 Core course can take 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective course.",
+   "found_pages": [
+    49,
+    51
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix C.7"
+ ],
+ "topic": "Transfer credits and qualifying exam",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "Computer Engineering PhD student",
+ "id": "q000193",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:52:30",
+ "source": {
+  "focus_pages": [
+   25,
+   27
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 25-27",
+   "at": "2026-12-12T20:52:30"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T20:54:32",
+   "version": {
+    "id": "q000193",
+    "question": "I'm a PhD student specializing in Computer Engineering. I transferred in credit for a Computer Architecture course from my previous MS, and it was approved as equivalent to 332:563. Can that count as one of the core courses I need for the qualifying exam? If not, what mix of courses do I need now?",
+    "answer": "No. In Computer Engineering, transfer credits cannot be used toward the qualifying exam course requirement. You can replace that core course with an additional Restricted Elective. Your five courses would then be 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective. You need a B+ or higher in the math elective.",
+    "key_points": [
+     "The transferred course cannot count toward the qualifying exam requirement",
+     "Required mix: 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective",
+     "The math elective requires a grade of B+ or higher"
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "PhD students can transfer up to 24 graduate course credits from another institution, usually stemming from the student’s MS degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these credits cannot be used towards the Qualifying Exam requirement.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "A student with transfer credit for 1 Core course can take 2 Core courses, 2 Restricted Elective courses, and",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "Additionally, students must attain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "Appendix C.7"
+    ],
+    "topic": "Transfer credits and qualifying exam",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "Computer Engineering PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000193",
+     "answer": "No. Transferred credit cannot be used toward the qualifying exam course requirement, even for a course approved as equivalent to 332:563. With transfer credit for 1 core course, Computer Engineering requires 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective course. The combined GPA of the Core and Restricted Elective courses must be at least 3.75, and the math elective needs a B+ or higher.",
+     "pages": [
+      49,
+      50
+     ],
+     "confidence": "high",
+     "notes": "Computer Engineering is one of the two areas (with Electronic Devices, Circuits and Systems) that uses the 3 Core + 1 Restricted Elective + 1 Math structure. Other areas use 4 Core + 1 Math, which differs from the general description in Section 4.1."
+    },
+    "fact_checker": {
+     "id": "q000193",
+     "my_answer": "No. Transfer credits can't count toward the Computer Engineering qualifying-exam requirement, so you take 2 Core, 2 Restricted Elective and 1 Restricted Mathematics Elective; the four Core/Restricted Elective courses need a combined GPA of at least 3.75, and the math elective needs a B+ or higher.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The answer states the B+ math-elective grade but leaves out the companion grade condition in C.7 (p. 49): 'The combined GPA of the three Core and the Restricted Elective courses must be at least 3.75.' Naming one grade condition and not the other suggests B+ is the only grade requirement. The blind solver included the 3.75 GPA."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the last sentence of the reference answer with: 'The 2 Core and 2 Restricted Elective courses need a combined GPA of at least 3.75, and the math elective needs a B+ or higher.' Change key point 3 to: 'Combined GPA of at least 3.75 across the Core/Restricted Elective courses, and B+ or higher in the math elective.' Add an evidence quote from p. 49: 'The combined GPA of the three Core and the Restricted Elective courses must be at least 3.75.' The p. 27 quote about the 24-credit transfer cap is not needed and can be dropped. Alternative fix: delete the B+ sentence and key point 3 entirely, so the answer covers only the course mix."
+    },
+    "quality": {
+     "id": "q000193",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer comes from a single passage (the transfer-credit paragraph for Computer Engineering), so 'multi_hop' is the wrong label. It is a scenario.",
+      "The question asks for the mix of courses, but the answer and a key point also require the B+ grade on the math elective, which goes beyond what was asked."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the B+ sentence from the answer and the third key point, so the answer covers only (a) the transferred course cannot count and (b) the 2 Core + 2 Restricted Elective + 1 Restricted Mathematics Elective mix. Relabel as scenario with medium difficulty.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the B+ sentence and its key point so the answer covers only what was asked: whether the course counts, and the course mix. Both reviewers accepted this fix, and it means the answer no longer states one grade condition while omitting the 3.75 GPA condition. Dropped the unneeded p.27 quote. Added a quote about replacing the course with Restricted Electives. Relabeled the item as a m",
+   "at": "2026-12-12T20:55:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T20:55:56",
+   "version": {
+    "id": "q000193",
+    "question": "I'm a PhD student specializing in Computer Engineering. I transferred in credit for a Computer Architecture course from my previous MS, and it was approved as equivalent to 332:563. Can that count as one of the core courses I need for the qualifying exam? If not, what mix of courses do I need now?",
+    "answer": "No. In Computer Engineering, transfer credits cannot be used toward the qualifying exam course requirement. You can replace that core course with an additional Restricted Elective. Your five courses would then be 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective.",
+    "key_points": [
+     "The transferred course cannot count toward the qualifying exam requirement",
+     "Required mix: 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective"
+    ],
+    "evidence": [
+     {
+      "page": 49,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these credits cannot be used towards the Qualifying Exam requirement.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "However, students can replace them with additional Restricted Elective courses.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "A student with transfer credit for 1 Core course can take 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.7"
+    ],
+    "topic": "Transfer credits and qualifying exam",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Computer Engineering PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000193",
+     "answer": "No. Transfer credit for a prerequisite course cannot be used toward the qualifying exam requirement. Since you have transfer credit for 1 core course (332:563), you must take 2 core courses, 2 restricted elective courses, and 1 restricted mathematics elective course. The combined GPA of the core and restricted elective courses must be at least 3.75, and the math elective needs a grade of B+ or higher. The core list is 332:534, 543, 560, 563, 565, 566, 567, 573. Taking 332:563 itself again at Rutgers would count as a core course.",
+     "pages": [
+      49,
+      50
+     ],
+     "confidence": "high",
+     "notes": "The handbook states the rule for Computer Engineering explicitly, including the 1-core-transfer scenario. Appendix C.7 lists Machine Vision as '322:561', a typo for 332:561. The handbook does not say whether you may retake the transferred course itself for qualifying purposes, though the 'replace them with additional Restricted Elective courses' wording suggests the intended route is the alternate mix."
+    },
+    "fact_checker": {
+     "id": "q000193",
+     "my_answer": "No, the transferred course cannot count toward the CE qualifying-exam requirement. You may instead take 2 Core, 2 Restricted Elective and 1 Restricted Mathematics Elective courses, or still complete the standard 3 Core + 1 Restricted Elective + 1 Math mix with other courses.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says 'Your five courses would then be 2 Core, 2 Restricted Elective...', and key point 2 calls this the 'Required mix'. The handbook (p.49) is permissive: students 'can replace them with additional Restricted Elective courses' and 'can take 2 Core courses, 2 Restricted Elective courses...'. This is an allowed alternative, not a mandate. The standard 3 Core + 1 Restricted Elective + 1 Math mix, using other Rutgers courses, still satisfies the base requirement.",
+      "The blind solver's claim that retaking 332:563 at Rutgers would count is not supported by the handbook. Do not add it."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The answer presents an optional replacement as the only path, which is misleading."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the last two sentences of the answer to: 'You may replace that core with an additional Restricted Elective, i.e., take 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective courses (or still complete 3 other Core courses, 1 Restricted Elective, and 1 Math Elective).' Change key point 2 to: 'Permitted alternative mix: 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective.' Optionally soften the question's 'what mix of courses do I need now?' to 'what mix of courses can I take instead?'"
+    },
+    "quality": {
+     "id": "q000193",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The scenario is specific and the answer is correct, with 563 being a Computer Engineering core course. The answer is concise."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The reviewer said the answer presented an optional replacement as mandatory. I narrowed the question to ask what replacement the handbook allows, rather than what mix is 'needed'. I reworded the answer to say the 2 Core / 2 Restricted Elective / 1 Math mix is permitted ('can'), not required. I relabeled key point 2 as a permitted alternative. I did not add the unsupported claim about reta",
+   "at": "2026-12-12T20:56:06"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:56:18",
+   "version": {
+    "id": "q000193",
+    "question": "I'm a PhD student specializing in Computer Engineering. I transferred in credit for a Computer Architecture course from my previous MS, and it was approved as equivalent to 332:563. Can that count as one of the core courses I need for the qualifying exam? If not, what replacement mix does the handbook allow me to take instead?",
+    "answer": "No. In Computer Engineering, transfer credits cannot be used toward the qualifying exam course requirement. The handbook instead lets you replace that core with an additional Restricted Elective. With transfer credit for 1 Core course, you can take 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective course.",
+    "key_points": [
+     "The transferred course cannot count toward the qualifying exam requirement",
+     "Permitted alternative mix: 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective"
+    ],
+    "evidence": [
+     {
+      "page": 49,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these credits cannot be used towards the Qualifying Exam requirement.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "However, students can replace them with additional Restricted Elective courses.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "A student with transfer credit for 1 Core course can take 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.7"
+    ],
+    "topic": "Transfer credits and qualifying exam",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Computer Engineering PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000193",
+     "answer": "No. For the Computer Engineering PhD qualifying exam, transfer credit cannot be used toward the prerequisite courses, so the transferred Computer Architecture course (equivalent to 332:563, a Core course) cannot count as one of your 3 Core courses. You can replace it with an additional Restricted Elective. With transfer credit for 1 Core course, you take 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective course (5 courses total). The combined GPA of the Core and Restricted Elective courses (4 courses) must be at least 3.75, and the Restricted Mathematics Elective needs a grade of B+ or higher. Core options include 332:534, 543, 560, 565, 566, 567, 573 (and 563 itself, if you wanted to retake it, though the transfer credit rule suggests you replace it). Restricted Electives: 332:516, 518, 530, 544, 561 (printed as 322:561), 579. Math electives: any 640:5xx, 642:5xx, or 960:5xx course.",
+     "pages": [
+      49,
+      50
+     ],
+     "confidence": "high",
+     "notes": "Minor points: Appendix C.7 lists Machine Vision as '322:561' (typo for 332:561). Handbook does not say explicitly whether you could retake 332:563 itself; it only says transferred credits can't be used and may be replaced with additional Restricted Electives. Also, Section 7 says PhD students may transfer up to 24 credits, but the transfer is only barred for qualifying-exam prerequisite purposes."
+    },
+    "fact_checker": {
+     "id": "q000193",
+     "my_answer": "No; under Appendix C.7, transfer credits cannot count toward the Computer Engineering qualifying-exam prerequisites, but they can be replaced with additional Restricted Electives, so with one transferred Core you take 2 Core, 2 Restricted Elective and 1 Restricted Mathematics Elective course.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000193",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The scenario is a direct application of a single passage (Computer Engineering PhD qualifying exam rules): transferred credit is excluded, and the handbook lists the replacement mix for 1 transferred core course. It needs little reasoning, so 'medium' overstates the difficulty.",
+      "The answer's second sentence ('replace that core with an additional Restricted Elective') partly repeats the mix in the third sentence. This is minor and the answer is still under 80 words.",
+      "The phrase 'what replacement mix does the handbook allow' hints that a replacement mix exists. It does not give away the specific numbers, so this is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-12T20:56:18"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:57:05"
+  }
+ ],
+ "updated": "2026-12-12T20:57:05",
+ "reviews": {
+  "solver": {
+   "id": "q000193",
+   "answer": "No. For the Computer Engineering PhD qualifying exam, transfer credit cannot be used toward the prerequisite courses, so the transferred Computer Architecture course (equivalent to 332:563, a Core course) cannot count as one of your 3 Core courses. You can replace it with an additional Restricted Elective. With transfer credit for 1 Core course, you take 2 Core courses, 2 Restricted Elective courses, and 1 Restricted Mathematics Elective course (5 courses total). The combined GPA of the Core and Restricted Elective courses (4 courses) must be at least 3.75, and the Restricted Mathematics Elective needs a grade of B+ or higher. Core options include 332:534, 543, 560, 565, 566, 567, 573 (and 563 itself, if you wanted to retake it, though the transfer credit rule suggests you replace it). Restricted Electives: 332:516, 518, 530, 544, 561 (printed as 322:561), 579. Math electives: any 640:5xx, 642:5xx, or 960:5xx course.",
+   "pages": [
+    49,
+    50
+   ],
+   "confidence": "high",
+   "notes": "Minor points: Appendix C.7 lists Machine Vision as '322:561' (typo for 332:561). Handbook does not say explicitly whether you could retake 332:563 itself; it only says transferred credits can't be used and may be replaced with additional Restricted Electives. Also, Section 7 says PhD students may transfer up to 24 credits, but the transfer is only barred for qualifying-exam prerequisite purposes."
+  },
+  "fact_checker": {
+   "id": "q000193",
+   "my_answer": "No; under Appendix C.7, transfer credits cannot count toward the Computer Engineering qualifying-exam prerequisites, but they can be replaced with additional Restricted Electives, so with one transferred Core you take 2 Core, 2 Restricted Elective and 1 Restricted Mathematics Elective course.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000193",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The scenario is a direct application of a single passage (Computer Engineering PhD qualifying exam rules): transferred credit is excluded, and the handbook lists the replacement mix for 1 transferred core course. It needs little reasoning, so 'medium' overstates the difficulty.",
+    "The answer's second sentence ('replace that core with an additional Restricted Elective') partly repeats the mix in the third sentence. This is minor and the answer is still under 80 words.",
+    "The phrase 'what replacement mix does the handbook allow' hints that a replacement mix exists. It does not give away the specific numbers, so this is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "label": {
+  "category": "PhD qualifying exam course requirements (Computer Engineering)",
+  "theme": "Whether a transferred core course counts toward the Computer Engineering qualifying exam course requirement and the allowed substitute course mix.",
+  "tests": "Transfer credits for prerequisite/core courses cannot count toward the Qualifying Exam requirement; they may be replaced by additional Restricted Electives; with transfer credit for 1 Core, take 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective.",
+  "skill": "apply a rule to a case, lookup substitution formula",
+  "text": "PhD qualifying exam course requirements (Computer Engineering). Whether a transferred core course counts toward the Computer Engineering qualifying exam course requirement and the allowed substitute course mix. Tests: Transfer credits for prerequisite/core courses cannot count toward the Qualifying Exam requirement; they may be replaced by additional Restricted Electives; with transfer credit for 1 Core, take 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective. Skill: apply a rule to a case, lookup substitution formula."
+ },
+ "audit": {
+  "id": "q000193",
+  "my_answer": "No. For Computer Engineering, transfer credits for prerequisite courses cannot be used towards the Qualifying Exam requirement, but they can be replaced with additional Restricted Electives. With transfer credit for 1 Core course, the student takes 2 Core courses, 2 Restricted Elective courses and 1 Restricted Mathematics Elective course.",
+  "pages": [
+   49
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

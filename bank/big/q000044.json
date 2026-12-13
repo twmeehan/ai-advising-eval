@@ -1,0 +1,295 @@
+{
+ "question": "I'm an ECE PhD student. I've completed 42 credits of graduate coursework and haven't taken any 701/702 research credits yet. I don't plan to take any more courses. What is the minimum total number of dissertation research credits (701/702) I need to reach the degree's credit total?",
+ "answer": "30 research credits. The PhD requires at least 72 credits: at least 36 from coursework, at least 24 from dissertation research (16:332:701/702), and the remaining 12 from either. Coursework may run from 36 to 48 credits, so your 42 coursework credits count. That leaves 72 − 42 = 30 credits, all of which must come from research. This exceeds the 24-credit research minimum.",
+ "key_points": [
+  "30 research credits",
+  "The PhD requires a minimum of 72 total credits",
+  "At least 24 credits must be dissertation research (701/702)"
+ ],
+ "evidence": [
+  {
+   "page": 18,
+   "quote": "students are required to complete a minimum of 72 credits while maintaining a grade point average (GPA) of at least 3.5.",
+   "found_pages": [
+    18
+   ]
+  },
+  {
+   "page": 18,
+   "quote": "a minimum of 36 should come from graduate coursework and 24 should be attributed to dissertation research (course codes 16:332:701 and 16:332:702). The remaining 12 credits can be sourced from either further graduate coursework or dissertation research.",
+   "found_pages": [
+    18
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "PhD students in the ECE Graduate Program have considerable latitude in choosing their graduate coursework, ranging between 36 to 48 credits, in consultation with their research advisor.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4",
+  "4.1"
+ ],
+ "topic": "PhD credit distribution",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "PhD student",
+ "id": "q000044",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:22:22",
+ "source": {
+  "focus_pages": [
+   16,
+   18
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 16-18",
+   "at": "2026-12-12T20:22:22"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T20:23:33",
+   "version": {
+    "id": "q000044",
+    "question": "I'm an ECE PhD student and I've completed 42 credits of graduate coursework. I don't plan to take any more courses. What is the minimum number of dissertation research credits (701/702) I still need to reach the degree's credit total?",
+    "answer": "30 research credits. The PhD requires at least 72 credits: at least 36 from coursework, at least 24 from dissertation research (16:332:701/702), and the remaining 12 from either. Your 42 coursework credits leave 72 − 42 = 30 credits, all of which must come from research. You must also maintain a GPA of at least 3.5.",
+    "key_points": [
+     "30 research credits",
+     "The PhD requires a minimum of 72 total credits",
+     "At least 24 credits must be dissertation research (701/702)"
+    ],
+    "evidence": [
+     {
+      "page": 18,
+      "quote": "students are required to complete a minimum of 72 credits while maintaining a grade point average (GPA) of at least 3.5.",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 18,
+      "quote": "a minimum of 36 should come from graduate coursework and 24 should be attributed to dissertation research (course codes 16:332:701 and 16:332:702). The remaining 12 credits can be sourced from either further graduate coursework or dissertation research.",
+      "found_pages": [
+       18
+      ]
+     }
+    ],
+    "sections": [
+     "4",
+     "4.1"
+    ],
+    "topic": "PhD credit distribution",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000044",
+     "answer": "You need at least 30 research credits. The PhD requires 72 total credits, with at least 36 from graduate coursework and at least 24 from dissertation research (701/702). The 12 remaining credits can come from either source. With 42 coursework credits and no more courses, 72 - 42 = 30 research credits. The 24-credit research minimum alone is not enough to reach 72.",
+     "pages": [
+      18,
+      19
+     ],
+     "confidence": "high",
+     "notes": "Assumes all 42 credits count as graduate coursework. The handbook says coursework can run 36 to 48 credits. The 3.5 GPA requirement also applies."
+    },
+    "fact_checker": {
+     "id": "q000044",
+     "my_answer": "30 research credits in total (72 − 42); this exceeds the 24-credit research minimum, and 42 coursework credits is within the allowed 36–48 range (pp.18–19).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'You must also maintain a GPA of at least 3.5' is correct (p.18) but not asked about. It is extraneous grading noise."
+     ],
+     "missing_conditions_or_conflicts": [
+      "'Still need' is ambiguous: if the student has already earned some 701/702 credits, the remaining number is less than 30. The answer gives the total research credits needed, not the remaining ones."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Make the question unambiguous by adding 'and I haven't taken any 701/702 research credits yet', or by asking 'What is the minimum total number of dissertation research credits (701/702) I need…'. Delete the final sentence about the 3.5 GPA from the reference answer. Optionally add the p.19 quote ('ranging between 36 to 48 credits') to show that 42 coursework credits is permitted."
+    },
+    "quality": {
+     "id": "q000044",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer adds a GPA sentence the question did not ask for. It is harmless but could be trimmed."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the question to ask for the minimum TOTAL number of 701/702 credits and to state that no research credits have been taken yet. This removes the ambiguity in 'still need'. Removed the GPA sentence, which the question did not ask about. Added the p.19 quote showing that 42 coursework credits falls within the permitted 36–48 range.",
+   "at": "2026-12-12T20:24:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:24:49",
+   "version": {
+    "id": "q000044",
+    "question": "I'm an ECE PhD student. I've completed 42 credits of graduate coursework and haven't taken any 701/702 research credits yet. I don't plan to take any more courses. What is the minimum total number of dissertation research credits (701/702) I need to reach the degree's credit total?",
+    "answer": "30 research credits. The PhD requires at least 72 credits: at least 36 from coursework, at least 24 from dissertation research (16:332:701/702), and the remaining 12 from either. Coursework may run from 36 to 48 credits, so your 42 coursework credits count. That leaves 72 − 42 = 30 credits, all of which must come from research. This exceeds the 24-credit research minimum.",
+    "key_points": [
+     "30 research credits",
+     "The PhD requires a minimum of 72 total credits",
+     "At least 24 credits must be dissertation research (701/702)"
+    ],
+    "evidence": [
+     {
+      "page": 18,
+      "quote": "students are required to complete a minimum of 72 credits while maintaining a grade point average (GPA) of at least 3.5.",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 18,
+      "quote": "a minimum of 36 should come from graduate coursework and 24 should be attributed to dissertation research (course codes 16:332:701 and 16:332:702). The remaining 12 credits can be sourced from either further graduate coursework or dissertation research.",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "PhD students in the ECE Graduate Program have considerable latitude in choosing their graduate coursework, ranging between 36 to 48 credits, in consultation with their research advisor.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4",
+     "4.1"
+    ],
+    "topic": "PhD credit distribution",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000044",
+     "answer": "You need at least 30 credits of 701/702 research. The PhD requires 72 total credits. With 42 credits of coursework and no other credits planned, 72 - 42 = 30. That satisfies the 24-credit research minimum and uses 6 of the 12 flexible credits for research.",
+     "pages": [
+      18,
+      19
+     ],
+     "confidence": "high",
+     "notes": "The handbook says coursework should total 36-48 credits, so 42 is within range. The 3.5 GPA requirement also applies."
+    },
+    "fact_checker": {
+     "id": "q000044",
+     "my_answer": "At least 30 credits of 701/702, since 72 − 42 = 30, which is above the 24-credit research minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000044",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 3 (24-credit research minimum) is supporting background rather than something the answer must state. It is harmless but not strictly necessary.",
+      "The answer is slightly long, at about 65 words, but still under the limit."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:24:49"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:27:28"
+  }
+ ],
+ "updated": "2026-12-12T20:27:28",
+ "reviews": {
+  "solver": {
+   "id": "q000044",
+   "answer": "You need at least 30 credits of 701/702 research. The PhD requires 72 total credits. With 42 credits of coursework and no other credits planned, 72 - 42 = 30. That satisfies the 24-credit research minimum and uses 6 of the 12 flexible credits for research.",
+   "pages": [
+    18,
+    19
+   ],
+   "confidence": "high",
+   "notes": "The handbook says coursework should total 36-48 credits, so 42 is within range. The 3.5 GPA requirement also applies."
+  },
+  "fact_checker": {
+   "id": "q000044",
+   "my_answer": "At least 30 credits of 701/702, since 72 − 42 = 30, which is above the 24-credit research minimum.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000044",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Key point 3 (24-credit research minimum) is supporting background rather than something the answer must state. It is harmless but not strictly necessary.",
+    "The answer is slightly long, at about 65 words, but still under the limit."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "PhD credit requirements",
+  "theme": "Calculating the minimum dissertation research credits needed given a student's coursework credit total.",
+  "tests": "The PhD requires a minimum of 72 credits: at least 36 coursework credits, at least 24 dissertation research credits (16:332:701/702), and the remaining 12 from either; coursework may range from 36 to 48 credits; with 42 coursework credits, 72 - 42 = 30 research credits are needed.",
+  "skill": "count credits",
+  "text": "PhD credit requirements. Calculating the minimum dissertation research credits needed given a student's coursework credit total. Tests: The PhD requires a minimum of 72 credits: at least 36 coursework credits, at least 24 dissertation research credits (16:332:701/702), and the remaining 12 from either; coursework may range from 36 to 48 credits; with 42 coursework credits, 72 - 42 = 30 research credits are needed. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000044",
+  "my_answer": "30 research credits. The PhD needs at least 72 credits: at least 36 coursework, at least 24 dissertation research (701/702), and the remaining 12 from either (pp. 18-19). With 42 coursework credits (inside the 36-48 range) and no further courses, 72 - 42 = 30 must come from research, which exceeds the 24 minimum.",
+  "pages": [
+   18,
+   19
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

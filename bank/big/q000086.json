@@ -1,0 +1,276 @@
+{
+ "question": "I'm a US citizen taking ECE grad courses as a non-degree student. I've finished 9 credits (three courses, all A's). Next semester I want to take two more 3-credit courses as non-degree before I apply to switch into the MS. Is that allowed?",
+ "answer": "No. A non-degree student can take a maximum of 12 credits, so you can take only one more 3-credit course. Once you have completed 12 graduate credits with at least a B in each, you may apply to transition to matriculated (degree) status.",
+ "key_points": [
+  "Non-degree students may take a maximum of 12 credits, so only 3 more credits (one course) are allowed",
+  "Transition can be requested after completing 12 graduate credits with a minimum grade of B in each"
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree students may apply to transition to matriculated (degree) status.",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 10,
+   "quote": "Importantly, a maximum of 12 credits can be undertaken as a non-degree student.",
+   "found_pages": [
+    10
+   ]
+  }
+ ],
+ "sections": [
+  "2.5"
+ ],
+ "topic": "Non-degree credit cap",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-degree student",
+ "id": "q000086",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:31:21",
+ "source": {
+  "focus_pages": [
+   1,
+   3
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 1-3",
+   "at": "2026-12-12T20:31:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T20:33:17",
+   "version": {
+    "id": "q000086",
+    "question": "I'm a US citizen taking ECE grad courses as a non-degree student. I've finished 9 credits (three courses, all A's). Next semester I want to take two more 3-credit courses as non-degree before I apply to switch into the MS. Is that allowed?",
+    "answer": "No. A non-degree student can take a maximum of 12 credits, so you can take only one more 3-credit course. Once you have completed 12 graduate credits with at least a B in each, you may apply to transition to matriculated (degree) status. The same admission criteria as for standard degree students apply.",
+    "key_points": [
+     "Non-degree students may take a maximum of 12 credits, so only 3 more credits are allowed",
+     "Transition can be requested after completing 12 graduate credits with a minimum grade of B in each",
+     "Admission criteria for the transition are the same as for standard degree students"
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree students may apply to transition to matriculated (degree) status.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Importantly, a maximum of 12 credits can be undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "The admission criteria for non-matriculated students transitioning to regular degree programs align with those for standard degree students.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree credit cap",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "non-degree student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000086",
+     "answer": "No, not beyond 12 total. A maximum of 12 credits can be taken as a non-degree student, and you have 9, so only one more 3-credit course would fit (reaching 12). Two more courses would bring you to 15, exceeding the cap. After completing 12 graduate credits with at least a B in each, you may apply to transition to matriculated status.",
+     "pages": [
+      10
+     ],
+     "confidence": "high",
+     "notes": "Handbook does not say whether a request to exceed 12 could be granted; it states 12 is the maximum."
+    },
+    "fact_checker": {
+     "id": "q000086",
+     "my_answer": "No; non-degree students may take at most 12 credits, so with 9 done you can take only one more 3-credit course, and after 12 graduate credits with at least a B in each you may apply to transition to degree status (p. 10).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The final sentence and key point 3 ('Admission criteria for the transition are the same as for standard degree students') are correct (p. 10) but go beyond the question, which only asks whether taking two more courses as a non-degree student is allowed."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the last sentence of the reference answer ('The same admission criteria as for standard degree students apply.'). Remove key point 3 and the third evidence quote (the 'admission criteria ... align with those for standard degree students' quote). Keep everything else."
+    },
+    "quality": {
+     "id": "q000086",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The third key point (the admission criteria are the same as for standard degree students) and the matching answer sentence go beyond what was asked",
+      "Difficulty 'hard' is overstated: the task is 9 + 6 = 15 against a 12-credit cap"
+     ],
+     "verdict": "revise",
+     "fix": "Delete the third key point and the final answer sentence about admission criteria. Keep the answer to: 12-credit non-degree maximum, so only one more 3-credit course; transition may be requested after 12 credits with at least a B in each. Set difficulty to medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the final answer sentence on admission criteria, key point 3, and its evidence quote, since they go beyond the question. Lowered difficulty from hard to medium because the item is simple arithmetic against the cap.",
+   "at": "2026-12-12T20:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:35:02",
+   "version": {
+    "id": "q000086",
+    "question": "I'm a US citizen taking ECE grad courses as a non-degree student. I've finished 9 credits (three courses, all A's). Next semester I want to take two more 3-credit courses as non-degree before I apply to switch into the MS. Is that allowed?",
+    "answer": "No. A non-degree student can take a maximum of 12 credits, so you can take only one more 3-credit course. Once you have completed 12 graduate credits with at least a B in each, you may apply to transition to matriculated (degree) status.",
+    "key_points": [
+     "Non-degree students may take a maximum of 12 credits, so only 3 more credits (one course) are allowed",
+     "Transition can be requested after completing 12 graduate credits with a minimum grade of B in each"
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree students may apply to transition to matriculated (degree) status.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Importantly, a maximum of 12 credits can be undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree credit cap",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-degree student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000086",
+     "answer": "Only one more course. A non-degree student may take at most 12 credits, and you already have 9. A third 3-credit course would bring you to exactly 12; a fourth would take you to 15 and exceed the cap. Once you have 12 graduate credits with at least a B in each, you may apply to move to matriculated (degree) status. Your A's satisfy the grade requirement.",
+     "pages": [
+      10
+     ],
+     "confidence": "high",
+     "notes": "The handbook gives the 12-credit cap and the 12-credit/B threshold for applying. It does not say what happens to an over-cap enrollment. I assumed 'two more courses' means 6 credits."
+    },
+    "fact_checker": {
+     "id": "q000086",
+     "my_answer": "No; non-degree students are capped at 12 credits, so with 9 done you can take only one more 3-credit course, then apply to switch once you have 12 graduate credits with at least a B in each.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000086",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The second key point, about the transition criteria, is context rather than a direct answer to 'is that allowed'. It is minor and acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:35:02"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:37:38"
+  }
+ ],
+ "updated": "2026-12-12T20:37:38",
+ "reviews": {
+  "solver": {
+   "id": "q000086",
+   "answer": "Only one more course. A non-degree student may take at most 12 credits, and you already have 9. A third 3-credit course would bring you to exactly 12; a fourth would take you to 15 and exceed the cap. Once you have 12 graduate credits with at least a B in each, you may apply to move to matriculated (degree) status. Your A's satisfy the grade requirement.",
+   "pages": [
+    10
+   ],
+   "confidence": "high",
+   "notes": "The handbook gives the 12-credit cap and the 12-credit/B threshold for applying. It does not say what happens to an over-cap enrollment. I assumed 'two more courses' means 6 credits."
+  },
+  "fact_checker": {
+   "id": "q000086",
+   "my_answer": "No; non-degree students are capped at 12 credits, so with 9 done you can take only one more 3-credit course, then apply to switch once you have 12 graduate credits with at least a B in each.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000086",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The second key point, about the transition criteria, is context rather than a direct answer to 'is that allowed'. It is minor and acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "Non-degree student credit limits and transition to degree status",
+  "theme": "Credit cap for non-degree students and conditions for moving to matriculated MS status.",
+  "tests": "Non-degree students may take a maximum of 12 credits in total. After completing 12 graduate credits with a minimum grade of B in each, they may apply to transition to matriculated (degree) status. With 9 credits done, only one more 3-credit course is allowed.",
+  "skill": "count credits, apply a rule to a case",
+  "text": "Non-degree student credit limits and transition to degree status. Credit cap for non-degree students and conditions for moving to matriculated MS status. Tests: Non-degree students may take a maximum of 12 credits in total. After completing 12 graduate credits with a minimum grade of B in each, they may apply to transition to matriculated (degree) status. With 9 credits done, only one more 3-credit course is allowed. Skill: count credits, apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000086",
+  "my_answer": "No. A maximum of 12 credits can be taken as a non-degree student, so with 9 completed only one more 3-credit course is allowed. After completing 12 graduate credits with at least a B in each, the student may apply to transition to matriculated (degree) status.",
+  "pages": [
+   10
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

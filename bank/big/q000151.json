@@ -1,0 +1,215 @@
+{
+ "question": "Non-thesis Software Engineering MS student here, all courses 3 credits. I've done three 332 cores (563, 567, 569), two List A restricted electives (332:507 and 332:516), and three List B electives (198:518, 198:519, 198:544). That's 24 credits. How many of my last 6 credits need to be ECE (332) graduate courses to meet residency?",
+ "answer": "All 6 of them. Non-thesis students need at least 21 ECE residency credits, meaning 16:332:5xx or 6xx graduate courses. Your five 332 courses give you 15 residency credits. The three 198 List B courses don't count. So your final two courses must both be 332 graduate courses.",
+ "key_points": [
+  "All 6 remaining credits must be ECE (332) graduate courses",
+  "Non-thesis option requires at least 21 ECE residency credits",
+  "Current residency credits are 15; the 198 courses do not count"
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 41,
+   "quote": "198:519 Operating System Theory",
+   "found_pages": [
+    40,
+    41
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "3.2",
+  "Appendix B.6"
+ ],
+ "topic": "ECE residency credit count",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student, Software Engineering",
+ "id": "q000151",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:52:12",
+ "source": {
+  "focus_pages": [
+   40,
+   42
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 40-42",
+   "at": "2026-12-12T20:52:12"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:54:32",
+   "version": {
+    "id": "q000151",
+    "question": "Non-thesis Software Engineering MS student here, all courses 3 credits. I've done three 332 cores (563, 567, 569), two List A restricted electives (332:507 and 332:516), and three List B electives (198:518, 198:519, 198:544). That's 24 credits. How many of my last 6 credits need to be ECE (332) graduate courses to meet residency?",
+    "answer": "All 6 of them. Non-thesis students need at least 21 ECE residency credits, meaning 16:332:5xx or 6xx graduate courses. Your five 332 courses give you 15 residency credits. The three 198 List B courses don't count. So your final two courses must both be 332 graduate courses.",
+    "key_points": [
+     "All 6 remaining credits must be ECE (332) graduate courses",
+     "Non-thesis option requires at least 21 ECE residency credits",
+     "Current residency credits are 15; the 198 courses do not count"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "198:519 Operating System Theory",
+      "found_pages": [
+       40,
+       41
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.2",
+     "Appendix B.6"
+    ],
+    "topic": "ECE residency credit count",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student, Software Engineering"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000151",
+     "answer": "Both of the last two courses (all 6 credits) must be 332 graduate courses (5xx/6xx). The non-thesis option requires 21 ECE residency credits. You currently have 5 courses from the 332 department (563, 567, 569, 507, 516), which is 15 credits. The three 198 List B courses do not count toward residency. 15 + 6 = 21.",
+     "pages": [
+      12,
+      40,
+      41
+     ],
+     "confidence": "high",
+     "notes": "Your 8 courses already meet the SE non-thesis structure: 3 core and 5 restricted electives, with 3 List B electives at the maximum allowed. The remaining 2 courses are general electives, and they must be 332:5xx/6xx for residency. Remedial courses 332:252 and 332:351 do not count toward residency. Thesis research credits (701/702) do not count either, but they are not relevant to non-thesis. Special Problems courses (601/602, up to 6 credits for the MS) are 332:6xx and would count if approved."
+    },
+    "fact_checker": {
+     "id": "q000151",
+     "my_answer": "All 6 remaining credits must be 16:332:5xx/6xx courses, because the five 332 courses give 15 of the 21 required non-thesis residency credits and the 198 courses do not count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000151",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Arithmetic checks out: 5 courses in 332 give 15 residency credits, and 21 are needed for non-thesis, so all 6 remaining credits must be 332. The 198 courses do not count."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T20:54:32"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:57:05"
+  }
+ ],
+ "updated": "2026-12-12T20:57:05",
+ "reviews": {
+  "solver": {
+   "id": "q000151",
+   "answer": "Both of the last two courses (all 6 credits) must be 332 graduate courses (5xx/6xx). The non-thesis option requires 21 ECE residency credits. You currently have 5 courses from the 332 department (563, 567, 569, 507, 516), which is 15 credits. The three 198 List B courses do not count toward residency. 15 + 6 = 21.",
+   "pages": [
+    12,
+    40,
+    41
+   ],
+   "confidence": "high",
+   "notes": "Your 8 courses already meet the SE non-thesis structure: 3 core and 5 restricted electives, with 3 List B electives at the maximum allowed. The remaining 2 courses are general electives, and they must be 332:5xx/6xx for residency. Remedial courses 332:252 and 332:351 do not count toward residency. Thesis research credits (701/702) do not count either, but they are not relevant to non-thesis. Special Problems courses (601/602, up to 6 credits for the MS) are 332:6xx and would count if approved."
+  },
+  "fact_checker": {
+   "id": "q000151",
+   "my_answer": "All 6 remaining credits must be 16:332:5xx/6xx courses, because the five 332 courses give 15 of the 21 required non-thesis residency credits and the 198 courses do not count.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000151",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "Arithmetic checks out: 5 courses in 332 give 15 residency credits, and 21 are needed for non-thesis, so all 6 remaining credits must be 332. The 198 courses do not count."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "MS ECE residency credit requirement",
+  "theme": "Computes how many remaining credits must be ECE department graduate courses to meet the non-thesis MS residency minimum.",
+  "tests": "Non-thesis MS requires at least 21 ECE residency credits. Residency credits are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx). Non-332 courses such as 198 courses do not count toward residency, even if they are approved electives.",
+  "skill": "count credits",
+  "text": "MS ECE residency credit requirement. Computes how many remaining credits must be ECE department graduate courses to meet the non-thesis MS residency minimum. Tests: Non-thesis MS requires at least 21 ECE residency credits. Residency credits are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx). Non-332 courses such as 198 courses do not count toward residency, even if they are approved electives. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000151",
+  "my_answer": "All 6. The non-thesis option needs at least 21 ECE residency credits (16:332:5xx/6xx). The five 332 courses (563, 567, 569, 507, 516) give 15 credits; the three 198 courses give none. That leaves 21 − 15 = 6, so both remaining 3-credit courses must be 332 graduate courses. The plan already meets the Software Engineering minimum of 5 restricted electives with no more than 3 from List B, so nothing else changes the answer.",
+  "pages": [
+   12,
+   40,
+   41
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

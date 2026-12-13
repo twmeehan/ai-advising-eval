@@ -1,0 +1,302 @@
+{
+ "question": "I'm a pre-qualifying PhD student about to finish my second year, and I still haven't found a research advisor. Who am I supposed to complete my annual IDP with, and what happens to my academic standing once I hit the two-year mark without an advisor?",
+ "answer": "With no advisor, you complete your IDP with the Graduate Program Director. Two years without securing a research advisor automatically places you on academic probation.",
+ "key_points": [
+  "IDP is completed with the Graduate Program Director when there is no advisor",
+  "Two years without an advisor triggers academic probation"
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "If a student has not secured an advisor, they should work with the Graduate Program Director.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 27,
+   "quote": "PhD students who have not secured a research advisor within their initial two years will be placed on academic probation.",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "A pre-qualifying PhD student spending two years without securing a dissertation advisor.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8",
+  "8.4"
+ ],
+ "topic": "No advisor: IDP and probation",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "pre-qualifying PhD student",
+ "id": "q000115",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:45:56",
+ "source": {
+  "focus_pages": [
+   28,
+   30
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 28-30",
+   "at": "2026-12-12T20:45:56"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T20:47:57",
+   "version": {
+    "id": "q000115",
+    "question": "I'm a pre-qualifying PhD student about to finish my second year, and I still haven't found a research advisor. Who am I supposed to complete my annual IDP with, and what happens to my academic standing once I hit the two-year mark without an advisor?",
+    "answer": "Without an advisor, you should do your IDP with the Graduate Program Director. If you have not secured a research advisor within your first two years, you are automatically placed on academic probation. Students without an advisor are also required to register for Special Problems in their second doctoral year.",
+    "key_points": [
+     "IDP is completed with the Graduate Program Director when there is no advisor",
+     "Two years without an advisor triggers academic probation"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "If a student has not secured an advisor, they should work with the Graduate Program Director.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "PhD students who have not secured a research advisor within their initial two years will be placed on academic probation.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 20,
+      "quote": "In the absence of a research advisor, students must register for “Special Problems” in their second doctoral year.",
+      "found_pages": [
+       20
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4",
+     "4.2.1"
+    ],
+    "topic": "No advisor: IDP and probation",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000115",
+     "answer": "With no advisor, you complete the IDP with the Graduate Program Director (submitted annually via the SGS IDP site). Once you reach two years without an advisor you are automatically placed on academic probation. During the third year the Academic Standing Committee evaluates your research progress, and if you show no satisfactory progress and still have no advisor by the end of that period, it may recommend dismissal.",
+     "pages": [
+      27,
+      28,
+      29
+     ],
+     "confidence": "high",
+     "notes": "Handbook says 'Graduate Program Director' for the IDP; elsewhere the role is called 'Graduate Director' (same person presumably). Also, 'within initial two years' vs 'spending two years' wording is slightly different but consistent."
+    },
+    "fact_checker": {
+     "id": "q000115",
+     "my_answer": "You complete the IDP with the Graduate Program Director, and two years as a pre-qualifying PhD student without an advisor automatically triggers academic probation.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The final sentence about registering for Special Problems in the second doctoral year (p.20) is accurate but not asked for. The asker is already finishing their second year, so including it is extraneous and could mislead."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the sentence 'Students without an advisor are also required to register for Special Problems in their second doctoral year.' from the reference answer, and remove the p.20 Special Problems evidence quote. Optionally add the p.29 quote 'A pre-qualifying PhD student spending two years without securing a dissertation advisor.' under 'Automatically Triggering Academic Probation' to support the word 'automatically'."
+    },
+    "quality": {
+     "id": "q000115",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The last answer sentence (register for Special Problems in the second doctoral year) was not asked and has no matching key point.",
+      "Both facts come from the same Academic Standing section, so this is not a true multi-hop item. It is a scenario applying two rules to one student's situation.",
+      "The handbook alternates between 'Graduate Program Director' and 'Graduate Director'. The answer should use the handbook's wording for the IDP."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the Special Problems sentence from the answer. Use: 'With no advisor, you complete your IDP with the Graduate Program Director. Two years without securing a research advisor places you on academic probation.' Relabel as scenario.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unasked Special Problems sentence and its p.20 evidence quote, and dropped section 4.2.1. Kept the handbook's 'Graduate Program Director' wording for the IDP. Added the p.29 quote to support 'automatically'. Relabeled the item as a scenario.",
+   "at": "2026-12-12T20:48:26"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:49:17",
+   "version": {
+    "id": "q000115",
+    "question": "I'm a pre-qualifying PhD student about to finish my second year, and I still haven't found a research advisor. Who am I supposed to complete my annual IDP with, and what happens to my academic standing once I hit the two-year mark without an advisor?",
+    "answer": "With no advisor, you complete your IDP with the Graduate Program Director. Two years without securing a research advisor automatically places you on academic probation.",
+    "key_points": [
+     "IDP is completed with the Graduate Program Director when there is no advisor",
+     "Two years without an advisor triggers academic probation"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "If a student has not secured an advisor, they should work with the Graduate Program Director.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "PhD students who have not secured a research advisor within their initial two years will be placed on academic probation.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "A pre-qualifying PhD student spending two years without securing a dissertation advisor.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "No advisor: IDP and probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000115",
+     "answer": "Without an advisor, you complete the IDP with the Graduate Program Director (it is submitted annually through the SGS IDP site, and lack of approval can block registration). On academic standing: PhD students who have not secured a research advisor within their first two years are placed on academic probation (an automatic trigger). In the third year the Graduate Academic Standing Committee evaluates research progress for students without advisors, and if you neither show satisfactory progress nor find an advisor, it may suggest dismissal. Also, continuous probation for two semesters triggers a committee review for possible dismissal.",
+     "pages": [
+      27,
+      28,
+      29
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'Graduate Program Director', which is the same office as the ECE Graduate Director. Page 20 also tells students without an advisor to register for Special Problems in the second doctoral year."
+    },
+    "fact_checker": {
+     "id": "q000115",
+     "my_answer": "Without an advisor you complete your IDP with the Graduate Program Director, and two years without a research advisor automatically places you on academic probation.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "None that change the answer. Page 27 says 'research advisor' and page 29 says 'dissertation advisor', but both clearly describe the same automatic probation trigger. The third-year review and possible dismissal (pp. 27-29) go beyond the question."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000115",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:49:17"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:51:05"
+  }
+ ],
+ "updated": "2026-12-12T20:51:05",
+ "reviews": {
+  "solver": {
+   "id": "q000115",
+   "answer": "Without an advisor, you complete the IDP with the Graduate Program Director (it is submitted annually through the SGS IDP site, and lack of approval can block registration). On academic standing: PhD students who have not secured a research advisor within their first two years are placed on academic probation (an automatic trigger). In the third year the Graduate Academic Standing Committee evaluates research progress for students without advisors, and if you neither show satisfactory progress nor find an advisor, it may suggest dismissal. Also, continuous probation for two semesters triggers a committee review for possible dismissal.",
+   "pages": [
+    27,
+    28,
+    29
+   ],
+   "confidence": "high",
+   "notes": "The handbook says 'Graduate Program Director', which is the same office as the ECE Graduate Director. Page 20 also tells students without an advisor to register for Special Problems in the second doctoral year."
+  },
+  "fact_checker": {
+   "id": "q000115",
+   "my_answer": "Without an advisor you complete your IDP with the Graduate Program Director, and two years without a research advisor automatically places you on academic probation.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "None that change the answer. Page 27 says 'research advisor' and page 29 says 'dissertation advisor', but both clearly describe the same automatic probation trigger. The third-year review and possible dismissal (pp. 27-29) go beyond the question."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000115",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "PhD advisor requirement, IDP and probation",
+  "theme": "Who a PhD student without an advisor completes the annual IDP with, and the consequence of having no advisor after two years.",
+  "tests": "Students without an advisor complete the annual Individual Development Plan with the Graduate Program Director; a pre-qualifying PhD student who has not secured a research advisor within two years is placed on academic probation.",
+  "skill": "combine two rules",
+  "text": "PhD advisor requirement, IDP and probation. Who a PhD student without an advisor completes the annual IDP with, and the consequence of having no advisor after two years. Tests: Students without an advisor complete the annual Individual Development Plan with the Graduate Program Director; a pre-qualifying PhD student who has not secured a research advisor within two years is placed on academic probation. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000115",
+  "my_answer": "With no advisor, the student develops the annual IDP with the Graduate Program Director. Two years without securing a research/dissertation advisor places a PhD student on academic probation; this is listed as an automatic trigger.",
+  "pages": [
+   27,
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

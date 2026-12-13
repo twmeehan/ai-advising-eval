@@ -1,0 +1,304 @@
+{
+ "question": "I'm a non-thesis MS student in Cybersecurity. My 10-course plan (all 3-credit courses) has 198:544 Computer Security and 198:546 Computer System Security as two of my cores, and 198:518 Operating Systems Design and 198:530 Principles of AI as two of my restricted electives. The other six courses are all 16:332 graduate courses. Does this plan meet the ECE residency requirement?",
+ "answer": "No. Only 16:332:5xx/6xx graduate courses count as ECE residency credits, so the four 198 courses don't count. Your six 332 courses give 6 × 3 = 18 residency credits. The non-thesis option requires at least 21, so you are 3 credits short.",
+ "key_points": [
+  "No, the plan does not meet the residency requirement",
+  "The 198 courses do not count; only 16:332:5xx/6xx courses count",
+  "The plan gives 18 ECE residency credits, but the non-thesis option requires at least 21"
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.8"
+ ],
+ "topic": "ECE residency credits",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student (Cybersecurity)",
+ "id": "q000075",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:31:21",
+ "source": {
+  "focus_pages": [
+   43,
+   45
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 43-45",
+   "at": "2026-12-12T20:31:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T20:33:17",
+   "version": {
+    "id": "q000075",
+    "question": "I'm a non-thesis MS student in Cybersecurity. My 10-course plan has 198:544 Computer Security and 198:546 Computer System Security as two of my cores, and 198:518 Operating Systems Design and 198:530 Principles of AI as two of my restricted electives. The other six courses are all 16:332 graduate courses. Does this plan meet the ECE residency requirement?",
+    "answer": "No. Only 16:332:5xx/6xx graduate courses count as ECE residency credits, so the four 198 courses (12 credits) don't count. That leaves 6 × 3 = 18 residency credits, but the non-thesis option requires at least 21. You need at least 7 of your 10 courses to be 332 courses, so one of the 198 courses must be replaced with a 332 course.",
+    "key_points": [
+     "No, the plan does not meet the residency requirement",
+     "The 198 courses do not count; only 16:332:5xx/6xx courses count",
+     "The plan gives 18 ECE residency credits, but the non-thesis option requires at least 21",
+     "One 198 course must be swapped for a 332 course (at least 7 of the 10 courses must be 332)"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 42,
+      "quote": "from the ECE department, which count towards the ECE residency requirement, are bolded.",
+      "found_pages": [
+       35,
+       36,
+       37,
+       38,
+       39,
+       40,
+       41,
+       42
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.8"
+    ],
+    "topic": "ECE residency credits",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "non-thesis MS student (Cybersecurity)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000075",
+     "answer": "No. A non-thesis MS needs at least 21 ECE residency credits, meaning graduate courses numbered 16:332:5xx or 6xx. Your plan has only 6 courses with the 332 code, which is 18 credits if each is 3 credits. The four 198 courses count toward the 30 credits but not toward residency. To fix it, replace at least one 198 course with a 332 course, which would give 7 courses and 21 credits.",
+     "pages": [
+      11,
+      12,
+      42,
+      43
+     ],
+     "confidence": "high",
+     "notes": "This assumes each 332 course is 3 credits and that all six are at the 5xx/6xx level. The Cybersecurity course lists themselves are fine: the 198 courses are legitimately listed as core and restricted elective. The 0-credit colloquium and any Special Problems credits do not change the residency count."
+    },
+    "fact_checker": {
+     "id": "q000075",
+     "my_answer": "No: with only six 3-credit 16:332 courses the plan gives 18 ECE residency credits, short of the 21 the non-thesis option requires, so at least 3 more 332 credits are needed (for example, by swapping one 198 course for a 332 course).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'One of the 198 courses must be replaced with a 332 course' and key point 4 overstate the remedy. The handbook (p.12) requires only at least 21 credits of 16:332:5xx/6xx. Swapping is one way to reach that, but adding a further 332 course beyond the 10-course plan would also work. 'At least 7 of your 10 courses' is true only if the plan stays at 10 courses."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The arithmetic assumes each course is 3 credits. A 10-course, 30-credit plan implies this, but the answer should say so explicitly."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the last sentence to: 'Assuming 3-credit courses, you need at least 3 more 332 credits, for example by replacing at least one 198 course with a 332 course.' Reword key point 4 to: 'Needs at least 3 more 16:332 credits (e.g., swap at least one 198 course for a 332 course).' Alternatively, delete the remedy entirely, since the question only asks whether the plan meets the requirement."
+    },
+    "quality": {
+     "id": "q000075",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The 3-credit-per-course assumption is implicit (a 10-course plan equals 30 credits). This is reasonable for a non-thesis plan.",
+      "Difficulty is slightly overstated: it combines the 332-only residency rule with simple arithmetic, which is medium."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Stated in the question that all courses are 3 credits, so the 18-credit arithmetic is explicit. Removed the overstated remedy ('one 198 course must be replaced', 'at least 7 of 10') from the answer and key points; the question only asks whether the plan meets the requirement, so the answer now states the shortfall. Dropped the p.42 'bolded' quote because bolding was lost in extraction, so",
+   "at": "2026-12-12T20:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:35:02",
+   "version": {
+    "id": "q000075",
+    "question": "I'm a non-thesis MS student in Cybersecurity. My 10-course plan (all 3-credit courses) has 198:544 Computer Security and 198:546 Computer System Security as two of my cores, and 198:518 Operating Systems Design and 198:530 Principles of AI as two of my restricted electives. The other six courses are all 16:332 graduate courses. Does this plan meet the ECE residency requirement?",
+    "answer": "No. Only 16:332:5xx/6xx graduate courses count as ECE residency credits, so the four 198 courses don't count. Your six 332 courses give 6 × 3 = 18 residency credits. The non-thesis option requires at least 21, so you are 3 credits short.",
+    "key_points": [
+     "No, the plan does not meet the residency requirement",
+     "The 198 courses do not count; only 16:332:5xx/6xx courses count",
+     "The plan gives 18 ECE residency credits, but the non-thesis option requires at least 21"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.8"
+    ],
+    "topic": "ECE residency credits",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "non-thesis MS student (Cybersecurity)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000075",
+     "answer": "No. The non-thesis option requires at least 21 ECE residency credits, which means graduate 16:332:5xx or 6xx courses. The 198 courses do not count. Your six 332 courses give only 18 residency credits, so you are 3 credits short. You would need a seventh 16:332 graduate course, for example in place of one of the 198 courses, which would require approval as a substitution if it is not in the lists.",
+     "pages": [
+      11,
+      12,
+      42,
+      43
+     ],
+     "confidence": "high",
+     "notes": "The 198 courses are valid as Cybersecurity core and restricted electives, so they count toward the specialization but not toward residency. The 0-credit colloquium adds no credits."
+    },
+    "fact_checker": {
+     "id": "q000075",
+     "my_answer": "No: only the six 16:332 graduate courses count, giving 18 residency credits, and the non-thesis option needs at least 21, so you are 3 credits short.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000075",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The arithmetic is simple: 6 courses x 3 credits = 18, against a 21-credit requirement. The reasoning is mostly knowing that 198 courses do not count as residency, so 'hard' overstates the difficulty.",
+      "The question assumes the six 332 courses are all 5xx/6xx graduate courses. This is stated as 'graduate courses', so it is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:35:02"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:37:38"
+  }
+ ],
+ "updated": "2026-12-12T20:37:38",
+ "reviews": {
+  "solver": {
+   "id": "q000075",
+   "answer": "No. The non-thesis option requires at least 21 ECE residency credits, which means graduate 16:332:5xx or 6xx courses. The 198 courses do not count. Your six 332 courses give only 18 residency credits, so you are 3 credits short. You would need a seventh 16:332 graduate course, for example in place of one of the 198 courses, which would require approval as a substitution if it is not in the lists.",
+   "pages": [
+    11,
+    12,
+    42,
+    43
+   ],
+   "confidence": "high",
+   "notes": "The 198 courses are valid as Cybersecurity core and restricted electives, so they count toward the specialization but not toward residency. The 0-credit colloquium adds no credits."
+  },
+  "fact_checker": {
+   "id": "q000075",
+   "my_answer": "No: only the six 16:332 graduate courses count, giving 18 residency credits, and the non-thesis option needs at least 21, so you are 3 credits short.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000075",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "The arithmetic is simple: 6 courses x 3 credits = 18, against a 21-credit requirement. The reasoning is mostly knowing that 198 courses do not count as residency, so 'hard' overstates the difficulty.",
+    "The question assumes the six 332 courses are all 5xx/6xx graduate courses. This is stated as 'graduate courses', so it is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "MS ECE residency credit requirement",
+  "theme": "Whether courses from outside the ECE department count toward the minimum ECE residency credits for a non-thesis MS.",
+  "tests": "Only 16:332:5xx/6xx graduate courses count as ECE residency credits. Courses from other departments (e.g., 198 Computer Science) do not count, even if they are core or elective courses in the specialization. The non-thesis option requires a minimum of 21 ECE residency credits. Six 3-credit 332 courses give 18 credits, which is 3 short.",
+  "skill": "apply a rule to a case and count credits",
+  "text": "MS ECE residency credit requirement. Whether courses from outside the ECE department count toward the minimum ECE residency credits for a non-thesis MS. Tests: Only 16:332:5xx/6xx graduate courses count as ECE residency credits. Courses from other departments (e.g., 198 Computer Science) do not count, even if they are core or elective courses in the specialization. The non-thesis option requires a minimum of 21 ECE residency credits. Six 3-credit 332 courses give 18 credits, which is 3 short. Skill: apply a rule to a case and count credits."
+ },
+ "audit": {
+  "id": "q000075",
+  "my_answer": "No. ECE residency credits come only from 16:332:5xx/6xx graduate courses, so the four 198 courses do not count. The six 332 courses give 6 × 3 = 18 residency credits, and the non-thesis option requires at least 21, so the plan is 3 credits (one ECE course) short.",
+  "pages": [
+   12,
+   42,
+   43
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

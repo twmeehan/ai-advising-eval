@@ -1,0 +1,376 @@
+{
+ "question": "I'm an MS student specializing in Machine Learning and I'm interested in the Socially Cognizant Robotics certificate. Which courses make up that certificate, and are any of them on the restricted elective list for my ML specialization?",
+ "answer": "The certificate is a three-course sequence: 332:640 Robotics and Society, 332:590 Socially Cognizant Robotics, and 332:595 Design Methods in Socially Cognizant Robotics. All three of these courses also appear on the Machine Learning MS restricted elective list.",
+ "key_points": [
+  "The certificate consists of three courses: 332:640, 332:590 and 332:595",
+  "All three appear on the ML MS restricted elective list"
+ ],
+ "evidence": [
+  {
+   "page": 54,
+   "quote": "• 332:640 Robotics and Society",
+   "found_pages": [
+    37,
+    54
+   ]
+  },
+  {
+   "page": 54,
+   "quote": "• 332:590 Socially Cognizant Robotics",
+   "found_pages": [
+    37,
+    47,
+    54
+   ]
+  },
+  {
+   "page": 54,
+   "quote": "• 332:595 Design Methods in Socially Cognizant Robotics",
+   "found_pages": [
+    54
+   ]
+  },
+  {
+   "page": 37,
+   "quote": "• 332:590 Socially Cognizant Robotics",
+   "found_pages": [
+    37,
+    47,
+    54
+   ]
+  },
+  {
+   "page": 37,
+   "quote": "• 332:595 Design Methods for Socially Cognizant Robotics",
+   "found_pages": [
+    37
+   ]
+  },
+  {
+   "page": 37,
+   "quote": "• 332:640 Robotics and Society",
+   "found_pages": [
+    37,
+    54
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix D.3",
+  "Appendix B.3"
+ ],
+ "topic": "SCR certificate and ML electives",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "MS student (Machine Learning)",
+ "id": "q000020",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:15:07",
+ "source": {
+  "focus_pages": [
+   52,
+   54
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 52-54",
+   "at": "2026-12-12T20:15:07"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T20:16:11",
+   "version": {
+    "id": "q000020",
+    "question": "I'm an MS student specializing in Machine Learning and I'm interested in the Socially Cognizant Robotics certificate. Which courses make up that certificate, and are any of them on the restricted elective list for my ML specialization?",
+    "answer": "The certificate is a three-course sequence: 332:640 Robotics and Society, 332:590 Socially Cognizant Robotics, and 332:595 Design Methods in Socially Cognizant Robotics. All three of these courses also appear on the Machine Learning MS restricted elective list.",
+    "key_points": [
+     "The certificate consists of 332:640, 332:590 and 332:595 (three courses / 9 credits)",
+     "All three appear on the ML MS restricted elective list"
+    ],
+    "evidence": [
+     {
+      "page": 54,
+      "quote": "• 332:640 Robotics and Society",
+      "found_pages": [
+       37,
+       54
+      ]
+     },
+     {
+      "page": 54,
+      "quote": "• 332:595 Design Methods in Socially Cognizant Robotics",
+      "found_pages": [
+       54
+      ]
+     },
+     {
+      "page": 37,
+      "quote": "• 332:590 Socially Cognizant Robotics",
+      "found_pages": [
+       37,
+       47,
+       54
+      ]
+     },
+     {
+      "page": 37,
+      "quote": "• 332:640 Robotics and Society",
+      "found_pages": [
+       37,
+       54
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix D.3",
+     "Appendix B.3"
+    ],
+    "topic": "SCR certificate and ML electives",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS student (Machine Learning)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000020",
+     "answer": "The Socially Cognizant Robotics certificate is a three-course, 9-credit sequence: 332:640 Robotics and Society, 332:590 Socially Cognizant Robotics, and 332:595 Design Methods in Socially Cognizant Robotics. All three appear on the Machine Learning MS restricted elective list, so they can count toward the 3-course restricted elective minimum. The certificate is open only to current Rutgers graduate students, which you are as an MS student, and requires a 3.0 combined GPA.",
+     "pages": [
+      10,
+      25,
+      37,
+      54
+     ],
+     "confidence": "high",
+     "notes": "The handbook gives 332:595's title differently in places ('Design Methods for' in B.3 vs 'Design Methods in' in D.3). Also, the certificate counts 3 courses, and the ML restricted list lists 332:640 as 'Robotics and Society'. These are the same courses despite minor title wording differences."
+    },
+    "fact_checker": {
+     "id": "q000020",
+     "my_answer": "The certificate is 332:640, 332:590 and 332:595, and all three are on the ML MS restricted elective list (pp.37, 54).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Key point 1 adds '/ 9 credits', which the reference answer never states. This is correct per p.25 but extraneous to what the question asks."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Minor title discrepancy: 332:595 is 'Design Methods for' on p.37 but 'Design Methods in' on p.54. It is the same course number, so this does not affect the answer."
+     ],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "Add the p.37 evidence quote '• 332:595 Design Methods for Socially Cognizant Robotics' to show 595 is on the ML restricted elective list. Currently 595 is evidenced only from p.54. Remove '/ 9 credits' from key point 1, or add it to the answer with the p.25 quote."
+    },
+    "quality": {
+     "id": "q000020",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Correctly combines the certificate course list (Appendix D) with the ML MS restricted elective list (Appendix B). All three courses (332:640, 332:590, 332:595) appear on that elective list.",
+      "The '9 credits' key point comes from the certificate requirements section and is consistent with the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unrequested '/ 9 credits' from key point 1 so the key points match the answer and the question. Added p.37 evidence for 332:595 ('Design Methods for...') and p.37 evidence for 332:590 to show all three courses are on the ML restricted elective list. Added p.54 evidence for 332:590 so all three certificate courses are cited from D.3. The answer is unchanged, since the 'for'/'in",
+   "at": "2026-12-12T20:16:44"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:17:29",
+   "version": {
+    "id": "q000020",
+    "question": "I'm an MS student specializing in Machine Learning and I'm interested in the Socially Cognizant Robotics certificate. Which courses make up that certificate, and are any of them on the restricted elective list for my ML specialization?",
+    "answer": "The certificate is a three-course sequence: 332:640 Robotics and Society, 332:590 Socially Cognizant Robotics, and 332:595 Design Methods in Socially Cognizant Robotics. All three of these courses also appear on the Machine Learning MS restricted elective list.",
+    "key_points": [
+     "The certificate consists of three courses: 332:640, 332:590 and 332:595",
+     "All three appear on the ML MS restricted elective list"
+    ],
+    "evidence": [
+     {
+      "page": 54,
+      "quote": "• 332:640 Robotics and Society",
+      "found_pages": [
+       37,
+       54
+      ]
+     },
+     {
+      "page": 54,
+      "quote": "• 332:590 Socially Cognizant Robotics",
+      "found_pages": [
+       37,
+       47,
+       54
+      ]
+     },
+     {
+      "page": 54,
+      "quote": "• 332:595 Design Methods in Socially Cognizant Robotics",
+      "found_pages": [
+       54
+      ]
+     },
+     {
+      "page": 37,
+      "quote": "• 332:590 Socially Cognizant Robotics",
+      "found_pages": [
+       37,
+       47,
+       54
+      ]
+     },
+     {
+      "page": 37,
+      "quote": "• 332:595 Design Methods for Socially Cognizant Robotics",
+      "found_pages": [
+       37
+      ]
+     },
+     {
+      "page": 37,
+      "quote": "• 332:640 Robotics and Society",
+      "found_pages": [
+       37,
+       54
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix D.3",
+     "Appendix B.3"
+    ],
+    "topic": "SCR certificate and ML electives",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS student (Machine Learning)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000020",
+     "answer": "The Socially Cognizant Robotics certificate is a three-course, 9-credit sequence: 332:640 Robotics and Society, 332:590 Socially Cognizant Robotics, and 332:595 Design Methods in Socially Cognizant Robotics. All three are on the Machine Learning restricted elective list for the MS. The certificate needs a minimum combined GPA of 3.0. It is open only to current Rutgers graduate students, which you are.",
+     "pages": [
+      54,
+      37,
+      25,
+      10
+     ],
+     "confidence": "high",
+     "notes": "The handbook words the third course's title differently in different places: 'Design Methods in...' in Appendix D.3 and 'Design Methods for...' in B.3. The course number 332:640 is also unusual for a 'Robotics and Society' course, but it is consistent between D.3 and B.3. The Machine Learning restricted elective list is the one on page 37. The ML specialization requires at least 3 restricted electives, so these three courses could fill all of them."
+    },
+    "fact_checker": {
+     "id": "q000020",
+     "my_answer": "The certificate is 332:640, 332:590 and 332:595 (p. 54), and all three are on the MS Machine Learning restricted elective list (p. 37).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor, not material: the title of 332:595 is 'Design Methods in...' on p. 54 but 'Design Methods for...' on p. 37. The course number matches, so the answer is unaffected."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000020",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Minor: the course title differs slightly between Appendix D ('Design Methods in...') and B.3 ('Design Methods for...'). It does not affect the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:17:29"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:18:27"
+  }
+ ],
+ "updated": "2026-12-12T20:18:27",
+ "reviews": {
+  "solver": {
+   "id": "q000020",
+   "answer": "The Socially Cognizant Robotics certificate is a three-course, 9-credit sequence: 332:640 Robotics and Society, 332:590 Socially Cognizant Robotics, and 332:595 Design Methods in Socially Cognizant Robotics. All three are on the Machine Learning restricted elective list for the MS. The certificate needs a minimum combined GPA of 3.0. It is open only to current Rutgers graduate students, which you are.",
+   "pages": [
+    54,
+    37,
+    25,
+    10
+   ],
+   "confidence": "high",
+   "notes": "The handbook words the third course's title differently in different places: 'Design Methods in...' in Appendix D.3 and 'Design Methods for...' in B.3. The course number 332:640 is also unusual for a 'Robotics and Society' course, but it is consistent between D.3 and B.3. The Machine Learning restricted elective list is the one on page 37. The ML specialization requires at least 3 restricted electives, so these three courses could fill all of them."
+  },
+  "fact_checker": {
+   "id": "q000020",
+   "my_answer": "The certificate is 332:640, 332:590 and 332:595 (p. 54), and all three are on the MS Machine Learning restricted elective list (p. 37).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor, not material: the title of 332:595 is 'Design Methods in...' on p. 54 but 'Design Methods for...' on p. 37. The course number matches, so the answer is unaffected."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000020",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Minor: the course title differs slightly between Appendix D ('Design Methods in...') and B.3 ('Design Methods for...'). It does not affect the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "Socially Cognizant Robotics certificate and ML MS electives",
+  "theme": "Which courses make up the Socially Cognizant Robotics certificate and whether they overlap the ML MS restricted electives.",
+  "tests": "Socially Cognizant Robotics certificate is a three-course sequence: 332:640 Robotics and Society, 332:590 Socially Cognizant Robotics, 332:595 Design Methods in Socially Cognizant Robotics; all three are on the Machine Learning MS restricted elective list.",
+  "skill": "cross-reference two lists",
+  "text": "Socially Cognizant Robotics certificate and ML MS electives. Which courses make up the Socially Cognizant Robotics certificate and whether they overlap the ML MS restricted electives. Tests: Socially Cognizant Robotics certificate is a three-course sequence: 332:640 Robotics and Society, 332:590 Socially Cognizant Robotics, 332:595 Design Methods in Socially Cognizant Robotics; all three are on the Machine Learning MS restricted elective list. Skill: cross-reference two lists."
+ },
+ "audit": {
+  "id": "q000020",
+  "my_answer": "The certificate is the three-course sequence 332:640 Robotics and Society, 332:590 Socially Cognizant Robotics and 332:595 Design Methods in Socially Cognizant Robotics (p.54). All three appear on the ML MS restricted elective list (p.37), where 332:595 is titled 'Design Methods for Socially Cognizant Robotics'. The certificate is reserved for current Rutgers graduate students (p.10), which the asker is.",
+  "pages": [
+   10,
+   37,
+   54
+  ],
+  "problems": [
+   "Trivial title variation for 332:595 ('Design Methods in' on p.54 vs 'Design Methods for' on p.37); same course number, does not affect the answer."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

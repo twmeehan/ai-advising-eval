@@ -1,0 +1,217 @@
+{
+ "question": "The professor I want to work with for my PhD is an Associate Member of the ECE graduate faculty. Can she be my sole research advisor and chair my PhD dissertation committee?",
+ "answer": "No. Associate Members may only co-advise PhD theses; they cannot be the sole advisor. In addition, the research advisor who chairs the PhD Dissertation Committee must be a full member of the ECE Graduate Faculty. She could serve as a co-advisor alongside a full member.",
+ "key_points": [
+  "No, she cannot be the sole advisor or the dissertation committee chair",
+  "Associate Members can only co-advise PhD theses",
+  "The dissertation committee chair/research advisor must be a full member of the ECE Graduate Faculty"
+ ],
+ "evidence": [
+  {
+   "page": 34,
+   "quote": "Associate Members: Can co-advise PhD theses and directly advise MS theses.",
+   "found_pages": [
+    34
+   ]
+  },
+  {
+   "page": 24,
+   "quote": "The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the Chair of the committee,",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 18,
+   "quote": "This advisor not only provides direction in the student’s research journey but also chairs both the PhD Proposal and Dissertation Committees.",
+   "found_pages": [
+    18
+   ]
+  }
+ ],
+ "sections": [
+  "4",
+  "4.4.1",
+  "Appendix A.1"
+ ],
+ "topic": "PhD advisor faculty tier",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "prospective PhD student choosing an advisor",
+ "id": "q000046",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:22:22",
+ "source": {
+  "focus_pages": [
+   16,
+   18
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 16-18",
+   "at": "2026-12-12T20:22:22"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:23:33",
+   "version": {
+    "id": "q000046",
+    "question": "The professor I want to work with for my PhD is an Associate Member of the ECE graduate faculty. Can she be my sole research advisor and chair my PhD dissertation committee?",
+    "answer": "No. Associate Members may only co-advise PhD theses; they cannot be the sole advisor. In addition, the research advisor who chairs the PhD Dissertation Committee must be a full member of the ECE Graduate Faculty. She could serve as a co-advisor alongside a full member.",
+    "key_points": [
+     "No, she cannot be the sole advisor or the dissertation committee chair",
+     "Associate Members can only co-advise PhD theses",
+     "The dissertation committee chair/research advisor must be a full member of the ECE Graduate Faculty"
+    ],
+    "evidence": [
+     {
+      "page": 34,
+      "quote": "Associate Members: Can co-advise PhD theses and directly advise MS theses.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the Chair of the committee,",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 18,
+      "quote": "This advisor not only provides direction in the student’s research journey but also chairs both the PhD Proposal and Dissertation Committees.",
+      "found_pages": [
+       18
+      ]
+     }
+    ],
+    "sections": [
+     "4",
+     "4.4.1",
+     "Appendix A.1"
+    ],
+    "topic": "PhD advisor faculty tier",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "prospective PhD student choosing an advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000046",
+     "answer": "No, not as sole advisor and chair. Associate Members can co-advise PhD theses but cannot advise them alone. The dissertation committee chair must be the research advisor, and that person must be a Full member of the ECE Graduate Faculty. She could co-advise alongside a Full member, who would need to chair.",
+     "pages": [
+      34,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "Section 4 (p18) only says the advisor must be a 'member of the graduate faculty', which is looser. Section 4.4.1 (p24) is explicit that the advisor and chair must be a Full member, and Appendix A.1 limits Associate Members to co-advising PhD theses."
+    },
+    "fact_checker": {
+     "id": "q000046",
+     "my_answer": "No. Associate Members can only co-advise PhD theses, and the research advisor who chairs the Dissertation Committee must be a full member of the ECE Graduate Faculty, so she could only co-advise alongside a full member.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "p18 says only that the advisor must be 'a member of the graduate faculty'. This is looser wording, but it does not contradict p24 or Appendix A.1 (p34), which are explicit. Not a material conflict."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000046",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The Associate Member tier limit (Appendix A.1) combined with the full-member requirement for the dissertation chair (Sec. 4.4.1) is a good multi-hop. Sec. 4 says only 'member of the graduate faculty', so the handbook is in some tension, and the answer resolves it with the stricter rule.",
+      "Difficulty is more medium than hard, since only two passages are combined."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T20:23:33"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:27:28"
+  }
+ ],
+ "updated": "2026-12-12T20:27:28",
+ "reviews": {
+  "solver": {
+   "id": "q000046",
+   "answer": "No, not as sole advisor and chair. Associate Members can co-advise PhD theses but cannot advise them alone. The dissertation committee chair must be the research advisor, and that person must be a Full member of the ECE Graduate Faculty. She could co-advise alongside a Full member, who would need to chair.",
+   "pages": [
+    34,
+    24
+   ],
+   "confidence": "medium",
+   "notes": "Section 4 (p18) only says the advisor must be a 'member of the graduate faculty', which is looser. Section 4.4.1 (p24) is explicit that the advisor and chair must be a Full member, and Appendix A.1 limits Associate Members to co-advising PhD theses."
+  },
+  "fact_checker": {
+   "id": "q000046",
+   "my_answer": "No. Associate Members can only co-advise PhD theses, and the research advisor who chairs the Dissertation Committee must be a full member of the ECE Graduate Faculty, so she could only co-advise alongside a full member.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "p18 says only that the advisor must be 'a member of the graduate faculty'. This is looser wording, but it does not contradict p24 or Appendix A.1 (p34), which are explicit. Not a material conflict."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000046",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "The Associate Member tier limit (Appendix A.1) combined with the full-member requirement for the dissertation chair (Sec. 4.4.1) is a good multi-hop. Sec. 4 says only 'member of the graduate faculty', so the handbook is in some tension, and the answer resolves it with the stricter rule.",
+    "Difficulty is more medium than hard, since only two passages are combined."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "PhD advisor and committee chair eligibility",
+  "theme": "Whether an Associate Member of the graduate faculty can be a PhD student's sole advisor and chair the dissertation committee.",
+  "tests": "Associate Members can co-advise PhD theses and directly advise MS theses, but cannot be the sole PhD advisor; the research advisor chairs the PhD Proposal and Dissertation Committees and must be a full member of the ECE Graduate Faculty.",
+  "skill": "combine two rules",
+  "text": "PhD advisor and committee chair eligibility. Whether an Associate Member of the graduate faculty can be a PhD student's sole advisor and chair the dissertation committee. Tests: Associate Members can co-advise PhD theses and directly advise MS theses, but cannot be the sole PhD advisor; the research advisor chairs the PhD Proposal and Dissertation Committees and must be a full member of the ECE Graduate Faculty. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000046",
+  "my_answer": "No. Associate Members can only co-advise PhD theses (p. 34), and the research advisor who chairs the PhD Dissertation Committee must be a full member of the ECE Graduate Faculty (p. 24). The research advisor chairs both the Proposal and Dissertation Committees (p. 18). She could at most be a co-advisor alongside a Full Member.",
+  "pages": [
+   18,
+   24,
+   34
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

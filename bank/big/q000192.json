@@ -1,0 +1,292 @@
+{
+ "question": "My PhD dissertation committee has five people: my advisor plus four others. After my defense, my advisor and three of the other members approved, and one member voted against. Did I pass? Does the member who voted no have to put their objection in writing, and who receives it?",
+ "answer": "Yes, you passed. Passing requires approval from your research advisor and all but one of the committee members, and you have that. Because the approval was not unanimous, the dissenting member must write a letter explaining their reasons. The letter goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and you.",
+ "key_points": [
+  "Yes, the defense is successful",
+  "Passing requires the advisor's approval plus all but one of the committee members",
+  "The dissenting member must write a letter outlining their reasons for disapproval",
+  "The letter goes to the Dean of SGS, with copies to the ECE Graduate Director, the other committee members, and the student"
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "approval is needed from the student’s research advisor and all but one of the committee members.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "In the event the approval is not unanimous, the dissenting members are required to draft a letter outlining their reasons for disapproval.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "This letter should be sent to the Dean of the School of Graduate Studies, with copies provided to the ECE Graduate Director, the other committee members, and the student.",
+   "found_pages": [
+    25
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.2"
+ ],
+ "topic": "Dissertation defense vote outcome",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD candidate",
+ "id": "q000192",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:52:30",
+ "source": {
+  "focus_pages": [
+   25,
+   27
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 25-27",
+   "at": "2026-12-12T20:52:30"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T20:54:32",
+   "version": {
+    "id": "q000192",
+    "question": "My PhD dissertation committee has five people: my advisor plus four others. After my defense, my advisor and three of the other members approved, and one member voted against. Did I pass? Does the member who voted no have to do anything?",
+    "answer": "Yes, you passed. Passing requires approval from your research advisor and all but one of the committee members, and you have that. Because the approval was not unanimous, the dissenting member must write a letter explaining their reasons. The letter goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and you.",
+    "key_points": [
+     "Yes, the defense is successful",
+     "Passing requires the advisor's approval plus all but one of the committee members",
+     "The dissenting member must write a letter outlining their reasons for disapproval",
+     "The letter goes to the Dean of SGS, with copies to the ECE Graduate Director, the other committee members, and the student"
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "approval is needed from the student’s research advisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "In the event the approval is not unanimous, the dissenting members are required to draft a letter outlining their reasons for disapproval.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "This letter should be sent to the Dean of the School of Graduate Studies, with copies provided to the ECE Graduate Director, the other committee members, and the student.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2"
+    ],
+    "topic": "Dissertation defense vote outcome",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000192",
+     "answer": "Yes, you passed. A successful defense needs approval from your research advisor and all but one of the committee members. Your advisor and three others approved, with one dissent, which is allowed. Because the approval was not unanimous, the dissenting member must write a letter explaining the reasons for disapproval. The letter goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and you.",
+     "pages": [
+      25
+     ],
+     "confidence": "high",
+     "notes": "The handbook says all committee members must sign the defense form and title page when the dissertation is approved, and separately describes a dissent letter for non-unanimous approval. It does not say whether the dissenter must also sign. The 'two or more dissent' reconciliation process does not apply to a single dissent."
+    },
+    "fact_checker": {
+     "id": "q000192",
+     "my_answer": "Yes, you passed (advisor plus all but one member approved); the dissenter must write a letter of reasons to the SGS Dean, copied to the ECE Graduate Director, the other members and you; and the handbook also says all committee members sign the final defense form and title page.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The question asks whether the dissenting member has to 'do anything'. Page 25 also says 'When the dissertation is approved, all committee members must sign the student's final defense form and the dissertation's title page.' Read literally, this requires the dissenter to sign too. The handbook is in tension on whether a dissenter signs an approval, and the reference answer omits the requirement."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Narrow the second question so the signing requirement is out of scope. Replace 'Does the member who voted no have to do anything?' with 'Does the member who voted no have to put their objection in writing, and who receives it?' Keep the answer and key points as they are. Alternatively, keep the question and add to the answer and key points: 'All committee members must sign your final defense form and the dissertation's title page.' Add the p.25 quote 'When the dissertation is approved, all committee members must sign the student's final defense form and the dissertation's title page.' The first option is preferred because it avoids the handbook tension."
+    },
+    "quality": {
+     "id": "q000192",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the second question to the written objection and who receives it. This puts the signature requirement out of scope, which avoids the handbook's tension over whether a dissenting member must also sign the approval. The answer, key points and evidence are unchanged.",
+   "at": "2026-12-12T20:55:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:55:56",
+   "version": {
+    "id": "q000192",
+    "question": "My PhD dissertation committee has five people: my advisor plus four others. After my defense, my advisor and three of the other members approved, and one member voted against. Did I pass? Does the member who voted no have to put their objection in writing, and who receives it?",
+    "answer": "Yes, you passed. Passing requires approval from your research advisor and all but one of the committee members, and you have that. Because the approval was not unanimous, the dissenting member must write a letter explaining their reasons. The letter goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and you.",
+    "key_points": [
+     "Yes, the defense is successful",
+     "Passing requires the advisor's approval plus all but one of the committee members",
+     "The dissenting member must write a letter outlining their reasons for disapproval",
+     "The letter goes to the Dean of SGS, with copies to the ECE Graduate Director, the other committee members, and the student"
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "approval is needed from the student’s research advisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "In the event the approval is not unanimous, the dissenting members are required to draft a letter outlining their reasons for disapproval.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "This letter should be sent to the Dean of the School of Graduate Studies, with copies provided to the ECE Graduate Director, the other committee members, and the student.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2"
+    ],
+    "topic": "Dissertation defense vote outcome",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000192",
+     "answer": "Yes, you passed. Success requires approval from your research advisor and all but one of the committee members. With the advisor and three of the other four approving, only one member dissented, which is permitted. Because the approval is not unanimous, the dissenting member must write a letter explaining their reasons for disapproval. It goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and you (the student). All committee members still sign the final defense form and the dissertation title page when it is approved.",
+     "pages": [
+      25
+     ],
+     "confidence": "high",
+     "notes": "The handbook says all committee members must sign when the dissertation is approved, then describes non-unanimous approval. It does not say explicitly whether the dissenter signs. Strictly read, it implies yes."
+    },
+    "fact_checker": {
+     "id": "q000192",
+     "my_answer": "Yes, you passed, because the advisor and all but one committee member approved. The dissenting member must write a letter giving their reasons, sent to the Dean of SGS with copies to the ECE Graduate Director, the other committee members and you.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000192",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "Two related asks (pass/fail verdict and dissent letter). The scenario is fully specified and the answer matches the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:55:56"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:57:05"
+  }
+ ],
+ "updated": "2026-12-12T20:57:05",
+ "reviews": {
+  "solver": {
+   "id": "q000192",
+   "answer": "Yes, you passed. Success requires approval from your research advisor and all but one of the committee members. With the advisor and three of the other four approving, only one member dissented, which is permitted. Because the approval is not unanimous, the dissenting member must write a letter explaining their reasons for disapproval. It goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and you (the student). All committee members still sign the final defense form and the dissertation title page when it is approved.",
+   "pages": [
+    25
+   ],
+   "confidence": "high",
+   "notes": "The handbook says all committee members must sign when the dissertation is approved, then describes non-unanimous approval. It does not say explicitly whether the dissenter signs. Strictly read, it implies yes."
+  },
+  "fact_checker": {
+   "id": "q000192",
+   "my_answer": "Yes, you passed, because the advisor and all but one committee member approved. The dissenting member must write a letter giving their reasons, sent to the Dean of SGS with copies to the ECE Graduate Director, the other committee members and you.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000192",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "Two related asks (pass/fail verdict and dissent letter). The scenario is fully specified and the answer matches the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "label": {
+  "category": "PhD dissertation defense approval and dissent",
+  "theme": "Whether a defense passes with one dissenting committee member, and the dissent letter procedure.",
+  "tests": "Passing requires approval of the research advisor and all but one committee members; non-unanimous approval requires dissenting members to write a letter of reasons sent to the Dean of SGS with copies to the ECE Graduate Director, other committee members, and the student.",
+  "skill": "apply a rule to a case plus procedure lookup",
+  "text": "PhD dissertation defense approval and dissent. Whether a defense passes with one dissenting committee member, and the dissent letter procedure. Tests: Passing requires approval of the research advisor and all but one committee members; non-unanimous approval requires dissenting members to write a letter of reasons sent to the Dean of SGS with copies to the ECE Graduate Director, other committee members, and the student. Skill: apply a rule to a case plus procedure lookup."
+ },
+ "audit": {
+  "id": "q000192",
+  "my_answer": "Yes, the defense is passed: approval is needed from the advisor and all but one of the committee members, and only one member dissented. This holds whether \"all but one\" is counted with or without the advisor. Because approval was not unanimous, the dissenting member must write a letter giving their reasons, sent to the Dean of the School of Graduate Studies with copies to the ECE Graduate Director, the other committee members, and the student.",
+  "pages": [
+   25
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

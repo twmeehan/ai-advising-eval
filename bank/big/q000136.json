@@ -1,0 +1,226 @@
+{
+ "question": "For my PhD proposal committee I'm planning on my advisor (a Full Member of the ECE graduate faculty), two professors who are Affiliate Members of the ECE graduate faculty, and a Computer Science professor who isn't on the ECE graduate faculty at all. Does that satisfy the proposal committee requirements?",
+ "answer": "No. A proposal committee needs at least three Full or Associate Members of the ECE Graduate Faculty. Affiliate Members are a separate, lower tier, so only your advisor counts toward that requirement. Having four members and one outside member (the CS professor) is fine, but you need at least two more Full or Associate Members.",
+ "key_points": [
+  "The proposed committee does not meet the requirements",
+  "At least three proposal committee members must be Full or Associate Members of the ECE Graduate Faculty",
+  "Affiliate Members do not count toward that requirement, so only the advisor qualifies",
+  "One or two members from outside the ECE Graduate Faculty is permitted"
+ ],
+ "evidence": [
+  {
+   "page": 22,
+   "quote": "This committee consist of a minimum of four members, including the student’s research advisor.",
+   "found_pages": [
+    22
+   ]
+  },
+  {
+   "page": 22,
+   "quote": "At least three of the committee members should be Full or Associate Members of the ECE Graduate Faculty",
+   "found_pages": [
+    22
+   ]
+  },
+  {
+   "page": 22,
+   "quote": "The committee can also have one or two members from outside the ECE Graduate Faculty to introduce external viewpoints.",
+   "found_pages": [
+    22
+   ]
+  },
+  {
+   "page": 34,
+   "quote": "Affiliate Members: Can co-advise MS theses only.",
+   "found_pages": [
+    34
+   ]
+  }
+ ],
+ "sections": [
+  "4.3",
+  "Appendix A.1"
+ ],
+ "topic": "Proposal committee faculty tiers",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "post-qualifying PhD candidate",
+ "id": "q000136",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:46:01",
+ "source": {
+  "focus_pages": [
+   22,
+   24
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 22-24",
+   "at": "2026-12-12T20:46:01"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:47:57",
+   "version": {
+    "id": "q000136",
+    "question": "For my PhD proposal committee I'm planning on my advisor (a Full Member of the ECE graduate faculty), two professors who are Affiliate Members of the ECE graduate faculty, and a Computer Science professor who isn't on the ECE graduate faculty at all. Does that satisfy the proposal committee requirements?",
+    "answer": "No. A proposal committee needs at least three Full or Associate Members of the ECE Graduate Faculty. Affiliate Members are a separate, lower tier, so only your advisor counts toward that requirement. Having four members and one outside member (the CS professor) is fine, but you need at least two more Full or Associate Members.",
+    "key_points": [
+     "The proposed committee does not meet the requirements",
+     "At least three proposal committee members must be Full or Associate Members of the ECE Graduate Faculty",
+     "Affiliate Members do not count toward that requirement, so only the advisor qualifies",
+     "One or two members from outside the ECE Graduate Faculty is permitted"
+    ],
+    "evidence": [
+     {
+      "page": 22,
+      "quote": "This committee consist of a minimum of four members, including the student’s research advisor.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "At least three of the committee members should be Full or Associate Members of the ECE Graduate Faculty",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "The committee can also have one or two members from outside the ECE Graduate Faculty to introduce external viewpoints.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Affiliate Members: Can co-advise MS theses only.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "4.3",
+     "Appendix A.1"
+    ],
+    "topic": "Proposal committee faculty tiers",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "post-qualifying PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000136",
+     "answer": "No. The proposal committee needs at least four members including the advisor, and at least three of them must be Full or Associate Members of the ECE Graduate Faculty. Your committee has only one (the advisor); Affiliate Members and the non-ECE CS professor don't count toward that three. Up to one or two members from outside the ECE Graduate Faculty are allowed, so the CS professor is fine as one such member, but you would need two more Full or Associate members (e.g. replace the Affiliates).",
+     "pages": [
+      22,
+      34
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say Affiliate Members cannot count as ECE graduate faculty generally; it only says at least three must be Full or Associate. It also says 'one or two' outside members, so whether Affiliate Members count as 'outside' is unspecified. Under the Full/Associate rule, the plan fails regardless."
+    },
+    "fact_checker": {
+     "id": "q000136",
+     "my_answer": "No: at least three proposal committee members must be Full or Associate Members of the ECE Graduate Faculty, and only the advisor qualifies, so two more Full or Associate Members are needed; the CS professor is fine as an outside member.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000136",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook uses 'should' for the three Full/Associate members, so the answer's 'No' is a firm reading of soft wording.",
+      "The handbook never says whether Affiliate Members count as 'outside the ECE Graduate Faculty'. The verdict is still the same under either reading, so this is minor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T20:47:57"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:51:05"
+  }
+ ],
+ "updated": "2026-12-12T20:51:05",
+ "reviews": {
+  "solver": {
+   "id": "q000136",
+   "answer": "No. The proposal committee needs at least four members including the advisor, and at least three of them must be Full or Associate Members of the ECE Graduate Faculty. Your committee has only one (the advisor); Affiliate Members and the non-ECE CS professor don't count toward that three. Up to one or two members from outside the ECE Graduate Faculty are allowed, so the CS professor is fine as one such member, but you would need two more Full or Associate members (e.g. replace the Affiliates).",
+   "pages": [
+    22,
+    34
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say Affiliate Members cannot count as ECE graduate faculty generally; it only says at least three must be Full or Associate. It also says 'one or two' outside members, so whether Affiliate Members count as 'outside' is unspecified. Under the Full/Associate rule, the plan fails regardless."
+  },
+  "fact_checker": {
+   "id": "q000136",
+   "my_answer": "No: at least three proposal committee members must be Full or Associate Members of the ECE Graduate Faculty, and only the advisor qualifies, so two more Full or Associate Members are needed; the CS professor is fine as an outside member.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000136",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook uses 'should' for the three Full/Associate members, so the answer's 'No' is a firm reading of soft wording.",
+    "The handbook never says whether Affiliate Members count as 'outside the ECE Graduate Faculty'. The verdict is still the same under either reading, so this is minor."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "label": {
+  "category": "PhD proposal committee composition",
+  "theme": "Whether Affiliate Members of the graduate faculty count toward the proposal committee's Full/Associate member requirement.",
+  "tests": "Proposal committee has at least four members including the advisor; at least three must be Full or Associate Members of ECE Graduate Faculty; one or two members may come from outside ECE Graduate Faculty; Affiliate Members are a separate tier (they can co-advise MS theses only) and do not count as Full/Associate.",
+  "skill": "combine two rules across sections",
+  "text": "PhD proposal committee composition. Whether Affiliate Members of the graduate faculty count toward the proposal committee's Full/Associate member requirement. Tests: Proposal committee has at least four members including the advisor; at least three must be Full or Associate Members of ECE Graduate Faculty; one or two members may come from outside ECE Graduate Faculty; Affiliate Members are a separate tier (they can co-advise MS theses only) and do not count as Full/Associate. Skill: combine two rules across sections."
+ },
+ "audit": {
+  "id": "q000136",
+  "my_answer": "No. The proposal committee needs at least four members, of whom at least three should be Full or Associate Members of the ECE Graduate Faculty (page 22). Affiliate Members are a distinct tier (page 34), so only the advisor counts. The size of four and the one outside member (one or two are permitted) are fine, but at least two more Full or Associate Members are needed.",
+  "pages": [
+   22,
+   34
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

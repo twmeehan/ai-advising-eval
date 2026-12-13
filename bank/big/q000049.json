@@ -1,0 +1,328 @@
+{
+ "question": "I'm a regular (not BS/MS) full-time MS non-thesis student with a 3.6 GPA. I have completed only one semester of coursework so far, and I want to apply now for for-credit internship credit for a 12-week full-time internship related to my area. Am I eligible?",
+ "answer": "No, not yet. MS students must complete at least two semesters of coursework before applying for a for-credit internship. You have completed only one, so you are not yet eligible, even though your GPA and the internship itself meet the requirements.",
+ "key_points": [
+  "No, the student is not yet eligible",
+  "At least two semesters of coursework must be completed before applying"
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "have completed at least two semesters of coursework before applying for an internship (unless in the BS/MS program), and maintain a minimum cumulative grade point average (GPA) of 3.0.",
+   "found_pages": [
+    14
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "For-credit internship eligibility",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "non-thesis MS student",
+ "id": "q000049",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:22:22",
+ "source": {
+  "focus_pages": [
+   16,
+   18
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 16-18",
+   "at": "2026-12-12T20:22:22"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T20:23:33",
+   "version": {
+    "id": "q000049",
+    "question": "I started my regular (not BS/MS) full-time MS non-thesis program this past spring and have a 3.6 GPA. I just got a 12-week full-time internship offer for this summer. Can I apply to earn for-credit internship credit for it?",
+    "answer": "No. A regular MS student must complete at least two semesters of coursework before applying for a for-credit internship. Only BS/MS students are exempt from this requirement. Having finished only one semester (spring), you are not yet eligible, despite your GPA and the internship's length.",
+    "key_points": [
+     "No, the student is not yet eligible",
+     "At least two semesters of coursework must be completed before applying",
+     "Only BS/MS students are exempt from the two-semester requirement"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "have completed at least two semesters of coursework before applying for an internship (unless in the BS/MS program), and maintain a minimum cumulative grade point average (GPA) of 3.0.",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "For-credit internship eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000049",
+     "answer": "Probably not yet. A regular MS student must have completed at least two semesters of coursework before applying for a for-credit internship, and only BS/MS students are exempt. Starting this past spring, you have completed at most one semester by this summer. Your 3.6 GPA, full-time enrollment, and a full-time internship of at least 10 weeks (yours is 12 weeks) would all qualify. The internship must also be related to your area of study and pre-approved by the Graduate Program Office before it starts, which takes about 3 weeks.",
+     "pages": [
+      14,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "Timing is ambiguous. Today's date is Dec 2026, so 'this past spring' and 'this summer' could mean a summer that has already passed, or a semester count that differs from the one I assumed. If you have since finished a second semester, you would meet the two-semester rule. Whether 'completed' includes a semester still in progress is not specified."
+    },
+    "fact_checker": {
+     "id": "q000049",
+     "my_answer": "Not yet: a regular MS student must have completed at least two semesters of coursework before applying for a for-credit internship (only BS/MS students are exempt). How many semesters this student has finished depends on timing the question leaves unclear.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says the student has 'finished only one semester (spring)'. Today is December 2026, so 'started this past spring' means spring 2026, and 'this summer' most naturally means summer 2027. By then the student will have completed spring 2026 and fall 2026, which is two semesters. That would make them eligible under p14, so the reference's 'No' is wrong under that reading."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The question is ambiguous about timing. Its answer flips between 'No' and 'Yes, if the other conditions are met' depending on which summer is meant. Whether a semester still in progress counts as 'completed' at the time of applying is also unresolved."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the question so the semester count is fixed and does not depend on the date. Suggested wording: 'I'm a regular (not BS/MS) full-time MS non-thesis student with a 3.6 GPA. I have completed only one semester of coursework so far, and I want to apply now for for-credit internship credit for a 12-week full-time internship related to my area. Am I eligible?' Change the last sentence of the answer to: 'Having completed only one semester, you are not yet eligible, despite your GPA and the internship's length.' Keep the key points as they are."
+    },
+    "quality": {
+     "id": "q000049",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The third key point (BS/MS exemption) is redundant, since the question already says the student is not BS/MS. Consider dropping it.",
+      "Phrasing 'earn for-credit internship credit' is slightly awkward."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Rewrote the question to state the number of completed semesters directly (one), so the answer no longer depends on what 'this past spring' and 'this summer' mean relative to today's date. Also stated that the internship is related to the student's area so that only the two-semester rule is in play. Updated the answer's last sentence to match. Key points and evidence are unchanged; the evi",
+   "at": "2026-12-12T20:24:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T20:24:49",
+   "version": {
+    "id": "q000049",
+    "question": "I'm a regular (not BS/MS) full-time MS non-thesis student with a 3.6 GPA. I have completed only one semester of coursework so far, and I want to apply now for for-credit internship credit for a 12-week full-time internship related to my area. Am I eligible?",
+    "answer": "No. A regular MS student must complete at least two semesters of coursework before applying for a for-credit internship. Only BS/MS students are exempt from this requirement. Having completed only one semester, you are not yet eligible, despite your GPA and the internship's length.",
+    "key_points": [
+     "No, the student is not yet eligible",
+     "At least two semesters of coursework must be completed before applying",
+     "Only BS/MS students are exempt from the two-semester requirement"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "have completed at least two semesters of coursework before applying for an internship (unless in the BS/MS program), and maintain a minimum cumulative grade point average (GPA) of 3.0.",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "For-credit internship eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000049",
+     "answer": "No, not yet. Section 3.5 requires regular (non-BS/MS) MS students to have completed at least two semesters of coursework before applying for a for-credit internship. With only one semester done, you do not meet that requirement, even though your 3.6 GPA (min 3.0), the full-time status, the area relevance and the 12-week duration (min 10 weeks) are all fine. The two-semester exemption applies only to BS/MS students. Once you finish a second semester, apply with the For-Credit Internship Application and get approval before the internship starts. Allow about 3 weeks for processing and register for 1-3 credits of 16:332:601/602 under a supervising faculty member.",
+     "pages": [
+      14,
+      15,
+      58
+     ],
+     "confidence": "high",
+     "notes": "The rule is clear. Note that CPT in Appendix G.2.1 also requires two semesters, if the internship is for an international student on CPT. Whether 'completed two semesters' counts a semester in progress is not specified."
+    },
+    "fact_checker": {
+     "id": "q000049",
+     "my_answer": "No. Section 3.5 requires regular MS students to complete at least two semesters of coursework before applying for a for-credit internship; only BS/MS students are exempt, so one semester is not enough even with a 3.6 GPA and a qualifying 12-week internship.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000049",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 3 (only BS/MS students are exempt) is unnecessary for grading. The question already states the student is not BS/MS, so the point goes beyond what was asked.",
+      "Difficulty is overstated: one rule applies directly."
+     ],
+     "verdict": "revise",
+     "fix": "Remove key point 3 and the sentence about BS/MS students being exempt from the answer. Keep: not eligible yet, and two completed semesters of coursework are required before applying. Set difficulty to easy.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the BS/MS-exemption key point and the matching sentence from the answer, since the question already says the student is not BS/MS. Set difficulty to easy. Re-checked Section 3.5 (p.14): the other conditions in the scenario are met (full-time, GPA of at least 3.0, full-time internship of at least 10 weeks, related to the area of study), so the two-semester rule is the only one that",
+   "at": "2026-12-12T20:25:26"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:26:09",
+   "version": {
+    "id": "q000049",
+    "question": "I'm a regular (not BS/MS) full-time MS non-thesis student with a 3.6 GPA. I have completed only one semester of coursework so far, and I want to apply now for for-credit internship credit for a 12-week full-time internship related to my area. Am I eligible?",
+    "answer": "No, not yet. MS students must complete at least two semesters of coursework before applying for a for-credit internship. You have completed only one, so you are not yet eligible, even though your GPA and the internship itself meet the requirements.",
+    "key_points": [
+     "No, the student is not yet eligible",
+     "At least two semesters of coursework must be completed before applying"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "have completed at least two semesters of coursework before applying for an internship (unless in the BS/MS program), and maintain a minimum cumulative grade point average (GPA) of 3.0.",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "For-credit internship eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000049",
+     "answer": "Not yet. Regular MS students must be full-time, have completed at least two semesters of coursework before applying, and keep a cumulative GPA of at least 3.0. Your GPA and the 12-week full-time internship meet the requirements, but with only one semester completed you do not meet the two-semester rule. The BS/MS exemption does not apply to you. You can apply after finishing a second semester, and approval must come before the internship starts.",
+     "pages": [
+      14,
+      58
+     ],
+     "confidence": "high",
+     "notes": "The handbook is unclear on whether the two semesters must be finished at the time of applying or only before the internship starts. It says 'before applying'. Appendix G.1 asks for about 3 weeks of processing."
+    },
+    "fact_checker": {
+     "id": "q000049",
+     "my_answer": "No, not yet: non-BS/MS MS students must complete at least two semesters of coursework before applying for a for-credit internship, and you have completed only one, even though your full-time status, 3.6 GPA and the 12-week full-time related internship meet the other requirements.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000049",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The question supplies every eligibility fact, so the only reasoning is checking the two-semester rule. This is acceptable for an easy item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-12T20:26:09"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:27:28"
+  }
+ ],
+ "updated": "2026-12-12T20:27:28",
+ "reviews": {
+  "solver": {
+   "id": "q000049",
+   "answer": "Not yet. Regular MS students must be full-time, have completed at least two semesters of coursework before applying, and keep a cumulative GPA of at least 3.0. Your GPA and the 12-week full-time internship meet the requirements, but with only one semester completed you do not meet the two-semester rule. The BS/MS exemption does not apply to you. You can apply after finishing a second semester, and approval must come before the internship starts.",
+   "pages": [
+    14,
+    58
+   ],
+   "confidence": "high",
+   "notes": "The handbook is unclear on whether the two semesters must be finished at the time of applying or only before the internship starts. It says 'before applying'. Appendix G.1 asks for about 3 weeks of processing."
+  },
+  "fact_checker": {
+   "id": "q000049",
+   "my_answer": "No, not yet: non-BS/MS MS students must complete at least two semesters of coursework before applying for a for-credit internship, and you have completed only one, even though your full-time status, 3.6 GPA and the 12-week full-time related internship meet the other requirements.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000049",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The question supplies every eligibility fact, so the only reasoning is checking the two-semester rule. This is acceptable for an easy item."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "label": {
+  "category": "MS for-credit internship eligibility",
+  "theme": "Whether a regular MS student who has completed only one semester of coursework can apply for for-credit internship credit.",
+  "tests": "MS students must complete at least two semesters of coursework before applying for a for-credit internship (unless in the BS/MS program) and must maintain a minimum cumulative GPA of 3.0; one semester is not enough even when the GPA requirement is met.",
+  "skill": "apply a rule to a case",
+  "text": "MS for-credit internship eligibility. Whether a regular MS student who has completed only one semester of coursework can apply for for-credit internship credit. Tests: MS students must complete at least two semesters of coursework before applying for a for-credit internship (unless in the BS/MS program) and must maintain a minimum cumulative GPA of 3.0; one semester is not enough even when the GPA requirement is met. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000049",
+  "my_answer": "Not yet eligible. A non-BS/MS student must have completed at least two semesters of coursework before applying for a for-credit internship (p. 14). The other conditions are met: full-time enrollment, GPA of at least 3.0, and a full-time, related internship of at least 10 weeks. The only failing condition is the one completed semester.",
+  "pages": [
+   14
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

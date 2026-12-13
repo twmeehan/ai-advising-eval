@@ -1,0 +1,217 @@
+{
+ "question": "I'm a non-thesis MS student. I already took 3 credits of 332:601 Special Problems as an independent study, and those count toward my degree. Now I want to do two summer internships for 3 credits each. I have plenty of general elective room left. How many internship credits can actually count toward my MS?",
+ "answer": "Only 3. For-credit internship credits are taken as 16:332:601/602 Special Problems, and at most 6 Special Problems credits can apply to the MS degree. Your existing 3 Special Problems credits leave room for just 3 more. The separate 6-credit internship cap does not change this.",
+ "key_points": [
+  "Internship credits are registered as 16:332:601/602 Special Problems",
+  "A maximum of 6 Special Problems credits can apply to the MS degree",
+  "Only 3 internship credits can count, given the 3 Special Problems credits already used"
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "Students seeking to get credit must register for 1 to 3 credits of 16:332:601 or 16:332:602 (Special Problems) under a faculty who agrees to supervise the internship credits.",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "Please note that no more than 6 total internship credits will be given to an MS student.",
+   "found_pages": [
+    15
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "A maximum of 6 credits from Special Problems can be applied to the Master’s degree",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "3.5",
+  "12.4"
+ ],
+ "topic": "Internship and Special Problems cap",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "non-thesis MS student",
+ "id": "q000129",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:45:56",
+ "source": {
+  "focus_pages": [
+   1,
+   3
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 1-3",
+   "at": "2026-12-12T20:45:56"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:47:57",
+   "version": {
+    "id": "q000129",
+    "question": "I'm a non-thesis MS student. I already took 3 credits of 332:601 Special Problems as an independent study, and those count toward my degree. Now I want to do two summer internships for 3 credits each. I have plenty of general elective room left. How many internship credits can actually count toward my MS?",
+    "answer": "Only 3. For-credit internship credits are taken as 16:332:601/602 Special Problems, and at most 6 Special Problems credits can apply to the MS degree. Your existing 3 Special Problems credits leave room for just 3 more. The separate 6-credit internship cap does not change this.",
+    "key_points": [
+     "Internship credits are registered as 16:332:601/602 Special Problems",
+     "A maximum of 6 Special Problems credits can apply to the MS degree",
+     "Only 3 internship credits can count, given the 3 Special Problems credits already used"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "Students seeking to get credit must register for 1 to 3 credits of 16:332:601 or 16:332:602 (Special Problems) under a faculty who agrees to supervise the internship credits.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "Please note that no more than 6 total internship credits will be given to an MS student.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "A maximum of 6 credits from Special Problems can be applied to the Master’s degree",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "12.4"
+    ],
+    "topic": "Internship and Special Problems cap",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000129",
+     "answer": "Internship credits are capped at 6 total, and they count toward general electives. But Special Problems (332:601/602) credits are also capped at 6 total for the Master's degree. Since your 3 credits of independent study already use half of that Special Problems limit, only 3 more Special Problems credits can count. Internship credits are registered as 332:601/602, so realistically only 3 internship credits would count toward your MS (one of the two summer internships).",
+     "pages": [
+      14,
+      15,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say whether the 6-credit Special Problems cap and the 6-credit internship cap are combined; the reading above infers that because internships are registered under 601/602. The handbook does not state this interaction directly, so confirm with the Graduate Program Office. Under the internship cap alone the answer would be 6."
+    },
+    "fact_checker": {
+     "id": "q000129",
+     "my_answer": "Only 3 internship credits can count, because internship credits are registered as 16:332:601/602 Special Problems, the MS allows at most 6 Special Problems credits (p. 32), and 3 of those are already used.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook never explicitly states how the 6-credit internship cap (p. 15) and the 6-credit Special Problems cap (p. 32) interact. However, p. 14 (and p. 59) says internship credit is registered as 16:332:601/602 Special Problems, and nothing exempts internship credits from the Special Problems cap. The binding limit of 3 therefore follows directly, and the solver reached the same answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000129",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "It genuinely combines the internship rules (registered as 601/602, 6-credit internship cap) with the Special Problems cap of 6 credits for the Master's.",
+      "Two ECE-specific prerequisites for the internships, such as completing two semesters of coursework, are assumed and not stated. This is acceptable because the question asks only about credits."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T20:47:57"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:51:05"
+  }
+ ],
+ "updated": "2026-12-12T20:51:05",
+ "reviews": {
+  "solver": {
+   "id": "q000129",
+   "answer": "Internship credits are capped at 6 total, and they count toward general electives. But Special Problems (332:601/602) credits are also capped at 6 total for the Master's degree. Since your 3 credits of independent study already use half of that Special Problems limit, only 3 more Special Problems credits can count. Internship credits are registered as 332:601/602, so realistically only 3 internship credits would count toward your MS (one of the two summer internships).",
+   "pages": [
+    14,
+    15,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say whether the 6-credit Special Problems cap and the 6-credit internship cap are combined; the reading above infers that because internships are registered under 601/602. The handbook does not state this interaction directly, so confirm with the Graduate Program Office. Under the internship cap alone the answer would be 6."
+  },
+  "fact_checker": {
+   "id": "q000129",
+   "my_answer": "Only 3 internship credits can count, because internship credits are registered as 16:332:601/602 Special Problems, the MS allows at most 6 Special Problems credits (p. 32), and 3 of those are already used.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook never explicitly states how the 6-credit internship cap (p. 15) and the 6-credit Special Problems cap (p. 32) interact. However, p. 14 (and p. 59) says internship credit is registered as 16:332:601/602 Special Problems, and nothing exempts internship credits from the Special Problems cap. The binding limit of 3 therefore follows directly, and the solver reached the same answer."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000129",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "It genuinely combines the internship rules (registered as 601/602, 6-credit internship cap) with the Special Problems cap of 6 credits for the Master's.",
+    "Two ECE-specific prerequisites for the internships, such as completing two semesters of coursework, are assumed and not stated. This is acceptable because the question asks only about credits."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "label": {
+  "category": "Special Problems and internship credit limits for MS",
+  "theme": "How the Special Problems credit cap limits countable internship credits when some Special Problems credits are already used.",
+  "tests": "For-credit internships are registered as 1-3 credits of 16:332:601/602 Special Problems. At most 6 Special Problems credits apply to the MS. There is a separate cap of 6 internship credits per MS student. With 3 Special Problems credits already used, only 3 internship credits can count.",
+  "skill": "combine two rules",
+  "text": "Special Problems and internship credit limits for MS. How the Special Problems credit cap limits countable internship credits when some Special Problems credits are already used. Tests: For-credit internships are registered as 1-3 credits of 16:332:601/602 Special Problems. At most 6 Special Problems credits apply to the MS. There is a separate cap of 6 internship credits per MS student. With 3 Special Problems credits already used, only 3 internship credits can count. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000129",
+  "my_answer": "Only 3 internship credits can count. For-credit internships must be registered as 16:332:601/602 Special Problems (p14), and at most 6 Special Problems credits can apply to the Master's degree (p32). With 3 already used on the independent study, 3 remain. The separate 6-credit internship cap (p15) is not the binding limit here.",
+  "pages": [
+   14,
+   15,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

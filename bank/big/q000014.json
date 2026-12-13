@@ -1,0 +1,199 @@
+{
+ "question": "I'm a BS/MS student on the non-thesis track and I plan to count the maximum allowed number of unused undergraduate credits toward my MS. How many more credits will I need, and how many of them must I take after I officially become an MS student?",
+ "answer": "You will need 18 more credits: the non-thesis MS requires 30 credits, and at most 12 unused undergraduate credits can count toward them. At least 9 graduate course credits must be completed after you transition to the MS program.",
+ "key_points": [
+  "At most 12 undergraduate credits can count toward the 30 MS credits",
+  "18 credits remain (30 − 12)",
+  "At least 9 graduate credits must be completed after transitioning to MS status"
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "BS/MS students are eligible to use up to a maximum of 12 undergraduate credits towards their 30 MS credits.",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Additionally, students must complete at least nine (9) graduate course credits after transitioning to the MS program.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Non-thesis option: 30 credits of coursework plus the master’s technical paper.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (Special Provisions for BS/MS)"
+ ],
+ "topic": "BS/MS credit arithmetic",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "BS/MS student",
+ "id": "q000014",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:15:07",
+ "source": {
+  "focus_pages": [
+   55,
+   57
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 55-57",
+   "at": "2026-12-12T20:15:07"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-12T20:16:11",
+   "version": {
+    "id": "q000014",
+    "question": "I'm a BS/MS student on the non-thesis track and I plan to count the maximum allowed number of unused undergraduate credits toward my MS. How many more credits will I need, and how many of them must I take after I officially become an MS student?",
+    "answer": "You will need 18 more credits: the non-thesis MS requires 30 credits, and at most 12 unused undergraduate credits can count toward them. At least 9 graduate course credits must be completed after you transition to the MS program.",
+    "key_points": [
+     "At most 12 undergraduate credits can count toward the 30 MS credits",
+     "18 credits remain (30 − 12)",
+     "At least 9 graduate credits must be completed after transitioning to MS status"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "BS/MS students are eligible to use up to a maximum of 12 undergraduate credits towards their 30 MS credits.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Additionally, students must complete at least nine (9) graduate course credits after transitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Non-thesis option: 30 credits of coursework plus the master’s technical paper.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (Special Provisions for BS/MS)"
+    ],
+    "topic": "BS/MS credit arithmetic",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000014",
+     "answer": "You would need 18 more credits: 30 total for non-thesis minus the maximum 12 undergraduate credits. At least 9 of the MS credits must be graduate course credits taken after you officially become an MS student (after earning the BS). That means you cannot finish all 30 credits before the BS is conferred.",
+     "pages": [
+      13,
+      14,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "Unused undergraduate credits must be ones not used toward the BS, at the 400 level (300 for math), and lecture-based. The 18 assumes you have no graduate credits from your BS years. Potential conflict: the non-thesis option requires 21 ECE residency credits from 332:5xx/6xx courses. Undergraduate credits likely do not count toward residency, so 18 remaining credits may not suffice unless some earlier graduate credits are ECE 5xx/6xx. The handbook does not resolve this."
+    },
+    "fact_checker": {
+     "id": "q000014",
+     "my_answer": "Arithmetically, 30 − 12 = 18 credits remain, with at least 9 graduate credits taken after becoming an MS student. However, the handbook's 21-credit ECE residency requirement (16:332:5xx/6xx only) cannot be met with only 18 remaining credits, so the handbook is internally inconsistent on this scenario.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'You will need 18 more credits' is misleading. Non-thesis students need at least 21 ECE residency credits, which must be graduate courses 16:332:5xx or 16:332:6xx (p.12). Undergraduate credits are not 16:332:5xx/6xx, so 12 undergraduate credits plus 18 remaining credits yield at most 18 residency credits. That is short of 21, and the handbook does not say how this is resolved."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Conflict between the 12-undergraduate-credit allowance (p.14, p.26) and the residency requirement (p.12). The same problem occurs on the thesis track: 15 residency credits are required, but only 12 coursework credits remain after 12 undergraduate credits plus 6 research credits, and research credits do not count toward residency.",
+      "The '18' also silently assumes the student took no graduate courses as a BS student. Such courses are transferable in any number (p.26)."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": "The item hinges on inconsistent handbook text: the maximum undergraduate credit transfer versus the residency minimum. If it is salvaged, narrow the question to ask only how many graduate credits must be completed after transitioning to MS status (answer: at least 9, p.13), and drop the 'maximum undergraduate credits / how many more' arithmetic."
+    },
+    "quality": {
+     "id": "q000014",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "'How many more credits will I need' is ambiguous. 'More' than what? The answer of 18 silently assumes no graduate courses have been taken yet.",
+      "'How many of them' is unclear about what 'them' refers to. The 9-credit rule is a minimum on graduate credits after transition, not a share of the 18.",
+      "The second part is a plain lookup rather than arithmetic."
+     ],
+     "verdict": "revise",
+     "fix": "Reword to: 'I'm a non-thesis BS/MS student and plan to count the maximum allowed unused undergraduate credits toward my MS. How many graduate-course credits do I still need to complete in total, and what is the minimum I must complete after officially becoming an MS student?' Keep the answer (18 credits; at least 9 graduate course credits after the transition). Keep the key points but state the assumption that no graduate credits have been earned yet.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"'You will need 18 more credits' is misleading. Non-thesis students need at least 21 ECE residency credits, which must be graduate courses 16:332:5xx or 16:332:6xx (p.12). Undergraduate credits are not 16:332:5xx/6xx, so 12 undergraduate credits plus 18 remaining credits yield at most 18 residency credits. That is short of 21, and the handbook does not say how this is resolved.\"]",
+   "at": "2026-12-12T20:16:11"
+  }
+ ],
+ "updated": "2026-12-12T20:16:11",
+ "reviews": {
+  "solver": {
+   "id": "q000014",
+   "answer": "You would need 18 more credits: 30 total for non-thesis minus the maximum 12 undergraduate credits. At least 9 of the MS credits must be graduate course credits taken after you officially become an MS student (after earning the BS). That means you cannot finish all 30 credits before the BS is conferred.",
+   "pages": [
+    13,
+    14,
+    26
+   ],
+   "confidence": "medium",
+   "notes": "Unused undergraduate credits must be ones not used toward the BS, at the 400 level (300 for math), and lecture-based. The 18 assumes you have no graduate credits from your BS years. Potential conflict: the non-thesis option requires 21 ECE residency credits from 332:5xx/6xx courses. Undergraduate credits likely do not count toward residency, so 18 remaining credits may not suffice unless some earlier graduate credits are ECE 5xx/6xx. The handbook does not resolve this."
+  },
+  "fact_checker": {
+   "id": "q000014",
+   "my_answer": "Arithmetically, 30 − 12 = 18 credits remain, with at least 9 graduate credits taken after becoming an MS student. However, the handbook's 21-credit ECE residency requirement (16:332:5xx/6xx only) cannot be met with only 18 remaining credits, so the handbook is internally inconsistent on this scenario.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "'You will need 18 more credits' is misleading. Non-thesis students need at least 21 ECE residency credits, which must be graduate courses 16:332:5xx or 16:332:6xx (p.12). Undergraduate credits are not 16:332:5xx/6xx, so 12 undergraduate credits plus 18 remaining credits yield at most 18 residency credits. That is short of 21, and the handbook does not say how this is resolved."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Conflict between the 12-undergraduate-credit allowance (p.14, p.26) and the residency requirement (p.12). The same problem occurs on the thesis track: 15 residency credits are required, but only 12 coursework credits remain after 12 undergraduate credits plus 6 research credits, and research credits do not count toward residency.",
+    "The '18' also silently assumes the student took no graduate courses as a BS student. Such courses are transferable in any number (p.26)."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": "The item hinges on inconsistent handbook text: the maximum undergraduate credit transfer versus the residency minimum. If it is salvaged, narrow the question to ask only how many graduate credits must be completed after transitioning to MS status (answer: at least 9, p.13), and drop the 'maximum undergraduate credits / how many more' arithmetic."
+  },
+  "quality": {
+   "id": "q000014",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "'How many more credits will I need' is ambiguous. 'More' than what? The answer of 18 silently assumes no graduate courses have been taken yet.",
+    "'How many of them' is unclear about what 'them' refers to. The 9-credit rule is a minimum on graduate credits after transition, not a share of the 18.",
+    "The second part is a plain lookup rather than arithmetic."
+   ],
+   "verdict": "revise",
+   "fix": "Reword to: 'I'm a non-thesis BS/MS student and plan to count the maximum allowed unused undergraduate credits toward my MS. How many graduate-course credits do I still need to complete in total, and what is the minimum I must complete after officially becoming an MS student?' Keep the answer (18 credits; at least 9 graduate course credits after the transition). Keep the key points but state the assumption that no graduate credits have been earned yet.",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ }
+}

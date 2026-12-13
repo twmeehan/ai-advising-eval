@@ -1,0 +1,252 @@
+{
+ "question": "I have a deadline on Friday, March 19, 2027 for a form the ECE Graduate Program Office has to process. What's the latest date I should submit it to the office?",
+ "answer": "Friday, February 26, 2027. The Graduate Program Office requires requests to be submitted at least three weeks before any given deadline, and 21 days before March 19, 2027 is February 26, 2027.",
+ "key_points": [
+  "Requests must be submitted at least three weeks before the deadline",
+  "The latest submission date is February 26, 2027"
+ ],
+ "evidence": [
+  {
+   "page": 6,
+   "quote": "the Graduate Program Office insists that students submit their requests at least three weeks prior to any given deadline.",
+   "found_pages": [
+    6
+   ]
+  }
+ ],
+ "sections": [
+  "1"
+ ],
+ "topic": "Request lead time",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "MS student",
+ "id": "q000087",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T20:31:21",
+ "source": {
+  "focus_pages": [
+   1,
+   3
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 1-3",
+   "at": "2026-12-12T20:31:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T20:33:17",
+   "version": {
+    "id": "q000087",
+    "question": "I need the ECE Graduate Program Office to process a request before a deadline of Friday, March 20, 2026. What's the latest date I should submit it to the office?",
+    "answer": "Friday, February 27, 2026. The Graduate Program Office requires requests to be submitted at least three weeks before any given deadline, and 21 days before March 20, 2026 is February 27. The office will try to accommodate unforeseen emergencies, but it expects students to plan ahead.",
+    "key_points": [
+     "Requests must be submitted at least three weeks before the deadline",
+     "The latest submission date is February 27, 2026"
+    ],
+    "evidence": [
+     {
+      "page": 6,
+      "quote": "the Graduate Program Office insists that students submit their requests at least three weeks prior to any given deadline.",
+      "found_pages": [
+       6
+      ]
+     }
+    ],
+    "sections": [
+     "1"
+    ],
+    "topic": "Request lead time",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000087",
+     "answer": "Submit it by Friday, February 27, 2026. The Graduate Program Office asks students to submit requests at least three weeks before any given deadline, and three weeks before March 20 is February 27.",
+     "pages": [
+      6
+     ],
+     "confidence": "high",
+     "notes": "The handbook treats three weeks as the standard lead time. The office says it will accommodate genuine emergencies. Some specific processes also state 3 weeks (internship approval, defense scheduling), and CPT/OPT processing is 10-15 working days (p.58), so a particular request type may need more lead time. The question does not say what the request is. March 20, 2026 has already passed as of today's date (Dec 2026)."
+    },
+    "fact_checker": {
+     "id": "q000087",
+     "my_answer": "Submit by Friday, February 27, 2026, because the office requires requests at least three weeks (21 days) before any deadline; the arithmetic and weekdays check out.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'The office will try to accommodate unforeseen emergencies' weakens the handbook's wording. Page 6 says the office 'commits to accommodating unforeseen emergencies that demand swift processing.' The sentence is also outside what the question asks."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The deadline (March 20, 2026) is earlier than the handbook's own date (August 31, 2026) and is in the past as of today (December 2026). An item that applies this handbook's policy to a deadline before the handbook was issued is awkward, and the blind solver flagged it. The arithmetic itself is correct: March 20, 2026 and February 27, 2026 are both Fridays, 21 days apart."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the deadline to a future date, e.g. 'Friday, March 19, 2027', and the answer to 'Friday, February 26, 2027' (21 days earlier, also a Friday). Update the key point to match. Delete the emergency-accommodation sentence, or quote it accurately ('commits to accommodating unforeseen emergencies that demand swift processing'). The answer should then just state the three-week rule and the computed date."
+    },
+    "quality": {
+     "id": "q000087",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The 2026 deadline is in the past relative to the handbook date (Aug 31, 2026) and to today, which makes the scenario unnatural",
+      "'Any request' is vague, though the handbook's three-week rule is stated generally",
+      "The answer includes an unneeded sentence about emergencies"
+     ],
+     "verdict": "revise",
+     "fix": "Use a future deadline, e.g. 'Friday, March 19, 2027', and the answer 'Friday, February 26, 2027'. Make the situation a bit more natural, e.g. 'I have a deadline on [date] for a form the ECE Graduate Program Office has to process. What's the latest I should submit it?' Trim the answer to the three-week rule and the date.",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Moved the deadline to Friday, March 19, 2027 so it falls after the handbook date and today; the answer is now Friday, February 26, 2027 (21 days earlier, both Fridays). Rephrased the question around a form the office must process. Deleted the emergency-accommodation sentence, which was inaccurate and off-question. Updated the key point.",
+   "at": "2026-12-12T20:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T20:35:02",
+   "version": {
+    "id": "q000087",
+    "question": "I have a deadline on Friday, March 19, 2027 for a form the ECE Graduate Program Office has to process. What's the latest date I should submit it to the office?",
+    "answer": "Friday, February 26, 2027. The Graduate Program Office requires requests to be submitted at least three weeks before any given deadline, and 21 days before March 19, 2027 is February 26, 2027.",
+    "key_points": [
+     "Requests must be submitted at least three weeks before the deadline",
+     "The latest submission date is February 26, 2027"
+    ],
+    "evidence": [
+     {
+      "page": 6,
+      "quote": "the Graduate Program Office insists that students submit their requests at least three weeks prior to any given deadline.",
+      "found_pages": [
+       6
+      ]
+     }
+    ],
+    "sections": [
+     "1"
+    ],
+    "topic": "Request lead time",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000087",
+     "answer": "Submit it by Friday, February 26, 2027. The Graduate Program Office asks for requests at least three weeks before the deadline, and three weeks before March 19 is February 26. Submitting earlier is safer.",
+     "pages": [
+      6
+     ],
+     "confidence": "high",
+     "notes": "The three-week lead time is a general rule. Some specific processes state their own times: the for-credit internship approval takes about 3 weeks, and CPT/OPT/AT processing at Rutgers Global and ECE takes about 10-15 working days. The question does not say which form this is, so the general three-week rule is used. The office also says it will accommodate genuine emergencies."
+    },
+    "fact_checker": {
+     "id": "q000087",
+     "my_answer": "Submit by Friday, February 26, 2027, which is 21 days before March 19, 2027, because the office wants requests at least three weeks before any deadline.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000087",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The question is vague about which form it means. Some processes have different lead times, such as CPT/OPT at 10-15 working days, but the general three-week rule is the intended basis.",
+      "The task is simple date arithmetic with low advising depth, but it does test a real policy. I verified March 19, 2027 is a Friday and February 26, 2027 is 21 days earlier."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T20:35:02"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T20:37:38"
+  }
+ ],
+ "updated": "2026-12-12T20:37:38",
+ "reviews": {
+  "solver": {
+   "id": "q000087",
+   "answer": "Submit it by Friday, February 26, 2027. The Graduate Program Office asks for requests at least three weeks before the deadline, and three weeks before March 19 is February 26. Submitting earlier is safer.",
+   "pages": [
+    6
+   ],
+   "confidence": "high",
+   "notes": "The three-week lead time is a general rule. Some specific processes state their own times: the for-credit internship approval takes about 3 weeks, and CPT/OPT/AT processing at Rutgers Global and ECE takes about 10-15 working days. The question does not say which form this is, so the general three-week rule is used. The office also says it will accommodate genuine emergencies."
+  },
+  "fact_checker": {
+   "id": "q000087",
+   "my_answer": "Submit by Friday, February 26, 2027, which is 21 days before March 19, 2027, because the office wants requests at least three weeks before any deadline.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000087",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "The question is vague about which form it means. Some processes have different lead times, such as CPT/OPT at 10-15 working days, but the general three-week rule is the intended basis.",
+    "The task is simple date arithmetic with low advising depth, but it does test a real policy. I verified March 19, 2027 is a Friday and February 26, 2027 is 21 days earlier."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "label": {
+  "category": "Graduate Program Office request submission lead time",
+  "theme": "How far ahead of a deadline requests must be submitted to the Graduate Program Office.",
+  "tests": "Requests must be submitted to the Graduate Program Office at least three weeks (21 days) before any deadline. Example: 21 days before March 19, 2027 is February 26, 2027.",
+  "skill": "date arithmetic from a rule",
+  "text": "Graduate Program Office request submission lead time. How far ahead of a deadline requests must be submitted to the Graduate Program Office. Tests: Requests must be submitted to the Graduate Program Office at least three weeks (21 days) before any deadline. Example: 21 days before March 19, 2027 is February 26, 2027. Skill: date arithmetic from a rule."
+ },
+ "audit": {
+  "id": "q000087",
+  "my_answer": "Friday, February 26, 2027. The Graduate Program Office insists that requests be submitted at least three weeks before any given deadline (p. 6). March 19, 2027 is a Friday, and 21 days earlier is Friday, February 26, 2027 (February 2027 has 28 days).",
+  "pages": [
+   6
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}
