@@ -1,0 +1,331 @@
+{
+ "question": "I'm still a few semesters away from defending my PhD dissertation, but my grades just posted for the last of my four Cybersecurity certificate courses: 332:507 Security Engineering, 332:542 Information Theory and Coding, 332:544 Communication Networks II, and 332:557 Quantum Computing and Communications Algorithms. That's 12 credits with a 3.2 combined GPA. Can I apply for the certificate this semester while I'm still enrolled in the PhD?",
+ "answer": "Not yet. Appendix D.1 requires at least two List A courses and allows at most two List B courses. Only 332:507 is from List A, while 332:542, 332:544, and 332:557 are all List B. Being a PhD student isn't the problem, since certificates can be pursued alongside a degree. Your 3.2 GPA also meets the 3.0 minimum. The course mix is what falls short.",
+ "key_points": [
+  "No, the student does not yet meet the Cybersecurity certificate requirements.",
+  "The certificate requires at least two List A courses and at most two List B courses.",
+  "The student has only one List A course (332:507) and three List B courses."
+ ],
+ "evidence": [
+  {
+   "page": 53,
+   "quote": "The coursework for the cybersecurity certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+   "found_pages": [
+    53
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "Students can pursue\nthese certificates alongside their degree programs.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "minimum\ncombined grade point average (GPA) of 3.0",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "5",
+  "Appendix D.1"
+ ],
+ "topic": "Certificate List A/B requirements",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD student pursuing a certificate",
+ "id": "q000624",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Certificate application timing during a degree",
+   "theme": "A PhD student finishes all certificate coursework several semesters before the dissertation and wants to apply for the certificate while still enrolled in the PhD.",
+   "tests": "Students may pursue certificates alongside their degrees. The certificate application follows completion of the required certificate coursework and achievement of the required GPA.",
+   "bank_sim": 0.8072
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student finishes all certificate coursework several semesters before the dissertation and wants to apply for the c",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000624",
+    "question": "I'm still a few semesters away from defending my PhD dissertation, but my grades just posted for the last of my four Cybersecurity certificate courses. They meet the course-list requirements, total 12 credits, and give me a 3.2 combined GPA. Can I apply for the certificate this semester while I'm still enrolled in the PhD?",
+    "answer": "Yes. You can apply while still enrolled in the PhD. You have completed the certificate coursework and met the 3.0 minimum combined GPA.",
+    "key_points": [
+     "The student can apply before completing the PhD.",
+     "The student has completed the required certificate coursework.",
+     "The student's 3.2 combined GPA meets the 3.0 minimum."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "Students can pursue\nthese certificates alongside their degree programs.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "minimum\ncombined grade point average (GPA) of 3.0",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Cybersecurity: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "5"
+    ],
+    "topic": "Certificate application timing",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD student pursuing a certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000624",
+     "answer": "Yes. Certificates can be pursued alongside a degree program, and the Cybersecurity certificate is open to current PhD students. Your 12 credits (4 courses) meet the Cybersecurity course count and your 3.2 combined GPA is above the 3.0 certificate minimum. Once the coursework and GPA are met, you submit the Certificate Program Application from the SGS forms page. Your PhD GPA requirement (3.5) is a separate matter.",
+     "pages": [
+      10,
+      25,
+      26,
+      53
+     ],
+     "confidence": "high",
+     "notes": "The Cybersecurity course-list rule (at least 2 from List A, at most 2 from List B) is assumed met, as you state. The handbook does not address any further certificate rules (for example, whether courses can double-count toward the PhD) beyond the course lists and GPA."
+    },
+    "fact_checker": {
+     "id": "q000624",
+     "my_answer": "Yes. Certificates can be pursued alongside a degree, and once the coursework and the 3.0 combined GPA are met you complete the Certificate Program Application.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000624",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "Leading: the question lists every eligibility criterion (course list, 12 credits, GPA of 3.2) and the answer simply confirms them, so the item can be answered by restating the question.",
+      "Low value: the core test is only that PhD students are eligible for the Cybersecurity certificate, which is a thin policy point.",
+      "The Appendix D.1 List A/List B constraint, which is the real test, is not exercised."
+     ],
+     "verdict": "revise",
+     "fix": "Change the course description so that three of the four courses are from List B (for example, 332:542, 332:544 and 332:557), leaving one List A course. The reference answer becomes: No. Appendix D.1 requires at least two List A courses and allows at most two List B courses, so the student does not yet meet the certificate requirements, although the 3.2 GPA satisfies the 3.0 minimum and PhD students may apply. Update question_type to scenario and difficulty to medium.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per reviewer: replaced the leading 'meets course-list requirements' wording with specific courses. The student now has one List A course (332:507) and three List B courses (332:542, 332:544, 332:557). This tests the Appendix D.1 List A/B constraint. The answer flips to No. Changed question_type to scenario and difficulty to medium. Added the D.1 evidence and removed the now-unneeded 12-cr",
+   "at": "2026-12-13T02:52:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:54:15",
+   "version": {
+    "id": "q000624",
+    "question": "I'm still a few semesters away from defending my PhD dissertation, but my grades just posted for the last of my four Cybersecurity certificate courses: 332:507 Security Engineering, 332:542 Information Theory and Coding, 332:544 Communication Networks II, and 332:557 Quantum Computing and Communications Algorithms. That's 12 credits with a 3.2 combined GPA. Can I apply for the certificate this semester while I'm still enrolled in the PhD?",
+    "answer": "Not yet. Appendix D.1 requires at least two List A courses and allows at most two List B courses. Only 332:507 is from List A, while 332:542, 332:544, and 332:557 are all List B. Being a PhD student isn't the problem, since certificates can be pursued alongside a degree. Your 3.2 GPA also meets the 3.0 minimum. The course mix is what falls short.",
+    "key_points": [
+     "No, the student does not yet meet the Cybersecurity certificate requirements.",
+     "The certificate requires at least two List A courses and at most two List B courses.",
+     "The student has only one List A course (332:507) and three List B courses."
+    ],
+    "evidence": [
+     {
+      "page": 53,
+      "quote": "The coursework for the cybersecurity certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Students can pursue\nthese certificates alongside their degree programs.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "minimum\ncombined grade point average (GPA) of 3.0",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "Appendix D.1"
+    ],
+    "topic": "Certificate List A/B requirements",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD student pursuing a certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000624",
+     "answer": "Not with this set of courses. The Cybersecurity certificate needs at least two courses from List A and at most two from List B. Only 332:507 is on List A. 332:542, 332:544 and 332:557 are all on List B, which makes three List B courses and exceeds the cap. Your 3.2 GPA meets the 3.0 minimum, and certificates can be pursued alongside a PhD. You would need to replace one List B course with another List A course (e.g. 506, 514, 530, 543, 548, 558 or 565) before applying.",
+     "pages": [
+      25,
+      26,
+      53
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether an extra course could be counted toward the certificate without the three-List-B problem. The 12-credit total is met, but the list composition is not."
+    },
+    "fact_checker": {
+     "id": "q000624",
+     "my_answer": "No: only 332:507 is on List A, and 542, 544 and 557 are all on List B, so the minimum of two List A and maximum of two List B (p53) are not met, even though the 3.2 GPA and concurrent PhD enrollment are fine.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000624",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Verified against Appendix D.1: only 332:507 is on List A, and 332:542, 332:544, and 332:557 are on List B. The 12-credit, 3.0 GPA, and concurrent-enrollment points also match Section 5 and Section 2.4. The answer's extra remarks about GPA and PhD status are accurate but unnecessary."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:54:15"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000624",
+   "answer": "Not with this set of courses. The Cybersecurity certificate needs at least two courses from List A and at most two from List B. Only 332:507 is on List A. 332:542, 332:544 and 332:557 are all on List B, which makes three List B courses and exceeds the cap. Your 3.2 GPA meets the 3.0 minimum, and certificates can be pursued alongside a PhD. You would need to replace one List B course with another List A course (e.g. 506, 514, 530, 543, 548, 558 or 565) before applying.",
+   "pages": [
+    25,
+    26,
+    53
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether an extra course could be counted toward the certificate without the three-List-B problem. The 12-credit total is met, but the list composition is not."
+  },
+  "fact_checker": {
+   "id": "q000624",
+   "my_answer": "No: only 332:507 is on List A, and 542, 544 and 557 are all on List B, so the minimum of two List A and maximum of two List B (p53) are not met, even though the 3.2 GPA and concurrent PhD enrollment are fine.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000624",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Verified against Appendix D.1: only 332:507 is on List A, and 332:542, 332:544, and 332:557 are on List B. The 12-credit, 3.0 GPA, and concurrent-enrollment points also match Section 5 and Section 2.4. The answer's extra remarks about GPA and PhD status are accurate but unnecessary."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Cybersecurity certificate course requirements",
+  "theme": "Whether a student's four completed courses satisfy the Cybersecurity certificate List A/List B mix.",
+  "tests": "Cybersecurity certificate requires at least two List A courses and at most two List B courses. 332:507 is List A; 332:542, 332:544, 332:557 are List B. Certificates can be pursued alongside a degree; minimum combined GPA 3.0; apply after completing coursework and GPA.",
+  "skill": "apply a rule to a case (list membership check)",
+  "text": "Cybersecurity certificate course requirements. Whether a student's four completed courses satisfy the Cybersecurity certificate List A/List B mix. Tests: Cybersecurity certificate requires at least two List A courses and at most two List B courses. 332:507 is List A; 332:542, 332:544, 332:557 are List B. Certificates can be pursued alongside a degree; minimum combined GPA 3.0; apply after completing coursework and GPA. Skill: apply a rule to a case (list membership check)."
+ },
+ "audit": {
+  "id": "q000624",
+  "my_answer": "Not yet. D.1 requires at least two List A courses and at most two List B courses. Of the student's courses, only 332:507 is on List A. 332:542, 332:544 and 332:557 are all on List B. PhD students may pursue certificates alongside their degree, and the 3.2 GPA meets the 3.0 minimum, so the course mix is the only shortfall.",
+  "pages": [
+   10,
+   25,
+   26,
+   53
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

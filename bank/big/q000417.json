@@ -1,0 +1,440 @@
+{
+ "question": "I'm an international applicant with a mechanical engineering degree and very little ECE background. Can I enroll at Rutgers ECE as a general non-degree (non-matriculated) student to build up my background before applying to the MS?",
+ "answer": "No, not under the handbook as written. Section 2.5 makes non-matriculated (non-degree) admission available to US Citizens or Permanent Residents and makes no provision for international applicants (p.10).",
+ "key_points": [
+  "Non-matriculated (non-degree) admission is described as open to US Citizens or Permanent Residents, with no provision for international applicants"
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "US Citizens or Permanent Residents with the requisite qualifications can seek admission to the ECE Graduate Program as non-matriculated (non-degree) students.",
+   "found_pages": [
+    10
+   ]
+  }
+ ],
+ "sections": [
+  "2.5"
+ ],
+ "topic": "Non-degree eligibility international",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "international MS applicant",
+ "id": "q000417",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T00:37:00",
+ "source": {
+  "idea": {
+   "category": "Admission pathway for a weak ECE background",
+   "theme": "Whether an applicant with a weak ECE background should apply directly to the MS or start through the non-degree route, and what each route requires.",
+   "tests": "The non-degree bridge route is for students with a weak ECE background; non-degree students may take at most 12 credits and transition after 12 credits with B grades or better; MS admission requires demonstrated readiness for the program's rigor.",
+   "bank_sim": 0.7985
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an applicant with a weak ECE background should apply directly to the MS or start through the non-degree route, a",
+   "at": "2026-12-13T00:37:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T00:38:43",
+   "version": {
+    "id": "q000417",
+    "question": "I'm an international applicant with a mechanical engineering degree and very little ECE background. I read that Rutgers ECE has a non-degree 'bridge' route into the MS. Can I use it?",
+    "answer": "No, not as described. The handbook limits admission as a non-matriculated (non-degree) student to US Citizens or Permanent Residents, and that route is what serves as the bridge for weak ECE backgrounds. An international applicant would not qualify for it.",
+    "key_points": [
+     "Non-degree (non-matriculated) admission is available to US Citizens or Permanent Residents",
+     "The non-degree program often serves as a bridge for students with a weak ECE background",
+     "An international applicant therefore cannot use the non-degree bridge"
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "US Citizens or Permanent Residents with the requisite qualifications can seek admission",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Bridge Program” for students with a weak background in ECE",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree bridge eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "international MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000417",
+     "answer": "Not as described. The non-degree 'Bridge Program' route is open only to US Citizens or Permanent Residents. International applicants are not covered by it. You could apply directly to the MS (related-field degrees are welcomed if your materials show readiness), and international students must maintain full-time status once enrolled.",
+     "pages": [
+      10,
+      8,
+      7
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't state explicitly that international students cannot enroll as non-degree; it says US citizens or permanent residents 'can seek admission' as non-matriculated students. Certificate non-degree enrollment is available to international candidates (Cybersecurity and ML). Also the MS admission lists an ECE or similar bachelor's, while saying Physics, CS, and other non-ECE engineering applicants are welcome; mechanical engineering would fall in that range."
+    },
+    "fact_checker": {
+     "id": "q000417",
+     "my_answer": "The handbook describes non-matriculated (bridge) admission only for US Citizens or Permanent Residents (p10), so an international applicant does not fit that route as described.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'The handbook limits admission ... to US Citizens or Permanent Residents' overstates the text. Page 10 says US Citizens or Permanent Residents 'can seek admission'; it does not use 'only' or explicitly bar international applicants. The exclusion is an inference, strengthened by the contrast with p10's explicit welcome of international candidates for the certificates."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the answer to: 'Not as described. The handbook describes non-matriculated (non-degree) admission, which often serves as the bridge for weak ECE backgrounds, as open to US Citizens or Permanent Residents; it does not offer that route to international applicants.' Change key point 3 to: 'The handbook does not offer the non-degree bridge route to international applicants.'"
+    },
+    "quality": {
+     "id": "q000417",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The item is a single-section scenario (Section 2.5), not multi-hop, so the label should change.",
+      "The answer says the handbook 'limits' the non-degree route to US Citizens or Permanent Residents. The text says those groups can seek admission this way, which implies exclusion but does not say 'only'. Acceptable, but the answer should not overstate it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the overstated claim that the handbook 'limits' non-degree admission to US Citizens/Permanent Residents. The answer now says the handbook describes the route as open to that group and does not offer it to international applicants. Revised key point 3 to match, and expanded both evidence quotes to fuller verbatim sentences.",
+   "at": "2026-12-13T00:39:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T00:40:06",
+   "version": {
+    "id": "q000417",
+    "question": "I'm an international applicant with a mechanical engineering degree and very little ECE background. I read that Rutgers ECE has a non-degree 'bridge' route into the MS. Can I use it?",
+    "answer": "Not as described. The handbook describes non-matriculated (non-degree) admission as open to US Citizens or Permanent Residents. That non-degree route is the one that often serves as the bridge for students with weak ECE backgrounds. The handbook does not offer it to international applicants.",
+    "key_points": [
+     "The handbook describes non-degree (non-matriculated) admission as open to US Citizens or Permanent Residents",
+     "The non-degree program often serves as a bridge for students with a weak ECE background",
+     "The handbook does not offer the non-degree bridge route to international applicants"
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "US Citizens or Permanent Residents with the requisite qualifications can seek admission to the ECE Graduate Program as non-matriculated (non-degree) students.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "This non-degree program often serves as a “Bridge Program” for students with a weak background in ECE",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree bridge eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "international MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000417",
+     "answer": "No. The non-degree 'Bridge Program' route is open only to US Citizens or Permanent Residents. As an international applicant you cannot use it, and international students must also maintain full-time status. You would need to apply directly to the MS program, where applicants from related non-ECE engineering fields are welcomed if their materials show readiness. (If you were a citizen or permanent resident, you could take up to 12 graduate credits with a B or better in each before applying to transition to degree status.)",
+     "pages": [
+      7,
+      8,
+      10
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not address whether international students have any other non-degree path to the MS. Certificate programs accept international candidates, but they are not a bridge into the MS."
+    },
+    "fact_checker": {
+     "id": "q000417",
+     "my_answer": "No: the handbook offers non-matriculated (bridge) admission only to US Citizens or Permanent Residents.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000417",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer's last sentence, 'The handbook does not offer it to international applicants', may mislead. Section 2.4 says the Cybersecurity and Machine Learning certificates are open to international candidates, and the answer never mentions this alternative.",
+      "The question is a single-passage eligibility lookup (Section 2.5), not multi_hop."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the question to ask about 'non-degree (non-matriculated) student status' rather than a 'bridge route'. Revise the answer to say: non-matriculated admission under Section 2.5 is limited to US Citizens and Permanent Residents. Mention that the Cybersecurity and Machine Learning certificates are open to international candidates. Keep it under 80 words. Relabel question_type as scenario.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the question to ask about general non-degree (non-matriculated) status. Rewrote the answer to state the Section 2.5 limit to US Citizens and Permanent Residents without an overbroad claim. Added that the Cybersecurity and ML certificates are open to international candidates (Section 2.4), with evidence. Relabeled as scenario.",
+   "at": "2026-12-13T00:40:47"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T00:42:15",
+   "version": {
+    "id": "q000417",
+    "question": "I'm an international applicant with a mechanical engineering degree and very little ECE background. Can I enroll at Rutgers ECE as a general non-degree (non-matriculated) student to build up my background before applying to the MS?",
+    "answer": "No. Section 2.5 opens non-matriculated (non-degree) admission only to US Citizens or Permanent Residents. As an international candidate, you can apply to the Cybersecurity or Machine Learning graduate certificate programs, which are open to international candidates.",
+    "key_points": [
+     "Non-matriculated (non-degree) admission is described as open to US Citizens or Permanent Residents",
+     "The Cybersecurity and Machine Learning certificates are open to international candidates"
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "US Citizens or Permanent Residents with the requisite qualifications can seek admission to the ECE Graduate Program as non-matriculated (non-degree) students.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Both the Cybersecurity and Machine Learning certificates are open to a wide range of applicants",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Additionally, US Citizens, Permanent Residents, and international candidates not currently enrolled at Rutgers are also welcome to apply.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5",
+     "2.4"
+    ],
+    "topic": "Non-degree eligibility international",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "international MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000417",
+     "answer": "No, not as an international applicant. Non-degree (non-matriculated) admission is described only for US citizens or permanent residents (p.10). International students must maintain full-time status (p.7). International candidates can apply for the Cybersecurity or Machine Learning certificates, which are non-degree, but that is a different route (p.10). Contact the ECE Graduate Program Coordinator for options.",
+     "pages": [
+      7,
+      10
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 'US Citizens or Permanent Residents ... can seek admission' as non-degree students, which does not explicitly forbid internationals, but it implies they are not eligible. Page 7 and the introduction also say non-matriculated students are offered generally. This is mildly inconsistent. The handbook does not address visa issues. Direct to the Coordinator."
+    },
+    "fact_checker": {
+     "id": "q000417",
+     "my_answer": "Section 2.5 provides non-matriculated admission for US Citizens or Permanent Residents and makes no provision for international applicants; the Cybersecurity and Machine Learning certificates, by contrast, explicitly accept international candidates.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'opens non-matriculated (non-degree) admission only to US Citizens or Permanent Residents' adds the word 'only', which is not in the handbook. P.10 says 'US Citizens or Permanent Residents with the requisite qualifications can seek admission... as non-matriculated (non-degree) students'. Exclusion of international applicants is a strong inference, supported by the contrast with Section 2.4, but it is not stated outright."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the answer's second sentence to: 'Section 2.5 makes non-matriculated (non-degree) admission available to US Citizens or Permanent Residents and makes no provision for international applicants, unlike the certificate programs (p.10).' Keep the certificate sentence. Key point 1 is already phrased acceptably ('described as open to')."
+    },
+    "quality": {
+     "id": "q000417",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Key point 2 and the certificate sentence go beyond what the question asks (whether the applicant can enroll as a non-degree student). This violates the rule that key points not exceed the question's scope."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the sentence about the Cybersecurity and Machine Learning certificates from the answer and delete key point 2. Keep key point 1 and the 'No' verdict, which is supported by Section 2.5. Keep the answer under about 80 words.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the word 'only', which the handbook does not use. The answer now says Section 2.5 makes non-degree admission available to US Citizens/Permanent Residents and makes no provision for international applicants. Per the quality reviewer, removed the certificate sentence, key point 2, and the two certificate evidence quotes because they go beyond what the question asks. This also resolv",
+   "at": "2026-12-13T00:42:48"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T00:43:40",
+   "version": {
+    "id": "q000417",
+    "question": "I'm an international applicant with a mechanical engineering degree and very little ECE background. Can I enroll at Rutgers ECE as a general non-degree (non-matriculated) student to build up my background before applying to the MS?",
+    "answer": "No, not under the handbook as written. Section 2.5 makes non-matriculated (non-degree) admission available to US Citizens or Permanent Residents and makes no provision for international applicants (p.10).",
+    "key_points": [
+     "Non-matriculated (non-degree) admission is described as open to US Citizens or Permanent Residents, with no provision for international applicants"
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "US Citizens or Permanent Residents with the requisite qualifications can seek admission to the ECE Graduate Program as non-matriculated (non-degree) students.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree eligibility international",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "international MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000417",
+     "answer": "No. The handbook allows only US citizens or Permanent Residents to be admitted as non-matriculated (non-degree) students, which is the 'Bridge Program' route. As an international applicant you are not eligible for that route. (Certificate programs are a separate non-degree option open to international candidates, but that is not general non-degree enrollment.) You would need to apply directly to the MS, with application materials showing readiness; applicants from related engineering fields are welcomed.",
+     "pages": [
+      10,
+      8
+     ],
+     "confidence": "high",
+     "notes": "Handbook doesn't define 'international' beyond non-citizen/non-PR; a non-US-citizen permanent resident would qualify. Non-degree students may take max 12 credits and need B in each to transition."
+    },
+    "fact_checker": {
+     "id": "q000417",
+     "my_answer": "No. Section 2.5 offers non-matriculated (non-degree) admission only to US Citizens or Permanent Residents, so an international applicant cannot use this bridge route.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Certificate programs are a separate non-degree route that is open to international candidates (p.10). The question explicitly asks about general non-degree enrollment, so leaving this out is not misleading."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000417",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The 'No' answer rests on Section 2.5's explicit eligibility limit plus silence on international applicants. The answer correctly hedges with 'under the handbook as written.'",
+      "Section 2.4 says international candidates may apply for the Cybersecurity and Machine Learning certificates. The answer does not mention this, so a student could reasonably ask about that route next. This is not a flaw in the item, but it is a useful nuance the reference could include."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T00:43:40"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:45:13"
+  }
+ ],
+ "updated": "2026-12-13T00:45:13",
+ "reviews": {
+  "solver": {
+   "id": "q000417",
+   "answer": "No. The handbook allows only US citizens or Permanent Residents to be admitted as non-matriculated (non-degree) students, which is the 'Bridge Program' route. As an international applicant you are not eligible for that route. (Certificate programs are a separate non-degree option open to international candidates, but that is not general non-degree enrollment.) You would need to apply directly to the MS, with application materials showing readiness; applicants from related engineering fields are welcomed.",
+   "pages": [
+    10,
+    8
+   ],
+   "confidence": "high",
+   "notes": "Handbook doesn't define 'international' beyond non-citizen/non-PR; a non-US-citizen permanent resident would qualify. Non-degree students may take max 12 credits and need B in each to transition."
+  },
+  "fact_checker": {
+   "id": "q000417",
+   "my_answer": "No. Section 2.5 offers non-matriculated (non-degree) admission only to US Citizens or Permanent Residents, so an international applicant cannot use this bridge route.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Certificate programs are a separate non-degree route that is open to international candidates (p.10). The question explicitly asks about general non-degree enrollment, so leaving this out is not misleading."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000417",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The 'No' answer rests on Section 2.5's explicit eligibility limit plus silence on international applicants. The answer correctly hedges with 'under the handbook as written.'",
+    "Section 2.4 says international candidates may apply for the Cybersecurity and Machine Learning certificates. The answer does not mention this, so a student could reasonably ask about that route next. This is not a flaw in the item, but it is a useful nuance the reference could include."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "Non-matriculated admission eligibility",
+  "theme": "Whether an international applicant can enroll as a non-degree student.",
+  "tests": "Non-matriculated (non-degree) admission to the ECE Graduate Program is described only for US Citizens or Permanent Residents; no provision for international applicants.",
+  "skill": "apply a rule to a case",
+  "text": "Non-matriculated admission eligibility. Whether an international applicant can enroll as a non-degree student. Tests: Non-matriculated (non-degree) admission to the ECE Graduate Program is described only for US Citizens or Permanent Residents; no provision for international applicants. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000417",
+  "my_answer": "Not as the handbook is written. Section 2.5 offers general non-matriculated admission to US Citizens or Permanent Residents and makes no provision for international applicants. The graduate certificate route is a separate option that is open to international candidates (Section 2.4).",
+  "pages": [
+   10,
+   6
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

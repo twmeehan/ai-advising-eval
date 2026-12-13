@@ -1,0 +1,284 @@
+{
+ "question": "I'm in the BS/MS program. As a junior I did a 3-credit independent study with a professor, and Degree Navigator shows it as unused for my BS. Can I transfer it into my MS so it counts as one of my Special Problems credits? I'd like to save my 6-credit Special Problems allowance for a for-credit internship later.",
+ "answer": "No. Independent study credits are not eligible for transfer to the MS, even when they appear unused in Degree Navigator. Only lecture-based undergraduate courses can be transferred, and independent studies are explicitly excluded. So this course cannot count toward your MS credits.",
+ "key_points": [
+  "The undergraduate independent study cannot be transferred to the MS degree",
+  "Only lecture-based courses are eligible for transfer; independent studies are excluded"
+ ],
+ "evidence": [
+  {
+   "page": 57,
+   "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars, design-centric courses (like capstone design), independent studies, internships, and similar formats are not considered.",
+   "found_pages": [
+    57
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Additionally, research credits, lab credits, independent study credits, and other such by-arrangement credits are non-transferable.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix F.1",
+  "7"
+ ],
+ "topic": "Undergrad independent study transfer",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "BS/MS student",
+ "id": "q000444",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T01:05:17",
+ "source": {
+  "idea": {
+   "category": "BS/MS undergraduate independent study and MS Special Problems cap",
+   "theme": "Whether an undergraduate independent study taken during the BS can later count toward the MS Special Problems cap.",
+   "tests": "Independent studies are not eligible for transfer of unused undergraduate credits to the MS; the MS Special Problems cap is 6 credits; undergraduate course credit is generally not awarded unless in the BS/MS program or with prior approval.",
+   "bank_sim": 0.8262
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an undergraduate independent study taken during the BS can later count toward the MS Special Problems cap.",
+   "at": "2026-12-13T01:05:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T01:06:33",
+   "version": {
+    "id": "q000444",
+    "question": "I'm in the BS/MS program. As a junior I did a 3-credit independent study with a professor, and Degree Navigator shows it as unused for my BS. Can I transfer it into my MS so it counts as one of my Special Problems credits? I'd like to save my 6-credit Special Problems allowance for a for-credit internship later.",
+    "answer": "No. Unused undergraduate credits are transferable only for lecture-based courses, and independent studies are explicitly not considered. So it can't be transferred or counted as Special Problems credit, and your 6-credit Special Problems allowance for the MS is untouched.",
+    "key_points": [
+     "Independent study credits are not eligible for transfer of unused undergraduate credits to the MS",
+     "Only lecture-based courses are eligible",
+     "The MS Special Problems cap is 6 credits"
+    ],
+    "evidence": [
+     {
+      "page": 57,
+      "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars, design-centric courses (like capstone design), independent studies, internships, and similar formats are not considered.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "A maximum of 6 credits from Special Problems can be applied to the Master",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix F.1",
+     "12.4"
+    ],
+    "topic": "Undergrad independent study transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000444",
+     "answer": "No. Independent study credits are explicitly non-transferable and Appendix F excludes independent studies from transferable undergraduate credits, so it cannot be transferred or counted as Special Problems. Your 6-credit Special Problems allowance for the master's is therefore unaffected and still available for a for-credit internship.",
+     "pages": [
+      26,
+      57,
+      32
+     ],
+     "confidence": "high",
+     "notes": "Page 26 excludes independent study credits from transfer generally; Appendix F excludes independent studies from BS/MS transfer. Page 32 caps Special Problems at 6 master's credits. Internship credits also have a 6-credit cap (page 15)."
+    },
+    "fact_checker": {
+     "id": "q000444",
+     "my_answer": "No: only lecture-based courses are transferable, and independent studies are expressly excluded (Appendix F.1, p.57; also p.26). So it cannot count as Special Problems credit, and your 6-credit MS Special Problems cap (p.32) is unaffected.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000444",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer overreaches: it says the credit 'can't be transferred or counted as Special Problems credit.' The handbook only excludes independent studies from transfer of unused undergraduate credits (Appendix F.1); it does not address whether an undergraduate independent study could be counted as Special Problems.",
+      "The claim that the 6-credit allowance is 'untouched' is an inference, not a handbook statement.",
+      "The scenario is fairly narrow, and the core rule is a single exclusion, but the scenario is still gradeable."
+     ],
+     "verdict": "revise",
+     "fix": "Revise the answer to: 'No. Independent study credits are not considered for transfer of unused undergraduate credits to the MS; only lecture-based courses are eligible (Appendix F.1). So it cannot count toward your MS credits. The MS Special Problems cap for 16:332:601/602 is 6 credits (Section 12.4).' Keep the key points, but reword key point 1 so it does not imply a Special Problems ruling.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the overreach about counting the course as Special Problems credit and the inference that the allowance is 'untouched'. The answer now says only that the independent study cannot be transferred to the MS, citing Appendix F.1 plus the general non-transferability rule in Section 7 (p.26). I reworded key point 1 so it makes no Special Problems ruling. I departed from the reviewer's s",
+   "at": "2026-12-13T01:07:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T01:08:23",
+   "version": {
+    "id": "q000444",
+    "question": "I'm in the BS/MS program. As a junior I did a 3-credit independent study with a professor, and Degree Navigator shows it as unused for my BS. Can I transfer it into my MS so it counts as one of my Special Problems credits? I'd like to save my 6-credit Special Problems allowance for a for-credit internship later.",
+    "answer": "No. Independent study credits are not eligible for transfer to the MS, even when they appear unused in Degree Navigator. Only lecture-based undergraduate courses can be transferred, and independent studies are explicitly excluded. So this course cannot count toward your MS credits.",
+    "key_points": [
+     "The undergraduate independent study cannot be transferred to the MS degree",
+     "Only lecture-based courses are eligible for transfer; independent studies are excluded"
+    ],
+    "evidence": [
+     {
+      "page": 57,
+      "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars, design-centric courses (like capstone design), independent studies, internships, and similar formats are not considered.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Additionally, research credits, lab credits, independent study credits, and other such by-arrangement credits are non-transferable.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix F.1",
+     "7"
+    ],
+    "topic": "Undergrad independent study transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000444",
+     "answer": "No. Independent study credits are non-transferable under the general transfer policy, and the BS/MS guidelines say independent studies are not eligible for transfer even if they show as unused in Degree Navigator. So it cannot count toward your Special Problems credits. Your 6-credit Special Problems allowance (332:601/602) for the MS stays available for an internship.",
+     "pages": [
+      26,
+      57,
+      32
+     ],
+     "confidence": "high",
+     "notes": "Page 26 says BS/MS students can transfer up to 12 unused undergraduate credits, but Appendix F (page 57) excludes independent studies and other non-lecture formats."
+    },
+    "fact_checker": {
+     "id": "q000444",
+     "my_answer": "No, independent study credits are non-transferable (p.26), and Appendix F allows only lecture-based courses, excluding independent studies even when they show as unused in Degree Navigator (p.57).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000444",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The Special Problems framing is a distractor. Special Problems is a graduate course type (16:332:601/602), so the reference answer does not address it. The core question (can an unused undergraduate independent study be transferred?) is clear and answered by Appendix F.1 and Section 7, which exclude independent studies."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T01:08:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T01:11:12"
+  }
+ ],
+ "updated": "2026-12-13T01:11:12",
+ "reviews": {
+  "solver": {
+   "id": "q000444",
+   "answer": "No. Independent study credits are non-transferable under the general transfer policy, and the BS/MS guidelines say independent studies are not eligible for transfer even if they show as unused in Degree Navigator. So it cannot count toward your Special Problems credits. Your 6-credit Special Problems allowance (332:601/602) for the MS stays available for an internship.",
+   "pages": [
+    26,
+    57,
+    32
+   ],
+   "confidence": "high",
+   "notes": "Page 26 says BS/MS students can transfer up to 12 unused undergraduate credits, but Appendix F (page 57) excludes independent studies and other non-lecture formats."
+  },
+  "fact_checker": {
+   "id": "q000444",
+   "my_answer": "No, independent study credits are non-transferable (p.26), and Appendix F allows only lecture-based courses, excluding independent studies even when they show as unused in Degree Navigator (p.57).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000444",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The Special Problems framing is a distractor. Special Problems is a graduate course type (16:332:601/602), so the reference answer does not address it. The core question (can an unused undergraduate independent study be transferred?) is clear and answered by Appendix F.1 and Section 7, which exclude independent studies."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS transfer of undergraduate credits",
+  "theme": "Whether an undergraduate independent study can be transferred into the MS as Special Problems credit.",
+  "tests": "Only lecture-based undergraduate courses are eligible for transfer to the MS. Labs, seminars, design-centric courses (e.g. capstone), independent studies, internships and similar formats are excluded. Research, lab, independent study and other by-arrangement credits are non-transferable, even if shown as unused in Degree Navigator.",
+  "skill": "apply a rule to a case (eligibility exclusion)",
+  "text": "BS/MS transfer of undergraduate credits. Whether an undergraduate independent study can be transferred into the MS as Special Problems credit. Tests: Only lecture-based undergraduate courses are eligible for transfer to the MS. Labs, seminars, design-centric courses (e.g. capstone), independent studies, internships and similar formats are excluded. Research, lab, independent study and other by-arrangement credits are non-transferable, even if shown as unused in Degree Navigator. Skill: apply a rule to a case (eligibility exclusion)."
+ },
+ "audit": {
+  "id": "q000444",
+  "my_answer": "No. Independent study credits cannot be transferred into the MS, even if Degree Navigator shows them as unused. Two passages say so. Appendix F.1 limits BS/MS transfers to lecture-based courses and explicitly excludes independent studies (p.57). Section 7's general transfer policy also makes independent study and other by-arrangement credits non-transferable (p.26). So the course cannot count toward the MS, including as Special Problems credit.",
+  "pages": [
+   26,
+   57
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

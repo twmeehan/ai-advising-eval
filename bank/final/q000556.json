@@ -1,0 +1,46 @@
+{
+ "id": "q000556",
+ "question": "I'm planning my Machine Learning MS. My six specialization courses are 332:509, 332:515, 332:534, 332:521, 332:531, and 332:532. I want to add 332:530 by dropping either 534 or 531. Which drop keeps my plan meeting the MS core and restricted elective minimums?",
+ "answer": "Drop 332:534. That leaves cores 509, 515, and 530 and restricted electives 521, 531, and 532, which meets the minimum of 3 core and 3 restricted elective courses. Dropping 531 would leave only two restricted electives (521 and 532).",
+ "key_points": [
+  "Drop 332:534 (not 531) to add 332:530.",
+  "The resulting plan has cores 509, 515, and 530 and restricted electives 521, 531, and 532.",
+  "Dropping 332:531 would leave only two MS restricted electives."
+ ],
+ "evidence": [
+  {
+   "page": 37,
+   "quote": "Students pursuing the MS degree with a specialization in Machine Learning are required to take at least 3\nCore courses and 3 Restricted Elective courses from the subsequent lists."
+  },
+  {
+   "page": 37,
+   "quote": "• 332:509 Convex Optimization for Engineering Applications\n• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep learning\n• 332:534 Distributed Deep Learning"
+  },
+  {
+   "page": 37,
+   "quote": "• 332:521 Digital Signal Analytics\n• 332:525 Optimum Signal Processing: Signal Process. & Machine Learning for Engrs\n• 332:531 Probabilistic Methods for Large Scale Signal Processing and Learning\n• 332:532 Multimodal Machine Learning for Sensing Systems"
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.3"
+ ],
+ "topic": "Machine Learning course planning",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "Machine Learning MS student",
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "MS Machine Learning specialization course requirements",
+  "theme": "Choosing which course to drop so the plan still satisfies the minimum core and restricted elective counts.",
+  "tests": "MS Machine Learning specialization requires at least 3 core and 3 restricted elective courses. 332:509, 515, 530, and 534 are core; 332:521, 525, 531, and 532 are restricted electives. 332:534 is core, 331 is restricted elective, so dropping 534 while adding 530 keeps 3 core and 3 restricted electives.",
+  "skill": "count courses by category",
+  "text": "MS Machine Learning specialization course requirements. Choosing which course to drop so the plan still satisfies the minimum core and restricted elective counts. Tests: MS Machine Learning specialization requires at least 3 core and 3 restricted elective courses. 332:509, 515, 530, and 534 are core; 332:521, 525, 531, and 532 are restricted electives. 332:534 is core, 331 is restricted elective, so dropping 534 while adding 530 keeps 3 core and 3 restricted electives. Skill: count courses by category."
+ },
+ "approved_by": "final_auditor",
+ "added": "2026-12-13T02:44:54"
+}

@@ -1,0 +1,179 @@
+{
+ "question": "I got an Incomplete in spring and picked up another one this fall. Fall has now ended, and the spring grade is still open. A classmate says the new Incomplete gives me through next spring to finish both. When was the spring grade due, and what do I need to request for it now?",
+ "answer": "The spring Incomplete was due by the end of fall, the semester following the one in which you received it. The new Incomplete has its own one-semester deadline. Since the spring grade is still open after fall, request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+ "key_points": [
+  "The spring Incomplete had to be resolved by the end of fall.",
+  "The fall Incomplete does not reset the deadline for the spring Incomplete.",
+  "The student must request conversion of the spring Incomplete to a Permanent Incomplete through the ECE Graduate Program Office."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2"
+ ],
+ "topic": "Staggered Incomplete deadlines",
+ "question_type": "procedural",
+ "difficulty": "medium",
+ "persona": "graduate student with Incompletes",
+ "id": "q000610",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Staggered Incomplete grades",
+   "theme": "A student receives an Incomplete in spring and a second one in fall and wants to know whether the fall grade restarts the spring grade's resolution clock.",
+   "tests": "The resolution window for each Incomplete runs for one semester following the semester in which that grade was assigned. Students with multiple Incompletes also face a separate registration rule.",
+   "bank_sim": 0.7863
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student receives an Incomplete in spring and a second one in fall and wants to know whether the fall grade restarts th",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000610",
+    "question": "I got an Incomplete in spring and picked up another one this fall. Fall has now ended, and the spring grade is still open. A classmate says the new Incomplete gives me through next spring to finish both. When was the spring grade due, and what do I need to request for it now?",
+    "answer": "The spring Incomplete was due by the end of fall, the semester following the one in which you received it. The new Incomplete has its own one-semester deadline. Since the spring grade is still open after fall, request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+    "key_points": [
+     "The spring Incomplete had to be resolved by the end of fall.",
+     "The fall Incomplete does not reset the deadline for the spring Incomplete.",
+     "The student must request conversion of the spring Incomplete to a Permanent Incomplete through the ECE Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Staggered Incomplete deadlines",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "graduate student with Incompletes"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000610",
+     "answer": "The spring Incomplete had to be resolved within one semester after the original semester, i.e. by the end of fall (now). Since it is still open, you need to request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Your classmate is wrong: the new Incomplete does not extend the spring deadline. With more than one IN you get one semester to reduce the count to one or none; otherwise you are barred from registering until all INs are addressed.",
+     "pages": [
+      28
+     ],
+     "confidence": "medium",
+     "notes": "Handbook says 'within one semester following the original semester', which is ambiguous as to the exact date (end of the fall semester vs. a specific calendar date); no exact date is given. Also, the one-semester grace for multiple INs may be read as giving time to reduce the count, creating tension with the one-semester rule. Page 29 lists an unaddressed IN as a potential probation trigger. Students with IN grades are not eligible for TA/GA/fellowship, internships, or practical training."
+    },
+    "fact_checker": {
+     "id": "q000610",
+     "my_answer": "Under p.28 a spring Incomplete must be resolved within one semester following spring, after which a PIN must be requested through the ECE Graduate Program Office. However, 'one semester following' could mean summer, and the multiple-IN rule complicates the classmate scenario.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'The spring Incomplete was due by the end of fall' is not established. The handbook treats summer as a semester ('offered during the fall, spring, and summer semesters', p.58; 'Year 1, Summer' terms in the p.15-17 timelines), so 'one semester following the original semester' (p.28) could be summer."
+     ],
+     "missing_conditions_or_conflicts": [
+      "p.28 also says 'Students with more than one IN grade are given one semester to decrease the count to one or none'. This student now holds two INs, so this provision plausibly gives through next spring to reduce the count, which partly supports the classmate. It is in tension with the single-IN one-semester/PIN rule, and the reference ignores it. p.29 also lists an IN 'not addressed in the immediate next semester' only as a potential probation trigger. The question's crux (whether the new IN extends time) hinges on this unresolved interaction."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000610",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question bundles two Incompletes, which creates a conflict. Section 8.2 says a student with more than one IN 'is given one semester to decrease the count to one or none.' That clause could give a window beyond the first-rule deadline, so the claim that the fall IN 'does not reset' the spring deadline is not clearly supported by the handbook.",
+      "The classmate's claim is therefore not cleanly refutable from the text, which makes the reference answer contestable."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the fall Incomplete and the classmate sentence. Rewrite the question as: 'I got an Incomplete in spring. Fall has now ended and the spring grade is still open. When was it due, and what do I need to request for it now?' Keep the answer (due by end of fall; request conversion to a Permanent Incomplete through the ECE Graduate Program Office). Drop key point 2 about the fall Incomplete.",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"'The spring Incomplete was due by the end of fall' is not established. The handbook treats summer as a semester ('offered during the fall, spring, and summer semesters', p.58; 'Year 1, Summer' terms in the p.15-17 timelines), so 'one semester following the original semester' (p.28) could be summer.\"]",
+   "at": "2026-12-13T02:52:13"
+  }
+ ],
+ "updated": "2026-12-13T02:52:13",
+ "reviews": {
+  "solver": {
+   "id": "q000610",
+   "answer": "The spring Incomplete had to be resolved within one semester after the original semester, i.e. by the end of fall (now). Since it is still open, you need to request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Your classmate is wrong: the new Incomplete does not extend the spring deadline. With more than one IN you get one semester to reduce the count to one or none; otherwise you are barred from registering until all INs are addressed.",
+   "pages": [
+    28
+   ],
+   "confidence": "medium",
+   "notes": "Handbook says 'within one semester following the original semester', which is ambiguous as to the exact date (end of the fall semester vs. a specific calendar date); no exact date is given. Also, the one-semester grace for multiple INs may be read as giving time to reduce the count, creating tension with the one-semester rule. Page 29 lists an unaddressed IN as a potential probation trigger. Students with IN grades are not eligible for TA/GA/fellowship, internships, or practical training."
+  },
+  "fact_checker": {
+   "id": "q000610",
+   "my_answer": "Under p.28 a spring Incomplete must be resolved within one semester following spring, after which a PIN must be requested through the ECE Graduate Program Office. However, 'one semester following' could mean summer, and the multiple-IN rule complicates the classmate scenario.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "'The spring Incomplete was due by the end of fall' is not established. The handbook treats summer as a semester ('offered during the fall, spring, and summer semesters', p.58; 'Year 1, Summer' terms in the p.15-17 timelines), so 'one semester following the original semester' (p.28) could be summer."
+   ],
+   "missing_conditions_or_conflicts": [
+    "p.28 also says 'Students with more than one IN grade are given one semester to decrease the count to one or none'. This student now holds two INs, so this provision plausibly gives through next spring to reduce the count, which partly supports the classmate. It is in tension with the single-IN one-semester/PIN rule, and the reference ignores it. p.29 also lists an IN 'not addressed in the immediate next semester' only as a potential probation trigger. The question's crux (whether the new IN extends time) hinges on this unresolved interaction."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000610",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question bundles two Incompletes, which creates a conflict. Section 8.2 says a student with more than one IN 'is given one semester to decrease the count to one or none.' That clause could give a window beyond the first-rule deadline, so the claim that the fall IN 'does not reset' the spring deadline is not clearly supported by the handbook.",
+    "The classmate's claim is therefore not cleanly refutable from the text, which makes the reference answer contestable."
+   ],
+   "verdict": "revise",
+   "fix": "Remove the fall Incomplete and the classmate sentence. Rewrite the question as: 'I got an Incomplete in spring. Fall has now ended and the spring grade is still open. When was it due, and what do I need to request for it now?' Keep the answer (due by end of fall; request conversion to a Permanent Incomplete through the ECE Graduate Program Office). Drop key point 2 about the fall Incomplete.",
+   "question_type": "procedural",
+   "difficulty": "medium"
+  }
+ }
+}

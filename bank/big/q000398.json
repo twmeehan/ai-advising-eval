@@ -1,0 +1,293 @@
+{
+ "question": "I'm an MS non-thesis student and I'm transferring in a 3-credit graduate EE course from my previous university. That school happens to number it 332:5xx too. Can it count toward my 21 ECE residency credits?",
+ "answer": "No. ECE residency credits must come from graduate courses of the Rutgers ECE department (16:332:5xx or 6xx). A course taken at another institution is not a Rutgers ECE course, whatever its number.",
+ "key_points": [
+  "Residency credits must be graduate courses from the Rutgers ECE department (16:332:5xx/6xx)",
+  "A course taken at another institution does not count toward residency, regardless of its number"
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2"
+ ],
+ "topic": "Transfer credit and residency",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000398",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:18",
+ "source": {
+  "idea": {
+   "category": "Transfer residency and ECE course numbers",
+   "theme": "Whether a course bearing a 332 ECE number, taken at another university and transferred in, counts toward the MS residency requirement.",
+   "tests": "Section 3.2 defines residency credits as graduate courses from the Rutgers ECE department, numbered 16:332:5xx or 6xx, and requires 15 or 21 such credits. Section 7 allows transfer of up to 12 graduate credits from an external institution for MS students.",
+   "bank_sim": 0.835
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a course bearing a 332 ECE number, taken at another university and transferred in, counts toward the MS residenc",
+   "at": "2026-12-12T23:53:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000398",
+    "question": "I'm an MS non-thesis student and I'm transferring in a 3-credit graduate EE course from my previous university. That school happens to number it 332:5xx too. Can it count toward my 21 ECE residency credits?",
+    "answer": "No. ECE residency credits must come from graduate courses of the Rutgers ECE department (16:332:5xx or 6xx). A course taken at an external institution is not a Rutgers ECE course, whatever its number. It may still transfer as general credit, since MS students can transfer up to 12 graduate credits.",
+    "key_points": [
+     "Residency credits must be graduate courses from the Rutgers ECE department (16:332:5xx/6xx)",
+     "A transferred course from another institution does not count toward residency",
+     "It may still transfer as credit; MS students can transfer up to 12 graduate credits"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "MS students can transfer up to 12 graduate course credits from an external institution towards their MS degree.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "7"
+    ],
+    "topic": "Transfer credit and residency",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000398",
+     "answer": "No. The residency requirement requires graduate courses from the Rutgers ECE department (16:332:5xx or 6xx). A course from another university does not count, even if it has the same number. Transferred credits come from another institution and so are not Rutgers ECE courses. Also, a transfer requires 9 graduate credits at Rutgers first, a grade of B or higher, and relevance to the program.",
+     "pages": [
+      12,
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never states explicitly that transfer credits cannot count toward residency. This follows from the definition requiring Rutgers ECE courses."
+    },
+    "fact_checker": {
+     "id": "q000398",
+     "my_answer": "No. ECE residency credits must be graduate courses from the Rutgers ECE department (16:332:5xx/6xx), so a course taken at another university does not count, whatever its number.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The last sentence ('It may still transfer as general credit, since MS students can transfer up to 12 graduate credits') and key point 3 go beyond the question, which asks only about residency. As written they are also incomplete: transfer additionally requires 9 Rutgers graduate credits at B or higher first, a grade of B or above, relevance to ECE, a course taken within six years, and a non-online course (p.26)."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the reference answer and delete key point 3. Optionally drop the p.27 evidence quote, since it is no longer needed. The answer should be: 'No. ECE residency credits must come from graduate courses of the Rutgers ECE department (16:332:5xx or 6xx). A course taken at another institution is not a Rutgers ECE course, whatever its number.'"
+    },
+    "quality": {
+     "id": "q000398",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The 332:5xx numbering on the outside course is a deliberate trap and somewhat contrived, but it is still a plausible question.",
+      "The 'may still transfer' sentence omits the transfer conditions (grade of B or higher, ECE relevance, not online). The hedge 'may' keeps it accurate, so this is minor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the final sentence about general transfer credit and key point 3, since the question asks only about residency and that sentence left out the other transfer conditions. Dropped the p.27 evidence and section 7. Added a verbatim p.12 quote for the 21-credit non-thesis requirement. The item now relies only on section 3.2, so question_type changed to scenario.",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000398",
+    "question": "I'm an MS non-thesis student and I'm transferring in a 3-credit graduate EE course from my previous university. That school happens to number it 332:5xx too. Can it count toward my 21 ECE residency credits?",
+    "answer": "No. ECE residency credits must come from graduate courses of the Rutgers ECE department (16:332:5xx or 6xx). A course taken at another institution is not a Rutgers ECE course, whatever its number.",
+    "key_points": [
+     "Residency credits must be graduate courses from the Rutgers ECE department (16:332:5xx/6xx)",
+     "A course taken at another institution does not count toward residency, regardless of its number"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Transfer credit and residency",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000398",
+     "answer": "No. The handbook defines ECE residency credits as graduate courses taken from the Rutgers ECE department (16:332:5xx or 6xx). A course transferred from another university, even if numbered 332:5xx there, is not a Rutgers ECE course, so it would not count toward the 21 residency credits. The handbook also says the transfer must meet the transfer rules (9 Rutgers graduate credits at B or higher first, grade B or above, within six years, not an online course, up to 12 external credits for MS students). A transferred course could count toward the 30 total credits, but not toward residency.",
+     "pages": [
+      11,
+      12,
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never states outright that transferred credits are excluded from residency; this is inferred from the definition (courses from the Rutgers ECE department). Confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000398",
+     "my_answer": "No. Residency credits are defined as graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx), so a course taken at another university does not count toward the 21 residency credits, whatever that school numbers it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor: the introductory sentence on p.12 says 'courses bearing ECE course numbers', which a reader could take literally. The next sentence, 'Specifically: ... graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)', resolves this, so the answer holds."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000398",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The rule that transferred courses do not count toward residency is inferred from the residency definition (Rutgers ECE 16:332:5xx/6xx), not stated directly. The answer is still supported by the handbook.",
+      "Calling the course an 'EE course' is slightly unclear. The question would be cleaner if it said 'a graduate electrical engineering course'."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:58:04"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000398",
+   "answer": "No. The handbook defines ECE residency credits as graduate courses taken from the Rutgers ECE department (16:332:5xx or 6xx). A course transferred from another university, even if numbered 332:5xx there, is not a Rutgers ECE course, so it would not count toward the 21 residency credits. The handbook also says the transfer must meet the transfer rules (9 Rutgers graduate credits at B or higher first, grade B or above, within six years, not an online course, up to 12 external credits for MS students). A transferred course could count toward the 30 total credits, but not toward residency.",
+   "pages": [
+    11,
+    12,
+    26,
+    27
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never states outright that transferred credits are excluded from residency; this is inferred from the definition (courses from the Rutgers ECE department). Confirm with the Graduate Program Office."
+  },
+  "fact_checker": {
+   "id": "q000398",
+   "my_answer": "No. Residency credits are defined as graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx), so a course taken at another university does not count toward the 21 residency credits, whatever that school numbers it.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor: the introductory sentence on p.12 says 'courses bearing ECE course numbers', which a reader could take literally. The next sentence, 'Specifically: ... graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)', resolves this, so the answer holds."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000398",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The rule that transferred courses do not count toward residency is inferred from the residency definition (Rutgers ECE 16:332:5xx/6xx), not stated directly. The answer is still supported by the handbook.",
+    "Calling the course an 'EE course' is slightly unclear. The question would be cleaner if it said 'a graduate electrical engineering course'."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS residency credit requirement",
+  "theme": "Whether a transferred course from another university can count toward the 21 ECE residency credits.",
+  "tests": "Residency credits (minimum 21 for non-thesis) must be graduate courses from the Rutgers ECE department (16:332:5xx or 6xx). Courses from other institutions do not qualify regardless of numbering.",
+  "skill": "apply a rule to a case",
+  "text": "MS residency credit requirement. Whether a transferred course from another university can count toward the 21 ECE residency credits. Tests: Residency credits (minimum 21 for non-thesis) must be graduate courses from the Rutgers ECE department (16:332:5xx or 6xx). Courses from other institutions do not qualify regardless of numbering. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000398",
+  "my_answer": "No. Residency credits are defined as graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx), and the non-thesis option follows the same guidelines (p.12). A course taken at another university is not a Rutgers ECE course, whatever number it carried there.",
+  "pages": [
+   11,
+   12
+  ],
+  "problems": [
+   "Minor: p.11-12 also describes residency loosely as credits 'from courses bearing ECE course numbers'. The specific definition that follows, 'graduate courses from the Rutgers ECE department (16:332:5xx...)', resolves this in favour of the reference."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

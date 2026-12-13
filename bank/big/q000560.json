@@ -1,0 +1,183 @@
+{
+ "question": "I'm getting my MS thesis graduation paperwork ready. I passed my defense and completed my six research credits. My cumulative GPA is 3.08, but the GPA for the 24 coursework credits on my degree plan is 2.96. Does the 3.08 satisfy the graduation GPA requirement?",
+ "answer": "No. The thesis option requires at least a 3.0 GPA in the 24 coursework credits, so your 2.96 falls short. The six research credits and successful defense fulfill separate requirements.",
+ "key_points": [
+  "The 24 coursework credits must have a GPA of at least 3.0.",
+  "The 3.08 cumulative GPA does not make up for the 2.96 coursework GPA."
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "candidates are required to complete 24 credits of coursework,\nmaintaining a minimum grade point average (GPA) of 3.0.",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 10,
+   "quote": "Additionally, they must undertake 6\ncredits of research culminating in a master’s thesis (refer to Section 3.3. ) and successfully defend the\nthesis.",
+   "found_pages": [
+    10
+   ]
+  }
+ ],
+ "sections": [
+  "3.1"
+ ],
+ "topic": "Thesis Coursework GPA",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "thesis-option MS student",
+ "id": "q000560",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:50",
+ "source": {
+  "idea": {
+   "category": "MS thesis coursework GPA",
+   "theme": "A thesis-track student planning to graduate has a cumulative GPA above 3.0 and a GPA below 3.0 across the 24 credits of degree coursework.",
+   "tests": "The thesis option requires a minimum GPA of 3.0 in the 24 credits of coursework and separately requires 6 research credits and a successful thesis defense.",
+   "bank_sim": 0.7882
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis-track student planning to graduate has a cumulative GPA above 3.0 and a GPA below 3.0 across the 24 credits of ",
+   "at": "2026-12-13T02:33:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000560",
+    "question": "I'm getting my MS thesis graduation paperwork ready. I passed my defense and completed my six research credits. My cumulative GPA is 3.08, but the GPA for the 24 coursework credits on my degree plan is 2.96. Does the 3.08 satisfy the graduation GPA requirement?",
+    "answer": "No. The thesis option requires at least a 3.0 GPA in the 24 coursework credits, so your 2.96 falls short. The six research credits and successful defense fulfill separate requirements.",
+    "key_points": [
+     "The 24 coursework credits must have a GPA of at least 3.0.",
+     "The 3.08 cumulative GPA does not make up for the 2.96 coursework GPA."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "candidates are required to complete 24 credits of coursework,\nmaintaining a minimum grade point average (GPA) of 3.0.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Additionally, they must undertake 6\ncredits of research culminating in a master’s thesis (refer to Section 3.3. ) and successfully defend the\nthesis.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "3.1"
+    ],
+    "topic": "Thesis Coursework GPA",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "thesis-option MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000560",
+     "answer": "The handbook does not clearly settle this. Section 3.1 ties the 3.0 minimum to the 24 credits of thesis-option coursework, and yours is 2.96. Section 8 and the probation rules refer to maintaining a GPA of 3.0 or above generally, which reads as cumulative. Your 3.08 cumulative GPA satisfies the standing requirement, but I cannot confirm it satisfies the coursework-GPA wording. Confirm with the Graduate Program Office before filing paperwork.",
+     "pages": [
+      10,
+      27,
+      29
+     ],
+     "confidence": "low",
+     "notes": "Tension between the 3.1 wording (GPA on the 24 coursework credits) and the academic standing wording (GPA of 3.0 or above, apparently cumulative). The handbook does not define which GPA is used for graduation."
+    },
+    "fact_checker": {
+     "id": "q000560",
+     "my_answer": "The handbook does not say clearly which GPA governs graduation. Section 3.1 says thesis-option students complete 24 coursework credits 'maintaining a minimum grade point average (GPA) of 3.0'. Section 8 says MS students must 'maintain a grade point average (GPA) of 3.0 or above', which reads as cumulative.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [
+      "The answer asserts that the 3.0 minimum is measured on the 24 coursework credits only and that the 3.08 cumulative GPA does not count. Section 3.1 (p.10) can be read as a general GPA minimum attached to the coursework requirement; it does not clearly define a separate coursework-only GPA. Section 8 (p.27) and Section 8.4 (p.29) state the MS standard as a GPA of 3.0 or above, with no restriction to coursework.",
+      "The handbook never says whether 701/702 research credits carry letter grades that enter the GPA, so the premise that the two GPAs differ cannot be checked against the handbook."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Sections 3.1 and 8 can be read differently on which GPA applies, and both readings are defensible. The blind solver's low-confidence answer reflects this real ambiguity."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000560",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook is inconsistent about which GPA governs graduation. Section 3.1 requires a 3.0 GPA over the 24 coursework credits for the thesis option. Section 8 says master's students must keep a GPA of 3.0 or above and does not say whether that is cumulative or coursework-only. Under the Section 8 reading, the 3.08 cumulative GPA would pass, so the reference answer's flat 'No' is not safely gradeable.",
+      "The question deliberately sets up two competing GPAs, which the handbook does not resolve."
+     ],
+     "verdict": "revise",
+     "fix": "Either remove the 3.08 cumulative GPA so the question asks only whether a 2.96 coursework GPA over the 24 coursework credits meets the thesis-option requirement, or keep both figures and have the reference answer acknowledge that the handbook does not clearly say which GPA governs. Keep 'coursework GPA' explicit in the question if it is retained.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The answer asserts that the 3.0 minimum is measured on the 24 coursework credits only and that the 3.08 cumulative GPA does not count. Section 3.1 (p.10) can be read as a general GPA minimum attached to the coursework requirement; it does not clearly define a separate coursework-only GPA. Section 8 (p.27) and Section 8.4 (p.29) state the MS standard as a GPA of 3.0 or above, with no restriction ",
+   "at": "2026-12-13T02:36:45"
+  }
+ ],
+ "updated": "2026-12-13T02:36:45",
+ "reviews": {
+  "solver": {
+   "id": "q000560",
+   "answer": "The handbook does not clearly settle this. Section 3.1 ties the 3.0 minimum to the 24 credits of thesis-option coursework, and yours is 2.96. Section 8 and the probation rules refer to maintaining a GPA of 3.0 or above generally, which reads as cumulative. Your 3.08 cumulative GPA satisfies the standing requirement, but I cannot confirm it satisfies the coursework-GPA wording. Confirm with the Graduate Program Office before filing paperwork.",
+   "pages": [
+    10,
+    27,
+    29
+   ],
+   "confidence": "low",
+   "notes": "Tension between the 3.1 wording (GPA on the 24 coursework credits) and the academic standing wording (GPA of 3.0 or above, apparently cumulative). The handbook does not define which GPA is used for graduation."
+  },
+  "fact_checker": {
+   "id": "q000560",
+   "my_answer": "The handbook does not say clearly which GPA governs graduation. Section 3.1 says thesis-option students complete 24 coursework credits 'maintaining a minimum grade point average (GPA) of 3.0'. Section 8 says MS students must 'maintain a grade point average (GPA) of 3.0 or above', which reads as cumulative.",
+   "solver_agreement": "disagree",
+   "unsupported_or_wrong": [
+    "The answer asserts that the 3.0 minimum is measured on the 24 coursework credits only and that the 3.08 cumulative GPA does not count. Section 3.1 (p.10) can be read as a general GPA minimum attached to the coursework requirement; it does not clearly define a separate coursework-only GPA. Section 8 (p.27) and Section 8.4 (p.29) state the MS standard as a GPA of 3.0 or above, with no restriction to coursework.",
+    "The handbook never says whether 701/702 research credits carry letter grades that enter the GPA, so the premise that the two GPAs differ cannot be checked against the handbook."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Sections 3.1 and 8 can be read differently on which GPA applies, and both readings are defensible. The blind solver's low-confidence answer reflects this real ambiguity."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000560",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook is inconsistent about which GPA governs graduation. Section 3.1 requires a 3.0 GPA over the 24 coursework credits for the thesis option. Section 8 says master's students must keep a GPA of 3.0 or above and does not say whether that is cumulative or coursework-only. Under the Section 8 reading, the 3.08 cumulative GPA would pass, so the reference answer's flat 'No' is not safely gradeable.",
+    "The question deliberately sets up two competing GPAs, which the handbook does not resolve."
+   ],
+   "verdict": "revise",
+   "fix": "Either remove the 3.08 cumulative GPA so the question asks only whether a 2.96 coursework GPA over the 24 coursework credits meets the thesis-option requirement, or keep both figures and have the reference answer acknowledge that the handbook does not clearly say which GPA governs. Keep 'coursework GPA' explicit in the question if it is retained.",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ }
+}

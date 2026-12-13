@@ -1,0 +1,350 @@
+{
+ "question": "My advisor checked that my four planned PhD core courses appear on both the Signal and Information Processing and Computational Sensing qualifying lists. I may switch areas after my first year, so I want one math elective that keeps both standard routes open. My schedule fits 642:527, 642:528, or 642:550. Which should I take, and what grade do I need?",
+ "answer": "Take 642:550 Linear Algebra and Applications and earn at least a B+. It is the only one of your options on both math elective lists. 642:527 and 642:528 appear only on the Computational Sensing list.",
+ "key_points": [
+  "642:550 is the only proposed course that satisfies both areas' mathematics elective lists.",
+  "The minimum grade is B+."
+ ],
+ "evidence": [
+  {
+   "page": 46,
+   "quote": "• 640:5xx Any course in Mathematics (640) at the 500 level or above\n• 642:550 Linear Algebra and Applications\n• 642:581 Graph Theory",
+   "found_pages": [
+    46
+   ]
+  },
+  {
+   "page": 47,
+   "quote": "• 642:527 Methods of Applied Mathematics I\n• 642:528 Methods of Applied Mathematics II\n• 642:550 Linear Algebra and Applications",
+   "found_pages": [
+    44,
+    45,
+    47,
+    48
+   ]
+  },
+  {
+   "page": 46,
+   "quote": "1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix C.3",
+  "Appendix C.4"
+ ],
+ "topic": "Shared Qualifying Math Elective",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "pre-qualifying PhD student",
+ "id": "q000559",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:50",
+ "source": {
+  "idea": {
+   "category": "PhD mathematics elective planning across areas",
+   "theme": "Choosing a mathematics elective for a student whose four planned cores fit both Signal and Information Processing and Computational Sensing and who wants to preserve both standard qualifying routes.",
+   "tests": "The core and mathematics lists apply separately to each area. The two mathematics lists overlap, but some Applied Mathematics options and the broad Statistics option appear only under Computational Sensing. Both areas require B+ or higher in the mathematics elective.",
+   "bank_sim": 0.7865
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Choosing a mathematics elective for a student whose four planned cores fit both Signal and Information Processing and Co",
+   "at": "2026-12-13T02:33:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000559",
+    "question": "My advisor checked that my four planned PhD core courses appear on both the Signal and Information Processing and Computational Sensing qualifying lists. I may switch areas after my first year, so I want one math elective that keeps both standard routes open. My schedule fits 642:528, 642:550, or 960:565. Which should I take, and what grade do I need?",
+    "answer": "Take 642:550 Linear Algebra and Applications and earn at least a B+. Of your three options, it is the only one listed for both areas.",
+    "key_points": [
+     "642:550 is the only proposed course that satisfies both areas’ mathematics elective lists.",
+     "The minimum grade is B+."
+    ],
+    "evidence": [
+     {
+      "page": 46,
+      "quote": "• 642:550 Linear Algebra and Applications",
+      "found_pages": [
+       36,
+       39,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49
+      ]
+     },
+     {
+      "page": 46,
+      "quote": "• 960:565 Applied Time Series Analysis",
+      "found_pages": [
+       37,
+       46,
+       48
+      ]
+     },
+     {
+      "page": 47,
+      "quote": "• 642:528 Methods of Applied Mathematics II\n• 642:550 Linear Algebra and Applications",
+      "found_pages": [
+       44,
+       45,
+       47,
+       48
+      ]
+     },
+     {
+      "page": 46,
+      "quote": "1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.3",
+     "Appendix C.4"
+    ],
+    "topic": "Shared Qualifying Math Elective",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000559",
+     "answer": "Take 642:550 (Linear Algebra and Applications) and earn a B+ or higher. It is explicitly listed as a restricted mathematics elective for both Signal and Information Processing (C.3) and Computational Sensing (C.4). 642:528 is on the Computational Sensing list only. 960:565 is explicitly on the SIP list but reaches Computational Sensing only through its 960:5xx wildcard.",
+     "pages": [
+      19,
+      46,
+      47
+     ],
+     "confidence": "medium",
+     "notes": "960:565 could arguably qualify for both through the 960:5xx wildcard, so 642:550 is the safest choice. The 4 core courses need a combined GPA of at least 3.75."
+    },
+    "fact_checker": {
+     "id": "q000559",
+     "my_answer": "Either 642:550 or 960:565 keeps both routes open. 642:550 is listed explicitly on both math lists. 960:565 is listed explicitly for Signal and Information Processing (C.3) and is covered for Computational Sensing by the '960:5xx Any course in Statistics (960) at the 500 level or above' entry (C.4). Either way you need a B+ or higher.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer says 642:550 is 'the only one listed for both areas', and key point 1 says it is 'the only proposed course that satisfies both areas' mathematics elective lists'. This is wrong. 960:565 is explicitly on the C.3 math list (p.46), and the C.4 math list includes '960:5xx Any course in Statistics (960) at the 500 level or above' (p.47), so 960:565 also qualifies in both areas."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The C.4 960:5xx wildcard makes 960:565 a second valid answer, so the question as written has no unique answer.",
+      "642:528 appears only on the C.4 list, not on C.3, so excluding it is correct."
+     ],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "In the question, replace '960:565' with '642:527'. 642:527 is on the C.4 list but not on C.3, which leaves 642:550 as the only option on both lists. Answer: 'Take 642:550 Linear Algebra and Applications and earn at least a B+. It is the only one of your options listed for both Signal and Information Processing and Computational Sensing; 642:527 and 642:528 appear only on the Computational Sensing list.' Key point 1 can stay as written. For evidence, drop the 960:565 quote. Add a C.4 quote showing 642:527 (p.47) and cite the C.3 list (p.46) to show that neither 642:527 nor 642:528 appears there."
+    },
+    "quality": {
+     "id": "q000559",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two options are valid, not one. 960:565 is a 500-level Statistics course, so it satisfies the Computational Sensing list's '960:5xx, 500 level or above' entry as well as the Signal and Information Processing list. The reference answer's claim that 642:550 is the only option listed for both areas is therefore false.",
+      "The question is otherwise well built: 642:550 is on both lists, 642:528 is only on the Computational Sensing list, and the B+ requirement is correctly stated."
+     ],
+     "verdict": "revise",
+     "fix": "Replace 960:565 in the question's option list with 642:527 Methods of Applied Mathematics I. That course is on the Computational Sensing list (C.4) but not the Signal and Information Processing list (C.3), so 642:550 becomes the only option that satisfies both. Keep the answer as written: take 642:550 and earn at least a B+.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers noted that 960:565 also qualifies for Computational Sensing through the C.4 '960:5xx' entry, so the question had two valid answers. I replaced 960:565 with 642:527 in the option list. 642:527 is on C.4 but not C.3, and C.3 has no 642:5xx wildcard, so 642:550 is now the only option on both lists. I tightened the answer and evidence to match: dropped the 960:565 quote, added ",
+   "at": "2026-12-13T02:37:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:39:21",
+   "version": {
+    "id": "q000559",
+    "question": "My advisor checked that my four planned PhD core courses appear on both the Signal and Information Processing and Computational Sensing qualifying lists. I may switch areas after my first year, so I want one math elective that keeps both standard routes open. My schedule fits 642:527, 642:528, or 642:550. Which should I take, and what grade do I need?",
+    "answer": "Take 642:550 Linear Algebra and Applications and earn at least a B+. It is the only one of your options on both math elective lists. 642:527 and 642:528 appear only on the Computational Sensing list.",
+    "key_points": [
+     "642:550 is the only proposed course that satisfies both areas' mathematics elective lists.",
+     "The minimum grade is B+."
+    ],
+    "evidence": [
+     {
+      "page": 46,
+      "quote": "• 640:5xx Any course in Mathematics (640) at the 500 level or above\n• 642:550 Linear Algebra and Applications\n• 642:581 Graph Theory",
+      "found_pages": [
+       46
+      ]
+     },
+     {
+      "page": 47,
+      "quote": "• 642:527 Methods of Applied Mathematics I\n• 642:528 Methods of Applied Mathematics II\n• 642:550 Linear Algebra and Applications",
+      "found_pages": [
+       44,
+       45,
+       47,
+       48
+      ]
+     },
+     {
+      "page": 46,
+      "quote": "1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.3",
+     "Appendix C.4"
+    ],
+    "topic": "Shared Qualifying Math Elective",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000559",
+     "answer": "Take 642:550 (Linear Algebra and Applications), and earn a B+ or higher. It is the only one of your three options on both math elective lists: 642:527 and 642:528 are on the Computational Sensing list but not the Signal and Information Processing list. Your four core courses must also have a combined GPA of at least 3.75.",
+     "pages": [
+      46,
+      47,
+      19
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q000559",
+     "my_answer": "Take 642:550 and earn at least a B+; it is the only one of the three options on both the SIP (p.46) and Computational Sensing (p.47) math elective lists.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000559",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Verified against Appendix C.3 and C.4: 642:550 is on both mathematics elective lists, while 642:527 and 642:528 appear only on the Computational Sensing list. The B+ requirement is from Section 4.1.",
+      "The advisor's check of core courses is an unverifiable premise, but it does not affect the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:39:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000559",
+   "answer": "Take 642:550 (Linear Algebra and Applications), and earn a B+ or higher. It is the only one of your three options on both math elective lists: 642:527 and 642:528 are on the Computational Sensing list but not the Signal and Information Processing list. Your four core courses must also have a combined GPA of at least 3.75.",
+   "pages": [
+    46,
+    47,
+    19
+   ],
+   "confidence": "high",
+   "notes": ""
+  },
+  "fact_checker": {
+   "id": "q000559",
+   "my_answer": "Take 642:550 and earn at least a B+; it is the only one of the three options on both the SIP (p.46) and Computational Sensing (p.47) math elective lists.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000559",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Verified against Appendix C.3 and C.4: 642:550 is on both mathematics elective lists, while 642:527 and 642:528 appear only on the Computational Sensing list. The B+ requirement is from Section 4.1.",
+    "The advisor's check of core courses is an unverifiable premise, but it does not affect the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying math elective lists",
+  "theme": "Finding the single math elective that satisfies both Signal and Information Processing and Computational Sensing lists, and its minimum grade.",
+  "tests": "The PhD qualifying requirement is 1 Mathematics elective with grade B+ or higher from the area's list. 642:550 Linear Algebra and Applications appears on both lists; 642:527 and 642:528 appear only on the Computational Sensing list.",
+  "skill": "compare lists across areas",
+  "text": "PhD qualifying math elective lists. Finding the single math elective that satisfies both Signal and Information Processing and Computational Sensing lists, and its minimum grade. Tests: The PhD qualifying requirement is 1 Mathematics elective with grade B+ or higher from the area's list. 642:550 Linear Algebra and Applications appears on both lists; 642:527 and 642:528 appear only on the Computational Sensing list. Skill: compare lists across areas."
+ },
+ "audit": {
+  "id": "q000559",
+  "my_answer": "Take 642:550 Linear Algebra and Applications and earn at least a B+. It appears on both the C.3 SIP and C.4 Computational Sensing mathematics elective lists. 642:527 and 642:528 appear only on the C.4 list.",
+  "pages": [
+   46,
+   47
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

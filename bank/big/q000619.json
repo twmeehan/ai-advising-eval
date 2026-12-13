@@ -1,0 +1,203 @@
+{
+ "question": "I’m an F-1 non-thesis ECE MS student with a summer offer. I found out the Incomplete still on my record blocks me from taking the internship for credit. If I switch to the zero-credit CPT registration, can I do the placement while the Incomplete is still on my record?",
+ "answer": "No. An outstanding Incomplete makes you ineligible for practical training, which includes CPT even when you register for zero credits.",
+ "key_points": [
+  "An outstanding Incomplete bars practical training.",
+  "Zero-credit CPT is still practical training, so the student is ineligible."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "• Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "For those taking a 0-\ncredit CPT, registration should be under 16:332:844 (Internship in ECE).",
+   "found_pages": [
+    59
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "Appendix G.2",
+  "Appendix G.2.1"
+ ],
+ "topic": "Incomplete and zero-credit CPT",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "F-1 non-thesis MS student",
+ "id": "q000619",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Zero-credit CPT and an outstanding Incomplete",
+   "theme": "An F-1 student with a current Incomplete wants to use zero-credit summer CPT after learning that the grade blocks a for-credit internship.",
+   "tests": "The Incomplete policy addresses both for-credit internships and practical training. Appendix G.2.1 provides a zero-credit registration option for CPT.",
+   "bank_sim": 0.8062
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An F-1 student with a current Incomplete wants to use zero-credit summer CPT after learning that the grade blocks a for-",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000619",
+    "question": "I’m an F-1 non-thesis ECE MS student with a summer offer. I found out the Incomplete still on my record blocks me from taking the internship for credit. If I switch to the zero-credit CPT registration, can I do the placement while the Incomplete is still on my record?",
+    "answer": "No. An outstanding Incomplete makes you ineligible for practical training, which includes CPT even when you register for zero credits.",
+    "key_points": [
+     "An outstanding Incomplete bars practical training.",
+     "Zero-credit CPT is still practical training, so the student is ineligible."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "• Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "For those taking a 0-\ncredit CPT, registration should be under 16:332:844 (Internship in ECE).",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.1"
+    ],
+    "topic": "Incomplete and zero-credit CPT",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000619",
+     "answer": "No, the handbook does not allow that. Students with IN grades are not eligible for for-credit internships and practical training. That rule covers both the for-credit internship and CPT, so switching to the zero-credit 16:332:844 registration does not avoid it. Resolve the Incomplete first. It must be resolved within one semester of the original semester.",
+     "pages": [
+      28,
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "Section 8.2 says IN grades block 'for-credit internships and practical training'. Appendix G.2.2 states the OPT incomplete limit (one IN, from the preceding semester) but gives no similar CPT rule. The CPT eligibility list does not mention Incompletes. Rutgers Global makes the final decision on CPT."
+    },
+    "fact_checker": {
+     "id": "q000619",
+     "my_answer": "Probably not, but the handbook is unclear: Section 8.2 can be read as barring all practical training for students with IN grades, or only for-credit practical training, and Appendix G.2.2 contradicts a blanket bar by allowing OPT with one recent Incomplete.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says an outstanding Incomplete makes the student ineligible for practical training 'even when you register for zero credits'. This depends on reading p.28 ('not be eligible for TA/GA/Fellowship support or for-credit internships and practical training') with 'for-credit' modifying only 'internships'. The phrase can also be read as 'for-credit (internships and practical training)', and under that reading zero-credit CPT would not be barred. Whether the bar applies to zero-credit CPT is exactly what the question tests."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Appendix G.2.2 (p.59) says OPT, which is also practical training (p.58: 'Practical Training (CPT and OPT)'), is available with 'no more than one Incomplete grade, granted it is from the immediately preceding semester'. This conflicts with a blanket reading of Section 8.2 that bars all practical training for any student with an IN grade.",
+      "The CPT eligibility criteria in G.2.1 (pp.58-59) say nothing about Incompletes, so the handbook gives no CPT-specific rule to settle the question.",
+      "'Incomplete still on my record' does not say whether the grade is an IN or a PIN (Permanent Incomplete). Section 8.2 refers to 'IN grades', so it is unclear whether the bar covers a PIN."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000619",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Overgeneralizes the rule. Section 8.2 says students with IN grades are not eligible for practical training, but Appendix G.2.2 (OPT) allows one Incomplete from the immediately preceding semester. The key point 'An outstanding Incomplete bars practical training' is broader than the handbook supports, especially since the question is about CPT and the handbook's OPT clause conflicts with the blanket rule.",
+      "The 'practical training includes zero-credit CPT' point is supported by G.2 but is not stated directly in the answer's rule source."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the reference answer to: 'No. Section 8.2 says students with an outstanding Incomplete are not eligible for practical training, and zero-credit CPT is practical training.' Change key point 1 to: 'Section 8.2 bars students with Incomplete grades from practical training, which includes CPT.' Remove the blanket 'ineligible for practical training' phrasing and do not extend the rule to OPT.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference says an outstanding Incomplete makes the student ineligible for practical training 'even when you register for zero credits'. This depends on reading p.28 ('not be eligible for TA/GA/Fellowship support or for-credit internships and practical training') with 'for-credit' modifying only 'internships'. The phrase can also be read as 'for-credit (internships and practical training)', a",
+   "at": "2026-12-13T02:52:13"
+  }
+ ],
+ "updated": "2026-12-13T02:52:13",
+ "reviews": {
+  "solver": {
+   "id": "q000619",
+   "answer": "No, the handbook does not allow that. Students with IN grades are not eligible for for-credit internships and practical training. That rule covers both the for-credit internship and CPT, so switching to the zero-credit 16:332:844 registration does not avoid it. Resolve the Incomplete first. It must be resolved within one semester of the original semester.",
+   "pages": [
+    28,
+    58,
+    59
+   ],
+   "confidence": "medium",
+   "notes": "Section 8.2 says IN grades block 'for-credit internships and practical training'. Appendix G.2.2 states the OPT incomplete limit (one IN, from the preceding semester) but gives no similar CPT rule. The CPT eligibility list does not mention Incompletes. Rutgers Global makes the final decision on CPT."
+  },
+  "fact_checker": {
+   "id": "q000619",
+   "my_answer": "Probably not, but the handbook is unclear: Section 8.2 can be read as barring all practical training for students with IN grades, or only for-credit practical training, and Appendix G.2.2 contradicts a blanket bar by allowing OPT with one recent Incomplete.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference says an outstanding Incomplete makes the student ineligible for practical training 'even when you register for zero credits'. This depends on reading p.28 ('not be eligible for TA/GA/Fellowship support or for-credit internships and practical training') with 'for-credit' modifying only 'internships'. The phrase can also be read as 'for-credit (internships and practical training)', and under that reading zero-credit CPT would not be barred. Whether the bar applies to zero-credit CPT is exactly what the question tests."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Appendix G.2.2 (p.59) says OPT, which is also practical training (p.58: 'Practical Training (CPT and OPT)'), is available with 'no more than one Incomplete grade, granted it is from the immediately preceding semester'. This conflicts with a blanket reading of Section 8.2 that bars all practical training for any student with an IN grade.",
+    "The CPT eligibility criteria in G.2.1 (pp.58-59) say nothing about Incompletes, so the handbook gives no CPT-specific rule to settle the question.",
+    "'Incomplete still on my record' does not say whether the grade is an IN or a PIN (Permanent Incomplete). Section 8.2 refers to 'IN grades', so it is unclear whether the bar covers a PIN."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000619",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Overgeneralizes the rule. Section 8.2 says students with IN grades are not eligible for practical training, but Appendix G.2.2 (OPT) allows one Incomplete from the immediately preceding semester. The key point 'An outstanding Incomplete bars practical training' is broader than the handbook supports, especially since the question is about CPT and the handbook's OPT clause conflicts with the blanket rule.",
+    "The 'practical training includes zero-credit CPT' point is supported by G.2 but is not stated directly in the answer's rule source."
+   ],
+   "verdict": "revise",
+   "fix": "Rewrite the reference answer to: 'No. Section 8.2 says students with an outstanding Incomplete are not eligible for practical training, and zero-credit CPT is practical training.' Change key point 1 to: 'Section 8.2 bars students with Incomplete grades from practical training, which includes CPT.' Remove the blanket 'ineligible for practical training' phrasing and do not extend the rule to OPT.",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

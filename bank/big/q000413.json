@@ -1,0 +1,280 @@
+{
+ "question": "After this semester my cumulative GPA in the ECE MS program is exactly 3.00. I have no incompletes, no F's, and no grades of C+ or lower. Will I be placed on academic probation because of my GPA?",
+ "answer": "No. For MS students, probation is triggered when the GPA falls below 3.0. A GPA of exactly 3.0 meets the minimum requirement.",
+ "key_points": [
+  "MS students must maintain a GPA of 3.0 or above",
+  "GPA probation is triggered only when the GPA falls below 3.0, so exactly 3.0 does not trigger it"
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "maintain a grade point average (GPA) of 3.0 or above",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8",
+  "8.4"
+ ],
+ "topic": "GPA probation threshold",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student",
+ "id": "q000413",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T00:37:00",
+ "source": {
+  "idea": {
+   "category": "Academic probation thresholds",
+   "theme": "Whether an MS student whose cumulative GPA is exactly at the 3.0 minimum is placed on probation.",
+   "tests": "MS students must maintain a GPA of 3.0 or above; probation is triggered when the GPA falls below 3.0.",
+   "bank_sim": 0.7845
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an MS student whose cumulative GPA is exactly at the 3.0 minimum is placed on probation.",
+   "at": "2026-12-13T00:37:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T00:38:43",
+   "version": {
+    "id": "q000413",
+    "question": "After this semester my cumulative GPA in the ECE MS program is exactly 3.00. I have no incompletes or F's. Will I be placed on academic probation because of my GPA?",
+    "answer": "No. For MS students, probation is triggered when the GPA falls below 3.0. A GPA of exactly 3.0 meets the minimum requirement.",
+    "key_points": [
+     "MS students must maintain a GPA of 3.0 or above",
+     "GPA probation is triggered only when the GPA falls below 3.0, so exactly 3.0 does not trigger it"
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "maintain a grade point average (GPA) of 3.0 or above",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "GPA probation threshold",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000413",
+     "answer": "No, not because of GPA. Probation is triggered when the GPA falls below 3.0 for MS students; exactly 3.00 meets the minimum (MS students must maintain 3.0 or above). Other triggers (F, too many C+ or lower grades, 3 incompletes in a semester, time limits) could still apply, but you say none do.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "high",
+     "notes": "Section 8 says 'GPA of 3.0 or above' is required and probation if it 'drops below'; Section 8.4 says 'fall below 3.0'. Consistent. Rounding of the displayed GPA is not addressed."
+    },
+    "fact_checker": {
+     "id": "q000413",
+     "my_answer": "No. GPA-based probation for MS students applies only when the GPA falls below 3.0, and exactly 3.00 meets the 3.0-or-above requirement.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000413",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "Not self-contained: probation can also be triggered by three grades of C+ or below for MS students. The question says only 'no incompletes or F's', so a 'No' answer assumes no C+ or lower grades the student has not mentioned.",
+      "Low value as a lookup of a boundary condition."
+     ],
+     "verdict": "revise",
+     "fix": "Add the missing condition to the question stem, for example: 'I have no incompletes, no F's, and no grades of C+ or lower.' Keep the answer as 'No' and the key points as they are.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added 'no grades of C+ or lower' to the question so it is self-contained. MS probation can also be triggered by three grades of C+ or below. Answer, key points and evidence are unchanged; both quotes re-verified on pp. 27 and 29.",
+   "at": "2026-12-13T00:39:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T00:40:06",
+   "version": {
+    "id": "q000413",
+    "question": "After this semester my cumulative GPA in the ECE MS program is exactly 3.00. I have no incompletes, no F's, and no grades of C+ or lower. Will I be placed on academic probation because of my GPA?",
+    "answer": "No. For MS students, probation is triggered when the GPA falls below 3.0. A GPA of exactly 3.0 meets the minimum requirement.",
+    "key_points": [
+     "MS students must maintain a GPA of 3.0 or above",
+     "GPA probation is triggered only when the GPA falls below 3.0, so exactly 3.0 does not trigger it"
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "maintain a grade point average (GPA) of 3.0 or above",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "GPA probation threshold",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000413",
+     "answer": "No, not on the GPA alone. Probation is triggered when the GPA falls below 3.0 for MS students. A GPA of exactly 3.00 meets the required minimum of 3.0 'or above'. You must stay at 3.0 or above (also required for the degree).",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'below' 3.0 triggers probation (pp.27, 29), consistent with 3.00 being safe. Rounding or how the GPA is computed is not addressed."
+    },
+    "fact_checker": {
+     "id": "q000413",
+     "my_answer": "No; MS probation is triggered only when the GPA falls below 3.0, and exactly 3.00 meets the '3.0 or above' requirement.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000413",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "Tests a simple threshold boundary (3.0 is not below 3.0). Accurate but trivial for advising value."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T00:40:06"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:45:13"
+  }
+ ],
+ "updated": "2026-12-13T00:45:13",
+ "reviews": {
+  "solver": {
+   "id": "q000413",
+   "answer": "No, not on the GPA alone. Probation is triggered when the GPA falls below 3.0 for MS students. A GPA of exactly 3.00 meets the required minimum of 3.0 'or above'. You must stay at 3.0 or above (also required for the degree).",
+   "pages": [
+    27,
+    29
+   ],
+   "confidence": "high",
+   "notes": "The handbook says 'below' 3.0 triggers probation (pp.27, 29), consistent with 3.00 being safe. Rounding or how the GPA is computed is not addressed."
+  },
+  "fact_checker": {
+   "id": "q000413",
+   "my_answer": "No; MS probation is triggered only when the GPA falls below 3.0, and exactly 3.00 meets the '3.0 or above' requirement.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000413",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 2
+   },
+   "issues": [
+    "Tests a simple threshold boundary (3.0 is not below 3.0). Accurate but trivial for advising value."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "MS GPA requirement and academic probation",
+  "theme": "Whether a GPA of exactly 3.00 triggers probation for an MS student.",
+  "tests": "MS students must maintain a GPA of 3.0 or above; probation triggers when the GPA falls below 3.0 (3.5 for PhD). Exactly 3.0 does not trigger it.",
+  "skill": "apply a rule to a case",
+  "text": "MS GPA requirement and academic probation. Whether a GPA of exactly 3.00 triggers probation for an MS student. Tests: MS students must maintain a GPA of 3.0 or above; probation triggers when the GPA falls below 3.0 (3.5 for PhD). Exactly 3.0 does not trigger it. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000413",
+  "my_answer": "No. MS students must maintain a GPA of 3.0 or above, and the automatic probation trigger is the GPA falling below 3.0. A GPA of exactly 3.00 does not trigger probation.",
+  "pages": [
+   10,
+   27,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

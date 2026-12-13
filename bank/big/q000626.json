@@ -1,0 +1,306 @@
+{
+ "question": "Before I found a PhD advisor, I earned six credits in 16:332:601 and 16:332:602 for the project I later presented at my qualifying exam. I've also earned 18 credits in 16:332:701 and 16:332:702. How many more credits do I need specifically for the dissertation research minimum, given that the earlier project became part of my dissertation?",
+ "answer": "Six more credits in 16:332:701 or 16:332:702. Those courses supply the 24-credit dissertation research minimum. The six Special Problems credits do not apply to that minimum.",
+ "key_points": [
+  "The student needs six more dissertation research credits.",
+  "The 24-credit minimum is fulfilled through 16:332:701 and 16:332:702.",
+  "16:332:601 and 16:332:602 credits do not count toward the dissertation research minimum."
+ ],
+ "evidence": [
+  {
+   "page": 18,
+   "quote": "a minimum of 36 should come from graduate coursework and 24 should be attributed to dissertation\nresearch (course codes 16:332:701 and 16:332:702).",
+   "found_pages": [
+    18
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Note: A maximum of 6 credits from Special Problems can be applied to the Master’s degree, while the\nlimit is 9 credits for the PhD degree.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "4",
+  "4.1",
+  "12.4"
+ ],
+ "topic": "Dissertation research credit minimum",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "PhD candidate",
+ "id": "q000626",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "PhD Special Problems and dissertation research credits",
+   "theme": "A PhD student who used Special Problems for preliminary qualifying-exam research wants those credits applied to the minimum dissertation research requirement.",
+   "tests": "Special Problems can support research preparation and carries its own degree credit limit. The dissertation research minimum is fulfilled through 16:332:701 and 16:332:702.",
+   "bank_sim": 0.8086
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student who used Special Problems for preliminary qualifying-exam research wants those credits applied to the mini",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000626",
+    "question": "Before I found a PhD advisor, I earned six credits in 16:332:601 and 16:332:602 for the project I later presented at my qualifying exam. I've also earned 18 credits in 16:332:701 and 16:332:702. How many more credits do I need specifically for the dissertation research minimum, given that the earlier project became part of my dissertation?",
+    "answer": "Six more credits in 16:332:701 or 16:332:702. Those courses supply the 24-credit dissertation research minimum. The six Special Problems credits do not apply to that minimum.",
+    "key_points": [
+     "The student needs six more dissertation research credits.",
+     "The 24-credit minimum is fulfilled through 16:332:701 and 16:332:702.",
+     "16:332:601 and 16:332:602 credits do not count toward the dissertation research minimum."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "For students enrolling in a Special Problems course (16:332:601 or 16:332:602), it is mandatory to first\narrange supervision with a Rutgers faculty member.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "12.4"
+    ],
+    "topic": "Dissertation research credit minimum",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000626",
+     "answer": "6 more credits. The dissertation research minimum is 24 credits in 16:332:701 and 702 only, and you have 18. Special Problems credits (601/602) are different courses and do not count toward the 24, even though the project became part of your dissertation. Your 6 Special Problems credits can count as graduate coursework (the limit for the PhD is 9 credits of Special Problems).",
+     "pages": [
+      18,
+      19,
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not address whether Special Problems work later used in a dissertation can be re-credited as research. Based on the course-code rule, it cannot count. The 72-credit total with at least 36 coursework credits still applies."
+    },
+    "fact_checker": {
+     "id": "q000626",
+     "my_answer": "Six more credits of 16:332:701/702. The 24-credit dissertation research minimum is defined by those course codes, so the Special Problems (601/602) credits do not count toward it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The second evidence quote (p.32, Special Problems require faculty supervision) does not show that 601/602 credits are excluded from the dissertation research minimum."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "Replace the second evidence quote with p.18 'a minimum of 36 should come from graduate coursework and 24 should be attributed to dissertation research (course codes 16:332:701 and 16:332:702)'. Optionally add p.32 'A maximum of 6 credits from Special Problems can be applied to the Master's degree, while the limit is 9 credits for the PhD degree.' Answer and key points can stay as written."
+    },
+    "quality": {
+     "id": "q000626",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The inference that 16:332:601/602 credits do not count toward the 24-credit dissertation minimum is supported, since Section 4.1 names 701 and 702 specifically, but the reference answer relies on that reading rather than an explicit statement."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the irrelevant p.32 supervision quote with the p.18 statement that the 24 dissertation-research credits are course codes 16:332:701 and 16:332:702. Added the p.32 Special Problems cap, which shows that 601/602 credits are counted as a separate category. Added Sec. 4 to sections. The answer and key points are unchanged, as the fact-checker recommended.",
+   "at": "2026-12-13T02:52:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:54:15",
+   "version": {
+    "id": "q000626",
+    "question": "Before I found a PhD advisor, I earned six credits in 16:332:601 and 16:332:602 for the project I later presented at my qualifying exam. I've also earned 18 credits in 16:332:701 and 16:332:702. How many more credits do I need specifically for the dissertation research minimum, given that the earlier project became part of my dissertation?",
+    "answer": "Six more credits in 16:332:701 or 16:332:702. Those courses supply the 24-credit dissertation research minimum. The six Special Problems credits do not apply to that minimum.",
+    "key_points": [
+     "The student needs six more dissertation research credits.",
+     "The 24-credit minimum is fulfilled through 16:332:701 and 16:332:702.",
+     "16:332:601 and 16:332:602 credits do not count toward the dissertation research minimum."
+    ],
+    "evidence": [
+     {
+      "page": 18,
+      "quote": "a minimum of 36 should come from graduate coursework and 24 should be attributed to dissertation\nresearch (course codes 16:332:701 and 16:332:702).",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Note: A maximum of 6 credits from Special Problems can be applied to the Master’s degree, while the\nlimit is 9 credits for the PhD degree.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "4",
+     "4.1",
+     "12.4"
+    ],
+    "topic": "Dissertation research credit minimum",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000626",
+     "answer": "6 more credits. The PhD requires at least 24 credits of dissertation research coded 16:332:701/702. You have 18, so you need 6 more. The 601/602 Special Problems credits do not count as 701/702 even though the project became part of your dissertation. They can count only as graduate coursework, up to a 9-credit PhD cap.",
+     "pages": [
+      18,
+      19,
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not allow converting Special Problems credits into dissertation research credits."
+    },
+    "fact_checker": {
+     "id": "q000626",
+     "my_answer": "Six more credits of 16:332:701/702, because the 24-credit dissertation research minimum is tied to those course codes and Special Problems (601/602) credits do not count toward it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000626",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The 24-credit dissertation minimum is tied by the handbook to codes 701 and 702, so the answer of six more credits is correct. The 'earlier project became part of my dissertation' detail is a deliberate distractor and is handled fairly.",
+      "Key point 3 is a reasonable reading of the handbook's code-based definition, though it is implied rather than stated outright."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:54:15"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000626",
+   "answer": "6 more credits. The PhD requires at least 24 credits of dissertation research coded 16:332:701/702. You have 18, so you need 6 more. The 601/602 Special Problems credits do not count as 701/702 even though the project became part of your dissertation. They can count only as graduate coursework, up to a 9-credit PhD cap.",
+   "pages": [
+    18,
+    19,
+    32
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not allow converting Special Problems credits into dissertation research credits."
+  },
+  "fact_checker": {
+   "id": "q000626",
+   "my_answer": "Six more credits of 16:332:701/702, because the 24-credit dissertation research minimum is tied to those course codes and Special Problems (601/602) credits do not count toward it.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000626",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The 24-credit dissertation minimum is tied by the handbook to codes 701 and 702, so the answer of six more credits is correct. The 'earlier project became part of my dissertation' detail is a deliberate distractor and is handled fairly.",
+    "Key point 3 is a reasonable reading of the handbook's code-based definition, though it is implied rather than stated outright."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD dissertation research credit minimum",
+  "theme": "How many more dissertation research credits are needed when Special Problems credits were earned earlier.",
+  "tests": "PhD requires 24 dissertation research credits in 16:332:701 and 16:332:702 (plus 36 graduate coursework credits). Special Problems credits (16:332:601/602, max 9 for PhD) do not count toward the 24-credit research minimum. 18 earned, so 6 more needed.",
+  "skill": "count credits",
+  "text": "PhD dissertation research credit minimum. How many more dissertation research credits are needed when Special Problems credits were earned earlier. Tests: PhD requires 24 dissertation research credits in 16:332:701 and 16:332:702 (plus 36 graduate coursework credits). Special Problems credits (16:332:601/602, max 9 for PhD) do not count toward the 24-credit research minimum. 18 earned, so 6 more needed. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000626",
+  "my_answer": "Six more credits of 16:332:701/702. The handbook defines the 24-credit dissertation research minimum by those course codes. The 601/602 Special Problems credits do not count toward that minimum, even though the project fed into the dissertation. They can count elsewhere in the 72 credits, within the 9-credit Special Problems cap for the PhD. 24 − 18 = 6.",
+  "pages": [
+   18,
+   19,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "question": "I'm putting together a cross-cutting MS plan in Machine Learning and Software Engineering. A full-semester Rutgers Computer Science grad course ties my two areas together, but it's offered online. Can I count it as a general elective if I include it when I submit my plan for approval?",
+ "answer": "No. Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements. Including the course in a cross-cutting plan does not change that.",
+ "key_points": [
+  "An online course offered by Rutgers Computer Science cannot satisfy the MS general elective requirement, even in a cross-cutting plan."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2"
+ ],
+ "topic": "Cross-Cutting Online Electives",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student planning a cross-cutting specialization",
+ "id": "q000561",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:50",
+ "source": {
+  "idea": {
+   "category": "Cross-cutting MS plans and online coursework",
+   "theme": "A student preparing a cross-cutting study plan wants to include an online graduate course from another Rutgers department because it connects the two specializations.",
+   "tests": "Cross-cutting MS study plans require formal approval before registration, and the general MS coursework policy excludes online courses offered outside ECE.",
+   "bank_sim": 0.7894
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student preparing a cross-cutting study plan wants to include an online graduate course from another Rutgers departmen",
+   "at": "2026-12-13T02:33:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000561",
+    "question": "I'm putting together a cross-cutting MS plan in Machine Learning and Software Engineering. A full-semester Rutgers Computer Science grad course ties my two areas together, but it's offered online. Can I count it as a general elective if I include it when I submit my plan for approval?",
+    "answer": "No. The MS coursework policy excludes online courses offered outside ECE. Formal approval is required before registering for cross-cutting coursework, and that approval process does not make the online CS course eligible.",
+    "key_points": [
+     "An online course offered by Rutgers Computer Science cannot satisfy the MS general elective requirement, even in a cross-cutting plan.",
+     "Cross-cutting coursework requires formal Graduate Program Office approval before registration."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Cross-Cutting Online Electives",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "MS student planning a cross-cutting specialization"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000561",
+     "answer": "No. Online courses taken outside the ECE department are not eligible to satisfy MS course requirements, and a full-semester course is not exempt from that rule. A Rutgers Computer Science (198) course offered online therefore cannot count as a general elective. Approval of a cross-cutting plan covers the specialization course mix, not this online-course rule. Only up to four online courses offered by Rutgers ECE itself (up to 12 credits) can count. If the course has an in-person section, that one could count as a general elective, provided it is relevant to ECE.",
+     "pages": [
+      11,
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say explicitly that approval of a cross-cutting plan cannot waive the online restriction. The 'General Policy for Online Courses' reads as categorical, so I applied it that way. Page 11 also says general electives may come from other departments if relevant to ECE, which could look like a conflict if the online rule is overlooked."
+    },
+    "fact_checker": {
+     "id": "q000561",
+     "my_answer": "No. Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements, and putting the course in a cross-cutting plan does not change that.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Key point 2 ('Cross-cutting coursework requires formal Graduate Program Office approval before registration') is correct (p.11) but does not answer the question. The asker already intends to submit the plan for approval and only asks whether the online course can count."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete key point 2. Rewrite the answer as: 'No. Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements, and including the course in a cross-cutting plan does not change that.' Keep key point 1 and the p.12 evidence quote. The p.11 quote can be dropped or kept."
+    },
+    "quality": {
+     "id": "q000561",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question is labeled 'direct', but it is a concrete scenario that applies the online-course exclusion and the cross-cutting approval rule to specific facts. The label is wrong."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The fact checker noted that key point 2 (approval before registration) does not answer the question, since the asker already plans to seek approval. I deleted that key point and rewrote the answer to address only whether the online CS course can count. I dropped the p.11 approval quote and kept the p.12 online-course quote.",
+   "at": "2026-12-13T02:37:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:39:21",
+   "version": {
+    "id": "q000561",
+    "question": "I'm putting together a cross-cutting MS plan in Machine Learning and Software Engineering. A full-semester Rutgers Computer Science grad course ties my two areas together, but it's offered online. Can I count it as a general elective if I include it when I submit my plan for approval?",
+    "answer": "No. Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements. Including the course in a cross-cutting plan does not change that.",
+    "key_points": [
+     "An online course offered by Rutgers Computer Science cannot satisfy the MS general elective requirement, even in a cross-cutting plan."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Cross-Cutting Online Electives",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "MS student planning a cross-cutting specialization"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000561",
+     "answer": "No. Online courses taken outside the ECE department are not eligible to satisfy MS course requirements, and a Computer Science course is outside ECE. This holds even as a general elective and even if the course is included in an approved cross-cutting plan. The approval only covers the specialization plan, not the online restriction. Only up to four online courses offered by Rutgers ECE can count. Choose an in-person or ECE-offered alternative.",
+     "pages": [
+      11,
+      12
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether a cross-cutting approval could waive the online rule, but the rule is stated as a general policy with no exception. Also, the handbook's Software Engineering lists include some 198 (CS) courses only as 'in-person' where noted."
+    },
+    "fact_checker": {
+     "id": "q000561",
+     "my_answer": "No: online courses taken outside the ECE department cannot satisfy MS course requirements (p.12), and the handbook gives no exception for cross-cutting plans.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000561",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question describes a concrete situation (a specific course, online delivery, a cross-cutting plan) and asks for a verdict under the Section 3.2 online-course rule. That matches the scenario type better than direct.",
+      "The answer's claim that a cross-cutting plan 'does not change that' is a reasonable reading of the Section 3.2 general policy, which applies to all MS plans."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:39:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000561",
+   "answer": "No. Online courses taken outside the ECE department are not eligible to satisfy MS course requirements, and a Computer Science course is outside ECE. This holds even as a general elective and even if the course is included in an approved cross-cutting plan. The approval only covers the specialization plan, not the online restriction. Only up to four online courses offered by Rutgers ECE can count. Choose an in-person or ECE-offered alternative.",
+   "pages": [
+    11,
+    12
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether a cross-cutting approval could waive the online rule, but the rule is stated as a general policy with no exception. Also, the handbook's Software Engineering lists include some 198 (CS) courses only as 'in-person' where noted."
+  },
+  "fact_checker": {
+   "id": "q000561",
+   "my_answer": "No: online courses taken outside the ECE department cannot satisfy MS course requirements (p.12), and the handbook gives no exception for cross-cutting plans.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000561",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question describes a concrete situation (a specific course, online delivery, a cross-cutting plan) and asks for a verdict under the Section 3.2 online-course rule. That matches the scenario type better than direct.",
+    "The answer's claim that a cross-cutting plan 'does not change that' is a reasonable reading of the Section 3.2 general policy, which applies to all MS plans."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "MS course eligibility (online courses)",
+  "theme": "Whether an online course from outside ECE can count toward MS requirements within a cross-cutting plan.",
+  "tests": "Online courses taken outside the ECE department, and short courses, are not eligible to satisfy MS degree course requirements; plan approval does not override this.",
+  "skill": "apply a rule to a case",
+  "text": "MS course eligibility (online courses). Whether an online course from outside ECE can count toward MS requirements within a cross-cutting plan. Tests: Online courses taken outside the ECE department, and short courses, are not eligible to satisfy MS degree course requirements; plan approval does not override this. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000561",
+  "my_answer": "No. Section 3.2's General Policy for Online Courses says online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements. Nothing in the cross-cutting provisions overrides this.",
+  "pages": [
+   11,
+   12
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

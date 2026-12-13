@@ -1,0 +1,191 @@
+{
+ "question": "I'm a non-thesis MS student and my advisor has already agreed to read my technical paper. A professor from another department, who I think is listed as an Affiliate Member of the ECE graduate faculty, offered to be one of my other two readers. Does his approval count toward the three required approvals?",
+ "answer": "The handbook doesn't say. It requires approval from three \"ECE graduate faculty members,\" including your advisor, and it lists Affiliate as one of the graduate faculty tiers. But it never states whether an Affiliate Member can serve as a technical-paper reader. Ask the ECE Graduate Program Office or the Graduate Director before relying on his approval.",
+ "key_points": [
+  "The technical paper needs approval from three ECE graduate faculty members, including the student's advisor",
+  "The handbook does not explicitly say whether an Affiliate Member qualifies as a technical-paper reader",
+  "Confirm with the ECE Graduate Program Office or Graduate Director"
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "For the paper to be approved, it must be evaluated and approved by three ECE graduate faculty members,",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 34,
+   "quote": "Affiliate Members: Can co-advise MS theses only.",
+   "found_pages": [
+    34
+   ]
+  }
+ ],
+ "sections": [
+  "3.4",
+  "Appendix A.1",
+  "Appendix E.2"
+ ],
+ "topic": "Affiliate faculty as technical paper reader",
+ "question_type": "unanswerable",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000405",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T00:03:52",
+ "source": {
+  "idea": {
+   "category": "MS technical paper readers vs. MS thesis committee faculty eligibility",
+   "theme": "Whether a faculty member who holds only Affiliate Member status can count toward the three-reader approval of a non-thesis MS technical paper, compared with who may sit on an MS thesis committee.",
+   "tests": "Technical paper approval requires evaluation and approval by three ECE graduate faculty members, including the student's advisor. Thesis committee members must be members or associate members of the graduate faculty. Graduate faculty tiers (Full, Associate, Affiliate) carry different advising privileges.",
+   "bank_sim": 0.8308
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a faculty member who holds only Affiliate Member status can count toward the three-reader approval of a non-thes",
+   "at": "2026-12-13T00:03:52"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T00:04:21",
+   "version": {
+    "id": "q000405",
+    "question": "I'm a non-thesis MS student and my advisor has already agreed to read my technical paper. A professor from another department, who I think is listed as an Affiliate Member of the ECE graduate faculty, offered to be one of my other two readers. Does his approval count toward the three required approvals?",
+    "answer": "The handbook doesn't say. It requires approval from three \"ECE graduate faculty members,\" including your advisor, and it lists Affiliate as one of the graduate faculty tiers. But it never states whether an Affiliate Member can serve as a technical-paper reader. Ask the ECE Graduate Program Office or the Graduate Director before relying on his approval.",
+    "key_points": [
+     "The technical paper needs approval from three ECE graduate faculty members, including the student's advisor",
+     "The handbook does not explicitly say whether an Affiliate Member qualifies as a technical-paper reader",
+     "Confirm with the ECE Graduate Program Office or Graduate Director"
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "For the paper to be approved, it must be evaluated and approved by three ECE graduate faculty members,",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Affiliate Members: Can co-advise MS theses only.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "Appendix A.1",
+     "Appendix E.2"
+    ],
+    "topic": "Affiliate faculty as technical paper reader",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000405",
+     "answer": "Very likely yes, provided he really is on the ECE Graduate Faculty roster. The technical paper must be approved by three ECE graduate faculty members, including your advisor. Affiliate Members are one of the three tiers of the ECE Graduate Faculty, and the handbook does not exclude them or members from other departments as technical-paper readers. Verify his status on the SGS faculty roster for the Electrical & Computer Engineering program, since you are only fairly sure of it, and confirm with the Graduate Program Office.",
+     "pages": [
+      11,
+      13,
+      34,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says outright whether Affiliate Members can be technical-paper readers. Sections 3.1 and 3.4 say only 'ECE graduate faculty members'. By contrast, MS thesis committees (p.12) explicitly require members or associate members, which suggests the Affiliate tier is limited in some contexts. Appendix A.1 limits Affiliates only in advising theses (MS co-advising only), and says nothing about reading papers. Appendix E advises choosing readers from the ECE Graduate Faculty list. His actual tier and whether he is on the roster are unverified."
+    },
+    "fact_checker": {
+     "id": "q000405",
+     "my_answer": "Read literally, the handbook suggests yes: Section 3.1 (p.11) requires approval from at least three members of the ECE Graduate Faculty, Appendix A.1 (p.34) lists Affiliate Members as a tier of that faculty, including members from other departments, and the only Affiliate limit it states is about advising theses. The handbook never addresses technical-paper readers by tier, so the point is open to interpretation.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [
+      "The reference treats the question as unanswerable (\"The handbook doesn't say\"). But the text gives a plain-reading answer. p.11 requires approval from \"at least three members of the ECE Graduate Faculty\". p.34 defines that Graduate Faculty to include members from other departments and lists Affiliate Members as one of its tiers. The only Affiliate restriction (p.34) concerns advising theses (\"Can co-advise MS theses only\"), not reading papers. The thesis committee rule on p.12 explicitly limits membership to \"members or associate members\"; Section 3.4 has no such limit for technical papers. The blind solver's \"very likely yes\" is therefore at least as defensible as the reference's \"doesn't say\"."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Both readings are defensible, so the item hinges on an interpretation the handbook does not settle. Option 1: Affiliates count, because they are Graduate Faculty members and no tier restriction applies to readers. Option 2: it is unclear, because Affiliate roles are limited elsewhere and thesis committees exclude Affiliates.",
+      "The asker is also unsure whether the professor is actually on the ECE Graduate Faculty roster. This adds a factual uncertainty that the handbook cannot resolve."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000405",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook's Appendix A.1 tiers (Affiliate Members can co-advise MS theses only) make the answer a genuine gap rather than a lookup, so the unanswerable label is appropriate. The question is clear and self-contained.",
+      "The reference answer is concise and the key points are atomic and consistent with it. The third key point (confirm with the Program Office or Graduate Director) is supported by the handbook's routing of unanswered questions to those offices."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference treats the question as unanswerable (\\\"The handbook doesn't say\\\"). But the text gives a plain-reading answer. p.11 requires approval from \\\"at least three members of the ECE Graduate Faculty\\\". p.34 defines that Graduate Faculty to include members from other departments and lists Affiliate Members as one of its tiers. The only Affiliate restriction (p.34) concerns advising theses ",
+   "at": "2026-12-13T00:04:21"
+  }
+ ],
+ "updated": "2026-12-13T00:04:21",
+ "reviews": {
+  "solver": {
+   "id": "q000405",
+   "answer": "Very likely yes, provided he really is on the ECE Graduate Faculty roster. The technical paper must be approved by three ECE graduate faculty members, including your advisor. Affiliate Members are one of the three tiers of the ECE Graduate Faculty, and the handbook does not exclude them or members from other departments as technical-paper readers. Verify his status on the SGS faculty roster for the Electrical & Computer Engineering program, since you are only fairly sure of it, and confirm with the Graduate Program Office.",
+   "pages": [
+    11,
+    13,
+    34,
+    55
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never says outright whether Affiliate Members can be technical-paper readers. Sections 3.1 and 3.4 say only 'ECE graduate faculty members'. By contrast, MS thesis committees (p.12) explicitly require members or associate members, which suggests the Affiliate tier is limited in some contexts. Appendix A.1 limits Affiliates only in advising theses (MS co-advising only), and says nothing about reading papers. Appendix E advises choosing readers from the ECE Graduate Faculty list. His actual tier and whether he is on the roster are unverified."
+  },
+  "fact_checker": {
+   "id": "q000405",
+   "my_answer": "Read literally, the handbook suggests yes: Section 3.1 (p.11) requires approval from at least three members of the ECE Graduate Faculty, Appendix A.1 (p.34) lists Affiliate Members as a tier of that faculty, including members from other departments, and the only Affiliate limit it states is about advising theses. The handbook never addresses technical-paper readers by tier, so the point is open to interpretation.",
+   "solver_agreement": "disagree",
+   "unsupported_or_wrong": [
+    "The reference treats the question as unanswerable (\"The handbook doesn't say\"). But the text gives a plain-reading answer. p.11 requires approval from \"at least three members of the ECE Graduate Faculty\". p.34 defines that Graduate Faculty to include members from other departments and lists Affiliate Members as one of its tiers. The only Affiliate restriction (p.34) concerns advising theses (\"Can co-advise MS theses only\"), not reading papers. The thesis committee rule on p.12 explicitly limits membership to \"members or associate members\"; Section 3.4 has no such limit for technical papers. The blind solver's \"very likely yes\" is therefore at least as defensible as the reference's \"doesn't say\"."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Both readings are defensible, so the item hinges on an interpretation the handbook does not settle. Option 1: Affiliates count, because they are Graduate Faculty members and no tier restriction applies to readers. Option 2: it is unclear, because Affiliate roles are limited elsewhere and thesis committees exclude Affiliates.",
+    "The asker is also unsure whether the professor is actually on the ECE Graduate Faculty roster. This adds a factual uncertainty that the handbook cannot resolve."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000405",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook's Appendix A.1 tiers (Affiliate Members can co-advise MS theses only) make the answer a genuine gap rather than a lookup, so the unanswerable label is appropriate. The question is clear and self-contained.",
+    "The reference answer is concise and the key points are atomic and consistent with it. The third key point (confirm with the Program Office or Graduate Director) is supported by the handbook's routing of unanswered questions to those offices."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ }
+}

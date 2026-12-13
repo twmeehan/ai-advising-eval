@@ -1,0 +1,216 @@
+{
+ "question": "I failed my MS thesis defense, and my committee recommended I switch to the non-thesis option. Do I now need 21 ECE residency credits instead of 15, and can my 6 thesis research credits count toward them?",
+ "answer": "Yes to the first, no to the second. Once you switch to the non-thesis option, you need at least 21 ECE residency credits. The 6 credits of 332:701/702 thesis research do not count toward ECE residency.",
+ "key_points": [
+  "The non-thesis option requires at least 21 ECE residency credits",
+  "The 701/702 thesis research credits do not count toward ECE residency"
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "take additional courses to accumulate 30 credits",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Please note that the 6 credits of thesis work from 16:332:701 and 16:332:702 do not count towards ECE residency credits.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "3.3"
+ ],
+ "topic": "Thesis-to-non-thesis residency",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student who failed thesis defense",
+ "id": "q000386",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:00",
+ "source": {
+  "idea": {
+   "category": "Thesis-to-non-thesis switch and residency",
+   "theme": "Whether a student who switches from the thesis option to the non-thesis option after a failed defense must still meet the 21 ECE residency credits, and whether the 6 thesis research credits count toward them.",
+   "tests": "Section 3.3 allows a failed thesis student to switch to the non-thesis option and accumulate 30 credits. Section 3.2 requires 21 ECE residency credits for non-thesis students, and the 701/702 thesis credits do not count toward residency.",
+   "bank_sim": 0.8128
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a student who switches from the thesis option to the non-thesis option after a failed defense must still meet th",
+   "at": "2026-12-12T23:53:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000386",
+    "question": "I failed my MS thesis defense, and my committee recommended I switch to the non-thesis option. Do I now need 21 ECE residency credits instead of 15, and can my 6 thesis research credits count toward them?",
+    "answer": "Yes to the first, no to the second. Once you switch to the non-thesis option, you need at least 21 ECE residency credits. The 6 credits of 332:701/702 thesis research do not count toward ECE residency.",
+    "key_points": [
+     "The non-thesis option requires at least 21 ECE residency credits",
+     "The 701/702 thesis research credits do not count toward ECE residency"
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "take additional courses to accumulate 30 credits",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Please note that the 6 credits of thesis work from 16:332:701 and 16:332:702 do not count towards ECE residency credits.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.3"
+    ],
+    "topic": "Thesis-to-non-thesis residency",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student who failed thesis defense"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000386",
+     "answer": "Yes to the first part: on the non-thesis option you need 21 ECE residency credits rather than 15, and you must take additional courses to reach 30 credits of coursework and write the Technical Paper. No to the second: the thesis research credits (16:332:701/702) never count toward ECE residency credits, and the non-thesis option requires 30 credits of coursework in any case.",
+     "pages": [
+      12,
+      13,
+      10,
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says you 'take additional courses to accumulate 30 credits' and doesn't say explicitly whether thesis research credits count toward the 30. The residency exclusion is explicit. Other options: you are allowed one more defense attempt; switching is at the committee's recommendation."
+    },
+    "fact_checker": {
+     "id": "q000386",
+     "my_answer": "Yes, the non-thesis option requires at least 21 ECE residency credits, and the 332:701/702 thesis research credits do not count toward residency.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000386",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The rule that 701/702 credits do not count toward ECE residency is stated in the thesis-option bullet, but it is written generally, so applying it to a student who switches is reasonable. The 'instead of 15' premise is correct."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T23:55:46"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000386",
+   "answer": "Yes to the first part: on the non-thesis option you need 21 ECE residency credits rather than 15, and you must take additional courses to reach 30 credits of coursework and write the Technical Paper. No to the second: the thesis research credits (16:332:701/702) never count toward ECE residency credits, and the non-thesis option requires 30 credits of coursework in any case.",
+   "pages": [
+    12,
+    13,
+    10,
+    11
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says you 'take additional courses to accumulate 30 credits' and doesn't say explicitly whether thesis research credits count toward the 30. The residency exclusion is explicit. Other options: you are allowed one more defense attempt; switching is at the committee's recommendation."
+  },
+  "fact_checker": {
+   "id": "q000386",
+   "my_answer": "Yes, the non-thesis option requires at least 21 ECE residency credits, and the 332:701/702 thesis research credits do not count toward residency.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000386",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "The rule that 701/702 credits do not count toward ECE residency is stated in the thesis-option bullet, but it is written generally, so applying it to a student who switches is reasonable. The 'instead of 15' premise is correct."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS non-thesis residency credits after failed thesis",
+  "theme": "Residency credit requirement after switching from thesis to non-thesis option and whether thesis research credits count.",
+  "tests": "Non-thesis option requires at least 21 ECE residency credits (30 total credits); the 6 credits of 332:701/702 thesis work do not count toward ECE residency credits.",
+  "skill": "combine two rules",
+  "text": "MS non-thesis residency credits after failed thesis. Residency credit requirement after switching from thesis to non-thesis option and whether thesis research credits count. Tests: Non-thesis option requires at least 21 ECE residency credits (30 total credits); the 6 credits of 332:701/702 thesis work do not count toward ECE residency credits. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000386",
+  "my_answer": "Yes. After switching to the non-thesis option, you need at least 21 ECE residency credits (16:332:5xx/6xx), not 15. The non-thesis rule follows the same guidelines as the thesis option, so the 6 credits of 16:332:701/702 thesis research do not count toward residency.",
+  "pages": [
+   12,
+   13
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

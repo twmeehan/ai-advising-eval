@@ -1,0 +1,304 @@
+{
+ "question": "I'm a thesis-track MS student on a GA appointment. I run the experiments my advisor assigns, keep the results organized, and turn everything in on time. I was planning to leave the research plan and any publications entirely to my advisor. Am I already meeting the research expectations for funded students?",
+ "answer": "No. Completing GA research tasks in an organized, effective, and professional way is only part of it. As a thesis-track MS student, you should also be proactive in generating and shaping a research plan with your advisor. You should gain expertise in the methods and tools relevant to the research, and be productive in completing research tasks and publishing results.",
+ "key_points": [
+  "The student should be proactive in generating and shaping the research plan with their advisor.",
+  "The student should build expertise in the relevant research methods and tools.",
+  "The student should be productive in completing research tasks.",
+  "The student should be productive in publishing results."
+ ],
+ "evidence": [
+  {
+   "page": 31,
+   "quote": "GAs are expected to complete research tasks in an organized, effective, and\nprofessional manner.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "Students pursuing a research-based degree (MS with thesis option or PhD)\nshould",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "be proactive in generating and shaping a research plan with their research advisor, gain expertise in\nthe methods and tools relevant to that research, and be productive in completing research tasks and\npublishing results.",
+   "found_pages": [
+    31
+   ]
+  }
+ ],
+ "sections": [
+  "11"
+ ],
+ "topic": "Funded research expectations",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "thesis-track MS graduate assistant",
+ "id": "q000545",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:39",
+ "source": {
+  "idea": {
+   "category": "Research expectations for funded students",
+   "theme": "A thesis-track GA asks whether completing assigned lab tasks on time fulfills the handbook's expectations for the research side of the appointment.",
+   "tests": "GAs are expected to complete research tasks professionally. Funded students in research-based degrees are also expected to help shape a research plan, build expertise, complete research tasks, and publish results.",
+   "bank_sim": 0.7279
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis-track GA asks whether completing assigned lab tasks on time fulfills the handbook's expectations for the resear",
+   "at": "2026-12-13T02:33:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000545",
+    "question": "I'm a thesis-track MS student on a GA appointment. I run the experiments my advisor assigns, keep the results organized, and turn everything in on time. I was planning to leave the research plan and any publications entirely to my advisor. Am I already meeting the research expectations for funded students?",
+    "answer": "No. Alongside completing GA tasks in an organized, effective, and professional way, you should help develop and shape the research plan with your advisor, build expertise in the methods and tools relevant to the research, and be productive in completing research tasks and publishing results.",
+    "key_points": [
+     "The student should help develop and shape the research plan with their advisor.",
+     "The student should build expertise in the relevant research methods and tools.",
+     "The student should be productive in completing research tasks.",
+     "The student should contribute to publishing results."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "GAs are expected to complete research tasks in an organized, effective,\nand professional manner.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "be proactive in generating and shaping a research plan with their research advisor, gain expertise\nin the methods and tools relevant to that research, and be productive in completing research tasks and\npublishing results.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Students pursuing a research-based degree (MS with thesis option or PhD)\nshould",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "11"
+    ],
+    "topic": "Funded research expectations",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "thesis-track MS graduate assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000545",
+     "answer": "Probably not fully. The handbook says students in research-based degrees (MS thesis or PhD) should be proactive in generating and shaping a research plan with their advisor, gain expertise in the relevant methods and tools, be productive in completing research tasks, and publish results. Running assigned experiments on time meets only part of that. For GA reappointment, your advisor must also confirm that your research is advancing appropriately, and you must make satisfactory academic progress.",
+     "pages": [
+      31
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'should' for these research-plan and publication expectations, and does not set a numeric publication requirement. It also does not say what happens if a GA leaves the plan entirely to the advisor, other than that the advisor must confirm progress for reappointment."
+    },
+    "fact_checker": {
+     "id": "q000545",
+     "my_answer": "No: as a thesis-track MS student on a GA, you are expected to be proactive in generating and shaping the research plan with your advisor, gain expertise in the relevant methods and tools, and be productive in completing research tasks and publishing results (p.31).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer says 'help develop and shape the research plan', and key point 1 repeats this. The handbook (p.31) says 'be proactive in generating and shaping a research plan with their research advisor'. 'Help develop' understates the proactive, generative role, and that role is the exact point the student's scenario fails on.",
+      "Key point 4 says 'contribute to publishing results'. The handbook says 'be productive in ... publishing results'. This is a minor softening."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the answer, replace 'help develop and shape the research plan with your advisor' with 'be proactive in generating and shaping a research plan with your advisor'. Reword key point 1 to: 'The student should be proactive in generating and shaping the research plan with their advisor.' Reword key point 4 to: 'The student should be productive in publishing results.'"
+    },
+    "quality": {
+     "id": "q000545",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The scenario lists the student's behavior and the 'leave it to my advisor' plan, so the yes/no answer is somewhat signposted. It still requires knowing the handbook's research-based-degree expectations, so it is acceptable.",
+      "The reference answer's GA-task clause is not in the key points, which is fine because it is supporting context."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the fact-checker's fix. Answer and key point 1 now use the handbook's 'be proactive in generating and shaping a research plan'. Key point 4 now reads 'be productive in publishing results'. I also corrected the line breaks in two evidence quotes so they match the handbook text verbatim.",
+   "at": "2026-12-13T02:37:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:39:21",
+   "version": {
+    "id": "q000545",
+    "question": "I'm a thesis-track MS student on a GA appointment. I run the experiments my advisor assigns, keep the results organized, and turn everything in on time. I was planning to leave the research plan and any publications entirely to my advisor. Am I already meeting the research expectations for funded students?",
+    "answer": "No. Completing GA research tasks in an organized, effective, and professional way is only part of it. As a thesis-track MS student, you should also be proactive in generating and shaping a research plan with your advisor. You should gain expertise in the methods and tools relevant to the research, and be productive in completing research tasks and publishing results.",
+    "key_points": [
+     "The student should be proactive in generating and shaping the research plan with their advisor.",
+     "The student should build expertise in the relevant research methods and tools.",
+     "The student should be productive in completing research tasks.",
+     "The student should be productive in publishing results."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "GAs are expected to complete research tasks in an organized, effective, and\nprofessional manner.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Students pursuing a research-based degree (MS with thesis option or PhD)\nshould",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "be proactive in generating and shaping a research plan with their research advisor, gain expertise in\nthe methods and tools relevant to that research, and be productive in completing research tasks and\npublishing results.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "11"
+    ],
+    "topic": "Funded research expectations",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "thesis-track MS graduate assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000545",
+     "answer": "Not fully. Funded students pursuing a research-based degree (MS thesis or PhD) are expected to be proactive in generating and shaping a research plan with their advisor, gain expertise in the relevant methods and tools, be productive in completing research tasks, and publish results. Running assigned experiments and delivering on time covers the task-completion part. Leaving the research plan and publications entirely to your advisor does not meet the stated expectations. For GA reappointment you also need satisfactory academic progress and an advisor who confirms your research is advancing appropriately.",
+     "pages": [
+      31
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'publishing results' as an expectation but gives no number or deadline for publications."
+    },
+    "fact_checker": {
+     "id": "q000545",
+     "my_answer": "No. Besides completing GA tasks well, a thesis-track MS student should proactively shape a research plan with the advisor, gain expertise in the relevant methods and tools, and be productive in completing research tasks and publishing results (p.31).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000545",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The reference is a single 'No' with a restatement of Section 11. The question's own description of what the student does strongly primes the answer. This is acceptable, but the item is low-value and easy."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:39:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000545",
+   "answer": "Not fully. Funded students pursuing a research-based degree (MS thesis or PhD) are expected to be proactive in generating and shaping a research plan with their advisor, gain expertise in the relevant methods and tools, be productive in completing research tasks, and publish results. Running assigned experiments and delivering on time covers the task-completion part. Leaving the research plan and publications entirely to your advisor does not meet the stated expectations. For GA reappointment you also need satisfactory academic progress and an advisor who confirms your research is advancing appropriately.",
+   "pages": [
+    31
+   ],
+   "confidence": "high",
+   "notes": "The handbook says 'publishing results' as an expectation but gives no number or deadline for publications."
+  },
+  "fact_checker": {
+   "id": "q000545",
+   "my_answer": "No. Besides completing GA tasks well, a thesis-track MS student should proactively shape a research plan with the advisor, gain expertise in the relevant methods and tools, and be productive in completing research tasks and publishing results (p.31).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000545",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The reference is a single 'No' with a restatement of Section 11. The question's own description of what the student does strongly primes the answer. This is acceptable, but the item is low-value and easy."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "optional",
+  "optional"
+ ],
+ "label": {
+  "category": "Research expectations for funded students",
+  "theme": "Whether completing assigned GA tasks satisfies expectations for research-based degree students, who must also be proactive in research planning and publishing.",
+  "tests": "GAs must complete research tasks in an organized, effective, professional manner; MS thesis and PhD students should additionally be proactive in shaping a research plan with the advisor, gain expertise in relevant methods and tools, and be productive in completing tasks and publishing results.",
+  "skill": "apply a rule to a case",
+  "text": "Research expectations for funded students. Whether completing assigned GA tasks satisfies expectations for research-based degree students, who must also be proactive in research planning and publishing. Tests: GAs must complete research tasks in an organized, effective, professional manner; MS thesis and PhD students should additionally be proactive in shaping a research plan with the advisor, gain expertise in relevant methods and tools, and be productive in completing tasks and publishing results. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000545",
+  "my_answer": "No. Doing GA tasks in an organized, effective and professional way is only part of it. As a research-degree (thesis MS) student you should also be proactive in generating and shaping the research plan with your advisor, gain expertise in the relevant methods and tools, and be productive in completing research tasks and publishing results.",
+  "pages": [
+   31
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

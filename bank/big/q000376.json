@@ -1,0 +1,288 @@
+{
+ "question": "I'm an F-1 MS student and I still have an Incomplete from two semesters ago that I never cleared. I just got an offer and want to apply for OPT. Can I?",
+ "answer": "No. Appendix G.2.2 allows OPT with at most one Incomplete, and only if it is from the immediately preceding semester. Yours is two semesters old, so it does not qualify. Section 8.2 is stricter: it says students with any IN grades are not eligible for practical training. The handbook's two rules differ, but you are ineligible under either one.",
+ "key_points": [
+  "OPT eligibility (G.2.2) allows at most one Incomplete, and only from the immediately preceding semester",
+  "An Incomplete from two semesters ago does not qualify, so the student is not eligible",
+  "Section 8.2 is stricter than G.2.2 (any IN bars practical training); the verdict is no under either rule"
+ ],
+ "evidence": [
+  {
+   "page": 59,
+   "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one “Incomplete” grade, granted it is from the immediately preceding semester.",
+   "found_pages": [
+    59
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix G.2.2",
+  "8.2"
+ ],
+ "topic": "OPT eligibility with Incomplete",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "international MS student (F-1)",
+ "id": "q000376",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:00",
+ "source": {
+  "idea": null
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from a scouted idea",
+   "at": "2026-12-12T23:53:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000376",
+    "question": "I'm an F-1 MS student and I still have an Incomplete from two semesters ago that I never cleared. I just got an offer and want to apply for OPT. Can I?",
+    "answer": "No. OPT requires no more than one Incomplete, and only if it is from the immediately preceding semester, and yours is older than that. The handbook also says students with IN grades are not eligible for practical training. Resolve the Incomplete first.",
+    "key_points": [
+     "OPT eligibility allows at most one Incomplete, and only from the immediately preceding semester",
+     "An Incomplete from two semesters ago does not qualify",
+     "Students with IN grades are not eligible for practical training"
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one “Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.2",
+     "8.2"
+    ],
+    "topic": "OPT eligibility with Incomplete",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "international MS student (F-1)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000376",
+     "answer": "Probably not. OPT eligibility requires good academic standing and no more than one Incomplete grade, and that one must be from the immediately preceding semester. An Incomplete from two semesters ago that is uncleared fails that condition. Also, Incompletes must be resolved within one semester or converted to a Permanent Incomplete (PIN) via the ECE Graduate Program Office, and students with IN grades are not eligible for practical training. Resolve or convert the Incomplete first, and talk to the Graduate Director and Rutgers Global.",
+     "pages": [
+      28,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "Tension: Section 8.2 says students with IN grades are not eligible for practical training at all, while Appendix G.2.2 allows one IN from the immediately preceding semester. Either way this student's two-semester-old IN disqualifies them. The handbook does not say whether converting to PIN restores OPT eligibility. Final OPT approval rests with Rutgers Global."
+    },
+    "fact_checker": {
+     "id": "q000376",
+     "my_answer": "No. OPT allows at most one Incomplete, and only from the immediately preceding semester, so an uncleared IN from two semesters ago disqualifies you.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Key point 3 and the answer's sentence 'students with IN grades are not eligible for practical training' are stated as absolute. That conflicts with G.2.2 (p.59), which allows one IN from the immediately preceding semester. The handbook is internally inconsistent here (8.2 on p.28 vs G.2.2 on p.59), and the reference presents both rules without noting the tension.",
+      "'Resolve the Incomplete first' is not what the handbook prescribes. Section 8.2 (p.28) says an IN not resolved within one semester must be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. The handbook does not say whether a PIN restores OPT eligibility."
+     ],
+     "missing_conditions_or_conflicts": [
+      "8.2 (no practical training with any IN) conflicts with G.2.2 (one IN from the immediately preceding semester allowed). The outcome for this asker is 'no' under either rule, so the item is salvageable if it relies only on G.2.2."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Base the answer on G.2.2 alone. Delete the sentence 'The handbook also says students with IN grades are not eligible for practical training.' Replace 'Resolve the Incomplete first.' with: 'An IN not resolved within one semester must be converted to a Permanent Incomplete through the ECE Graduate Program Office; the handbook does not say whether that restores OPT eligibility.' Alternatively, simply delete that last sentence. Remove key point 3 and the p.28 evidence quote (or replace it with the p.28 PIN-conversion quote if the new sentence is kept)."
+    },
+    "quality": {
+     "id": "q000376",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The handbook conflicts with itself here. Appendix G.2.2 allows OPT with no more than one Incomplete, granted from the immediately preceding semester. Section 8.2 says students with any IN grades are not eligible for practical training. The third key point states the 8.2 rule without qualification and does not flag this conflict.",
+      "The verdict 'No' holds under either reading, because this Incomplete is two semesters old."
+     ],
+     "verdict": "revise",
+     "fix": "Replace the third key point with: 'Section 8.2 says students with IN grades are not eligible for practical training, which is a stricter reading than G.2.2; either way this student is ineligible until the Incomplete is resolved.' Revise the answer's last sentences to match, and state that G.2.2 and 8.2 differ.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The verdict now rests on G.2.2: an IN from two semesters ago fails the 'immediately preceding semester' condition. The 8.2 rule is no longer stated as absolute; it is described as the stricter of two rules, and the answer says explicitly that the handbook's rules differ, which resolves both reviewers' concerns. I removed 'Resolve the Incomplete first' because the handbook does not prescri",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000376",
+    "question": "I'm an F-1 MS student and I still have an Incomplete from two semesters ago that I never cleared. I just got an offer and want to apply for OPT. Can I?",
+    "answer": "No. Appendix G.2.2 allows OPT with at most one Incomplete, and only if it is from the immediately preceding semester. Yours is two semesters old, so it does not qualify. Section 8.2 is stricter: it says students with any IN grades are not eligible for practical training. The handbook's two rules differ, but you are ineligible under either one.",
+    "key_points": [
+     "OPT eligibility (G.2.2) allows at most one Incomplete, and only from the immediately preceding semester",
+     "An Incomplete from two semesters ago does not qualify, so the student is not eligible",
+     "Section 8.2 is stricter than G.2.2 (any IN bars practical training); the verdict is no under either rule"
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one “Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.2",
+     "8.2"
+    ],
+    "topic": "OPT eligibility with Incomplete",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "international MS student (F-1)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000376",
+     "answer": "Probably not. OPT eligibility requires good academic standing and no more than one Incomplete grade, and that one must be from the immediately preceding semester. Your Incomplete is from two semesters ago, so you don't qualify unless you resolve it. Also, an IN not resolved within one semester must be converted to a Permanent Incomplete (PIN) via the ECE Graduate Program Office, and students with INs are not eligible for practical training. Resolve or address the Incomplete first.",
+     "pages": [
+      59,
+      28
+     ],
+     "confidence": "high",
+     "notes": "Slight tension: p.59 allows one Incomplete from the preceding semester, while p.28 says students with IN grades are not eligible for practical training; either way, a two-semester-old IN does not qualify."
+    },
+    "fact_checker": {
+     "id": "q000376",
+     "my_answer": "No: G.2.2 allows at most one Incomplete, and only from the immediately preceding semester, and Section 8.2 bars students with IN grades from practical training, so a two-semester-old IN disqualifies the student under either rule.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 8.2 requires an IN left unresolved past one semester to be converted to a PIN. The handbook does not say whether a PIN affects OPT eligibility. This does not change the answer for the facts as stated (an IN that was never cleared), and the reference does not overclaim, so it is acceptable."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000376",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "Good test of reconciling G.2.2 with Section 8.2; the verdict is no under either rule, so the item is gradeable without ambiguity."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:58:04"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000376",
+   "answer": "Probably not. OPT eligibility requires good academic standing and no more than one Incomplete grade, and that one must be from the immediately preceding semester. Your Incomplete is from two semesters ago, so you don't qualify unless you resolve it. Also, an IN not resolved within one semester must be converted to a Permanent Incomplete (PIN) via the ECE Graduate Program Office, and students with INs are not eligible for practical training. Resolve or address the Incomplete first.",
+   "pages": [
+    59,
+    28
+   ],
+   "confidence": "high",
+   "notes": "Slight tension: p.59 allows one Incomplete from the preceding semester, while p.28 says students with IN grades are not eligible for practical training; either way, a two-semester-old IN does not qualify."
+  },
+  "fact_checker": {
+   "id": "q000376",
+   "my_answer": "No: G.2.2 allows at most one Incomplete, and only from the immediately preceding semester, and Section 8.2 bars students with IN grades from practical training, so a two-semester-old IN disqualifies the student under either rule.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Section 8.2 requires an IN left unresolved past one semester to be converted to a PIN. The handbook does not say whether a PIN affects OPT eligibility. This does not change the answer for the facts as stated (an IN that was never cleared), and the reference does not overclaim, so it is acceptable."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000376",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "Good test of reconciling G.2.2 with Section 8.2; the verdict is no under either rule, so the item is gradeable without ambiguity."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "F-1 OPT eligibility and Incomplete grades",
+  "theme": "Whether an F-1 MS student with an older unresolved Incomplete can apply for OPT.",
+  "tests": "Appendix G.2.2: OPT requires good standing and no more than one Incomplete, which must be from the immediately preceding semester. Section 8.2: students with IN grades are not eligible for practical training (stricter). An Incomplete from two semesters ago fails under both rules.",
+  "skill": "apply a rule to a case, reconcile two differing rules",
+  "text": "F-1 OPT eligibility and Incomplete grades. Whether an F-1 MS student with an older unresolved Incomplete can apply for OPT. Tests: Appendix G.2.2: OPT requires good standing and no more than one Incomplete, which must be from the immediately preceding semester. Section 8.2: students with IN grades are not eligible for practical training (stricter). An Incomplete from two semesters ago fails under both rules. Skill: apply a rule to a case, reconcile two differing rules."
+ },
+ "audit": {
+  "id": "q000376",
+  "my_answer": "No. Under G.2.2 (p.59), a student may hold at most one Incomplete, and only if it is from the immediately preceding semester. An Incomplete from two semesters ago fails that test. Section 8.2 (p.28) is stricter: any IN makes a student ineligible for practical training. The two passages conflict, but the student is ineligible under either one. An unresolved IN may also affect good academic standing (8.4).",
+  "pages": [
+   28,
+   29,
+   59
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

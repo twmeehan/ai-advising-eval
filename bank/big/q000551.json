@@ -1,0 +1,179 @@
+{
+ "question": "I just started the Software Engineering MS on the thesis track. My undergraduate transcript lists 332:252 Programming Methodology I but has no entry for 332:351. Which programming methodology course, if any, do I still have to complete?",
+ "answer": "You still have to complete 332:351 Programming Methodology II. Your transcript already shows 332:252 Programming Methodology I.",
+ "key_points": [
+  "332:351 Programming Methodology II is required.",
+  "332:252 Programming Methodology I is already satisfied."
+ ],
+ "evidence": [
+  {
+   "page": 40,
+   "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+   "found_pages": [
+    40
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix B.6"
+ ],
+ "topic": "Software Engineering remediation",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "thesis-option MS student",
+ "id": "q000551",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:39",
+ "source": {
+  "idea": {
+   "category": "Software Engineering remedial coursework",
+   "theme": "Identifying the outstanding remedial obligation for a new Software Engineering MS student whose undergraduate transcript shows Programming Methodology I but omits Programming Methodology II.",
+   "tests": "Software Engineering requires students to complete any of the two specified programming methodology courses missing from their undergraduate transcript. Enrollment requires the Graduate Director's approval.",
+   "bank_sim": 0.7671
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Identifying the outstanding remedial obligation for a new Software Engineering MS student whose undergraduate transcript",
+   "at": "2026-12-13T02:33:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000551",
+    "question": "I just started the Software Engineering MS on the thesis track. My undergraduate transcript lists 332:252 Programming Methodology I but has no entry for 332:351. Which programming methodology course, if any, do I still have to complete?",
+    "answer": "You still have to complete 332:351 Programming Methodology II. Your transcript already shows 332:252 Programming Methodology I.",
+    "key_points": [
+     "332:351 Programming Methodology II is required.",
+     "332:252 Programming Methodology I is already satisfied."
+    ],
+    "evidence": [
+     {
+      "page": 40,
+      "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+      "found_pages": [
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix B.6"
+    ],
+    "topic": "Software Engineering remediation",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "thesis-option MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000551",
+     "answer": "You only need to complete 332:351 Programming Methodology II, since your transcript has 332:252 but lacks 332:351. Enrolling requires the graduate director's approval, and this remedial course does not count toward the ECE residency requirement.",
+     "pages": [
+      40
+     ],
+     "confidence": "high",
+     "notes": "The requirement is stated the same for thesis and non-thesis students."
+    },
+    "fact_checker": {
+     "id": "q000551",
+     "my_answer": "You must complete 332:351 Programming Methodology II, because the Software Engineering MS requires students whose undergraduate transcripts lack 332:252 or 332:351 to complete them, and you already have 332:252 (p. 40).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000551",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Applies the handbook's transcript rule (332:252 and 332:351 must be completed if missing) to a specific student record, which is scenario rather than a direct lookup."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:36:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000551",
+   "answer": "You only need to complete 332:351 Programming Methodology II, since your transcript has 332:252 but lacks 332:351. Enrolling requires the graduate director's approval, and this remedial course does not count toward the ECE residency requirement.",
+   "pages": [
+    40
+   ],
+   "confidence": "high",
+   "notes": "The requirement is stated the same for thesis and non-thesis students."
+  },
+  "fact_checker": {
+   "id": "q000551",
+   "my_answer": "You must complete 332:351 Programming Methodology II, because the Software Engineering MS requires students whose undergraduate transcripts lack 332:252 or 332:351 to complete them, and you already have 332:252 (p. 40).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000551",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Applies the handbook's transcript rule (332:252 and 332:351 must be completed if missing) to a specific student record, which is scenario rather than a direct lookup."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Software Engineering MS prerequisite programming courses",
+  "theme": "Identifying which undergraduate programming methodology course is still needed given the transcript.",
+  "tests": "If undergraduate transcripts lack 332:252 Programming Methodology I or 332:351 Programming Methodology II, the missing course must be completed.",
+  "skill": "apply a rule to a case",
+  "text": "Software Engineering MS prerequisite programming courses. Identifying which undergraduate programming methodology course is still needed given the transcript. Tests: If undergraduate transcripts lack 332:252 Programming Methodology I or 332:351 Programming Methodology II, the missing course must be completed. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000551",
+  "my_answer": "You still have to complete 332:351 Programming Methodology II. Your transcript already shows 332:252, so that course is satisfied.",
+  "pages": [
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

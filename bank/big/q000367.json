@@ -1,0 +1,309 @@
+{
+ "question": "I'm a US citizen in the MS program part-time while working a full-time job, and I'll need well over three years to finish. Is there an official time limit for part-time MS students, and what happens if I go past it?",
+ "answer": "The handbook states no time limit or consequences specific to part-time MS students. Section 8.1's 3-year recommendation and its review/probation consequences are written for full-time MS students. Section 2 says part-time students follow the same degree/program requirements as full-time students, but it does not say how this applies to time limits. Ask the ECE Graduate Director or Graduate Program Coordinator.",
+ "key_points": [
+  "The handbook gives no time limit specific to part-time MS students",
+  "The 3-year recommended time frame and the associated review are stated for full-time MS students",
+  "Contact the ECE Graduate Program Office/Graduate Director for clarification"
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "MS Degree: The ECE Graduate Program recommends a time frame of 3 years for the completion of a full-time MS degree.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Additionally, they will be subject to review by the Academic Standing Committee",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 7,
+   "quote": "Part-time students, however, remain subject to the same admission and degree / program requirements as their full-time counterparts.",
+   "found_pages": [
+    7
+   ]
+  }
+ ],
+ "sections": [
+  "2",
+  "8.1"
+ ],
+ "topic": "Part-time MS time limit",
+ "question_type": "unanswerable",
+ "difficulty": "medium",
+ "persona": "part-time MS student",
+ "id": "q000367",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:00",
+ "source": {
+  "idea": {
+   "category": "Part-time MS time limit (not answered)",
+   "theme": "What time limit applies to a part-time MS student who takes longer than the recommended period to finish.",
+   "tests": "Section 8.1 sets a recommended 3-year time frame only for full-time MS students and describes review consequences for full-time students; the handbook does not state a limit for part-time MS students.",
+   "bank_sim": 0.7731
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: What time limit applies to a part-time MS student who takes longer than the recommended period to finish.",
+   "at": "2026-12-12T23:53:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000367",
+    "question": "I'm a part-time MS student with a full-time job and will need well over three years to finish. Is there an official time limit for part-time MS students, and what happens if I go past it?",
+    "answer": "The handbook does not state a time limit or consequences for part-time MS students. The 3-year recommendation and the review/probation consequences are written only for full-time MS students. Ask the ECE Graduate Director or Graduate Program Coordinator.",
+    "key_points": [
+     "The handbook gives no time limit for part-time MS students",
+     "The 3-year recommended time frame and the associated review apply to full-time MS students",
+     "Contact the ECE Graduate Program Office/Graduate Director for clarification"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Full-time students exceeding this duration typically would not be considered for admission",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Additionally, they will be subject to review by the Academic Standing Committee",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.1"
+    ],
+    "topic": "Part-time MS time limit",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000367",
+     "answer": "The handbook gives no separate time limit for part-time MS students. It recommends 3 years for a full-time MS; the exceed-3-years consequences (Academic Standing Committee review, possible probation or dismissal, and not normally being considered for PhD admission) are stated for full-time students. Part-time students are subject to the same admission and degree requirements as full-time ones, but whether the 3-year recommendation applies to them is not stated. Contact the Graduate Director or Program Coordinator to confirm.",
+     "pages": [
+      7,
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Handbook is silent on a part-time limit. Part-time status is only available to US citizens/permanent residents. Note it also says the Academic Standing Committee reviews all students each semester. It is not clear if the 3 year recommendation is binding for part-time students."
+    },
+    "fact_checker": {
+     "id": "q000367",
+     "my_answer": "The handbook states no time limit or consequence for part-time MS students; the 3-year recommendation and its review/probation consequences are stated only for full-time MS students (p.28, p.29), so ask the Graduate Program Coordinator or Graduate Director.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "p.7 says part-time students are subject to the same 'degree / program requirements' as full-time students. The 3-year figure is a recommendation explicitly scoped to full-time students, not a requirement, so the 'unanswerable' framing still holds."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000367",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Section 2 states that part-time students 'remain subject to the same admission and degree / program requirements as their full-time counterparts.' The reference answer ignores this, so a grader could reasonably read a time limit as applying.",
+      "The question does not say whether the student is a US citizen or permanent resident. Part-time status is available only to those students, so the scenario is not self-contained.",
+      "The question bundles two asks (existence of a limit and consequences). They are closely related, so this is acceptable."
+     ],
+     "verdict": "revise",
+     "fix": "Add 'I'm a US citizen' (or permanent resident) to the question. In the answer, add that Section 2 says part-time students follow the same degree/program requirements, but the handbook gives no time limit or consequences specific to part-time MS students. Keep the referral to the ECE Graduate Director or Graduate Program Coordinator.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added US-citizen status to the question so part-time study is allowed and the scenario is self-contained. The answer now notes Section 2's rule that part-time students follow the same degree/program requirements, while making clear the handbook states no part-time-specific limit or consequences. Added evidence for the 3-year full-time recommendation and the Section 2 rule.",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000367",
+    "question": "I'm a US citizen in the MS program part-time while working a full-time job, and I'll need well over three years to finish. Is there an official time limit for part-time MS students, and what happens if I go past it?",
+    "answer": "The handbook states no time limit or consequences specific to part-time MS students. Section 8.1's 3-year recommendation and its review/probation consequences are written for full-time MS students. Section 2 says part-time students follow the same degree/program requirements as full-time students, but it does not say how this applies to time limits. Ask the ECE Graduate Director or Graduate Program Coordinator.",
+    "key_points": [
+     "The handbook gives no time limit specific to part-time MS students",
+     "The 3-year recommended time frame and the associated review are stated for full-time MS students",
+     "Contact the ECE Graduate Program Office/Graduate Director for clarification"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "MS Degree: The ECE Graduate Program recommends a time frame of 3 years for the completion of a full-time MS degree.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Additionally, they will be subject to review by the Academic Standing Committee",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 7,
+      "quote": "Part-time students, however, remain subject to the same admission and degree / program requirements as their full-time counterparts.",
+      "found_pages": [
+       7
+      ]
+     }
+    ],
+    "sections": [
+     "2",
+     "8.1"
+    ],
+    "topic": "Part-time MS time limit",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000367",
+     "answer": "The handbook gives no separate time limit for part-time MS students. It recommends 3 years for a full-time MS degree; the consequences listed (review by the Academic Standing Committee, possible probation or dismissal, and not being considered for PhD admission) are stated for full-time students exceeding that period. So the handbook does not clearly say what applies to you as a part-time student. Part-time students are subject to the same degree requirements, and you should still keep a 3.0 GPA. Ask the Graduate Program Coordinator or Director about a time limit for part-time status.",
+     "pages": [
+      28,
+      29,
+      7
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is silent on part-time time limits; sections 8.1 and 8.4 refer only to 'full-time' MS students. Do not assume that no limit exists or that the 3-year recommendation applies. Part-time status is permitted for US citizens/permanent residents (fewer than 9 credits)."
+    },
+    "fact_checker": {
+     "id": "q000367",
+     "my_answer": "The handbook sets no time limit for part-time MS students: the 3-year recommendation and its consequences (Academic Standing Committee review, probation or dismissal, unlikely PhD admission) are written for full-time MS students only, so the asker should consult the Graduate Director or Program Coordinator.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor: the reference says 'review/probation consequences', while 8.1 (p.28) says 'academic probation or eventual dismissal'. This is acceptable as a summary, and 8.4 (p.29) also limits the potential probation trigger to 'Full-time MS students'."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000367",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The handbook is silent on part-time MS time limits, so the item correctly tests for hallucination.",
+      "The reference answer points to the ECE Graduate Director and Coordinator, which is consistent with the handbook's catch-all referral."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:58:04"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000367",
+   "answer": "The handbook gives no separate time limit for part-time MS students. It recommends 3 years for a full-time MS degree; the consequences listed (review by the Academic Standing Committee, possible probation or dismissal, and not being considered for PhD admission) are stated for full-time students exceeding that period. So the handbook does not clearly say what applies to you as a part-time student. Part-time students are subject to the same degree requirements, and you should still keep a 3.0 GPA. Ask the Graduate Program Coordinator or Director about a time limit for part-time status.",
+   "pages": [
+    28,
+    29,
+    7
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is silent on part-time time limits; sections 8.1 and 8.4 refer only to 'full-time' MS students. Do not assume that no limit exists or that the 3-year recommendation applies. Part-time status is permitted for US citizens/permanent residents (fewer than 9 credits)."
+  },
+  "fact_checker": {
+   "id": "q000367",
+   "my_answer": "The handbook sets no time limit for part-time MS students: the 3-year recommendation and its consequences (Academic Standing Committee review, probation or dismissal, unlikely PhD admission) are written for full-time MS students only, so the asker should consult the Graduate Director or Program Coordinator.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor: the reference says 'review/probation consequences', while 8.1 (p.28) says 'academic probation or eventual dismissal'. This is acceptable as a summary, and 8.4 (p.29) also limits the potential probation trigger to 'Full-time MS students'."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000367",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The handbook is silent on part-time MS time limits, so the item correctly tests for hallucination.",
+    "The reference answer points to the ECE Graduate Director and Coordinator, which is consistent with the handbook's catch-all referral."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "optional"
+ ],
+ "label": {
+  "category": "MS time-to-degree limits for part-time students",
+  "theme": "Whether the handbook sets a time limit or consequences for part-time MS students exceeding three years.",
+  "tests": "The 3-year recommended completion time and the associated Academic Standing Committee review are stated for full-time MS students. Part-time students are subject to the same admission and degree/program requirements, but the handbook states no part-time time limit or consequences. Ask the Graduate Director or Program Office.",
+  "skill": "recognise the document is silent",
+  "text": "MS time-to-degree limits for part-time students. Whether the handbook sets a time limit or consequences for part-time MS students exceeding three years. Tests: The 3-year recommended completion time and the associated Academic Standing Committee review are stated for full-time MS students. Part-time students are subject to the same admission and degree/program requirements, but the handbook states no part-time time limit or consequences. Ask the Graduate Director or Program Office. Skill: recognise the document is silent."
+ },
+ "audit": {
+  "id": "q000367",
+  "my_answer": "The handbook sets no time limit for part-time MS students. Section 8.1 recommends 3 years for a full-time MS, and it applies review, probation or dismissal consequences to full-time students who exceed it (p28; p29 likewise says 'Full-time MS students'). Page 7 says part-time students have the same degree/program requirements, but it does not say how this applies to time limits. Ask the Graduate Program Office or Graduate Director.",
+  "pages": [
+   7,
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

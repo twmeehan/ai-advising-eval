@@ -1,0 +1,211 @@
+{
+ "question": "I failed my MS thesis defense last month, and my committee recommended switching to the non-thesis option. I've never submitted a technical paper for evaluation. If I switch, how many chances will I have to pass the paper evaluation?",
+ "answer": "You still have two opportunities to pass the technical paper evaluation. Your failed thesis defense was a thesis attempt and leaves both paper evaluation opportunities available.",
+ "key_points": [
+  "The failed thesis defense does not count as a technical paper evaluation attempt.",
+  "Both technical paper evaluation opportunities remain."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "If a student fails their final thesis defense examination, they will be allowed one more opportunity to\nrewrite and defend the thesis.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Each student is allocated two opportunities to\nsuccessfully pass the evaluation of their technical paper.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.3",
+  "3.4"
+ ],
+ "topic": "Technical paper attempts",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "thesis-option MS student",
+ "id": "q000607",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Technical paper attempts after a failed thesis defense",
+   "theme": "An MS student whose committee recommends switching to the non-thesis option after one failed thesis defense wants to know whether that defense used up one of the technical paper evaluation opportunities.",
+   "tests": "The handbook provides a committee-recommended route from a failed thesis defense to the non-thesis option and states an attempt allowance for the technical paper evaluation separately from the thesis defense rules.",
+   "bank_sim": 0.7848
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student whose committee recommends switching to the non-thesis option after one failed thesis defense wants to kno",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000607",
+    "question": "I failed my MS thesis defense last month, and my committee recommended switching to the non-thesis option. I've never submitted a technical paper for evaluation. If I switch, how many chances will I have to pass the paper evaluation?",
+    "answer": "You still have two opportunities to pass the technical paper evaluation. Your failed thesis defense was a thesis attempt and leaves both paper evaluation opportunities available.",
+    "key_points": [
+     "The failed thesis defense does not count as a technical paper evaluation attempt.",
+     "Both technical paper evaluation opportunities remain."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "If a student fails their final thesis defense examination, they will be allowed one more opportunity to\nrewrite and defend the thesis.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Each student is allocated two opportunities to\nsuccessfully pass the evaluation of their technical paper.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "3.4"
+    ],
+    "topic": "Technical paper attempts",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "thesis-option MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000607",
+     "answer": "The handbook states that each student gets two opportunities to pass the technical paper evaluation. Since you have not previously submitted a paper, you would have both chances. You'd also need to take additional courses to reach 30 credits coursework and meet the non-thesis requirements.",
+     "pages": [
+      13
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether a failed thesis defense counts against the two paper attempts; the plain reading is that it does not. It also notes the switch is at the committee's recommendation."
+    },
+    "fact_checker": {
+     "id": "q000607",
+     "my_answer": "Two: the handbook gives each student two opportunities to pass the technical paper evaluation, and a failed thesis defense is not a technical paper evaluation, so both remain.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000607",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Labeled 'numeric', but the item applies a handbook rule to a situation (a scenario) and involves no counting or arithmetic.",
+      "The key point that the failed thesis defense 'does not count' as a paper attempt is an inference. The handbook assigns two paper opportunities and separately allows one thesis retry, but it does not state how the two interact."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:52:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000607",
+   "answer": "The handbook states that each student gets two opportunities to pass the technical paper evaluation. Since you have not previously submitted a paper, you would have both chances. You'd also need to take additional courses to reach 30 credits coursework and meet the non-thesis requirements.",
+   "pages": [
+    13
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether a failed thesis defense counts against the two paper attempts; the plain reading is that it does not. It also notes the switch is at the committee's recommendation."
+  },
+  "fact_checker": {
+   "id": "q000607",
+   "my_answer": "Two: the handbook gives each student two opportunities to pass the technical paper evaluation, and a failed thesis defense is not a technical paper evaluation, so both remain.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000607",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Labeled 'numeric', but the item applies a handbook rule to a situation (a scenario) and involves no counting or arithmetic.",
+    "The key point that the failed thesis defense 'does not count' as a paper attempt is an inference. The handbook assigns two paper opportunities and separately allows one thesis retry, but it does not state how the two interact."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis to non-thesis switch",
+  "theme": "How many technical paper evaluation attempts remain after failing a thesis defense and switching to non-thesis.",
+  "tests": "A failed thesis defense allows one more attempt, or switching to non-thesis with 30 credits and a technical paper; each student gets two opportunities to pass the paper evaluation, and the thesis defense failure does not count among them.",
+  "skill": "combine two rules",
+  "text": "MS thesis to non-thesis switch. How many technical paper evaluation attempts remain after failing a thesis defense and switching to non-thesis. Tests: A failed thesis defense allows one more attempt, or switching to non-thesis with 30 credits and a technical paper; each student gets two opportunities to pass the paper evaluation, and the thesis defense failure does not count among them. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000607",
+  "my_answer": "Two. Each student gets two opportunities to pass the technical paper evaluation. A failed thesis defense is a separate examination and is not a technical paper evaluation, so both opportunities remain after switching to the non-thesis option.",
+  "pages": [
+   13
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

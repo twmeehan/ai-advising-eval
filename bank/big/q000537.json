@@ -1,0 +1,197 @@
+{
+ "question": "I still had two Incompletes when my grace semester ended, so registration was blocked. One instructor has since posted my final grade, leaving just one IN on my record. Is that enough to register again?",
+ "answer": "No. Reducing the count to one would have satisfied the rule during the one-semester grace period. Once registration is blocked, all IN grades must be addressed, including the one still on your record.",
+ "key_points": [
+  "Reducing the count to one was sufficient during the grace semester.",
+  "The remaining IN must be addressed before the student can register again."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2"
+ ],
+ "topic": "Incomplete Registration Hold",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "graduate student with a registration hold",
+ "id": "q000537",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:49",
+ "source": {
+  "idea": {
+   "category": "Lifting an Incomplete-related registration hold",
+   "theme": "A student who missed the grace period for clearing multiple Incompletes and reduces the number to one only after registration has been blocked.",
+   "tests": "The distinction between reducing the count during the grace semester and clearing outstanding Incompletes once the registration hold is in place.",
+   "bank_sim": 0.8111
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student who missed the grace period for clearing multiple Incompletes and reduces the number to one only after registr",
+   "at": "2026-12-13T02:19:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000537",
+    "question": "I still had two Incompletes when my grace semester ended, so registration was blocked. One instructor has since posted my final grade, leaving just one IN on my record. Is that enough to register again?",
+    "answer": "No. Reducing the count to one would have satisfied the rule during the one-semester grace period. Once registration is blocked, all IN grades must be addressed, including the one still on your record.",
+    "key_points": [
+     "Reducing the count to one was sufficient during the grace semester.",
+     "The remaining IN must be addressed before the student can register again."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Incomplete Registration Hold",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "graduate student with a registration hold"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000537",
+     "answer": "Yes, most likely. The handbook says students with more than one IN are given one semester to reduce the count to one or none; if they don't, they are barred from registering until all INs are addressed. With only one IN left you are no longer in the 'more than one IN' situation, so the block should be lifted. But the handbook does not say the block is automatically released when the count drops to one; the text says 'until all IN grades are addressed', which could be read as requiring zero INs. The remaining IN must still be resolved within one semester of the original semester or be converted to a PIN. Contact the ECE Graduate Program Office to confirm the hold is removed. One IN also makes you ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and you cannot graduate with an IN.",
+     "pages": [
+      28
+     ],
+     "confidence": "medium",
+     "notes": "Internal tension in Section 8.2: the one-semester window is to reduce INs 'to one or none', but the registration ban lasts 'until all IN grades are addressed'. Unclear whether one remaining IN lifts the block. Also the question's 'grace semester' wording is not handbook terminology."
+    },
+    "fact_checker": {
+     "id": "q000537",
+     "my_answer": "No. Once the one-semester window passed without reducing the count, registration is prohibited 'until all IN grades are addressed' (p.28), so the remaining IN must also be addressed.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver saw tension between the 'one or none' target and 'until all IN grades are addressed'. The text is sequential, not contradictory: 'one or none' is the target during the window, and 'all' is the condition for lifting a block once it applies. The literal text supports the reference, and the reference uses the handbook's word 'addressed' without overstating what that means (e.g. resolution vs PIN conversion)."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000537",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Section 8.2 says the student must 'resolve' an IN, but the registration-block sentence says all IN grades must be 'addressed'. The handbook does not define 'addressed', and a PIN conversion might count. The reference answer uses the vague term without flagging it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:22:15"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000537",
+   "answer": "Yes, most likely. The handbook says students with more than one IN are given one semester to reduce the count to one or none; if they don't, they are barred from registering until all INs are addressed. With only one IN left you are no longer in the 'more than one IN' situation, so the block should be lifted. But the handbook does not say the block is automatically released when the count drops to one; the text says 'until all IN grades are addressed', which could be read as requiring zero INs. The remaining IN must still be resolved within one semester of the original semester or be converted to a PIN. Contact the ECE Graduate Program Office to confirm the hold is removed. One IN also makes you ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and you cannot graduate with an IN.",
+   "pages": [
+    28
+   ],
+   "confidence": "medium",
+   "notes": "Internal tension in Section 8.2: the one-semester window is to reduce INs 'to one or none', but the registration ban lasts 'until all IN grades are addressed'. Unclear whether one remaining IN lifts the block. Also the question's 'grace semester' wording is not handbook terminology."
+  },
+  "fact_checker": {
+   "id": "q000537",
+   "my_answer": "No. Once the one-semester window passed without reducing the count, registration is prohibited 'until all IN grades are addressed' (p.28), so the remaining IN must also be addressed.",
+   "solver_agreement": "disagree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver saw tension between the 'one or none' target and 'until all IN grades are addressed'. The text is sequential, not contradictory: 'one or none' is the target during the window, and 'all' is the condition for lifting a block once it applies. The literal text supports the reference, and the reference uses the handbook's word 'addressed' without overstating what that means (e.g. resolution vs PIN conversion)."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000537",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Section 8.2 says the student must 'resolve' an IN, but the registration-block sentence says all IN grades must be 'addressed'. The handbook does not define 'addressed', and a PIN conversion might count. The reference answer uses the vague term without flagging it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "Incomplete (IN) grade registration hold",
+  "theme": "Whether reducing Incompletes to one is enough to lift a registration block after the grace semester has ended.",
+  "tests": "Students with more than one IN get one semester to reduce the count to one or none. If not achieved, they are barred from registering until all IN grades are addressed, including the last remaining one.",
+  "skill": "apply a rule to a case",
+  "text": "Incomplete (IN) grade registration hold. Whether reducing Incompletes to one is enough to lift a registration block after the grace semester has ended. Tests: Students with more than one IN get one semester to reduce the count to one or none. If not achieved, they are barred from registering until all IN grades are addressed, including the last remaining one. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000537",
+  "my_answer": "No. A student with more than one IN gets one semester to reduce the count to one or none. If that doesn't happen, they are barred from registering 'until all IN grades are addressed.' Getting down to one IN after the block started does not lift it. The remaining IN must also be addressed (resolved, or converted to a PIN through the ECE Graduate Program Office) before the student can register again.",
+  "pages": [
+   28
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

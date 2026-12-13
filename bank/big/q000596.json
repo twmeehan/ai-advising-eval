@@ -1,0 +1,406 @@
+{
+ "question": "I'm an ECE PhD student finishing the Socially Cognizant Robotics certificate. I earned A's in Robotics and Society and Socially Cognizant Robotics, and a C+ in Design Methods. Each course is three credits, and my grade report shows 4.0 points for an A and 2.5 for a C+. What's my certificate GPA, and does it clear the cutoff?",
+ "answer": "Your certificate GPA is 3.50: (4.0 + 4.0 + 2.5) / 3. That clears the 3.0 minimum combined GPA required for a certificate.",
+ "key_points": [
+  "The combined certificate GPA is 3.50.",
+  "The certificate GPA meets the 3.0 minimum."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 54,
+   "quote": "The coursework for the socially cognizant robotics certificate program is comprised of the following three-\ncourse sequence:\n• 332:640 Robotics and Society\n• 332:590 Socially Cognizant Robotics\n• 332:595 Design Methods in Socially Cognizant Robotics",
+   "found_pages": [
+    54
+   ]
+  }
+ ],
+ "sections": [
+  "5",
+  "Appendix D.3"
+ ],
+ "topic": "Certificate GPA calculation",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "PhD student pursuing a robotics certificate",
+ "id": "q000596",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Robotics certificate GPA and PhD low-grade limits",
+   "theme": "A PhD student who already has one C+ in their degree coursework earns another C+ in a required robotics certificate course and wants to assess the two credentials separately.",
+   "tests": "The robotics certificate uses a combined GPA across its three required courses. The PhD degree separately limits the number of C or C+ grades that can count, and academic probation has its own low-grade trigger.",
+   "bank_sim": 0.7473
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student who already has one C+ in their degree coursework earns another C+ in a required robotics certificate cour",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000596",
+    "question": "I'm an ECE PhD student finishing the Socially Cognizant Robotics certificate. I earned A's in Robotics and Society and Socially Cognizant Robotics, and a C+ in Design Methods. Each course is three credits, and my grade report shows 4.0 points for an A and 2.5 for a C+. I already have a C+ in another course I'm counting toward my PhD, though my overall PhD GPA is 3.7. What's my certificate GPA, does it clear the cutoff, and can I keep both C+ courses in my PhD plan or avoid probation by using Design Methods only for the certificate?",
+    "answer": "Your certificate GPA is 3.50, which clears the 3.0 minimum across the three required courses. Only one C or C+ can count toward your PhD. Earning the second C+ automatically triggers probation even if you use Design Methods only for the certificate.",
+    "key_points": [
+     "The combined certificate GPA is 3.50.",
+     "The certificate GPA meets the 3.0 minimum.",
+     "Only one C or C+ can count toward the PhD degree.",
+     "The second C+ automatically triggers probation even if the course is left out of the PhD degree plan."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 54,
+      "quote": "The coursework for the socially cognizant robotics certificate program is comprised of the following three-\ncourse sequence:\n• 332:640 Robotics and Society\n• 332:590 Socially Cognizant Robotics\n• 332:595 Design Methods in Socially Cognizant Robotics",
+      "found_pages": [
+       54
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "8",
+     "8.4",
+     "Appendix D.3"
+    ],
+    "topic": "Certificate GPA and probation",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "PhD student pursuing a robotics certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000596",
+     "answer": "Your certificate GPA is (4.0 + 4.0 + 2.5) / 3 = 3.5, which clears the 3.0 minimum for the 9-credit, 3-course certificate. PhD plan: a PhD student may count only one C or C+ toward the degree, so you can't keep both C+ courses in the plan. Probation: the handbook lists 2 grades of C+ or below as an automatic probation trigger for PhD students. That trigger is worded as accumulating grades, not as counting them toward the degree, so using Design Methods only for the certificate likely does not avoid probation. Confirm with the Graduate Program Office. Your 3.7 PhD GPA is above the 3.5 requirement.",
+     "pages": [
+      25,
+      54,
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Page 27 says exceeding the one-C+ limit leads to probation, while page 29 says accumulating 2 C+ grades triggers probation. The handbook doesn't say whether a certificate-only course's grade is excluded from either count, or whether certificate courses may double-count toward the PhD. The Design Methods title differs slightly between Appendix D and Appendix B.3."
+    },
+    "fact_checker": {
+     "id": "q000596",
+     "my_answer": "The certificate GPA is (4.0+4.0+2.5)/3 = 3.50, which meets the 3.0 minimum; only one C/C+ can count toward the PhD, and accumulating 2 grades of C+ or below automatically triggers probation for PhD students regardless of which plan the course is used for.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not explicitly address certificate-only courses. However, the p29 automatic trigger ('Accumulating ... 2 grades of C+ or below (for PhD students)') is worded as accumulating grades, not counting them toward the degree, and p27 also ties probation to 'receiving grades of C+ or below'. The reference reading is the natural one."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000596",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Bundles four asks (certificate GPA, GPA cutoff, PhD C+ limit, probation consequence) plus a PhD GPA distractor. This exceeds the two-part limit.",
+      "The 'even if you use Design Methods only for the certificate' clause is not clearly supported. Section 8.4 says probation follows from 'accumulating' two C+ grades for PhD students, and the handbook does not say whether certificate grades are counted in that accumulation. The reference answer states this as settled.",
+      "Arithmetic is correct: (4.0 + 4.0 + 2.5) / 3 = 3.50, which clears the 3.0 minimum. The label 'hard' is overstated because the calculation is simple; the difficulty comes from combining the rules."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the PhD GPA detail and the 'even if you use Design Methods only for the certificate' clause. Ask: 'What's my certificate GPA, does it clear the cutoff, and does a second C+ on my record trigger probation given I already have one C+ in a PhD course?' Revise the reference answer and key point 4 to: 'A second C or C+ on the PhD student record triggers academic probation.' Keep the certificate GPA and the one-C/C+-counts rule. Relabel difficulty as 'medium'.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the reviewer's fix. I removed the PhD-GPA distractor and the 'use Design Methods only for the certificate' clause. The question now asks whether the second C+ on the student's record triggers probation. The answer rests on Section 8.4's automatic trigger: 'accumulating 2 grades of C+ or below' for PhD students, a rule not limited to degree courses. I removed the unsupported 'even ",
+   "at": "2026-12-13T02:52:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:54:15",
+   "version": {
+    "id": "q000596",
+    "question": "I'm an ECE PhD student finishing the Socially Cognizant Robotics certificate. I earned A's in Robotics and Society and Socially Cognizant Robotics, and a C+ in Design Methods. Each course is three credits, and my grade report shows 4.0 points for an A and 2.5 for a C+. I already have a C+ in a course I'm counting toward my PhD. What's my certificate GPA, does it clear the cutoff, and does this second C+ on my record put me on probation?",
+    "answer": "Your certificate GPA is 3.50, from (4.0 + 4.0 + 2.5) / 3, which clears the 3.0 minimum combined GPA. Yes: for PhD students, accumulating 2 grades of C+ or below automatically triggers academic probation, so this second C+ places you on probation.",
+    "key_points": [
+     "The combined certificate GPA is 3.50.",
+     "The certificate GPA meets the 3.0 minimum.",
+     "Accumulating 2 grades of C+ or below automatically triggers academic probation for a PhD student."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 54,
+      "quote": "The coursework for the socially cognizant robotics certificate program is comprised of the following three-\ncourse sequence:\n• 332:640 Robotics and Society\n• 332:590 Socially Cognizant Robotics\n• 332:595 Design Methods in Socially Cognizant Robotics",
+      "found_pages": [
+       54
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "8.4",
+     "Appendix D.3"
+    ],
+    "topic": "Certificate GPA and probation",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD student pursuing a robotics certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000596",
+     "answer": "Your certificate GPA is (4.0 + 4.0 + 2.5) / 3 = 3.5, which clears the 3.0 minimum. Then submit the Certificate Program Application. Yes, the second C+ puts you on academic probation. PhD students can count only one C or C+ toward their degree, and accumulating 2 grades of C+ or below automatically triggers probation. A third such grade would trigger a committee review for possible dismissal. Also check your PhD GPA, since it must stay at 3.5 or above.",
+     "pages": [
+      25,
+      54,
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "It is assumed that the C+ in the certificate course sits on your transcript and counts toward the 2-grade tally, as the handbook counts grades on your record. The handbook does not say whether certificate courses are treated differently."
+    },
+    "fact_checker": {
+     "id": "q000596",
+     "my_answer": "Your certificate GPA is (4.0+4.0+2.5)/3 = 3.50, which clears the 3.0 minimum, and as a PhD student a second grade of C+ or below automatically triggers academic probation.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000596",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The GPA arithmetic is correct: (4.0 + 4.0 + 2.5) / 3 = 3.50.",
+      "The probation sub-question is ambiguous. The handbook counts 'grades of C+ or below' toward probation, but the question never establishes that the certificate course's C+ is on the student's degree/academic record, and the handbook does not say certificate grades count toward that tally.",
+      "Three sub-questions (GPA, cutoff, probation) make this a bundle that stretches the two-part limit."
+     ],
+     "verdict": "revise",
+     "fix": "Either drop the probation sub-question and ask only for the certificate GPA and whether it meets the cutoff, or state explicitly that the Design Methods course is a graduate course on the student's Rutgers transcript and counts toward the PhD academic-standing grade count. If keeping the probation part, limit the question to two parts total.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the probation sub-question (and the prior-C+ detail that set it up) because the handbook does not say whether certificate course grades count toward the PhD C+ tally. The question now asks only two things: the certificate GPA and whether it clears the cutoff. Dropped the probation key point, the p. 29 evidence, and Section 8.4.",
+   "at": "2026-12-13T02:54:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:55:54",
+   "version": {
+    "id": "q000596",
+    "question": "I'm an ECE PhD student finishing the Socially Cognizant Robotics certificate. I earned A's in Robotics and Society and Socially Cognizant Robotics, and a C+ in Design Methods. Each course is three credits, and my grade report shows 4.0 points for an A and 2.5 for a C+. What's my certificate GPA, and does it clear the cutoff?",
+    "answer": "Your certificate GPA is 3.50: (4.0 + 4.0 + 2.5) / 3. That clears the 3.0 minimum combined GPA required for a certificate.",
+    "key_points": [
+     "The combined certificate GPA is 3.50.",
+     "The certificate GPA meets the 3.0 minimum."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 54,
+      "quote": "The coursework for the socially cognizant robotics certificate program is comprised of the following three-\ncourse sequence:\n• 332:640 Robotics and Society\n• 332:590 Socially Cognizant Robotics\n• 332:595 Design Methods in Socially Cognizant Robotics",
+      "found_pages": [
+       54
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "Appendix D.3"
+    ],
+    "topic": "Certificate GPA calculation",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "PhD student pursuing a robotics certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000596",
+     "answer": "GPA = (3×4.0 + 3×4.0 + 3×2.5)/9 = 31.5/9 = 3.5. This clears the 3.0 minimum combined GPA required for certificates. The certificate requires 9 credits (3 courses) for Socially Cognizant Robotics. Then submit the Certificate Program Application.",
+     "pages": [
+      25,
+      26,
+      54
+     ],
+     "confidence": "high",
+     "notes": "As a PhD student, you also need a 3.5 PhD GPA overall and PhD students can count only one C or C+ toward the degree (p.27); your single C+ is at that limit. The certificate cutoff itself is 3.0."
+    },
+    "fact_checker": {
+     "id": "q000596",
+     "my_answer": "(4.0 + 4.0 + 2.5) / 3 = 3.50, which clears the 3.0 minimum combined certificate GPA.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000596",
+     "scores": {
+      "clarity": 5,
+      "realism": 2,
+      "value": 2
+     },
+     "issues": [
+      "Very low value: the item is simple arithmetic on an equal-credit average plus one 3.0 threshold.",
+      "Supplying the grade points makes the calculation trivial. Students rarely phrase a question this way."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T02:55:54"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000596",
+   "answer": "GPA = (3×4.0 + 3×4.0 + 3×2.5)/9 = 31.5/9 = 3.5. This clears the 3.0 minimum combined GPA required for certificates. The certificate requires 9 credits (3 courses) for Socially Cognizant Robotics. Then submit the Certificate Program Application.",
+   "pages": [
+    25,
+    26,
+    54
+   ],
+   "confidence": "high",
+   "notes": "As a PhD student, you also need a 3.5 PhD GPA overall and PhD students can count only one C or C+ toward the degree (p.27); your single C+ is at that limit. The certificate cutoff itself is 3.0."
+  },
+  "fact_checker": {
+   "id": "q000596",
+   "my_answer": "(4.0 + 4.0 + 2.5) / 3 = 3.50, which clears the 3.0 minimum combined certificate GPA.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000596",
+   "scores": {
+    "clarity": 5,
+    "realism": 2,
+    "value": 2
+   },
+   "issues": [
+    "Very low value: the item is simple arithmetic on an equal-credit average plus one 3.0 threshold.",
+    "Supplying the grade points makes the calculation trivial. Students rarely phrase a question this way."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Certificate GPA calculation",
+  "theme": "Computing combined GPA for the Socially Cognizant Robotics certificate and comparing it to the minimum.",
+  "tests": "Certificate requires minimum combined GPA of 3.0. The three-course certificate has equal 3-credit courses; with grade points 4.0, 4.0, 2.5 the average is 3.50.",
+  "skill": "compute a GPA and compare to a threshold",
+  "text": "Certificate GPA calculation. Computing combined GPA for the Socially Cognizant Robotics certificate and comparing it to the minimum. Tests: Certificate requires minimum combined GPA of 3.0. The three-course certificate has equal 3-credit courses; with grade points 4.0, 4.0, 2.5 the average is 3.50. Skill: compute a GPA and compare to a threshold."
+ },
+ "audit": {
+  "id": "q000596",
+  "my_answer": "(4.0+4.0+2.5)/3 = 3.50, which meets the 3.0 minimum combined certificate GPA (p.25). The three courses are the required SCR sequence (p.54).",
+  "pages": [
+   25,
+   54
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

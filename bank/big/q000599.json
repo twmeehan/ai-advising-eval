@@ -1,0 +1,285 @@
+{
+ "question": "I'm finishing my first spring in the thesis-track MS, haven't taken any thesis research credits yet, and will be away all summer. If I take 3 thesis research credits in my second fall, how many should I take in my final spring to finish the research credits without enrolling over the summer?",
+ "answer": "Take 3 thesis research credits in your final spring, which brings you to the required 6 research credits.",
+ "key_points": [
+  "The student needs 3 research credits in the final spring.",
+  "The MS thesis option requires 6 research credits."
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "6\ncredits of research culminating in a master’s thesis",
+   "found_pages": [
+    10
+   ]
+  }
+ ],
+ "sections": [
+  "3.1"
+ ],
+ "topic": "Thesis research scheduling",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "thesis-track MS student",
+ "id": "q000599",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "MS thesis planning without summer enrollment",
+   "theme": "How a thesis-track student who is unavailable over the summer could plan the required research credits across fall and spring.",
+   "tests": "The thesis option requires 6 research credits. The four-semester example places those credits in the second fall and spring, and the example schedules are illustrative.",
+   "bank_sim": 0.7573
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: How a thesis-track student who is unavailable over the summer could plan the required research credits across fall and s",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000599",
+    "question": "I’m finishing my first spring in the thesis-track MS and will be away all summer. If I take 3 thesis research credits in my second fall, how many should I take in my final spring to finish the research credits without enrolling over the summer?",
+    "answer": "Take 3 thesis research credits in your final spring. That brings you to the required 6 research credits and follows the illustrative four-semester plan, which places 3 research credits in the second fall and 3 in the second spring.",
+    "key_points": [
+     "The student needs 3 research credits in the final spring.",
+     "The MS thesis option requires 6 research credits.",
+     "The illustrative four-semester plan places the research credits in the second fall and spring."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "6\ncredits of research culminating in a master’s thesis",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 16,
+      "quote": "Year 2, Fall\n(9 credits)\n1. Restricted Elective Course (3 credits)\n2. General Elective Course (3 credits)\n3. Research Elec Engg (3 credits)",
+      "found_pages": [
+       15,
+       16
+      ]
+     },
+     {
+      "page": 16,
+      "quote": "Year 2, Spring\n(3 credits)\n1. Research Elec Engg (3 credits)",
+      "found_pages": [
+       16
+      ]
+     },
+     {
+      "page": 17,
+      "quote": "These examples are illustrative of the flexibility in scheduling that the program offers",
+      "found_pages": [
+       17
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.6"
+    ],
+    "topic": "Thesis research scheduling",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "thesis-track MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000599",
+     "answer": "Take 0 credits in the final spring is not possible if the thesis needs 6 research credits: thesis option requires 6 research credits, so 3 in the second fall plus 3 in the final spring gives 6. The 3-semester example plan (3 summer, 3 fall) is the summer alternative; skipping summer, the 4-semester plan has 3 research credits in Year 2 fall and 3 in Year 2 spring. So take 3 credits.",
+     "pages": [
+      10,
+      16
+     ],
+     "confidence": "high",
+     "notes": "Assumes no research credits were taken in the first year. Full-time status (9 credits) is not required in the final term if all course requirements are met, but international students need an approved RCL if under 9 credits."
+    },
+    "fact_checker": {
+     "id": "q000599",
+     "my_answer": "If you have taken no research credits so far, take 3 research credits in your final spring, so that 3 + 3 = 6, the thesis-option research requirement.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The answer depends on the student having taken no research credits in Year 1, and the question never says so. The handbook only fixes the total at 6 research credits (p.10). A student who took research credits earlier would need fewer than 3. The blind solver also had to assume this."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Make the premise explicit in the question. Change it to: 'I'm finishing my first spring in the thesis-track MS, haven't taken any thesis research credits yet, and will be away all summer. If I take 3 thesis research credits in my second fall, how many should I take in my final spring to finish the research credits without enrolling over the summer?' Leave the answer, key points and evidence unchanged."
+    },
+    "quality": {
+     "id": "q000599",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Key point 3 (the four-semester plan placing credits in the second fall and spring) goes beyond what the question asks, which is only how many credits to take in the final spring.",
+      "The answer repeats the plan reference, so it is less concise than needed. The underlying arithmetic (6 required minus 3 already taken) is simple, so the value is modest."
+     ],
+     "verdict": "revise",
+     "fix": "Delete key point 3. In the answer, delete the clause about the illustrative four-semester plan so it reads: 'Take 3 thesis research credits in your final spring, which brings you to the required 6 research credits.' Keep key points 1 and 2.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added the missing premise that the student has taken no thesis research credits yet, so the arithmetic has a single answer (fact_checker fix). I cut the answer to the bottom line plus the 6-credit requirement and deleted key point 3 about the four-semester plan (quality_reviewer fix). Removed the plan-table evidence that no longer supports anything in the answer. Relabeled difficulty to e",
+   "at": "2026-12-13T02:52:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:54:15",
+   "version": {
+    "id": "q000599",
+    "question": "I'm finishing my first spring in the thesis-track MS, haven't taken any thesis research credits yet, and will be away all summer. If I take 3 thesis research credits in my second fall, how many should I take in my final spring to finish the research credits without enrolling over the summer?",
+    "answer": "Take 3 thesis research credits in your final spring, which brings you to the required 6 research credits.",
+    "key_points": [
+     "The student needs 3 research credits in the final spring.",
+     "The MS thesis option requires 6 research credits."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "6\ncredits of research culminating in a master’s thesis",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "3.1"
+    ],
+    "topic": "Thesis research scheduling",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "thesis-track MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000599",
+     "answer": "Take 3 research credits in your final spring. The thesis option requires 6 research credits (16:332:701/702), so 3 in the second fall plus 3 in the final spring completes them without summer enrollment. This matches the handbook's 4-semester thesis timeline.",
+     "pages": [
+      10,
+      12,
+      16
+     ],
+     "confidence": "high",
+     "notes": "The research credits do not count toward the 15 ECE residency credits. The handbook does not explicitly state how research credits must be split across terms, only the 6-credit total."
+    },
+    "fact_checker": {
+     "id": "q000599",
+     "my_answer": "Take 3 research credits in the final spring, since the thesis option requires 6 research credits and 3 + 3 = 6.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000599",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "The arithmetic is trivial (6 − 3 = 3), so it tests little beyond recalling the 6-credit thesis requirement.",
+      "Otherwise unambiguous and consistent with Section 3.1 and the 16:332:701/702 thesis credits."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:54:15"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000599",
+   "answer": "Take 3 research credits in your final spring. The thesis option requires 6 research credits (16:332:701/702), so 3 in the second fall plus 3 in the final spring completes them without summer enrollment. This matches the handbook's 4-semester thesis timeline.",
+   "pages": [
+    10,
+    12,
+    16
+   ],
+   "confidence": "high",
+   "notes": "The research credits do not count toward the 15 ECE residency credits. The handbook does not explicitly state how research credits must be split across terms, only the 6-credit total."
+  },
+  "fact_checker": {
+   "id": "q000599",
+   "my_answer": "Take 3 research credits in the final spring, since the thesis option requires 6 research credits and 3 + 3 = 6.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000599",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 2
+   },
+   "issues": [
+    "The arithmetic is trivial (6 − 3 = 3), so it tests little beyond recalling the 6-credit thesis requirement.",
+    "Otherwise unambiguous and consistent with Section 3.1 and the 16:332:701/702 thesis credits."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "MS thesis research credits",
+  "theme": "Computing remaining thesis research credits needed to reach the required total.",
+  "tests": "The MS thesis option requires 6 credits of research culminating in a thesis. With 3 taken in the second fall and none in summer, 3 remain for the final spring.",
+  "skill": "count credits",
+  "text": "MS thesis research credits. Computing remaining thesis research credits needed to reach the required total. Tests: The MS thesis option requires 6 credits of research culminating in a thesis. With 3 taken in the second fall and none in summer, 3 remain for the final spring. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000599",
+  "my_answer": "The thesis option requires 6 research credits (p.10). 6 - 3 = 3 credits in the final spring. This matches the 4-semester thesis plan (p.16).",
+  "pages": [
+   10,
+   16
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

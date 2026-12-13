@@ -1,0 +1,278 @@
+{
+ "question": "I just finished my first semester in the Rutgers ECE PhD program with three three-credit graduate lecture courses, earning an A, an A, and a B-. Those are my only Rutgers credits. Since I’ve now completed nine graduate credits, have I cleared the Rutgers credit minimum to request a transfer of credits from my master’s?",
+ "answer": "No. Transfer eligibility requires nine Rutgers graduate credits completed with grades of B or higher. Your B- course falls below that standard, so only your six credits of A grades qualify. You need three more qualifying credits.",
+ "key_points": [
+  "Transfer eligibility requires nine Rutgers graduate credits with grades of B or higher.",
+  "The B- course does not count toward that minimum.",
+  "The student has six qualifying credits and needs three more."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "7"
+ ],
+ "topic": "Transfer eligibility credit minimum",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "first-year PhD student",
+ "id": "q000571",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:54",
+ "source": {
+  "idea": {
+   "category": "Assistantship registration and transfer eligibility",
+   "theme": "Checking whether a new GA can trigger transfer eligibility after one semester by combining a six-credit assistantship registration with one three-credit graded graduate course.",
+   "tests": "GA appointment registration can count toward the nine-credit full-time load. The transfer eligibility gate requires nine Rutgers graduate credits completed with grades of B or higher.",
+   "bank_sim": 0.8056
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Checking whether a new GA can trigger transfer eligibility after one semester by combining a six-credit assistantship re",
+   "at": "2026-12-13T02:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000571",
+    "question": "I just finished my first semester in the Rutgers ECE PhD program with six E-prefix credits for my full-time GA appointment and an A in one three-credit graduate lecture course. Those were my only Rutgers credits. Since that was a nine-credit full-time load, have I cleared the Rutgers credit minimum to request a transfer from my master’s?",
+    "answer": "No. The six GA appointment credits count toward the full-time load, but transfer eligibility requires nine Rutgers graduate credits completed with grades of B or higher. Your lecture course gives you three qualifying credits, so you still need six.",
+    "key_points": [
+     "GA appointment credits count toward the full-time enrollment load.",
+     "Transfer eligibility requires nine Rutgers graduate credits completed with grades of B or higher.",
+     "Only the three lecture credits qualify, leaving six qualifying credits to complete."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "8.3",
+     "12.3"
+    ],
+    "topic": "Assistantship and transfer eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "first-year PhD graduate assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000571",
+     "answer": "No. Transfer requires completing 9 graduate credits at Rutgers with grades of B or higher. You have only one qualifying graded course (3 credits, A). The nine-credit full-time load counts assistantship E credits for enrollment status only. The GA registration (16:332:866) is a registration for the appointment, not graded graduate coursework. You need about 6 more graded graduate credits at B or higher before requesting a transfer of up to 24 credits from your MS.",
+     "pages": [
+      26,
+      27,
+      28,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not state outright that GA E credits fail to count as 'graduate credits' for the transfer prerequisite. This is inferred because the 9-credit rule is about grades of B or higher, and assistantship credits carry no letter grade."
+    },
+    "fact_checker": {
+     "id": "q000571",
+     "my_answer": "No. Transfer eligibility needs 9 Rutgers graduate credits with grades of B or higher. Only your 3-credit A course plainly meets that, because GA appointment registrations count toward full-time load but carry no grade. You need 6 more qualifying credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Key point 3 ('Only the three lecture credits qualify') is an inference. The reference answer never says why the GA credits don't qualify. The handbook never assigns a grade to E-prefix GA appointment registrations (p.32). Section 8.3 (p.28) lists 'GA Appointment (codes 332:866 and 332:867)' separately from 'graduate courses'. Section 7 (p.26) requires credits 'with grades of B or higher'. The answer should state this basis rather than leave it implicit."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the answer's second sentence to: 'The six GA appointment credits count toward your full-time load (Sec. 8.3), but they are an assistantship registration listed separately from graduate courses and carry no grade. Transfer eligibility requires nine Rutgers graduate credits completed with grades of B or higher (Sec. 7).' Keep the rest. Update key point 3 to: 'GA appointment credits are ungraded registrations, so only the three lecture credits qualify, leaving six.' The existing p.28 quote already shows graduate courses and GA appointments listed separately, so no evidence change is needed."
+    },
+    "quality": {
+     "id": "q000571",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer depends on whether the six E-prefix GA appointment credits count toward the 'nine graduate credits with grades of B or higher' threshold. The handbook says GA credits count toward full-time load but never says whether they carry grades or count toward transfer eligibility, so the reference answer rests on an unstated assumption.",
+      "Labeled multi_hop, but the core is one transfer rule applied to counted credits."
+     ],
+     "verdict": "revise",
+     "fix": "Replace the six E-prefix GA credits with two more three-credit graded Rutgers graduate courses, one with an A and one with a B-, so the student has nine graded graduate credits. Revise the reference answer to say the B- course does not qualify, leaving six qualifying credits, so the student is not yet eligible. Relabel as scenario, medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Followed the quality reviewer's fix. The original answer depended on an unstated premise that E-prefix GA credits carry no grade, which both reviewers flagged. I replaced the six GA credits with two graded three-credit courses (one A, one B-). The answer now rests only on the stated Section 7 rule of 'grades of B or higher': six qualifying credits, three more needed. This also resolves th",
+   "at": "2026-12-13T02:37:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:39:21",
+   "version": {
+    "id": "q000571",
+    "question": "I just finished my first semester in the Rutgers ECE PhD program with three three-credit graduate lecture courses, earning an A, an A, and a B-. Those are my only Rutgers credits. Since I’ve now completed nine graduate credits, have I cleared the Rutgers credit minimum to request a transfer of credits from my master’s?",
+    "answer": "No. Transfer eligibility requires nine Rutgers graduate credits completed with grades of B or higher. Your B- course falls below that standard, so only your six credits of A grades qualify. You need three more qualifying credits.",
+    "key_points": [
+     "Transfer eligibility requires nine Rutgers graduate credits with grades of B or higher.",
+     "The B- course does not count toward that minimum.",
+     "The student has six qualifying credits and needs three more."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "Transfer eligibility credit minimum",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "first-year PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000571",
+     "answer": "No, not yet. Transfer requires 9 graduate credits at Rutgers with grades of B or higher. Your B- course does not meet that, so only 6 credits qualify. You would need at least one more qualifying graded course, with a B or better, before requesting transfer.",
+     "pages": [
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 'B or higher' for the 9 Rutgers credits, and separately that 'grades of B- are not accepted' for transferred courses. It does not state outright that a B- fails the 9-credit prerequisite. The plain reading of 'B or higher' says it fails. Other transfer conditions apply too: a 6-year age limit, up to 24 credits for PhD students, and syllabi and transcripts."
+    },
+    "fact_checker": {
+     "id": "q000571",
+     "my_answer": "No: transfer needs 9 Rutgers graduate credits with grades of B or higher, and the B- course does not qualify, so only 6 credits count and 3 more qualifying credits are needed.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000571",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Tests the B-or-higher rule for transfer eligibility applied to a concrete grade set, with the B- as a deliberate trap. The reference answer is correct and concise."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:39:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000571",
+   "answer": "No, not yet. Transfer requires 9 graduate credits at Rutgers with grades of B or higher. Your B- course does not meet that, so only 6 credits qualify. You would need at least one more qualifying graded course, with a B or better, before requesting transfer.",
+   "pages": [
+    26,
+    27
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says 'B or higher' for the 9 Rutgers credits, and separately that 'grades of B- are not accepted' for transferred courses. It does not state outright that a B- fails the 9-credit prerequisite. The plain reading of 'B or higher' says it fails. Other transfer conditions apply too: a 6-year age limit, up to 24 credits for PhD students, and syllabi and transcripts."
+  },
+  "fact_checker": {
+   "id": "q000571",
+   "my_answer": "No: transfer needs 9 Rutgers graduate credits with grades of B or higher, and the B- course does not qualify, so only 6 credits count and 3 more qualifying credits are needed.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000571",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Tests the B-or-higher rule for transfer eligibility applied to a concrete grade set, with the B- as a deliberate trap. The reference answer is correct and concise."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Credit transfer eligibility",
+  "theme": "Whether nine credits including a B- satisfy the Rutgers credit minimum for requesting transfer.",
+  "tests": "Credits are eligible for transfer only after completing 9 graduate credits at Rutgers with grades of B or higher; a B- does not count.",
+  "skill": "apply a rule to a case",
+  "text": "Credit transfer eligibility. Whether nine credits including a B- satisfy the Rutgers credit minimum for requesting transfer. Tests: Credits are eligible for transfer only after completing 9 graduate credits at Rutgers with grades of B or higher; a B- does not count. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000571",
+  "my_answer": "No. Transfer requires 9 Rutgers graduate credits completed with grades of B or higher. A B- does not meet that bar, so the student has only 6 qualifying credits and needs 3 more.",
+  "pages": [
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

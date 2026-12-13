@@ -1,0 +1,204 @@
+{
+ "question": "For my PhD qualifying oral, I proposed two Rutgers professors from another program who know my research area. Neither belongs to the ECE Graduate Faculty. My ECE advisor and the ECE Graduate Director would serve on the committee while those two professors conduct the exam. Is that examiner pairing allowed, and who decides the final lineup?",
+ "answer": "No. At least one of the two faculty members who conduct the oral exam must belong to the ECE Graduate Faculty, so ECE membership elsewhere on the committee does not satisfy that requirement. The ECE Graduate Director determines the final committee composition.",
+ "key_points": [
+  "At least one of the two faculty members who conduct the oral exam must belong to the ECE Graduate Faculty.",
+  "The ECE Graduate Director determines the final committee composition."
+ ],
+ "evidence": [
+  {
+   "page": 21,
+   "quote": "Importantly, two faculty members—neither of whom can be the\nstudent’s advisor—conduct the oral examination. At least one of these examiners must be from the ECE\ngraduate faculty.",
+   "found_pages": [
+    21
+   ]
+  },
+  {
+   "page": 21,
+   "quote": "The ECE Graduate Director, after reviewing the student’s research and chosen\nspecialization, determines the final committee composition.",
+   "found_pages": [
+    21
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1"
+ ],
+ "topic": "Qualifying Oral Examiner Eligibility",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "pre-qualifying PhD student",
+ "id": "q000486",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:09:18",
+ "source": {
+  "idea": {
+   "category": "Qualifying examiners and committee membership",
+   "theme": "A student proposes two oral examiners from outside the ECE Graduate Faculty, with ECE faculty serving in the other committee roles.",
+   "tests": "Two faculty members conduct the oral examination and at least one of those two must belong to the ECE Graduate Faculty. The Graduate Director determines the final committee composition.",
+   "bank_sim": 0.7984
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student proposes two oral examiners from outside the ECE Graduate Faculty, with ECE faculty serving in the other commi",
+   "at": "2026-12-13T02:09:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:11:10",
+   "version": {
+    "id": "q000486",
+    "question": "For my PhD qualifying oral, I proposed two Rutgers professors from another program who know my research area. Neither belongs to the ECE Graduate Faculty. My ECE advisor and the ECE Graduate Director would serve on the committee while those two professors conduct the exam. Is that examiner pairing allowed, and who decides the final lineup?",
+    "answer": "No. At least one of the two faculty members who conduct the oral exam must belong to the ECE Graduate Faculty, so ECE membership elsewhere on the committee does not satisfy that requirement. The ECE Graduate Director determines the final committee composition.",
+    "key_points": [
+     "At least one of the two faculty members who conduct the oral exam must belong to the ECE Graduate Faculty.",
+     "The ECE Graduate Director determines the final committee composition."
+    ],
+    "evidence": [
+     {
+      "page": 21,
+      "quote": "Importantly, two faculty members—neither of whom can be the\nstudent’s advisor—conduct the oral examination. At least one of these examiners must be from the ECE\ngraduate faculty.",
+      "found_pages": [
+       21
+      ]
+     },
+     {
+      "page": 21,
+      "quote": "The ECE Graduate Director, after reviewing the student’s research and chosen\nspecialization, determines the final committee composition.",
+      "found_pages": [
+       21
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1"
+    ],
+    "topic": "Qualifying Oral Examiner Eligibility",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000486",
+     "answer": "No, not as proposed. Two faculty (neither the advisor) conduct the oral exam, and at least one of the two examiners must be from the ECE graduate faculty. Two professors who are both outside the ECE Graduate Faculty would not meet that requirement. The ECE Graduate Director determines the final committee composition after reviewing your research and specialization, taking your suggested examiners into account. The committee must have at least three members from the ECE Graduate Program Faculty.",
+     "pages": [
+      21
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is internally muddled: it says the committee has a minimum of three ECE Graduate Faculty members including advisor and Director, yet totals four with the two examiners, and says 'at least one' examiner must be ECE graduate faculty, implying the other could be outside. Also Appendix C says examiners can include any Full member of the Graduate Faculty. Your two professors could be allowed only if one is ECE graduate faculty (possibly other-department members are Graduate Faculty members; the question says not)."
+    },
+    "fact_checker": {
+     "id": "q000486",
+     "my_answer": "No. At least one of the two oral examiners (neither of whom may be the advisor) must be ECE graduate faculty, and the ECE Graduate Director determines the final committee composition, taking your suggestions into account.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The committee-size text on p.21 is muddled: it gives a minimum of three ECE Graduate Program Faculty, yet a total of four with possibly one non-ECE examiner. Appendix C (p.44) also says examiners can include any Full member of the Graduate Faculty. Both p.21 rules still make the proposed pairing non-compliant, so the answer holds."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000486",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Correct and gradeable: at least one of the two examiners must be ECE graduate faculty, and the Graduate Director sets the final composition.",
+      "The labeled difficulty of 'hard' overstates the item. It is a single-rule check applied to a clear scenario.",
+      "Observation only: this lineup also fails the handbook's minimum of three ECE Graduate Program Faculty on the committee, which the reference answer does not mention. The answer remains correct as written."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:11:10"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:15:51"
+  }
+ ],
+ "updated": "2026-12-13T02:15:51",
+ "reviews": {
+  "solver": {
+   "id": "q000486",
+   "answer": "No, not as proposed. Two faculty (neither the advisor) conduct the oral exam, and at least one of the two examiners must be from the ECE graduate faculty. Two professors who are both outside the ECE Graduate Faculty would not meet that requirement. The ECE Graduate Director determines the final committee composition after reviewing your research and specialization, taking your suggested examiners into account. The committee must have at least three members from the ECE Graduate Program Faculty.",
+   "pages": [
+    21
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is internally muddled: it says the committee has a minimum of three ECE Graduate Faculty members including advisor and Director, yet totals four with the two examiners, and says 'at least one' examiner must be ECE graduate faculty, implying the other could be outside. Also Appendix C says examiners can include any Full member of the Graduate Faculty. Your two professors could be allowed only if one is ECE graduate faculty (possibly other-department members are Graduate Faculty members; the question says not)."
+  },
+  "fact_checker": {
+   "id": "q000486",
+   "my_answer": "No. At least one of the two oral examiners (neither of whom may be the advisor) must be ECE graduate faculty, and the ECE Graduate Director determines the final committee composition, taking your suggestions into account.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The committee-size text on p.21 is muddled: it gives a minimum of three ECE Graduate Program Faculty, yet a total of four with possibly one non-ECE examiner. Appendix C (p.44) also says examiners can include any Full member of the Graduate Faculty. Both p.21 rules still make the proposed pairing non-compliant, so the answer holds."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000486",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Correct and gradeable: at least one of the two examiners must be ECE graduate faculty, and the Graduate Director sets the final composition.",
+    "The labeled difficulty of 'hard' overstates the item. It is a single-rule check applied to a clear scenario.",
+    "Observation only: this lineup also fails the handbook's minimum of three ECE Graduate Program Faculty on the committee, which the reference answer does not mention. The answer remains correct as written."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam committee composition",
+  "theme": "Whether the oral examiners can both be non-ECE faculty, and who decides the final committee.",
+  "tests": "Two faculty members who are not the advisor conduct the oral exam, and at least one must be ECE graduate faculty. The ECE Graduate Director determines the final committee composition.",
+  "skill": "apply a rule to a case",
+  "text": "PhD qualifying exam committee composition. Whether the oral examiners can both be non-ECE faculty, and who decides the final committee. Tests: Two faculty members who are not the advisor conduct the oral exam, and at least one must be ECE graduate faculty. The ECE Graduate Director determines the final committee composition. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000486",
+  "my_answer": "No. Two faculty members, neither of whom can be the advisor, conduct the oral exam, and at least one of them must be from the ECE graduate faculty. Two non-ECE examiners fail that rule. The pairing would also leave only two ECE members (advisor and Graduate Director), short of the stated minimum of three from the ECE Graduate Program Faculty. The ECE Graduate Director determines the final committee composition, taking the student's suggestions into account.",
+  "pages": [
+   21,
+   44
+  ],
+  "problems": [
+   "The 'minimum of three' versus 'totals four' wording is slightly loose, but it does not affect this answer: both readings forbid the proposed pairing."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

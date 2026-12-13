@@ -1,0 +1,274 @@
+{
+ "question": "I'm a Rutgers–New Brunswick senior admitted to the combined BS/MS program for next fall. The Graduate Program Office gave me permission to take 332:590 this spring, while I'm still enrolled as an undergraduate and finishing my BS. Can I apply for the Socially Cognizant Robotics certificate this spring based on that graduate course registration?",
+ "answer": "Probably not, but confirm with the Graduate Program Office. The certificate is reserved exclusively for current Rutgers graduate students, and BS/MS students are not formally recognized as MS students until they complete and obtain the BS. The handbook therefore points toward ineligibility this spring. It does not say whether taking a graduate course before BS conferral makes you a 'current graduate student'.",
+ "key_points": [
+  "The Socially Cognizant Robotics certificate is reserved exclusively for current Rutgers graduate students.",
+  "Graduate course permission before BS conferral does not confer formal MS status.",
+  "The handbook points toward ineligibility this spring but does not settle the case explicitly, so the student should confirm with the Graduate Program Office."
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "Conversely, the Socially Cognizant Robotics certificate is reserved\nexclusively for current graduate students at Rutgers University.",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Students admitted into the BS/MS\nprogram may begin taking graduate courses while completing their BS degree requirements. However,\nthey must complete their BS degree and obtain the degree before being formally recognized as MS\nstudents.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "2.4",
+  "3.4"
+ ],
+ "topic": "Robotics certificate before matriculation",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Rutgers BS/MS senior",
+ "id": "q000612",
+ "status": "rejected",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Robotics certificate eligibility before BS/MS transition",
+   "theme": "A Rutgers–New Brunswick senior admitted to the combined BS/MS program wants to apply for the robotics certificate while taking an approved graduate course before BS conferral.",
+   "tests": "The robotics certificate is reserved for current Rutgers graduate students. Permission to take graduate courses during the BS and formal recognition as an MS student have separate requirements.",
+   "bank_sim": 0.7921
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Rutgers–New Brunswick senior admitted to the combined BS/MS program wants to apply for the robotics certificate while ",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000612",
+    "question": "I'm a Rutgers–New Brunswick senior admitted to the combined BS/MS program for next fall. The Graduate Program Office gave me permission to take 332:590 this spring, while I'm still enrolled as an undergraduate and finishing my BS. Can I apply for the Socially Cognizant Robotics certificate this spring based on that graduate course registration?",
+    "answer": "No. The certificate is reserved for current Rutgers graduate students. Permission to take a graduate course while completing your BS leaves your undergraduate status in place, and formal recognition as an MS student requires earning the BS first.",
+    "key_points": [
+     "The student is ineligible to apply this spring because the certificate is reserved for current Rutgers graduate students.",
+     "Graduate course registration before BS conferral does not confer formal MS status."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "Conversely, the Socially Cognizant Robotics certificate is reserved\nexclusively for current graduate students at Rutgers University.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Students admitted into the BS/MS\nprogram may begin taking graduate courses while completing their BS degree requirements. However,\nthey must complete their BS degree and obtain the degree before being formally recognized as MS\nstudents.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "2.4",
+     "3.4"
+    ],
+    "topic": "Robotics certificate before matriculation",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "Rutgers BS/MS senior"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000612",
+     "answer": "No. The certificate pages say the Socially Cognizant Robotics certificate is reserved exclusively for current graduate students at Rutgers. BS/MS students are not formally recognized as MS students until they complete and obtain the BS degree, so while still an undergraduate you are not a current graduate student, even though you may take graduate courses with permission.",
+     "pages": [
+      10,
+      13
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say whether a BS/MS student taking graduate courses counts as a 'current graduate student' for certificate eligibility; the answer is inferred from the p.13 statement that they are not formally MS students until the BS is obtained. Confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000612",
+     "my_answer": "No. The Socially Cognizant Robotics certificate is reserved for current Rutgers graduate students (p.10), and BS/MS students are not formally MS students until they obtain the BS (p.13), even if they take graduate courses with permission.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000612",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook reserves the certificate for 'current graduate students at Rutgers' and says BS/MS students are not formally recognized as MS students until the BS is conferred. It does not say whether a BS-enrolled student registered for a graduate course counts as a 'current graduate student.' The answer's 'No' therefore rests on an inference that the reference presents as settled.",
+      "The answer says graduate-course permission 'leaves your undergraduate status in place.' The handbook does not say this in those terms."
+     ],
+     "verdict": "revise",
+     "fix": "Revise the reference answer so it does not assert an undergraduate-status conclusion. It should say: the certificate is reserved for current Rutgers graduate students; BS/MS students are not formally recognized as MS students until the BS is conferred; so the handbook points toward ineligibility this spring, and the asker should confirm with the Graduate Program Office. Adjust key point 1 to match, and make key point 2 read 'Graduate course permission before BS conferral does not confer formal MS status.'",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unsupported 'leaves your undergraduate status in place' claim. The answer no longer presents ineligibility as settled. It now states the two handbook facts, says they point toward ineligibility this spring, notes the handbook does not say whether a BS-enrolled student taking a graduate course counts as a 'current graduate student', and tells the student to confirm with the Gra",
+   "at": "2026-12-13T02:52:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T02:54:15",
+   "version": {
+    "id": "q000612",
+    "question": "I'm a Rutgers–New Brunswick senior admitted to the combined BS/MS program for next fall. The Graduate Program Office gave me permission to take 332:590 this spring, while I'm still enrolled as an undergraduate and finishing my BS. Can I apply for the Socially Cognizant Robotics certificate this spring based on that graduate course registration?",
+    "answer": "Probably not, but confirm with the Graduate Program Office. The certificate is reserved exclusively for current Rutgers graduate students, and BS/MS students are not formally recognized as MS students until they complete and obtain the BS. The handbook therefore points toward ineligibility this spring. It does not say whether taking a graduate course before BS conferral makes you a 'current graduate student'.",
+    "key_points": [
+     "The Socially Cognizant Robotics certificate is reserved exclusively for current Rutgers graduate students.",
+     "Graduate course permission before BS conferral does not confer formal MS status.",
+     "The handbook points toward ineligibility this spring but does not settle the case explicitly, so the student should confirm with the Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "Conversely, the Socially Cognizant Robotics certificate is reserved\nexclusively for current graduate students at Rutgers University.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Students admitted into the BS/MS\nprogram may begin taking graduate courses while completing their BS degree requirements. However,\nthey must complete their BS degree and obtain the degree before being formally recognized as MS\nstudents.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "2.4",
+     "3.4"
+    ],
+    "topic": "Robotics certificate before matriculation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Rutgers BS/MS senior"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000612",
+     "answer": "No. The Socially Cognizant Robotics certificate is reserved for current graduate students at Rutgers, and it requires the three-course sequence (332:640, 332:590, 332:595) with a 3.0 GPA. You are still a BS student and are not formally an MS student until you have your BS degree, so one course and not-yet-graduate status do not qualify. Apply only once you are a graduate student and have completed all three courses with the GPA.",
+     "pages": [
+      10,
+      13,
+      25,
+      26,
+      54
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say whether a BS/MS student taking graduate courses counts as a 'current graduate student' for certificate eligibility; the Sec. 3.4 statement that they are not formally MS students until they obtain the BS is the basis for this answer. Also, the certificate requires three courses, so applying after only one would be premature anyway."
+    },
+    "fact_checker": {
+     "id": "q000612",
+     "my_answer": "The handbook does not settle this. The certificate is reserved for current Rutgers graduate students, and BS/MS students are not formally MS students until the BS is conferred. Separately, Section 5 says the Certificate Program Application is submitted only after the coursework is complete with a 3.0 GPA, and one course of the three-course sequence is not enough.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'Probably not' is a judgment the handbook does not support either way. Nothing in it says whether a BS/MS undergraduate taking approved graduate courses counts as a 'current graduate student' (p10, p13)."
+     ],
+     "missing_conditions_or_conflicts": [
+      "'Apply' is ambiguous. Sec. 2.4 (p10) covers admission to the certificate program. Sec. 5 (p26) says students complete the Certificate Program Application only once they fulfill the coursework criteria and GPA, which for this certificate means all three courses (332:640, 332:590, 332:595; p54). Under the second reading the answer is a clear 'no' regardless of the student's status, and the reference omits this.",
+      "The blind solver answered a flat 'no', relying partly on the three-course point. The reference hedges on status. Both readings are defensible, so the item does not have a single gradable answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000612",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer is hedged ('Probably not, but confirm'), so the reference is not a single gradeable answer.",
+      "The handbook does not state whether a BS/MS student with graduate-course permission counts as a 'current graduate student', so the item is effectively unanswerable but is labeled as a scenario.",
+      "The reference's key point 3 asserts the handbook 'points toward ineligibility', which goes beyond what the text says."
+     ],
+     "verdict": "revise",
+     "fix": "Relabel as 'unanswerable'. Rewrite the reference to say: the certificate is reserved for current Rutgers graduate students, and BS/MS students are not formally recognized as MS students until the BS is conferred; the handbook does not say whether pre-BS graduate course permission makes a student a 'current graduate student'; the student should contact the ECE Graduate Program Office. Replace the key points with these three facts, dropping the 'points toward ineligibility' claim.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"'Probably not' is a judgment the handbook does not support either way. Nothing in it says whether a BS/MS undergraduate taking approved graduate courses counts as a 'current graduate student' (p10, p13).\"]",
+   "at": "2026-12-13T02:54:15"
+  }
+ ],
+ "updated": "2026-12-13T02:54:15",
+ "reviews": {
+  "solver": {
+   "id": "q000612",
+   "answer": "No. The Socially Cognizant Robotics certificate is reserved for current graduate students at Rutgers, and it requires the three-course sequence (332:640, 332:590, 332:595) with a 3.0 GPA. You are still a BS student and are not formally an MS student until you have your BS degree, so one course and not-yet-graduate status do not qualify. Apply only once you are a graduate student and have completed all three courses with the GPA.",
+   "pages": [
+    10,
+    13,
+    25,
+    26,
+    54
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say whether a BS/MS student taking graduate courses counts as a 'current graduate student' for certificate eligibility; the Sec. 3.4 statement that they are not formally MS students until they obtain the BS is the basis for this answer. Also, the certificate requires three courses, so applying after only one would be premature anyway."
+  },
+  "fact_checker": {
+   "id": "q000612",
+   "my_answer": "The handbook does not settle this. The certificate is reserved for current Rutgers graduate students, and BS/MS students are not formally MS students until the BS is conferred. Separately, Section 5 says the Certificate Program Application is submitted only after the coursework is complete with a 3.0 GPA, and one course of the three-course sequence is not enough.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "'Probably not' is a judgment the handbook does not support either way. Nothing in it says whether a BS/MS undergraduate taking approved graduate courses counts as a 'current graduate student' (p10, p13)."
+   ],
+   "missing_conditions_or_conflicts": [
+    "'Apply' is ambiguous. Sec. 2.4 (p10) covers admission to the certificate program. Sec. 5 (p26) says students complete the Certificate Program Application only once they fulfill the coursework criteria and GPA, which for this certificate means all three courses (332:640, 332:590, 332:595; p54). Under the second reading the answer is a clear 'no' regardless of the student's status, and the reference omits this.",
+    "The blind solver answered a flat 'no', relying partly on the three-course point. The reference hedges on status. Both readings are defensible, so the item does not have a single gradable answer."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000612",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer is hedged ('Probably not, but confirm'), so the reference is not a single gradeable answer.",
+    "The handbook does not state whether a BS/MS student with graduate-course permission counts as a 'current graduate student', so the item is effectively unanswerable but is labeled as a scenario.",
+    "The reference's key point 3 asserts the handbook 'points toward ineligibility', which goes beyond what the text says."
+   ],
+   "verdict": "revise",
+   "fix": "Relabel as 'unanswerable'. Rewrite the reference to say: the certificate is reserved for current Rutgers graduate students, and BS/MS students are not formally recognized as MS students until the BS is conferred; the handbook does not say whether pre-BS graduate course permission makes a student a 'current graduate student'; the student should contact the ECE Graduate Program Office. Replace the key points with these three facts, dropping the 'points toward ineligibility' claim.",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ }
+}

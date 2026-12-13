@@ -1,0 +1,325 @@
+{
+ "question": "I'm a post-qualifying PhD candidate writing my dissertation off campus next semester, and I won't be on CPT. My advisor has agreed to supervise one credit of 16:332:602 for a dissertation chapter. For my requirement to register for a research credit each semester, which course codes does the handbook identify as research credits, and is 16:332:602 one of them?",
+ "answer": "No, 602 is not one of them. The handbook identifies graduate research credits as 16:332:701 and 16:332:702 and lists 16:332:602 separately as Special Problems. Post-qualifying PhD students must register for at least one research credit each semester until degree completion, so register for at least one credit of 701 or 702.",
+ "key_points": [
+  "Post-qualifying PhD students must register for at least one research credit each semester until degree completion.",
+  "The handbook identifies graduate research credits as 16:332:701 and 16:332:702.",
+  "16:332:602 is Special Problems, listed separately, and is not one of the research codes."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "graduate research (codes 332:701 and 332:702)",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "They have the option to register for 1 to 9 credits of 16:332:701 or 16:332:702\n(Research in Electrical Engineering), 1-3 credits of 16:332:601 or 602 (Special Problems)",
+   "found_pages": [
+    59
+   ]
+  }
+ ],
+ "sections": [
+  "12.1",
+  "8.3",
+  "Appendix G.2.1"
+ ],
+ "topic": "Post-qualifying research registration",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "post-qualifying PhD student",
+ "id": "q000522",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:49",
+ "source": {
+  "idea": {
+   "category": "Post-qualifying registration and independent study",
+   "theme": "A doctoral candidate plans to register only for one credit of faculty-supervised Special Problems while writing the dissertation off campus.",
+   "tests": "Post-qualifying students must register for at least one research credit every semester. Special Problems is a separate independent study course.",
+   "bank_sim": 0.7784
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A doctoral candidate plans to register only for one credit of faculty-supervised Special Problems while writing the diss",
+   "at": "2026-12-13T02:19:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000522",
+    "question": "I’m a post-qualifying PhD candidate writing my dissertation off campus next semester. My advisor has agreed to supervise one credit of 16:332:602, and I’d use the independent study to work on a dissertation chapter. If that’s the only credit I register for, does it satisfy my post-qualifying registration requirement?",
+    "answer": "No. Post-qualifying PhD students must register for at least one dissertation research credit in 16:332:701 or 16:332:702 each semester until degree completion. Special Problems is an independent study and cannot satisfy that requirement, even if the work contributes to the dissertation.",
+    "key_points": [
+     "One credit of 16:332:602 alone does not satisfy the post-qualifying registration requirement.",
+     "Post-qualifying students must register for at least one research credit every semester until degree completion.",
+     "The dissertation research course numbers are 16:332:701 and 16:332:702."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Special Problems Courses (332:601, 332:602): Tailored for those wanting a more customized\nlearning journey, these “independent study” courses enable students to engage with a curriculum\nuniquely designed by a faculty member.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "12.1",
+     "Appendix A.2"
+    ],
+    "topic": "Post-qualifying research registration",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "post-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000522",
+     "answer": "No. Post-qualifying PhD students must register for at least one research credit each semester until the degree is complete, and the handbook specifically lists research credits as 16:332:701 or 702. A Special Problems course (601/602) is not a research credit by that definition. Also, if you are still full-time you are expected to carry the full-time load. Register for at least one credit of 16:332:701 or 702. Special Problems may be counted toward the PhD at no more than 9 credits.",
+     "pages": [
+      32,
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 'one research credit' without explicitly saying Special Problems is excluded. Dissertation research is tied to 701/702 elsewhere (p.18, 19). The CPT section (p.59) lists 601/602 as a separate option from research credits. Full-time status requirements are not discussed for off-campus writing."
+    },
+    "fact_checker": {
+     "id": "q000522",
+     "my_answer": "No: post-qualifying PhD students must register for at least one research credit each semester, the handbook identifies graduate research as 332:701/702, and Special Problems 601/602 is a separate independent-study course, so register for at least one 701/702 credit.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'Special Problems ... cannot satisfy that requirement, even if the work contributes to the dissertation' is stated more firmly than the handbook supports. Section 12.1 (p.32) says only 'research credit'. Exclusion of 601/602 is an inference from p.28, which defines graduate research as 'codes 332:701 and 332:702', and p.59, which lists 701/702 'Research in Electrical Engineering' separately from 601/602 'Special Problems'.",
+      "The p.34 evidence quote is weak and cuts the other way: it calls Special Problems suited to students 'diving deep into advanced topics that resonate with their specific research projects'. Section 4.2.1 (p.20) also uses Special Problems to 'initiate research'. The item therefore needs the stronger code-based evidence."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The strongest support (p.28 and p.59) is not cited in the evidence."
+     ],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "1) Replace the answer with: 'No. Post-qualifying PhD students must register for at least one research credit each semester until degree completion. The handbook identifies graduate research credits as 16:332:701 and 16:332:702, and lists Special Problems (601/602) as a separate course. Register for at least one credit of 701 or 702.' 2) Replace the p.34 quote with the p.28 quote 'graduate research (codes 332:701 and 332:702)'. 3) Add the p.59 quote '1 to 9 credits of 16:332:701 or 16:332:702\\n(Research in Electrical Engineering), 1-3 credits of 16:332:601 or 602 (Special Problems)'. 4) Keep the three key points as written."
+    },
+    "quality": {
+     "id": "q000522",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook's CPT section lists 16:332:601/602 (Special Problems) as a registration option for PhD students during CPT, which conflicts with the answer's categorical claim that Special Problems 'cannot satisfy' the post-qualifying requirement.",
+      "The handbook defines the research credit codes as 701 and 702 but never explicitly says 602 fails the requirement, so the claim that 602 is an independent study that cannot satisfy it goes beyond the text.",
+      "Key point 1 inherits the unsupported categorical claim."
+     ],
+     "verdict": "revise",
+     "fix": "Scope the question to a semester without a CPT arrangement (e.g., 'I'm not on CPT next semester'). Revise the answer to: 'No. Post-qualifying PhD students must register for at least one research credit each semester until degree completion, and the handbook identifies research credits as 16:332:701 and 16:332:702. The handbook does not list Special Problems (16:332:602) as meeting that requirement.' Remove the claim that the independent study 'cannot' satisfy it, and keep the three key points aligned with that wording.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reviewers objected that the handbook never says outright that Special Problems 'cannot' satisfy the requirement, and that CPT rules list 601/602 as a PhD registration option. I scoped the question to a semester without CPT and narrowed it to ask which course codes the handbook treats as research credits and whether 602 is one of them. The answer is now a direct code lookup. I dropped the ",
+   "at": "2026-12-13T02:23:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:24:49",
+   "version": {
+    "id": "q000522",
+    "question": "I'm a post-qualifying PhD candidate writing my dissertation off campus next semester, and I won't be on CPT. My advisor has agreed to supervise one credit of 16:332:602 for a dissertation chapter. For my requirement to register for a research credit each semester, which course codes does the handbook identify as research credits, and is 16:332:602 one of them?",
+    "answer": "No, 602 is not one of them. The handbook identifies graduate research credits as 16:332:701 and 16:332:702 and lists 16:332:602 separately as Special Problems. Post-qualifying PhD students must register for at least one research credit each semester until degree completion, so register for at least one credit of 701 or 702.",
+    "key_points": [
+     "Post-qualifying PhD students must register for at least one research credit each semester until degree completion.",
+     "The handbook identifies graduate research credits as 16:332:701 and 16:332:702.",
+     "16:332:602 is Special Problems, listed separately, and is not one of the research codes."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "graduate research (codes 332:701 and 332:702)",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "They have the option to register for 1 to 9 credits of 16:332:701 or 16:332:702\n(Research in Electrical Engineering), 1-3 credits of 16:332:601 or 602 (Special Problems)",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "12.1",
+     "8.3",
+     "Appendix G.2.1"
+    ],
+    "topic": "Post-qualifying research registration",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "post-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000522",
+     "answer": "The handbook identifies 16:332:701 and 16:332:702 (Research in Electrical Engineering) as the research/dissertation research credit codes. 16:332:602 is NOT one of them: it is a Special Problems course (independent study). Post-qualifying PhD students must register for at least one research credit each semester (Matriculation Continued is not available to them), so you should register for 701 or 702, not 602, to satisfy that requirement. A 602 credit would be extra, would need a Special Problems Application approved before registering, and Special Problems credits are capped at 9 for the PhD.",
+     "pages": [
+      18,
+      19,
+      28,
+      32,
+      34,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says post-qualifying students must register for 'a minimum of one research credit' without explicitly listing codes in 12.1; the codes 701/702 are identified as research elsewhere (4.1, 8.3, G.2.1). Whether 602 could technically count toward the requirement is not stated, but it is classed separately as Special Problems, so by the handbook's classification it is not a research credit. The 'off campus' condition does not change the requirement for PhD students (the on-campus-thesis exception applies to MS students)."
+    },
+    "fact_checker": {
+     "id": "q000522",
+     "my_answer": "The handbook identifies 16:332:701 and 16:332:702 as graduate/dissertation research credits; 16:332:602 is classed separately as Special Problems and is not one of them, so a post-qualifying PhD student should register for at least one credit of 701 or 702 each semester.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000522",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The answer correctly separates 701/702 (Section 8.3 and 4.1) from Special Problems 602 (Section 12.4), and applies the post-qualifying rule from Section 12.1.",
+      "The off-campus and no-CPT details do not change the answer and are harmless context."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:24:49"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000522",
+   "answer": "The handbook identifies 16:332:701 and 16:332:702 (Research in Electrical Engineering) as the research/dissertation research credit codes. 16:332:602 is NOT one of them: it is a Special Problems course (independent study). Post-qualifying PhD students must register for at least one research credit each semester (Matriculation Continued is not available to them), so you should register for 701 or 702, not 602, to satisfy that requirement. A 602 credit would be extra, would need a Special Problems Application approved before registering, and Special Problems credits are capped at 9 for the PhD.",
+   "pages": [
+    18,
+    19,
+    28,
+    32,
+    34,
+    59
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says post-qualifying students must register for 'a minimum of one research credit' without explicitly listing codes in 12.1; the codes 701/702 are identified as research elsewhere (4.1, 8.3, G.2.1). Whether 602 could technically count toward the requirement is not stated, but it is classed separately as Special Problems, so by the handbook's classification it is not a research credit. The 'off campus' condition does not change the requirement for PhD students (the on-campus-thesis exception applies to MS students)."
+  },
+  "fact_checker": {
+   "id": "q000522",
+   "my_answer": "The handbook identifies 16:332:701 and 16:332:702 as graduate/dissertation research credits; 16:332:602 is classed separately as Special Problems and is not one of them, so a post-qualifying PhD student should register for at least one credit of 701 or 702 each semester.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000522",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "The answer correctly separates 701/702 (Section 8.3 and 4.1) from Special Problems 602 (Section 12.4), and applies the post-qualifying rule from Section 12.1.",
+    "The off-campus and no-CPT details do not change the answer and are harmless context."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Post-qualifying PhD research credit registration",
+  "theme": "Which course codes count as research credits for the per-semester PhD registration requirement, and whether 602 qualifies.",
+  "tests": "Post-qualifying PhD students must register for at least one research credit each semester until degree completion. Graduate research codes are 16:332:701 and 16:332:702. 16:332:601/602 are Special Problems, listed separately, and are not research credits.",
+  "skill": "combine two rules",
+  "text": "Post-qualifying PhD research credit registration. Which course codes count as research credits for the per-semester PhD registration requirement, and whether 602 qualifies. Tests: Post-qualifying PhD students must register for at least one research credit each semester until degree completion. Graduate research codes are 16:332:701 and 16:332:702. 16:332:601/602 are Special Problems, listed separately, and are not research credits. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000522",
+  "my_answer": "The handbook identifies graduate research as 16:332:701 and 16:332:702 (Research in Electrical Engineering). 16:332:602 is Special Problems and is listed separately, so it is not one of them. Post-qualifying PhD students must register for at least one research credit each semester until they finish, so the student should register for at least one credit of 701 or 702.",
+  "pages": [
+   28,
+   32,
+   59
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

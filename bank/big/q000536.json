@@ -1,0 +1,392 @@
+{
+ "question": "I chaired a three-person MS thesis committee this morning. I’m the student’s advisor, and two of us approved the thesis, but the third member is withholding approval pending revisions. At a recent PhD dissertation defense, one dissent was allowed. Can I treat the student’s MS thesis as approved now?",
+ "answer": "No. An MS thesis must be approved by the thesis advisor and the other members of the committee, so it is not approved while one member withholds approval. The one-dissent allowance belongs to PhD proposal and dissertation defenses, not to the MS thesis.",
+ "key_points": [
+  "The MS thesis is not approved while one member withholds approval.",
+  "MS thesis approval requires the advisor and all other committee members.",
+  "The PhD one-dissent rule does not apply to an MS thesis."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "The thesis must be approved by the thesis advisor and the other members of\nthe student’s thesis committee.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 23,
+   "quote": "It is crucial to understand that for a successful proposal defense, only one non-approval vote\nis permissible.",
+   "found_pages": [
+    23
+   ]
+  }
+ ],
+ "sections": [
+  "3.3",
+  "4.3",
+  "4.4.2"
+ ],
+ "topic": "MS Thesis Approval",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS thesis committee chair",
+ "id": "q000536",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:49",
+ "source": {
+  "idea": {
+   "category": "Approval of an MS thesis with one dissent",
+   "theme": "An MS thesis committee chair assuming the PhD dissertation defense voting rule also applies when one MS committee member withholds approval.",
+   "tests": "The MS thesis committee approval requirement and the PhD dissertation rule for a single dissent.",
+   "bank_sim": 0.8107
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS thesis committee chair assuming the PhD dissertation defense voting rule also applies when one MS committee member",
+   "at": "2026-12-13T02:19:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000536",
+    "question": "I chaired a three-person MS thesis committee this morning. I’m the student’s advisor, and two of us approved the thesis, but the third member is withholding approval pending revisions. At a recent PhD dissertation defense, one dissent was allowed. Can I record this MS defense as successful now?",
+    "answer": "No. An MS thesis requires approval from the advisor and every other committee member. The one-dissent allowance applies to the PhD dissertation defense.",
+    "key_points": [
+     "The MS thesis remains unapproved while one member withholds approval.",
+     "MS thesis approval requires the advisor and all other committee members.",
+     "The PhD dissertation one-dissent rule does not apply to an MS thesis."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "The thesis must be approved by the thesis advisor and the other members of\nthe student’s thesis committee.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "4.4.2"
+    ],
+    "topic": "MS Thesis Approval",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS thesis committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000536",
+     "answer": "No. The PhD dissertation allowance for one dissent does not apply to an MS thesis. For an MS thesis, the thesis must be approved by the advisor and the other members of the committee. With one member withholding approval, you cannot record it as a successful defense. The student would need to revise until the third member approves. If a defense fails, the student gets one more opportunity to rewrite and defend, or may switch to the non-thesis option on the committee's recommendation.",
+     "pages": [
+      12,
+      13,
+      25
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say whether a defense with pending revisions counts as a pass or a fail, or how long revisions may take. It states approval by all members for MS but 'all but one' only for PhD."
+    },
+    "fact_checker": {
+     "id": "q000536",
+     "my_answer": "No. An MS thesis must be approved by the advisor and the other committee members (p.12), so it is not approved while one member withholds approval; the all-but-one rule (p.25) applies only to PhD dissertations.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The question asks whether the DEFENSE can be recorded as 'successful'. The handbook's unanimity requirement applies to approval of the THESIS ('The thesis must be approved by the thesis advisor and the other members', p.12). It gives no pass criterion for the MS defense itself and treats 'successful defense' separately ('After a successful defense, the student should complete the graduation paperwork', p.12). Whether a defense with revisions pending counts as successful is therefore not stated, and the reference answers a different question from the one asked."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook distinguishes thesis approval from defense success; the question conflates them."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the question's last sentence to ask about thesis approval, e.g. 'Can I treat the student's MS thesis as approved now, the way one dissent was allowed for that PhD dissertation?' Change the answer to: 'No. An MS thesis must be approved by the thesis advisor and the other members of the committee; while one member withholds approval, it is not approved. The all-but-one rule applies only to PhD dissertation defenses.' Change key point 1 to 'The MS thesis is not approved while one member withholds approval.'"
+    },
+    "quality": {
+     "id": "q000536",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer is correct. The question works as a trap by citing the PhD one-dissent rule, so it is harder than 'easy' because the student must separate the MS rule from the PhD rule.",
+      "The handbook's MS thesis rule says approval from 'the other members' of the committee, not 'all' in so many words. The reference's 'every other committee member' is a reasonable reading but is an inference."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the question to ask whether the MS thesis is approved, not whether the defense was 'successful'. The handbook gives a unanimity rule for thesis approval (p.12) but no pass criterion for the MS defense itself. Updated the answer and key point 1 to match.",
+   "at": "2026-12-13T02:23:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:24:49",
+   "version": {
+    "id": "q000536",
+    "question": "I chaired a three-person MS thesis committee this morning. I’m the student’s advisor, and two of us approved the thesis, but the third member is withholding approval pending revisions. At a recent PhD dissertation defense, one dissent was allowed. Can I treat the student’s MS thesis as approved now?",
+    "answer": "No. An MS thesis must be approved by the thesis advisor and the other members of the committee, so it is not approved while one member withholds approval. The all-but-one rule applies only to PhD dissertation defenses.",
+    "key_points": [
+     "The MS thesis is not approved while one member withholds approval.",
+     "MS thesis approval requires the advisor and all other committee members.",
+     "The PhD dissertation one-dissent rule does not apply to an MS thesis."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "The thesis must be approved by the thesis advisor and the other members of\nthe student’s thesis committee.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "4.4.2"
+    ],
+    "topic": "MS Thesis Approval",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS thesis committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000536",
+     "answer": "No. For an MS thesis, the thesis must be approved by the thesis advisor and the other members of the committee, which reads as all members. The one-dissent allowance applies only to PhD proposal/dissertation defenses (all but one approving), not to the MS thesis. With one member withholding approval pending revisions, the thesis isn't yet approved; the student should make the revisions and obtain that member's approval.",
+     "pages": [
+      12,
+      13,
+      25
+     ],
+     "confidence": "medium",
+     "notes": "The MS section doesn't explicitly say 'unanimous' but 'approved by the thesis advisor and the other members of the student's thesis committee' implies all. The handbook does not describe what happens when an MS committee member dissents beyond failing = one more attempt."
+    },
+    "fact_checker": {
+     "id": "q000536",
+     "my_answer": "No. The MS thesis must be approved by the advisor and the other committee members, so it is not approved while one member withholds approval; the PhD one-dissent allowances do not carry over to the MS thesis.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer says 'The all-but-one rule applies only to PhD dissertation defenses.' This is inaccurate: the PhD proposal defense also allows one non-approval vote ('only one non-approval vote is permissible', p.23). So the rule is not exclusive to dissertation defenses."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the answer, replace the last sentence with: 'The one-dissent allowance belongs to PhD proposal and dissertation defenses, not to the MS thesis.' In the third key point, change it to: 'The PhD one-dissent rule does not apply to an MS thesis.'"
+    },
+    "quality": {
+     "id": "q000536",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Factual error in the reference answer: it says the all-but-one rule 'applies only to PhD dissertation defenses.' The handbook's PhD Proposal Defense section also states that only one non-approval vote is permissible, so the rule also applies to PhD proposal defenses.",
+      "The MS thesis conclusion itself is correct: approval requires the advisor and all other committee members."
+     ],
+     "verdict": "revise",
+     "fix": "Change the answer's last sentence to: 'The one-dissent allowance applies to PhD proposal and dissertation defenses, not to MS thesis approval.' Change key point 3 to: 'The one-dissent allowance for PhD defenses does not apply to an MS thesis.'",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Corrected the last sentence of the answer. The one-dissent allowance also applies to PhD proposal defenses (p.23), not only to dissertation defenses. Reworded key point 3 to match, added the p.23 evidence quote and added section 4.3.",
+   "at": "2026-12-13T02:25:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:26:36",
+   "version": {
+    "id": "q000536",
+    "question": "I chaired a three-person MS thesis committee this morning. I’m the student’s advisor, and two of us approved the thesis, but the third member is withholding approval pending revisions. At a recent PhD dissertation defense, one dissent was allowed. Can I treat the student’s MS thesis as approved now?",
+    "answer": "No. An MS thesis must be approved by the thesis advisor and the other members of the committee, so it is not approved while one member withholds approval. The one-dissent allowance belongs to PhD proposal and dissertation defenses, not to the MS thesis.",
+    "key_points": [
+     "The MS thesis is not approved while one member withholds approval.",
+     "MS thesis approval requires the advisor and all other committee members.",
+     "The PhD one-dissent rule does not apply to an MS thesis."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "The thesis must be approved by the thesis advisor and the other members of\nthe student’s thesis committee.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "It is crucial to understand that for a successful proposal defense, only one non-approval vote\nis permissible.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "4.3",
+     "4.4.2"
+    ],
+    "topic": "MS Thesis Approval",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS thesis committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000536",
+     "answer": "No, not as the handbook is written. For the MS thesis, section 3.3 says the thesis must be approved by the thesis advisor and the other members of the student's thesis committee. The 'all but one' tolerance applies only to the PhD dissertation defense (section 4.4.2), not to the MS thesis. With one member withholding approval pending revisions, the thesis is not yet approved. The student should make the requested revisions and obtain that member's approval. If the defense is ultimately judged a failure, the student gets one more opportunity to rewrite and defend (or may switch to non-thesis at the committee's recommendation).",
+     "pages": [
+      12,
+      13,
+      25
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not spell out a voting rule for MS thesis committees (e.g., majority vs. unanimous). It only says the thesis must be approved by the advisor and the other members, which reads as all members. The PhD 'all but one' rule is explicit for dissertations only. Also unclear whether a withheld approval pending revisions counts as a fail of the defense or an incomplete outcome."
+    },
+    "fact_checker": {
+     "id": "q000536",
+     "my_answer": "No; the MS thesis must be approved by the advisor and the other committee members (p.12), and the one-dissent tolerance exists only for the PhD proposal (p.23) and dissertation defense (p.25).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000536",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The PhD one-dissent rule is a deliberate distractor; this is intended, not a flaw, but it makes the item slightly trap-like."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T02:26:36"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000536",
+   "answer": "No, not as the handbook is written. For the MS thesis, section 3.3 says the thesis must be approved by the thesis advisor and the other members of the student's thesis committee. The 'all but one' tolerance applies only to the PhD dissertation defense (section 4.4.2), not to the MS thesis. With one member withholding approval pending revisions, the thesis is not yet approved. The student should make the requested revisions and obtain that member's approval. If the defense is ultimately judged a failure, the student gets one more opportunity to rewrite and defend (or may switch to non-thesis at the committee's recommendation).",
+   "pages": [
+    12,
+    13,
+    25
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not spell out a voting rule for MS thesis committees (e.g., majority vs. unanimous). It only says the thesis must be approved by the advisor and the other members, which reads as all members. The PhD 'all but one' rule is explicit for dissertations only. Also unclear whether a withheld approval pending revisions counts as a fail of the defense or an incomplete outcome."
+  },
+  "fact_checker": {
+   "id": "q000536",
+   "my_answer": "No; the MS thesis must be approved by the advisor and the other committee members (p.12), and the one-dissent tolerance exists only for the PhD proposal (p.23) and dissertation defense (p.25).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000536",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The PhD one-dissent rule is a deliberate distractor; this is intended, not a flaw, but it makes the item slightly trap-like."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis approval vs PhD defense voting",
+  "theme": "Whether the PhD one-dissent allowance applies to approving an MS thesis.",
+  "tests": "An MS thesis must be approved by the thesis advisor and the other committee members. PhD proposal and dissertation defenses allow one non-approval vote, but this does not apply to the MS thesis.",
+  "skill": "apply a rule to a case, distinguishing similar rules",
+  "text": "MS thesis approval vs PhD defense voting. Whether the PhD one-dissent allowance applies to approving an MS thesis. Tests: An MS thesis must be approved by the thesis advisor and the other committee members. PhD proposal and dissertation defenses allow one non-approval vote, but this does not apply to the MS thesis. Skill: apply a rule to a case, distinguishing similar rules."
+ },
+ "audit": {
+  "id": "q000536",
+  "my_answer": "No. An MS thesis must be approved by the thesis advisor and the other members of the committee (p.12), so it is not approved while one member withholds approval. The one-dissent allowance applies to the PhD proposal defense (p.23) and the PhD dissertation defense (p.25), not to the MS thesis.",
+  "pages": [
+   12,
+   23,
+   25
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

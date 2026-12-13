@@ -1,0 +1,227 @@
+{
+ "question": "I'm finishing a bachelor's in computer engineering at another university. A friend in the Rutgers ECE master's program told me she needed a Rutgers professor to commit to advising her before she could move into the PhD. I haven't secured that commitment. Do I need one before applying directly to the PhD?",
+ "answer": "No. You can apply directly with a qualifying bachelor's degree, and identifying Rutgers ECE faculty you would like to work with is encouraged. A Rutgers ECE faculty member's commitment to advise you is a requirement for the internal Rutgers ECE MS-to-PhD transition.",
+ "key_points": [
+  "A faculty advisor commitment is not a prerequisite for applying directly to the PhD.",
+  "A qualifying bachelor's degree is sufficient for the degree credential required of direct applicants.",
+  "Direct applicants are encouraged to identify Rutgers ECE faculty of interest.",
+  "The internal Rutgers ECE MS-to-PhD transition requires a Rutgers ECE faculty advisor commitment."
+ ],
+ "evidence": [
+  {
+   "page": 9,
+   "quote": "A bachelor’s or master’s degree in Electrical and/or Computer Engineering or a comparable program,\naccompanied by relevant transcripts.",
+   "found_pages": [
+    9
+   ]
+  },
+  {
+   "page": 9,
+   "quote": "Additionally, applicants are encouraged to discuss any faculty\nmembers at Rutgers ECE with whom they are interested in working and how their research areas\nconverge.",
+   "found_pages": [
+    9
+   ]
+  },
+  {
+   "page": 17,
+   "quote": "must have a minimum cumulative GPA of 3.5, a commitment from a Rutgers ECE faculty\nmember to serve as their PhD advisor",
+   "found_pages": [
+    17
+   ]
+  }
+ ],
+ "sections": [
+  "2.3",
+  "3.8"
+ ],
+ "topic": "Direct PhD advisor commitment",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "external PhD applicant",
+ "id": "q000608",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Direct PhD admission and advisor commitment",
+   "theme": "An external applicant with a relevant bachelor's degree and no Rutgers faculty commitment is comparing direct PhD admission with the internal MS-to-PhD pathway.",
+   "tests": "Direct PhD admission accepts a qualifying bachelor's or master's degree and encourages applicants to identify faculty of interest. The internal MS-to-PhD pathway specifically requires a Rutgers ECE faculty member's commitment to serve as advisor.",
+   "bank_sim": 0.7855
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An external applicant with a relevant bachelor's degree and no Rutgers faculty commitment is comparing direct PhD admiss",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000608",
+    "question": "I'm finishing a bachelor's in computer engineering at another university. A friend in the Rutgers ECE master's program told me she needed a Rutgers professor to commit to advising her before she could move into the PhD. I haven't secured that commitment. Do I need one before applying directly to the PhD?",
+    "answer": "No. You can apply directly with a qualifying bachelor's degree, and identifying Rutgers ECE faculty you would like to work with is encouraged. A Rutgers ECE faculty member's commitment to advise you is a requirement for the internal Rutgers ECE MS-to-PhD transition.",
+    "key_points": [
+     "A faculty advisor commitment is not a prerequisite for applying directly to the PhD.",
+     "A qualifying bachelor's degree is sufficient for the degree credential required of direct applicants.",
+     "Direct applicants are encouraged to identify Rutgers ECE faculty of interest.",
+     "The internal Rutgers ECE MS-to-PhD transition requires a Rutgers ECE faculty advisor commitment."
+    ],
+    "evidence": [
+     {
+      "page": 9,
+      "quote": "A bachelor’s or master’s degree in Electrical and/or Computer Engineering or a comparable program,\naccompanied by relevant transcripts.",
+      "found_pages": [
+       9
+      ]
+     },
+     {
+      "page": 9,
+      "quote": "Additionally, applicants are encouraged to discuss any faculty\nmembers at Rutgers ECE with whom they are interested in working and how their research areas\nconverge.",
+      "found_pages": [
+       9
+      ]
+     },
+     {
+      "page": 17,
+      "quote": "must have a minimum cumulative GPA of 3.5, a commitment from a Rutgers ECE faculty\nmember to serve as their PhD advisor",
+      "found_pages": [
+       17
+      ]
+     }
+    ],
+    "sections": [
+     "2.3",
+     "3.8"
+    ],
+    "topic": "Direct PhD advisor commitment",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "external PhD applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000608",
+     "answer": "No. The handbook's admission requirements for the PhD (a bachelor's or master's degree in ECE or comparable, statement of purpose, CV, three or more recommendation letters with at least one from a faculty member or research advisor familiar with your research) do not require a committed Rutgers advisor at application. The advisor-commitment requirement your friend described applies to MS students continuing to the PhD (minimum 3.5 GPA, a faculty commitment, change of status form). You are encouraged to mention Rutgers faculty you'd like to work with in your statement of purpose. Note PhD students must secure an advisor within their first two years to avoid probation.",
+     "pages": [
+      7,
+      9,
+      17,
+      27
+     ],
+     "confidence": "high",
+     "notes": "Handbook does not mention a requirement to have an advisor commitment on direct PhD application."
+    },
+    "fact_checker": {
+     "id": "q000608",
+     "my_answer": "No; the direct PhD admission requirements (p.9) do not include an advisor commitment, though applicants are encouraged to name Rutgers ECE faculty they want to work with. The advisor-commitment rule (p.17) applies to Rutgers ECE MS students continuing to the PhD.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000608",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The 'no commitment needed to apply' point is an inference from the absence of such a requirement. It is well supported, since the handbook only requires a letter from a faculty member or research advisor, which is a different thing from an advising commitment.",
+      "The answer does not mention the faculty recommendation letter that direct PhD applicants must submit. This is a minor omission and does not make the 'No' wrong."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:52:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000608",
+   "answer": "No. The handbook's admission requirements for the PhD (a bachelor's or master's degree in ECE or comparable, statement of purpose, CV, three or more recommendation letters with at least one from a faculty member or research advisor familiar with your research) do not require a committed Rutgers advisor at application. The advisor-commitment requirement your friend described applies to MS students continuing to the PhD (minimum 3.5 GPA, a faculty commitment, change of status form). You are encouraged to mention Rutgers faculty you'd like to work with in your statement of purpose. Note PhD students must secure an advisor within their first two years to avoid probation.",
+   "pages": [
+    7,
+    9,
+    17,
+    27
+   ],
+   "confidence": "high",
+   "notes": "Handbook does not mention a requirement to have an advisor commitment on direct PhD application."
+  },
+  "fact_checker": {
+   "id": "q000608",
+   "my_answer": "No; the direct PhD admission requirements (p.9) do not include an advisor commitment, though applicants are encouraged to name Rutgers ECE faculty they want to work with. The advisor-commitment rule (p.17) applies to Rutgers ECE MS students continuing to the PhD.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000608",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The 'no commitment needed to apply' point is an inference from the absence of such a requirement. It is well supported, since the handbook only requires a letter from a faculty member or research advisor, which is a different thing from an advising commitment.",
+    "The answer does not mention the faculty recommendation letter that direct PhD applicants must submit. This is a minor omission and does not make the 'No' wrong."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD admissions: direct entry vs MS-to-PhD transition",
+  "theme": "Whether a faculty advisor commitment is needed to apply directly to the ECE PhD, versus the internal MS-to-PhD transition.",
+  "tests": "Direct PhD applicants need a bachelor's or master's degree in ECE or comparable program with transcripts; no advisor commitment is required. Applicants are encouraged to identify Rutgers ECE faculty of interest. The internal Rutgers ECE MS-to-PhD transition requires a minimum 3.5 GPA and a commitment from a Rutgers ECE faculty member to serve as PhD advisor.",
+  "skill": "combine two rules (distinguish two admission pathways)",
+  "text": "PhD admissions: direct entry vs MS-to-PhD transition. Whether a faculty advisor commitment is needed to apply directly to the ECE PhD, versus the internal MS-to-PhD transition. Tests: Direct PhD applicants need a bachelor's or master's degree in ECE or comparable program with transcripts; no advisor commitment is required. Applicants are encouraged to identify Rutgers ECE faculty of interest. The internal Rutgers ECE MS-to-PhD transition requires a minimum 3.5 GPA and a commitment from a Rutgers ECE faculty member to serve as PhD advisor. Skill: combine two rules (distinguish two admission pathways)."
+ },
+ "audit": {
+  "id": "q000608",
+  "my_answer": "No. Direct PhD applicants need a bachelor's or master's in ECE or a comparable field with transcripts, a statement of purpose, a CV and three or more letters (p.9). The statement may name Rutgers ECE faculty they hope to work with, which is encouraged, not required. The advisor-commitment rule (along with a cumulative GPA of at least 3.5) applies only to students who finished the Rutgers ECE MS and switch to the PhD through a change-of-status form (p.17). Every PhD student must eventually have an advisor (p.18), and students without one after two years go on probation (pp.27, 29), but none is needed to apply.",
+  "pages": [
+   9,
+   17,
+   18,
+   27,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "question": "I gave my public PhD defense in December. My advisor supported the dissertation, but two committee members withheld approval and sent me a list of revisions. They’ll review the revised draft in the spring. Is my degree considered complete for spring registration, or do I still need to enroll while I make the changes?",
+ "answer": "You must register for at least one research credit in the spring. Your dissertation approval is still pending because two committee members withheld approval, and post-qualifying PhD students must register for at least one research credit each semester until degree completion.",
+ "key_points": [
+  "Two dissenting committee members leave dissertation approval pending while their concerns are addressed.",
+  "The student must register for at least one research credit in the spring."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "If two or more members voice dissent, efforts should be\nmade to address and reconcile these concerns. This could lead to committee members requesting specific\nchanges to the dissertation, which they must detail in writing.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.2",
+  "12.1"
+ ],
+ "topic": "Registration During Dissertation Revisions",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "PhD candidate revising after defense",
+ "id": "q000503",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:42",
+ "source": {
+  "idea": {
+   "category": "Post-defense PhD registration",
+   "theme": "A PhD candidate considering a registration break after the public defense while committee-required dissertation revisions carry into another semester.",
+   "tests": "The committee can require written dissertation changes before approval. A post-qualifying student must register for at least one research credit each semester until degree completion.",
+   "bank_sim": 0.7594
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD candidate considering a registration break after the public defense while committee-required dissertation revision",
+   "at": "2026-12-13T02:19:42"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000503",
+    "question": "I gave my public PhD defense in December. My advisor supported the dissertation, but two committee members withheld approval and sent me a list of revisions. They’ll review the revised draft in the spring. Is my degree considered complete for spring registration, or do I still need to enroll while I make the changes?",
+    "answer": "You must register for at least one research credit in the spring. Your dissertation approval is still pending because two committee members withheld approval, and post-qualifying PhD students must register for at least one research credit each semester until degree completion.",
+    "key_points": [
+     "Two dissenting committee members leave dissertation approval pending while their concerns are addressed.",
+     "The student must register for at least one research credit in the spring."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "If two or more members voice dissent, efforts should be\nmade to address and reconcile these concerns. This could lead to committee members requesting specific\nchanges to the dissertation, which they must detail in writing.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2",
+     "12.1"
+    ],
+    "topic": "Registration During Dissertation Revisions",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "PhD candidate revising after defense"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000503",
+     "answer": "No, the degree is not complete. A successful defense requires approval from your advisor and all but one committee member. With two members dissenting, efforts should be made to reconcile the concerns, and members may request specific changes in writing. If the differences remain unresolved the dissertation is deemed unsatisfactory. Since you have not passed, you remain a post-qualifying PhD candidate and must register for at least one research credit each semester until the degree is completed, so enroll for spring.",
+     "pages": [
+      25,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say whether a re-review of revisions counts as a new defense or how a 'pending' outcome is handled. Also not explicit that the spring registration requirement applies in this exact scenario, but page 32 says post-qualifying students must register for at least one research credit each semester until degree completion. Confirm with the Graduate Director. Also note the dissent-letter requirement applies when approval is not unanimous."
+    },
+    "fact_checker": {
+     "id": "q000503",
+     "my_answer": "Your degree is not complete. A successful defense needs your advisor plus all but one committee member, so with two members dissenting, approval is unresolved while their written revisions are addressed. As a post-qualifying PhD student, you must register for at least one research credit in the spring; Matriculation Continued status is not available to you.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000503",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The reference answer's word 'pending' is an inference from the handbook's rule that two or more dissents prevent approval. The handbook does not use that word, but the inference is reasonable.",
+      "Answer ties the spring registration requirement to the post-qualifying rule in the registration section, which is the correct hop."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:22:15"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000503",
+   "answer": "No, the degree is not complete. A successful defense requires approval from your advisor and all but one committee member. With two members dissenting, efforts should be made to reconcile the concerns, and members may request specific changes in writing. If the differences remain unresolved the dissertation is deemed unsatisfactory. Since you have not passed, you remain a post-qualifying PhD candidate and must register for at least one research credit each semester until the degree is completed, so enroll for spring.",
+   "pages": [
+    25,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say whether a re-review of revisions counts as a new defense or how a 'pending' outcome is handled. Also not explicit that the spring registration requirement applies in this exact scenario, but page 32 says post-qualifying students must register for at least one research credit each semester until degree completion. Confirm with the Graduate Director. Also note the dissent-letter requirement applies when approval is not unanimous."
+  },
+  "fact_checker": {
+   "id": "q000503",
+   "my_answer": "Your degree is not complete. A successful defense needs your advisor plus all but one committee member, so with two members dissenting, approval is unresolved while their written revisions are addressed. As a post-qualifying PhD student, you must register for at least one research credit in the spring; Matriculation Continued status is not available to you.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000503",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "The reference answer's word 'pending' is an inference from the handbook's rule that two or more dissents prevent approval. The handbook does not use that word, but the inference is reasonable.",
+    "Answer ties the spring registration requirement to the post-qualifying rule in the registration section, which is the correct hop."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD dissertation defense approval and registration",
+  "theme": "Whether a PhD student whose defense lacked approval from two committee members must still register the next semester.",
+  "tests": "Defense success needs advisor plus all but one committee member approval; two or more dissenters means concerns must be resolved with written changes; post-qualifying PhD students must register for at least one research credit every semester until degree completion.",
+  "skill": "combine two rules",
+  "text": "PhD dissertation defense approval and registration. Whether a PhD student whose defense lacked approval from two committee members must still register the next semester. Tests: Defense success needs advisor plus all but one committee member approval; two or more dissenters means concerns must be resolved with written changes; post-qualifying PhD students must register for at least one research credit every semester until degree completion. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000503",
+  "my_answer": "Your degree is not complete. A successful defense needs approval from your advisor and all but one committee member. With two members dissenting, the dissertation is not yet approved while their written revisions are being addressed. As a post-qualifying PhD student, you cannot use Matriculation Continued status. You must register for at least one research credit each semester until your degree is completed, so you need at least one research credit in the spring.",
+  "pages": [
+   25,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

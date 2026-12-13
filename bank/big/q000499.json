@@ -1,0 +1,266 @@
+{
+ "question": "I'm a Machine Learning PhD student and I've met the four core course requirements for the qualifying exam. I took 642:550 Linear Algebra and Applications with the N prefix, completed all the required assignments, and got an S. Can I use that result to satisfy the qualifying math requirement?",
+ "answer": "No. Linear Algebra and Applications is a listed mathematics elective, but the qualifying requirement calls for a B+ or higher. An S from not-for-credit enrollment does not meet that grade requirement.",
+ "key_points": [
+  "642:550 is a listed Mathematics Elective for Machine Learning.",
+  "The qualifying math elective requires a grade of B+ or higher.",
+  "An S from N-prefix enrollment does not satisfy that minimum grade."
+ ],
+ "evidence": [
+  {
+   "page": 48,
+   "quote": "• 642:550 Linear Algebra and Applications",
+   "found_pages": [
+    36,
+    39,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "page": 47,
+   "quote": "Coursework Requirements: To be eligible for the Qualifying Exam, students are required to complete 4\nCore courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 33,
+   "quote": "courses, students are required to complete all assignments except the final exam, and they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+   "found_pages": [
+    33
+   ]
+  }
+ ],
+ "sections": [
+  "12.6",
+  "Appendix C.5"
+ ],
+ "topic": "Qualifying elective grade",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "Machine Learning PhD student",
+ "id": "q000499",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:27",
+ "source": {
+  "idea": {
+   "category": "Not-for-credit enrollment and qualifying prerequisites",
+   "theme": "A PhD student who completed the assignments for a listed mathematics elective under the N prefix and received an S.",
+   "tests": "The minimum grade for the qualifying mathematics elective and the grading scheme for not-for-credit courses.",
+   "bank_sim": 0.7522
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student who completed the assignments for a listed mathematics elective under the N prefix and received an S.",
+   "at": "2026-12-13T02:19:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000499",
+    "question": "I'm a Machine Learning PhD student and I've met the four core course requirements for the qualifying exam. I took 642:550 Linear Algebra and Applications with the N prefix, completed all the required assignments, and got an S. Can I use that result to satisfy the qualifying math requirement?",
+    "answer": "No. Linear Algebra and Applications is a listed mathematics elective, but the qualifying requirement calls for a B+ or higher. An S from not-for-credit enrollment does not meet that grade requirement.",
+    "key_points": [
+     "642:550 is a listed Mathematics Elective for Machine Learning.",
+     "The qualifying math elective requires a grade of B+ or higher.",
+     "An S from N-prefix enrollment does not satisfy that minimum grade."
+    ],
+    "evidence": [
+     {
+      "page": 48,
+      "quote": "• 642:550 Linear Algebra and Applications",
+      "found_pages": [
+       36,
+       39,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49
+      ]
+     },
+     {
+      "page": 47,
+      "quote": "Coursework Requirements: To be eligible for the Qualifying Exam, students are required to complete 4\nCore courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "courses, students are required to complete all assignments except the final exam, and they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     }
+    ],
+    "sections": [
+     "12.6",
+     "Appendix C.5"
+    ],
+    "topic": "Qualifying elective grade",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "Machine Learning PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000499",
+     "answer": "No. The math requirement is one course from the specialization's math elective list with a letter grade of B+ or higher. 642:550 is on the Machine Learning list, but taking it with the N prefix means it was taken not for credit, and it is graded S/U. An S is not a B+ letter grade and carries no credit, so it cannot satisfy the requirement. To qualify you would need to take an approved math elective for credit and earn a B+ or higher.",
+     "pages": [
+      19,
+      47,
+      48,
+      32,
+      33
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say outright that an S cannot satisfy the B+ requirement. This is inferred from the B+ grade requirement and from the rules that N-prefix courses are non-credit and graded S/U."
+    },
+    "fact_checker": {
+     "id": "q000499",
+     "my_answer": "No. 642:550 is on the Machine Learning math elective list, but the qualifying requirement needs a grade of B+ or higher, and an N-prefix (not-for-credit) course is graded only S/U, so an S does not meet it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook never says outright that an S fails the B+ requirement. The conclusion is a direct inference: the requirement is 'a grade of B+ or higher' (p.19, p.47), and N-prefix courses are not-for-credit and graded only S or U (pp.32–33). The inference is sound and the solver reached the same answer, so this is not disqualifying."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000499",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Multi-hop across Section 12.6 (N-prefix S/U grading) and Appendix C.5 (642:550 listed; B+ requirement). The reasoning holds."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:22:15"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000499",
+   "answer": "No. The math requirement is one course from the specialization's math elective list with a letter grade of B+ or higher. 642:550 is on the Machine Learning list, but taking it with the N prefix means it was taken not for credit, and it is graded S/U. An S is not a B+ letter grade and carries no credit, so it cannot satisfy the requirement. To qualify you would need to take an approved math elective for credit and earn a B+ or higher.",
+   "pages": [
+    19,
+    47,
+    48,
+    32,
+    33
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say outright that an S cannot satisfy the B+ requirement. This is inferred from the B+ grade requirement and from the rules that N-prefix courses are non-credit and graded S/U."
+  },
+  "fact_checker": {
+   "id": "q000499",
+   "my_answer": "No. 642:550 is on the Machine Learning math elective list, but the qualifying requirement needs a grade of B+ or higher, and an N-prefix (not-for-credit) course is graded only S/U, so an S does not meet it.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook never says outright that an S fails the B+ requirement. The conclusion is a direct inference: the requirement is 'a grade of B+ or higher' (p.19, p.47), and N-prefix courses are not-for-credit and graded only S or U (pp.32–33). The inference is sound and the solver reached the same answer, so this is not disqualifying."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000499",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Multi-hop across Section 12.6 (N-prefix S/U grading) and Appendix C.5 (642:550 listed; B+ requirement). The reasoning holds."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "ML PhD qualifying exam math requirement and N-prefix grading",
+  "theme": "Whether an S earned in a not-for-credit (N-prefix) 642:550 course can satisfy the qualifying math elective requirement.",
+  "tests": "642:550 is a listed Mathematics Elective for ML; the qualifying math elective needs B+ or higher; N-prefix not-for-credit courses are graded S/U, which does not meet the letter-grade requirement.",
+  "skill": "combine multiple rules",
+  "text": "ML PhD qualifying exam math requirement and N-prefix grading. Whether an S earned in a not-for-credit (N-prefix) 642:550 course can satisfy the qualifying math elective requirement. Tests: 642:550 is a listed Mathematics Elective for ML; the qualifying math elective needs B+ or higher; N-prefix not-for-credit courses are graded S/U, which does not meet the letter-grade requirement. Skill: combine multiple rules."
+ },
+ "audit": {
+  "id": "q000499",
+  "my_answer": "No. 642:550 is on the Machine Learning (C.5) Restricted Mathematics Elective list, but the qualifying exam requires the math elective to be completed with a grade of B+ or higher. An N-prefix (not-for-credit) course is graded only S or U, so an S is not a B+ or higher letter grade and cannot satisfy the requirement.",
+  "pages": [
+   19,
+   32,
+   33,
+   47,
+   48
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

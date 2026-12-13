@@ -1,0 +1,391 @@
+{
+ "question": "I'm a regular MS student (not BS/MS) who wants the Machine Learning certificate. 332:443 Machine Learning for Engineers is on the certificate's List A, but it's an undergrad course. Can I just register for it myself and have it count toward the certificate?",
+ "answer": "Not on your own. You must get approval from the ECE Graduate Program Office before enrolling in any undergraduate course. Graduate credit for undergraduate courses is typically not awarded without explicit prior approval if you aren't BS/MS. Alternatively, List A also accepts the graduate-level equivalent of 332:443, which avoids the undergraduate-course approval issue.",
+ "key_points": [
+  "You must get ECE Graduate Program Office approval before enrolling in an undergraduate course",
+  "The ML certificate's List A also accepts the graduate-level equivalent of 332:443"
+ ],
+ "evidence": [
+  {
+   "page": 53,
+   "quote": "332:443 Machine Learning for Engineers (or its graduate-level equivalent course)",
+   "found_pages": [
+    53
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "To enroll in undergraduate courses, students must first seek approval from the ECE Graduate Program Office.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Typically, graduate credit is not awarded for undergraduate courses unless the student is part of the BS/MS Program or has obtained explicit prior approval from the ECE Graduate Program Office.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix D.2",
+  "12.5"
+ ],
+ "topic": "Undergrad course for ML certificate",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "MS student pursuing ML certificate",
+ "id": "q000416",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T00:37:00",
+ "source": {
+  "idea": {
+   "category": "ML graduate certificate and undergraduate courses",
+   "theme": "Whether an undergraduate 332:443 completed as an undergraduate can count toward the Machine Learning certificate's List A requirement.",
+   "tests": "Appendix D.2 lists 332:443 in List A with the phrase 'or its graduate-level equivalent'. Section 12.5 says graduate credit is typically not awarded for undergraduate courses unless the student is in the BS/MS program or has prior approval.",
+   "bank_sim": 0.796
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an undergraduate 332:443 completed as an undergraduate can count toward the Machine Learning certificate's List ",
+   "at": "2026-12-13T00:37:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T00:38:43",
+   "version": {
+    "id": "q000416",
+    "question": "I'm a regular MS student (not BS/MS) who wants the Machine Learning certificate. 332:443 Machine Learning for Engineers is on the certificate's list of required-choice courses, but it's an undergrad course. Can I just sign up for it and have it count?",
+    "answer": "Not on your own. 332:443 (or its graduate-level equivalent) is on the ML certificate's List A, but you must get approval from the ECE Graduate Program Office before enrolling in an undergraduate course. Graduate credit is typically not given for undergrad courses unless you are BS/MS or have explicit prior approval.",
+    "key_points": [
+     "332:443 (or its graduate-level equivalent) is on the ML certificate List A",
+     "Students must get approval from the ECE Graduate Program Office before enrolling in undergraduate courses",
+     "Graduate credit is typically not awarded for undergraduate courses unless BS/MS or explicitly pre-approved"
+    ],
+    "evidence": [
+     {
+      "page": 53,
+      "quote": "332:443 Machine Learning for Engineers (or its graduate-level equivalent course)",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "To enroll in undergraduate courses, students must first seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "D.2",
+     "12.5"
+    ],
+    "topic": "Undergrad course for ML certificate",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student pursuing ML certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000416",
+     "answer": "Not simply. 332:443 is an undergraduate course, and graduate credit is typically not awarded for undergraduate courses unless you are in BS/MS or have explicit prior approval from the ECE Graduate Program Office. As a regular MS student you must first seek that approval before enrolling. Appendix D lists it with the parenthetical 'or its graduate-level equivalent course', so taking the graduate-level equivalent is the safer route. The handbook does not say whether the certificate itself would accept the undergraduate 443 with approval.",
+     "pages": [
+      32,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "Appendix D.2 says '332:443 Machine Learning for Engineers (or its graduate-level equivalent course)'; Appendix B.3 says '(or its corresponding cross-listed course)'. The handbook doesn't name the graduate equivalent. Also, Appendix D says 'minimum of two from List A', 332:443 is on List A, not a 'required' course."
+    },
+    "fact_checker": {
+     "id": "q000416",
+     "my_answer": "No, you need prior approval from the ECE Graduate Program Office to enroll in an undergraduate course, and graduate credit is typically not awarded for undergraduate courses for non-BS/MS students without explicit prior approval; 332:443 or its graduate-level equivalent is on ML certificate List A.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "Key point 3 currently has no supporting quote. Add page 32 evidence: 'Typically, graduate credit is not awarded for undergraduate courses unless the student is part of the BS/MS Program or has obtained explicit prior approval from the ECE Graduate Program Office.' The answer text itself can stay as is."
+    },
+    "quality": {
+     "id": "q000416",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "'Required-choice courses' is vague and inaccurate. Appendix D.2 requires a minimum of two courses from List A, so 332:443 is one option among several, not a required course.",
+      "The premise that 332:443 is an undergraduate course is not stated in the handbook; it is only implied by the course number. This is acceptable but should not be asserted as fact in the answer.",
+      "Key point 1's parenthetical '(or its graduate-level equivalent)' goes beyond what the question asks about."
+     ],
+     "verdict": "revise",
+     "fix": "In the question, replace 'is on the certificate's list of required-choice courses' with 'is on the certificate's List A'. In key_points[0], delete '(or its graduate-level equivalent)' so the point covers only List A membership.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Made three changes:\n- In the question, replaced the inaccurate 'list of required-choice courses' with 'List A'.\n- Removed the '(or its graduate-level equivalent)' parenthetical from key point 1.\n- Added the p.32 quote supporting key point 3.\nThe answer is unchanged.",
+   "at": "2026-12-13T00:39:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T00:40:06",
+   "version": {
+    "id": "q000416",
+    "question": "I'm a regular MS student (not BS/MS) who wants the Machine Learning certificate. 332:443 Machine Learning for Engineers is on the certificate's List A, but it's an undergrad course. Can I just sign up for it and have it count?",
+    "answer": "Not on your own. 332:443 (or its graduate-level equivalent) is on the ML certificate's List A, but you must get approval from the ECE Graduate Program Office before enrolling in an undergraduate course. Graduate credit is typically not given for undergrad courses unless you are BS/MS or have explicit prior approval.",
+    "key_points": [
+     "332:443 is on the ML certificate List A",
+     "Students must get approval from the ECE Graduate Program Office before enrolling in undergraduate courses",
+     "Graduate credit is typically not awarded for undergraduate courses unless BS/MS or explicitly pre-approved"
+    ],
+    "evidence": [
+     {
+      "page": 53,
+      "quote": "332:443 Machine Learning for Engineers (or its graduate-level equivalent course)",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "To enroll in undergraduate courses, students must first seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Typically, graduate credit is not awarded for undergraduate courses unless the student is part of the BS/MS Program or has obtained explicit prior approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix D.2",
+     "12.5"
+    ],
+    "topic": "Undergrad course for ML certificate",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student pursuing ML certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000416",
+     "answer": "No, not simply. Graduate credit is typically not awarded for undergraduate courses unless you are in the BS/MS program or have explicit prior approval from the ECE Graduate Program Office, and you must get approval from that office before enrolling in undergraduate courses. The certificate list says '332:443 (or its graduate-level equivalent course)', so you could take the graduate-level equivalent, or seek approval first. The certificate requires 12 credits (4 courses), at least 2 from List A and at most 2 from List B, with a minimum 3.0 GPA.",
+     "pages": [
+      25,
+      32,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "Appendix D.2 says '332:443 ... (or its graduate-level equivalent course)'; Appendix B.3 says '(or its corresponding cross-listed course)'. The handbook does not name the graduate equivalent or say whether approval for 332:443 would count toward a certificate. Section 12.5 is about graduate credit in general (degree), and does not explicitly address certificates."
+    },
+    "fact_checker": {
+     "id": "q000416",
+     "my_answer": "Not without approval: the ECE Graduate Program Office must approve enrollment in any undergraduate course, and graduate credit for undergrad courses is typically not awarded without explicit prior approval (p.32). List A also accepts the graduate-level equivalent of 332:443 (p.53), which avoids the undergraduate-course issue.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The answer omits the alternative written into the same List A entry: '332:443 Machine Learning for Engineers (or its graduate-level equivalent course)' (p.53). The question asks whether the undergrad course will count. Not mentioning that the graduate equivalent satisfies the same List A slot is a material gap.",
+      "Section 12.5 is about graduate credit in general and does not explicitly address certificates. The answer should not imply more certainty than the text gives about counting 332:443 toward the certificate."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Add one sentence to the answer: 'List A also accepts the graduate-level equivalent of 332:443, which avoids the undergraduate-course approval issue.' Add a matching key point. Keep the 12.5 approval statements. Optionally rephrase 'Graduate credit is typically not given...' so it quotes 12.5 without claiming it settles certificate counting. Add the 'or its graduate-level equivalent course' evidence quote if it is not already covered; the current p.53 quote already contains it."
+    },
+    "quality": {
+     "id": "q000416",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "'Have it count' is ambiguous: it could mean toward the certificate or toward the MS degree. The answer mixes both readings.",
+      "The question combines the certificate list (Appendix D.2) with the undergraduate-enrollment rule (Section 12.5), so it is multi_hop rather than scenario.",
+      "Key point 3 partly repeats key point 2."
+     ],
+     "verdict": "revise",
+     "fix": "Change the question's final sentence to: 'Can I just sign up for it as an undergraduate and have it count toward the certificate?' Keep the answer focused on certificate credit. Relabel question_type as multi_hop.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to counting toward the certificate (not the degree). Added that List A also accepts 332:443's graduate-level equivalent. Removed the redundant key point and avoided claiming that Section 12.5 settles certificate counting. Relabeled as multi_hop.",
+   "at": "2026-12-13T00:40:47"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T00:42:15",
+   "version": {
+    "id": "q000416",
+    "question": "I'm a regular MS student (not BS/MS) who wants the Machine Learning certificate. 332:443 Machine Learning for Engineers is on the certificate's List A, but it's an undergrad course. Can I just register for it myself and have it count toward the certificate?",
+    "answer": "Not on your own. You must get approval from the ECE Graduate Program Office before enrolling in any undergraduate course. Graduate credit for undergraduate courses is typically not awarded without explicit prior approval if you aren't BS/MS. Alternatively, List A also accepts the graduate-level equivalent of 332:443, which avoids the undergraduate-course approval issue.",
+    "key_points": [
+     "You must get ECE Graduate Program Office approval before enrolling in an undergraduate course",
+     "The ML certificate's List A also accepts the graduate-level equivalent of 332:443"
+    ],
+    "evidence": [
+     {
+      "page": 53,
+      "quote": "332:443 Machine Learning for Engineers (or its graduate-level equivalent course)",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "To enroll in undergraduate courses, students must first seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Typically, graduate credit is not awarded for undergraduate courses unless the student is part of the BS/MS Program or has obtained explicit prior approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix D.2",
+     "12.5"
+    ],
+    "topic": "Undergrad course for ML certificate",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS student pursuing ML certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000416",
+     "answer": "Not on your own. 332:443 is listed on the Machine Learning certificate's List A as 'or its graduate-level equivalent course' (p.53). Graduate credit is typically not awarded for undergraduate courses unless you are in BS/MS or have explicit prior approval from the ECE Graduate Program Office, and you must get approval before enrolling (p.32). So ask for approval first, or take the graduate-level equivalent. Whether it counts toward the certificate once approved is not explicitly stated.",
+     "pages": [
+      32,
+      53,
+      37
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say whether approved undergraduate courses count for certificates. The graduate-equivalent course is not named. The MS appendix B.3 says 'or its corresponding cross-listed course'. Certificates are also described as typically requiring a 3.0 GPA (p.25)."
+    },
+    "fact_checker": {
+     "id": "q000416",
+     "my_answer": "No: you need prior ECE Graduate Program Office approval to enroll in an undergraduate course, and non-BS/MS students typically get no graduate credit for it without explicit prior approval; List A also accepts 332:443's graduate-level equivalent.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000416",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The question treats 332:443 as an undergraduate course, but the handbook lists it only as 'or its corresponding cross-listed course' and does not label its level. This is a minor premise the handbook doesn't state, though the answer's reasoning still holds."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T00:42:15"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:45:13"
+  }
+ ],
+ "updated": "2026-12-13T00:45:13",
+ "reviews": {
+  "solver": {
+   "id": "q000416",
+   "answer": "Not on your own. 332:443 is listed on the Machine Learning certificate's List A as 'or its graduate-level equivalent course' (p.53). Graduate credit is typically not awarded for undergraduate courses unless you are in BS/MS or have explicit prior approval from the ECE Graduate Program Office, and you must get approval before enrolling (p.32). So ask for approval first, or take the graduate-level equivalent. Whether it counts toward the certificate once approved is not explicitly stated.",
+   "pages": [
+    32,
+    53,
+    37
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say whether approved undergraduate courses count for certificates. The graduate-equivalent course is not named. The MS appendix B.3 says 'or its corresponding cross-listed course'. Certificates are also described as typically requiring a 3.0 GPA (p.25)."
+  },
+  "fact_checker": {
+   "id": "q000416",
+   "my_answer": "No: you need prior ECE Graduate Program Office approval to enroll in an undergraduate course, and non-BS/MS students typically get no graduate credit for it without explicit prior approval; List A also accepts 332:443's graduate-level equivalent.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000416",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The question treats 332:443 as an undergraduate course, but the handbook lists it only as 'or its corresponding cross-listed course' and does not label its level. This is a minor premise the handbook doesn't state, though the answer's reasoning still holds."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Undergraduate courses for graduate credit / ML certificate",
+  "theme": "Whether a non-BS/MS MS student can enroll in an undergraduate course listed on a certificate and have it count, versus using the graduate equivalent.",
+  "tests": "Students must get ECE Graduate Program Office approval before enrolling in undergraduate courses; graduate credit for undergraduate courses is typically not awarded unless BS/MS or explicitly pre-approved; ML certificate List A accepts 332:443 or its graduate-level equivalent.",
+  "skill": "combine two rules",
+  "text": "Undergraduate courses for graduate credit / ML certificate. Whether a non-BS/MS MS student can enroll in an undergraduate course listed on a certificate and have it count, versus using the graduate equivalent. Tests: Students must get ECE Graduate Program Office approval before enrolling in undergraduate courses; graduate credit for undergraduate courses is typically not awarded unless BS/MS or explicitly pre-approved; ML certificate List A accepts 332:443 or its graduate-level equivalent. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000416",
+  "my_answer": "No, not on your own. Section 12.5 requires you to get ECE Graduate Program Office approval before enrolling in any undergraduate course. A non-BS/MS student typically gets no graduate credit for an undergraduate course without explicit prior approval from that office. The certificate's List A also accepts the graduate-level equivalent of 332:443, which avoids the undergraduate-course issue.",
+  "pages": [
+   32,
+   53
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

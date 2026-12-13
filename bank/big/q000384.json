@@ -1,0 +1,264 @@
+{
+ "question": "I'm a Rutgers senior with a 2.9 GPA applying to the BS/MS program. How many recommendation letters do I need, and who must write them?",
+ "answer": "Two strong recommendation letters, and both must come from Rutgers faculty. A 2.9 GPA falls in the 2.8–3.0 band, and that band requires two strong letters from Rutgers faculty.",
+ "key_points": [
+  "A BS/MS applicant with a GPA between 2.8 and 3.0 needs two strong recommendation letters",
+  "The letters must come from Rutgers faculty"
+ ],
+ "evidence": [
+  {
+   "page": 9,
+   "quote": "GPA between 2.8 and 3.0: Two (2) strong recommendations from Rutgers faculty are required.",
+   "found_pages": [
+    9
+   ]
+  }
+ ],
+ "sections": [
+  "2.2"
+ ],
+ "topic": "BS/MS recommendation letters",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "BS/MS applicant",
+ "id": "q000384",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:00",
+ "source": {
+  "idea": {
+   "category": "MS admission materials",
+   "theme": "How many recommendation letters a standard MS applicant must submit, compared with what a Rutgers BS/MS applicant may need.",
+   "tests": "Section 2.1 requires three letters of recommendation for the MS; Section 2.2 says most BS/MS applicants need no letters and sets letter counts by GPA band.",
+   "bank_sim": 0.7885
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: How many recommendation letters a standard MS applicant must submit, compared with what a Rutgers BS/MS applicant may ne",
+   "at": "2026-12-12T23:53:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000384",
+    "question": "My friend is applying to the ECE MS from another university, and I'm a Rutgers senior with a 2.9 GPA applying to the BS/MS program. How many recommendation letters does each of us need?",
+    "answer": "Your friend needs three letters of recommendation. You, at a 2.9 GPA, need two strong recommendations from Rutgers faculty, because BS/MS letter requirements depend on GPA band.",
+    "key_points": [
+     "A standard MS applicant needs three letters of recommendation",
+     "A BS/MS applicant with GPA between 2.8 and 3.0 needs two strong letters from Rutgers faculty"
+    ],
+    "evidence": [
+     {
+      "page": 8,
+      "quote": "Three letters of recommendation.",
+      "found_pages": [
+       8
+      ]
+     },
+     {
+      "page": 9,
+      "quote": "GPA between 2.8 and 3.0: Two (2) strong recommendations from Rutgers faculty are required.",
+      "found_pages": [
+       9
+      ]
+     }
+    ],
+    "sections": [
+     "2.1",
+     "2.2"
+    ],
+    "topic": "MS vs BS/MS recommendation letters",
+    "question_type": "multi_hop",
+    "difficulty": "easy",
+    "persona": "BS/MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000384",
+     "answer": "Your friend (external MS applicant) needs three letters of recommendation. You (BS/MS, GPA 2.9, in the 2.8-3.0 band) need two strong letters from Rutgers faculty. Admission is unlikely below 2.8, but you are above that line.",
+     "pages": [
+      8,
+      9
+     ],
+     "confidence": "high",
+     "notes": "The 2.8-3.0 and 3.0-3.2 bands overlap at the boundary values, but 2.9 is unambiguous."
+    },
+    "fact_checker": {
+     "id": "q000384",
+     "my_answer": "The external MS applicant needs three letters, and the BS/MS applicant with a 2.9 GPA needs two strong letters from Rutgers faculty.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000384",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The question bundles two unrelated applicants (a friend applying from another university and the asker), which breaks the focus criterion.",
+      "The friend's MS letter count is a separate lookup, so the item is effectively two lookups rather than one multi-hop question.",
+      "The multi_hop label does not fit a single GPA-band lookup, which is better described as a scenario."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the friend sentence and ask only: 'I'm a Rutgers senior with a 2.9 GPA applying to the BS/MS program. How many recommendation letters do I need, and who must write them?' Revise the answer to: 'Two strong recommendations from Rutgers faculty, because a 2.9 GPA falls in the 2.8 to 3.0 band.' Key points: (1) a BS/MS applicant with a GPA between 2.8 and 3.0 needs two strong letters; (2) the letters must come from Rutgers faculty. Relabel question_type as scenario.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unrelated friend/external MS applicant so the question is a single focused lookup. The question now also asks who must write the letters. The answer is trimmed to the GPA-band result and the key points are split as the reviewer requested. Removed the p8 evidence and section 2.1. Relabeled the item as scenario.",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000384",
+    "question": "I'm a Rutgers senior with a 2.9 GPA applying to the BS/MS program. How many recommendation letters do I need, and who must write them?",
+    "answer": "Two strong recommendation letters, and both must come from Rutgers faculty. A 2.9 GPA falls in the 2.8–3.0 band, and that band requires two strong letters from Rutgers faculty.",
+    "key_points": [
+     "A BS/MS applicant with a GPA between 2.8 and 3.0 needs two strong recommendation letters",
+     "The letters must come from Rutgers faculty"
+    ],
+    "evidence": [
+     {
+      "page": 9,
+      "quote": "GPA between 2.8 and 3.0: Two (2) strong recommendations from Rutgers faculty are required.",
+      "found_pages": [
+       9
+      ]
+     }
+    ],
+    "sections": [
+     "2.2"
+    ],
+    "topic": "BS/MS recommendation letters",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "BS/MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000384",
+     "answer": "With a GPA between 2.8 and 3.0, you need two (2) strong letters of recommendation, and both must be from Rutgers faculty. The Graduate Program Office will contact you with instructions within a few weeks of submission; recommenders submit letters to ECEGradProgram@soe.rutgers.edu.",
+     "pages": [
+      9,
+      8
+     ],
+     "confidence": "high",
+     "notes": "The 3.0-3.2 band says 3.0 belongs to the one-letter tier, and the 2.8-3.0 band also includes 3.0; boundaries overlap, but 2.9 is clearly in the two-letter tier. Admission is unlikely below 2.8; 2.9 is above that."
+    },
+    "fact_checker": {
+     "id": "q000384",
+     "my_answer": "A 2.9 GPA falls in the 2.8–3.0 band, so you need two strong recommendation letters, both from Rutgers faculty.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The bands overlap at 3.0: 3.0 sits in both the 3.0–3.2 and the 2.8–3.0 band (p.9). This does not affect a 2.9 GPA."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000384",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:58:04"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000384",
+   "answer": "With a GPA between 2.8 and 3.0, you need two (2) strong letters of recommendation, and both must be from Rutgers faculty. The Graduate Program Office will contact you with instructions within a few weeks of submission; recommenders submit letters to ECEGradProgram@soe.rutgers.edu.",
+   "pages": [
+    9,
+    8
+   ],
+   "confidence": "high",
+   "notes": "The 3.0-3.2 band says 3.0 belongs to the one-letter tier, and the 2.8-3.0 band also includes 3.0; boundaries overlap, but 2.9 is clearly in the two-letter tier. Admission is unlikely below 2.8; 2.9 is above that."
+  },
+  "fact_checker": {
+   "id": "q000384",
+   "my_answer": "A 2.9 GPA falls in the 2.8–3.0 band, so you need two strong recommendation letters, both from Rutgers faculty.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The bands overlap at 3.0: 3.0 sits in both the 3.0–3.2 and the 2.8–3.0 band (p.9). This does not affect a 2.9 GPA."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000384",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS admission recommendation requirements",
+  "theme": "Number and source of recommendation letters required for a BS/MS applicant with a mid-range GPA.",
+  "tests": "For BS/MS applicants with GPA between 2.8 and 3.0, two strong recommendation letters from Rutgers faculty are required.",
+  "skill": "apply a rule to a case",
+  "text": "BS/MS admission recommendation requirements. Number and source of recommendation letters required for a BS/MS applicant with a mid-range GPA. Tests: For BS/MS applicants with GPA between 2.8 and 3.0, two strong recommendation letters from Rutgers faculty are required. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000384",
+  "my_answer": "Two strong recommendation letters, both from Rutgers faculty. A 2.9 GPA falls in the 2.8–3.0 band. The Graduate Program Office will contact the applicant with instructions.",
+  "pages": [
+   8,
+   9
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

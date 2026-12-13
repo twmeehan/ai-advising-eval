@@ -1,0 +1,313 @@
+{
+ "question": "I passed my PhD qualifying exam in March 2027 and filed my signed candidacy form that September. In December, my advisor and I confirmed three initial members with the ECE program, including my advisor. In May 2028 I added a fourth member for my proposal defense. Since May was still within a year of filing the form, do all four automatically carry over to my dissertation committee?",
+ "answer": "No. The one-year window runs from passing the qualifying exam (March 2027), not from filing the candidacy form, so it ended in March 2028. The three members confirmed in December, including your advisor, automatically become part of your dissertation committee after the proposal defense. The fourth member, added in May 2028, falls outside the window and does not carry over automatically. You may keep or change that member.",
+ "key_points": [
+  "The one-year window starts when the student passes the qualifying exam, not when the candidacy form is filed.",
+  "The three December members, including the advisor, automatically carry over.",
+  "The fourth member, added after the one-year window, does not automatically carry over and may be kept or changed."
+ ],
+ "evidence": [
+  {
+   "page": 22,
+   "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+   "found_pages": [
+    22
+   ]
+  },
+  {
+   "page": 22,
+   "quote": "This selection can\ninclude their primary research advisor",
+   "found_pages": [
+    22
+   ]
+  },
+  {
+   "page": 23,
+   "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense. However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+   "found_pages": [
+    23
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "4.3"
+ ],
+ "topic": "Initial committee carryover",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "PhD candidate",
+ "id": "q000544",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:39",
+ "source": {
+  "idea": {
+   "category": "Qualifying pass date and candidacy paperwork delay",
+   "theme": "A student passed the qualifying exam but filed the candidacy form months later and wants to work out when initial committee selections are due.",
+   "tests": "The candidacy form formalizes the status change, and the one-year committee selection deadline runs from passing the qualifying exam.",
+   "bank_sim": 0.7221
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student passed the qualifying exam but filed the candidacy form months later and wants to work out when initial commit",
+   "at": "2026-12-13T02:33:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000544",
+    "question": "I passed my PhD qualifying exam in March 2027 and filed my signed candidacy form that September. In December, my advisor and I confirmed three initial members with the ECE program, including my advisor. In May 2028 I added a fourth member for my proposal defense. Since May was still within a year of filing the form, do all four automatically carry over to my dissertation committee?",
+    "answer": "The three initial members you confirmed in December, including your advisor, automatically carry over after the proposal defense. The one-year window runs from the March qualifying exam pass, so the fourth member added the following May is an additional member you may keep or change.",
+    "key_points": [
+     "The one-year window starts when the student passes the qualifying exam.",
+     "The three December members, including the advisor, automatically carry over.",
+     "The student may keep or change the fourth member added in May."
+    ],
+    "evidence": [
+     {
+      "page": 22,
+      "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "This selection can\ninclude their primary research advisor",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense. However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "Initial committee carryover",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000544",
+     "answer": "No, not all four. The handbook says members confirmed by the end of the year after passing the qualifying exam automatically become part of the dissertation committee after the proposal defense. The year runs from the exam, not from filing the candidacy form. You passed in March 2027, so the window closed around March 2028. Your three December members carry over automatically. The fourth, added in May 2028, falls outside the window and is not automatic, though you may choose to keep that member on your dissertation committee.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "The question's premise (one year from filing the form) does not match the handbook, which counts from passing the exam. 'By the end of the year post-qualifying exam' is not defined precisely, so it could be read as 12 months or a calendar year. On either reading, May 2028 is outside the window, since March 2028 is 12 months and the calendar year after the exam ended in December 2027. The dissertation committee also has its own composition rules: at least four members, a chair who is a Full member of the ECE Graduate Faculty, at least one member from outside the ECE Graduate Faculty, and at least two core ECE faculty. Changes after formation need Graduate Director approval."
+    },
+    "fact_checker": {
+     "id": "q000544",
+     "my_answer": "No: the one-year window runs from passing the exam in March 2027, so the three members confirmed in December 2027 carry over automatically after the proposal defense, while the May 2028 addition is an additional member the student may keep or change.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor wording issue. 'By the end of the year post-qualifying exam' (p.23) is loosely phrased, but pp.22-23 also say 'within a year of passing' and 'at most a year post-exam'. Read together, these point to a 12-month window from the exam, which ended about March 2028, so the reference is defensible. The answer does not open with an explicit 'No', but it clearly conveys that the answer is no."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000544",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The reference answer never states that the May 2028 member falls outside the one-year window (March 2028), so it does not carry over automatically. The question asks whether all four carry over automatically, so the answer should address that directly. The answer's phrasing 'an additional member you may keep or change' is accurate but leaves the automatic-carryover question unresolved.",
+      "Key point 3 ('may keep or change') does not state the contrast with automatic carryover that the question turns on."
+     ],
+     "verdict": "revise",
+     "fix": "Revise the answer to: 'No, not automatically for the fourth member. The one-year window runs from the March 2027 qualifying exam pass and ends in March 2028, so the member added in May 2028 falls outside it. Only the three members confirmed within the window (including your advisor) automatically carry over to the dissertation committee. You may keep or change the fourth member.' Revise key point 3 to: 'The fourth member, added after the one-year window, does not automatically carry over and may be kept or changed.' Keep the question as written, including its false premise, since that is what tests the window's starting point.",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the reviewer's fix. The answer now opens with 'No' and corrects the false premise: the window runs from passing the qualifying exam, not from filing the form. It states that the one-year window closed in March 2028, so the May 2028 member does not carry over automatically. Key point 3 now states this contrast. The question is unchanged. All evidence quotes were re-verified as verb",
+   "at": "2026-12-13T02:37:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:39:21",
+   "version": {
+    "id": "q000544",
+    "question": "I passed my PhD qualifying exam in March 2027 and filed my signed candidacy form that September. In December, my advisor and I confirmed three initial members with the ECE program, including my advisor. In May 2028 I added a fourth member for my proposal defense. Since May was still within a year of filing the form, do all four automatically carry over to my dissertation committee?",
+    "answer": "No. The one-year window runs from passing the qualifying exam (March 2027), not from filing the candidacy form, so it ended in March 2028. The three members confirmed in December, including your advisor, automatically become part of your dissertation committee after the proposal defense. The fourth member, added in May 2028, falls outside the window and does not carry over automatically. You may keep or change that member.",
+    "key_points": [
+     "The one-year window starts when the student passes the qualifying exam, not when the candidacy form is filed.",
+     "The three December members, including the advisor, automatically carry over.",
+     "The fourth member, added after the one-year window, does not automatically carry over and may be kept or changed."
+    ],
+    "evidence": [
+     {
+      "page": 22,
+      "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "This selection can\ninclude their primary research advisor",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense. However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "Initial committee carryover",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000544",
+     "answer": "No, not all four carry over automatically. The handbook runs the one-year window from the date you passed the qualifying exam, not from filing the candidacy form. Members confirmed within a year of passing (March 2027 to March 2028) automatically join your dissertation committee after the proposal defense. Your three initial members, confirmed in December 2027, qualify. The fourth member, added in May 2028, falls after that window, so that member is not automatic. You keep discretion over whether to keep or change any additional members for the dissertation committee. Whoever is on it must meet the dissertation committee composition rules: at least 4 members, with a full-member advisor as chair, and at least one non-ECE-graduate-faculty member.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 'within a year of passing' (p.22) and also 'by the end of the year post-qualifying exam' (p.23). That wording could mean one year from the exam or the calendar year. Either way May 2028 misses the window. The handbook never ties the window to the candidacy-form filing date, so the asker's premise is wrong. The handbook's own pointer to the dissertation-committee procedure is a broken cross-reference."
+    },
+    "fact_checker": {
+     "id": "q000544",
+     "my_answer": "No. The window runs one year from passing the exam (March 2027 to March 2028), so the three December 2027 members carry over automatically, while the May 2028 addition does not and can be kept or changed at the student's discretion.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "p.23 says 'by the end of the year post-qualifying exam', which could be read as a calendar year. However, p.22 ('within a year of passing') and p.22-23 ('at most a year post-exam') fix the window at 12 months from the exam. The reference's reading is therefore well supported."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000544",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The premise that May 2028 was still within the window is a deliberate false belief, which is acceptable for a benchmark item. The answer correctly anchors the one-year window to passing the qualifying exam (Section 4.2.1), and the December members and the post-window member are handled per Section 4.3 and 4.4.1."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:39:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000544",
+   "answer": "No, not all four carry over automatically. The handbook runs the one-year window from the date you passed the qualifying exam, not from filing the candidacy form. Members confirmed within a year of passing (March 2027 to March 2028) automatically join your dissertation committee after the proposal defense. Your three initial members, confirmed in December 2027, qualify. The fourth member, added in May 2028, falls after that window, so that member is not automatic. You keep discretion over whether to keep or change any additional members for the dissertation committee. Whoever is on it must meet the dissertation committee composition rules: at least 4 members, with a full-member advisor as chair, and at least one non-ECE-graduate-faculty member.",
+   "pages": [
+    22,
+    23,
+    24
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says 'within a year of passing' (p.22) and also 'by the end of the year post-qualifying exam' (p.23). That wording could mean one year from the exam or the calendar year. Either way May 2028 misses the window. The handbook never ties the window to the candidacy-form filing date, so the asker's premise is wrong. The handbook's own pointer to the dissertation-committee procedure is a broken cross-reference."
+  },
+  "fact_checker": {
+   "id": "q000544",
+   "my_answer": "No. The window runs one year from passing the exam (March 2027 to March 2028), so the three December 2027 members carry over automatically, while the May 2028 addition does not and can be kept or changed at the student's discretion.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "p.23 says 'by the end of the year post-qualifying exam', which could be read as a calendar year. However, p.22 ('within a year of passing') and p.22-23 ('at most a year post-exam') fix the window at 12 months from the exam. The reference's reading is therefore well supported."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000544",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "The premise that May 2028 was still within the window is a deliberate false belief, which is acceptable for a benchmark item. The answer correctly anchors the one-year window to passing the qualifying exam (Section 4.2.1), and the December members and the post-window member are handled per Section 4.3 and 4.4.1."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD dissertation committee formation timeline",
+  "theme": "Determining which committee members carry over automatically to the dissertation committee based on the one-year window from the qualifying exam.",
+  "tests": "Within a year of passing the PhD qualifying exam (not from filing candidacy form) students must confirm at least three committee members, which can include the advisor; members confirmed by the end of that year automatically join the dissertation committee after the proposal defense; later-added members do not carry over automatically, and students may keep or change additional members.",
+  "skill": "combine two rules",
+  "text": "PhD dissertation committee formation timeline. Determining which committee members carry over automatically to the dissertation committee based on the one-year window from the qualifying exam. Tests: Within a year of passing the PhD qualifying exam (not from filing candidacy form) students must confirm at least three committee members, which can include the advisor; members confirmed by the end of that year automatically join the dissertation committee after the proposal defense; later-added members do not carry over automatically, and students may keep or change additional members. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000544",
+  "my_answer": "No. The one-year window runs from passing the qualifying exam (March 2027), not from filing the candidacy form, so it ended in March 2028. The three members confirmed in December 2027, including the advisor, automatically join the dissertation committee after the proposal defense. The May 2028 addition is outside the window, so it does not carry over automatically; the student may keep or change that member.",
+  "pages": [
+   22,
+   23
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

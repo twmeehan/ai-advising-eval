@@ -1,0 +1,233 @@
+{
+ "question": "I’m finishing my second year as a pre-qualifying ECE PhD student. My Special Problems project produced results I can present at my qualifying exam, but the professor who supervised it has agreed only to supervise the course. I don’t have another advisor. Does completing the project satisfy the two-year dissertation advisor requirement for academic standing?",
+ "answer": "No. Special Problems provides supervised research preparation for the qualifying exam. You still need to secure a dissertation advisor, and reaching two years without one automatically places you on academic probation.",
+ "key_points": [
+  "Special Problems supervision is qualifying-exam preparation and does not by itself establish a dissertation advisor.",
+  "A pre-qualifying PhD student without a dissertation advisor after two years is automatically placed on academic probation."
+ ],
+ "evidence": [
+  {
+   "page": 20,
+   "quote": "In the absence of a research advisor, students must register for “Special\nProblems” in their second doctoral year.",
+   "found_pages": [
+    20
+   ]
+  },
+  {
+   "page": 20,
+   "quote": "This allows them to initiate research under a faculty member’s\nsupervision in their chosen area of research, effectively preparing them for the PhD qualifying exam.",
+   "found_pages": [
+    20
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "A pre-qualifying PhD student spending two years without securing a dissertation advisor.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "8.4"
+ ],
+ "topic": "Research supervision and advising",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "second-year pre-qualifying PhD student",
+ "id": "q000636",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "PhD research supervision before advisor selection",
+   "theme": "A second-year PhD student completes a productive Special Problems project with a faculty supervisor who has made no commitment to serve as their dissertation advisor.",
+   "tests": "Special Problems provides supervised research preparation for second-year students without an advisor. Securing a dissertation advisor within two years is a separate academic-standing requirement.",
+   "bank_sim": 0.8215
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A second-year PhD student completes a productive Special Problems project with a faculty supervisor who has made no comm",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000636",
+    "question": "I’m finishing my second year as a pre-qualifying ECE PhD student. My Special Problems project produced results I can present at my qualifying exam, but the professor who supervised it has agreed only to supervise the course. I don’t have another advisor. Does completing the project satisfy the two-year dissertation advisor requirement for academic standing?",
+    "answer": "No. Special Problems provides supervised research preparation for the qualifying exam. You still need to secure a dissertation advisor, and reaching two years without one automatically places you on academic probation.",
+    "key_points": [
+     "Special Problems supervision is qualifying-exam preparation and does not by itself establish a dissertation advisor.",
+     "A pre-qualifying PhD student without a dissertation advisor after two years is automatically placed on academic probation."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "In the absence of a research advisor, students must register for “Special\nProblems” in their second doctoral year.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 20,
+      "quote": "This allows them to initiate research under a faculty member’s\nsupervision in their chosen area of research, effectively preparing them for the PhD qualifying exam.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "A pre-qualifying PhD student spending two years without securing a dissertation advisor.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "8.4"
+    ],
+    "topic": "Research supervision and advising",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "second-year pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000636",
+     "answer": "No. The handbook doesn't treat a Special Problems project as securing an advisor. Special Problems is described as a way to start research under a faculty member when you have no research advisor. A professor who agreed only to supervise the course isn't an advisor. If you have no research advisor by the end of your first two years, you're placed on academic probation. Secure an actual advisor (the qualifying exam also requires the name of the faculty member overseeing the research).",
+     "pages": [
+      20,
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Section 8 says 'research advisor' and Section 8.4 says 'dissertation advisor'. The handbook does not define when a course supervisor becomes an advisor, so whether a particular arrangement counts is not explicitly settled."
+    },
+    "fact_checker": {
+     "id": "q000636",
+     "my_answer": "No: Special Problems is the route for students without a research advisor, and a pre-qualifying PhD student who goes two years without a dissertation advisor is automatically placed on academic probation.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 8 (p.27) says 'research advisor' while 8.4 (p.29) says 'dissertation advisor'. This does not change the outcome: a course-only supervisor is neither, since p.20 prescribes Special Problems precisely 'in the absence of a research advisor'."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000636",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The first key point ('does not by itself establish a dissertation advisor') is an inference. The handbook presents Special Problems as the route for students without an advisor in their second year and does not say whether that supervision can ever become an advisorship. The question's premise that the professor agreed only to supervise the course is what carries the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:52:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000636",
+   "answer": "No. The handbook doesn't treat a Special Problems project as securing an advisor. Special Problems is described as a way to start research under a faculty member when you have no research advisor. A professor who agreed only to supervise the course isn't an advisor. If you have no research advisor by the end of your first two years, you're placed on academic probation. Secure an actual advisor (the qualifying exam also requires the name of the faculty member overseeing the research).",
+   "pages": [
+    20,
+    27,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "Section 8 says 'research advisor' and Section 8.4 says 'dissertation advisor'. The handbook does not define when a course supervisor becomes an advisor, so whether a particular arrangement counts is not explicitly settled."
+  },
+  "fact_checker": {
+   "id": "q000636",
+   "my_answer": "No: Special Problems is the route for students without a research advisor, and a pre-qualifying PhD student who goes two years without a dissertation advisor is automatically placed on academic probation.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Section 8 (p.27) says 'research advisor' while 8.4 (p.29) says 'dissertation advisor'. This does not change the outcome: a course-only supervisor is neither, since p.20 prescribes Special Problems precisely 'in the absence of a research advisor'."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000636",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The first key point ('does not by itself establish a dissertation advisor') is an inference. The handbook presents Special Problems as the route for students without an advisor in their second year and does not say whether that supervision can ever become an advisorship. The question's premise that the professor agreed only to supervise the course is what carries the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD pre-qualifying advisor requirement and academic probation",
+  "theme": "Whether Special Problems supervision counts as having a dissertation advisor to avoid academic probation.",
+  "tests": "Special Problems in the second doctoral year is for initiating research and preparing for the qualifying exam when there is no research advisor. A pre-qualifying PhD student with no dissertation advisor after two years is automatically placed on academic probation.",
+  "skill": "apply a rule to a case",
+  "text": "PhD pre-qualifying advisor requirement and academic probation. Whether Special Problems supervision counts as having a dissertation advisor to avoid academic probation. Tests: Special Problems in the second doctoral year is for initiating research and preparing for the qualifying exam when there is no research advisor. A pre-qualifying PhD student with no dissertation advisor after two years is automatically placed on academic probation. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000636",
+  "my_answer": "No. The handbook requires Special Problems registration in the second year precisely 'in the absence of a research advisor', as preparation for the qualifying exam. Supervising the course is not the same as being your dissertation advisor, especially since this professor declined to take that role. A pre-qualifying PhD student who spends two years without securing a dissertation advisor is automatically placed on academic probation.",
+  "pages": [
+   20,
+   27,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

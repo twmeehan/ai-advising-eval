@@ -1,0 +1,602 @@
+{
+ "question": "I'm an F-1 MS student (non-thesis) who has finished two full semesters with decent grades. I still have one Incomplete from last semester that I haven't resolved. A company wants me for a fall internship, and my advisor agrees it can become my technical paper. Can I apply for CPT right now?",
+ "answer": "Not safely; resolve the Incomplete first. Section 8.2 says students with IN grades are not eligible for practical training, and the handbook classifies CPT as practical training. Appendix G.2.2 does allow one Incomplete from the immediately preceding semester, but that allowance is written only for OPT and conflicts with 8.2. So the conservative reading is that your unresolved Incomplete bars CPT until you resolve it.",
+ "key_points": [
+  "Under Section 8.2, the unresolved Incomplete makes the student ineligible for CPT (the conservative reading, given the OPT-only allowance)",
+  "CPT is a form of practical training",
+  "The one-Incomplete allowance in Appendix G.2.2 is stated only for OPT and conflicts with Section 8.2",
+  "The student should resolve the Incomplete before applying"
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus employment opportunities to further their expertise or broaden their knowledge in their respective fields of study.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one “Incomplete” grade, granted it is from the immediately preceding semester.",
+   "found_pages": [
+    59
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "Appendix G.2",
+  "Appendix G.2.2"
+ ],
+ "topic": "CPT with Incomplete grade",
+ "question_type": "scenario",
+ "difficulty": "hard",
+ "persona": "international non-thesis MS student",
+ "id": "q000425",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T00:37:00",
+ "source": {
+  "idea": {
+   "category": "International practical training and Incomplete grades",
+   "theme": "Whether an F-1 MS student with an outstanding Incomplete grade can apply for Curricular Practical Training.",
+   "tests": "Students with Incomplete grades are not eligible for practical training; CPT requires two completed semesters in the department, satisfactory progress, and a collaborative project tied to the thesis, technical paper or dissertation.",
+   "bank_sim": 0.8302
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an F-1 MS student with an outstanding Incomplete grade can apply for Curricular Practical Training.",
+   "at": "2026-12-13T00:37:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T00:38:43",
+   "version": {
+    "id": "q000425",
+    "question": "I'm an F-1 MS student (non-thesis) who has finished two full semesters with decent grades. I still have one Incomplete from last semester that I haven't resolved. A company wants me for a fall internship, and my advisor agrees it can become my technical paper. Can I apply for CPT right now?",
+    "answer": "No. Students with an Incomplete (IN) grade are not eligible for practical training, so you can't pursue CPT while the Incomplete is outstanding. Having two semesters done and an advisor-backed project is not enough on its own.",
+    "key_points": [
+     "Students with IN grades are not eligible for practical training",
+     "You cannot apply for CPT while the Incomplete is unresolved, even though the two-semester and project conditions are otherwise met"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT with Incomplete grade",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "international non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000425",
+     "answer": "Not right now. Section 8.2 says students with an Incomplete (IN) grade are not eligible for for-credit internships or practical training, and CPT is practical training. Resolve the Incomplete first (it must be cleared within one semester of the original term), then apply. You otherwise appear to meet the CPT criteria: you have two completed semesters, the project is tied to your technical paper, and as a non-thesis student you must write a technical report on the CPT work. Because you would register for 1-3 credits of 16:332:601/602, the for-credit internship rules also apply. Those require full-time enrollment, a GPA of at least 3.0, a full-time internship of at least 10 weeks, and pre-approval by the Graduate Program Office. Apply with the ECE CPT Request Form, sent to the Graduate Director, then through Rutgers Global. Allow 10-15 working days for processing plus 3 weeks for internship approval.",
+     "pages": [
+      28,
+      14,
+      58,
+      59,
+      6
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is in tension on Incompletes. The CPT eligibility list (p.58) does not mention INs, and the OPT section (p.59) allows one IN if it is from the immediately preceding semester. Section 8.2 (p.28) says students with IN grades are ineligible for practical training generally. I applied the general rule in 8.2 to CPT, but an advisor could read the OPT exception as applying here. Whether CPT counts as 'practical training' under 8.2 is also an inference. The question also does not say whether 'decent grades' means GPA of 3.0 or higher."
+    },
+    "fact_checker": {
+     "id": "q000425",
+     "my_answer": "No. Section 8.2 makes students with IN grades ineligible for practical training and for-credit internships (p.28). An MS student doing CPT in the fall must register for 1-3 credits of 332:601/602 as a for-credit internship (p.59), which the IN also bars, so the Incomplete must be resolved first.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook is in tension on Incompletes and practical training. Section 8.2 (p.28) says IN grades make students ineligible for practical training. The OPT section (p.59) allows 'no more than one Incomplete grade, granted it is from the immediately preceding semester', which matches this asker's situation exactly. The answer rests only on the general 8.2 rule, which a reader could challenge by analogy to OPT. The robust ground is that fall CPT for MS students must be registered as a For-Credit Internship (p.59), and 8.2 bars IN students from for-credit internships with no exception."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Add to the answer: 'Also, fall CPT for MS students must be registered as a for-credit internship (1-3 credits of 332:601/602), and students with IN grades are ineligible for for-credit internships.' Add a key point to the same effect. Add evidence from p.59: 'This registration is categorized as a For-Credit Internship.' Keep the answer under 80 words."
+    },
+    "quality": {
+     "id": "q000425",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The reference answer states a blanket rule ('not eligible for practical training'). Section 8.2 says IN students are ineligible for 'practical training', but Appendix G.2.2 allows OPT with no more than one IN from the immediately preceding semester. The handbook is in tension here and the answer papers over it.",
+      "The question is about CPT, so the answer should be scoped to CPT and should note the OPT allowance instead of ignoring it.",
+      "The Incomplete is from the immediately preceding semester, which is a relevant detail. The answer is still correct for CPT because the Section 8.2 bar applies while the IN is outstanding."
+     ],
+     "verdict": "revise",
+     "fix": "Scope the answer to CPT. Replace the first key point with: 'Under Section 8.2, students with an outstanding IN grade are not eligible for practical training, which applies to CPT.' Replace the answer's blanket statement with: 'No. Section 8.2 says students with Incomplete grades are not eligible for practical training, so CPT cannot be approved while the Incomplete is outstanding, even though the two-semester and advisor-backed project conditions are otherwise met.' Add one sentence to the answer or a key point noting the tension: 'Appendix G.2.2 allows OPT with no more than one IN from the immediately preceding semester, so the 8.2 bar should not be stated as covering all practical training without that caveat.'",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Scoped the answer to CPT. Added the stronger second basis: fall CPT for MS students must be registered as a for-credit internship, and Section 8.2 bars IN students from for-credit internships. Stated the handbook tension openly instead of papering over it: the OPT section allows one IN from the immediately preceding semester, but that allowance is stated only for OPT. Added a matching key",
+   "at": "2026-12-13T00:39:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T00:40:06",
+   "version": {
+    "id": "q000425",
+    "question": "I'm an F-1 MS student (non-thesis) who has finished two full semesters with decent grades. I still have one Incomplete from last semester that I haven't resolved. A company wants me for a fall internship, and my advisor agrees it can become my technical paper. Can I apply for CPT right now?",
+    "answer": "No, not while the Incomplete is outstanding. Section 8.2 makes students with IN grades ineligible for practical training and for-credit internships. Fall CPT for MS students must be registered as a for-credit internship (1–3 credits of 332:601/602). The handbook's OPT section does allow one IN from the immediately preceding semester, but that allowance is stated only for OPT, not CPT. Resolve the Incomplete first.",
+    "key_points": [
+     "You cannot get CPT while the Incomplete is unresolved",
+     "Section 8.2: students with IN grades are ineligible for practical training and for-credit internships",
+     "Fall CPT for MS students must be registered as a for-credit internship (1–3 credits of 332:601/602)"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "If participating in CPT during the fall or spring semesters, or engaging in CPT during summer with an intention to register for non-zero credits, students must register for 1 to 3 credits of either 16:332:601 or 16:332:602 (Special Problems)",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "This registration is categorized as a For-Credit Internship.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one “Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "3.5",
+     "Appendix G.2.1",
+     "Appendix G.2.2"
+    ],
+    "topic": "CPT with Incomplete grade",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "international non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000425",
+     "answer": "No, not right now. You meet the CPT criteria on paper: two semesters completed with satisfactory progress, an advisor-supported collaborative project that feeds the technical paper, and a non-thesis MS status. But Sec 8.2 says students with Incomplete (IN) grades are not eligible for for-credit internships and practical training. Resolve the Incomplete first. The Incomplete should be cleared within one semester of the original term in any case. Once it is cleared, the steps are: submit the ECE CPT Request Form, with advisor and company letters, to the Graduate Director. After the Director confirms, apply through Rutgers Global. Also plan for the following: you must be registered full-time (at least 9 credits in fall); non-thesis MS students register for 1-3 credits of 332:601/602, which requires the For-Credit Internship approval before the start (allow about 3 weeks), or for 0 credits under 332:844; and you must write a technical report on the CPT work. Allow 10-15 working days for processing.",
+     "pages": [
+      28,
+      58,
+      59,
+      14,
+      15
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is inconsistent on Incompletes. The CPT eligibility list (Sec G.2.1) does not mention Incompletes. The OPT section allows one Incomplete if it is from the immediately preceding semester. Sec 8.2 broadly bars practical training for anyone with an IN. I applied 8.2 as the general rule, but a reading that follows only the CPT criteria would allow the application. The question is also unclear about whether the single Incomplete is from the immediately preceding semester, and about whether the internship is for credit or a 0-credit CPT. The For-Credit Internship rules (full-time, at least 10 weeks, GPA 3.0 or higher) would apply to the credit route."
+    },
+    "fact_checker": {
+     "id": "q000425",
+     "my_answer": "No. Fall CPT for an MS student must be registered as a for-credit internship (1–3 credits of 332:601/602), and Sec 8.2 makes students with an IN grade ineligible for for-credit internships and practical training. The student needs to resolve the Incomplete first.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook is inconsistent on Incompletes and practical training. Sec 8.2 bars practical training for students with IN grades, while the OPT section (p.59) allows one IN from the immediately preceding semester. The conclusion here does not depend on that conflict: fall CPT for MS students is categorized as a For-Credit Internship (p.59), and Sec 8.2 explicitly bars for-credit internships for students with IN grades. The answer also correctly limits the OPT allowance to OPT."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000425",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Key point 3 (fall CPT must be registered as a for-credit internship with 1-3 credits of 332:601/602) does not bear on the yes/no question of whether CPT can be applied for now. It goes beyond what is asked, so it should be removed from key_points and from the answer.",
+      "The explanation of the OPT one-Incomplete allowance is useful for showing the tension in the handbook, but it is extra beyond the core answer.",
+      "The question bundles several distractors (technical paper, decent grades, two full semesters). They are acceptable for a hard item but add length."
+     ],
+     "verdict": "revise",
+     "fix": "Remove key point 3 and the sentence on fall registration as a for-credit internship from both the answer and key_points. Keep key point 1 (no CPT while the Incomplete is unresolved) and key point 2 (Section 8.2 makes IN-grade students ineligible for practical training and for-credit internships). Keep the OPT contrast as a single sentence, if desired. Keep the answer under about 80 words.",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the fall-registration-as-for-credit-internship point from the answer, key_points, and evidence, and dropped Section 3.5, as the reviewer asked. The answer now rests directly on Section 8.2, which bars IN-grade students from practical training. I added the p.58 quote showing that CPT counts as 'Practical Training'. The OPT one-Incomplete contrast is kept as a single sentence so the",
+   "at": "2026-12-13T00:40:47"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T00:42:15",
+   "version": {
+    "id": "q000425",
+    "question": "I'm an F-1 MS student (non-thesis) who has finished two full semesters with decent grades. I still have one Incomplete from last semester that I haven't resolved. A company wants me for a fall internship, and my advisor agrees it can become my technical paper. Can I apply for CPT right now?",
+    "answer": "No, not while the Incomplete is unresolved. Section 8.2 says students with IN grades are not eligible for practical training, and CPT is practical training, so resolve the Incomplete first. The handbook allows one Incomplete from the immediately preceding semester only for OPT, not for CPT.",
+    "key_points": [
+     "You cannot get CPT while the Incomplete is unresolved",
+     "Section 8.2: students with IN grades are ineligible for practical training (and for-credit internships)"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus employment opportunities to further their expertise or broaden their knowledge in their respective fields of study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one “Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.1",
+     "Appendix G.2.2"
+    ],
+    "topic": "CPT with Incomplete grade",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "international non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000425",
+     "answer": "Not right now. Resolve the Incomplete first, then apply. Section 8.2 says students with IN grades are not eligible for for-credit internships and practical training, and CPT is practical training. Your other CPT criteria look met: you have completed two semesters with satisfactory progress, and your advisor and the company can run a collaborative project that is integral to your MS technical paper. As a non-thesis MS student you must also write a technical report on the CPT work for review by your advisor and the Graduate Director. Once the IN is cleared, submit the ECE CPT Request Form with all signatures to the Graduate Director. After the Director confirms, apply through Rutgers Global. The advisor's letter must define the project and the company's letter must match it. Plan for 10-15 working days of processing. For fall or spring CPT you must be full-time (9 credits), including 1-3 credits of 16:332:601/602 under the for-credit internship rules (pre-approved, full-time, at least 10 weeks, 3-week approval lead time). The IN must be resolved within one semester of the original, so clear it now.",
+     "pages": [
+      28,
+      58,
+      59,
+      14,
+      15
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is in tension here. Section 8.2 blanket-bars students with IN grades from 'practical training', but the CPT section (G.2.1) lists no IN condition. Only the OPT section (G.2.2) allows one Incomplete if it is from the immediately preceding semester. That exception is written for OPT, not CPT, so I did not extend it to CPT. If the office applied the OPT rule to CPT, your single IN from last semester might be acceptable, so confirm with the Graduate Program Office. The question also does not say which semester the 'fall' internship is. Today is Dec 2026, so this presumably means next fall. It does not say whether the internship would be for credit either. Registration requirements differ by term, and a fall CPT needs 9 credits. Separately, the handbook says Rutgers Global makes the final CPT approval."
+    },
+    "fact_checker": {
+     "id": "q000425",
+     "my_answer": "No, not while the Incomplete is unresolved. Section 8.2 makes students with IN grades ineligible for practical training and for-credit internships, and an MS student's fall CPT must be registered as a for-credit internship (601/602), so the student must resolve the IN first.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'The handbook allows one Incomplete from the immediately preceding semester only for OPT' presents G.2.2 (p.59) as a settled allowance. It actually conflicts with Section 8.2 (p.28), which bars students with IN grades from all 'practical training', OPT included. Stating the allowance without noting the conflict papers over a handbook inconsistency. It is also outside the question, which asks only about CPT."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The strongest support is missing. For a fall CPT, G.2.1 (p.59) requires MS students to register for 1-3 credits of 16:332:601/602, and 'This registration is categorized as a For-Credit Internship.' Section 8.2 explicitly makes students with IN grades ineligible for for-credit internships, so the bar applies twice over and does not depend on reading CPT as 'practical training' alone.",
+      "The handbook is internally inconsistent on IN grades and practical training (8.2 vs. G.2.2 OPT). Only the OPT side is in tension; the CPT conclusion still stands."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the reference answer with: 'No, not while the Incomplete is unresolved. Section 8.2 says students with IN grades are not eligible for for-credit internships and practical training. CPT is practical training, and a fall CPT for an MS student must be registered as 1–3 credits of 16:332:601/602, which counts as a For-Credit Internship. Resolve the Incomplete first, then apply.' Delete the OPT sentence. Add a key point: 'Fall CPT for MS students is registered as a for-credit internship, which IN grades also bar.' Add evidence p.59: 'This registration is categorized as a For-Credit Internship.' Drop the p.59 OPT quote."
+    },
+    "quality": {
+     "id": "q000425",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The answer states that the handbook allows one Incomplete 'only for OPT, not for CPT', but that is an inference. Section 8.2 bars all practical training for students with IN grades, while Appendix G.2.2 permits one preceding-semester Incomplete for OPT. The handbook's own rules are in tension, and the answer papers over this instead of flagging it. The answer also omits that CPT is registered as a for-credit internship (G.2.1), which 8.2 also bars."
+     ],
+     "verdict": "revise",
+     "fix": "Replace the second sentence of the answer with: 'Section 8.2 bars students with IN grades from practical training and for-credit internships. CPT is registered as a for-credit internship (Appendix G.2.1). Appendix G.2.2 allows one preceding-semester Incomplete for OPT, but the handbook does not extend that allowance to CPT, so confirm with Rutgers Global.' Keep key point 1 and key point 2, and add the tension to the reference.",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers' issues are addressed. I added the strongest support: fall CPT for MS students must be registered as 1–3 credits of 601/602, and the handbook categorizes that as a For-Credit Internship, which 8.2 also bars (key point and p.59 quotes added). I replaced the OPT claim that papered over the conflict with a brief, factual statement. The one-Incomplete allowance in G.2.2 is writ",
+   "at": "2026-12-13T00:42:48"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T00:43:40",
+   "version": {
+    "id": "q000425",
+    "question": "I'm an F-1 MS student (non-thesis) who has finished two full semesters with decent grades. I still have one Incomplete from last semester that I haven't resolved. A company wants me for a fall internship, and my advisor agrees it can become my technical paper. Can I apply for CPT right now?",
+    "answer": "No, not while the Incomplete is unresolved. Section 8.2 makes students with IN grades ineligible for for-credit internships and practical training. CPT is practical training. A fall CPT for an MS student must also be registered as 1–3 credits of 16:332:601/602, which is categorized as a For-Credit Internship. The one-Incomplete allowance in Appendix G.2.2 is written only for OPT, and it conflicts with 8.2. Resolve the Incomplete first, then apply.",
+    "key_points": [
+     "You cannot get CPT while the Incomplete is unresolved",
+     "Section 8.2: students with IN grades are ineligible for practical training and for-credit internships",
+     "Fall CPT for MS students is registered as a for-credit internship (601/602), which IN grades also bar"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus employment opportunities to further their expertise or broaden their knowledge in their respective fields of study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "students must register for 1 to 3 credits of either 16:332:601 or 16:332:602 (Special Problems) with a faculty member’s approval.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "This registration is categorized as a For-Credit Internship.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one “Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.1",
+     "Appendix G.2.2"
+    ],
+    "topic": "CPT with Incomplete grade",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "international non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000425",
+     "answer": "Not right now. CPT eligibility requires two completed semesters and satisfactory progress, plus a collaborative advisor/company project that forms part of the technical paper, and a technical report for non-thesis MS students, so those parts look met. But Incomplete grades block practical training: students with IN grades are not eligible for for-credit internships and practical training (p.28), and the OPT section allows at most one Incomplete only if from the immediately preceding semester. Resolve the Incomplete first. Also plan for MS registration (1-3 credits of 601/602 or 0-credit 844) and the 3-week/10-15 working day processing times.",
+     "pages": [
+      28,
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The 'one Incomplete from the preceding semester' allowance is stated in the OPT section only, not CPT; the p.28 blanket ban on practical training with IN grades appears to conflict with that allowance. Under the p.28 blanket rule CPT is blocked; the CPT section itself doesn't mention Incompletes. Also a fall internship needs 9 credits during fall unless the credits are internship credits, and 'decent grades' vs. satisfactory progress is not defined."
+    },
+    "fact_checker": {
+     "id": "q000425",
+     "my_answer": "No: Section 8.2 makes students with any IN grade ineligible for practical training and for-credit internships, and a fall CPT for an MS student must be registered as a For-Credit Internship (1–3 credits of 16:332:601/602), so the Incomplete must be resolved first.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook is inconsistent between p.28 (8.2: any IN grade bars practical training) and p.59 (G.2.2: OPT allows up to one Incomplete from the immediately preceding semester). The reference answer names this conflict and correctly limits the allowance to OPT. The CPT section (G.2.1) says nothing about Incompletes. Even so, the outcome for this asker is clear on a separate ground: fall CPT for an MS student is categorized as a For-Credit Internship (p.59), and 8.2 bars for-credit internships for students with IN grades, independent of the OPT tension."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000425",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The reference answer runs to roughly 100 words, above the roughly 80-word limit.",
+      "Key point 3 (fall CPT must be registered as 601/602 for-credit internship) goes beyond what the question asks, which is whether CPT is possible now.",
+      "Key point 1 says flatly 'You cannot get CPT.' The answer itself notes that Appendix G.2.2's one-Incomplete allowance conflicts with Section 8.2. The flat wording overstates certainty; the defensible conclusion is the conservative reading that 8.2 bars CPT while the IN is unresolved.",
+      "The item is valuable: it tests a real internal inconsistency in the handbook."
+     ],
+     "verdict": "revise",
+     "fix": "Shorten the reference answer to about 80 words or fewer. Keep the Section 8.2 bar, note that CPT is practical training, and note that the one-Incomplete allowance in Appendix G.2.2 is written only for OPT and conflicts with 8.2. Recommend resolving the Incomplete before applying. Remove the 601/602 registration sentence and key point 3. Reword key point 1 to: 'Under Section 8.2, the unresolved Incomplete makes the student ineligible for CPT (the conservative reading, given the OPT-only allowance).'",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Shortened the answer to under 80 words. Removed the 601/602 for-credit-internship registration sentence, its evidence quotes, key point 3, and section G.2.1. Reworded key point 1 to the conservative reading the reviewer requested, and added a key point on the OPT-only allowance that conflicts with Section 8.2.",
+   "at": "2026-12-13T00:44:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T00:44:36",
+   "version": {
+    "id": "q000425",
+    "question": "I'm an F-1 MS student (non-thesis) who has finished two full semesters with decent grades. I still have one Incomplete from last semester that I haven't resolved. A company wants me for a fall internship, and my advisor agrees it can become my technical paper. Can I apply for CPT right now?",
+    "answer": "Not safely; resolve the Incomplete first. Section 8.2 says students with IN grades are not eligible for practical training, and the handbook classifies CPT as practical training. Appendix G.2.2 does allow one Incomplete from the immediately preceding semester, but that allowance is written only for OPT and conflicts with 8.2. So the conservative reading is that your unresolved Incomplete bars CPT until you resolve it.",
+    "key_points": [
+     "Under Section 8.2, the unresolved Incomplete makes the student ineligible for CPT (the conservative reading, given the OPT-only allowance)",
+     "CPT is a form of practical training",
+     "The one-Incomplete allowance in Appendix G.2.2 is stated only for OPT and conflicts with Section 8.2",
+     "The student should resolve the Incomplete before applying"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus employment opportunities to further their expertise or broaden their knowledge in their respective fields of study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one “Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.2"
+    ],
+    "topic": "CPT with Incomplete grade",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "international non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000425",
+     "answer": "No, not yet. Section 8.2 says students with Incomplete grades are not eligible for for-credit internships or practical training, and CPT is practical training. Resolve the Incomplete first. Once it is cleared, you meet the two-semester and satisfactory-progress criteria, and the collaborative project can feed your MS technical paper. You must then write a technical report on the CPT work, which your advisor and the Graduate Director review. For a fall CPT you need 9 credits, including 1-3 credits of 16:332:601/602 as a for-credit internship. That internship needs a 3.0 GPA, a full-time position of at least 10 weeks, and pre-approval about 3 weeks ahead. Apply in two steps: submit the ECE CPT Request Form to the Graduate Director, then apply through Rutgers Global. Allow 10-15 working days for processing.",
+     "pages": [
+      28,
+      58,
+      59,
+      14,
+      15
+     ],
+     "confidence": "medium",
+     "notes": "Tension in the handbook: the CPT criteria in G.2.1 say nothing about Incompletes, and the OPT criteria (p59) tolerate one Incomplete from the immediately preceding semester. Section 8.2 is a blanket bar for any student with an Incomplete, so I applied it to CPT. Your Incomplete is from last semester and the handbook is unclear whether a single one is tolerated for CPT. I also assumed your GPA is at least 3.0, since 'decent grades' is vague. The handbook says an Incomplete must be resolved within one semester after the original semester, and an unresolved one can be converted to a Permanent Incomplete (PIN)."
+    },
+    "fact_checker": {
+     "id": "q000425",
+     "my_answer": "No. A fall CPT for an MS student must be registered as 1-3 credits of Special Problems, which counts as a For-Credit Internship (G.2.1, p.59). Section 8.2 (p.28) makes students with IN grades ineligible for both for-credit internships and practical training, so the student must resolve the Incomplete first.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference answer's hedged framing is unnecessary: 'Not safely', 'the conservative reading', and key point 1's parenthetical. For this asker the handbook is not ambiguous. G.2.1 (p.59) requires an MS student doing fall CPT to register 1-3 credits of 16:332:601/602, which it categorizes as a For-Credit Internship. Section 8.2 (p.28) explicitly bars students with IN grades from for-credit internships, as well as from practical training.",
+      "Calling the OPT allowance a conflict that bears on this question is misleading. The one-Incomplete allowance in G.2.2 (p.59) applies only to OPT. The CPT criteria in G.2.1 do not mention Incompletes. The OPT/8.2 tension therefore does not create real doubt about CPT."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The reference answer leaves out the decisive route. Fall CPT for an MS student must be a for-credit internship registration (G.2.1, p.59), and 8.2 independently bars for-credit internships for students with IN grades."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'No, resolve the Incomplete first. Section 8.2 says students with IN grades are not eligible for for-credit internships or practical training. CPT is practical training, and a fall CPT for an MS student must be registered as 1-3 credits of Special Problems, which counts as a For-Credit Internship (Appendix G.2.1). The one-Incomplete allowance in G.2.2 applies only to OPT.' Change key points to: (1) Under Section 8.2 the unresolved Incomplete makes the student ineligible; (2) CPT is practical training; (3) fall CPT for MS students is registered as a For-Credit Internship (Special Problems 601/602), which 8.2 also bars; (4) the G.2.2 one-Incomplete allowance is OPT-only and does not apply to CPT; (5) resolve the Incomplete before applying. Add evidence quotes from p.59: 'If participating in CPT during the fall or spring semesters' and 'This registration is categorized as a For-Credit Internship.'"
+    },
+    "quality": {
+     "id": "q000425",
+     "scores": {
+      "clarity": 3,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The handbook is in genuine tension (Section 8.2 bars IN holders from practical training; Appendix G.2.2 allows one IN from the preceding semester, but only for OPT). The reference answer handles this by stating the conservative reading, which is appropriate but is a judgment rather than a single fixed rule.",
+      "The question does not say whether the Incomplete is still inside the one-semester resolution window of Section 8.2, so the timing is slightly open. The answer does not address this.",
+      "Key point 1 includes a parenthetical judgment ('the conservative reading'), which makes the expected verdict less crisp to grade."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-13T00:44:36"
+  }
+ ],
+ "updated": "2026-12-13T00:44:36",
+ "reviews": {
+  "solver": {
+   "id": "q000425",
+   "answer": "No, not yet. Section 8.2 says students with Incomplete grades are not eligible for for-credit internships or practical training, and CPT is practical training. Resolve the Incomplete first. Once it is cleared, you meet the two-semester and satisfactory-progress criteria, and the collaborative project can feed your MS technical paper. You must then write a technical report on the CPT work, which your advisor and the Graduate Director review. For a fall CPT you need 9 credits, including 1-3 credits of 16:332:601/602 as a for-credit internship. That internship needs a 3.0 GPA, a full-time position of at least 10 weeks, and pre-approval about 3 weeks ahead. Apply in two steps: submit the ECE CPT Request Form to the Graduate Director, then apply through Rutgers Global. Allow 10-15 working days for processing.",
+   "pages": [
+    28,
+    58,
+    59,
+    14,
+    15
+   ],
+   "confidence": "medium",
+   "notes": "Tension in the handbook: the CPT criteria in G.2.1 say nothing about Incompletes, and the OPT criteria (p59) tolerate one Incomplete from the immediately preceding semester. Section 8.2 is a blanket bar for any student with an Incomplete, so I applied it to CPT. Your Incomplete is from last semester and the handbook is unclear whether a single one is tolerated for CPT. I also assumed your GPA is at least 3.0, since 'decent grades' is vague. The handbook says an Incomplete must be resolved within one semester after the original semester, and an unresolved one can be converted to a Permanent Incomplete (PIN)."
+  },
+  "fact_checker": {
+   "id": "q000425",
+   "my_answer": "No. A fall CPT for an MS student must be registered as 1-3 credits of Special Problems, which counts as a For-Credit Internship (G.2.1, p.59). Section 8.2 (p.28) makes students with IN grades ineligible for both for-credit internships and practical training, so the student must resolve the Incomplete first.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference answer's hedged framing is unnecessary: 'Not safely', 'the conservative reading', and key point 1's parenthetical. For this asker the handbook is not ambiguous. G.2.1 (p.59) requires an MS student doing fall CPT to register 1-3 credits of 16:332:601/602, which it categorizes as a For-Credit Internship. Section 8.2 (p.28) explicitly bars students with IN grades from for-credit internships, as well as from practical training.",
+    "Calling the OPT allowance a conflict that bears on this question is misleading. The one-Incomplete allowance in G.2.2 (p.59) applies only to OPT. The CPT criteria in G.2.1 do not mention Incompletes. The OPT/8.2 tension therefore does not create real doubt about CPT."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The reference answer leaves out the decisive route. Fall CPT for an MS student must be a for-credit internship registration (G.2.1, p.59), and 8.2 independently bars for-credit internships for students with IN grades."
+   ],
+   "evidence_ok": true,
+   "verdict": "revise",
+   "fix": "Rewrite the answer as: 'No, resolve the Incomplete first. Section 8.2 says students with IN grades are not eligible for for-credit internships or practical training. CPT is practical training, and a fall CPT for an MS student must be registered as 1-3 credits of Special Problems, which counts as a For-Credit Internship (Appendix G.2.1). The one-Incomplete allowance in G.2.2 applies only to OPT.' Change key points to: (1) Under Section 8.2 the unresolved Incomplete makes the student ineligible; (2) CPT is practical training; (3) fall CPT for MS students is registered as a For-Credit Internship (Special Problems 601/602), which 8.2 also bars; (4) the G.2.2 one-Incomplete allowance is OPT-only and does not apply to CPT; (5) resolve the Incomplete before applying. Add evidence quotes from p.59: 'If participating in CPT during the fall or spring semesters' and 'This registration is categorized as a For-Credit Internship.'"
+  },
+  "quality": {
+   "id": "q000425",
+   "scores": {
+    "clarity": 3,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "The handbook is in genuine tension (Section 8.2 bars IN holders from practical training; Appendix G.2.2 allows one IN from the preceding semester, but only for OPT). The reference answer handles this by stating the conservative reading, which is appropriate but is a judgment rather than a single fixed rule.",
+    "The question does not say whether the Incomplete is still inside the one-semester resolution window of Section 8.2, so the timing is slightly open. The answer does not address this.",
+    "Key point 1 includes a parenthetical judgment ('the conservative reading'), which makes the expected verdict less crisp to grade."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "hard"
+  }
+ }
+}

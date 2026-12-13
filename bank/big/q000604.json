@@ -1,0 +1,181 @@
+{
+ "question": "My non-thesis MS graduation paperwork is due Friday. My primary reader and one other reader approved my technical paper, but the third asked me to redo a figure and won’t review it again until Monday. Can I submit the paperwork as complete for this deadline and add the last approval on Monday?",
+ "answer": "No. Revise the paper as needed and obtain the third reader’s approval before the Friday graduation paperwork deadline. An approval on Monday would miss that deadline.",
+ "key_points": [
+  "The student must revise the paper as needed in response to the third reader’s feedback.",
+  "All three approvals must be secured before the Friday graduation paperwork deadline."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "The student is responsible for\nincorporating feedback from the readers, revising the paper as needed, and securing the approval of all three\nreaders prior to the MS graduation paperwork deadlines.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (MS without Thesis)"
+ ],
+ "topic": "Pending technical paper approval",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000604",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Technical paper revisions after primary approval",
+   "theme": "A student has the primary reader's approval and one additional approval, but the third reader has requested revisions, and the student wants to submit the graduation paperwork while those revisions are pending.",
+   "tests": "The student is responsible for incorporating reader feedback, revising as needed, and securing all three approvals by the graduation paperwork deadline.",
+   "bank_sim": 0.7747
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student has the primary reader's approval and one additional approval, but the third reader has requested revisions, a",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000604",
+    "question": "My non-thesis MS graduation paperwork is due Friday. My primary reader and one other reader approved my technical paper, but the third asked me to redo a figure and won’t review it again until Monday. Can I submit the paperwork as complete for this deadline and add the last approval on Monday?",
+    "answer": "No. Revise the paper as needed and obtain the third reader’s approval before the Friday graduation paperwork deadline. An approval on Monday would miss that deadline.",
+    "key_points": [
+     "The student must revise the paper as needed in response to the third reader’s feedback.",
+     "All three approvals must be secured before the Friday graduation paperwork deadline."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "The student is responsible for\nincorporating feedback from the readers, revising the paper as needed, and securing the approval of all three\nreaders prior to the MS graduation paperwork deadlines.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Pending technical paper approval",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000604",
+     "answer": "No, not as complete. The technical paper must be approved by all three ECE graduate faculty readers before the MS graduation paperwork deadlines. With only two approvals you would miss this deadline unless the Graduate Program Office makes an exception. Contact the Graduate Program Office now; otherwise the paperwork would fall to the next degree date's deadline.",
+     "pages": [
+      13,
+      17
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says all three readers' approval must be secured prior to the graduation paperwork deadlines. It does not describe a mechanism for submitting with a pending approval, or for late approvals. Exact deadlines are in the external 'ECE Graduate Program Paperwork' document and the SGS website, not in the handbook. Also the 3-week lead time requested for processing requests (p.6) is relevant."
+    },
+    "fact_checker": {
+     "id": "q000604",
+     "my_answer": "No: all three readers must approve the technical paper before the MS graduation paperwork deadline, so a Monday approval misses a Friday deadline.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000604",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The answer is grounded in the handbook's requirement to secure all three reader approvals before the paperwork deadlines. Nothing in the item needs fixing."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:52:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000604",
+   "answer": "No, not as complete. The technical paper must be approved by all three ECE graduate faculty readers before the MS graduation paperwork deadlines. With only two approvals you would miss this deadline unless the Graduate Program Office makes an exception. Contact the Graduate Program Office now; otherwise the paperwork would fall to the next degree date's deadline.",
+   "pages": [
+    13,
+    17
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says all three readers' approval must be secured prior to the graduation paperwork deadlines. It does not describe a mechanism for submitting with a pending approval, or for late approvals. Exact deadlines are in the external 'ECE Graduate Program Paperwork' document and the SGS website, not in the handbook. Also the 3-week lead time requested for processing requests (p.6) is relevant."
+  },
+  "fact_checker": {
+   "id": "q000604",
+   "my_answer": "No: all three readers must approve the technical paper before the MS graduation paperwork deadline, so a Monday approval misses a Friday deadline.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000604",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The answer is grounded in the handbook's requirement to secure all three reader approvals before the paperwork deadlines. Nothing in the item needs fixing."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "Non-thesis MS technical paper approval",
+  "theme": "Whether graduation paperwork can be submitted before the third reader approves the technical paper.",
+  "tests": "The student must incorporate reader feedback, revise the paper, and secure approval of all three readers before the MS graduation paperwork deadlines.",
+  "skill": "apply a rule to a case",
+  "text": "Non-thesis MS technical paper approval. Whether graduation paperwork can be submitted before the third reader approves the technical paper. Tests: The student must incorporate reader feedback, revise the paper, and secure approval of all three readers before the MS graduation paperwork deadlines. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000604",
+  "my_answer": "No. The student must incorporate the readers' feedback, revise the paper as needed, and secure approval from all three readers before the MS graduation paperwork deadline. A Monday approval would miss the Friday deadline.",
+  "pages": [
+   13
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

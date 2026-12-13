@@ -1,0 +1,210 @@
+{
+ "question": "I’m helping my PhD student check her dissertation committee. I’m her research advisor and a Full Member of the ECE Graduate Faculty, but my primary appointment is in Computer Science. The other members are two ECE Graduate Faculty members, one Full and one Associate, both with primary ECE appointments, and a Rutgers professor outside the ECE Graduate Faculty. Can I chair this committee with my Computer Science appointment?",
+ "answer": "Yes. As the student’s research advisor and a Full Member of the ECE Graduate Faculty, you can chair. The two-primary-ECE-appointments requirement applies to the committee as a whole, and the other two ECE Graduate Faculty members satisfy it.",
+ "key_points": [
+  "The research advisor can chair because they are a Full Member of the ECE Graduate Faculty.",
+  "The two primary ECE appointments may be held by other committee members."
+ ],
+ "evidence": [
+  {
+   "page": 24,
+   "quote": "The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the\nChair of the committee,",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 24,
+   "quote": "A minimum of two faculty members on the PhD Dissertation Committee must have their primary\nappointment in the ECE Department (core faculty).",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 34,
+   "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+   "found_pages": [
+    34
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.1",
+  "Appendix A.1"
+ ],
+ "topic": "Dissertation chair primary appointment",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD research advisor",
+ "id": "q000494",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:09:18",
+ "source": {
+  "idea": {
+   "category": "Dissertation chair's departmental appointment",
+   "theme": "A dissertation committee chaired by a Full ECE Graduate Faculty member based in another department, with two other members whose primary appointments are in ECE.",
+   "tests": "The research advisor serving as chair must be a Full Member of the ECE Graduate Faculty. The requirement for at least two primary ECE appointments applies to the committee as a whole.",
+   "bank_sim": 0.829
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A dissertation committee chaired by a Full ECE Graduate Faculty member based in another department, with two other membe",
+   "at": "2026-12-13T02:09:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:11:10",
+   "version": {
+    "id": "q000494",
+    "question": "I’m helping my PhD student check her dissertation committee. I’m her research advisor and a Full Member of the ECE Graduate Faculty, but my primary appointment is in Computer Science. The other members are two ECE Graduate Faculty members, one Full and one Associate, both with primary ECE appointments, and a Rutgers professor outside the ECE Graduate Faculty. Can I chair this committee with my Computer Science appointment?",
+    "answer": "Yes. As the student’s research advisor and a Full Member of the ECE Graduate Faculty, you can chair. The two-primary-ECE-appointments requirement applies to the committee as a whole, and the other two ECE Graduate Faculty members satisfy it.",
+    "key_points": [
+     "The research advisor can chair because they are a Full Member of the ECE Graduate Faculty.",
+     "The two primary ECE appointments may be held by other committee members."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the\nChair of the committee,",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "A minimum of two faculty members on the PhD Dissertation Committee must have their primary\nappointment in the ECE Department (core faculty).",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.1",
+     "Appendix A.1"
+    ],
+    "topic": "Dissertation chair primary appointment",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000494",
+     "answer": "Not as described. The chair must be a Full Member of the ECE Graduate Faculty, and you are. But the committee needs at least two faculty members with their primary appointment in the ECE Department. Your two ECE colleagues meet that requirement, since you do not count with a Computer Science primary appointment. The rest of the composition is fine: at least four members, at least two Full or Associate members besides the chair, and at least one non-ECE-Graduate-Faculty member. That makes five members. So you can chair, and the committee satisfies the core-faculty rule through the two ECE members. If the outside Rutgers professor is not in the ECE Graduate Faculty, no SGS approval is needed, because that approval applies only to externals from outside Rutgers.",
+     "pages": [
+      24
+     ],
+     "confidence": "high",
+     "notes": "The first sentence of my answer is inconsistent with the rest. The correct conclusion is yes: you can chair. The chair role requires Full Member status, not an ECE primary appointment, and the two-core-faculty requirement is met by the other two members."
+    },
+    "fact_checker": {
+     "id": "q000494",
+     "my_answer": "Yes: the chair must be the research advisor and a Full Member of the ECE Graduate Faculty, with no ECE primary appointment required, and the two primary-ECE members satisfy the core-faculty rule for this four-member committee (p.24).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000494",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The item tests a real trap: whether an advisor with a non-ECE primary appointment can chair. The handbook requires the advisor to be a Full ECE Graduate Faculty member and separately requires at least two core-ECE (primary appointment) committee members, which the other members here satisfy. The question is long, but it stays focused on one issue."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:11:10"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:15:51"
+  }
+ ],
+ "updated": "2026-12-13T02:15:51",
+ "reviews": {
+  "solver": {
+   "id": "q000494",
+   "answer": "Not as described. The chair must be a Full Member of the ECE Graduate Faculty, and you are. But the committee needs at least two faculty members with their primary appointment in the ECE Department. Your two ECE colleagues meet that requirement, since you do not count with a Computer Science primary appointment. The rest of the composition is fine: at least four members, at least two Full or Associate members besides the chair, and at least one non-ECE-Graduate-Faculty member. That makes five members. So you can chair, and the committee satisfies the core-faculty rule through the two ECE members. If the outside Rutgers professor is not in the ECE Graduate Faculty, no SGS approval is needed, because that approval applies only to externals from outside Rutgers.",
+   "pages": [
+    24
+   ],
+   "confidence": "high",
+   "notes": "The first sentence of my answer is inconsistent with the rest. The correct conclusion is yes: you can chair. The chair role requires Full Member status, not an ECE primary appointment, and the two-core-faculty requirement is met by the other two members."
+  },
+  "fact_checker": {
+   "id": "q000494",
+   "my_answer": "Yes: the chair must be the research advisor and a Full Member of the ECE Graduate Faculty, with no ECE primary appointment required, and the two primary-ECE members satisfy the core-faculty rule for this four-member committee (p.24).",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000494",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The item tests a real trap: whether an advisor with a non-ECE primary appointment can chair. The handbook requires the advisor to be a Full ECE Graduate Faculty member and separately requires at least two core-ECE (primary appointment) committee members, which the other members here satisfy. The question is long, but it stays focused on one issue."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD dissertation committee composition",
+  "theme": "Whether a research advisor with a primary appointment outside ECE can chair a dissertation committee given the ECE core-faculty requirement.",
+  "tests": "The research advisor must be a Full Member of the ECE Graduate Faculty and serves as committee Chair. At least two committee members must have primary appointments in ECE (core faculty); this requirement is for the committee as a whole, not the chair. ECE Graduate Faculty includes members with primary appointments in other departments.",
+  "skill": "apply a rule to a case",
+  "text": "PhD dissertation committee composition. Whether a research advisor with a primary appointment outside ECE can chair a dissertation committee given the ECE core-faculty requirement. Tests: The research advisor must be a Full Member of the ECE Graduate Faculty and serves as committee Chair. At least two committee members must have primary appointments in ECE (core faculty); this requirement is for the committee as a whole, not the chair. ECE Graduate Faculty includes members with primary appointments in other departments. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000494",
+  "my_answer": "Yes. Under section 4.4.1, the dissertation committee chair must be the research advisor and a full member of the ECE Graduate Faculty. A primary ECE appointment is not required for the chair. Appendix A.1 says the Graduate Faculty includes members from other departments, and Full Members can advise PhD theses. The requirement that at least two faculty members have primary ECE appointments (core faculty) applies to the committee as a whole. The other two ECE Graduate Faculty members (one Full, one Associate, both primary ECE) meet it. The committee as described also meets every other listed requirement: at least four members, the advisor as chair, two Full/Associate ECE Graduate Faculty members, and at least one person outside the ECE Graduate Faculty. Because the outside member is from Rutgers, SGS approval for an external member is not needed.",
+  "pages": [
+   24,
+   34
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

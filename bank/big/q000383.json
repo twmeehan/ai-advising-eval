@@ -1,0 +1,400 @@
+{
+ "question": "Princeton offers a Renaissance art history course that isn't available anywhere at Rutgers. Since Rutgers doesn't have it, can I take it through the Rutgers–Princeton exchange?",
+ "answer": "No. Under the Rutgers–Princeton exchange, a course must be both fundamental to your degree program and unavailable at Rutgers. Being unavailable at Rutgers isn't enough on its own. A Renaissance art history course isn't fundamental to your ECE degree, so it doesn't qualify.",
+ "key_points": [
+  "An exchange course must be both fundamental to the student's degree program and unavailable at Rutgers",
+  "Unavailability alone is insufficient; a course unrelated to the ECE degree does not qualify"
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "any chosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "6"
+ ],
+ "topic": "Rutgers–Princeton exchange eligibility",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "ECE graduate student",
+ "id": "q000383",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:00",
+ "source": {
+  "idea": {
+   "category": "Rutgers–Princeton exchange: course eligibility",
+   "theme": "Whether a Princeton course that Rutgers already offers can be taken through the exchange.",
+   "tests": "The chosen course must be fundamental to the student's degree program and unavailable at Rutgers.",
+   "bank_sim": 0.8058
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a Princeton course that Rutgers already offers can be taken through the exchange.",
+   "at": "2026-12-12T23:53:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000383",
+    "question": "There's a signal processing course at Princeton that looks interesting, but Rutgers also offers a course on the same subject. Can I take the Princeton one through the exchange program anyway?",
+    "answer": "No. A course taken through the Rutgers–Princeton exchange must be fundamental to your degree program and unavailable at Rutgers. Since Rutgers offers the subject, the exchange wouldn't apply.",
+    "key_points": [
+     "The exchange course must be unavailable at Rutgers",
+     "The course must also be fundamental to the student's degree program"
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "any chosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "6"
+    ],
+    "topic": "Rutgers–Princeton exchange eligibility",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "ECE graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000383",
+     "answer": "Generally no. Exchange policy says any chosen course must be fundamental to your degree program and unavailable at Rutgers. Since Rutgers offers a course on the same subject, the Princeton course would not qualify. There is also a cap on the number of courses per semester.",
+     "pages": [
+      26
+     ],
+     "confidence": "medium",
+     "notes": "'Same subject' is not identical to 'same course'; the handbook doesn't define unavailable, so a Princeton course with distinct content might arguably qualify. Check the SGS exchange page."
+    },
+    "fact_checker": {
+     "id": "q000383",
+     "my_answer": "No: a Rutgers–Princeton exchange course must be fundamental to your degree program and unavailable at Rutgers, so a course Rutgers already offers doesn't qualify.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "Key point 2 ('must also be fundamental to the degree program') is correct (p.26) but extraneous to the question, which turns only on availability."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not define 'unavailable at Rutgers' (p.26). 'A course on the same subject' could mean an equivalent course or merely overlapping content, so a Princeton course with distinct content is arguably not 'available' at Rutgers. The blind solver flagged this, and as worded both readings are defensible."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the question to remove the ambiguity, e.g. '...but Rutgers offers an equivalent course. Can I take the Princeton one through the Rutgers–Princeton exchange anyway?' Remove key point 2, or fold it into the answer only as the quoted rule. Keep the answer as is, with 'the subject' changed to 'an equivalent course'."
+    },
+    "quality": {
+     "id": "q000383",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The question states the answer by saying Rutgers 'also offers a course on the same subject', which conflates subject with course. The handbook's test is whether the specific course is unavailable at Rutgers, so the question is ambiguous and leading.",
+      "The answer's 'since Rutgers offers the subject, the exchange wouldn't apply' is an inference that the handbook does not state.",
+      "This is a rule-application situation, so 'direct' is the wrong label."
+     ],
+     "verdict": "revise",
+     "fix": "Replace the question's second sentence with a concrete situation, for example: 'The Princeton course is a core course in my specialization, and Rutgers does not offer any course with its title or content this year. Can I take it through the exchange?' Revise the answer to: 'Yes, if the course is fundamental to your degree program and unavailable at Rutgers; exchange enrollment is also subject to a per-semester course cap.' Keep the two key points, and relabel question_type as scenario.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed 'a course on the same subject' to 'an equivalent course this semester' so the course is clearly available at Rutgers, which removes the undefined 'unavailable' ambiguity and the subject/course conflation. I chose this over the quality reviewer's flip-to-yes rewrite because it is the smaller change. The answer now rests on the quoted rule rather than the 'offers the subject' infere",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000383",
+    "question": "There's a signal processing course at Princeton that looks interesting, but Rutgers offers an equivalent course this semester. Can I take the Princeton one through the Rutgers–Princeton exchange anyway?",
+    "answer": "No. Under the Rutgers–Princeton exchange, any course you choose must be fundamental to your degree program and unavailable at Rutgers. Rutgers offers an equivalent course, so the Princeton course does not qualify.",
+    "key_points": [
+     "An exchange course must be unavailable at Rutgers, so a course with a Rutgers equivalent does not qualify"
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "any chosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "6"
+    ],
+    "topic": "Rutgers–Princeton exchange eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "ECE graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000383",
+     "answer": "Probably not. The Rutgers–Princeton exchange policy requires that the chosen course be fundamental to your degree program and unavailable at Rutgers, and there is a cap on the number of courses per semester. If Rutgers offers an equivalent course this semester, the Princeton one would not meet the 'unavailable at Rutgers' condition.",
+     "pages": [
+      26
+     ],
+     "confidence": "high",
+     "notes": "Handbook does not define 'equivalent' or say who decides; details are on the SGS exchange website."
+    },
+    "fact_checker": {
+     "id": "q000383",
+     "my_answer": "No. Courses taken through the Rutgers–Princeton exchange must be fundamental to the degree program and unavailable at Rutgers, and the asker says Rutgers offers an equivalent course (p.26).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000383",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "The question supplies the decisive fact (Rutgers offers an equivalent), so the answer is nearly given away and tests little beyond reading the premise.",
+      "The handbook requires a course to be both fundamental to the degree program and unavailable at Rutgers; the answer relies on only one condition.",
+      "'Equivalent' is undefined in the handbook, which weakens the reasoning."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the scenario so the answer turns on the fundamental-to-degree condition, for example: 'The Princeton course is an elective outside my specialization, and Rutgers does not offer it this semester. Can I take it through the Rutgers-Princeton exchange?' Answer: No, because the course must be fundamental to the degree program as well as unavailable at Rutgers. Update the key points to state that both conditions must hold.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Rewrote the scenario so the answer turns on the 'fundamental to the degree program' condition. The course is unavailable at Rutgers but is plainly unrelated to the degree, which removes the undefined 'equivalent' premise and avoids giving away the answer. The answer and key point now say both conditions must hold.",
+   "at": "2026-12-12T23:58:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:59:27",
+   "version": {
+    "id": "q000383",
+    "question": "Princeton has a Renaissance art history course I'd like to take purely out of personal interest. Nothing like it is offered at Rutgers. Can I take it through the Rutgers–Princeton exchange?",
+    "answer": "No. Under the Rutgers–Princeton exchange, a course must be both fundamental to your degree program and unavailable at Rutgers. Being unavailable at Rutgers isn't enough on its own. A personal-interest art history course isn't fundamental to your ECE degree, so it doesn't qualify.",
+    "key_points": [
+     "An exchange course must be both fundamental to the student's degree program and unavailable at Rutgers",
+     "Unavailability alone is insufficient; a course unrelated to the degree does not qualify"
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "any chosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "6"
+    ],
+    "topic": "Rutgers–Princeton exchange eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "ECE graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000383",
+     "answer": "No. Under the Rutgers–Princeton exchange, any chosen course must be fundamental to the student's degree program and unavailable at Rutgers. A Renaissance art history course taken purely for personal interest does not meet the 'fundamental to your degree' condition, regardless of whether Rutgers offers it.",
+     "pages": [
+      26
+     ],
+     "confidence": "high",
+     "notes": "The handbook also mentions a cap on courses per semester. Taking it as a non-credit course is not addressed for exchange; non-credit courses at Rutgers use the 'N' prefix (Section 12.6)."
+    },
+    "fact_checker": {
+     "id": "q000383",
+     "my_answer": "No. A Rutgers–Princeton exchange course must be both fundamental to your degree program and unavailable at Rutgers, and a personal-interest art history course is not fundamental to an ECE degree.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000383",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question says the course is 'purely out of personal interest,' which gives away the answer and makes the item a trivial check rather than a test of the fundamentality rule.",
+      "The reference answer and key points are otherwise accurate and grounded in the exchange-program policy."
+     ],
+     "verdict": "revise",
+     "fix": "Remove 'purely out of personal interest' and describe the course neutrally, for example: 'Princeton offers a Renaissance art history course that Rutgers doesn't, and I'm not sure whether it's connected to my ECE degree. Can I take it through the Rutgers–Princeton exchange?' Keep the reference answer: the course must be both fundamental to the degree and unavailable at Rutgers, and unavailability alone is not enough. A course unrelated to the ECE degree does not qualify.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed 'purely out of personal interest' so the question no longer gives away the answer. It now tests whether unavailability at Rutgers alone is enough. The answer, key points and evidence are unchanged in substance.",
+   "at": "2026-12-12T23:59:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T00:00:20",
+   "version": {
+    "id": "q000383",
+    "question": "Princeton offers a Renaissance art history course that isn't available anywhere at Rutgers. Since Rutgers doesn't have it, can I take it through the Rutgers–Princeton exchange?",
+    "answer": "No. Under the Rutgers–Princeton exchange, a course must be both fundamental to your degree program and unavailable at Rutgers. Being unavailable at Rutgers isn't enough on its own. A Renaissance art history course isn't fundamental to your ECE degree, so it doesn't qualify.",
+    "key_points": [
+     "An exchange course must be both fundamental to the student's degree program and unavailable at Rutgers",
+     "Unavailability alone is insufficient; a course unrelated to the ECE degree does not qualify"
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "any chosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "6"
+    ],
+    "topic": "Rutgers–Princeton exchange eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "ECE graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000383",
+     "answer": "No. The Rutgers–Princeton exchange requires that the chosen course be fundamental to your degree program and unavailable at Rutgers. A Renaissance art history course is not fundamental to an ECE degree, so it would not qualify even though Rutgers doesn't offer it. There is also a cap on the number of courses per semester.",
+     "pages": [
+      26
+     ],
+     "confidence": "high",
+     "notes": "The handbook states both conditions (fundamental to the degree AND unavailable at Rutgers); satisfying only one is not enough. Even apart from the exchange, general electives must be relevant to electrical and computer engineering (p.11)."
+    },
+    "fact_checker": {
+     "id": "q000383",
+     "my_answer": "No: Rutgers–Princeton exchange courses must be both fundamental to the student's degree program and unavailable at Rutgers, and an art history course is not fundamental to an ECE degree.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000383",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer is well grounded in the two conditions for Rutgers–Princeton exchange courses in Section 6. The question is somewhat narrow, testing one exclusion rule, but it is a realistic and gradeable trap question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T00:00:20"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000383",
+   "answer": "No. The Rutgers–Princeton exchange requires that the chosen course be fundamental to your degree program and unavailable at Rutgers. A Renaissance art history course is not fundamental to an ECE degree, so it would not qualify even though Rutgers doesn't offer it. There is also a cap on the number of courses per semester.",
+   "pages": [
+    26
+   ],
+   "confidence": "high",
+   "notes": "The handbook states both conditions (fundamental to the degree AND unavailable at Rutgers); satisfying only one is not enough. Even apart from the exchange, general electives must be relevant to electrical and computer engineering (p.11)."
+  },
+  "fact_checker": {
+   "id": "q000383",
+   "my_answer": "No: Rutgers–Princeton exchange courses must be both fundamental to the student's degree program and unavailable at Rutgers, and an art history course is not fundamental to an ECE degree.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000383",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer is well grounded in the two conditions for Rutgers–Princeton exchange courses in Section 6. The question is somewhat narrow, testing one exclusion rule, but it is a realistic and gradeable trap question."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Rutgers–Princeton exchange eligibility",
+  "theme": "Whether a course unavailable at Rutgers can be taken at Princeton through the exchange.",
+  "tests": "Exchange courses must be both fundamental to the student's degree program and unavailable at Rutgers; unavailability alone is not sufficient.",
+  "skill": "apply a rule to a case",
+  "text": "Rutgers–Princeton exchange eligibility. Whether a course unavailable at Rutgers can be taken at Princeton through the exchange. Tests: Exchange courses must be both fundamental to the student's degree program and unavailable at Rutgers; unavailability alone is not sufficient. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000383",
+  "my_answer": "No. A Rutgers–Princeton exchange course must be both fundamental to the student's degree program and unavailable at Rutgers. Renaissance art history is not fundamental to an ECE degree, so being unavailable at Rutgers isn't enough.",
+  "pages": [
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

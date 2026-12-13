@@ -1,0 +1,585 @@
+{
+ "question": "During my Rutgers BS, I took a regular full-semester, three-credit online graduate course in Computer Science (198:xxx) with permission and earned an A. It's relevant to ECE and marked unused in Degree Navigator. I'm now in the MS phase of BS/MS and have completed nine Rutgers graduate credits with grades of B or higher. Can this course count toward my MS degree requirements?",
+ "answer": "No. Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements, and a 198 course is outside ECE. BS/MS students must follow the general MS requirements, so this rule applies whatever the BS/MS transfer provisions say about unused Rutgers graduate courses. The general transfer policies also exclude online courses. Your grade, the course's unused status, and your nine completed credits do not change this.",
+ "key_points": [
+  "No, the course cannot count toward the MS degree requirements.",
+  "Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements, and 198 is outside ECE."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Specifically, online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "After satisfying these specific conditions, BS/MS students must also adhere\nto the general MS program requirements presented in the previous sections.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Online\ncourses are also excluded from transfer.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "3.4 (Special Provisions for BS/MS Combined Program)",
+  "7"
+ ],
+ "topic": "Online BS/MS Transfer",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "BS/MS student",
+ "id": "q000581",
+ "status": "final",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:54",
+ "source": {
+  "idea": {
+   "category": "BS/MS transfer of online Rutgers ECE coursework",
+   "theme": "A BS/MS student wants to bring forward an unused online Rutgers ECE graduate course taken during the BS because the same course would be eligible if taken during the MS.",
+   "tests": "The MS permits a limited number of Rutgers ECE online courses toward the degree. The transfer policy separately excludes online courses and applies its general eligibility rules to BS/MS transfers.",
+   "bank_sim": 0.8171
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A BS/MS student wants to bring forward an unused online Rutgers ECE graduate course taken during the BS because the same",
+   "at": "2026-12-13T02:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000581",
+    "question": "During my Rutgers BS, I took a regular full-semester, three-credit online ECE graduate course with permission and earned an A. It's marked unused in Degree Navigator. I'm now in the MS phase of BS/MS and have completed nine Rutgers graduate credits with grades of B or higher. Can I transfer the course as one of the four online ECE courses allowed toward the MS?",
+    "answer": "No. The general transfer rules apply to BS/MS students and exclude online courses. The MS allowance for up to four Rutgers ECE online courses and 12 credits toward degree coursework does not change transfer eligibility.",
+    "key_points": [
+     "The general transfer rules apply to BS/MS students.",
+     "Online coursework is ineligible for transfer.",
+     "The MS allowance for Rutgers ECE online coursework does not override the transfer exclusion."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Up to four online courses offered by Rutgers University’s\nECE department may be counted, comprising up to 12 credits towards the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Below are the\ngeneral credit transfer guidelines applicable to all students and specific criteria for those in the BS/MS\nProgram, MS Program, and PhD Program.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Online\ncourses are also excluded from transfer.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "7"
+    ],
+    "topic": "Online BS/MS Transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000581",
+     "answer": "Probably not. The general transfer policy, which applies to all students, says online courses are excluded from transfer. The BS/MS policy lets you transfer Rutgers graduate courses not counted toward the BS, but it does not exempt online courses. The 'up to four online ECE courses / 12 credits' allowance governs which courses can satisfy MS requirements, and it is not a transfer exception. Confirm with the Graduate Program Office before relying on this.",
+     "pages": [
+      12,
+      26,
+      27,
+      14
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is in tension. Section 3.2 allows up to four Rutgers ECE online courses to count toward the MS, while Section 7 says online courses are excluded from transfer and BS/MS students can transfer any Rutgers graduate courses not used for the BS. A student could argue the course counts as one of the four online courses, but the transfer route appears closed. The handbook does not state how a BS/MS student's pre-MS online course would otherwise be applied."
+    },
+    "fact_checker": {
+     "id": "q000581",
+     "my_answer": "No; the general transfer policies, which apply to all students including BS/MS, exclude online courses from transfer, and the four-online-course MS allowance creates no exception to that rule.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor tension: Section 7's BS/MS policy (p.26) and Appendix F.1(3) (p.57) allow transfer of graduate courses taken during undergraduate study without mentioning online courses. However, the general policies explicitly apply to all students and say 'Online courses are also excluded from transfer' (p.26). The reference answer's 'No' therefore follows the explicit text."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000581",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Section 3.2 says up to four online Rutgers ECE courses may count toward MS course requirements, while Section 7 says online courses are excluded from transfer. The question blends these by asking about 'transferring' the course 'as one of the four online ECE courses', so the reference 'No' is contestable.",
+      "The answer's claim that the four-course allowance 'does not change transfer eligibility' is an inference the handbook does not state directly."
+     ],
+     "verdict": "revise",
+     "fix": "Narrow the question to transfer only: 'Can I transfer this course to my MS degree?' Remove the phrase 'as one of the four online ECE courses allowed toward the MS'. In the answer, state only that online courses are excluded from transfer under the general transfer policy, and drop the sentence about the four-course allowance. Delete key point 3.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to transfer eligibility only by removing the phrase 'as one of the four online ECE courses allowed toward the MS'. This removes the conflict between Section 3.2's online-course allowance and Section 7's transfer exclusion. The answer now states only the general-policy exclusion of online courses from transfer, and the inference about the four-course allowance is gone",
+   "at": "2026-12-13T02:37:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:39:21",
+   "version": {
+    "id": "q000581",
+    "question": "During my Rutgers BS, I took a regular full-semester, three-credit online ECE graduate course with permission and earned an A. It's marked unused in Degree Navigator. I'm now in the MS phase of BS/MS and have completed nine Rutgers graduate credits with grades of B or higher. Can I transfer this course to my MS degree?",
+    "answer": "No. The general transfer policies apply to all students, including BS/MS students, and they exclude online courses from transfer. Your grade, the course's unused status, and your nine completed credits do not change that.",
+    "key_points": [
+     "The general credit transfer policies apply to BS/MS students.",
+     "Online courses are excluded from transfer, so the course cannot be transferred."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Below are the\ngeneral credit transfer guidelines applicable to all students and specific criteria for those in the BS/MS\nProgram, MS Program, and PhD Program.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Online\ncourses are also excluded from transfer.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "Online BS/MS Transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000581",
+     "answer": "Probably not. The general transfer policy, which applies to all students, says online courses are excluded from transfer. Your 9 Rutgers graduate credits at B or higher and the course being 'unused' in Degree Navigator meet the other conditions. The BS/MS policy lets you transfer any number of Rutgers graduate courses not counted toward the BS, but it does not carve out an exception for online courses. Confirm with the Graduate Program Office before relying on this.",
+     "pages": [
+      26,
+      27,
+      12,
+      14
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is in tension here. Section 3.2 says up to four online courses offered by Rutgers ECE (up to 12 credits) may count toward MS requirements, which suggests an online ECE course could count. Section 7 says online courses are excluded from transfer, and the BS/MS policy says any Rutgers graduate course not used for the BS can transfer. The handbook never says whether the 3.2 online-course allowance overrides the transfer exclusion for a BS/MS student's earlier online course. The question also does not say whether the course was offered by ECE (it says 'ECE graduate course', so probably yes). I read the explicit transfer exclusion as controlling, but this is an interpretation.",
+     "note_extra": ""
+    },
+    "fact_checker": {
+     "id": "q000581",
+     "my_answer": "Section 7 (p.26) excludes online courses from transfer, but Section 3.2 (p.12) allows up to four Rutgers ECE online courses (12 credits) to count toward the MS, and the BS/MS policy lets students transfer any Rutgers graduate course not used for the BS. The handbook is therefore inconsistent for a Rutgers ECE online course.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The flat 'No' treats the p.26 online-course exclusion as controlling. That ignores p.12 ('Up to four online courses offered by Rutgers University's ECE department may be counted, comprising up to 12 credits towards the MS degree course requirements') and p.26 ('BS/MS students can transfer any number of graduate courses from Rutgers provided they were not counted towards their undergraduate degree'). For an online ECE graduate course, the answer is not determinable from the handbook."
+     ],
+     "missing_conditions_or_conflicts": [
+      "There is a conflict between p.26 (online courses excluded from transfer) and p.12 (Rutgers ECE online courses may count, up to 4 courses / 12 credits) when the online course is offered by Rutgers ECE."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the question so the course is a regular full-semester online graduate course offered by another Rutgers department (e.g., 16:198 Computer Science) and relevant to ECE, not an ECE course. Then p.12 ('online courses taken outside of the ECE department ... are not eligible to satisfy the MS degree course requirements') and p.26 ('Online courses are also excluded from transfer') agree. Answer: 'No. Online courses are excluded from transfer, and online courses taken outside the ECE department cannot satisfy MS course requirements; your grade, unused status, and nine credits do not change that.' Add the p.12 quote as evidence. If the question must stay about an ECE online course, reject the item."
+    },
+    "quality": {
+     "id": "q000581",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook is in tension on this exact case. Section 7 excludes online courses from transfer, but Section 3.2 says up to four ECE-offered online courses (12 credits) may be counted toward MS course requirements. The reference 'No' papers over that conflict, and the item is not gradeable as written.",
+      "The course is an ECE online course, which is the exact point of conflict, so the question cannot be answered cleanly."
+     ],
+     "verdict": "revise",
+     "fix": "Change the course to a regular three-credit online graduate course offered by a non-ECE department (for example, a Mathematics course). Section 3.2 and Section 7 both exclude non-ECE online courses, so the answer 'No' is then unambiguous. Keep the BS/MS framing and the grade and unused-status details. Keep question_type scenario and difficulty medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed the course from an ECE online course to an ECE-relevant online graduate course in Computer Science (16:198). Section 3.2's allowance for Rutgers ECE online courses therefore does not apply, and p.12 and p.26 agree on 'No'. Added the p.12 quote, added section 3.2, and updated the answer and key points.",
+   "at": "2026-12-13T02:39:52"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:41:00",
+   "version": {
+    "id": "q000581",
+    "question": "During my Rutgers BS, I took a regular full-semester, three-credit online graduate course in Computer Science (16:198) with permission and earned an A. It's relevant to ECE and marked unused in Degree Navigator. I'm now in the MS phase of BS/MS and have completed nine Rutgers graduate credits with grades of B or higher. Can I transfer this course to my MS degree?",
+    "answer": "No. The general transfer policies apply to all students, including BS/MS students, and they exclude online courses from transfer. Separately, online courses taken outside the ECE department cannot satisfy MS course requirements. Your grade, the course's unused status, and your nine completed credits do not change that.",
+    "key_points": [
+     "No, the course cannot be transferred, because online courses are excluded from transfer.",
+     "Online courses taken outside the ECE department cannot satisfy MS degree course requirements."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Below are the\ngeneral credit transfer guidelines applicable to all students and specific criteria for those in the BS/MS\nProgram, MS Program, and PhD Program.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Online\ncourses are also excluded from transfer.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Specifically, online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "7"
+    ],
+    "topic": "Online BS/MS Transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000581",
+     "answer": "Probably not. The general transfer policy excludes online courses, and Section 3.2 says online courses taken outside the ECE department cannot satisfy MS course requirements. A full-semester online graduate course in Computer Science (198) falls under both rules.",
+     "pages": [
+      12,
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "There is tension in the handbook. The BS/MS policy says students can transfer 'any number of graduate courses from Rutgers' not counted toward the BS and does not mention online courses, while the general policy applies to all students and excludes them. I read the online exclusion as controlling. Confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000581",
+     "my_answer": "No. Online courses taken outside the ECE department cannot satisfy MS degree course requirements (p.12), and the general transfer rules, which apply to all students, exclude online courses (p.26).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer treats the online-transfer exclusion as unqualified. The BS/MS-specific text allows more: p.26 says BS/MS students 'can transfer any number of graduate courses from Rutgers provided they were not counted towards their undergraduate degree', and F.1 item 3 (p.57) says graduate-level courses taken during undergraduate studies 'are transferable, provided they weren't used'. Neither passage mentions online courses. The answer smooths over this tension instead of resolving it."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is inconsistent on whether the online-transfer exclusion overrides the BS/MS 'any number of graduate courses' language. The 'No' holds regardless, because Section 3.2 (p.12) independently bars online non-ECE courses from satisfying MS course requirements. The item should therefore be framed around 'counting toward the MS', not around transferability."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1. Change the question ending to 'Can this course count toward my MS degree requirements?'\n2. Rewrite the answer as: 'No. Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements, and the general transfer policies, which apply to all students, also exclude online courses from transfer. Your grade, the course's unused status, and your nine completed credits do not change that.'\n3. Reorder the key points so the p.12 rule comes first and is the decisive point. Keep the online-transfer exclusion as a supporting point.\n4. Put the p.12 quote first in the evidence."
+    },
+    "quality": {
+     "id": "q000581",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Appendix F.1 (item 3) says graduate-level courses taken during undergraduate study are transferable if they were not used for the undergraduate degree. It does not carve out online courses. Section 7 excludes online courses from transfer generally, and Section 3.2 excludes online courses outside ECE from MS course requirements. The question's 'graduate course' framing invites the F.1 reading, and the answer silently resolves the conflict in favor of Section 7 without acknowledging it.",
+      "The 'No' verdict is supportable, but the item currently depends on an unaddressed tension between passages."
+     ],
+     "verdict": "revise",
+     "fix": "Change the course to a 400-level undergraduate online lecture course (not a graduate course) so that only the Section 7 online exclusion and the Section 3.2 rule apply. For example: 'During my Rutgers BS, I took a regular full-semester, three-credit online 400-level Computer Science course (16:198:4xx) with permission and earned an A.' Keep the remaining facts. Keep the answer as 'No' citing the online exclusion in Section 7 (general policy applying to BS/MS students) and the outside-ECE online rule in Section 3.2.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed the question from transferability to whether the course can count toward MS degree requirements, as the fact_checker proposed. Section 3.2 (p.12) is now the decisive rule. It bars online non-ECE courses from satisfying MS course requirements, and BS/MS students must follow general MS requirements (p.13). This gives one answer no matter how the BS/MS 'any number of graduate courses",
+   "at": "2026-12-13T02:41:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:42:36",
+   "version": {
+    "id": "q000581",
+    "question": "During my Rutgers BS, I took a regular full-semester, three-credit online graduate course in Computer Science (16:198) with permission and earned an A. It's relevant to ECE and marked unused in Degree Navigator. I'm now in the MS phase of BS/MS and have completed nine Rutgers graduate credits with grades of B or higher. Can this course count toward my MS degree requirements?",
+    "answer": "No. Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements, and a 16:198 course is outside ECE. BS/MS students must follow the general MS requirements, so this rule applies whatever the BS/MS transfer provisions say about unused Rutgers graduate courses. The general transfer policies also exclude online courses. Your grade, the course's unused status, and your nine completed credits do not change this.",
+    "key_points": [
+     "No, the course cannot count toward the MS degree requirements.",
+     "Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements, and 16:198 is outside ECE."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Specifically, online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "After satisfying these specific conditions, BS/MS students must also adhere\nto the general MS program requirements presented in the previous sections.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Online\ncourses are also excluded from transfer.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.4 (Special Provisions for BS/MS Combined Program)",
+     "7"
+    ],
+    "topic": "Online BS/MS Transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000581",
+     "answer": "No. The general transfer policy, which applies to all students, says online courses are excluded from transfer. The MS course-requirement policy also says online courses taken outside the ECE department are not eligible to satisfy MS course requirements. A CS (198) online course fails both rules, even with an A, unused status and 9 prior graduate credits.",
+     "pages": [
+      12,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The BS/MS transfer policy (page 26) says BS/MS students can transfer any number of Rutgers graduate courses not counted toward the BS. It does not mention the online exclusion explicitly, so there is some tension. However, the online exclusion is stated as a general policy for all students, and page 12 independently bars non-ECE online courses from MS requirements. I resolved this as a 'no'."
+    },
+    "fact_checker": {
+     "id": "q000581",
+     "my_answer": "No; online courses taken outside the ECE department cannot satisfy MS course requirements (p.12), BS/MS students must follow the general MS requirements (p.13), and the general transfer policy for all students excludes online courses (p.26).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000581",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The course code '16:198' does not match the handbook's scheme. The handbook uses 198 as the Computer Science subject code (for example, 198:520 and 198:512) and 16:332 for ECE. A student would not write '16:198', so the item looks inaccurate.",
+      "The item tests a good trap: the 'any number of graduate courses' BS/MS provision versus the online-course exclusion. The 'full-semester' and 'online' details are needed."
+     ],
+     "verdict": "revise",
+     "fix": "Replace every occurrence of '16:198' in the question and the reference answer with '198' (for example, 'Computer Science (198:xxx)'). Keep everything else unchanged. Keep question_type multi_hop-compatible or scenario as is; no label change needed.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the non-handbook code '16:198' with '198:xxx' in the question and '198' in the answer and key_point 2, matching the handbook's subject-code usage (e.g., 198:520). No other changes; the substance was re-verified against pp.12, 13 and 26.",
+   "at": "2026-12-13T02:43:11"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:44:01",
+   "version": {
+    "id": "q000581",
+    "question": "During my Rutgers BS, I took a regular full-semester, three-credit online graduate course in Computer Science (198:xxx) with permission and earned an A. It's relevant to ECE and marked unused in Degree Navigator. I'm now in the MS phase of BS/MS and have completed nine Rutgers graduate credits with grades of B or higher. Can this course count toward my MS degree requirements?",
+    "answer": "No. Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements, and a 198 course is outside ECE. BS/MS students must follow the general MS requirements, so this rule applies whatever the BS/MS transfer provisions say about unused Rutgers graduate courses. The general transfer policies also exclude online courses. Your grade, the course's unused status, and your nine completed credits do not change this.",
+    "key_points": [
+     "No, the course cannot count toward the MS degree requirements.",
+     "Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements, and 198 is outside ECE."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Specifically, online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "After satisfying these specific conditions, BS/MS students must also adhere\nto the general MS program requirements presented in the previous sections.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Online\ncourses are also excluded from transfer.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.4 (Special Provisions for BS/MS Combined Program)",
+     "7"
+    ],
+    "topic": "Online BS/MS Transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000581",
+     "answer": "Most likely no. The general transfer policy excludes online courses from transfer, and the MS course requirements exclude online courses taken outside the ECE department. Only Rutgers ECE online courses, up to four (12 credits), can count. Your course is an online Computer Science (198) course, so it does not appear eligible even though it is graduate-level, unused in Degree Navigator, and earned an A. Having completed nine graduate credits with grades of B or higher meets the transfer eligibility prerequisite, but that does not override the online exclusion.",
+     "pages": [
+      12,
+      26,
+      27,
+      14,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "The BS/MS policy lets students transfer 'any number of graduate courses from Rutgers' not counted toward the BS, and Appendix F says graduate-level courses taken as an undergraduate are transferable. These passages say nothing about online format. The online exclusion sits under 'general policies applicable to all students.' The handbook does not say whether the BS/MS provision overrides it. The p12 rule that online courses outside ECE cannot satisfy MS requirements independently blocks the course. Check with the Graduate Program Office, since the question mentions 'permission' without saying what it covered."
+    },
+    "fact_checker": {
+     "id": "q000581",
+     "my_answer": "No. Online courses taken outside the ECE department cannot satisfy MS course requirements (p12), and online courses are excluded from transfer under the general policies that apply to all students (p26); BS/MS students must follow the general MS requirements.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000581",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer's claim that the MS rule applies 'whatever the BS/MS transfer provisions say' is stronger than the handbook supports. Section 3.4 says BS/MS students may transfer any number of Rutgers graduate courses, and the answer does not cite Section 7, which also excludes online courses from transfer and would support the 'no' verdict on its own.",
+      "Minor: the answer relies on the MS course-requirement rule (Section 3.2) without addressing whether it applies to credits earned before the student formally became an MS student."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 4 revision(s)",
+   "at": "2026-12-13T02:44:01"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000581",
+   "answer": "Most likely no. The general transfer policy excludes online courses from transfer, and the MS course requirements exclude online courses taken outside the ECE department. Only Rutgers ECE online courses, up to four (12 credits), can count. Your course is an online Computer Science (198) course, so it does not appear eligible even though it is graduate-level, unused in Degree Navigator, and earned an A. Having completed nine graduate credits with grades of B or higher meets the transfer eligibility prerequisite, but that does not override the online exclusion.",
+   "pages": [
+    12,
+    26,
+    27,
+    14,
+    57
+   ],
+   "confidence": "medium",
+   "notes": "The BS/MS policy lets students transfer 'any number of graduate courses from Rutgers' not counted toward the BS, and Appendix F says graduate-level courses taken as an undergraduate are transferable. These passages say nothing about online format. The online exclusion sits under 'general policies applicable to all students.' The handbook does not say whether the BS/MS provision overrides it. The p12 rule that online courses outside ECE cannot satisfy MS requirements independently blocks the course. Check with the Graduate Program Office, since the question mentions 'permission' without saying what it covered."
+  },
+  "fact_checker": {
+   "id": "q000581",
+   "my_answer": "No. Online courses taken outside the ECE department cannot satisfy MS course requirements (p12), and online courses are excluded from transfer under the general policies that apply to all students (p26); BS/MS students must follow the general MS requirements.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000581",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer's claim that the MS rule applies 'whatever the BS/MS transfer provisions say' is stronger than the handbook supports. Section 3.4 says BS/MS students may transfer any number of Rutgers graduate courses, and the answer does not cite Section 7, which also excludes online courses from transfer and would support the 'no' verdict on its own.",
+    "Minor: the answer relies on the MS course-requirement rule (Section 3.2) without addressing whether it applies to credits earned before the student formally became an MS student."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Online and non-ECE course eligibility for MS requirements (BS/MS)",
+  "theme": "Whether an online non-ECE graduate course taken as an undergraduate can count toward MS requirements.",
+  "tests": "Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements; BS/MS students must also follow the general MS requirements; online courses are excluded from transfer.",
+  "skill": "apply a rule to a case, recognise exception overriding other conditions",
+  "text": "Online and non-ECE course eligibility for MS requirements (BS/MS). Whether an online non-ECE graduate course taken as an undergraduate can count toward MS requirements. Tests: Online courses taken outside the ECE department are not eligible to satisfy MS degree course requirements; BS/MS students must also follow the general MS requirements; online courses are excluded from transfer. Skill: apply a rule to a case, recognise exception overriding other conditions."
+ },
+ "audit": {
+  "id": "q000581",
+  "my_answer": "No. Online courses taken outside the ECE department cannot satisfy MS course requirements (p.12). BS/MS students must follow the general MS requirements (p.13). The general transfer policies, which apply to all students, also exclude online courses (p.26). So the BS/MS provision allowing transfer of unused Rutgers graduate courses does not override this.",
+  "pages": [
+   12,
+   13,
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

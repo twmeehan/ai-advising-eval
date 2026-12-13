@@ -1,0 +1,335 @@
+{
+ "question": "My advisor knows my research best, so I'd like her to be one of the two faculty members who conduct my qualifying exam oral. Is that allowed?",
+ "answer": "No. Two faculty members conduct the oral exam, and neither can be your advisor.",
+ "key_points": [
+  "The student's advisor cannot be one of the two faculty members who conduct the oral exam"
+ ],
+ "evidence": [
+  {
+   "page": 21,
+   "quote": "Importantly, two faculty members—neither of whom can be the student’s advisor—conduct the oral examination.",
+   "found_pages": [
+    21
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1"
+ ],
+ "topic": "Qualifying exam examiner eligibility",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "pre-qualifying PhD student",
+ "id": "q000387",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:00",
+ "source": {
+  "idea": {
+   "category": "PhD qualifying exam: oral examiner eligibility",
+   "theme": "Whether a student's own research advisor may serve as one of the two oral examiners on the qualifying exam committee.",
+   "tests": "Two faculty members who are not the student's advisor conduct the oral examination, at least one from the ECE graduate faculty; the committee totals four with the advisor and the ECE Graduate Director, and the examiners must give unanimous consent.",
+   "bank_sim": 0.8149
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a student's own research advisor may serve as one of the two oral examiners on the qualifying exam committee.",
+   "at": "2026-12-12T23:53:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000387",
+    "question": "My advisor knows my research best, so I'd like her to be one of the two faculty members who conduct my qualifying exam oral. Is that allowed?",
+    "answer": "No. The two faculty members who conduct the oral exam cannot be your advisor. Your advisor sits on the four-member committee, along with the ECE Graduate Director, and only endorses the examiners' decision.",
+    "key_points": [
+     "The two oral examiners cannot include the student's advisor",
+     "The advisor is still on the committee and endorses the examiners' decision"
+    ],
+    "evidence": [
+     {
+      "page": 21,
+      "quote": "Importantly, two faculty members—neither of whom can be the student’s advisor—conduct the oral examination.",
+      "found_pages": [
+       21
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1"
+    ],
+    "topic": "Qualifying exam examiner eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000387",
+     "answer": "No. Two faculty members conduct the oral exam, and neither can be the student's advisor. The advisor sits on the committee (as one of four members, with the Graduate Director) and endorses the decision, but does not examine. Your advisor can therefore not be one of the two examiners.",
+     "pages": [
+      21
+     ],
+     "confidence": "high",
+     "notes": "The handbook says the committee has at least three members, then says four when counting the advisor and Graduate Director plus the two examiners. 'At least three' and 'totals four' is a slight tension, but it does not affect this answer."
+    },
+    "fact_checker": {
+     "id": "q000387",
+     "my_answer": "No; the two faculty members who conduct the oral exam cannot include the student's advisor, although the advisor is on the committee and endorses the decision.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'four-member committee' is a problem. On p21 the handbook first says the committee 'comprises a minimum of three members' and then says it 'totals four members'. The answer states one side of this internal tension as fact.",
+      "'only endorses the examiners' decision' overstates the handbook. On p21 the decision 'is subsequently endorsed by the student's advisor and the ECE Graduate Director'. The handbook does not say this is the advisor's only role, and on p22 the advisor also signs the candidacy form as a committee member."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is inconsistent on committee size (p21: 'minimum of three' vs 'totals four'). This does not affect the core answer, but the reference should not assert a size."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the reference answer to: 'No. Two faculty members conduct the oral exam, and neither can be your advisor. Your advisor remains on the qualifying exam committee and, with the ECE Graduate Director, endorses the examiners' decision.' Change key point 2 to: 'The advisor is on the committee and endorses the examiners' decision', with no committee size. Add an evidence quote from p21: 'This decision is subsequently endorsed by the student's advisor and the ECE Graduate Director.'"
+    },
+    "quality": {
+     "id": "q000387",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer's committee description is inaccurate: it says the advisor sits on a four-member committee 'along with the ECE Graduate Director', which omits the two oral examiners.",
+      "'Only endorses' misstates the advisor's role, since the advisor is a committee member as well as an endorser.",
+      "The rule is simple, so the item has modest value."
+     ],
+     "verdict": "revise",
+     "fix": "Revise the answer to: 'No. The two faculty members who conduct the oral exam cannot include your advisor. Your advisor is one of the four committee members (with the ECE Graduate Director and the two examiners) and endorses the examiners' decision along with the Director.' Keep the key points.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the 'four-member committee' claim. The handbook says both 'minimum of three' and 'totals four' on p21, so the reference answer no longer asserts a size; I did not adopt the quality reviewer's four-member wording for this reason. Replaced 'only endorses' with an accurate description: the advisor is on the committee and endorses the decision with the Director. Added the p21 endorsem",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000387",
+    "question": "My advisor knows my research best, so I'd like her to be one of the two faculty members who conduct my qualifying exam oral. Is that allowed?",
+    "answer": "No. Two faculty members conduct the oral exam, and neither can be your advisor. Your advisor remains on the qualifying exam committee and, with the ECE Graduate Director, endorses the examiners' decision.",
+    "key_points": [
+     "The student's advisor cannot be one of the two faculty members who conduct the oral exam"
+    ],
+    "evidence": [
+     {
+      "page": 21,
+      "quote": "Importantly, two faculty members—neither of whom can be the student’s advisor—conduct the oral examination.",
+      "found_pages": [
+       21
+      ]
+     },
+     {
+      "page": 21,
+      "quote": "This decision is subsequently endorsed by the student’s advisor and the ECE Graduate Director.",
+      "found_pages": [
+       21
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1"
+    ],
+    "topic": "Qualifying exam examiner eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000387",
+     "answer": "No. The two faculty members who conduct the oral exam cannot be the student's advisor. Your advisor is on the committee (along with the ECE Graduate Director) and endorses the decision, but does not examine. At least one of the two examiners must be from the ECE graduate faculty. You can suggest three or more potential committee members in your application; the Graduate Director makes the final determination.",
+     "pages": [
+      21
+     ],
+     "confidence": "high",
+     "notes": "The handbook says the committee has 'a minimum of three members' but then counts four (advisor, Director, two examiners), a slight inconsistency. It also says 'at least one of these examiners must be from the ECE graduate faculty', which is odd since the committee is drawn from ECE Graduate Program Faculty."
+    },
+    "fact_checker": {
+     "id": "q000387",
+     "my_answer": "No; neither of the two faculty members who conduct the oral exam can be your advisor, though your advisor sits on the committee and endorses the decision.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook says the committee has a minimum of three members, then counts four (p.21). This is irrelevant to the question asked."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000387",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The reference answer's final sentence (the advisor remains on the committee and endorses the decision with the Graduate Director) goes beyond the yes/no the question asks, which weakens the 'limited to what was asked' standard."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the last sentence of the answer ('Your advisor remains on the qualifying exam committee and, with the ECE Graduate Director, endorses the examiners' decision.'). Keep 'No. Two faculty members conduct the oral exam, and neither can be your advisor.'",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the answer's last sentence about the advisor's committee role and endorsement, since it goes beyond the yes/no question. Dropped the evidence quote that only supported that sentence.",
+   "at": "2026-12-12T23:58:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:59:27",
+   "version": {
+    "id": "q000387",
+    "question": "My advisor knows my research best, so I'd like her to be one of the two faculty members who conduct my qualifying exam oral. Is that allowed?",
+    "answer": "No. Two faculty members conduct the oral exam, and neither can be your advisor.",
+    "key_points": [
+     "The student's advisor cannot be one of the two faculty members who conduct the oral exam"
+    ],
+    "evidence": [
+     {
+      "page": 21,
+      "quote": "Importantly, two faculty members—neither of whom can be the student’s advisor—conduct the oral examination.",
+      "found_pages": [
+       21
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1"
+    ],
+    "topic": "Qualifying exam examiner eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000387",
+     "answer": "No. The oral exam is conducted by two faculty members, neither of whom can be the student's advisor. Your advisor is on the four-person committee and endorses the decision, but she does not serve as one of the two examiners.",
+     "pages": [
+      21
+     ],
+     "confidence": "high",
+     "notes": "Passing requires unanimous consent of the two examiners, then endorsement by the advisor and the ECE Graduate Director."
+    },
+    "fact_checker": {
+     "id": "q000387",
+     "my_answer": "No. Two faculty members conduct the oral qualifying exam, and neither can be the student's advisor (p.21).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000387",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "Tests a single policy fact (the advisor cannot be one of the two oral examiners). Phrased as a scenario, but it is really a direct lookup, so the scenario label overstates it.",
+      "The answer is correct but thin; it is acceptable for an easy direct item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-12T23:59:27"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000387",
+   "answer": "No. The oral exam is conducted by two faculty members, neither of whom can be the student's advisor. Your advisor is on the four-person committee and endorses the decision, but she does not serve as one of the two examiners.",
+   "pages": [
+    21
+   ],
+   "confidence": "high",
+   "notes": "Passing requires unanimous consent of the two examiners, then endorsement by the advisor and the ECE Graduate Director."
+  },
+  "fact_checker": {
+   "id": "q000387",
+   "my_answer": "No. Two faculty members conduct the oral qualifying exam, and neither can be the student's advisor (p.21).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000387",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 2
+   },
+   "issues": [
+    "Tests a single policy fact (the advisor cannot be one of the two oral examiners). Phrased as a scenario, but it is really a direct lookup, so the scenario label overstates it.",
+    "The answer is correct but thin; it is acceptable for an easy direct item."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam oral examiners",
+  "theme": "Whether the student's advisor may serve as an oral qualifying exam examiner.",
+  "tests": "Two faculty members conduct the oral qualifying examination, and neither may be the student's advisor.",
+  "skill": "single fact lookup",
+  "text": "PhD qualifying exam oral examiners. Whether the student's advisor may serve as an oral qualifying exam examiner. Tests: Two faculty members conduct the oral qualifying examination, and neither may be the student's advisor. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000387",
+  "my_answer": "No. Two faculty members conduct the qualifying-exam oral, and neither can be the student's advisor. The advisor sits on the committee and endorses the decision but does not examine.",
+  "pages": [
+   21
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

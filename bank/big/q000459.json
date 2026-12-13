@@ -1,0 +1,213 @@
+{
+ "question": "I'm a U.S. permanent resident and spent my first year in the ECE PhD program taking six credits each fall and spring while working. I'd like to take a course through the Inter-University Doctoral Consortium. Can I stay part-time and meet the exchange's study requirement by putting in another year at the same pace?",
+ "answer": "You can remain a part-time PhD student as a permanent resident. For the Doctoral Consortium, you must complete at least one full year of full-time PhD study, so a second part-time year would leave that requirement unmet.",
+ "key_points": [
+  "Permanent residents may enroll part-time.",
+  "The Doctoral Consortium requires at least one full year of full-time PhD study.",
+  "A second part-time year would leave the full-time study requirement unmet."
+ ],
+ "evidence": [
+  {
+   "page": 7,
+   "quote": "US Citizens or Permanent Residents can opt for either full-time (a minimum of 9 credits per semester)\nor part-time student status.",
+   "found_pages": [
+    7
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Reserved for doctoral students in the\nECE Graduate Program, this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "2",
+  "6"
+ ],
+ "topic": "Doctoral Consortium study requirement",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "part-time PhD student",
+ "id": "q000459",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:09:05",
+ "source": {
+  "idea": {
+   "category": "Doctoral Consortium exchange and part-time study",
+   "theme": "A PhD student seeking to use the Doctoral Consortium after spending the first academic year enrolled part-time.",
+   "tests": "Eligible domestic students may enroll part-time. The Doctoral Consortium becomes available after at least one full year of full-time PhD study.",
+   "bank_sim": 0.7525
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student seeking to use the Doctoral Consortium after spending the first academic year enrolled part-time.",
+   "at": "2026-12-13T02:09:05"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:11:10",
+   "version": {
+    "id": "q000459",
+    "question": "I'm a U.S. permanent resident and spent my first year in the ECE PhD program taking six credits each fall and spring while working. I'd like to take a course through the Inter-University Doctoral Consortium. Can I stay part-time and meet the exchange's study requirement by putting in another year at the same pace?",
+    "answer": "You can remain a part-time PhD student as a permanent resident. For the Doctoral Consortium, you must complete at least one full year of full-time PhD study, so a second part-time year would leave that requirement unmet.",
+    "key_points": [
+     "Permanent residents may enroll part-time.",
+     "The Doctoral Consortium requires at least one full year of full-time PhD study.",
+     "A second part-time year would leave the full-time study requirement unmet."
+    ],
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "US Citizens or Permanent Residents can opt for either full-time (a minimum of 9 credits per semester)\nor part-time student status.",
+      "found_pages": [
+       7
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Reserved for doctoral students in the\nECE Graduate Program, this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "2",
+     "6"
+    ],
+    "topic": "Doctoral Consortium study requirement",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "part-time PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000459",
+     "answer": "No. The Inter-University Doctoral Consortium opens only after at least a full year of full-time PhD study. The handbook defines full-time as 9 credits per semester, so six credits a semester does not count, even though permanent residents may be part-time. You would need to complete a full year at full-time load (9 credits per term, or one of the listed exceptions) before enrolling.",
+     "pages": [
+      7,
+      26,
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say whether the full-time year must be consecutive or whether your part-time first year counts toward it. Section 8.3 says full-time is 9 credits, while 12.3 says full-time TA/GA appointments register for 6 credits. That tension could matter if you hold an assistantship, but the question describes ordinary work."
+    },
+    "fact_checker": {
+     "id": "q000459",
+     "my_answer": "No. As a permanent resident you may stay part-time, but the Doctoral Consortium opens only after at least one full year of full-time PhD study (9 credits per semester), so another part-time year will not satisfy it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 8.3 (p. 29) treats 6 credits as full-time in the qualifying-exam semester and/or the semester before it. The asker says they will stay part-time and does not mention exam preparation, so the answer is not misleading as written."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000459",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Requires combining the part-time rules for permanent residents (Section 2) with the Doctoral Consortium eligibility (Section 6), a good multi-hop test.",
+      "Key point 1 restates a fact the question already presupposes, which is minor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:11:10"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:15:51"
+  }
+ ],
+ "updated": "2026-12-13T02:15:51",
+ "reviews": {
+  "solver": {
+   "id": "q000459",
+   "answer": "No. The Inter-University Doctoral Consortium opens only after at least a full year of full-time PhD study. The handbook defines full-time as 9 credits per semester, so six credits a semester does not count, even though permanent residents may be part-time. You would need to complete a full year at full-time load (9 credits per term, or one of the listed exceptions) before enrolling.",
+   "pages": [
+    7,
+    26,
+    28,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "The handbook doesn't say whether the full-time year must be consecutive or whether your part-time first year counts toward it. Section 8.3 says full-time is 9 credits, while 12.3 says full-time TA/GA appointments register for 6 credits. That tension could matter if you hold an assistantship, but the question describes ordinary work."
+  },
+  "fact_checker": {
+   "id": "q000459",
+   "my_answer": "No. As a permanent resident you may stay part-time, but the Doctoral Consortium opens only after at least one full year of full-time PhD study (9 credits per semester), so another part-time year will not satisfy it.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Section 8.3 (p. 29) treats 6 credits as full-time in the qualifying-exam semester and/or the semester before it. The asker says they will stay part-time and does not mention exam preparation, so the answer is not misleading as written."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000459",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Requires combining the part-time rules for permanent residents (Section 2) with the Doctoral Consortium eligibility (Section 6), a good multi-hop test.",
+    "Key point 1 restates a fact the question already presupposes, which is minor."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD enrollment status and Doctoral Consortium eligibility",
+  "theme": "Whether a part-time permanent resident PhD student can satisfy the Inter-University Doctoral Consortium prerequisite by continuing part-time.",
+  "tests": "US citizens and permanent residents may enroll part-time or full-time (full-time is at least 9 credits per semester). The Doctoral Consortium is available only after at least one full year of full-time PhD study.",
+  "skill": "combine two rules",
+  "text": "PhD enrollment status and Doctoral Consortium eligibility. Whether a part-time permanent resident PhD student can satisfy the Inter-University Doctoral Consortium prerequisite by continuing part-time. Tests: US citizens and permanent residents may enroll part-time or full-time (full-time is at least 9 credits per semester). The Doctoral Consortium is available only after at least one full year of full-time PhD study. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000459",
+  "my_answer": "As a permanent resident you may study part-time (p7). However, the Inter-University Doctoral Consortium is available only after at least a full year of full-time PhD study (p26). Full-time means at least 9 credits per semester (p7, p28). A second year at 6 credits per semester would not satisfy that requirement.",
+  "pages": [
+   7,
+   26,
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

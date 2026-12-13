@@ -1,0 +1,326 @@
+{
+ "question": "I'm a domestic MS student with no TA or GA appointment, but I got an hourly grader job for an ECE course. If I register for 6 credits of graduate courses this semester, does the grader work make up the other 3 credits so I count as full-time?",
+ "answer": "No. Full-time status is a 9-credit load made up of undergraduate remedial courses, graduate courses, graduate research, and GA or TA appointment codes. Hourly grader work is not among them. With 6 credits you would be below full-time unless you are in your final term and have met all course requirements for your degree.",
+ "key_points": [
+  "Full-time status requires a 9-credit load",
+  "Hourly grader work is not among the listed credit types that count toward the 9 credits",
+  "A 6-credit load is below full-time unless the student is in their final term with all degree course requirements met"
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "This can comprise undergraduate remedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment (codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "These are hourly roles and do not come with additional benefits such as tuition/fee remissions and health insurance.",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Students in their final term who have met all course requirements for their degree can register for fewer than 9 credits.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.3",
+  "10"
+ ],
+ "topic": "Graders and full-time status",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "domestic MS student",
+ "id": "q000390",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:18",
+ "source": {
+  "idea": {
+   "category": "Full-time status: grader appointments",
+   "theme": "Whether hourly grader work counts toward the 9-credit full-time load for a student who has no TA or GA appointment.",
+   "tests": "Full-time load may be made up of graduate courses, graduate research, GA codes and TA codes; graders are hourly roles with no tuition or fee remission, and grader appointments are not among the listed counting categories.",
+   "bank_sim": 0.8227
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether hourly grader work counts toward the 9-credit full-time load for a student who has no TA or GA appointment.",
+   "at": "2026-12-12T23:53:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000390",
+    "question": "I'm a domestic MS student with no TA or GA appointment, but I got an hourly grader job for an ECE course. If I register for 6 credits of graduate courses this semester, does the grader work make up the other 3 credits so I count as full-time?",
+    "answer": "No. Full-time status means a 9-credit load made up of courses, graduate research, and GA or TA appointment codes. Hourly grader work is not one of the listed components. With 6 credits you would be below full-time unless you qualify for one of the listed exceptions, such as being in your final term.",
+    "key_points": [
+     "Full-time status requires a 9-credit load",
+     "Grader work is an hourly role and is not among the categories that count toward the 9 credits",
+     "A 6-credit course load is therefore not full-time"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "Occasionally, the ECE Department seeks graders for particular courses.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Outside these exceptions, all students must maintain a 9-credit course load",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "10"
+    ],
+    "topic": "Graders and full-time status",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "domestic MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000390",
+     "answer": "No. Full-time status is defined as 9 credits, made up of undergraduate remedial courses, graduate courses, graduate research (332:701/702), GA appointment codes (332:866/867) and TA appointment codes (332:877/878). An hourly grader job carries no registration credits and is not on that list, so it does not count toward the 9. With 6 credits you would be below full-time unless you qualify for an exception (final term with all course requirements met, or preparing for the PhD qualifying exam, which does not apply to an MS student).",
+     "pages": [
+      28,
+      29,
+      30
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not explicitly mention graders in the full-time definition; the answer rests on the list of countable credit types being exhaustive."
+    },
+    "fact_checker": {
+     "id": "q000390",
+     "my_answer": "No. Full-time means 9 credits made up of undergraduate remedial courses, graduate courses, graduate research (701/702), GA codes (866/867) or TA codes (877/878), and hourly grader work is not among them. Your 6 credits are below full-time unless you are in your final term and have met all course requirements.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer cites the exception as 'such as being in your final term'. The handbook (p.29) limits it to 'Students in their final term who have met all course requirements for their degree'. Being in your final term alone is not enough, so the answer understates the condition.",
+      "'such as' implies other exceptions might apply. The only other exception (PhD qualifying exam preparation) cannot apply to an MS student."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "Change the last sentence of the answer to: 'With 6 credits you would be below full-time unless you are in your final term and have met all course requirements for your degree.' Add evidence quoting the p.28 list of countable credit types: 'This can comprise undergraduate remedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment (codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).' Replace the p.30 grader quote with 'These are hourly roles and do not come with additional benefits such as tuition/fee remissions and health insurance.'"
+    },
+    "quality": {
+     "id": "q000390",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer's example of the final-term exception is incomplete. The handbook's exception requires being in the final term and having met all degree course requirements, not just being in the final term."
+     ],
+     "verdict": "revise",
+     "fix": "In the answer, change the exception example to 'such as being in your final term with all degree course requirements already met'. Leave the question and the rest of the answer unchanged.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Corrected the exception: the handbook requires being in the final term AND having met all course requirements, and 'such as' wrongly implied other exceptions could apply to an MS student. Replaced the grader evidence with the 'hourly roles' sentence. Added the p.28 list of credit types that count and the p.29 final-term exception quote.",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000390",
+    "question": "I'm a domestic MS student with no TA or GA appointment, but I got an hourly grader job for an ECE course. If I register for 6 credits of graduate courses this semester, does the grader work make up the other 3 credits so I count as full-time?",
+    "answer": "No. Full-time status is a 9-credit load made up of undergraduate remedial courses, graduate courses, graduate research, and GA or TA appointment codes. Hourly grader work is not among them. With 6 credits you would be below full-time unless you are in your final term and have met all course requirements for your degree.",
+    "key_points": [
+     "Full-time status requires a 9-credit load",
+     "Hourly grader work is not among the listed credit types that count toward the 9 credits",
+     "A 6-credit load is below full-time unless the student is in their final term with all degree course requirements met"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "This can comprise undergraduate remedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment (codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "These are hourly roles and do not come with additional benefits such as tuition/fee remissions and health insurance.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer than 9 credits.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "10"
+    ],
+    "topic": "Graders and full-time status",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "domestic MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000390",
+     "answer": "No. Grader work does not count toward full-time status. The handbook defines full-time as 9 credits of coursework: undergraduate remedial courses, graduate courses, graduate research (701/702), GA appointment registration (866/867), or TA appointment registration (877/878). Graders are hourly roles with no appointment registration, so 6 credits would leave you below full-time. Registering for GA/TA codes without an official appointment letter is not allowed. You would need 9 credits of actual courses/research, unless you qualify for an exception (final term with all course requirements met, or PhD qualifying exam preparation, which does not apply to you).",
+     "pages": [
+      28,
+      29,
+      30,
+      32
+     ],
+     "confidence": "high",
+     "notes": "Handbook does not explicitly say grader work doesn't count; this follows from the enumerated list of qualifying credit types. Domestic students may be part-time (p.7), so you can stay enrolled with fewer credits, but you would not be full-time."
+    },
+    "fact_checker": {
+     "id": "q000390",
+     "my_answer": "No; full-time status means 9 credits drawn from remedial courses, graduate courses, research (701/702) or GA/TA appointment codes, and hourly grader work is not one of them, so 6 credits is below full-time unless it is your final term with all course requirements met.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not say outright that grader work doesn't count. That conclusion follows from the enumerated list on p.28, which is acceptable. The PhD qualifying-exam exception does not apply to an MS student."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000390",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:58:04"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000390",
+   "answer": "No. Grader work does not count toward full-time status. The handbook defines full-time as 9 credits of coursework: undergraduate remedial courses, graduate courses, graduate research (701/702), GA appointment registration (866/867), or TA appointment registration (877/878). Graders are hourly roles with no appointment registration, so 6 credits would leave you below full-time. Registering for GA/TA codes without an official appointment letter is not allowed. You would need 9 credits of actual courses/research, unless you qualify for an exception (final term with all course requirements met, or PhD qualifying exam preparation, which does not apply to you).",
+   "pages": [
+    28,
+    29,
+    30,
+    32
+   ],
+   "confidence": "high",
+   "notes": "Handbook does not explicitly say grader work doesn't count; this follows from the enumerated list of qualifying credit types. Domestic students may be part-time (p.7), so you can stay enrolled with fewer credits, but you would not be full-time."
+  },
+  "fact_checker": {
+   "id": "q000390",
+   "my_answer": "No; full-time status means 9 credits drawn from remedial courses, graduate courses, research (701/702) or GA/TA appointment codes, and hourly grader work is not one of them, so 6 credits is below full-time unless it is your final term with all course requirements met.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook does not say outright that grader work doesn't count. That conclusion follows from the enumerated list on p.28, which is acceptable. The PhD qualifying-exam exception does not apply to an MS student."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000390",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Full-time status definition and credit load",
+  "theme": "Whether hourly grader work can count toward the 9-credit full-time load for a student without a TA/GA appointment.",
+  "tests": "Full-time study is a 9-credit load made of undergraduate remedial courses, graduate courses, graduate research (332:701/702), GA appointment codes (332:866/867) and TA appointment codes (332:877/878). Hourly grader jobs are hourly roles, not credit-bearing, and are not among these. Fewer than 9 credits is allowed only for students in their final term who have met all degree course requirements.",
+  "skill": "apply a rule to a case",
+  "text": "Full-time status definition and credit load. Whether hourly grader work can count toward the 9-credit full-time load for a student without a TA/GA appointment. Tests: Full-time study is a 9-credit load made of undergraduate remedial courses, graduate courses, graduate research (332:701/702), GA appointment codes (332:866/867) and TA appointment codes (332:877/878). Hourly grader jobs are hourly roles, not credit-bearing, and are not among these. Fewer than 9 credits is allowed only for students in their final term who have met all degree course requirements. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000390",
+  "my_answer": "No. Full-time study is a 9-credit load made up of undergraduate remedial courses, graduate courses, graduate research (701/702), GA appointment codes (866/867) or TA appointment codes (877/878). Hourly grader work is not one of these, and graders are hourly roles rather than TA/GA appointments. At 6 credits you are below full-time. The only exception that could apply to an MS student is being in your final term with all course requirements met. The qualifying-exam exception is for PhD students only.",
+  "pages": [
+   28,
+   29,
+   30
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

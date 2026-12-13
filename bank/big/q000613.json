@@ -1,0 +1,270 @@
+{
+ "question": "I'm an F-1 ECE PhD student in good academic standing. I just finished my first semester at Rutgers, and 24 credits from my master's at another university were approved for transfer. A company wants me to start dissertation-related work this spring. Can the transferred credits satisfy the two-semester requirement for CPT?",
+ "answer": "No. CPT eligibility requires two successfully completed semesters in the ECE department plus satisfactory academic progress. Transferred credits are not semesters completed in the department, and you have completed only one semester there.",
+ "key_points": [
+  "Transferred credits do not count as completed semesters in the ECE department for CPT.",
+  "The student has completed only one of the two required departmental semesters."
+ ],
+ "evidence": [
+  {
+   "page": 58,
+   "quote": "Academic Tenure: Students should have successfully completed two semesters in the department and\nmaintained satisfactory academic progress.",
+   "found_pages": [
+    58
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix G.2.1"
+ ],
+ "topic": "CPT tenure and transfer",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "F-1 PhD student",
+ "id": "q000613",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "CPT tenure and transferred graduate credits",
+   "theme": "A new PhD student who transferred a large block of external master’s credits wants to treat those credits as two completed semesters for CPT.",
+   "tests": "Transfer credit can apply toward the PhD degree. CPT separately requires two successfully completed semesters in the ECE department and satisfactory academic progress.",
+   "bank_sim": 0.7927
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A new PhD student who transferred a large block of external master’s credits wants to treat those credits as two complet",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000613",
+    "question": "I'm an F-1 ECE PhD student in good academic standing. I just finished my first semester at Rutgers, and 24 credits from my master's at another university were approved for transfer. A company wants me to start dissertation-related work this spring. Can the transferred credits satisfy the two-semester requirement for CPT?",
+    "answer": "No. The transferred credits can count toward your PhD degree. CPT eligibility requires two successfully completed semesters in the ECE department and satisfactory academic progress, and you have completed only one semester there.",
+    "key_points": [
+     "Approved external graduate credits can apply toward the PhD degree.",
+     "Transferred credits do not count as completed semesters in the ECE department for CPT.",
+     "The student has completed only one of the two required departmental semesters."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "Policy for PhD Students: PhD students can transfer up to 24 graduate course credits from another\ninstitution, usually stemming from the student’s MS degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Academic Tenure: Students should have successfully completed two semesters in the department and\nmaintained satisfactory academic progress.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT tenure and transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000613",
+     "answer": "No. CPT requires having successfully completed two semesters in the department with satisfactory progress. Transferred credits from another institution are not time in the department, and you have completed only one semester at Rutgers, so you are not yet eligible. You would need to complete a second semester first.",
+     "pages": [
+      58,
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly address whether transfer credits count toward the 'two semesters in the department' CPT criterion; the answer is inferred from the wording 'in the department'. Also, the transfer rule requires 9 Rutgers graduate credits at B or higher before transfer, which doesn't change CPT eligibility. Confirm with the ECE Graduate Director."
+    },
+    "fact_checker": {
+     "id": "q000613",
+     "my_answer": "No. CPT requires two successfully completed semesters in the department with satisfactory progress (p.58), and transferred credits are not semesters completed in the department, so one semester is not enough.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The opening sentence 'The transferred credits can count toward your PhD degree' and key point 1 are correct (p.27, up to 24 credits) but do not answer the question asked. They are extraneous grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the sentence 'The transferred credits can count toward your PhD degree.' from the reference answer. Delete key point 1 ('Approved external graduate credits can apply toward the PhD degree.'). Optionally drop the p.27 evidence quote; the p.58 quote alone establishes the answer. Keep the remaining answer and key points 2-3."
+    },
+    "quality": {
+     "id": "q000613",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The reasoning that transferred credits are not departmental semesters is a sound inference from the CPT rule. The 24-credit transfer cap is consistent with the handbook.",
+      "The item is clean, with one concrete verdict and a clear rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Deleted the extra sentence 'The transferred credits can count toward your PhD degree.', removed the matching key point 1, and dropped the p.27 evidence and Section 7, as the fact checker asked. The answer now addresses only CPT eligibility, supported by the verbatim p.58 quote.",
+   "at": "2026-12-13T02:52:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:54:15",
+   "version": {
+    "id": "q000613",
+    "question": "I'm an F-1 ECE PhD student in good academic standing. I just finished my first semester at Rutgers, and 24 credits from my master's at another university were approved for transfer. A company wants me to start dissertation-related work this spring. Can the transferred credits satisfy the two-semester requirement for CPT?",
+    "answer": "No. CPT eligibility requires two successfully completed semesters in the ECE department plus satisfactory academic progress. Transferred credits are not semesters completed in the department, and you have completed only one semester there.",
+    "key_points": [
+     "Transferred credits do not count as completed semesters in the ECE department for CPT.",
+     "The student has completed only one of the two required departmental semesters."
+    ],
+    "evidence": [
+     {
+      "page": 58,
+      "quote": "Academic Tenure: Students should have successfully completed two semesters in the department and\nmaintained satisfactory academic progress.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT tenure and transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000613",
+     "answer": "No. CPT requires having successfully completed two semesters in the department (at Rutgers ECE) with satisfactory progress. Transferred credits from another university do not count as semesters completed in the department, and you have completed only one semester, so you would not yet be eligible this spring. The handbook does not explicitly say transfer credits cannot satisfy this, but the requirement is phrased as semesters in the department.",
+     "pages": [
+      58,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly address whether transferred credits substitute for the two-semester requirement; the answer rests on the wording 'completed two semesters in the department'. Also, transfer requires 9 Rutgers graduate credits at B or higher first. Final approval for CPT rests with Rutgers Global."
+    },
+    "fact_checker": {
+     "id": "q000613",
+     "my_answer": "No. CPT requires two successfully completed semesters in the ECE department with satisfactory progress, and transferred credits are not semesters in the department, so one semester is not enough for spring CPT.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The statement that transferred credits do not count as departmental semesters is an inference, but the handbook's wording supports it directly: 'completed two semesters in the department' (p. 58). Nothing elsewhere in the handbook (Sec. 7 transfer, Sec. 8, App. G.2) lets transferred credits stand in for departmental semesters."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000613",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook never states outright that transferred credits do not count as departmental semesters. The answer infers this from the requirement of 'two semesters in the department', and the first key point presents it as an explicit rule. The inference is reasonable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:54:15"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000613",
+   "answer": "No. CPT requires having successfully completed two semesters in the department (at Rutgers ECE) with satisfactory progress. Transferred credits from another university do not count as semesters completed in the department, and you have completed only one semester, so you would not yet be eligible this spring. The handbook does not explicitly say transfer credits cannot satisfy this, but the requirement is phrased as semesters in the department.",
+   "pages": [
+    58,
+    26
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly address whether transferred credits substitute for the two-semester requirement; the answer rests on the wording 'completed two semesters in the department'. Also, transfer requires 9 Rutgers graduate credits at B or higher first. Final approval for CPT rests with Rutgers Global."
+  },
+  "fact_checker": {
+   "id": "q000613",
+   "my_answer": "No. CPT requires two successfully completed semesters in the ECE department with satisfactory progress, and transferred credits are not semesters in the department, so one semester is not enough for spring CPT.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The statement that transferred credits do not count as departmental semesters is an inference, but the handbook's wording supports it directly: 'completed two semesters in the department' (p. 58). Nothing elsewhere in the handbook (Sec. 7 transfer, Sec. 8, App. G.2) lets transferred credits stand in for departmental semesters."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000613",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook never states outright that transferred credits do not count as departmental semesters. The answer infers this from the requirement of 'two semesters in the department', and the first key point presents it as an explicit rule. The inference is reasonable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "F-1 Curricular Practical Training eligibility",
+  "theme": "Whether transferred credits count toward the two-semester departmental requirement for CPT.",
+  "tests": "CPT academic tenure requires two successfully completed semesters in the ECE department plus satisfactory academic progress; transferred credits do not count as semesters completed in the department.",
+  "skill": "apply a rule to a case",
+  "text": "F-1 Curricular Practical Training eligibility. Whether transferred credits count toward the two-semester departmental requirement for CPT. Tests: CPT academic tenure requires two successfully completed semesters in the ECE department plus satisfactory academic progress; transferred credits do not count as semesters completed in the department. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000613",
+  "my_answer": "No. CPT requires two successfully completed semesters in the department plus satisfactory academic progress (p.58). Transferred credits are not semesters completed in the department, and the student has completed only one. Rutgers Global gives final approval (p.58), but that does not change the answer.",
+  "pages": [
+   58
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

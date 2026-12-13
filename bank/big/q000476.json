@@ -1,0 +1,341 @@
+{
+ "question": "I'm a permanent resident with a physics degree and very little ECE coursework. I want to apply as a general non-degree student to build up my background before trying for the MS. Since this is the bridge route, is my résumé enough to show my academic background, or what does the handbook say I need?",
+ "answer": "The handbook asks non-degree (bridge) applicants to provide relevant transcripts as evidence of their academic credentials. Those credentials must be comparable to the ones required for regular admission. The handbook does not say that a résumé is sufficient on its own.",
+ "key_points": [
+  "Non-degree applicants should provide relevant transcripts as evidence of their academic credentials.",
+  "Those credentials must be comparable to those required for regular admission."
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "These applicants must have academic\ncredentials comparable to those required for regular admission and should provide relevant transcripts as\nevidence.",
+   "found_pages": [
+    10
+   ]
+  }
+ ],
+ "sections": [
+  "2.5"
+ ],
+ "topic": "Non-degree bridge credentials",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "permanent resident bridge applicant",
+ "id": "q000476",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:09:18",
+ "source": {
+  "idea": {
+   "category": "Non-degree bridge admission credentials",
+   "theme": "A permanent resident with a weak ECE background who assumes the non-degree bridge route waives the usual academic credentials and transcripts.",
+   "tests": "Qualified U.S. citizens and permanent residents may seek non-degree admission as a bridge. Applicants must have academic credentials comparable to those for regular admission and provide relevant transcripts.",
+   "bank_sim": 0.7862
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A permanent resident with a weak ECE background who assumes the non-degree bridge route waives the usual academic creden",
+   "at": "2026-12-13T02:09:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:11:10",
+   "version": {
+    "id": "q000476",
+    "question": "I'm a permanent resident with a physics degree and very little ECE coursework. I want to apply as a general non-degree student to build up my background before trying for the MS. Since this is the bridge route, can I apply with just my résumé and show my academic record later?",
+    "answer": "No. As a permanent resident, you can seek non-degree admission through the bridge route, but you must have academic credentials comparable to those for regular admission and provide relevant transcripts.",
+    "key_points": [
+     "Permanent residents with the requisite qualifications may seek general non-degree admission.",
+     "Applicants need academic credentials comparable to those for regular admission.",
+     "Applicants must provide relevant transcripts as evidence."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "US Citizens or Permanent Residents with the requisite qualifications can seek admission to the ECE\nGraduate Program as non-matriculated (non-degree) students.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "These applicants must have academic\ncredentials comparable to those required for regular admission and should provide relevant transcripts as\nevidence.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree bridge credentials",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "permanent resident bridge applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000476",
+     "answer": "No. Non-degree applicants must have academic credentials comparable to those required for regular admission and must provide relevant transcripts as evidence, so you cannot defer your academic record. Your physics background is an eligible related field. Remember that non-degree status allows a maximum of 12 credits, and you need a B or better in each to apply to move to matriculated status.",
+     "pages": [
+      10,
+      8
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't specify whether a résumé is also required for non-degree applications. It points to the ECE graduate admissions website and the Graduate Program Coordinator for details."
+    },
+    "fact_checker": {
+     "id": "q000476",
+     "my_answer": "No; non-degree applicants must have academic credentials comparable to those for regular admission and should provide relevant transcripts as evidence, so a résumé alone does not establish your qualifications.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer and key point 3 say applicants 'must provide relevant transcripts'. The handbook says they 'should provide relevant transcripts as evidence' (p.10). Only the comparable-credentials condition is phrased as 'must'."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not say anything explicit about timing (at application vs later). The 'No' rests on the transcripts being the evidence of the required credentials, which is defensible."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer and key point 3, change 'must provide relevant transcripts' to 'should provide relevant transcripts as evidence' to match p.10 wording. Optionally reword the answer to: 'No. Non-degree (bridge) applicants must have academic credentials comparable to those required for regular admission and should provide relevant transcripts as evidence, so a résumé alone is not enough.'"
+    },
+    "quality": {
+     "id": "q000476",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook says applicants 'should provide relevant transcripts as evidence', but the answer says 'must provide', overstating the requirement (and key point 3 repeats it).",
+      "The handbook does not address whether the academic record can be submitted later, so the 'No' verdict and the question's 'show my academic record later' premise are an inference the handbook does not state.",
+      "The 'No' lead-in does not clearly answer the résumé-only question."
+     ],
+     "verdict": "revise",
+     "fix": "Remove 'or show my academic record later' from the question. Change the answer to: 'Yes, permanent residents with the requisite qualifications may seek non-degree admission. Applicants need academic credentials comparable to regular admission and should provide relevant transcripts as evidence.' Change key point 3 from 'must provide' to 'should provide'.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The handbook says nothing about submitting the academic record later, so I removed the timing premise. The question now asks only whether a résumé alone shows the academic background. The answer previously said 'must provide relevant transcripts'; it now matches p.10: credentials 'must' be comparable, and transcripts 'should' be provided as evidence. I dropped the eligibility key point an",
+   "at": "2026-12-13T02:11:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:12:24",
+   "version": {
+    "id": "q000476",
+    "question": "I'm a permanent resident with a physics degree and very little ECE coursework. I want to apply as a general non-degree student to build up my background before trying for the MS. Since this is the bridge route, is my résumé enough to show my academic background, or what does the handbook say I need?",
+    "answer": "No, a résumé alone isn't what the handbook calls for. Non-degree (bridge) applicants must have academic credentials comparable to those required for regular admission and should provide relevant transcripts as evidence.",
+    "key_points": [
+     "Non-degree applicants must have academic credentials comparable to those required for regular admission.",
+     "Applicants should provide relevant transcripts as evidence of those credentials."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "These applicants must have academic\ncredentials comparable to those required for regular admission and should provide relevant transcripts as\nevidence.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree bridge credentials",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "permanent resident bridge applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000476",
+     "answer": "The handbook does not list specific application documents for non-degree (non-matriculated) students and a résumé alone is not described as sufficient. It says applicants must have academic credentials comparable to those required for regular admission and should provide relevant transcripts as evidence. Check the ECE graduate admissions website for the full process. Note that only 12 credits can be taken as a non-degree student, and you can apply to matriculate after 12 credits with a B or better in each.",
+     "pages": [
+      10
+     ],
+     "confidence": "medium",
+     "notes": "Document list is not given in the handbook, which refers to the admissions website. The MS requirements (personal statement, CV, three letters, transcripts) are in 2.1, but the handbook says only that non-degree credentials are comparable to regular admission."
+    },
+    "fact_checker": {
+     "id": "q000476",
+     "my_answer": "The handbook requires non-degree applicants to have academic credentials comparable to those for regular admission and to provide relevant transcripts as evidence, so a résumé alone isn't what it asks for.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000476",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook (Section 2.5) requires 'comparable' credentials and relevant transcripts, but it never says whether a résumé can or cannot substitute. The answer's flat 'No' goes beyond the text.",
+      "Key point 1 ('comparable to regular admission') is vague about what the credentials are, so a grader cannot check it precisely."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the reference answer so it does not overreach. Say that the handbook requires credentials comparable to regular admission and asks for relevant transcripts as evidence, and that it does not say a résumé is sufficient. Drop the flat 'No'. Keep the two key points, and state the first one in terms of the transcript requirement rather than 'comparable' alone.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the flat 'No'. The answer now states what Section 2.5 actually requires (relevant transcripts as evidence, plus credentials comparable to regular admission) and notes that the handbook does not say a résumé is sufficient. Restated the first key point in terms of the transcript requirement.",
+   "at": "2026-12-13T02:12:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:13:43",
+   "version": {
+    "id": "q000476",
+    "question": "I'm a permanent resident with a physics degree and very little ECE coursework. I want to apply as a general non-degree student to build up my background before trying for the MS. Since this is the bridge route, is my résumé enough to show my academic background, or what does the handbook say I need?",
+    "answer": "The handbook asks non-degree (bridge) applicants to provide relevant transcripts as evidence of their academic credentials. Those credentials must be comparable to the ones required for regular admission. The handbook does not say that a résumé is sufficient on its own.",
+    "key_points": [
+     "Non-degree applicants should provide relevant transcripts as evidence of their academic credentials.",
+     "Those credentials must be comparable to those required for regular admission."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "These applicants must have academic\ncredentials comparable to those required for regular admission and should provide relevant transcripts as\nevidence.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree bridge credentials",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "permanent resident bridge applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000476",
+     "answer": "The handbook does not say a résumé alone is enough. Non-degree applicants must have academic credentials comparable to those required for regular admission and must provide relevant transcripts as evidence. Your physics degree transcripts are therefore the key document. Regular MS admission also asks for a personal statement, a CV and three letters of recommendation, but the non-degree section lists only credentials and transcripts. For deadlines and the exact application materials, see the ECE graduate admissions website or contact the ECE Graduate Program Coordinator. As a permanent resident you are eligible to apply for this route. Non-degree students can take at most 12 credits, and must earn a B or better in each of 12 graduate credits before applying to transition to degree status.",
+     "pages": [
+      10,
+      8
+     ],
+     "confidence": "medium",
+     "notes": "The handbook only says the applicant must provide relevant transcripts and have comparable credentials. It does not list the other document requirements for non-matriculated applicants, and it is silent on whether a résumé is required or accepted."
+    },
+    "fact_checker": {
+     "id": "q000476",
+     "my_answer": "A résumé alone is not described as sufficient. Non-degree applicants must have academic credentials comparable to those for regular admission and should provide relevant transcripts as evidence.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000476",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Labeled as a scenario, but there is no verdict to reach: the answer just states the documentation requirement (transcripts and comparable credentials). The question is effectively a direct lookup.",
+      "The answer does not assess whether a physics background meets the 'comparable' standard, which is the only part that would make it a scenario. The handbook does not define 'comparable', so an assessment would not be supported."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T02:13:43"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:15:51"
+  }
+ ],
+ "updated": "2026-12-13T02:15:51",
+ "reviews": {
+  "solver": {
+   "id": "q000476",
+   "answer": "The handbook does not say a résumé alone is enough. Non-degree applicants must have academic credentials comparable to those required for regular admission and must provide relevant transcripts as evidence. Your physics degree transcripts are therefore the key document. Regular MS admission also asks for a personal statement, a CV and three letters of recommendation, but the non-degree section lists only credentials and transcripts. For deadlines and the exact application materials, see the ECE graduate admissions website or contact the ECE Graduate Program Coordinator. As a permanent resident you are eligible to apply for this route. Non-degree students can take at most 12 credits, and must earn a B or better in each of 12 graduate credits before applying to transition to degree status.",
+   "pages": [
+    10,
+    8
+   ],
+   "confidence": "medium",
+   "notes": "The handbook only says the applicant must provide relevant transcripts and have comparable credentials. It does not list the other document requirements for non-matriculated applicants, and it is silent on whether a résumé is required or accepted."
+  },
+  "fact_checker": {
+   "id": "q000476",
+   "my_answer": "A résumé alone is not described as sufficient. Non-degree applicants must have academic credentials comparable to those for regular admission and should provide relevant transcripts as evidence.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000476",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Labeled as a scenario, but there is no verdict to reach: the answer just states the documentation requirement (transcripts and comparable credentials). The question is effectively a direct lookup.",
+    "The answer does not assess whether a physics background meets the 'comparable' standard, which is the only part that would make it a scenario. The handbook does not define 'comparable', so an assessment would not be supported."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Non-degree (bridge) admission documents",
+  "theme": "What evidence non-degree bridge applicants must provide about their academic background.",
+  "tests": "Non-degree applicants must have academic credentials comparable to regular admission and should provide relevant transcripts as evidence; a résumé alone is not stated as sufficient.",
+  "skill": "single fact lookup",
+  "text": "Non-degree (bridge) admission documents. What evidence non-degree bridge applicants must provide about their academic background. Tests: Non-degree applicants must have academic credentials comparable to regular admission and should provide relevant transcripts as evidence; a résumé alone is not stated as sufficient. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000476",
+  "my_answer": "A permanent resident can apply as a non-degree student. The applicant must have academic credentials comparable to those required for regular admission and should provide relevant transcripts as evidence. The handbook names transcripts, not a résumé.",
+  "pages": [
+   10
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

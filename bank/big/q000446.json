@@ -1,0 +1,372 @@
+{
+ "question": "I'm a PhD student with a full-time TA appointment. What course do I register under for the TA appointment itself, and for how many credits per term?",
+ "answer": "Register for 16:332:877, the full-time TA appointment course, using the \"E\" credit prefix, for 6 credits per term.",
+ "key_points": [
+  "The TA appointment is registered using the \"E\" credit prefix",
+  "A full-time TA registers for 16:332:877",
+  "A full-time TA appointment requires 6 credits per term"
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit prefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Teaching Assistants (TAs): 16:332:877 (full time) and 16:332:878 (part time).",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.3"
+ ],
+ "topic": "TA appointment registration",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "PhD student with full-time TA appointment",
+ "id": "q000446",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T01:05:17",
+ "source": {
+  "idea": {
+   "category": "Pre-qualifying PhD student on Matriculation Continued and assistantship",
+   "theme": "Whether a pre-qualifying PhD student who has finished coursework and is on Matriculation Continued status can hold a TA appointment.",
+   "tests": "A full-time TA registers for 6 credits under 16:332:877 each term; Matriculation Continued is for students with no remaining course requirements; assistantship registration is only for students holding an official appointment letter.",
+   "bank_sim": 0.829
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a pre-qualifying PhD student who has finished coursework and is on Matriculation Continued status can hold a TA ",
+   "at": "2026-12-13T01:05:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T01:06:33",
+   "version": {
+    "id": "q000446",
+    "question": "I'm a pre-qualifying PhD student with all my coursework done, and I currently hold a full-time TA appointment. A labmate said I can just go on Matriculation Continued status now to avoid registering for anything until my qualifying exam. Can I skip registration while keeping my TA job, or what do I register for?",
+    "answer": "No, you shouldn't skip registration. Students holding TA positions must register for their assistantship: 16:332:877 for a full-time TA, at 6 credits per term. Neglecting to register may jeopardize renewal of the appointment.",
+    "key_points": [
+     "Students holding a TA appointment must register for their assistantship",
+     "A full-time TA registers for 16:332:877 for 6 credits per term",
+     "Not registering may jeopardize renewal of the appointment"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Full-time TA and GA positions require a registration of 6 credits per term. Neglecting to register may jeopardize the renewal of the appointment.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Teaching Assistants (TAs): 16:332:877 (full time) and 16:332:878 (part time).",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.3",
+     "12.1"
+    ],
+    "topic": "TA registration vs Matriculation Continued",
+    "question_type": "procedural",
+    "difficulty": "hard",
+    "persona": "pre-qualifying PhD student with TA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000446",
+     "answer": "No. Matriculation Continued is not a way to skip registration while holding a TA appointment. The handbook allows pre-qualifying PhD students who have finished coursework to use Matriculation Continued until their qualifying exam, but as a hiatus-type status. A TA holder must register for the assistantship under the 'E' prefix: 16:332:877 for a full-time TA (16:332:878 if part-time), at 6 credits per term for full-time positions. Neglecting to register may jeopardize renewal of the appointment. Also, full-time status generally needs 9 credits, but students preparing for the qualifying exam may enroll in 6 credits in the exam semester, the preceding semester, or both. Check with the Graduate Program Office about how this works with your appointment.",
+     "pages": [
+      31,
+      32,
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say Matriculation Continued is incompatible with a TA appointment. The conclusion is inferred from the requirement that TAs register for 877/878 and from the 'brief hiatus' framing. The 9-credit full-time rule and the 6-credit qualifying-exam exception are a separate point from the TA registration. How they combine with the 6-credit TA registration is not spelled out, so this is a gap. International students would also need RCL considerations (Appendix G.3)."
+    },
+    "fact_checker": {
+     "id": "q000446",
+     "my_answer": "A TA holder must register for the assistantship with the 'E' prefix: 16:332:877, 6 credits per term for a full-time TA (p.32). Matriculation Continued is generally open to pre-qualifying PhD students who have finished coursework (p.32). However, full-time status (which TAs need, p.30) requires 9 credits, unless you are in the qualifying-exam semester or the semester before it, when 6 credits suffice (p.29).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer implies the labmate is simply wrong. In fact Sec. 12.1 (p.32) explicitly allows pre-qualifying PhD students who have finished their coursework to use Matriculation Continued until the qualifying exam. The handbook never states that Matriculation Continued is incompatible with a TA appointment."
+     ],
+     "missing_conditions_or_conflicts": [
+      "To the question 'what do I register for', the answer gives only 6 TA credits. Sec. 8.3 (pp.28-29) defines full-time as 9 credits, with TA codes counting toward it. The 6-credit exception applies only to the qualifying-exam semester and/or the semester before it. TAs must be full-time students (Sec. 10, p.30). As written, the answer could leave the student below full-time.",
+      "The 'E' credit prefix requirement (p.32) is omitted.",
+      "The handbook does not spell out how Matriculation Continued interacts with an active TA appointment, so the question's framing is ambiguous."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Narrow the question to remove the Matriculation Continued ambiguity, e.g.: 'I'm a pre-qualifying PhD student holding a full-time TA appointment. What must I register for to cover the TA appointment, and how many credits?' Answer: 'Register for your assistantship using the \"E\" credit prefix under 16:332:877 (full-time TA), 6 credits per term. Neglecting to register may jeopardize renewal of the appointment.' Add a key point on the 'E' prefix. Add an evidence quote from p.32: 'Students holding TA or GA positions must register for their assistantship appointments using the \"E\" credit prefix.' If the original question is kept instead, the answer must (a) acknowledge that Matriculation Continued is permitted for pre-qualifying PhD students who have finished coursework (p.32), and (b) state that full-time status requires 9 credits, or 6 credits in the qualifying-exam semester or the preceding semester (p.29)."
+    },
+    "quality": {
+     "id": "q000446",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question's premise that Matriculation Continued (Section 12.1) might be allowed for a pre-qualifying PhD student with finished coursework is not addressed. The answer says 'No' based only on the TA registration rule in Section 12.3, without acknowledging the 12.1 status or stating that the handbook does not explicitly bar combining MC with a TA appointment.",
+      "The answer's 'No' is stated more firmly than the handbook supports, creating a tension between Sections 12.1 and 12.3.",
+      "The question is really a single lookup of the TA registration code and credits, so 'hard' overstates the difficulty; the Matriculation Continued distractor does not make the question harder to answer correctly."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the labmate and Matriculation Continued framing to avoid the unresolved 12.1/12.3 tension. Rewrite the question as: 'I'm a pre-qualifying PhD student with a full-time TA appointment. What do I need to register for, and how many credits?' Keep the answer as-is (16:332:877, 6 credits per term, neglecting to register may jeopardize renewal) and keep the key points. Relabel difficulty.",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the labmate and Matriculation Continued framing to eliminate the unresolved 12.1/12.3 tension. I also narrowed the question to registration for the TA appointment itself, so the 9-credit full-time rule and the qualifying-exam 6-credit exception are out of scope. Added the 'E' credit prefix, with a key point and a verbatim p.32 evidence quote. Dropped the 'jeopardize renewal' key p",
+   "at": "2026-12-13T01:07:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T01:08:23",
+   "version": {
+    "id": "q000446",
+    "question": "I'm a PhD student with a full-time TA appointment. What course do I register under for the TA appointment itself, and for how many credits per term?",
+    "answer": "Register for 16:332:877, the full-time TA appointment course, using the \"E\" credit prefix, for 6 credits per term. Neglecting to register may jeopardize renewal of your appointment.",
+    "key_points": [
+     "The TA appointment is registered using the \"E\" credit prefix",
+     "A full-time TA registers for 16:332:877",
+     "A full-time TA appointment requires 6 credits per term"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit prefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Teaching Assistants (TAs): 16:332:877 (full time) and 16:332:878 (part time).",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.3"
+    ],
+    "topic": "TA appointment registration",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD student with full-time TA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000446",
+     "answer": "Register for 16:332:877 (TA, full time) using the 'E' credit prefix. A full-time TA appointment requires 6 credits per term. 16:332:878 is the part-time TA code. Register only if you hold an official TA appointment letter, and failing to register can jeopardize renewal of the appointment.",
+     "pages": [
+      32,
+      28
+     ],
+     "confidence": "high",
+     "notes": "The handbook applies the registration rule to TAs and GAs generally, with no separate rule for PhD students."
+    },
+    "fact_checker": {
+     "id": "q000446",
+     "my_answer": "Register for 16:332:877 with the 'E' credit prefix, for 6 credits per term.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The final sentence 'Neglecting to register may jeopardize renewal of your appointment' is correct (p.32) but goes beyond what was asked, so it is grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the sentence 'Neglecting to register may jeopardize renewal of your appointment.' from the reference answer. Keep the key points and evidence unchanged."
+    },
+    "quality": {
+     "id": "q000446",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The reference answer adds a sentence about renewal risk ('Neglecting to register may jeopardize renewal...') that the question did not ask about. This goes beyond the scope of the question and makes the reference answer less gradeable."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the answer ('Neglecting to register may jeopardize renewal of your appointment.') so the reference answer contains only the course, the E prefix, and the 6-credit requirement. Keep the key_points unchanged.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the closing sentence about renewal risk ('Neglecting to register may jeopardize renewal of your appointment.') as both reviewers requested. The question did not ask about it, so it only added grading noise. Rechecked the remaining facts against p.32: the 'E' prefix, 16:332:877 for full-time TA, and 6 credits per term are verbatim-supported. Key points and evidence are unchanged.",
+   "at": "2026-12-13T01:08:46"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T01:09:20",
+   "version": {
+    "id": "q000446",
+    "question": "I'm a PhD student with a full-time TA appointment. What course do I register under for the TA appointment itself, and for how many credits per term?",
+    "answer": "Register for 16:332:877, the full-time TA appointment course, using the \"E\" credit prefix, for 6 credits per term.",
+    "key_points": [
+     "The TA appointment is registered using the \"E\" credit prefix",
+     "A full-time TA registers for 16:332:877",
+     "A full-time TA appointment requires 6 credits per term"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit prefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Teaching Assistants (TAs): 16:332:877 (full time) and 16:332:878 (part time).",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.3"
+    ],
+    "topic": "TA appointment registration",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD student with full-time TA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000446",
+     "answer": "Register under 16:332:877 for a full-time TA appointment (332:878 is the part-time code), using the 'E' credit prefix, for 6 credits per term. Only register if you have an official TA appointment letter.",
+     "pages": [
+      32,
+      28
+     ],
+     "confidence": "high",
+     "notes": "The 6-credit E-registration counts toward the 9-credit full-time load per Sec 8.3, which lists TA codes 332:877 and 332:878, though the handbook does not say how 6 E-credits reach 9 credits."
+    },
+    "fact_checker": {
+     "id": "q000446",
+     "my_answer": "Register for 16:332:877 with the 'E' credit prefix, for 6 credits per term.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000446",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "This is mostly a course-code lookup, which is close to trivia, though a student might plausibly ask it. The two parts (course and credits) are closely related, which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T01:09:20"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T01:11:12"
+  }
+ ],
+ "updated": "2026-12-13T01:11:12",
+ "reviews": {
+  "solver": {
+   "id": "q000446",
+   "answer": "Register under 16:332:877 for a full-time TA appointment (332:878 is the part-time code), using the 'E' credit prefix, for 6 credits per term. Only register if you have an official TA appointment letter.",
+   "pages": [
+    32,
+    28
+   ],
+   "confidence": "high",
+   "notes": "The 6-credit E-registration counts toward the 9-credit full-time load per Sec 8.3, which lists TA codes 332:877 and 332:878, though the handbook does not say how 6 E-credits reach 9 credits."
+  },
+  "fact_checker": {
+   "id": "q000446",
+   "my_answer": "Register for 16:332:877 with the 'E' credit prefix, for 6 credits per term.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000446",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 2
+   },
+   "issues": [
+    "This is mostly a course-code lookup, which is close to trivia, though a student might plausibly ask it. The two parts (course and credits) are closely related, which is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Assistantship registration (TA/GA)",
+  "theme": "Which course number and credit load a full-time TA registers for.",
+  "tests": "Assistantship appointments are registered with the \"E\" credit prefix. Full-time TA is course 16:332:877 (part-time is 16:332:878). Full-time TA and GA positions require 6 credits per term.",
+  "skill": "single fact lookup",
+  "text": "Assistantship registration (TA/GA). Which course number and credit load a full-time TA registers for. Tests: Assistantship appointments are registered with the \"E\" credit prefix. Full-time TA is course 16:332:877 (part-time is 16:332:878). Full-time TA and GA positions require 6 credits per term. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000446",
+  "my_answer": "Register for 16:332:877 (the full-time TA course) using the 'E' credit prefix, for 6 credits per term (p.32; the course code is also listed in Section 8.3, p.28).",
+  "pages": [
+   28,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

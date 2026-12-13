@@ -1,0 +1,287 @@
+{
+ "question": "I'm a PhD student with a 3.82 overall GPA. I've finished four three-credit courses that meet the Machine Learning certificate's List A and List B rules, but my combined GPA in those four courses is 2.95. Does my overall GPA cover the shortfall for the certificate?",
+ "answer": "No. The certificate requires a minimum combined GPA of 3.0 in the certificate courses, and your overall GPA does not substitute for it, so your 2.95 falls short.",
+ "key_points": [
+  "The minimum combined GPA in the certificate courses is 3.0.",
+  "A 2.95 certificate-course GPA falls short even with a higher overall GPA."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "5"
+ ],
+ "topic": "Certificate coursework GPA",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD student pursuing a Machine Learning certificate",
+ "id": "q000475",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:09:18",
+ "source": {
+  "idea": {
+   "category": "Certificate GPA alongside PhD good standing",
+   "theme": "A PhD student with a strong overall GPA wants to know whether that average compensates for lower grades in the four courses selected for the Machine Learning certificate.",
+   "tests": "The Machine Learning certificate requires a 3.0 combined GPA in the certificate coursework. PhD academic standing uses a separate overall GPA threshold of 3.5.",
+   "bank_sim": 0.7843
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student with a strong overall GPA wants to know whether that average compensates for lower grades in the four cour",
+   "at": "2026-12-13T02:09:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:11:10",
+   "version": {
+    "id": "q000475",
+    "question": "I'm a PhD student with a 3.82 overall GPA. I've finished four three-credit courses that meet the Machine Learning certificate's List A and List B rules, but my combined GPA in those four courses is 2.95. Does my overall GPA cover the shortfall for the certificate?",
+    "answer": "No. The Machine Learning certificate requires a combined GPA of at least 3.0 in the certificate courses, so your 2.95 falls short. Your 3.82 satisfies the separate PhD GPA threshold of 3.5.",
+    "key_points": [
+     "The minimum combined GPA in the certificate courses is 3.0.",
+     "A 2.95 certificate-course GPA falls short even with a higher overall GPA.",
+     "The separate overall PhD GPA threshold is 3.5."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Master’s students are required to maintain a grade point\naverage (GPA) of 3.0 or above, while PhD students need a GPA of 3.5 or above.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "8"
+    ],
+    "topic": "Certificate coursework GPA",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "PhD student pursuing a Machine Learning certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000475",
+     "answer": "No. The certificate requires a minimum combined GPA of 3.0 across the certificate courses, and your 2.95 in those four courses falls short. Your 3.82 overall GPA is not offered as a substitute. You would need to raise the combined GPA in the certificate coursework, for example by taking additional approved courses if the program allows.",
+     "pages": [
+      25,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says students 'maintain a minimum combined GPA of 3.0' while completing the set of courses. It does not say explicitly whether this is computed over the certificate courses only or overall, though the context implies certificate courses. It also does not say whether a fifth course can replace a low grade."
+    },
+    "fact_checker": {
+     "id": "q000475",
+     "my_answer": "No; the certificate requires a minimum combined GPA of 3.0 in the certificate courses, and your overall GPA does not replace it, so your 2.95 falls short.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The sentence 'Your 3.82 satisfies the separate PhD GPA threshold of 3.5' and key point 3 are accurate (p.27) but answer a question that was not asked. They add grading noise."
+     ],
+     "missing_conditions_or_conflicts": [
+      "p.25 says students 'typically' must complete a set of courses with a combined GPA of 3.0. The hedge applies to the general certificate structure. p.26 ('Once students fulfill the coursework criteria and attain the required GPA') confirms the GPA bar, so the answer still holds."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the third sentence of the reference answer ('Your 3.82 satisfies the separate PhD GPA threshold of 3.5.'). Delete key point 3. Replace the p.27 evidence quote with the p.26 quote 'Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application'. Optionally add that the overall GPA does not substitute for the certificate-course GPA."
+    },
+    "quality": {
+     "id": "q000475",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Handbook says 'combined GPA of 3.0' without stating explicitly that it is computed over certificate courses only; the reading used is reasonable and the question's own phrasing supports it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Deleted the unasked sentence about the PhD 3.5 GPA threshold, along with its key point. Replaced the p.27 evidence with the p.26 quote that confirms the certificate GPA bar. Added that the overall GPA does not substitute for the certificate-course GPA. The answer now relies only on Section 5, so question_type changed from multi_hop to scenario.",
+   "at": "2026-12-13T02:11:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:12:24",
+   "version": {
+    "id": "q000475",
+    "question": "I'm a PhD student with a 3.82 overall GPA. I've finished four three-credit courses that meet the Machine Learning certificate's List A and List B rules, but my combined GPA in those four courses is 2.95. Does my overall GPA cover the shortfall for the certificate?",
+    "answer": "No. The certificate requires a minimum combined GPA of 3.0 in the certificate courses, and your overall GPA does not substitute for it, so your 2.95 falls short.",
+    "key_points": [
+     "The minimum combined GPA in the certificate courses is 3.0.",
+     "A 2.95 certificate-course GPA falls short even with a higher overall GPA."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "5"
+    ],
+    "topic": "Certificate coursework GPA",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD student pursuing a Machine Learning certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000475",
+     "answer": "No. The handbook sets the certificate requirement as a minimum combined GPA of 3.0 over the certificate courses, and your 2.95 in those four courses falls short. Your 3.82 overall GPA does not offset it. You would need to raise the certificate-course GPA to 3.0 or higher before applying.",
+     "pages": [
+      25,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "Section 5 says 'minimum combined GPA of 3.0' for the set of courses. It does not say explicitly that overall GPA is irrelevant, but the requirement is tied to the certificate courses. The handbook does not say whether a course can be retaken or replaced."
+    },
+    "fact_checker": {
+     "id": "q000475",
+     "my_answer": "No. Section 5 sets a minimum combined GPA of 3.0 over the certificate's set of courses, so a 2.95 in the four Machine Learning certificate courses falls short regardless of the 3.82 overall GPA.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 5 (p.25) hedges with 'typically must complete', but this concerns the course set, and nothing in the handbook lets overall GPA substitute for the certificate-course GPA. The inference is sound."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000475",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer's claim that the overall GPA 'does not substitute' is an inference from the handbook's 'combined GPA of 3.0' rule rather than an explicit statement. This is acceptable but should be read as derived."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:12:24"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:15:51"
+  }
+ ],
+ "updated": "2026-12-13T02:15:51",
+ "reviews": {
+  "solver": {
+   "id": "q000475",
+   "answer": "No. The handbook sets the certificate requirement as a minimum combined GPA of 3.0 over the certificate courses, and your 2.95 in those four courses falls short. Your 3.82 overall GPA does not offset it. You would need to raise the certificate-course GPA to 3.0 or higher before applying.",
+   "pages": [
+    25,
+    53
+   ],
+   "confidence": "medium",
+   "notes": "Section 5 says 'minimum combined GPA of 3.0' for the set of courses. It does not say explicitly that overall GPA is irrelevant, but the requirement is tied to the certificate courses. The handbook does not say whether a course can be retaken or replaced."
+  },
+  "fact_checker": {
+   "id": "q000475",
+   "my_answer": "No. Section 5 sets a minimum combined GPA of 3.0 over the certificate's set of courses, so a 2.95 in the four Machine Learning certificate courses falls short regardless of the 3.82 overall GPA.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Section 5 (p.25) hedges with 'typically must complete', but this concerns the course set, and nothing in the handbook lets overall GPA substitute for the certificate-course GPA. The inference is sound."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000475",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer's claim that the overall GPA 'does not substitute' is an inference from the handbook's 'combined GPA of 3.0' rule rather than an explicit statement. This is acceptable but should be read as derived."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Graduate certificate GPA requirement",
+  "theme": "Whether overall GPA can make up for a certificate-course GPA below the minimum.",
+  "tests": "Certificates require a minimum combined GPA of 3.0 in the certificate courses; a 2.95 in those courses falls short regardless of overall GPA.",
+  "skill": "apply a rule to a case",
+  "text": "Graduate certificate GPA requirement. Whether overall GPA can make up for a certificate-course GPA below the minimum. Tests: Certificates require a minimum combined GPA of 3.0 in the certificate courses; a 2.95 in those courses falls short regardless of overall GPA. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000475",
+  "my_answer": "No. To earn a certificate, the student must complete the specified courses with a minimum combined GPA of 3.0, and the application is filed only after the required GPA is attained. A 2.95 in the certificate courses falls short, and the handbook offers no way for overall GPA to substitute.",
+  "pages": [
+   25,
+   26
+  ],
+  "problems": [
+   "Minor: the handbook says students 'typically' must maintain a 3.0 combined GPA. This hedge does not create an exception for this student."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

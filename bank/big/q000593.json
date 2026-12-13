@@ -1,0 +1,383 @@
+{
+ "question": "I'm finishing my ECE PhD on F-1 status, I'm in good academic standing, and I have no Incompletes. A company that makes wireless chips offered me a job after graduation, but the recruiter hasn't described the duties yet. Does the company's line of business alone establish that the job fits post-completion OPT?",
+ "answer": "Not on its own. The handbook does not say an employer's industry establishes OPT fit. It describes OPT as practical work experience directly related to your field and level of study. Final approval rests with Rutgers Global, so confirm with a Rutgers Global advisor once you know the duties.",
+ "key_points": [
+  "The handbook does not treat the employer's line of business as establishing OPT fit.",
+  "OPT is described as practical work experience directly related to the student's field and level of study.",
+  "Final approval lies with Rutgers Global, and the student should consult a Rutgers Global advisor."
+ ],
+ "evidence": [
+  {
+   "page": 59,
+   "quote": "The OPT program offers F-1 students the opportunity to gain practical work experience directly related to\ntheir field and level of study, thereby enhancing their academic experience.",
+   "found_pages": [
+    59
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "while the ECE Graduate Program endorses these training programs, the final approval lies with Rutgers\nGlobal.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "consider consulting with a Rutgers Global advisor.",
+   "found_pages": [
+    59
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix G.2",
+  "Appendix G.2.2"
+ ],
+ "topic": "OPT job relevance",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "F-1 PhD student",
+ "id": "q000593",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "OPT relationship to field and level of study",
+   "theme": "An F-1 PhD student in good academic standing wants to use OPT for a job and asks whether the employer's ECE focus alone establishes that the role qualifies.",
+   "tests": "OPT work must relate directly to both the student's field and level of study. The student's academic standing is a separate eligibility condition.",
+   "bank_sim": 0.7298
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An F-1 PhD student in good academic standing wants to use OPT for a job and asks whether the employer's ECE focus alone ",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000593",
+    "question": "I'm finishing my ECE PhD on F-1 status, I'm in good academic standing, and I have no Incompletes. A company that makes wireless chips offered me a job after graduation, but the recruiter hasn't described the duties yet. Does the company's line of business alone establish that the job fits post-completion OPT?",
+    "answer": "No. The work itself must relate directly to both your field of study and your doctoral level of study. Good academic standing is a separate eligibility condition.",
+    "key_points": [
+     "The employer's ECE focus alone is insufficient.",
+     "The job must relate directly to the student's field of study.",
+     "The job must relate directly to the student's level of study.",
+     "Good academic standing is a separate eligibility condition."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "The OPT program offers F-1 students the opportunity to gain practical work experience directly related to\ntheir field and level of study, thereby enhancing their academic experience.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.2"
+    ],
+    "topic": "OPT job relevance",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000593",
+     "answer": "No. The handbook does not say the employer's industry alone makes a job eligible. It describes OPT as practical work experience directly related to the student's field and level of study, so the actual job duties matter. Get a written description of the duties first. Then submit the ECE OPT Request Form to the ECE Graduate Director and apply through Rutgers Global, which gives final approval. Your good standing and absence of Incompletes meet the stated eligibility conditions, and the handbook gives 10-15 working days of processing at each of Rutgers Global and the ECE office.",
+     "pages": [
+      59,
+      60,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "The handbook sets no criteria for what counts as 'directly related' and defers to Rutgers Global. The Academic Training section says it is granted for a specific job role, but that is for J-1 students. The handbook says nothing about a job offer with undefined duties."
+    },
+    "fact_checker": {
+     "id": "q000593",
+     "my_answer": "No. The handbook describes OPT as work experience directly related to the student's field and level of study, so the job's actual duties matter, not the employer's industry. Rutgers Global gives final approval.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'Good academic standing is a separate eligibility condition' and key point 4 do not answer the question. The asker already says they are in good standing with no Incompletes. The sentence is also incomplete, because p.59 makes eligibility include both good standing and the Incomplete-grade limit. It is extraneous grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the sentence 'Good academic standing is a separate eligibility condition.' and delete key point 4. Optionally add that final OPT approval lies with Rutgers Global (p.58), with that quote as evidence. Remove the second evidence quote (the OPT eligibility sentence) or keep it only if the Rutgers Global point is added."
+    },
+    "quality": {
+     "id": "q000593",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Labeled 'direct', but it applies the OPT job-relatedness rule to a concrete job situation, which makes it a scenario.",
+      "The answer and key point 4 add that good academic standing is a separate eligibility condition. The question does not ask about eligibility conditions, so this goes beyond the question and should be dropped from the reference answer and key points."
+     ],
+     "verdict": "revise",
+     "fix": "Relabel question_type as 'scenario'. Remove the sentence 'Good academic standing is a separate eligibility condition.' from the answer and remove key point 4. The remaining answer ('No. The work itself must relate directly to both your field of study and your level of study') is sufficient.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the extraneous 'good academic standing' sentence from the answer, removed key point 4, and removed the OPT eligibility evidence quote, as both reviewers requested. Relabeled question_type as 'scenario' because the item applies the rule to a concrete job situation.",
+   "at": "2026-12-13T02:52:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:54:15",
+   "version": {
+    "id": "q000593",
+    "question": "I'm finishing my ECE PhD on F-1 status, I'm in good academic standing, and I have no Incompletes. A company that makes wireless chips offered me a job after graduation, but the recruiter hasn't described the duties yet. Does the company's line of business alone establish that the job fits post-completion OPT?",
+    "answer": "No. The handbook describes OPT as practical work experience directly related to your field and level of study. What matters is the job's actual work, not the employer's industry.",
+    "key_points": [
+     "The employer's line of business alone is not sufficient.",
+     "The job must relate directly to the student's field of study.",
+     "The job must relate directly to the student's level of study."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "The OPT program offers F-1 students the opportunity to gain practical work experience directly related to\ntheir field and level of study, thereby enhancing their academic experience.",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.2"
+    ],
+    "topic": "OPT job relevance",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000593",
+     "answer": "No. The handbook does not say that an employer's line of business establishes OPT eligibility. It describes OPT as practical work experience directly related to your field and level of study. You are eligible academically if you are in good standing and have at most one Incomplete, which you meet. Whether specific duties qualify is a question for Rutgers Global, so get the actual job duties or an offer letter first. To apply, complete the ECE OPT Request Form with signatures and email it to the ECE Graduate Director, then apply through Rutgers Global after the Director confirms. Allow 10-15 working days of processing at each office.",
+     "pages": [
+      59,
+      60,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not state what documentation proves job relatedness for OPT. It only says 'directly related to field and level of study' and points to Rutgers Global for final approval. The explicit job-role requirement is stated for Academic Training (J-1), not OPT. The handbook does not give a reason why a job duty description would be required for OPT in particular."
+    },
+    "fact_checker": {
+     "id": "q000593",
+     "my_answer": "The handbook does not treat the employer's industry as establishing OPT fit; it describes OPT as work experience directly related to the student's field and level of study, and final approval rests with Rutgers Global.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'What matters is the job's actual work, not the employer's industry' is the item's own inference. The handbook says only that OPT is 'practical work experience directly related to their field and level of study' (p. 59). It says nothing about employer industry versus duties.",
+      "Key point 1 ('The employer's line of business alone is not sufficient') is likewise not stated in the handbook. The handbook is silent on employer industry."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook places final approval of training programs with Rutgers Global (p. 58) and directs students to consult a Rutgers Global advisor (p. 59). This should be the redirect for judging whether specific duties qualify."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the answer with: 'Not on its own. The handbook does not say an employer's industry establishes OPT fit. It describes OPT as practical work experience directly related to your field and level of study. Final approval rests with Rutgers Global, so confirm with a Rutgers Global advisor once you know the duties.' Change key point 1 to: 'The handbook does not treat the employer's line of business as establishing OPT fit.' Add a key point: 'Final approval lies with Rutgers Global; consult a Rutgers Global advisor.' Add the evidence quote from p. 58: 'while the ECE Graduate Program endorses these training programs, the final approval lies with Rutgers Global.'"
+    },
+    "quality": {
+     "id": "q000593",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The reference sentence 'What matters is the job's actual work, not the employer's industry' is an inference beyond the handbook text. It is reasonable but is not a stated rule and is not captured in the key points."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the fact checker's fix. I removed the inference that the job's actual work matters more than the employer's industry, since the handbook is silent on employer industry. The answer now says the handbook does not treat industry as establishing OPT fit, restates the 'directly related to field and level of study' description, and redirects to Rutgers Global, which holds final approval",
+   "at": "2026-12-13T02:54:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:55:54",
+   "version": {
+    "id": "q000593",
+    "question": "I'm finishing my ECE PhD on F-1 status, I'm in good academic standing, and I have no Incompletes. A company that makes wireless chips offered me a job after graduation, but the recruiter hasn't described the duties yet. Does the company's line of business alone establish that the job fits post-completion OPT?",
+    "answer": "Not on its own. The handbook does not say an employer's industry establishes OPT fit. It describes OPT as practical work experience directly related to your field and level of study. Final approval rests with Rutgers Global, so confirm with a Rutgers Global advisor once you know the duties.",
+    "key_points": [
+     "The handbook does not treat the employer's line of business as establishing OPT fit.",
+     "OPT is described as practical work experience directly related to the student's field and level of study.",
+     "Final approval lies with Rutgers Global, and the student should consult a Rutgers Global advisor."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "The OPT program offers F-1 students the opportunity to gain practical work experience directly related to\ntheir field and level of study, thereby enhancing their academic experience.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "while the ECE Graduate Program endorses these training programs, the final approval lies with Rutgers\nGlobal.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "consider consulting with a Rutgers Global advisor.",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2",
+     "Appendix G.2.2"
+    ],
+    "topic": "OPT job relevance",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000593",
+     "answer": "No. The handbook does not say that an employer's line of business establishes OPT eligibility. OPT must be directly related to your field and level of study, and Rutgers Global makes the final approval. Eligibility on the ECE side requires good academic standing and no more than one Incomplete (from the preceding semester), which you meet. You would submit the ECE OPT Request Form to the ECE Graduate Director, then apply via Rutgers Global; processing takes about 10-15 working days at each, so you will need the actual job duties for the request to be assessed.",
+     "pages": [
+      59,
+      60,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define in detail how job relatedness is determined; it only says 'directly related to their field and level of study' and defers to Rutgers Global. The ECE form content is not described."
+    },
+    "fact_checker": {
+     "id": "q000593",
+     "my_answer": "No. The handbook never says an employer's industry establishes OPT fit; it describes OPT as work directly related to the student's field and level of study, with final approval resting with Rutgers Global, so the actual duties need confirming with a Rutgers Global advisor.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000593",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question is somewhat leading. The word 'alone' signals the expected answer.",
+      "The reference answer rests on the handbook's silence about employer industry, so the 'not on its own' verdict is an inference. It is gradeable, but it is weaker than a direct rule lookup."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T02:55:54"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000593",
+   "answer": "No. The handbook does not say that an employer's line of business establishes OPT eligibility. OPT must be directly related to your field and level of study, and Rutgers Global makes the final approval. Eligibility on the ECE side requires good academic standing and no more than one Incomplete (from the preceding semester), which you meet. You would submit the ECE OPT Request Form to the ECE Graduate Director, then apply via Rutgers Global; processing takes about 10-15 working days at each, so you will need the actual job duties for the request to be assessed.",
+   "pages": [
+    59,
+    60,
+    58
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not define in detail how job relatedness is determined; it only says 'directly related to their field and level of study' and defers to Rutgers Global. The ECE form content is not described."
+  },
+  "fact_checker": {
+   "id": "q000593",
+   "my_answer": "No. The handbook never says an employer's industry establishes OPT fit; it describes OPT as work directly related to the student's field and level of study, with final approval resting with Rutgers Global, so the actual duties need confirming with a Rutgers Global advisor.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000593",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question is somewhat leading. The word 'alone' signals the expected answer.",
+    "The reference answer rests on the handbook's silence about employer industry, so the 'not on its own' verdict is an inference. It is gradeable, but it is weaker than a direct rule lookup."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "F-1 post-completion OPT eligibility",
+  "theme": "Whether an employer's line of business alone shows a job fits post-completion OPT.",
+  "tests": "OPT is practical work experience directly related to the student's field and level of study. The handbook does not say employer industry establishes fit. ECE endorses the programs but final approval lies with Rutgers Global; students should consult a Rutgers Global advisor.",
+  "skill": "apply a rule to a case",
+  "text": "F-1 post-completion OPT eligibility. Whether an employer's line of business alone shows a job fits post-completion OPT. Tests: OPT is practical work experience directly related to the student's field and level of study. The handbook does not say employer industry establishes fit. ECE endorses the programs but final approval lies with Rutgers Global; students should consult a Rutgers Global advisor. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000593",
+  "my_answer": "No. The handbook frames OPT as work directly related to the student's field and level of study. It does not say the employer's industry alone establishes this. Rutgers Global gives final approval, and the student should consult a Rutgers Global advisor. The ECE step is the OPT Request Form sent to the Graduate Director.",
+  "pages": [
+   58,
+   59
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

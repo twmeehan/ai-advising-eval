@@ -1,0 +1,336 @@
+{
+ "question": "I'm an MS TA and my cumulative GPA dropped to 2.9 this semester, so I'm on academic probation. Does that automatically mean I can't be reappointed as a TA next year?",
+ "answer": "Not automatically. No handbook rule says probation alone bars TA reappointment. However, reappointment requires satisfactory academic progress, which the handbook does not define, and an excellent rating from both the course instructor and your students. TAs are also expected to achieve excellent grades.",
+ "key_points": [
+  "The handbook does not state that probation alone prohibits TA reappointment",
+  "TA reappointment requires satisfactory academic progress and an excellent rating from both the course instructor and the students taught",
+  "TAs are expected to achieve excellent grades"
+ ],
+ "evidence": [
+  {
+   "page": 31,
+   "quote": "Teaching Assistants should be making satisfactory academic progress in the graduate program and must be rated as excellent by both the course instructor and the students they teach.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "TAs, GAs, and Fellows are expected to achieve excellent grades and complete the graduate program requirements in a timely fashion.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4",
+  "11"
+ ],
+ "topic": "TA reappointment during probation",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS teaching assistant",
+ "id": "q000372",
+ "status": "rejected",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:00",
+ "source": {
+  "idea": {
+   "category": "TA/GA probation and reappointment (not fully answered)",
+   "theme": "Whether a TA whose GPA has fallen below the MS threshold and who is on academic probation can be reappointed.",
+   "tests": "Section 11 requires TAs to make satisfactory academic progress and to be rated excellent for reappointment; Section 8.4 says GPA below 3.0 places MS students on probation. The handbook does not state that probation alone bars reappointment.",
+   "bank_sim": 0.7833
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a TA whose GPA has fallen below the MS threshold and who is on academic probation can be reappointed.",
+   "at": "2026-12-12T23:53:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000372",
+    "question": "I'm an MS TA and my GPA dropped to 2.9 this semester, so I'm on academic probation. Does that automatically mean I can't be reappointed as a TA next year?",
+    "answer": "The handbook doesn't say probation alone bars reappointment. It says a GPA below 3.0 puts an MS student on probation, and reappointment requires satisfactory academic progress and an excellent rating from both the instructor and students. TA hiring decisions rest with the Department Chair.",
+    "key_points": [
+     "The handbook does not state that probation alone prohibits TA reappointment",
+     "GPA below 3.0 triggers academic probation for MS students",
+     "Reappointment requires satisfactory academic progress and excellent ratings; final TA decisions are made by the Department Chair"
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Teaching Assistants should be making satisfactory academic progress in the graduate program and must",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "The final decision on hiring and assignments of TAs lies with the Department Chair, not the Graduate Director.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "10",
+     "11"
+    ],
+    "topic": "TA reappointment during probation",
+    "question_type": "unanswerable",
+    "difficulty": "hard",
+    "persona": "MS teaching assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000372",
+     "answer": "The handbook does not say probation automatically bars reappointment. Reappointment as a TA requires 'satisfactory academic progress' and an excellent rating from both the course instructor and students. A GPA below 3.0 and probation (which an MS GPA under 3.0 triggers) makes it unlikely you'd count as making satisfactory progress, but no explicit automatic rule exists. You must raise your GPA within two semesters or risk a dismissal recommendation.",
+     "pages": [
+      27,
+      29,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "Handbook does not define 'satisfactory academic progress' or link probation to reappointment explicitly. Answer is partly inference. Also the question calls the student an MS TA; the handbook says TAs should be full-time grad students with outstanding grades."
+    },
+    "fact_checker": {
+     "id": "q000372",
+     "my_answer": "Not automatically. The handbook has no rule that probation bars TA reappointment, but reappointment requires satisfactory academic progress (undefined) and excellent ratings, and TAs are expected to have excellent or outstanding grades.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The question_type 'unanswerable' is inaccurate. The handbook partly answers the question (reappointment criteria on p.31), so 'scenario' fits better.",
+      "The Department Chair sentence is about hiring authority and is extraneous to the question."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The answer omits the grade expectations that bear directly on a 2.9-GPA TA. 'TAs, GAs, and Fellows are expected to achieve excellent grades' (p.31) and TA positions are for students 'with outstanding grades' (p.30). Without these, the answer may leave the asker overly optimistic.",
+      "The answer should note that the handbook does not define 'satisfactory academic progress'."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change question_type to 'scenario'. Rewrite the answer as: 'Not automatically; no handbook rule says probation alone bars reappointment. But TA reappointment requires satisfactory academic progress (not defined) and an excellent rating from both instructor and students. TAs are expected to achieve excellent grades, and TA positions are for students with outstanding grades.' Drop the Department Chair sentence and key point. Add a key point on the grade expectation, with p.31 evidence 'TAs, GAs, and Fellows are expected to achieve excellent grades'."
+    },
+    "quality": {
+     "id": "q000372",
+     "scores": {
+      "clarity": 3,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "'GPA dropped to 2.9 this semester' is ambiguous. The handbook says probation applies when 'the GPA' falls below 3.0 and does not say whether that is semester or cumulative. Section 3.5 uses cumulative GPA, so the answer's premise is unclear.",
+      "Key point 3 and the answer's last sentence bring in the Department Chair's hiring authority, which the question does not ask about. This goes beyond what is asked.",
+      "The 'hard' label overstates the difficulty. The answer is mainly a careful 'the handbook does not say' with two supporting rules."
+     ],
+     "verdict": "revise",
+     "fix": "Specify that the 3.0 GPA is cumulative (for example, 'my cumulative GPA dropped to 2.9'). In the answer, state that the handbook does not say probation alone bars TA reappointment, then cite the reappointment criteria (satisfactory academic progress and excellent ratings from the instructor and students). Remove the Department Chair sentence and key point 3's Chair clause. Change difficulty to medium.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Made the question say 'cumulative GPA' to remove the semester-vs-cumulative ambiguity. Removed the Department Chair sentence and key-point clause because the question doesn't ask about hiring authority. Added the grade expectation for TAs (p.31) and noted that 'satisfactory academic progress' is undefined. Dropped the GPA-trigger key point because the asker already states they are on prob",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000372",
+    "question": "I'm an MS TA and my cumulative GPA dropped to 2.9 this semester, so I'm on academic probation. Does that automatically mean I can't be reappointed as a TA next year?",
+    "answer": "Not automatically. No handbook rule says probation alone bars TA reappointment. However, reappointment requires satisfactory academic progress, which the handbook does not define, and an excellent rating from both the course instructor and your students. TAs are also expected to achieve excellent grades.",
+    "key_points": [
+     "The handbook does not state that probation alone prohibits TA reappointment",
+     "TA reappointment requires satisfactory academic progress and an excellent rating from both the course instructor and the students taught",
+     "TAs are expected to achieve excellent grades"
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "Teaching Assistants should be making satisfactory academic progress in the graduate program and must be rated as excellent by both the course instructor and the students they teach.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "TAs, GAs, and Fellows are expected to achieve excellent grades and complete the graduate program requirements in a timely fashion.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "11"
+    ],
+    "topic": "TA reappointment during probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS teaching assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000372",
+     "answer": "The handbook does not say probation automatically bars reappointment. Reappointment as a TA requires making satisfactory academic progress and being rated excellent by both the course instructor and the students. Being on probation for a GPA under 3.0 calls into question 'satisfactory academic progress', so reappointment is at risk, but no automatic-exclusion rule is stated. Also, if the GPA isn't raised within the following two semesters, dismissal may be recommended, and continuous probation for two semesters triggers committee review.",
+     "pages": [
+      27,
+      29,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define 'satisfactory academic progress' or say whether probation disqualifies reappointment; the answer is an inference. Page 27 says GPA must be raised within two semesters, while p.29 lists two continuous semesters of probation as a trigger for committee review."
+    },
+    "fact_checker": {
+     "id": "q000372",
+     "my_answer": "No handbook rule says probation alone bars TA reappointment. Reappointment requires satisfactory academic progress (undefined) and excellent ratings from both the instructor and the students, and TAs are expected to achieve excellent grades.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Not required, but related: Section 10 (p.30) says TA positions are open to full-time students 'with outstanding grades'. Omitting this does not make the 'not automatically' answer wrong."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000372",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The answer correctly flags that 'satisfactory academic progress' is not defined in the handbook.",
+      "The answer correctly reconciles Section 10's 'outstanding grades' and Section 11's excellence requirements."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:58:04"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Check whether p.30 ('open to full-time graduate students with outstanding grades'; final hiring decision lies with the Department Chair) should be in the answer and key points. I would keep 'not automatically'. I would add a key point that TA eligibility calls for outstanding grades, so a 2.9 GPA and probation seriously jeopardize reappointment, and that the Department Chair ",
+   "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "rejected",
+   "why": "human review",
+   "at": "2026-12-13T00:04:39"
+  }
+ ],
+ "updated": "2026-12-13T00:04:39",
+ "reviews": {
+  "solver": {
+   "id": "q000372",
+   "answer": "The handbook does not say probation automatically bars reappointment. Reappointment as a TA requires making satisfactory academic progress and being rated excellent by both the course instructor and the students. Being on probation for a GPA under 3.0 calls into question 'satisfactory academic progress', so reappointment is at risk, but no automatic-exclusion rule is stated. Also, if the GPA isn't raised within the following two semesters, dismissal may be recommended, and continuous probation for two semesters triggers committee review.",
+   "pages": [
+    27,
+    29,
+    31
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not define 'satisfactory academic progress' or say whether probation disqualifies reappointment; the answer is an inference. Page 27 says GPA must be raised within two semesters, while p.29 lists two continuous semesters of probation as a trigger for committee review."
+  },
+  "fact_checker": {
+   "id": "q000372",
+   "my_answer": "No handbook rule says probation alone bars TA reappointment. Reappointment requires satisfactory academic progress (undefined) and excellent ratings from both the instructor and the students, and TAs are expected to achieve excellent grades.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Not required, but related: Section 10 (p.30) says TA positions are open to full-time students 'with outstanding grades'. Omitting this does not make the 'not automatically' answer wrong."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000372",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The answer correctly flags that 'satisfactory academic progress' is not defined in the handbook.",
+    "The answer correctly reconciles Section 10's 'outstanding grades' and Section 11's excellence requirements."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "TA reappointment and academic probation",
+  "theme": "Whether GPA-based academic probation automatically bars reappointment as a Teaching Assistant.",
+  "tests": "The handbook has no rule that probation alone bars TA reappointment. TAs should make satisfactory academic progress (undefined) and be rated excellent by both the instructor and students. TAs are expected to achieve excellent grades. GPA below 3.0 for MS students triggers probation.",
+  "skill": "apply a rule to a case",
+  "text": "TA reappointment and academic probation. Whether GPA-based academic probation automatically bars reappointment as a Teaching Assistant. Tests: The handbook has no rule that probation alone bars TA reappointment. TAs should make satisfactory academic progress (undefined) and be rated excellent by both the instructor and students. TAs are expected to achieve excellent grades. GPA below 3.0 for MS students triggers probation. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000372",
+  "my_answer": "The handbook has no rule that automatically bars an MS student on probation from TA reappointment. However, several requirements work against you. Reappointment requires satisfactory academic progress and an 'excellent' rating from both the course instructor and your students. TAs are expected to achieve excellent grades. TA positions are described as open to students with 'outstanding grades.' The final hiring decision rests with the Department Chair. A 2.9 GPA with probation puts reappointment at real risk, but it is not an automatic bar.",
+  "pages": [
+   27,
+   29,
+   30,
+   31
+  ],
+  "problems": [
+   "The reference omits the p.30 eligibility statement that TA positions are open to full-time students 'with outstanding grades'. For a student with a 2.9 GPA this is the most directly relevant passage.",
+   "The opening 'Not automatically' is technically correct, but it may read as more reassuring than the handbook supports without the p.30 point and the Department Chair's hiring authority."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Check whether p.30 ('open to full-time graduate students with outstanding grades'; final hiring decision lies with the Department Chair) should be in the answer and key points. I would keep 'not automatically'. I would add a key point that TA eligibility calls for outstanding grades, so a 2.9 GPA and probation seriously jeopardize reappointment, and that the Department Chair decides."
+ },
+ "human": {
+  "decision": "reject",
+  "note": "",
+  "at": "2026-12-13T00:04:39"
+ }
+}

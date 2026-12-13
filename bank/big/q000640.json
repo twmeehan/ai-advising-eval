@@ -1,0 +1,185 @@
+{
+ "question": "I'm checking on a PhD student I advise who's just reached the end of year three. She passed her qualifying exam, but we still haven't settled on a distinct dissertation topic and she has no concrete research advances to show. Is her case subject to a committee review for possible dismissal?",
+ "answer": "Yes. The Academic Standing Committee reviews PhD students for possible dismissal if they reach the end of year three without substantial research progress. The stated criteria include having a research advisor, actively pursuing a unique dissertation topic, and showing tangible research advances.",
+ "key_points": [
+  "Insufficient research progress at the end of year three triggers Academic Standing Committee review for possible dismissal.",
+  "The progress criteria include having a research advisor.",
+  "The progress criteria include actively pursuing a unique dissertation topic.",
+  "The progress criteria include showing tangible research advances."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "PhD students reaching the end of their third year without demonstrating substantial research progress.\nTo be deemed as making progress, students should have a research advisor, be actively pursuing a\nunique dissertation topic, and show tangible advancements in their research.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4"
+ ],
+ "topic": "Third-Year Research Review",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD research advisor",
+ "id": "q000640",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T03:02:22",
+ "source": {
+  "idea": {
+   "category": "Third-year PhD research progress review",
+   "theme": "A third-year PhD student has passed the qualifying exam and secured an advisor but has yet to identify a distinct dissertation topic or show tangible progress.",
+   "tests": "The Academic Standing Committee reviews possible dismissal for insufficient research progress at the end of the third year, and the stated progress criteria include having an advisor, pursuing a unique dissertation topic, and showing tangible advances.",
+   "bank_sim": 0.7665
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A third-year PhD student has passed the qualifying exam and secured an advisor but has yet to identify a distinct disser",
+   "at": "2026-12-13T03:02:22"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T03:03:16",
+   "version": {
+    "id": "q000640",
+    "question": "I'm checking on a PhD student I advise who's just reached the end of year three. She passed her qualifying exam, but we still haven't settled on a distinct dissertation topic and she has no concrete research advances to show. Is her case subject to a committee review for possible dismissal?",
+    "answer": "Yes. The Academic Standing Committee reviews PhD students for possible dismissal if they reach the end of year three without substantial research progress. The stated criteria include having a research advisor, actively pursuing a unique dissertation topic, and showing tangible research advances.",
+    "key_points": [
+     "Insufficient research progress at the end of year three triggers Academic Standing Committee review for possible dismissal.",
+     "The progress criteria include having a research advisor.",
+     "The progress criteria include actively pursuing a unique dissertation topic.",
+     "The progress criteria include showing tangible research advances."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "PhD students reaching the end of their third year without demonstrating substantial research progress.\nTo be deemed as making progress, students should have a research advisor, be actively pursuing a\nunique dissertation topic, and show tangible advancements in their research.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4"
+    ],
+    "topic": "Third-Year Research Review",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000640",
+     "answer": "Yes. The handbook lists, as a situation requiring Academic Standing Committee review for possible dismissal, PhD students reaching the end of their third year without demonstrating substantial research progress. Progress means having a research advisor, actively pursuing a unique dissertation topic, and showing tangible advancements in the research. She has no settled distinct topic and no concrete advances, so she does not meet the standard even though she passed the qualifying exam. Review is a possible-dismissal review, not an automatic dismissal, and she can appeal in writing to the Graduate Academic Standing Committee if dismissal is recommended.",
+     "pages": [
+      29,
+      30,
+      27,
+      28
+     ],
+     "confidence": "medium",
+     "notes": "Page 27-28 describes the third-year evaluation as applying to students 'without dissertation advisors', which is narrower than the p.29 list; p.29 lists the criterion generally for PhD students. Her advisor status is not stated (the asker advises her, so she presumably has one). Passing the qualifying exam does not exempt her under the p.29 wording."
+    },
+    "fact_checker": {
+     "id": "q000640",
+     "my_answer": "The handbook is inconsistent for this student. On p.29, every PhD student who reaches the end of year three without substantial progress (advisor, unique topic, tangible advances) goes to Academic Standing Committee review. But pp.27-28 limit the third-year research-progress evaluation to students without dissertation advisors, and say that post-qualifying students with advisors are monitored by their advisor and their Proposal/Dissertation Committees.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The unqualified 'Yes' is not clearly supported for a post-qualifying student who has an advisor. Pp.27-28 say 'During their third year, the Graduate Academic Standing Committee will evaluate the research progress of students without dissertation advisors' and 'Once PhD students have passed their qualifying exams and identified a dissertation advisor, their progress is consistently monitored by both their research advisor and the PhD Proposal and Dissertation Committees.'"
+     ],
+     "missing_conditions_or_conflicts": [
+      "The p.29 dismissal-review trigger (general to PhD students) conflicts with the pp.27-28 scoping (students without advisors). The asker is her advisor and she has passed the qualifying exam, so the answer depends on which passage governs. The solver's notes flag the same tension."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000640",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question restates the progress criteria (no settled topic, no research advances), so it leans toward the answer. The facts are needed for a scenario, so this is acceptable. The key points split one criterion set into three near-redundant items, which is slightly over-atomic but consistent with the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The unqualified 'Yes' is not clearly supported for a post-qualifying student who has an advisor. Pp.27-28 say 'During their third year, the Graduate Academic Standing Committee will evaluate the research progress of students without dissertation advisors' and 'Once PhD students have passed their qualifying exams and identified a dissertation advisor, their progress is consistently monitored by b",
+   "at": "2026-12-13T03:03:16"
+  }
+ ],
+ "updated": "2026-12-13T03:03:16",
+ "reviews": {
+  "solver": {
+   "id": "q000640",
+   "answer": "Yes. The handbook lists, as a situation requiring Academic Standing Committee review for possible dismissal, PhD students reaching the end of their third year without demonstrating substantial research progress. Progress means having a research advisor, actively pursuing a unique dissertation topic, and showing tangible advancements in the research. She has no settled distinct topic and no concrete advances, so she does not meet the standard even though she passed the qualifying exam. Review is a possible-dismissal review, not an automatic dismissal, and she can appeal in writing to the Graduate Academic Standing Committee if dismissal is recommended.",
+   "pages": [
+    29,
+    30,
+    27,
+    28
+   ],
+   "confidence": "medium",
+   "notes": "Page 27-28 describes the third-year evaluation as applying to students 'without dissertation advisors', which is narrower than the p.29 list; p.29 lists the criterion generally for PhD students. Her advisor status is not stated (the asker advises her, so she presumably has one). Passing the qualifying exam does not exempt her under the p.29 wording."
+  },
+  "fact_checker": {
+   "id": "q000640",
+   "my_answer": "The handbook is inconsistent for this student. On p.29, every PhD student who reaches the end of year three without substantial progress (advisor, unique topic, tangible advances) goes to Academic Standing Committee review. But pp.27-28 limit the third-year research-progress evaluation to students without dissertation advisors, and say that post-qualifying students with advisors are monitored by their advisor and their Proposal/Dissertation Committees.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The unqualified 'Yes' is not clearly supported for a post-qualifying student who has an advisor. Pp.27-28 say 'During their third year, the Graduate Academic Standing Committee will evaluate the research progress of students without dissertation advisors' and 'Once PhD students have passed their qualifying exams and identified a dissertation advisor, their progress is consistently monitored by both their research advisor and the PhD Proposal and Dissertation Committees.'"
+   ],
+   "missing_conditions_or_conflicts": [
+    "The p.29 dismissal-review trigger (general to PhD students) conflicts with the pp.27-28 scoping (students without advisors). The asker is her advisor and she has passed the qualifying exam, so the answer depends on which passage governs. The solver's notes flag the same tension."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000640",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question restates the progress criteria (no settled topic, no research advances), so it leans toward the answer. The facts are needed for a scenario, so this is acceptable. The key points split one criterion set into three near-redundant items, which is slightly over-atomic but consistent with the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

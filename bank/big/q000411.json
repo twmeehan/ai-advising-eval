@@ -1,0 +1,296 @@
+{
+ "question": "I got hired as an hourly grader for an ECE course this semester. A friend said I should register for 16:332:878, the part-time TA course, so I look more official. Am I allowed to do that?",
+ "answer": "No. The TA courses are only for students with an official TA appointment letter, and those without one should refrain from registering for them. Grader positions are hourly roles, separate from TA appointments.",
+ "key_points": [
+  "Students without an official TA or GA appointment letter should not register for the assistantship courses",
+  "Grader positions are hourly roles, not TA appointments"
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Teaching Assistants (TAs): 16:332:877 (full time) and 16:332:878 (part time).",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "Occasionally, the ECE Department seeks graders for particular courses. These are hourly",
+   "found_pages": [
+    30
+   ]
+  }
+ ],
+ "sections": [
+  "12.3",
+  "10"
+ ],
+ "topic": "Grader TA registration",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "graduate student grader",
+ "id": "q000411",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T00:37:00",
+ "source": {
+  "idea": {
+   "category": "Graduate grader and TA registration",
+   "theme": "Whether an hourly grader may register under the TA appointment course number.",
+   "tests": "TA registration uses the TA course codes only with an appointment letter; graders are hourly roles without the benefits that come with TA appointments.",
+   "bank_sim": 0.7808
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an hourly grader may register under the TA appointment course number.",
+   "at": "2026-12-13T00:37:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T00:38:43",
+   "version": {
+    "id": "q000411",
+    "question": "I got hired as an hourly grader for an ECE course this semester. A friend said I should register for 16:332:878, the part-time TA course, so I look more official. Am I allowed to do that?",
+    "answer": "No. The TA courses are only for students with an official TA appointment letter, and those without one should refrain from registering for them. Grader positions are hourly roles, separate from TA appointments.",
+    "key_points": [
+     "Students without an official TA or GA appointment letter should not register for the assistantship courses",
+     "Grader positions are hourly roles, not TA appointments"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "roles and do not come with additional benefits such as tuition/fee remissions and health insurance.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "12.3",
+     "10"
+    ],
+    "topic": "Grader TA registration",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "graduate student grader"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000411",
+     "answer": "No. 16:332:877/878 are for students holding an official TA appointment, and the handbook says those without an official TA or GA appointment letter should refrain from registering for these courses. Graders are hourly roles with no tuition/fee remission or health insurance, so it is not an assistantship.",
+     "pages": [
+      30,
+      32
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q000411",
+     "my_answer": "No. 16:332:878 is the part-time TA registration course, and students without an official TA or GA appointment letter should refrain from registering for it; graders are hourly roles, not TA appointments.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Key point 2 says graders are 'hourly roles', but the second evidence quote (p.30) begins at 'roles and do not come with...' and omits the word 'hourly'. As written, the evidence does not establish that key point."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "Replace the p.30 evidence quote with one that contains 'hourly'. Use 'Occasionally, the ECE Department seeks graders for particular courses. These are hourly' (single line on p.30), or the full sentence 'These are hourly roles and do not come with additional benefits such as tuition/fee remissions and health insurance.' if cross-line matching works. Optionally add the p.32 quote 'Teaching Assistants (TAs): 16:332:877 (full time) and 16:332:878 (part time).' Answer and key points can stay as they are."
+    },
+    "quality": {
+     "id": "q000411",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "'Grader positions are hourly roles, not TA appointments' is inferred from the handbook's separate treatment of graders and TAs rather than stated outright. Acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the p.30 evidence quote with a verbatim line containing 'hourly', so the quote now supports key point 2. Added the p.32 quote showing that 16:332:878 is the part-time TA course. The answer and key points are unchanged.",
+   "at": "2026-12-13T00:39:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T00:40:06",
+   "version": {
+    "id": "q000411",
+    "question": "I got hired as an hourly grader for an ECE course this semester. A friend said I should register for 16:332:878, the part-time TA course, so I look more official. Am I allowed to do that?",
+    "answer": "No. The TA courses are only for students with an official TA appointment letter, and those without one should refrain from registering for them. Grader positions are hourly roles, separate from TA appointments.",
+    "key_points": [
+     "Students without an official TA or GA appointment letter should not register for the assistantship courses",
+     "Grader positions are hourly roles, not TA appointments"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Teaching Assistants (TAs): 16:332:877 (full time) and 16:332:878 (part time).",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "Occasionally, the ECE Department seeks graders for particular courses. These are hourly",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "12.3",
+     "10"
+    ],
+    "topic": "Grader TA registration",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "graduate student grader"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000411",
+     "answer": "No. 16:332:877/878 (TA) and 332:866/867 (GA) are only for students with an official TA or GA appointment letter, and those without one should refrain from registering for them. Graders are hourly roles with no tuition/fee remission or health insurance, so you should not register for 332:878.",
+     "pages": [
+      30,
+      32
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q000411",
+     "my_answer": "No; the TA courses 16:332:877/878 are only for students with an official TA appointment letter, and graders hold hourly roles, not TA appointments.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000411",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Key point 2 ('separate from TA appointments') is an inference. The handbook lists graders separately and says they are hourly roles, but it does not explicitly say they are not TA appointments.",
+      "Fairly easy lookup of the appointment-letter rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T00:40:06"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:45:13"
+  }
+ ],
+ "updated": "2026-12-13T00:45:13",
+ "reviews": {
+  "solver": {
+   "id": "q000411",
+   "answer": "No. 16:332:877/878 (TA) and 332:866/867 (GA) are only for students with an official TA or GA appointment letter, and those without one should refrain from registering for them. Graders are hourly roles with no tuition/fee remission or health insurance, so you should not register for 332:878.",
+   "pages": [
+    30,
+    32
+   ],
+   "confidence": "high",
+   "notes": ""
+  },
+  "fact_checker": {
+   "id": "q000411",
+   "my_answer": "No; the TA courses 16:332:877/878 are only for students with an official TA appointment letter, and graders hold hourly roles, not TA appointments.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000411",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Key point 2 ('separate from TA appointments') is an inference. The handbook lists graders separately and says they are hourly roles, but it does not explicitly say they are not TA appointments.",
+    "Fairly easy lookup of the appointment-letter rule."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Assistantship course registration and graders",
+  "theme": "Whether an hourly grader may register for the TA course 16:332:878.",
+  "tests": "TA/GA courses (e.g., 16:332:877/878) are only for students with an official TA or GA appointment letter; others should not register. Graders are hourly positions, separate from TA appointments.",
+  "skill": "apply a rule to a case",
+  "text": "Assistantship course registration and graders. Whether an hourly grader may register for the TA course 16:332:878. Tests: TA/GA courses (e.g., 16:332:877/878) are only for students with an official TA or GA appointment letter; others should not register. Graders are hourly positions, separate from TA appointments. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000411",
+  "my_answer": "No. The TA courses 16:332:877 (full-time) and 16:332:878 (part-time) are for students with an official TA appointment. Those without an official TA or GA appointment letter should refrain from registering for them. Grader positions are hourly roles without tuition/fee remission or health insurance, so they are not TA appointments.",
+  "pages": [
+   30,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

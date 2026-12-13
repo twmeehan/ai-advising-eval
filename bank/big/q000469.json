@@ -1,0 +1,210 @@
+{
+ "question": "I’m advising a non-thesis Software Engineering MS student who has finished three core courses, both general electives, and four restricted electives: one from List A and three from List B. She has a software internship lined up and wants to use three internship credits for her last restricted elective. How many of those credits can fill that requirement, and if she still needs a course, which list must it come from?",
+ "answer": "Zero. Internship credits count only as general electives. She still needs one List A restricted elective because the non-thesis option requires at least five restricted electives and she has already reached the three-course List B maximum.",
+ "key_points": [
+  "Zero internship credits can satisfy the remaining restricted elective requirement because internship credits apply to general electives.",
+  "Non-thesis Software Engineering requires at least five restricted electives.",
+  "A maximum of three restricted electives can come from List B.",
+  "The student still needs one List A restricted elective."
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "Internship\ncredits will count towards the general elective course requirements",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "Conversely, those selecting the non-thesis option need to enroll in a minimum\nof 5 Restricted Elective courses, with a maximum of three (3) from List B of Restricted Elective courses.",
+   "found_pages": [
+    40
+   ]
+  }
+ ],
+ "sections": [
+  "3.5",
+  "Appendix B.6"
+ ],
+ "topic": "Internship elective credit",
+ "question_type": "numeric",
+ "difficulty": "hard",
+ "persona": "faculty advisor",
+ "id": "q000469",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:09:18",
+ "source": {
+  "idea": {
+   "category": "MS internship credit and elective space",
+   "theme": "A non-thesis Software Engineering student has filled both general elective slots and wants internship credit to take the place of a remaining restricted elective.",
+   "tests": "Internship credits apply to general electives, and the Software Engineering specialization has its own restricted elective requirements.",
+   "bank_sim": 0.7737
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A non-thesis Software Engineering student has filled both general elective slots and wants internship credit to take the",
+   "at": "2026-12-13T02:09:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:11:10",
+   "version": {
+    "id": "q000469",
+    "question": "I’m advising a non-thesis Software Engineering MS student who has finished three core courses, both general electives, and four restricted electives: one from List A and three from List B. She has a software internship lined up and wants to use three internship credits for her last restricted elective. How many of those credits can fill that requirement, and if she still needs a course, which list must it come from?",
+    "answer": "Zero. Internship credits count only as general electives. She still needs one List A restricted elective because the non-thesis option requires at least five restricted electives and she has already reached the three-course List B maximum.",
+    "key_points": [
+     "Zero internship credits can satisfy the remaining restricted elective requirement because internship credits apply to general electives.",
+     "Non-thesis Software Engineering requires at least five restricted electives.",
+     "A maximum of three restricted electives can come from List B.",
+     "The student still needs one List A restricted elective."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "Internship\ncredits will count towards the general elective course requirements",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "Conversely, those selecting the non-thesis option need to enroll in a minimum\nof 5 Restricted Elective courses, with a maximum of three (3) from List B of Restricted Elective courses.",
+      "found_pages": [
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "Appendix B.6"
+    ],
+    "topic": "Internship elective credit",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000469",
+     "answer": "None of the three internship credits can fill her last restricted elective. Internship credits (16:332:601/602) count only toward the general elective requirement, and she has already finished her general electives. Internships are also capped at 6 credits total. She still needs a fifth restricted elective, since non-thesis Software Engineering requires at least 5, with a maximum of 3 from List B. She already has three List B courses (at the cap) and one List A, so the remaining course must come from List A.",
+     "pages": [
+      14,
+      15,
+      40
+     ],
+     "confidence": "high",
+     "notes": "Assumes her three List B courses are the maximum allowed and that she needs 5 restricted electives in total. She has four, so one more is needed."
+    },
+    "fact_checker": {
+     "id": "q000469",
+     "my_answer": "None of the three internship credits can fill the restricted elective, because internship credits count toward general electives (p.14). With 1 List A and 3 List B courses she is at the List B cap, so her fifth required restricted elective must come from List A (p.40).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000469",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Asks two closely related things (how many internship credits count, and which list the course must come from). Acceptable under the focus criterion.",
+      "Reasoning requires combining the SE restricted-elective list caps with the rule that internship credits count only toward general electives. This is a good trap."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:11:10"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:15:51"
+  }
+ ],
+ "updated": "2026-12-13T02:15:51",
+ "reviews": {
+  "solver": {
+   "id": "q000469",
+   "answer": "None of the three internship credits can fill her last restricted elective. Internship credits (16:332:601/602) count only toward the general elective requirement, and she has already finished her general electives. Internships are also capped at 6 credits total. She still needs a fifth restricted elective, since non-thesis Software Engineering requires at least 5, with a maximum of 3 from List B. She already has three List B courses (at the cap) and one List A, so the remaining course must come from List A.",
+   "pages": [
+    14,
+    15,
+    40
+   ],
+   "confidence": "high",
+   "notes": "Assumes her three List B courses are the maximum allowed and that she needs 5 restricted electives in total. She has four, so one more is needed."
+  },
+  "fact_checker": {
+   "id": "q000469",
+   "my_answer": "None of the three internship credits can fill the restricted elective, because internship credits count toward general electives (p.14). With 1 List A and 3 List B courses she is at the List B cap, so her fifth required restricted elective must come from List A (p.40).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000469",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "Asks two closely related things (how many internship credits count, and which list the course must come from). Acceptable under the focus criterion.",
+    "Reasoning requires combining the SE restricted-elective list caps with the rule that internship credits count only toward general electives. This is a good trap."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Software Engineering MS restricted electives and internship credit",
+  "theme": "Whether internship credits can fill a restricted elective and which restricted elective list is still needed.",
+  "tests": "Internship credits count only toward general electives; non-thesis Software Engineering needs at least 5 restricted electives, max 3 from List B; so a remaining one must come from List A.",
+  "skill": "combine two rules",
+  "text": "Software Engineering MS restricted electives and internship credit. Whether internship credits can fill a restricted elective and which restricted elective list is still needed. Tests: Internship credits count only toward general electives; non-thesis Software Engineering needs at least 5 restricted electives, max 3 from List B; so a remaining one must come from List A. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000469",
+  "my_answer": "None of the 3 internship credits can fill the restricted elective requirement, because internship credits count only toward general electives (p.14–15). Non-thesis Software Engineering requires at least 5 restricted electives, with at most 3 from List B (p.40). She has 1 from List A and 3 from List B, so List B is full. Her fifth restricted elective must come from List A.",
+  "pages": [
+   14,
+   15,
+   40,
+   41
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

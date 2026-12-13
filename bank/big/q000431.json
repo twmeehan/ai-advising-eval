@@ -1,0 +1,289 @@
+{
+ "question": "I want to do a Special Problems project (332:601) with a professor in another Rutgers department who isn't on the ECE Graduate Faculty, and then turn it into my non-thesis MS technical paper. Can that professor be one of my three approvers?",
+ "answer": "No. Special Problems only requires supervision by a Rutgers faculty member, but the technical paper must be evaluated and approved by three ECE graduate faculty members, including your advisor. A supervisor who isn't on the ECE Graduate Faculty can't count among the three, so you would still need three ECE graduate faculty approvers.",
+ "key_points": [
+  "Special Problems needs supervision by a Rutgers faculty member",
+  "The technical paper needs approval from three ECE graduate faculty members, including the advisor",
+  "A professor who is not ECE Graduate Faculty cannot be one of the three approvers"
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "it is mandatory to first arrange supervision with a Rutgers faculty member.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "it must be evaluated and approved by three ECE graduate faculty members, including the student’s advisor.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.4",
+  "12.4"
+ ],
+ "topic": "Special Problems and technical paper",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000431",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T01:05:09",
+ "source": {
+  "idea": null
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from a scouted idea",
+   "at": "2026-12-13T01:05:09"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T01:06:33",
+   "version": {
+    "id": "q000431",
+    "question": "I want to do a Special Problems project (332:601) with a professor in another Rutgers department, and then turn it into my non-thesis MS technical paper. Can that professor be one of my three approvers?",
+    "answer": "Not by virtue of supervising you. Special Problems only requires supervision by a Rutgers faculty member, but the technical paper must be approved by three ECE graduate faculty members including your advisor. A professor outside the ECE graduate faculty wouldn't count among the three.",
+    "key_points": [
+     "Special Problems needs supervision by a Rutgers faculty member",
+     "The technical paper needs approval from three ECE graduate faculty members, including the advisor",
+     "A supervisor who is not ECE graduate faculty cannot count toward the three"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "it is mandatory to first arrange supervision with a Rutgers faculty member.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "it must be evaluated and approved by three ECE graduate faculty members, including the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "12.4"
+    ],
+    "topic": "Special Problems and technical paper",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000431",
+     "answer": "The handbook says technical paper approval requires three ECE graduate faculty members, including the student's advisor, so a professor from another department counts only if they are a member of the ECE Graduate Faculty. Graduate faculty includes members from other departments whose research aligns with ECE (full, associate or affiliate tiers). Check the SGS faculty roster for that professor's ECE program membership. Also, Special Problems requires supervision by a Rutgers faculty member and an approved Special Problems Application, and a maximum of 6 credits apply to the master's.",
+     "pages": [
+      11,
+      13,
+      32,
+      34
+     ],
+     "confidence": "medium",
+     "notes": "Handbook does not state whether affiliate members qualify as technical paper readers; it says 'ECE graduate faculty members'. Affiliate tier is described only as co-advising MS theses. Also, the Special Problems supervisor must be a Rutgers faculty member, but the handbook doesn't say it must be ECE."
+    },
+    "fact_checker": {
+     "id": "q000431",
+     "my_answer": "Only if that professor is a member of the ECE Graduate Faculty, which can include faculty from other departments; supervising the Special Problems course does not by itself make them one of the three required approvers.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference implies that a professor from another department is outside the ECE graduate faculty and so 'wouldn't count'. The handbook says the ECE Graduate Faculty 'includes individuals with primary appointments in the ECE department, as well as members from other departments whose research aligns closely with ECE' (p.34). An other-department professor can therefore count if they hold ECE graduate faculty membership. The answer is misleading for this asker."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The answer omits that the ECE Graduate Faculty includes members from other departments (A.1, p.34). Whether the professor counts depends on their ECE graduate faculty membership, which the student can check on the SGS faculty roster. This is the decisive condition for this asker."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'Only if that professor is a member of the ECE Graduate Faculty. Special Problems just needs a Rutgers faculty supervisor, but the technical paper must be approved by three ECE graduate faculty members, including your advisor. The ECE Graduate Faculty includes some members from other departments, so check the SGS faculty roster for the ECE program.' Replace key point 3 with: 'The professor counts only if they are ECE Graduate Faculty, which can include members from other departments.' Add the p.34 quote 'as well as members from other departments whose research aligns closely with ECE’s areas of specialization' as evidence."
+    },
+    "quality": {
+     "id": "q000431",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Ambiguous scope: the question does not say whether the cross-department professor is an ECE graduate faculty member. Appendix A.1 allows members from other departments to be graduate faculty (affiliates can serve on MS work), so the professor could count. The answer's flat opening 'Not by virtue of supervising you' does not address this."
+     ],
+     "verdict": "revise",
+     "fix": "Add the fact that the professor is not an ECE graduate faculty member (e.g., 'a professor in another department who is not on the ECE Graduate Faculty'). Keep the reference answer's point that such a person cannot count among the three approvers. Change difficulty from 'hard' to 'medium', since the reasoning is two-step.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question, as the quality reviewer suggested, by stating that the other-department professor is not on the ECE Graduate Faculty. This resolves the fact-checker's point that faculty from other departments can hold ECE Graduate Faculty membership (A.1), and gives the question one crisp answer: No. Led the answer with 'No' and tightened key point 3. Lowered difficulty from hard t",
+   "at": "2026-12-13T01:07:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T01:08:23",
+   "version": {
+    "id": "q000431",
+    "question": "I want to do a Special Problems project (332:601) with a professor in another Rutgers department who isn't on the ECE Graduate Faculty, and then turn it into my non-thesis MS technical paper. Can that professor be one of my three approvers?",
+    "answer": "No. Special Problems only requires supervision by a Rutgers faculty member, but the technical paper must be evaluated and approved by three ECE graduate faculty members, including your advisor. A supervisor who isn't on the ECE Graduate Faculty can't count among the three, so you would still need three ECE graduate faculty approvers.",
+    "key_points": [
+     "Special Problems needs supervision by a Rutgers faculty member",
+     "The technical paper needs approval from three ECE graduate faculty members, including the advisor",
+     "A professor who is not ECE Graduate Faculty cannot be one of the three approvers"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "it is mandatory to first arrange supervision with a Rutgers faculty member.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "it must be evaluated and approved by three ECE graduate faculty members, including the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "12.4"
+    ],
+    "topic": "Special Problems and technical paper",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000431",
+     "answer": "Not unless that professor is a member of the ECE Graduate Faculty. The technical paper must be evaluated and approved by three ECE graduate faculty members including the student's advisor. A professor outside the ECE Graduate Faculty cannot count as one of the three. Also, a Special Problems course requires supervision by a Rutgers faculty member and an approved Special Problems Application with the ECE office, and the course instructor typically becomes the primary reader, so you would need the instructor to be ECE Graduate Faculty (or find ECE faculty to fill the readers).",
+     "pages": [
+      11,
+      13,
+      32,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "Handbook says 'Rutgers faculty member' for Special Problems supervision (p.32) but 'ECE graduate faculty' for technical paper readers; it doesn't say whether a non-ECE professor may be the course instructor. Affiliate members (from other departments) are part of Graduate Faculty (p.34), so a professor in another department could qualify if on the roster. Also the handbook's sec. 3.1 says three 'members of the ECE Graduate Faculty' while Sec. 3.4 says an advisor must be included."
+    },
+    "fact_checker": {
+     "id": "q000431",
+     "my_answer": "No. Any Rutgers faculty member can supervise Special Problems, but the technical paper must be approved by three ECE graduate faculty members (pp.11, 13), so a professor who is not on the ECE Graduate Faculty cannot be one of the three.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Related tension, not fatal: p.13 says the course instructor typically becomes the primary reader, and E.2 (p.55) says the instructor 'must' be the primary reader for course projects. This conflicts with the setup in the question, but it does not change the answer to whether the professor can be an approver."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000431",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T01:08:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T01:11:12"
+  }
+ ],
+ "updated": "2026-12-13T01:11:12",
+ "reviews": {
+  "solver": {
+   "id": "q000431",
+   "answer": "Not unless that professor is a member of the ECE Graduate Faculty. The technical paper must be evaluated and approved by three ECE graduate faculty members including the student's advisor. A professor outside the ECE Graduate Faculty cannot count as one of the three. Also, a Special Problems course requires supervision by a Rutgers faculty member and an approved Special Problems Application with the ECE office, and the course instructor typically becomes the primary reader, so you would need the instructor to be ECE Graduate Faculty (or find ECE faculty to fill the readers).",
+   "pages": [
+    11,
+    13,
+    32,
+    55
+   ],
+   "confidence": "medium",
+   "notes": "Handbook says 'Rutgers faculty member' for Special Problems supervision (p.32) but 'ECE graduate faculty' for technical paper readers; it doesn't say whether a non-ECE professor may be the course instructor. Affiliate members (from other departments) are part of Graduate Faculty (p.34), so a professor in another department could qualify if on the roster. Also the handbook's sec. 3.1 says three 'members of the ECE Graduate Faculty' while Sec. 3.4 says an advisor must be included."
+  },
+  "fact_checker": {
+   "id": "q000431",
+   "my_answer": "No. Any Rutgers faculty member can supervise Special Problems, but the technical paper must be approved by three ECE graduate faculty members (pp.11, 13), so a professor who is not on the ECE Graduate Faculty cannot be one of the three.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Related tension, not fatal: p.13 says the course instructor typically becomes the primary reader, and E.2 (p.55) says the instructor 'must' be the primary reader for course projects. This conflicts with the setup in the question, but it does not change the answer to whether the professor can be an approver."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000431",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Technical paper approvers and Special Problems supervision",
+  "theme": "Whether a non-ECE professor supervising Special Problems can serve as a technical paper approver.",
+  "tests": "Special Problems requires supervision by a Rutgers faculty member. The MS technical paper must be evaluated and approved by three ECE graduate faculty members including the advisor, so a non-ECE-Graduate-Faculty professor cannot count.",
+  "skill": "combine two rules",
+  "text": "Technical paper approvers and Special Problems supervision. Whether a non-ECE professor supervising Special Problems can serve as a technical paper approver. Tests: Special Problems requires supervision by a Rutgers faculty member. The MS technical paper must be evaluated and approved by three ECE graduate faculty members including the advisor, so a non-ECE-Graduate-Faculty professor cannot count. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000431",
+  "my_answer": "No. A Special Problems course only needs supervision arranged with a Rutgers faculty member (p.32). The MS technical paper, however, must be evaluated and approved by three ECE graduate faculty members, including the student's advisor (p.13; also p.11: 'at least three members of the ECE Graduate Faculty'). A professor who is not on the ECE Graduate Faculty therefore cannot be one of the three approvers. The student still needs three ECE graduate faculty approvers.",
+  "pages": [
+   11,
+   13,
+   32,
+   55
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

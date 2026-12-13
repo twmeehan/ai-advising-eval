@@ -1,0 +1,303 @@
+{
+ "question": "I finished my BS in December and just became an MS student in the BS/MS program, specializing in Communications. This spring I'm signed up for two 3-credit graduate courses, and my advisor suggested adding a 3-credit undergraduate remedial math course I never took. Would that put me at full-time (9 credits)? Do I need to get anything approved before I enroll in it?",
+ "answer": "Yes. Full-time study is 9 credits, and that load can include undergraduate remedial courses alongside graduate courses, so 3 + 3 + 3 makes you full-time. However, you must first seek approval from the ECE Graduate Program Office before enrolling in an undergraduate course.",
+ "key_points": [
+  "Full-time is 9 credits, and undergraduate remedial courses can count toward it together with graduate courses",
+  "Approval from the ECE Graduate Program Office is required before enrolling in an undergraduate course"
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate remedial courses, graduate courses, graduate research (codes 332:701 and 332:702),",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "To enroll in undergraduate courses, students must first seek approval from the ECE Graduate Program Office.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8.3",
+  "12.5"
+ ],
+ "topic": "Full-time load with undergraduate course",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "BS/MS student newly transitioned to MS",
+ "id": "q000443",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T01:05:17",
+ "source": {
+  "idea": {
+   "category": "Full-time status for BS/MS students",
+   "theme": "How a BS/MS student who is still an undergraduate can reach full-time status by combining undergraduate and graduate credits in one term.",
+   "tests": "Full-time is 9 credits and may include undergraduate remedial, graduate and assistantship credits; undergraduate courses count toward graduate degrees only under set conditions and need ECE Graduate Program Office approval; BS/MS students need permission to take graduate courses before the BS is conferred.",
+   "bank_sim": 0.8262
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: How a BS/MS student who is still an undergraduate can reach full-time status by combining undergraduate and graduate cre",
+   "at": "2026-12-13T01:05:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T01:06:33",
+   "version": {
+    "id": "q000443",
+    "question": "I finished my BS in December and just became an MS student in the BS/MS program. This spring I'm signed up for two 3-credit graduate courses, and my advisor suggested adding a 3-credit undergraduate remedial course I never took. Would that put me at full-time (9 credits)? Do I need to get anything approved before I enroll in it?",
+    "answer": "Yes, it counts toward the 9-credit full-time load, since full-time study can include undergraduate remedial courses alongside graduate courses. But you must first get approval from the ECE Graduate Program Office before enrolling in an undergraduate course. Undergraduate credits count toward the MS only under certain conditions.",
+    "key_points": [
+     "Full-time is 9 credits, and undergraduate remedial courses can count toward it together with graduate courses",
+     "Approval from the ECE Graduate Program Office is required before enrolling in an undergraduate course",
+     "Undergraduate credits count toward the MS degree only under certain conditions"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate remedial courses, graduate courses, graduate research (codes 332:701 and 332:702),",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "It is important to note that undergraduate course credits only count toward the MS and PhD degrees under certain conditions.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "To enroll in undergraduate courses, students must first seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.5"
+    ],
+    "topic": "Full-time load with undergraduate course",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "BS/MS student newly transitioned to MS"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000443",
+     "answer": "Yes, it would reach 9 credits, since undergraduate remedial courses count toward full-time load. You need approval from the ECE Graduate Program Office before enrolling in any undergraduate course. For BS/MS students, graduate credit for undergraduate courses is typically allowed, but you should still seek the office's approval to enroll and to confirm that the course counts toward your MS.",
+     "pages": [
+      28,
+      32,
+      14
+     ],
+     "confidence": "medium",
+     "notes": "Section 12.5 requires approval for all students to enroll in undergraduate courses, including BS/MS students (who are exempt only from the no-graduate-credit rule). Appendix F says only 400-level or higher lecture courses that are unused qualify, and the handbook is unclear whether a course taken now as an MS student counts as a transfer of unused undergraduate credit, since you have already earned the BS."
+    },
+    "fact_checker": {
+     "id": "q000443",
+     "my_answer": "Yes: undergraduate remedial courses count toward the 9-credit full-time load (Sec. 8.3), and you must first seek approval from the ECE Graduate Program Office before enrolling in any undergraduate course (Sec. 12.5).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The third sentence and key point ('Undergraduate credits count toward the MS only under certain conditions') are correct (p.28) but extraneous. The question asks only about full-time status and enrollment approval, not degree credit. This makes it grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the reference answer ('Undergraduate credits count toward the MS only under certain conditions.'). Delete key point 3. Delete the second evidence quote (p.28, 'It is important to note that undergraduate course credits only count...'). Optionally change 'get approval' to 'seek approval' to match the wording on p.32."
+    },
+    "quality": {
+     "id": "q000443",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "'Undergraduate remedial course' is unspecified. Section 8.3 explicitly counts remedial English courses toward the 9-credit load, but the remedial 332:252/332:351 courses in Appendix B.6 need Graduate Director approval rather than Graduate Program Office approval, so the approval answer is ambiguous.",
+      "Key point 3 and the final answer sentence ('Undergraduate credits count toward the MS only under certain conditions') are vague and not asked for, so they are not gradeable against the question.",
+      "The approval answer rests on Section 12.5 (GPO approval for undergraduate enrollment), which is not stated in the question's scope."
+     ],
+     "verdict": "revise",
+     "fix": "Replace 'an undergraduate remedial course I never took' with 'a 3-credit remedial English course I never took'. Keep the two-part question. Revise the answer to: 'Yes, remedial English courses count toward the 9-credit full-time load alongside graduate courses. You must get approval from the ECE Graduate Program Office before enrolling in an undergraduate course.' Remove key point 3 and the final sentence.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied both reviewers' fixes with one change. I removed the off-question third sentence, key point 3, and the second p.28 evidence quote, and changed 'get approval' to 'seek approval' to match p.32. To resolve the approval ambiguity, I did not switch to a remedial English course. That would raise a new question of whether remedial English counts as an 'undergraduate course' under 12.5, a",
+   "at": "2026-12-13T01:07:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T01:08:23",
+   "version": {
+    "id": "q000443",
+    "question": "I finished my BS in December and just became an MS student in the BS/MS program, specializing in Communications. This spring I'm signed up for two 3-credit graduate courses, and my advisor suggested adding a 3-credit undergraduate remedial math course I never took. Would that put me at full-time (9 credits)? Do I need to get anything approved before I enroll in it?",
+    "answer": "Yes. Full-time study is 9 credits, and that load can include undergraduate remedial courses alongside graduate courses, so 3 + 3 + 3 makes you full-time. However, you must first seek approval from the ECE Graduate Program Office before enrolling in an undergraduate course.",
+    "key_points": [
+     "Full-time is 9 credits, and undergraduate remedial courses can count toward it together with graduate courses",
+     "Approval from the ECE Graduate Program Office is required before enrolling in an undergraduate course"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate remedial courses, graduate courses, graduate research (codes 332:701 and 332:702),",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "To enroll in undergraduate courses, students must first seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.5"
+    ],
+    "topic": "Full-time load with undergraduate course",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "BS/MS student newly transitioned to MS"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000443",
+     "answer": "Yes, on credit count. Two 3-credit graduate courses plus a 3-credit undergraduate remedial course total 9, and undergraduate remedial courses count toward full-time status. You must get approval from the ECE Graduate Program Office before enrolling, because the handbook says students must first seek approval to enroll in undergraduate courses. Approval is also what would allow the course to carry graduate credit toward the MS.",
+     "pages": [
+      28,
+      32,
+      14,
+      26,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "The BS/MS exception in 12.5 allows graduate credit for undergraduate courses, but the BS/MS transfer rules are written for unused credits from the undergraduate degree (400-level, or 300-level for math). It is unclear whether a remedial course taken after earning the BS fits that framework. The sentence requiring approval to enroll appears to apply to everyone, including BS/MS students."
+    },
+    "fact_checker": {
+     "id": "q000443",
+     "my_answer": "Yes, undergraduate remedial courses count toward the 9-credit full-time load (p.28), so 3+3+3 = 9, but you must first get approval from the ECE Graduate Program Office before enrolling in an undergraduate course (p.32).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "None material. Whether the course earns MS degree credit is not asked. The 12.5 approval-to-enroll sentence applies to all students, including BS/MS students."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000443",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two parts (full-time status and approval), but they are closely related and both are needed for the advising decision.",
+      "Section 8.3 names undergraduate remedial courses generically, and 12.5 requires approval to enroll in undergraduate courses, so the answer is supported by the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T01:08:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T01:11:12"
+  }
+ ],
+ "updated": "2026-12-13T01:11:12",
+ "reviews": {
+  "solver": {
+   "id": "q000443",
+   "answer": "Yes, on credit count. Two 3-credit graduate courses plus a 3-credit undergraduate remedial course total 9, and undergraduate remedial courses count toward full-time status. You must get approval from the ECE Graduate Program Office before enrolling, because the handbook says students must first seek approval to enroll in undergraduate courses. Approval is also what would allow the course to carry graduate credit toward the MS.",
+   "pages": [
+    28,
+    32,
+    14,
+    26,
+    57
+   ],
+   "confidence": "medium",
+   "notes": "The BS/MS exception in 12.5 allows graduate credit for undergraduate courses, but the BS/MS transfer rules are written for unused credits from the undergraduate degree (400-level, or 300-level for math). It is unclear whether a remedial course taken after earning the BS fits that framework. The sentence requiring approval to enroll appears to apply to everyone, including BS/MS students."
+  },
+  "fact_checker": {
+   "id": "q000443",
+   "my_answer": "Yes, undergraduate remedial courses count toward the 9-credit full-time load (p.28), so 3+3+3 = 9, but you must first get approval from the ECE Graduate Program Office before enrolling in an undergraduate course (p.32).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "None material. Whether the course earns MS degree credit is not asked. The 12.5 approval-to-enroll sentence applies to all students, including BS/MS students."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000443",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Two parts (full-time status and approval), but they are closely related and both are needed for the advising decision.",
+    "Section 8.3 names undergraduate remedial courses generically, and 12.5 requires approval to enroll in undergraduate courses, so the answer is supported by the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Full-time status: undergraduate remedial course for BS/MS student",
+  "theme": "Whether adding an undergraduate remedial course reaches full-time and what approval is needed to enroll.",
+  "tests": "Full-time is 9 credits and may include undergraduate remedial courses with graduate courses; students must first get ECE Graduate Program Office approval before enrolling in undergraduate courses.",
+  "skill": "combine two rules",
+  "text": "Full-time status: undergraduate remedial course for BS/MS student. Whether adding an undergraduate remedial course reaches full-time and what approval is needed to enroll. Tests: Full-time is 9 credits and may include undergraduate remedial courses with graduate courses; students must first get ECE Graduate Program Office approval before enrolling in undergraduate courses. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000443",
+  "my_answer": "Yes. Full-time is 9 credits and can include undergraduate remedial courses together with graduate courses, so 3+3+3 = 9. Before enrolling in the undergraduate course, you must seek approval from the ECE Graduate Program Office (12.5 applies to all students).",
+  "pages": [
+   28,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

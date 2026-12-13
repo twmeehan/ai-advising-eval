@@ -1,0 +1,204 @@
+{
+ "question": "My course instructor has already approved my MS technical paper, and I'm drafting an email to a professor I'd like as a second reader. The draft has the title and a one-sentence summary. What else should I put in the email about where the project came from, its review status, and the time the professor would have?",
+ "answer": "Give the course number and name, identify the instructor, and say the instructor has reviewed and agreed to approve the paper. State the approval deadline for graduation and how many days the professor would have to read the paper and suggest revisions.",
+ "key_points": [
+  "Identify the originating course by number and name and name its instructor.",
+  "State that the instructor reviewed the paper and agreed to approve it.",
+  "Include the graduation approval deadline for the paper.",
+  "State how many days the reader has to read the paper and suggest revisions."
+ ],
+ "evidence": [
+  {
+   "page": 55,
+   "quote": "as part of [COURSE NUMBER AND NAME] taught by Professor [LAST NAME], who [HAS/HAS NOT]\nreviewed the paper and has agreed to approve it as part of my requirements for the MS non-thesis option\ndegree.",
+   "found_pages": [
+    55
+   ]
+  },
+  {
+   "page": 56,
+   "quote": "The deadline for approval of the technical paper in order for me to graduate is [DATE]. This should give you\n[NUMBER] days to read and suggest revisions in case I need to make them.",
+   "found_pages": [
+    56
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix E.2"
+ ],
+ "topic": "Technical paper invitation",
+ "question_type": "procedural",
+ "difficulty": "easy",
+ "persona": "non-thesis MS student",
+ "id": "q000546",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:39",
+ "source": {
+  "idea": {
+   "category": "Technical paper reader invitations",
+   "theme": "A student preparing an invitation to an additional technical paper reader wants to know what project background and review timing the appendix suggests giving the reader.",
+   "tests": "The suggested invitation identifies the paper topic, the originating course and instructor, the primary reader's review status, the approval deadline, and the time available for review and revisions.",
+   "bank_sim": 0.7493
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student preparing an invitation to an additional technical paper reader wants to know what project background and revi",
+   "at": "2026-12-13T02:33:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000546",
+    "question": "My course instructor has already approved my MS technical paper, and I'm drafting an email to a professor I'd like as a second reader. The draft has the title and a one-sentence summary. What else should I put in the email about where the project came from, its review status, and the time the professor would have?",
+    "answer": "Give the course number and name, identify the instructor, and say the instructor has reviewed and agreed to approve the paper. State the approval deadline for graduation and how many days the professor would have to read the paper and suggest revisions.",
+    "key_points": [
+     "Identify the originating course by number and name and name its instructor.",
+     "State that the instructor reviewed the paper and agreed to approve it.",
+     "Include the graduation approval deadline for the paper.",
+     "State how many days the reader has to read the paper and suggest revisions."
+    ],
+    "evidence": [
+     {
+      "page": 55,
+      "quote": "as part of [COURSE NUMBER AND NAME] taught by Professor [LAST NAME], who [HAS/HAS NOT]\nreviewed the paper and has agreed to approve it as part of my requirements for the MS non-thesis option\ndegree.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 56,
+      "quote": "The deadline for approval of the technical paper in order for me to graduate is [DATE]. This should give you\n[NUMBER] days to read and suggest revisions in case I need to make them.",
+      "found_pages": [
+       56
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix E.2"
+    ],
+    "topic": "Technical paper invitation",
+    "question_type": "direct",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000546",
+     "answer": "Besides the title and summary, tell the professor three things. First, the paper is based on a term project you completed in [course number and name], taught by Professor [name]. Second, that instructor has or has not reviewed the paper and has agreed to approve it as part of your MS non-thesis requirement; in your case the instructor has already approved it. Third, the deadline for approving the technical paper so you can graduate is [date], which gives the professor [number] days to read it and suggest revisions. Only contact a select few faculty whose expertise fits the paper, and avoid mass emails.",
+     "pages": [
+      55,
+      56
+     ],
+     "confidence": "high",
+     "notes": "The template language comes from Appendix E.2. Section 3.4 and Appendix E also say the course instructor is the primary reader and you need two additional ECE graduate faculty readers."
+    },
+    "fact_checker": {
+     "id": "q000546",
+     "my_answer": "Following the Appendix E.2 template, the email should say the paper is based on a term project from [course number and name] taught by Professor [name], who has reviewed the paper and agreed to approve it. It should also give the graduation deadline for approving the paper and how many days the reader would have to read it and suggest revisions.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000546",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 3
+     },
+     "issues": [
+      "The question asks what to include in a reader-request email, which is a lookup of the template in Appendix E.2 and is better labeled procedural than direct.",
+      "The difficulty is easy, since the answer is a direct template lookup."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:36:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000546",
+   "answer": "Besides the title and summary, tell the professor three things. First, the paper is based on a term project you completed in [course number and name], taught by Professor [name]. Second, that instructor has or has not reviewed the paper and has agreed to approve it as part of your MS non-thesis requirement; in your case the instructor has already approved it. Third, the deadline for approving the technical paper so you can graduate is [date], which gives the professor [number] days to read it and suggest revisions. Only contact a select few faculty whose expertise fits the paper, and avoid mass emails.",
+   "pages": [
+    55,
+    56
+   ],
+   "confidence": "high",
+   "notes": "The template language comes from Appendix E.2. Section 3.4 and Appendix E also say the course instructor is the primary reader and you need two additional ECE graduate faculty readers."
+  },
+  "fact_checker": {
+   "id": "q000546",
+   "my_answer": "Following the Appendix E.2 template, the email should say the paper is based on a term project from [course number and name] taught by Professor [name], who has reviewed the paper and agreed to approve it. It should also give the graduation deadline for approving the paper and how many days the reader would have to read it and suggest revisions.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000546",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 3
+   },
+   "issues": [
+    "The question asks what to include in a reader-request email, which is a lookup of the template in Appendix E.2 and is better labeled procedural than direct.",
+    "The difficulty is easy, since the answer is a direct template lookup."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "procedural",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS non-thesis technical paper second reader request",
+  "theme": "What information to include in an email requesting a second reader for an MS technical paper.",
+  "tests": "The template email states the course number and name, the instructor, whether the instructor reviewed and agreed to approve the paper, the graduation approval deadline date, and the number of days the reader has to read and suggest revisions.",
+  "skill": "single fact lookup",
+  "text": "MS non-thesis technical paper second reader request. What information to include in an email requesting a second reader for an MS technical paper. Tests: The template email states the course number and name, the instructor, whether the instructor reviewed and agreed to approve the paper, the graduation approval deadline date, and the number of days the reader has to read and suggest revisions. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000546",
+  "my_answer": "Per the Appendix E.2 template: say the paper is based on a term project from [course number and name] taught by Professor [name]. Say that professor has reviewed the paper and agreed to approve it. Give the graduation approval deadline (date) and the number of days the reader would have to read and suggest revisions.",
+  "pages": [
+   55,
+   56
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

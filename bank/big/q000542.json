@@ -1,0 +1,183 @@
+{
+ "question": "I’m a full-time MS student choosing between two summer offers for internship credit. One is nine weeks at 40 hours a week and the other is twelve weeks at 30 hours a week, which that employer classifies as part-time. Both are in my specialization, and I meet the student eligibility requirements. Since both add up to 360 hours, does either qualify on schedule alone?",
+ "answer": "Neither qualifies as offered. An internship must be full-time and last at least ten weeks, so the nine-week offer falls short on duration and the twelve-week offer falls short on full-time status.",
+ "key_points": [
+  "The nine-week full-time placement fails the minimum ten-week duration requirement.",
+  "The twelve-week part-time placement fails the full-time requirement."
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+   "found_pages": [
+    14
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "Internship Schedule Eligibility",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "full-time MS student",
+ "id": "q000542",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:49",
+ "source": {
+  "idea": {
+   "category": "MS internship duration and work schedule",
+   "theme": "Comparing a nine-week full-time placement with a twelve-week part-time placement when both employers offer enough hours to support the same project.",
+   "tests": "A for-credit internship must be full-time and last at least ten weeks. The duration and work schedule are separate conditions.",
+   "bank_sim": 0.8147
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Comparing a nine-week full-time placement with a twelve-week part-time placement when both employers offer enough hours ",
+   "at": "2026-12-13T02:19:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000542",
+    "question": "I’m a full-time MS student choosing between two summer offers for internship credit. One is nine weeks at 40 hours a week and the other is twelve weeks at 30 hours a week, which that employer classifies as part-time. Both are in my specialization, and I meet the student eligibility requirements. Since both add up to 360 hours, does either qualify on schedule alone?",
+    "answer": "Neither qualifies as offered. An internship must be full-time and last at least ten weeks, so the nine-week offer falls short on duration and the twelve-week offer falls short on full-time status.",
+    "key_points": [
+     "The nine-week full-time placement fails the minimum ten-week duration requirement.",
+     "The twelve-week part-time placement fails the full-time requirement."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship Schedule Eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "full-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000542",
+     "answer": "Neither qualifies on schedule alone. The handbook requires the internship to be full-time and at least 10 weeks long. The first (9 weeks, 40 hrs/week) is full-time but under 10 weeks; the second (12 weeks, 30 hrs/week) exceeds 10 weeks but is classified part-time. Total hours are not a criterion. It must also be related to your area of study and pre-approved by the ECE Graduate Program Office before it starts (allow about 3 weeks).",
+     "pages": [
+      14,
+      58
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not define full-time in hours; the question stipulates the employer's classification, which was used. Student could ask the office about exceptions, but none are stated."
+    },
+    "fact_checker": {
+     "id": "q000542",
+     "my_answer": "Neither qualifies: a for-credit internship must be full-time and at least 10 weeks long, so the 9-week offer is too short and the 12-week part-time offer is not full-time.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000542",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The 360-hour detail is a distractor and feels contrived. The question also effectively states the part-time classification, which nearly gives the answer away.",
+      "The handbook does not define 'full-time' for internships, so the answer relies on the employer's classification. This is acceptable because the question supplies it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:22:15"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000542",
+   "answer": "Neither qualifies on schedule alone. The handbook requires the internship to be full-time and at least 10 weeks long. The first (9 weeks, 40 hrs/week) is full-time but under 10 weeks; the second (12 weeks, 30 hrs/week) exceeds 10 weeks but is classified part-time. Total hours are not a criterion. It must also be related to your area of study and pre-approved by the ECE Graduate Program Office before it starts (allow about 3 weeks).",
+   "pages": [
+    14,
+    58
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not define full-time in hours; the question stipulates the employer's classification, which was used. Student could ask the office about exceptions, but none are stated."
+  },
+  "fact_checker": {
+   "id": "q000542",
+   "my_answer": "Neither qualifies: a for-credit internship must be full-time and at least 10 weeks long, so the 9-week offer is too short and the 12-week part-time offer is not full-time.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000542",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "The 360-hour detail is a distractor and feels contrived. The question also effectively states the part-time classification, which nearly gives the answer away.",
+    "The handbook does not define 'full-time' for internships, so the answer relies on the employer's classification. This is acceptable because the question supplies it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS internship credit eligibility",
+  "theme": "Whether internships that total 360 hours qualify based on schedule alone.",
+  "tests": "An internship for credit must be related to the area of study, full-time, and at least 10 weeks long. Total hours alone do not decide eligibility.",
+  "skill": "apply a rule to a case",
+  "text": "MS internship credit eligibility. Whether internships that total 360 hours qualify based on schedule alone. Tests: An internship for credit must be related to the area of study, full-time, and at least 10 weeks long. Total hours alone do not decide eligibility. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000542",
+  "my_answer": "Neither offer qualifies on schedule. A for-credit internship must be full-time and last at least 10 weeks (p. 14). The 9-week full-time offer is too short. The 12-week offer is part-time by the employer's own classification. Matching total hours does not make up for either shortfall.",
+  "pages": [
+   14
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

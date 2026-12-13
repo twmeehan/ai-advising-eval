@@ -1,0 +1,291 @@
+{
+ "question": "I'm an ECE MS student with a 3.8 GPA. I got my only Incomplete in the fall, and spring just ended with the grade still unresolved. Could this one grade put me on probation, and what grade conversion am I supposed to request now?",
+ "answer": "It could. Keeping the Incomplete past the following semester is a potential probation trigger even with a 3.8 GPA. You must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+ "key_points": [
+  "A single Incomplete that remains unresolved after the following semester can trigger probation.",
+  "Probation for the lingering Incomplete is discretionary.",
+  "The student must request conversion to a Permanent Incomplete through the ECE Graduate Program Office."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester. If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Potential Triggers for Academic Probation: There are situations which may lead to a graduate\nstudent being placed on academic probation. These include:\n• Retaining an Incomplete grade that is not addressed in the immediate next semester.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "8.4"
+ ],
+ "topic": "Lingering Incomplete and probation",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student",
+ "id": "q000532",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:49",
+ "source": {
+  "idea": {
+   "category": "Probation for a single lingering Incomplete",
+   "theme": "The academic standing of a graduate student with a strong GPA whose sole Incomplete remains unresolved after the next semester.",
+   "tests": "The one-semester deadline for resolving an Incomplete and the potential probation trigger for retaining one beyond that deadline.",
+   "bank_sim": 0.7779
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: The academic standing of a graduate student with a strong GPA whose sole Incomplete remains unresolved after the next se",
+   "at": "2026-12-13T02:19:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000532",
+    "question": "I'm an ECE MS student with a 3.8 GPA. I got my only Incomplete in the fall, and spring just ended with the grade still unresolved. Could this one grade put me on probation, and what grade conversion am I supposed to request now?",
+    "answer": "Yes. Keeping the Incomplete past the following semester is a potential probation trigger even with a 3.8 GPA. You must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+    "key_points": [
+     "A single Incomplete that remains unresolved after the following semester can trigger probation.",
+     "Probation for the lingering Incomplete is discretionary.",
+     "The student must request conversion to a Permanent Incomplete through the ECE Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester. If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Potential Triggers for Academic Probation: There are situations which may lead to a graduate\nstudent being placed on academic probation. These include:\n• Retaining an Incomplete grade that is not addressed in the immediate next semester.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4"
+    ],
+    "topic": "Lingering Incomplete and probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000532",
+     "answer": "Possibly, but not automatically. One Incomplete does not trigger automatic probation; the automatic trigger is 3 Incompletes in a single semester. Retaining an Incomplete that is not addressed in the immediate next semester is a potential trigger, so you could be placed on probation. An IN must be resolved within one semester after the original semester. Since that window has passed, you must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Your 3.8 GPA does not change this. Note that an IN also makes you ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and SGS will not let a student with an IN graduate.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says only that probation 'may' result and does not say when or by whom it is decided. It does not say whether a PIN then allows graduation; it only says ECE will not endorse degree applications with more than two PINs."
+    },
+    "fact_checker": {
+     "id": "q000532",
+     "my_answer": "Possibly. Retaining an IN not addressed in the immediate next semester is a potential (not automatic) probation trigger regardless of GPA, and the student must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor: the handbook mentions summer semesters elsewhere (G.2.1), so 'one semester following' could arguably include summer. The question's framing (fall IN, spring ended) matches the natural reading of 'immediate next semester' (p.28-29), so the item stands."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000532",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The answer opens with 'Yes' to 'could this put me on probation,' but Section 8.4 lists retaining an unresolved Incomplete only as a potential trigger. The opening is overconfident and conflicts with the answer's own discretionary key point.",
+      "Two closely related parts (probation and conversion), which is acceptable."
+     ],
+     "verdict": "revise",
+     "fix": "Change the answer's opening from 'Yes.' to 'It could.' so it matches the handbook's 'potential trigger' wording. Keep the rest of the answer, which correctly states that the student must request PIN conversion through the ECE Graduate Program Office.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed the answer's opening from 'Yes.' to 'It could.' The handbook lists a retained Incomplete only as a potential probation trigger, so the answer now matches the discretionary key point. Nothing else changed.",
+   "at": "2026-12-13T02:23:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:24:49",
+   "version": {
+    "id": "q000532",
+    "question": "I'm an ECE MS student with a 3.8 GPA. I got my only Incomplete in the fall, and spring just ended with the grade still unresolved. Could this one grade put me on probation, and what grade conversion am I supposed to request now?",
+    "answer": "It could. Keeping the Incomplete past the following semester is a potential probation trigger even with a 3.8 GPA. You must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+    "key_points": [
+     "A single Incomplete that remains unresolved after the following semester can trigger probation.",
+     "Probation for the lingering Incomplete is discretionary.",
+     "The student must request conversion to a Permanent Incomplete through the ECE Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester. If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Potential Triggers for Academic Probation: There are situations which may lead to a graduate\nstudent being placed on academic probation. These include:\n• Retaining an Incomplete grade that is not addressed in the immediate next semester.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4"
+    ],
+    "topic": "Lingering Incomplete and probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000532",
+     "answer": "No, not on the basis of this one Incomplete as such. Automatic probation triggers are 3 Incompletes in a single semester or a GPA below 3.0; a single IN is neither, and your 3.8 GPA is fine. However, an IN not resolved within one semester after the original semester is a potential probation trigger (Sec 8.4). Since that window has now passed, you should request conversion of the IN to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Note that an IN blocks graduation (SGS), and the program will not endorse degree applications with more than two PINs.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Handbook says IN must be resolved 'within one semester following the original semester'; fall IN -> spring is the deadline, so 'spring just ended' is ambiguous (deadline arguably the end of spring). The handbook says to request PIN if not resolved, but doesn't say a PIN alone avoids probation; 8.4 lists unaddressed IN as only a 'potential' trigger. Also, a PIN is not a resolved grade for SGS graduation purposes (handbook only says SGS won't let students with INs graduate)."
+    },
+    "fact_checker": {
+     "id": "q000532",
+     "my_answer": "Yes, it could: an Incomplete not addressed in the next semester is a potential (not automatic) probation trigger, and you must now request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver opens with 'No', but it then concedes the potential trigger, so it agrees on substance. The reference's 'It could' matches p.29 ('may lead'). The automatic triggers (3 INs in one semester, GPA below 3.0) do not apply to this student."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000532",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Tests the Incomplete rule (one-semester resolution, PIN conversion through the ECE Graduate Program Office) and the discretionary probation trigger. The answer matches the handbook.",
+      "'What grade conversion am I supposed to request now?' slightly presupposes the deadline has passed, but the scenario supports that reading."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:24:49"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000532",
+   "answer": "No, not on the basis of this one Incomplete as such. Automatic probation triggers are 3 Incompletes in a single semester or a GPA below 3.0; a single IN is neither, and your 3.8 GPA is fine. However, an IN not resolved within one semester after the original semester is a potential probation trigger (Sec 8.4). Since that window has now passed, you should request conversion of the IN to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Note that an IN blocks graduation (SGS), and the program will not endorse degree applications with more than two PINs.",
+   "pages": [
+    28,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "Handbook says IN must be resolved 'within one semester following the original semester'; fall IN -> spring is the deadline, so 'spring just ended' is ambiguous (deadline arguably the end of spring). The handbook says to request PIN if not resolved, but doesn't say a PIN alone avoids probation; 8.4 lists unaddressed IN as only a 'potential' trigger. Also, a PIN is not a resolved grade for SGS graduation purposes (handbook only says SGS won't let students with INs graduate)."
+  },
+  "fact_checker": {
+   "id": "q000532",
+   "my_answer": "Yes, it could: an Incomplete not addressed in the next semester is a potential (not automatic) probation trigger, and you must now request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver opens with 'No', but it then concedes the potential trigger, so it agrees on substance. The reference's 'It could' matches p.29 ('may lead'). The automatic triggers (3 INs in one semester, GPA below 3.0) do not apply to this student."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000532",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Tests the Incomplete rule (one-semester resolution, PIN conversion through the ECE Graduate Program Office) and the discretionary probation trigger. The answer matches the handbook.",
+    "'What grade conversion am I supposed to request now?' slightly presupposes the deadline has passed, but the scenario supports that reading."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "Incomplete grades and academic probation",
+  "theme": "Whether an unresolved Incomplete can lead to probation despite a high GPA, and what conversion must be requested.",
+  "tests": "An IN must be resolved within one semester after the original semester. Otherwise the student must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Retaining an IN not addressed in the next semester is a potential trigger for academic probation.",
+  "skill": "combine two rules",
+  "text": "Incomplete grades and academic probation. Whether an unresolved Incomplete can lead to probation despite a high GPA, and what conversion must be requested. Tests: An IN must be resolved within one semester after the original semester. Otherwise the student must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Retaining an IN not addressed in the next semester is a potential trigger for academic probation. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000532",
+  "my_answer": "Yes, it could. Keeping an Incomplete that was not addressed in the immediately following semester is listed as a potential (not automatic) trigger for probation, regardless of your 3.8 GPA. Because the IN was not resolved within one semester, you must request its conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+  "pages": [
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

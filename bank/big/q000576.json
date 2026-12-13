@@ -1,0 +1,287 @@
+{
+ "question": "I'm reviewing an MS advisee's grades after their first semester. They earned two Cs and two C+s. They think the committee can only review them for possible dismissal if they get two Fs. Does this set of grades already trigger that review?",
+ "answer": "Yes. Four grades of C+ or below trigger an Academic Standing Committee review for possible dismissal for an MS student. Two Fs are a separate trigger, not the only one.",
+ "key_points": [
+  "Four grades of C+ or below trigger committee review for possible dismissal for an MS student.",
+  "Two Fs are a separate review trigger."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "• Accumulating 2 F grades in courses.\n• MS students receiving 4 grades of C+ or below, or PhD students accumulating 3 such grades.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4"
+ ],
+ "topic": "MS Dismissal Review",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q000576",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:54",
+ "source": {
+  "idea": {
+   "category": "MS dismissal review with one F and several other low grades",
+   "theme": "An MS student with one F and three grades of C or C+ wants to know whether the absence of a second F keeps the case out of dismissal review.",
+   "tests": "One F triggers probation. Two Fs are one trigger for possible dismissal review. A separate trigger applies when an MS student accumulates four grades of C+ or below.",
+   "bank_sim": 0.8136
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student with one F and three grades of C or C+ wants to know whether the absence of a second F keeps the case out ",
+   "at": "2026-12-13T02:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000576",
+    "question": "I'm reviewing an MS advisee's grades after their first semester. They earned one F, one C, and two C+s. They think the committee can only review them for possible dismissal if they get a second F. Does this set of grades already trigger that review?",
+    "answer": "Yes. The F, the C, and the two C+s total four grades of C+ or below, which requires the Academic Standing Committee to review the student for possible dismissal. Two Fs are a separate trigger.",
+    "key_points": [
+     "The F counts toward the four grades of C+ or below.",
+     "Four grades of C+ or below trigger committee review for possible dismissal for an MS student.",
+     "Two Fs are a separate review trigger."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Accumulating 2 F grades in courses.\n• MS students receiving 4 grades of C+ or below, or PhD students accumulating 3 such grades.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4"
+    ],
+    "topic": "MS Dismissal Review",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000576",
+     "answer": "Most likely yes. The review for possible dismissal is triggered for MS students by 4 grades of C+ or below. An F is below C+, so F + C + C+ + C+ makes four, and the committee review would be triggered without a second F. The grades already meet the probation triggers (1 F, and 3 grades of C+ or below).",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say outright whether an F counts among 'grades of C+ or below.' Literally it does, since F is below C+. The p.27 limit on 'C or C+' grades counted toward the degree doesn't mention F. If F is excluded, the student has only 3 such grades and the review wouldn't be triggered by that rule. The handbook is also silent on the cumulative GPA effect."
+    },
+    "fact_checker": {
+     "id": "q000576",
+     "my_answer": "Read literally, yes: F, C, C+ and C+ are four grades of 'C+ or below', which triggers committee review for an MS student (p.29). But the handbook treats Fs as a separate trigger and elsewhere frames the limit as 'C or C+' grades (p.27), so whether an F counts is debatable.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "Key point 'The F counts toward the four grades of C+ or below' is an inference. The handbook never says so. It lists F-based triggers separately (1 F → probation, 2 F → review; p.29). The p.27 grade-limit passage counts only 'C or C+' grades."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The item hinges on whether an F counts as a 'grade of C+ or below'. The handbook text is unclear on this, and the blind solver flagged the same ambiguity."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the dependence on F. Change the grades in the question to, e.g., 'two Cs and two C+s' (or 'one C and three C+s'). Keep the student's belief that only a second F can trigger review. Revise the answer to: 'Yes. Four grades of C+ or below trigger Academic Standing Committee review for possible dismissal for an MS student; two Fs are a separate trigger.' Drop the key point about the F counting."
+    },
+    "quality": {
+     "id": "q000576",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Four grades of C+ or below (F, C, C+, C+) match the MS committee-review trigger in Section 8.4, and the separate two-F trigger is correctly identified.",
+      "Minor: Section 8 caps MS students at three grades of 'C or C+' for degree counting, which is worded differently from the 'C+ or below' review rule. The question relies on the explicit review-trigger wording, which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed the grades to two Cs and two C+s so the item no longer depends on whether an F counts as a 'grade of C+ or below'. Kept the student's belief that only Fs trigger review. Simplified the answer and dropped the key point about the F counting.",
+   "at": "2026-12-13T02:37:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:39:21",
+   "version": {
+    "id": "q000576",
+    "question": "I'm reviewing an MS advisee's grades after their first semester. They earned two Cs and two C+s. They think the committee can only review them for possible dismissal if they get two Fs. Does this set of grades already trigger that review?",
+    "answer": "Yes. Four grades of C+ or below trigger an Academic Standing Committee review for possible dismissal for an MS student. Two Fs are a separate trigger, not the only one.",
+    "key_points": [
+     "Four grades of C+ or below trigger committee review for possible dismissal for an MS student.",
+     "Two Fs are a separate review trigger."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Accumulating 2 F grades in courses.\n• MS students receiving 4 grades of C+ or below, or PhD students accumulating 3 such grades.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4"
+    ],
+    "topic": "MS Dismissal Review",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000576",
+     "answer": "Yes. Four grades of C+ or below (two Cs and two C+s) for an MS student is a listed trigger for Academic Standing Committee review for possible dismissal. It does not take two Fs. Three such grades would already have triggered probation. Also, the grades likely pull the GPA below the 3.0 MS minimum, which independently triggers probation.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "high",
+     "notes": "The handbook is slightly loose on p.27, which says no more than three grades of C or C+ count toward the degree, with further grades leading to a dismissal recommendation. P.29 is clearer: 4 grades of C+ or below leads to committee review. The two-F trigger is a separate path. The review is a committee review, not an automatic dismissal."
+    },
+    "fact_checker": {
+     "id": "q000576",
+     "my_answer": "Yes. For an MS student, four grades of C+ or below (two Cs and two C+s) is a listed trigger for an Academic Standing Committee review for possible dismissal, separate from the two-F trigger.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook is inconsistent on probation timing. p.27 places students on probation when they exceed the three-C/C+ limit, which would be the 4th such grade, and recommends dismissal on further grades. p.29 triggers probation at 3 such grades. This does not affect the question asked, because p.29 explicitly lists 4 grades of C+ or below as a committee-review trigger for MS students and p.27 does not contradict that review."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000576",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer omits the separate probation trigger at three C+-or-below grades, which is not required for this question but is adjacent and useful for an advisor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:39:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000576",
+   "answer": "Yes. Four grades of C+ or below (two Cs and two C+s) for an MS student is a listed trigger for Academic Standing Committee review for possible dismissal. It does not take two Fs. Three such grades would already have triggered probation. Also, the grades likely pull the GPA below the 3.0 MS minimum, which independently triggers probation.",
+   "pages": [
+    27,
+    29
+   ],
+   "confidence": "high",
+   "notes": "The handbook is slightly loose on p.27, which says no more than three grades of C or C+ count toward the degree, with further grades leading to a dismissal recommendation. P.29 is clearer: 4 grades of C+ or below leads to committee review. The two-F trigger is a separate path. The review is a committee review, not an automatic dismissal."
+  },
+  "fact_checker": {
+   "id": "q000576",
+   "my_answer": "Yes. For an MS student, four grades of C+ or below (two Cs and two C+s) is a listed trigger for an Academic Standing Committee review for possible dismissal, separate from the two-F trigger.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook is inconsistent on probation timing. p.27 places students on probation when they exceed the three-C/C+ limit, which would be the 4th such grade, and recommends dismissal on further grades. p.29 triggers probation at 3 such grades. This does not affect the question asked, because p.29 explicitly lists 4 grades of C+ or below as a committee-review trigger for MS students and p.27 does not contradict that review."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000576",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The reference answer omits the separate probation trigger at three C+-or-below grades, which is not required for this question but is adjacent and useful for an advisor."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Academic standing: committee review for dismissal",
+  "theme": "Whether a set of low grades triggers dismissal review for an MS student, beyond the two-F trigger.",
+  "tests": "Academic Standing Committee review for possible dismissal is triggered by 2 F grades, or by 4 grades of C+ or below for MS students (3 such grades for PhD students). C and C+ grades count as C+ or below.",
+  "skill": "apply a rule to a case",
+  "text": "Academic standing: committee review for dismissal. Whether a set of low grades triggers dismissal review for an MS student, beyond the two-F trigger. Tests: Academic Standing Committee review for possible dismissal is triggered by 2 F grades, or by 4 grades of C+ or below for MS students (3 such grades for PhD students). C and C+ grades count as C+ or below. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000576",
+  "my_answer": "Yes. Under Section 8.4, an MS student receiving 4 grades of C+ or below (two Cs plus two C+s) is a situation requiring Academic Standing Committee review for possible dismissal. Two F grades is a separate, independent trigger.",
+  "pages": [
+   27,
+   29
+  ],
+  "problems": [
+   "Minor tension: p.27 puts an MS student on probation only after exceeding three C/C+ grades and initiates a dismissal recommendation only on further such grades. p.29 says 3 grades trigger probation and 4 trigger committee review. The question asks only about committee review for possible dismissal, which p.29 states directly. A review at 4 grades does not contradict a recommendation at 5, so the answer is unaffected."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

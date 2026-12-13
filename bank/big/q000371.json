@@ -1,0 +1,258 @@
+{
+ "question": "I'm an MS student specializing in Machine Learning with two semesters done and a 3.4 GPA. I got a full-time, 12-week summer job doing sales for a clothing retailer, with no engineering work. Can I get for-credit internship approval for it?",
+ "answer": "No. A for-credit internship must be related to your area of study. A retail sales role with no engineering work is not, so it would not qualify, even though it is full-time and longer than 10 weeks.",
+ "key_points": [
+  "The internship must be related to the student's area of study",
+  "An unrelated retail sales role does not meet that requirement, so it cannot be approved for credit"
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "The internship must be related to the student’s area of study, be full-time, and",
+   "found_pages": [
+    14
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "Internship relevance requirement",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student",
+ "id": "q000371",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:00",
+ "source": {
+  "idea": {
+   "category": "Internship relevance requirement",
+   "theme": "Whether a for-credit internship in a field outside the student's specialization area can be approved.",
+   "tests": "Section 3.5(3) requires that the internship be related to the student's area of study, be full-time, last at least 10 weeks, and be pre-approved by the Graduate Program Office.",
+   "bank_sim": 0.7825
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a for-credit internship in a field outside the student's specialization area can be approved.",
+   "at": "2026-12-12T23:53:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000371",
+    "question": "I'm an MS student specializing in Machine Learning with two semesters done and a 3.4 GPA. I got a full-time, 12-week summer job doing sales for a clothing retailer, with no engineering work. Can I get for-credit internship approval for it?",
+    "answer": "No. A for-credit internship must be related to your area of study, in addition to being full-time, at least 10 weeks long, and pre-approved by the ECE Graduate Program Office. A retail sales role unrelated to your field would not qualify.",
+    "key_points": [
+     "The internship must be related to the student's area of study",
+     "An unrelated sales role does not meet that requirement",
+     "It must also be full-time, at least 10 weeks, and pre-approved before it starts"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "Appendix G.1"
+    ],
+    "topic": "Internship relevance requirement",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000371",
+     "answer": "No. For-credit internships must be related to your area of study, be full-time, last at least 10 weeks, and be pre-approved by the Graduate Program Office before starting. Your job is full-time and 12 weeks and you meet the enrollment and GPA conditions (two semesters done, GPA 3.4 above 3.0), but retail sales with no engineering work is not related to your area of study, so it would not qualify.",
+     "pages": [
+      14,
+      58
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't say who judges 'related to area of study', but presumably the Graduate Program Office does at approval. It also requires being enrolled full-time in the MS program."
+    },
+    "fact_checker": {
+     "id": "q000371",
+     "my_answer": "No. A for-credit internship must be related to your area of study, and a retail sales job with no engineering work does not meet that, even though it is full-time and longer than 10 weeks.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Key point 3 (full-time, at least 10 weeks, pre-approval) is correct but not what decides this scenario. The job already meets full-time and duration, so this point is grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete key point 3. Optionally trim the answer to: 'No. A for-credit internship must be related to your area of study (p.14); a retail sales role with no engineering work is not, so it would not qualify even though it is full-time and over 10 weeks.'"
+    },
+    "quality": {
+     "id": "q000371",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The scenario gives the rule-relevant facts (full-time, 12 weeks, two semesters, GPA 3.4, unrelated job). Difficulty 'easy' is acceptable for a single-rule application."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Deleted key point 3. Full-time, 10-week duration and pre-approval are already met or irrelevant here, so they only added grading noise. Trimmed the answer to the one deciding criterion, relevance to the area of study, and kept a brief note that the job's full-time status and length don't rescue it. Dropped Appendix G.1 from sections because the answer no longer relies on it.",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000371",
+    "question": "I'm an MS student specializing in Machine Learning with two semesters done and a 3.4 GPA. I got a full-time, 12-week summer job doing sales for a clothing retailer, with no engineering work. Can I get for-credit internship approval for it?",
+    "answer": "No. A for-credit internship must be related to your area of study. A retail sales role with no engineering work is not, so it would not qualify, even though it is full-time and longer than 10 weeks.",
+    "key_points": [
+     "The internship must be related to the student's area of study",
+     "An unrelated retail sales role does not meet that requirement, so it cannot be approved for credit"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship relevance requirement",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000371",
+     "answer": "No, not as described. A for-credit internship must be related to the student's area of study (and be full-time, at least 10 weeks, pre-approved by the Graduate Program Office before it starts). A sales job at a clothing retailer with no engineering work is not related to Machine Learning, so it would not qualify. You meet the other criteria (two semesters done, GPA at least 3.0, 12 weeks full-time), but the relatedness requirement fails.",
+     "pages": [
+      14
+     ],
+     "confidence": "high",
+     "notes": "Handbook says 'related to the student's area of study' without defining a threshold; the sales role is clearly outside ECE. Also requires full-time MS enrollment."
+    },
+    "fact_checker": {
+     "id": "q000371",
+     "my_answer": "No: a for-credit internship must be related to the student's area of study (p.14), and a retail sales job with no engineering work is not.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000371",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question spells out 'no engineering work', which makes the answer fairly obvious, though the handbook's relatedness requirement is still needed to justify it.",
+      "The GPA and semester details are satisfied distractors, which is appropriate for a scenario item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:58:04"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000371",
+   "answer": "No, not as described. A for-credit internship must be related to the student's area of study (and be full-time, at least 10 weeks, pre-approved by the Graduate Program Office before it starts). A sales job at a clothing retailer with no engineering work is not related to Machine Learning, so it would not qualify. You meet the other criteria (two semesters done, GPA at least 3.0, 12 weeks full-time), but the relatedness requirement fails.",
+   "pages": [
+    14
+   ],
+   "confidence": "high",
+   "notes": "Handbook says 'related to the student's area of study' without defining a threshold; the sales role is clearly outside ECE. Also requires full-time MS enrollment."
+  },
+  "fact_checker": {
+   "id": "q000371",
+   "my_answer": "No: a for-credit internship must be related to the student's area of study (p.14), and a retail sales job with no engineering work is not.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000371",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question spells out 'no engineering work', which makes the answer fairly obvious, though the handbook's relatedness requirement is still needed to justify it.",
+    "The GPA and semester details are satisfied distractors, which is appropriate for a scenario item."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "For-credit internship eligibility",
+  "theme": "Whether an unrelated full-time retail sales summer job can be approved as a for-credit internship.",
+  "tests": "A for-credit internship must be related to the student's area of study and be full-time (and longer than 10 weeks). An unrelated sales job with no engineering work fails the relatedness requirement.",
+  "skill": "apply a rule to a case",
+  "text": "For-credit internship eligibility. Whether an unrelated full-time retail sales summer job can be approved as a for-credit internship. Tests: A for-credit internship must be related to the student's area of study and be full-time (and longer than 10 weeks). An unrelated sales job with no engineering work fails the relatedness requirement. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000371",
+  "my_answer": "No. A for-credit internship must be related to your area of study, be full-time, last at least 10 weeks, and be pre-approved. You meet the two-semester and 3.0 GPA eligibility rules, and the job is full-time and 12 weeks long. But a retail sales job with no engineering work is not related to Machine Learning or ECE, so it cannot be approved.",
+  "pages": [
+   14,
+   58
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,523 @@
+{
+ "question": "I'm a pre-qualifying PhD student in Machine Learning. I've finished three of my four qual core courses with good grades and my math elective with an A, but the fourth core course is still an Incomplete because I owe the instructor a final project. Can I submit my qualifying exam application now?",
+ "answer": "Not yet. In Machine Learning you become eligible only after completing four core courses with a collective GPA of at least 3.75, plus a math elective with B+ or higher. An Incomplete is not a completed course and has no grade, so your fourth core course doesn't yet count toward the four-course requirement or the 3.75 GPA. Your application must show how these prerequisites have been met, so finish the course first.",
+ "key_points": [
+  "Eligibility requires completing four core courses with a collective GPA of at least 3.75 plus a math elective with B+ or higher",
+  "An Incomplete is not a completed course and does not count toward the four-course requirement"
+ ],
+ "evidence": [
+  {
+   "page": 20,
+   "quote": "After fulfilling the mandatory coursework and achieving the required minimum GPA for their specialization, PhD students are eligible for the PhD Qualifying Exam.",
+   "found_pages": [
+    20
+   ]
+  },
+  {
+   "page": 47,
+   "quote": "students are required to complete 4 Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+ or higher from the provided lists.",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+   ]
+  },
+  {
+   "page": 21,
+   "quote": "This application should clearly indicate the selected research specialization for the exam and outline how the associated coursework prerequisites have been met.",
+   "found_pages": [
+    21
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "4.2",
+  "4.2.1",
+  "Appendix C.5"
+ ],
+ "topic": "Incomplete in qualifying coursework",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "pre-qualifying PhD student",
+ "id": "q000381",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:00",
+ "source": {
+  "idea": {
+   "category": "PhD qualifying exam coursework: Incomplete grade in a required course",
+   "theme": "Whether a required qualifying-exam course that is still an Incomplete counts toward eligibility.",
+   "tests": "Qualifying-exam eligibility requires completing the five specialization courses with specified GPA and grade thresholds, while an Incomplete grade blocks TA/GA/Fellowship support and graduation; the handbook does not say how an outstanding Incomplete in a qualifying course is treated for eligibility.",
+   "bank_sim": 0.8047
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a required qualifying-exam course that is still an Incomplete counts toward eligibility.",
+   "at": "2026-12-12T23:53:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000381",
+    "question": "I'm a pre-qualifying PhD student in Machine Learning. One of my four qual core courses is still an Incomplete because I owe the instructor a final project. I'd like to submit my qualifying exam application this semester. Does an Incomplete in a required course still count toward my eligibility?",
+    "answer": "The handbook doesn't say. It requires the five specialization courses to be completed, with a 3.75 combined GPA on the four core/restricted courses, and it says students with Incompletes can't get TA/GA/Fellowship support. It doesn't say how an outstanding Incomplete in a qualifying course is treated for exam eligibility. Ask the ECE Graduate Program Office or Graduate Director.",
+    "key_points": [
+     "The handbook does not specify whether an Incomplete in a required qualifying-exam course counts toward eligibility",
+     "Eligibility requires completing the five courses with a 3.75 combined GPA on the four core/restricted courses",
+     "Direct the student to the ECE Graduate Program Office or Graduate Director"
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Out of these, four courses must be from the core and restricted elective lists, ensuring a combined minimum GPA of 3.75.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "8.2"
+    ],
+    "topic": "Incomplete in qualifying coursework",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000381",
+     "answer": "No, you cannot count on it. Eligibility requires completing the mandatory coursework with the required grades (4 core/restricted courses with a combined GPA of at least 3.75, plus a math elective with B+ or higher). An Incomplete has no grade yet, so the requirement is not met until it is resolved and the final grade lets you reach the 3.75 combined GPA. Resolve the IN soon: it must be cleared within one semester, otherwise it can convert to a Permanent Incomplete. Students with IN grades are also ineligible for TA/GA/fellowship support.",
+     "pages": [
+      19,
+      20,
+      21,
+      28
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says outright whether an Incomplete counts toward qual eligibility; this is inferred from the requirement for completed coursework with a GPA threshold. Also, the question says 'four qual core courses', but ML (Appendix C.5) requires 4 core courses plus 1 math elective, so the math elective is a fifth course. Whether the qual application can be submitted while the IN is pending is not addressed."
+    },
+    "fact_checker": {
+     "id": "q000381",
+     "my_answer": "No, not until it is resolved: qualifying-exam eligibility requires completing the five courses and meeting the 3.75 combined GPA (plus B+ in the math elective), and a course still graded IN has no grade toward either.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [
+      "Framing the item as 'unanswerable' is debatable. Sec. 4.2 (p.20) requires students 'to complete a set of five courses specific to their specialization, meeting the stipulated GPA/grade criteria'. Sec. 4.2.1 (p.20) makes students eligible only 'After fulfilling the mandatory coursework and achieving the required minimum GPA'. The application must 'outline how the associated coursework prerequisites have been met' (p.21). An IN course is not completed and has no grade, so the handbook does support a 'not yet' answer. The blind solver reached that answer.",
+      "The sentence about TA/GA/Fellowship ineligibility for IN grades (p.28) does not answer the question and should be removed."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The question says 'four qual core courses', but C.5 (p.47) requires 4 core courses plus 1 math elective with B+ or higher. The question is consistent with this, but the answer should not imply the math elective is optional."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1) Change question_type to 'direct'. 2) Answer: 'Not until it's resolved. You become eligible for the qualifying exam only after completing the mandatory coursework and achieving the required GPA (four core courses with a combined GPA of at least 3.75, plus a math elective with B+ or higher). An Incomplete isn't a completed grade, so it can't yet satisfy the requirement. Resolve the IN first (within one semester), then apply.' 3) Key points: (a) eligibility requires completed coursework meeting the 3.75 combined GPA and B+ math elective; (b) an IN course does not yet satisfy this, so resolve it before applying. 4) Replace the p.28 TA/GA quote with p.20 quotes: 'After fulfilling the mandatory coursework and achieving the required minimum GPA for their specialization, PhD students are eligible for the PhD Qualifying Exam' and 'students are required to complete a set of five courses specific to their specialization, meeting the stipulated GPA/grade criteria'. Optionally add the p.28 quote 'Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original semester.' The alternative is to reject the item if an unanswerable item is wanted, because the handbook's coursework-completion wording makes the 'handbook doesn't say' framing unsound."
+    },
+    "quality": {
+     "id": "q000381",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook is silent on whether an outstanding Incomplete counts toward qualifying-exam eligibility, so the unanswerable label is correct. Key point 2 restates eligibility criteria, which is useful context but goes slightly beyond the question, and the answer's TA/GA sentence is extra."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reclassified from 'unanswerable' to 'direct'. Sections 4.2 and 4.2.1 make eligibility depend on completing the courses and meeting the GPA criteria, so an unresolved IN does not count yet. Rewrote the answer and key points to match and to state that the math elective (B+) is required. Removed the irrelevant TA/GA Incomplete evidence and added the p.20 completion/eligibility quotes.",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000381",
+    "question": "I'm a pre-qualifying PhD student in Machine Learning. One of my four qual core courses is still an Incomplete because I owe the instructor a final project. I'd like to submit my qualifying exam application this semester. Does an Incomplete in a required course still count toward my eligibility?",
+    "answer": "No, not until it's resolved. You become eligible for the qualifying exam only after completing the mandatory coursework and meeting the grade criteria: four core courses with a combined GPA of at least 3.75, plus one math elective with B+ or higher. A course still graded Incomplete isn't completed and has no grade, so it can't satisfy the requirement yet. Resolve the Incomplete first, then apply.",
+    "key_points": [
+     "Eligibility requires completed coursework: four core courses with a combined GPA of at least 3.75 plus a math elective with B+ or higher",
+     "An Incomplete course does not yet satisfy the requirement; it must be resolved before the student is eligible"
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "After fulfilling the mandatory coursework and achieving the required minimum GPA for their specialization, PhD students are eligible for the PhD Qualifying Exam.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 20,
+      "quote": "students are required to complete a set of five courses specific to their specialization, meeting the stipulated GPA/grade criteria",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Out of these, four courses must be from the core and restricted elective lists, ensuring a combined minimum GPA of 3.75.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "4.2",
+     "4.2.1",
+     "Appendix C.5"
+    ],
+    "topic": "Incomplete in qualifying coursework",
+    "question_type": "direct",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000381",
+     "answer": "The handbook does not say directly whether an Incomplete counts, but it almost certainly does not. Eligibility requires completing the four core courses with a combined GPA of at least 3.75 (plus a math elective with B+ or higher), and an Incomplete has no grade to count. Also, students with IN grades are not eligible for TA/GA/Fellowship support or for-credit internships and practical training. Resolve the Incomplete first, then apply, since the application must show how the coursework prerequisites were met.",
+     "pages": [
+      19,
+      21,
+      28,
+      47
+     ],
+     "confidence": "medium",
+     "notes": "Handbook is silent on whether an IN counts toward qual eligibility; this is an inference from the requirement that courses be completed with a GPA. Also, the question says 'four qual core courses', but for Machine Learning the requirement is 4 core courses plus 1 math elective (5 total). An Incomplete must be resolved within one semester. Confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000381",
+     "my_answer": "No. Qualifying-exam eligibility comes only after completing the mandatory coursework and meeting the grade criteria (4 core courses with a combined GPA ≥3.75 plus 1 math elective with B+ or higher for ML, pp.20, 47), so an unresolved Incomplete cannot yet count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Minor: the handbook never explicitly addresses Incompletes and qual eligibility. The conclusion is a sound inference from 'After fulfilling the mandatory coursework and achieving the required minimum GPA' (p.20) and 'complete a set of five courses' (p.20), rather than a direct statement. This affects the 'direct' question_type label, not the correctness of the answer."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000381",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Labeled 'direct', but it requires applying the Section 4.2.1 eligibility rule to a specific situation, which is a scenario.",
+      "The handbook never explicitly says an Incomplete bars qualifying-exam eligibility. The answer infers this from the requirement that mandatory coursework be completed with grades. Key point 2 is an inference presented as a handbook rule.",
+      "Section 8.2 (an IN must be resolved within one semester) is the handbook basis for resolving the Incomplete, but the answer does not cite it."
+     ],
+     "verdict": "revise",
+     "fix": "Change question_type to scenario. Revise the answer to: 'Not yet. The handbook requires completing the mandatory coursework (four core courses with a combined GPA of at least 3.75, plus a B+ or higher math elective) before eligibility. The handbook does not address Incomplete grades for qualifying-exam eligibility directly, but Section 8.2 requires an IN to be resolved within one semester, so resolve it first.' Reword key point 2 to say the mandatory coursework must be completed and the IN resolved under Section 8.2.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed question_type to scenario. The answer now says outright that the handbook does not address Incompletes for qualifying-exam eligibility directly. I added the Section 8.2 rule on resolving an IN and its evidence. Key point 2 now presents the conclusion as following from the completion requirement plus 8.2, not as an explicit handbook rule. I also added Appendix C.5 evidence for the ",
+   "at": "2026-12-12T23:58:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:59:27",
+   "version": {
+    "id": "q000381",
+    "question": "I'm a pre-qualifying PhD student in Machine Learning. One of my four qual core courses is still an Incomplete because I owe the instructor a final project. I'd like to submit my qualifying exam application this semester. Does an Incomplete in a required course still count toward my eligibility?",
+    "answer": "Not yet. You become eligible only after completing the mandatory coursework: four Machine Learning core courses with a collective GPA of at least 3.75, plus a math elective with B+ or higher. The handbook doesn't address Incompletes for qual eligibility directly. However, an IN course isn't completed and has no grade to count toward that GPA. Section 8.2 also requires an IN to be resolved within one semester. Resolve it first, then apply.",
+    "key_points": [
+     "Eligibility requires completing four core courses with a collective GPA of at least 3.75 plus a math elective with B+ or higher",
+     "The Incomplete course must be resolved (completed with a grade) before it can count toward eligibility; Section 8.2 requires an IN to be resolved within one semester"
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "After fulfilling the mandatory coursework and achieving the required minimum GPA for their specialization, PhD students are eligible for the PhD Qualifying Exam.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 47,
+      "quote": "students are required to complete 4 Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+ or higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original semester.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "4.2",
+     "4.2.1",
+     "8.2",
+     "Appendix C.5"
+    ],
+    "topic": "Incomplete in qualifying coursework",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000381",
+     "answer": "No. The handbook requires the mandatory coursework to be completed with the stated grade criteria (4 core courses with combined GPA of at least 3.75, plus a math elective with B+ or better) before applying for the qualifying exam. An Incomplete has no grade, so it cannot satisfy that requirement. Resolve it first, within one semester of the original semester, or it becomes a Permanent Incomplete.",
+     "pages": [
+      19,
+      20,
+      21,
+      28
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly state whether an Incomplete counts toward qual eligibility; this is inferred from the requirement to have completed the courses with a grade/GPA. Also, Appendix C.5 Machine Learning lists 4 core courses plus 1 math elective; the question's 'four qual core courses' fits that. Incompletes also make a student ineligible for TA/GA/fellowship support."
+    },
+    "fact_checker": {
+     "id": "q000381",
+     "my_answer": "Not yet: you are eligible only after completing the four ML core courses with a collective GPA of at least 3.75 plus a math elective with B+ or higher, and a course still at IN is not completed and has no grade, so resolve it before applying.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The Section 8.2 one-semester resolution deadline (p.28) is correct but extraneous: the question asks only whether an IN counts toward qual eligibility."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the sentence 'Section 8.2 also requires an IN to be resolved within one semester.' from the answer. Rewrite key point 2 as: 'The Incomplete course must be resolved (completed with a grade) before it can count toward eligibility.' Remove the p.28 evidence quote. Optionally add the p.21 quote 'This application should clearly indicate the selected research specialization for the exam and outline how the associated coursework prerequisites have been met.'"
+    },
+    "quality": {
+     "id": "q000381",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question asks whether an Incomplete 'still counts,' but the answer opens with 'Not yet' and then says the handbook does not address Incompletes for qualifying-exam eligibility. The reference therefore rests on inference, not a gradeable rule.",
+      "Key point 2 ('must be resolved before it can count') is not stated in the handbook. Section 8.2 is cited but not needed to answer the question as asked.",
+      "It is unclear whether the student may apply now and resolve the IN later in the same semester, so the answer's 'Resolve it first, then apply' is not fully supported."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite as a direct eligibility scenario. Keep the Machine Learning specialization. State that three of the four required core courses are completed with a qualifying GPA and the fourth is an Incomplete. Ask whether the student can submit the qualifying exam application now. Reference answer: eligibility requires completing four core courses with a collective GPA of at least 3.75 plus a math elective with B+ or higher (Section 4.1 and Appendix C.5). An Incomplete has no grade, so the four-course requirement is not yet met. Remove the Section 8.2 key point and the statement that the handbook does not address Incompletes. Key point 2 should read: 'An Incomplete is not a completed course and does not count toward the four-course requirement.'",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reframed the question as a direct eligibility scenario: three ML core courses done, the fourth is an Incomplete, math elective done, applying now. Removed the Section 8.2 resolution-deadline sentence, its key point and the p.28 evidence because they were extraneous. Removed the hedge that the handbook doesn't address Incompletes. Rewrote key point 2 as the reviewer specified. Added the p.",
+   "at": "2026-12-12T23:59:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T00:00:20",
+   "version": {
+    "id": "q000381",
+    "question": "I'm a pre-qualifying PhD student in Machine Learning. I've finished three of my four qual core courses with good grades and my math elective with an A, but the fourth core course is still an Incomplete because I owe the instructor a final project. Can I submit my qualifying exam application now?",
+    "answer": "Not yet. In Machine Learning you become eligible only after completing four core courses with a collective GPA of at least 3.75, plus a math elective with B+ or higher. An Incomplete is not a completed course and has no grade, so your fourth core course doesn't yet count toward the four-course requirement or the 3.75 GPA. Your application must show how these prerequisites have been met, so finish the course first.",
+    "key_points": [
+     "Eligibility requires completing four core courses with a collective GPA of at least 3.75 plus a math elective with B+ or higher",
+     "An Incomplete is not a completed course and does not count toward the four-course requirement"
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "After fulfilling the mandatory coursework and achieving the required minimum GPA for their specialization, PhD students are eligible for the PhD Qualifying Exam.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 47,
+      "quote": "students are required to complete 4 Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+ or higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     },
+     {
+      "page": 21,
+      "quote": "This application should clearly indicate the selected research specialization for the exam and outline how the associated coursework prerequisites have been met.",
+      "found_pages": [
+       21
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "4.2",
+     "4.2.1",
+     "Appendix C.5"
+    ],
+    "topic": "Incomplete in qualifying coursework",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000381",
+     "answer": "The handbook does not explicitly say, but you most likely cannot yet. Eligibility requires completing the mandatory coursework (4 core courses with a combined GPA of at least 3.75, plus a math elective with B+ or higher). An Incomplete has no grade, so the fourth core course is not yet completed and the GPA cannot be computed. Resolve the IN first (within one semester of the original term, or it can become a Permanent Incomplete). Confirm with the Graduate Program Office whether an application can be filed in advance. Also, INs make you ineligible for TA/GA/fellowship support, and the handbook notes ML's coursework requirement is 4 core + 1 math elective.",
+     "pages": [
+      19,
+      20,
+      21,
+      28,
+      47,
+      48
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never states directly whether a course with an IN counts toward qual eligibility or can be listed on the application. This is an inference from 'after fulfilling the mandatory coursework and achieving the required minimum GPA'. The application must indicate how prerequisites have been met (p.21). Also note Appendix C.5 ML lists only core courses and a math list (no restricted elective list), consistent with 4 core + 1 math."
+    },
+    "fact_checker": {
+     "id": "q000381",
+     "my_answer": "Not yet: ML qual eligibility requires completing 4 core courses with a collective GPA of at least 3.75 plus a math elective at B+ or higher, and an Incomplete core course is neither completed nor graded, so the prerequisites aren't met and the application can't show they have been.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook never says outright how an IN counts for qual eligibility. The answer's conclusion is a direct, well-grounded reading of p.20 ('After fulfilling the mandatory coursework and achieving the required minimum GPA') and p.21 (the application must 'outline how the associated coursework prerequisites have been met'). The solver reaches the same substantive answer, just with more hedging. ML (C.5) has no restricted elective list, so '4 core + 1 math' is correct."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000381",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The handbook does not state explicitly that an Incomplete-grade course is excluded from qualifying-exam eligibility. The 'not yet' verdict follows from the completed-coursework and GPA prerequisites in Appendix C and Section 4.2.1, so it is a sound inference, but the second key point is a reasoned inference rather than a quoted rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T00:00:20"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000381",
+   "answer": "The handbook does not explicitly say, but you most likely cannot yet. Eligibility requires completing the mandatory coursework (4 core courses with a combined GPA of at least 3.75, plus a math elective with B+ or higher). An Incomplete has no grade, so the fourth core course is not yet completed and the GPA cannot be computed. Resolve the IN first (within one semester of the original term, or it can become a Permanent Incomplete). Confirm with the Graduate Program Office whether an application can be filed in advance. Also, INs make you ineligible for TA/GA/fellowship support, and the handbook notes ML's coursework requirement is 4 core + 1 math elective.",
+   "pages": [
+    19,
+    20,
+    21,
+    28,
+    47,
+    48
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never states directly whether a course with an IN counts toward qual eligibility or can be listed on the application. This is an inference from 'after fulfilling the mandatory coursework and achieving the required minimum GPA'. The application must indicate how prerequisites have been met (p.21). Also note Appendix C.5 ML lists only core courses and a math list (no restricted elective list), consistent with 4 core + 1 math."
+  },
+  "fact_checker": {
+   "id": "q000381",
+   "my_answer": "Not yet: ML qual eligibility requires completing 4 core courses with a collective GPA of at least 3.75 plus a math elective at B+ or higher, and an Incomplete core course is neither completed nor graded, so the prerequisites aren't met and the application can't show they have been.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook never says outright how an IN counts for qual eligibility. The answer's conclusion is a direct, well-grounded reading of p.20 ('After fulfilling the mandatory coursework and achieving the required minimum GPA') and p.21 (the application must 'outline how the associated coursework prerequisites have been met'). The solver reaches the same substantive answer, just with more hedging. ML (C.5) has no restricted elective list, so '4 core + 1 math' is correct."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000381",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The handbook does not state explicitly that an Incomplete-grade course is excluded from qualifying-exam eligibility. The 'not yet' verdict follows from the completed-coursework and GPA prerequisites in Appendix C and Section 4.2.1, so it is a sound inference, but the second key point is a reasoned inference rather than a quoted rule."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam eligibility, Machine Learning",
+  "theme": "Whether a student with an Incomplete in one of the four required core courses can apply for the qualifying exam.",
+  "tests": "Machine Learning specialization requires four core courses with collective GPA at least 3.75 plus one math elective with B+ or higher before qualifying exam eligibility. An Incomplete is not a completed course and does not count. The application must show how prerequisites were met.",
+  "skill": "apply a rule to a case",
+  "text": "PhD qualifying exam eligibility, Machine Learning. Whether a student with an Incomplete in one of the four required core courses can apply for the qualifying exam. Tests: Machine Learning specialization requires four core courses with collective GPA at least 3.75 plus one math elective with B+ or higher before qualifying exam eligibility. An Incomplete is not a completed course and does not count. The application must show how prerequisites were met. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000381",
+  "my_answer": "Not yet. Machine Learning (C.5) requires completing 4 core courses with a collective GPA of at least 3.75, plus 1 math elective with B+ or higher. Students become eligible for the exam only after fulfilling this coursework and GPA. An Incomplete is not a completed course and has no grade to count toward the 3.75 GPA. The application must also outline how the prerequisites have been met. Resolve the Incomplete first.",
+  "pages": [
+   20,
+   21,
+   47
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

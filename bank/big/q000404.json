@@ -1,0 +1,442 @@
+{
+ "question": "I'm an MS thesis-option student. I've finished every required course but I'm still doing my thesis research on campus. Can I just go on Matriculation Continued status next semester, or what do I have to register for?",
+ "answer": "No. MS students who have completed all course requirements can use Matriculation Continued while finishing the MS Technical Paper. The handbook makes an exception for students engaged in on-campus thesis research: they should register for at least one research credit instead.",
+ "key_points": [
+  "Matriculation Continued is not the route for an MS student doing on-campus thesis research (stated exception)",
+  "Should register for at least one research credit"
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "MS degree students who have completed all course requirements but have yet to finish their MS Technical Paper can register under this status.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "The exception is if they are engaged in on-campus thesis research; in this case, they should register for at least one research credit.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.1"
+ ],
+ "topic": "Registration after coursework, thesis",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS thesis-option student",
+ "id": "q000404",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:18",
+ "source": {
+  "idea": {
+   "category": "MS thesis student registration after coursework",
+   "theme": "What registration an MS thesis-option student must maintain after completing all coursework and while doing on-campus thesis research.",
+   "tests": "Section 12.1 says MS students who have finished coursework but not the technical paper may use Matriculation Continued, with the exception that students doing on-campus thesis research must register for at least one research credit.",
+   "bank_sim": 0.8413
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: What registration an MS thesis-option student must maintain after completing all coursework and while doing on-campus th",
+   "at": "2026-12-12T23:53:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000404",
+    "question": "I'm an MS thesis-option student. I've finished every required course but I'm still doing my thesis research on campus. Can I just go on Matriculation Continued status next semester, or what do I have to register for?",
+    "answer": "No. Because you're doing on-campus thesis research, you should register for at least one research credit rather than use Matriculation Continued status. That status for students who've finished coursework is aimed at those who still owe the MS Technical Paper, with the on-campus thesis research exception.",
+    "key_points": [
+     "On-campus thesis researchers should register for at least one research credit",
+     "Matriculation Continued is not the option for students engaged in on-campus thesis research"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "in this case, they should register for at least one research credit.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "MS degree students who have completed all course requirements but have yet to finish their MS",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.1"
+    ],
+    "topic": "Registration after coursework, thesis",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS thesis-option student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000404",
+     "answer": "No, not if you are doing thesis research on campus. Matriculation Continued is available to MS students who have finished all course requirements but not their MS Technical Paper (non-thesis), and the handbook carves out an exception for students engaged in on-campus thesis research: they should instead register for at least one research credit (16:332:701 or 702, Research in Electrical Engineering). So register for at least 1 research credit next semester.",
+     "pages": [
+      31,
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'at least one research credit' without naming the course code in Section 12.1; the 701/702 codes come from the thesis/research credit descriptions elsewhere (pp. 12, 18, 28). It does not address thesis students doing research off campus, so that case is unclear; the exception only mentions on-campus thesis research. Also, the thesis option requires 6 research credits in total (p. 10). International students must still meet full-time/RCL rules (pp. 29, 60); research credits count toward full-time load (p. 28)."
+    },
+    "fact_checker": {
+     "id": "q000404",
+     "my_answer": "No. Matriculation Continued covers MS students who have finished coursework but still owe the Technical Paper; students doing on-campus thesis research should instead register for at least one research credit (p.32).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The third sentence, 'That status for students who've finished coursework is aimed at those who still owe the MS Technical Paper, with the on-campus thesis research exception,' is garbled and hard to parse. Its substance is correct (p.32), but it could confuse graders."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the third sentence with: 'The handbook lets MS students who have finished all coursework but still owe the MS Technical Paper use Matriculation Continued, except those engaged in on-campus thesis research, who should register for at least one research credit.' Keep the key points as they are."
+    },
+    "quality": {
+     "id": "q000404",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question's framing ('Can I just go on Matriculation Continued') mildly signals that the answer is no, but this is a natural question and not a giveaway."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the garbled third sentence of the answer with the reviewer's clearer wording. Swapped the first evidence quote for the fuller verbatim sentence that states the on-campus thesis research exception. Question and key points are unchanged.",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000404",
+    "question": "I'm an MS thesis-option student. I've finished every required course but I'm still doing my thesis research on campus. Can I just go on Matriculation Continued status next semester, or what do I have to register for?",
+    "answer": "No. Because you're doing on-campus thesis research, you should register for at least one research credit instead of using Matriculation Continued status. The handbook lets MS students who have finished all coursework but still owe the MS Technical Paper use Matriculation Continued. It makes an exception for those engaged in on-campus thesis research, who should register for at least one research credit.",
+    "key_points": [
+     "On-campus thesis researchers should register for at least one research credit",
+     "Matriculation Continued is not the option for students engaged in on-campus thesis research"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "The exception is if they are engaged in on-campus thesis research; in this case, they should register for at least one research credit.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "MS degree students who have completed all course requirements but have yet to finish their MS",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.1"
+    ],
+    "topic": "Registration after coursework, thesis",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS thesis-option student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000404",
+     "answer": "No, not Matriculation Continued. The exception for MS students who have finished all course requirements applies to those who haven't finished the Technical Paper, and it explicitly excludes students engaged in on-campus thesis research. You should register for at least one research credit (16:332:701/702).",
+     "pages": [
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'at least one research credit' without naming the course code in section 12.1; 701/702 are the thesis research codes elsewhere (pp.12, 28). Thesis option needs 6 research credits in total."
+    },
+    "fact_checker": {
+     "id": "q000404",
+     "my_answer": "No. MS students engaged in on-campus thesis research are the stated exception to Matriculation Continued and should register for at least one research credit.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000404",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The handbook's Matriculation Continued exception concerns MS students who have finished coursework but still owe the MS Technical Paper. A thesis-option student has no technical paper, so the scenario does not cleanly fit the rule the answer relies on.",
+      "The answer's second sentence ('The handbook lets MS students who have finished all coursework but still owe the MS Technical Paper use Matriculation Continued...') is confusing for a thesis student and repeats the point of the first sentence.",
+      "Key point 2 ('Matriculation Continued is not the option...') goes slightly beyond what the handbook says for thesis students. It is an inference, not an explicit rule."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the question, but replace the answer with a direct version: 'No. Matriculation Continued is for MS students who have finished their coursework but still owe the MS Technical Paper. Students doing on-campus thesis research should instead register for at least one research credit.' Revise key point 2 to: 'On-campus thesis research requires at least one research credit rather than Matriculation Continued status.' Optionally, change the question to say the student has finished coursework and is doing on-campus thesis research for a degree whose technical paper is still pending, but that would turn it into a different scenario.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the confusing, repetitive answer with the reviewer's direct version. It now states that Matriculation Continued covers coursework-complete MS students who still owe the Technical Paper, and that on-campus thesis researchers should register for at least one research credit. Revised key point 2 to match the handbook's wording. Replaced the truncated evidence quote with the full sen",
+   "at": "2026-12-12T23:58:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:59:27",
+   "version": {
+    "id": "q000404",
+    "question": "I'm an MS thesis-option student. I've finished every required course but I'm still doing my thesis research on campus. Can I just go on Matriculation Continued status next semester, or what do I have to register for?",
+    "answer": "No. Matriculation Continued is for MS students who have finished their coursework but still owe the MS Technical Paper. Students doing on-campus thesis research should instead register for at least one research credit.",
+    "key_points": [
+     "On-campus thesis researchers should register for at least one research credit",
+     "On-campus thesis research requires at least one research credit rather than Matriculation Continued status"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "MS degree students who have completed all course requirements but have yet to finish their MS Technical Paper can register under this status.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "The exception is if they are engaged in on-campus thesis research; in this case, they should register for at least one research credit.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.1"
+    ],
+    "topic": "Registration after coursework, thesis",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS thesis-option student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000404",
+     "answer": "No. MS students who have completed all course requirements can use Matriculation Continued status (typically while finishing the Technical Paper), but the exception is students engaged in on-campus thesis research: they should register for at least one research credit (16:332:701/702 Research in ECE) instead.",
+     "pages": [
+      31,
+      32
+     ],
+     "confidence": "high",
+     "notes": "International students would still need to consider the 9-credit full-time rule or an approved Reduced Credit Load; the question did not state visa status."
+    },
+    "fact_checker": {
+     "id": "q000404",
+     "my_answer": "No. Completed-coursework MS students may use Matriculation Continued while finishing the Technical Paper, but students doing on-campus thesis research are the stated exception and should register for at least one research credit instead.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference says 'Matriculation Continued is for MS students who have finished their coursework but still owe the MS Technical Paper'. This makes the status sound exclusive to that group. On p.31-32 the status is 'ordinarily' for a brief hiatus, and the Technical Paper case is one of the 'specific scenarios where it can also be applied'.",
+      "The two key points are redundant: both say on-campus thesis researchers need at least one research credit. Neither covers the Matriculation Continued side of the answer."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the answer's second sentence with: 'MS students who have completed all course requirements can use Matriculation Continued while finishing the MS Technical Paper, but the handbook makes an exception for those engaged in on-campus thesis research: they should register for at least one research credit.' Replace the key points with: (1) 'Matriculation Continued is not the route for an MS student doing on-campus thesis research (stated exception, p.32)'; (2) 'Should register for at least one research credit each semester of on-campus thesis research.'"
+    },
+    "quality": {
+     "id": "q000404",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The two key points restate the same requirement (on-campus thesis researchers register for at least one research credit), so they are redundant rather than atomic and separately necessary.",
+      "The answer's explanation of what Matriculation Continued is for goes slightly beyond what was asked, though it is accurate to Section 12.1."
+     ],
+     "verdict": "revise",
+     "fix": "Merge the two key points into one: 'MS thesis-option students doing on-campus thesis research must register for at least one research credit instead of Matriculation Continued.' Optionally trim the answer's first clause about Matriculation Continued so the reference stays focused on the asked question.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Rewrote the answer so Matriculation Continued no longer reads as reserved only for students owing the Technical Paper. The handbook describes that use as one of the specific scenarios where the status 'can also be applied', with on-campus thesis research as the stated exception. Replaced the two redundant key points with two distinct ones: one for each half of the question (eligibility fo",
+   "at": "2026-12-12T23:59:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T00:00:20",
+   "version": {
+    "id": "q000404",
+    "question": "I'm an MS thesis-option student. I've finished every required course but I'm still doing my thesis research on campus. Can I just go on Matriculation Continued status next semester, or what do I have to register for?",
+    "answer": "No. MS students who have completed all course requirements can use Matriculation Continued while finishing the MS Technical Paper. The handbook makes an exception for students engaged in on-campus thesis research: they should register for at least one research credit instead.",
+    "key_points": [
+     "Matriculation Continued is not the route for an MS student doing on-campus thesis research (stated exception)",
+     "Should register for at least one research credit"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "MS degree students who have completed all course requirements but have yet to finish their MS Technical Paper can register under this status.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "The exception is if they are engaged in on-campus thesis research; in this case, they should register for at least one research credit.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.1"
+    ],
+    "topic": "Registration after coursework, thesis",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS thesis-option student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000404",
+     "answer": "No. MS students who have completed all course requirements but not the technical paper may use Matriculation Continued, but the exception is students engaged in on-campus thesis research: they should register for at least one research credit. So as a thesis-option student doing on-campus research, register for at least 1 credit of research (16:332:701/702).",
+     "pages": [
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook's wording is about 'MS Technical Paper' students for the general rule and carves out on-campus thesis research. It doesn't say what applies to thesis students doing off-campus research. Full-time status (9 credits) is waived only in the final term when all course requirements are met (p.29), and international students may need an RCL (p.60). Thesis research credits are 701/702 and don't count to ECE residency (p.12)."
+    },
+    "fact_checker": {
+     "id": "q000404",
+     "my_answer": "No: Matriculation Continued is for MS students finishing only the Technical Paper, and students engaged in on-campus thesis research should instead register for at least one research credit (p.32).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor: the 9-credit full-time rule (p.29) waives the full load only in the final term. Whether one credit preserves full-time status in a non-final term is a separate question that was not asked. The handbook's CPT section (p.59) also treats 1-credit registration as standard for thesis students who have finished coursework, so there is no material conflict."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000404",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook's Matriculation Continued exception is worded inside the bullet for Technical Paper students, so its application to thesis-option students is an interpretation, though the most natural reading. The answer is faithful to the text, and the question is realistic and tests a specific exception. Section 3.3 is consistent with the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T00:00:20"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000404",
+   "answer": "No. MS students who have completed all course requirements but not the technical paper may use Matriculation Continued, but the exception is students engaged in on-campus thesis research: they should register for at least one research credit. So as a thesis-option student doing on-campus research, register for at least 1 credit of research (16:332:701/702).",
+   "pages": [
+    32
+   ],
+   "confidence": "high",
+   "notes": "The handbook's wording is about 'MS Technical Paper' students for the general rule and carves out on-campus thesis research. It doesn't say what applies to thesis students doing off-campus research. Full-time status (9 credits) is waived only in the final term when all course requirements are met (p.29), and international students may need an RCL (p.60). Thesis research credits are 701/702 and don't count to ECE residency (p.12)."
+  },
+  "fact_checker": {
+   "id": "q000404",
+   "my_answer": "No: Matriculation Continued is for MS students finishing only the Technical Paper, and students engaged in on-campus thesis research should instead register for at least one research credit (p.32).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor: the 9-credit full-time rule (p.29) waives the full load only in the final term. Whether one credit preserves full-time status in a non-final term is a separate question that was not asked. The handbook's CPT section (p.59) also treats 1-credit registration as standard for thesis students who have finished coursework, so there is no material conflict."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000404",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook's Matriculation Continued exception is worded inside the bullet for Technical Paper students, so its application to thesis-option students is an interpretation, though the most natural reading. The answer is faithful to the text, and the question is realistic and tests a specific exception. Section 3.3 is consistent with the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Matriculation Continued registration status",
+  "theme": "Whether an MS thesis student who finished coursework but is doing on-campus research may use Matriculation Continued.",
+  "tests": "Matriculation Continued is for MS students who completed all course requirements but not the MS Technical Paper. Exception: students engaged in on-campus thesis research must instead register for at least one research credit.",
+  "skill": "apply a rule and exception to a case",
+  "text": "Matriculation Continued registration status. Whether an MS thesis student who finished coursework but is doing on-campus research may use Matriculation Continued. Tests: Matriculation Continued is for MS students who completed all course requirements but not the MS Technical Paper. Exception: students engaged in on-campus thesis research must instead register for at least one research credit. Skill: apply a rule and exception to a case."
+ },
+ "audit": {
+  "id": "q000404",
+  "my_answer": "No. Matriculation Continued is available to MS students who have finished all course requirements but are still completing the MS Technical Paper. The handbook makes an exception for students engaged in on-campus thesis research: they should register for at least one research credit instead (p.32).",
+  "pages": [
+   31,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

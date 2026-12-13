@@ -1,0 +1,284 @@
+{
+ "question": "I’m on the School of Graduate Studies faculty, and a doctoral student whose work I know is defending her ECE proposal. I’m not on her proposal committee. May I attend, and how many non-approval votes can her proposal defense receive and still succeed?",
+ "answer": "Yes, you may attend. The proposal defense is not open to the general public, but SGS faculty are invited. For the defense to succeed, at most one non-approval vote is permitted.",
+ "key_points": [
+  "SGS faculty are invited to attend the proposal defense.",
+  "A successful proposal defense permits at most one non-approval vote."
+ ],
+ "evidence": [
+  {
+   "page": 23,
+   "quote": "While these defenses are not open to the\ngeneral public, faculty members from the Rutgers School of Graduate Studies are invited to attend.",
+   "found_pages": [
+    23
+   ]
+  },
+  {
+   "page": 23,
+   "quote": "It is crucial to understand that for a successful proposal defense, only one non-approval vote\nis permissible.",
+   "found_pages": [
+    23
+   ]
+  }
+ ],
+ "sections": [
+  "4.3"
+ ],
+ "topic": "Proposal defense attendance and votes",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "SGS faculty member",
+ "id": "q000569",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:54",
+ "source": {
+  "idea": {
+   "category": "PhD proposal defense faculty observers",
+   "theme": "An SGS faculty member who is outside the student's proposal committee wants to attend and asks whether their assessment can count toward the defense vote.",
+   "tests": "SGS faculty are invited to attend the proposal defense. The proposal committee signs the presentation form, and the one-vote allowance for non-approval applies to the committee's decision.",
+   "bank_sim": 0.8041
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An SGS faculty member who is outside the student's proposal committee wants to attend and asks whether their assessment ",
+   "at": "2026-12-13T02:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000569",
+    "question": "I’m on the School of Graduate Studies faculty, and a doctoral student whose work I know is defending her ECE proposal. I’m not on her proposal committee. May I attend, and if I recommend against approval, can that count as a second non-approval vote?",
+    "answer": "Yes, SGS faculty are invited to attend. Only proposal committee votes count toward the one permitted non-approval, so your recommendation as an observer cannot count as a second vote.",
+    "key_points": [
+     "SGS faculty may attend the proposal defense.",
+     "The proposal committee’s vote allows at most one non-approval.",
+     "An observer outside the proposal committee has no vote."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "While these defenses are not open to the\ngeneral public, faculty members from the Rutgers School of Graduate Studies are invited to attend.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "At the conclusion of the PhD proposal defense, the student must obtain the Doctoral Dissertation Proposal\nPresentation Form (at the ECE Graduate Forms and Information page) signed by the PhD Proposal\nCommittee.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "It is crucial to understand that for a successful proposal defense, only one non-approval vote\nis permissible.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.3"
+    ],
+    "topic": "Proposal defense observer voting",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "SGS faculty member"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000569",
+     "answer": "Yes, you may attend. Proposal defenses are not open to the general public, but faculty members of the Rutgers School of Graduate Studies are invited to attend. No, your recommendation would not count as a vote. Only the PhD Proposal Committee approves the proposal, and a successful defense allows at most one non-approval vote from committee members. You could share concerns with the committee, but you would not cast a vote.",
+     "pages": [
+      23
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether non-committee attendees may speak or advise the committee. The point that a non-member cannot cast a vote is inferred from the voting being described only for committee members."
+    },
+    "fact_checker": {
+     "id": "q000569",
+     "my_answer": "Yes, SGS faculty are invited to attend proposal defenses; approval rests with the PhD Proposal Committee, which signs the form, so a non-member's recommendation is not one of the committee's votes.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The 'observer has no vote' point is an inference: the defense is 'before the PhD Proposal Committee' and the form is signed by that committee (p.22-23). It is a well-grounded inference and acceptable."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000569",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook says SGS faculty are invited to attend and that only one non-approval vote is permissible, but it never says observers have no vote. Key point 3 and the answer's last clause are inferences stated as rules.",
+      "Labeled 'direct', but it applies attendance and voting rules to a specific situation."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite key point 3 as 'The one-non-approval limit applies to votes of the proposal committee.' In the answer, state that the handbook limits non-approval votes to the proposal committee, so the observer's recommendation does not count as a committee vote. Change question_type to 'scenario'.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question. The handbook never says whether a non-committee observer's recommendation counts as a vote, and it never limits votes to the committee in so many words, so the reviewer's suggested wording would still state an inference as a rule. The question now asks only about attendance and the non-approval limit, which the handbook states directly. I removed the observer-vote k",
+   "at": "2026-12-13T02:37:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:39:21",
+   "version": {
+    "id": "q000569",
+    "question": "I’m on the School of Graduate Studies faculty, and a doctoral student whose work I know is defending her ECE proposal. I’m not on her proposal committee. May I attend, and how many non-approval votes can her proposal defense receive and still succeed?",
+    "answer": "Yes, you may attend. The proposal defense is not open to the general public, but SGS faculty are invited. For the defense to succeed, at most one non-approval vote is permitted.",
+    "key_points": [
+     "SGS faculty are invited to attend the proposal defense.",
+     "A successful proposal defense permits at most one non-approval vote."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "While these defenses are not open to the\ngeneral public, faculty members from the Rutgers School of Graduate Studies are invited to attend.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "It is crucial to understand that for a successful proposal defense, only one non-approval vote\nis permissible.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.3"
+    ],
+    "topic": "Proposal defense attendance and votes",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "SGS faculty member"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000569",
+     "answer": "Yes, you may attend. Proposal defenses are not open to the general public, but faculty members of the Rutgers School of Graduate Studies are invited to attend. A proposal defense can succeed with at most one non-approval vote. Each student gets two chances to defend successfully.",
+     "pages": [
+      23
+     ],
+     "confidence": "high",
+     "notes": "The handbook says SGS faculty are 'invited to attend' but gives no registration or notification procedure. The student's scheduling form goes to the Graduate Program Office, so confirm logistics with it."
+    },
+    "fact_checker": {
+     "id": "q000569",
+     "my_answer": "Yes: proposal defenses are closed to the general public, but Rutgers School of Graduate Studies faculty are invited to attend, and a successful proposal defense may have only one non-approval vote.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000569",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "Two questions are loosely related (attendance eligibility and the vote threshold). Both are direct handbook facts and the item stays within the two-part limit.",
+      "The asker's role as SGS faculty is a realistic setup, but the attendance question is slightly low-value for advising."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:39:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000569",
+   "answer": "Yes, you may attend. Proposal defenses are not open to the general public, but faculty members of the Rutgers School of Graduate Studies are invited to attend. A proposal defense can succeed with at most one non-approval vote. Each student gets two chances to defend successfully.",
+   "pages": [
+    23
+   ],
+   "confidence": "high",
+   "notes": "The handbook says SGS faculty are 'invited to attend' but gives no registration or notification procedure. The student's scheduling form goes to the Graduate Program Office, so confirm logistics with it."
+  },
+  "fact_checker": {
+   "id": "q000569",
+   "my_answer": "Yes: proposal defenses are closed to the general public, but Rutgers School of Graduate Studies faculty are invited to attend, and a successful proposal defense may have only one non-approval vote.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000569",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "Two questions are loosely related (attendance eligibility and the vote threshold). Both are direct handbook facts and the item stays within the two-part limit.",
+    "The asker's role as SGS faculty is a realistic setup, but the attendance question is slightly low-value for advising."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD proposal defense attendance and voting",
+  "theme": "Whether SGS faculty may attend a proposal defense and how many non-approval votes are allowed.",
+  "tests": "Proposal defenses are not open to the general public, but Rutgers School of Graduate Studies faculty are invited. A successful proposal defense permits only one non-approval vote.",
+  "skill": "single fact lookup",
+  "text": "PhD proposal defense attendance and voting. Whether SGS faculty may attend a proposal defense and how many non-approval votes are allowed. Tests: Proposal defenses are not open to the general public, but Rutgers School of Graduate Studies faculty are invited. A successful proposal defense permits only one non-approval vote. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000569",
+  "my_answer": "Yes, you may attend. Proposal defenses are not open to the general public, but SGS faculty are invited. A successful proposal defense can have at most one non-approval vote.",
+  "pages": [
+   23
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

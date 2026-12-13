@@ -1,0 +1,183 @@
+{
+ "question": "I’ve met the other transfer requirements for a graduate course from my previous university. On the day I plan to submit my MS transfer request, the course will be exactly six years old. Does the age cutoff already rule it out that day?",
+ "answer": "No. The age cutoff excludes courses taken more than six years before the transfer request, so a course exactly six years old on the request date can still be considered.",
+ "key_points": [
+  "A course exactly six years old on the request date is eligible for consideration under the age rule.",
+  "The age exclusion applies only to courses taken more than six years before the request."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "7"
+ ],
+ "topic": "Transfer age boundary",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student requesting transfer credit",
+ "id": "q000606",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Transfer credit age cutoff",
+   "theme": "An MS student plans a transfer request for a course that reaches the six-year mark on the request date.",
+   "tests": "The six-year lookback runs from the transfer request. The age exclusion applies to courses taken more than six years before that date.",
+   "bank_sim": 0.7821
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student plans a transfer request for a course that reaches the six-year mark on the request date.",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000606",
+    "question": "I’ve met the other transfer requirements for a graduate course from my previous university. On the day I plan to submit my MS transfer request, the course will be exactly six years old. Does the age cutoff already rule it out that day?",
+    "answer": "No. The age cutoff excludes courses taken more than six years before the transfer request, so a course exactly six years old on the request date can still be considered.",
+    "key_points": [
+     "A course exactly six years old on the request date is eligible for consideration under the age rule.",
+     "The age exclusion applies only to courses taken more than six years before the request."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "Transfer age boundary",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student requesting transfer credit"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000606",
+     "answer": "No, not on that day. The rule is that a course taken more than six years prior to the transfer request will not be considered; a course exactly six years old is not 'more than' six years, so it is still eligible. It would become ineligible after that day.",
+     "pages": [
+      26
+     ],
+     "confidence": "medium",
+     "notes": "Ambiguity: 'taken' is not defined (start of the course, end of the term, or grade posting date), so 'exactly six years' depends on which date is used. Other requirements still apply (9 Rutgers graduate credits with B or higher first, grade B or above, max 12 credits for MS, no online courses)."
+    },
+    "fact_checker": {
+     "id": "q000606",
+     "my_answer": "No: only courses taken more than six years before the transfer request are excluded, so a course exactly six years old on the request date is not ruled out by the age rule.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not define which date counts as when a course was 'taken'. The question stipulates the course is 'exactly six years old', so this does not change the answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000606",
+     "scores": {
+      "clarity": 5,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "Tests a boundary reading of 'more than six years' versus 'exactly six years'. The answer is clear and grounded, but the scenario is somewhat contrived and the policy insight is narrow."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:52:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000606",
+   "answer": "No, not on that day. The rule is that a course taken more than six years prior to the transfer request will not be considered; a course exactly six years old is not 'more than' six years, so it is still eligible. It would become ineligible after that day.",
+   "pages": [
+    26
+   ],
+   "confidence": "medium",
+   "notes": "Ambiguity: 'taken' is not defined (start of the course, end of the term, or grade posting date), so 'exactly six years' depends on which date is used. Other requirements still apply (9 Rutgers graduate credits with B or higher first, grade B or above, max 12 credits for MS, no online courses)."
+  },
+  "fact_checker": {
+   "id": "q000606",
+   "my_answer": "No: only courses taken more than six years before the transfer request are excluded, so a course exactly six years old on the request date is not ruled out by the age rule.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook does not define which date counts as when a course was 'taken'. The question stipulates the course is 'exactly six years old', so this does not change the answer."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000606",
+   "scores": {
+    "clarity": 5,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "Tests a boundary reading of 'more than six years' versus 'exactly six years'. The answer is clear and grounded, but the scenario is somewhat contrived and the policy insight is narrow."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS transfer credit age limit",
+  "theme": "Boundary case for the six-year age limit on transfer courses.",
+  "tests": "Courses taken more than six years before the transfer request are not considered; a course exactly six years old is not excluded.",
+  "skill": "apply a rule to a case (boundary)",
+  "text": "MS transfer credit age limit. Boundary case for the six-year age limit on transfer courses. Tests: Courses taken more than six years before the transfer request are not considered; a course exactly six years old is not excluded. Skill: apply a rule to a case (boundary)."
+ },
+ "audit": {
+  "id": "q000606",
+  "my_answer": "No. The rule excludes only courses taken more than six years before the transfer request. A course exactly six years old on the request date is not excluded by the age rule.",
+  "pages": [
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

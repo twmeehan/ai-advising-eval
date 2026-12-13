@@ -1,0 +1,197 @@
+{
+ "question": "I'm an MS student and my transcript now has three C+ grades plus a C from this semester. Am I just on probation, or is something worse coming? And will all four of those grades still count toward my degree?",
+ "answer": "Four grades of C+ or below send your case to the Academic Standing Committee for review of possible dismissal. Three such grades already triggered probation, and review is not automatic dismissal. Only three C or C+ grades can count toward your MS, so one of the four won't count.",
+ "key_points": [
+  "3 grades of C+ or below puts an MS student on academic probation",
+  "4 grades of C+ or below triggers an Academic Standing Committee review for possible dismissal",
+  "No more than three C/C+ grades can count toward the MS degree"
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "MS students receiving 4 grades of C+ or below, or PhD students accumulating 3 such grades.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 27,
+   "quote": "For Master’s students, no more than three grades of C or C+ may be counted towards their degree.",
+   "found_pages": [
+    27
+   ]
+  }
+ ],
+ "sections": [
+  "8",
+  "8.4"
+ ],
+ "topic": "MS C-grade probation thresholds",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student with low grades",
+ "id": "q000415",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T00:37:00",
+ "source": {
+  "idea": {
+   "category": "MS grade limits and combined probation or dismissal triggers",
+   "theme": "Which probation or committee-review consequence applies to an MS student who has both an F grade and several C+ grades.",
+   "tests": "Section 8.4: one F triggers probation; three C+ or below (MS) triggers probation; two F grades or four C+ or below (MS) triggers a committee review for possible dismissal. Section 8 grade limits say no more than three C or C+ grades count toward an MS and that exceeding that limit leads to probation, with further grades leading to dismissal review.",
+   "bank_sim": 0.7946
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Which probation or committee-review consequence applies to an MS student who has both an F grade and several C+ grades.",
+   "at": "2026-12-13T00:37:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T00:38:43",
+   "version": {
+    "id": "q000415",
+    "question": "I'm an MS student and my transcript now has three C+ grades plus a C from this semester. Am I just on probation, or is something worse coming? And will all four of those grades still count toward my degree?",
+    "answer": "Four grades of C+ or below send your case to the Academic Standing Committee for review of possible dismissal. Three such grades already triggered probation, and review is not automatic dismissal. Only three C or C+ grades can count toward your MS, so one of the four won't count.",
+    "key_points": [
+     "3 grades of C+ or below puts an MS student on academic probation",
+     "4 grades of C+ or below triggers an Academic Standing Committee review for possible dismissal",
+     "No more than three C/C+ grades can count toward the MS degree"
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "MS students receiving 4 grades of C+ or below, or PhD students accumulating 3 such grades.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "For Master’s students, no more than three grades of C or C+ may be counted towards their degree.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "MS C-grade probation thresholds",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with low grades"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000415",
+     "answer": "Something worse than probation is coming. Three grades of C+ or below puts an MS student on automatic probation, and a fourth (MS students receiving 4 grades of C+ or below) triggers a committee review by the Academic Standing Committee for possible dismissal. Separately, Section 8 says no more than three grades of C or C+ may count toward the degree, so only three of the four can count. The fourth cannot be counted.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Section 8 says exceeding the limit leads to probation and 'any further such grades beyond the specified limits' lead to a recommendation for dismissal, while Section 8.4 says a committee review is convened for possible dismissal. Slightly different wording (automatic recommendation vs. committee review). Also 8 says 'C or C+' for counting but 'C+ or below' for probation; grades below C (C-? not defined) aren't covered. Also the 3-grade probation trigger in 8.4 vs. 'exceed these limits' in Section 8 (exceeding 3 = 4th grade) are in tension: Section 8 implies probation begins at the 4th, while 8.4 says probation at 3."
+    },
+    "fact_checker": {
+     "id": "q000415",
+     "my_answer": "Section 8.4 makes a 4th grade of C+ or below trigger an Academic Standing Committee review for possible dismissal, but Section 8 says exceeding the three-grade limit triggers probation and only further grades lead to a dismissal recommendation, so the handbook gives two different answers.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'Three such grades already triggered probation' follows Section 8.4 (p29). Section 8 (p27) says no more than three C/C+ grades may count, and that only students who 'exceed these limits' are placed on probation. On that reading, three grades are within the limit and do not trigger probation.",
+      "'Four grades ... send your case to the Academic Standing Committee' follows Section 8.4 (p29). Section 8 (p27) says the fourth grade (the one that exceeds the limit) triggers probation, and only 'further such grades beyond the specified limits' initiate a dismissal recommendation."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8 (p27) and Section 8.4 (p29) set different thresholds for probation and dismissal for the same C+-or-below grades. The scenario of a fourth grade sits exactly on the conflicting threshold, and the blind solver flagged it."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000415",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook is internally inconsistent: the grade-limitation paragraph in Section 8 ties exceeding the C/C+ limit to probation, while Section 8.4 ties three such grades to probation and four to Academic Standing Committee review. The reference answer follows Section 8.4, which is defensible, but the item should not be read as resolving that tension."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"'Three such grades already triggered probation' follows Section 8.4 (p29). Section 8 (p27) says no more than three C/C+ grades may count, and that only students who 'exceed these limits' are placed on probation. On that reading, three grades are within the limit and do not trigger probation.\", \"'Four grades ... send your case to the Academic Standing Committee' follows Section 8.4 (p29). Section",
+   "at": "2026-12-13T00:38:43"
+  }
+ ],
+ "updated": "2026-12-13T00:38:43",
+ "reviews": {
+  "solver": {
+   "id": "q000415",
+   "answer": "Something worse than probation is coming. Three grades of C+ or below puts an MS student on automatic probation, and a fourth (MS students receiving 4 grades of C+ or below) triggers a committee review by the Academic Standing Committee for possible dismissal. Separately, Section 8 says no more than three grades of C or C+ may count toward the degree, so only three of the four can count. The fourth cannot be counted.",
+   "pages": [
+    27,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "Section 8 says exceeding the limit leads to probation and 'any further such grades beyond the specified limits' lead to a recommendation for dismissal, while Section 8.4 says a committee review is convened for possible dismissal. Slightly different wording (automatic recommendation vs. committee review). Also 8 says 'C or C+' for counting but 'C+ or below' for probation; grades below C (C-? not defined) aren't covered. Also the 3-grade probation trigger in 8.4 vs. 'exceed these limits' in Section 8 (exceeding 3 = 4th grade) are in tension: Section 8 implies probation begins at the 4th, while 8.4 says probation at 3."
+  },
+  "fact_checker": {
+   "id": "q000415",
+   "my_answer": "Section 8.4 makes a 4th grade of C+ or below trigger an Academic Standing Committee review for possible dismissal, but Section 8 says exceeding the three-grade limit triggers probation and only further grades lead to a dismissal recommendation, so the handbook gives two different answers.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "'Three such grades already triggered probation' follows Section 8.4 (p29). Section 8 (p27) says no more than three C/C+ grades may count, and that only students who 'exceed these limits' are placed on probation. On that reading, three grades are within the limit and do not trigger probation.",
+    "'Four grades ... send your case to the Academic Standing Committee' follows Section 8.4 (p29). Section 8 (p27) says the fourth grade (the one that exceeds the limit) triggers probation, and only 'further such grades beyond the specified limits' initiate a dismissal recommendation."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Section 8 (p27) and Section 8.4 (p29) set different thresholds for probation and dismissal for the same C+-or-below grades. The scenario of a fourth grade sits exactly on the conflicting threshold, and the blind solver flagged it."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000415",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook is internally inconsistent: the grade-limitation paragraph in Section 8 ties exceeding the C/C+ limit to probation, while Section 8.4 ties three such grades to probation and four to Academic Standing Committee review. The reference answer follows Section 8.4, which is defensible, but the item should not be read as resolving that tension."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "question": "I’m an ECE PhD student with a 3.7 overall GPA. I just got my third low course grade, so I now have a C and two C+ grades. I have enough credits to leave two of those courses off my degree plan. Does that keep my record from going to the Academic Standing Committee for possible dismissal?",
+ "answer": "No. The Academic Standing Committee must review your case for possible dismissal because you received three grades of C+ or below. The rule allowing only one C or C+ to count toward the PhD governs degree credit. The review is triggered by the grades you received, regardless of which courses you count or your 3.7 GPA.",
+ "key_points": [
+  "Three grades of C+ or below require committee review for possible dismissal.",
+  "Only one C or C+ may count toward the PhD degree.",
+  "Excluding two courses from the degree plan does not prevent the review.",
+  "A 3.7 GPA does not prevent review under the low-grade rule."
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "PhD students can count only one grade of C or C+\ntowards their degree completion.",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "MS students receiving 4 grades of C+ or below, or PhD students accumulating 3 such grades.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8",
+  "8.4"
+ ],
+ "topic": "Low grades and dismissal review",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD student",
+ "id": "q000588",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:54",
+ "source": {
+  "idea": {
+   "category": "PhD low grades excluded from the degree plan",
+   "theme": "A PhD student with a strong overall GPA wants to know whether leaving all but one low-grade course out of the degree plan affects the review triggered by a third C-plus or lower.",
+   "tests": "A PhD student may count only one C or C-plus toward the degree. Accumulating three grades of C-plus or below requires a committee review for possible dismissal.",
+   "bank_sim": 0.8279
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student with a strong overall GPA wants to know whether leaving all but one low-grade course out of the degree pla",
+   "at": "2026-12-13T02:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000588",
+    "question": "I’m an ECE PhD student with a 3.7 overall GPA. I just got my third low course grade, so I now have a C and two C+ grades. I have enough credits to leave two of those courses off my degree plan. Does that keep my record from going to the Academic Standing Committee for possible dismissal?",
+    "answer": "No. The Academic Standing Committee must review your case for possible dismissal because you received three grades of C+ or below. The rule allowing only one C or C+ to count toward the PhD governs degree credit. The review is triggered by the grades you received, regardless of which courses you count or your 3.7 GPA.",
+    "key_points": [
+     "Three grades of C+ or below require committee review for possible dismissal.",
+     "Only one C or C+ may count toward the PhD degree.",
+     "Excluding two courses from the degree plan does not prevent the review.",
+     "A 3.7 GPA does not prevent review under the low-grade rule."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "PhD students can count only one grade of C or C+\ntowards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "MS students receiving 4 grades of C+ or below, or PhD students accumulating 3 such grades.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "Low grades and dismissal review",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000588",
+     "answer": "Probably not. The handbook's PhD limit is that only one C or C+ may be counted toward the degree. The committee-review trigger, however, is 'accumulating' 3 grades of C+ or below for a PhD student. A C and two C+ grades already equals three, and leaving two courses off the degree plan does not remove them from your record. Expect the review to be triggered, and possibly probation as well.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is in tension here. The 'counted towards degree' language on p. 27 suggests the degree plan matters. The dismissal-review and probation triggers on p. 29 say 'accumulating' and do not refer to degree-plan counting. The handbook does not say whether omitting courses from the plan affects accumulation. Confirm with the Graduate Director."
+    },
+    "fact_checker": {
+     "id": "q000588",
+     "my_answer": "No. A PhD student who accumulates 3 grades of C+ or below triggers Academic Standing Committee review for possible dismissal (p. 29), and leaving courses off the degree plan or having a 3.7 GPA does not change that.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000588",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Sound rule application. Difficulty is understated: the trap is the two-grade probation threshold versus the three-grade committee-review threshold, and the 3.7 GPA and the course exclusion are distractors. Medium is better calibrated."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:36:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000588",
+   "answer": "Probably not. The handbook's PhD limit is that only one C or C+ may be counted toward the degree. The committee-review trigger, however, is 'accumulating' 3 grades of C+ or below for a PhD student. A C and two C+ grades already equals three, and leaving two courses off the degree plan does not remove them from your record. Expect the review to be triggered, and possibly probation as well.",
+   "pages": [
+    27,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is in tension here. The 'counted towards degree' language on p. 27 suggests the degree plan matters. The dismissal-review and probation triggers on p. 29 say 'accumulating' and do not refer to degree-plan counting. The handbook does not say whether omitting courses from the plan affects accumulation. Confirm with the Graduate Director."
+  },
+  "fact_checker": {
+   "id": "q000588",
+   "my_answer": "No. A PhD student who accumulates 3 grades of C+ or below triggers Academic Standing Committee review for possible dismissal (p. 29), and leaving courses off the degree plan or having a 3.7 GPA does not change that.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000588",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Sound rule application. Difficulty is understated: the trap is the two-grade probation threshold versus the three-grade committee-review threshold, and the 3.7 GPA and the course exclusion are distractors. Medium is better calibrated."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Academic Standing Committee review for low grades (PhD)",
+  "theme": "Whether leaving low-grade courses off the degree plan avoids dismissal review after three C+ or lower grades.",
+  "tests": "PhD students can count only one C or C+ toward the degree. Accumulating three grades of C+ or below (four for MS) triggers Academic Standing Committee review for possible dismissal, regardless of GPA or which courses are counted.",
+  "skill": "combine two rules",
+  "text": "Academic Standing Committee review for low grades (PhD). Whether leaving low-grade courses off the degree plan avoids dismissal review after three C+ or lower grades. Tests: PhD students can count only one C or C+ toward the degree. Accumulating three grades of C+ or below (four for MS) triggers Academic Standing Committee review for possible dismissal, regardless of GPA or which courses are counted. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000588",
+  "my_answer": "No. Under the committee-review triggers, PhD students accumulating 3 grades of C+ or below require Academic Standing Committee review for possible dismissal. Section 8 also ties probation and dismissal to receiving grades beyond the limit, not to counting them. The one-C/C+ cap governs what counts toward the degree, so leaving courses off the plan does not avoid review. The 3.7 GPA is irrelevant to this trigger.",
+  "pages": [
+   27,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

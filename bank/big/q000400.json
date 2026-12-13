@@ -1,0 +1,222 @@
+{
+ "question": "I'm a non-thesis MS student in Systems and Controls and every course I'm taking is 3 credits and in person. Cores: 332:501, 332:505, 332:506. Restricted electives: 650:505, 332:521, 332:530, 332:542. My three general electives are 640:515, 640:517 and 711:557. How many ECE residency credits is that, and is it enough?",
+ "answer": "18 ECE residency credits, which is not enough; non-thesis needs 21. Only 16:332 graduate courses count, so the three cores plus 332:521, 332:530 and 332:542 give 6 courses × 3 = 18. 650:505 (a valid List A elective) and the three outside general electives don't count.",
+ "key_points": [
+  "The non-thesis option requires at least 21 ECE residency credits",
+  "Only 16:332 graduate courses count toward residency, so 650:505 and the 640/711 courses do not",
+  "The plan has six 332 courses = 18 credits, so it is 3 credits short"
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 38,
+   "quote": "650:505 Advanced Controls II",
+   "found_pages": [
+    38,
+    48
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.4"
+ ],
+ "topic": "Residency with outside List A course",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000400",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:53:18",
+ "source": {
+  "idea": {
+   "category": "MS Systems and Controls: outside-department List A course and residency",
+   "theme": "Whether a 650-numbered List A restricted elective in Systems and Controls counts toward the ECE residency requirement for a non-thesis student.",
+   "tests": "Systems and Controls non-thesis students must take at least 4 restricted electives including at least one from List A, which includes 650:505 Advanced Controls II; ECE residency requires 21 credits from 16:332 graduate courses, so 650 courses do not count toward residency.",
+   "bank_sim": 0.8356
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a 650-numbered List A restricted elective in Systems and Controls counts toward the ECE residency requirement fo",
+   "at": "2026-12-12T23:53:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:55:46",
+   "version": {
+    "id": "q000400",
+    "question": "I'm a non-thesis MS student in Systems and Controls and every course I'm taking is 3 credits and in person. Cores: 332:501, 332:505, 332:506. Restricted electives: 650:505, 332:521, 332:530, 332:542. My three general electives are 640:515, 640:517 and 711:557. How many ECE residency credits is that, and is it enough?",
+    "answer": "18 ECE residency credits, which is not enough; non-thesis needs 21. Only 16:332 graduate courses count, so the three cores plus 332:521, 332:530 and 332:542 give 6 courses × 3 = 18. 650:505 (a valid List A elective) and the three outside general electives don't count.",
+    "key_points": [
+     "The non-thesis option requires at least 21 ECE residency credits",
+     "Only 16:332 graduate courses count toward residency, so 650:505 and the 640/711 courses do not",
+     "The plan has six 332 courses = 18 credits, so it is 3 credits short"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 38,
+      "quote": "650:505 Advanced Controls II",
+      "found_pages": [
+       38,
+       48
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.4"
+    ],
+    "topic": "Residency with outside List A course",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000400",
+     "answer": "You have 18 ECE residency credits, which is not enough. The non-thesis option requires at least 21. You are 3 credits (one course) short. Only graduate courses numbered 16:332:5xx or 6xx count. Your three cores (332:501, 505, 506) give 9 credits, and your restricted electives 332:521, 332:530 and 332:542 give another 9. The outside-department courses (650:505, 640:515, 640:517, 711:557) give 0. To fix it, replace one outside general elective with a 3-credit 332:5xx/6xx course. Special Problems (332:601/602) would also count toward residency, but the handbook caps those at 6 credits for the MS. Your specialization requirements look met: 3 cores, 4 restricted electives for non-thesis, and 650:505 satisfies the List A requirement. Your 30 credits are also complete. You still need the 2 semesters of 332:699 Colloquium (0 credits) and the technical paper.",
+     "pages": [
+      11,
+      12,
+      38,
+      39
+     ],
+     "confidence": "high",
+     "notes": "Residency is counted by course code (16:332:5xx/6xx). The bolding was lost in extraction, but the handbook text says the residency count uses 332 numbers, so I applied that rule. Because every course is in person and 3 credits, the online-course cap does not matter. The Systems and Controls lists have internal oddities: 332:514 appears in Core as 'Data-Driven Systems and Controls' and in List A as 'Stochastic Control Systems', and 332:510 is listed in List A. The user's choices avoid these, so the answer is unaffected. 650:505 is List A, and 332:521, 332:530 and 332:542 are List B (the 332:542 placement is per List B). The 'at least one from List A' rule is met. Whether the three outside math/OR general electives are 'relevant to ECE' is left to approval. This does not change the residency count."
+    },
+    "fact_checker": {
+     "id": "q000400",
+     "my_answer": "The plan has 18 ECE residency credits (332:501, 505, 506, 521, 530, 542 at 3 credits each), which is 3 short of the 21 the non-thesis option requires. 650:505 and the 640/711 courses don't count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000400",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The user labels 640:515, 640:517 and 711:557 as general electives. Appendix B lists them as Systems and Controls List B restricted electives. The residency count is unaffected, so this does not change the answer, but the answer could note it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T23:55:46"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000400",
+   "answer": "You have 18 ECE residency credits, which is not enough. The non-thesis option requires at least 21. You are 3 credits (one course) short. Only graduate courses numbered 16:332:5xx or 6xx count. Your three cores (332:501, 505, 506) give 9 credits, and your restricted electives 332:521, 332:530 and 332:542 give another 9. The outside-department courses (650:505, 640:515, 640:517, 711:557) give 0. To fix it, replace one outside general elective with a 3-credit 332:5xx/6xx course. Special Problems (332:601/602) would also count toward residency, but the handbook caps those at 6 credits for the MS. Your specialization requirements look met: 3 cores, 4 restricted electives for non-thesis, and 650:505 satisfies the List A requirement. Your 30 credits are also complete. You still need the 2 semesters of 332:699 Colloquium (0 credits) and the technical paper.",
+   "pages": [
+    11,
+    12,
+    38,
+    39
+   ],
+   "confidence": "high",
+   "notes": "Residency is counted by course code (16:332:5xx/6xx). The bolding was lost in extraction, but the handbook text says the residency count uses 332 numbers, so I applied that rule. Because every course is in person and 3 credits, the online-course cap does not matter. The Systems and Controls lists have internal oddities: 332:514 appears in Core as 'Data-Driven Systems and Controls' and in List A as 'Stochastic Control Systems', and 332:510 is listed in List A. The user's choices avoid these, so the answer is unaffected. 650:505 is List A, and 332:521, 332:530 and 332:542 are List B (the 332:542 placement is per List B). The 'at least one from List A' rule is met. Whether the three outside math/OR general electives are 'relevant to ECE' is left to approval. This does not change the residency count."
+  },
+  "fact_checker": {
+   "id": "q000400",
+   "my_answer": "The plan has 18 ECE residency credits (332:501, 505, 506, 521, 530, 542 at 3 credits each), which is 3 short of the 21 the non-thesis option requires. 650:505 and the 640/711 courses don't count.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000400",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The user labels 640:515, 640:517 and 711:557 as general electives. Appendix B lists them as Systems and Controls List B restricted electives. The residency count is unaffected, so this does not change the answer, but the answer could note it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS non-thesis ECE residency credits",
+  "theme": "Counting which courses count toward the ECE residency requirement for the non-thesis MS and whether the plan meets the minimum.",
+  "tests": "Non-thesis option requires a minimum of 21 ECE residency credits. Residency credits come only from Rutgers ECE graduate courses (16:332:5xx or 6xx). Courses outside 332 such as 650:505 (a valid restricted elective), 640 and 711 courses do not count. Six 332 courses at 3 credits equal 18.",
+  "skill": "count credits and apply a rule to a case",
+  "text": "MS non-thesis ECE residency credits. Counting which courses count toward the ECE residency requirement for the non-thesis MS and whether the plan meets the minimum. Tests: Non-thesis option requires a minimum of 21 ECE residency credits. Residency credits come only from Rutgers ECE graduate courses (16:332:5xx or 6xx). Courses outside 332 such as 650:505 (a valid restricted elective), 640 and 711 courses do not count. Six 332 courses at 3 credits equal 18. Skill: count credits and apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000400",
+  "my_answer": "Only 16:332:5xx/6xx graduate courses count toward residency. The 332 courses are 501, 505, 506, 521, 530 and 542, which is 6 × 3 = 18 credits. 650:505 and the 640/711 general electives do not count. The non-thesis option requires at least 21 residency credits, so the plan is 3 credits short. The rest of the plan is otherwise valid: 3 cores, 4 restricted electives including one from List A (650:505), and 30 credits total.",
+  "pages": [
+   12,
+   38,
+   39
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "question": "My advisee and I already notified ECE of the initial members who will serve on both her PhD proposal and dissertation committees. Before we schedule the proposal, one of those members told us they can no longer serve, so she wants to replace them with another professor. Whose approval does she need to remove the original member?",
+ "answer": "She needs the ECE Graduate Director’s approval. Removing any of the initial committee members requires the Director’s approval.",
+ "key_points": [
+  "Removing the initial committee member requires the ECE Graduate Director’s approval."
+ ],
+ "evidence": [
+  {
+   "page": 22,
+   "quote": "As research progresses, students may wish to add more\nmembers to their committee; however, removing any of the initial committee members requires the ECE\nGraduate Director’s approval.",
+   "found_pages": [
+    22
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1"
+ ],
+ "topic": "Initial PhD Committee Changes",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "PhD research advisor",
+ "id": "q000541",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:49",
+ "source": {
+  "idea": {
+   "category": "Changes to the initial shared PhD committee",
+   "theme": "A PhD student wants to remove an initial committee member after notifying the program of the selection and before scheduling the proposal defense.",
+   "tests": "Removing an initial member selected for both the proposal and dissertation committees requires the ECE Graduate Director’s approval.",
+   "bank_sim": 0.8146
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student wants to remove an initial committee member after notifying the program of the selection and before schedu",
+   "at": "2026-12-13T02:19:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000541",
+    "question": "My advisee and I already notified ECE of the initial members who will serve on both her PhD proposal and dissertation committees. Before we schedule the proposal, she wants to swap one of those members for a professor who is a closer fit. We’d keep the same number of members. Whose approval does she need to remove the original member?",
+    "answer": "She needs the ECE Graduate Director’s approval to remove the initial member, even though the proposal defense has yet to be scheduled.",
+    "key_points": [
+     "Removing an initial shared committee member requires the ECE Graduate Director’s approval."
+    ],
+    "evidence": [
+     {
+      "page": 22,
+      "quote": "As research progresses, students may wish to add more\nmembers to their committee; however, removing any of the initial committee members requires the ECE\nGraduate Director’s approval.",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1"
+    ],
+    "topic": "Initial PhD Committee Changes",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000541",
+     "answer": "Removing one of the initial committee members requires the ECE Graduate Director's approval. Students may add members freely as research progresses, but removing any of the initial members needs the Director's approval. Since the proposal has not yet been held, this applies to the initial members notified after the qualifying exam. (After the committee is formed, changes can be made by the Director only if a member is unable to serve or the topic shifts; otherwise approval must come from the SGS Dean.)",
+     "pages": [
+      22,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "Tension: Section 4.2.1 says removal of an initial member needs the ECE Graduate Director's approval, while Section 4.4.1 says once the committee is formed changes by the Director are allowed solely if a member can't serve or the topic shifts, and otherwise need the SGS Dean's approval. A 'closer fit' reason does not match the Director's allowed grounds, so the Dean could be required under 4.4.1. Unclear whether the 'formed' committee includes the initial members before the proposal."
+    },
+    "fact_checker": {
+     "id": "q000541",
+     "my_answer": "Before the proposal defense, removing an initial committee member requires the ECE Graduate Director's approval (p.22).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "On p.24 (4.4.1), once the dissertation committee is formed, the Graduate Director can change it only if a member is unable to serve or the topic shifts; otherwise the SGS Dean must approve. A 'closer fit' swap would fall under the Dean route. The p.22 rule governs here only because p.23 says initial members join the Dissertation Committee 'post-proposal defense', so that committee is not yet formed. The current evidence does not show this, and the solver flagged the conflict."
+     ],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "Add the p.23 evidence quote: 'Members confirmed by the end of the\\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\\npost-proposal defense.' This establishes that the 4.4.1 formed-committee rule (Director only for inability or topic change, otherwise the SGS Dean) does not yet apply. Rephrase the answer to: 'Because the proposal defense has not yet taken place, removing an initial committee member requires the ECE Graduate Director’s approval.'"
+    },
+    "quality": {
+     "id": "q000541",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook conflicts on who approves a change. Section 4.2.1 says removing any initial committee member requires the ECE Graduate Director's approval. Section 4.4.1 says membership changes can be made only by the Graduate Director, and only if a member is unable to serve or the topic shifts. In 'any other circumstances', it says approval must come from the Dean of the School of Graduate Studies. A swap for a closer fit falls into the second clause, so the single-answer reference ('ECE Graduate Director') papers over the conflict.",
+      "The reference answer's wording ('even though the proposal defense has yet to be scheduled') adds nothing to the answer."
+     ],
+     "verdict": "revise",
+     "fix": "Reframe the scenario so that both sections agree. For example, make the reason that the member 'has said they can no longer serve on the committee'. Under both sections this requires Graduate Director approval. Then set the reference answer to Graduate Director approval and remove the 'proposal not yet scheduled' clause. Alternatively, keep the swap scenario and have the reference answer state the conflict and both approval paths.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed the reason for the swap from 'closer fit' to 'the member can no longer serve'. Under 4.2.1, removing an initial member needs Graduate Director approval. Under 4.4.1, changes to a formed committee are made only by the Director, and inability to serve is a permitted ground. Both sections now give the same single answer, so the conflict no longer matters. Removed the extraneous sched",
+   "at": "2026-12-13T02:23:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:24:49",
+   "version": {
+    "id": "q000541",
+    "question": "My advisee and I already notified ECE of the initial members who will serve on both her PhD proposal and dissertation committees. Before we schedule the proposal, one of those members told us they can no longer serve, so she wants to replace them with another professor. Whose approval does she need to remove the original member?",
+    "answer": "She needs the ECE Graduate Director’s approval. Removing any initial committee member requires the Director’s approval, and committee membership changes can be made only by the Director when a member is unable to serve.",
+    "key_points": [
+     "Removing the initial committee member requires the ECE Graduate Director’s approval."
+    ],
+    "evidence": [
+     {
+      "page": 22,
+      "quote": "As research progresses, students may wish to add more\nmembers to their committee; however, removing any of the initial committee members requires the ECE\nGraduate Director’s approval.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "Once the committee is formed, changes to its membership can only be made by the ECE Graduate\nDirector and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation\ntopic necessitates a committee modification.",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.4.1"
+    ],
+    "topic": "Initial PhD Committee Changes",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000541",
+     "answer": "Approval of the ECE Graduate Director. Removing any of the initial committee members requires the ECE Graduate Director's approval (the handbook also says the Director handles changes when a member is unable to serve). SGS Dean approval isn't needed in this case.",
+     "pages": [
+      22,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "Page 24 says changes to the formed dissertation committee can be made only by the Graduate Director if a member is unable to serve; other circumstances need the SGS Dean. If the replacement is external to Rutgers, SGS approval of that person (CV and rationale) is required."
+    },
+    "fact_checker": {
+     "id": "q000541",
+     "my_answer": "She needs the ECE Graduate Director's approval to remove an initial committee member.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The second clause ('committee membership changes can be made only by the Director when a member is unable to serve') applies the p.24 rule for an already-formed dissertation committee. Before the proposal, the initial members have not yet become the dissertation committee: they join it only 'post-proposal defense' (p.23). The clause is also worded as if 'unable to serve' were the only allowed ground. The p.22 rule alone answers the question."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the answer to: 'She needs the ECE Graduate Director's approval; removing any of the initial committee members requires the Director's approval.' Drop the p.24 evidence quote and keep the p.22 quote."
+    },
+    "quality": {
+     "id": "q000541",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Answer matches the handbook: removing an initial committee member requires the ECE Graduate Director's approval, and changes for a member unable to serve are made by the Director.",
+      "Mostly a direct lookup dressed as a scenario. Acceptable, and the scenario does supply the needed detail (member unable to serve)."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the clause that applied the p.24 rule for an already-formed dissertation committee. Before the proposal, the initial members have not yet become the dissertation committee. That clause also wrongly implied 'unable to serve' was the only allowed ground. Dropped the p.24 evidence and section 4.4.1, so the answer now rests only on the p.22 rule.",
+   "at": "2026-12-13T02:25:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:26:36",
+   "version": {
+    "id": "q000541",
+    "question": "My advisee and I already notified ECE of the initial members who will serve on both her PhD proposal and dissertation committees. Before we schedule the proposal, one of those members told us they can no longer serve, so she wants to replace them with another professor. Whose approval does she need to remove the original member?",
+    "answer": "She needs the ECE Graduate Director’s approval. Removing any of the initial committee members requires the Director’s approval.",
+    "key_points": [
+     "Removing the initial committee member requires the ECE Graduate Director’s approval."
+    ],
+    "evidence": [
+     {
+      "page": 22,
+      "quote": "As research progresses, students may wish to add more\nmembers to their committee; however, removing any of the initial committee members requires the ECE\nGraduate Director’s approval.",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1"
+    ],
+    "topic": "Initial PhD Committee Changes",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000541",
+     "answer": "She needs the ECE Graduate Director's approval. The handbook says removing any of the initial committee members (those selected within a year of passing the qualifying exam) requires the ECE Graduate Director's approval (section 4.2.1). For a formed dissertation committee, the Graduate Director can approve changes only if a member is unable to serve or the dissertation topic shifts; other changes need the SGS Dean. A member who can no longer serve fits the 'unable to serve' ground.",
+     "pages": [
+      22,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "Page 22 (initial members) says removal requires the Graduate Director's approval. Page 24 covers the formed dissertation committee, where the Graduate Director may approve only for inability to serve or topic change, otherwise the SGS Dean. The advisee is still before the proposal, so the Graduate Director rule applies; the member's inability to serve is the stated reason. Handbook does not say whether replacement also needs separate approval beyond notifying ECE."
+    },
+    "fact_checker": {
+     "id": "q000541",
+     "my_answer": "The ECE Graduate Director's approval is required to remove an initial committee member (p.22); this is consistent with p.24, where a member unable to serve is a ground on which the Graduate Director can change a formed dissertation committee.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000541",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The reference answer repeats the same point in two sentences; it is redundant but still correct.",
+      "Value is modest: a single approval lookup."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T02:26:36"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000541",
+   "answer": "She needs the ECE Graduate Director's approval. The handbook says removing any of the initial committee members (those selected within a year of passing the qualifying exam) requires the ECE Graduate Director's approval (section 4.2.1). For a formed dissertation committee, the Graduate Director can approve changes only if a member is unable to serve or the dissertation topic shifts; other changes need the SGS Dean. A member who can no longer serve fits the 'unable to serve' ground.",
+   "pages": [
+    22,
+    24
+   ],
+   "confidence": "medium",
+   "notes": "Page 22 (initial members) says removal requires the Graduate Director's approval. Page 24 covers the formed dissertation committee, where the Graduate Director may approve only for inability to serve or topic change, otherwise the SGS Dean. The advisee is still before the proposal, so the Graduate Director rule applies; the member's inability to serve is the stated reason. Handbook does not say whether replacement also needs separate approval beyond notifying ECE."
+  },
+  "fact_checker": {
+   "id": "q000541",
+   "my_answer": "The ECE Graduate Director's approval is required to remove an initial committee member (p.22); this is consistent with p.24, where a member unable to serve is a ground on which the Graduate Director can change a formed dissertation committee.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000541",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The reference answer repeats the same point in two sentences; it is redundant but still correct.",
+    "Value is modest: a single approval lookup."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "PhD committee changes",
+  "theme": "Who must approve removing an initial member from a PhD proposal/dissertation committee.",
+  "tests": "Adding members is allowed as research progresses, but removing any initial committee member requires the ECE Graduate Director's approval.",
+  "skill": "single fact lookup",
+  "text": "PhD committee changes. Who must approve removing an initial member from a PhD proposal/dissertation committee. Tests: Adding members is allowed as research progresses, but removing any initial committee member requires the ECE Graduate Director's approval. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000541",
+  "my_answer": "She needs the ECE Graduate Director's approval. Removing any initial committee member requires the Director's approval (p. 22). Section 4.4.1 (p. 24) agrees: once the committee is formed, only the ECE Graduate Director can change its membership, and only when a member cannot serve or the dissertation topic changes; any other change needs the SGS Dean. Here the member cannot serve, so the Director decides either way.",
+  "pages": [
+   22,
+   24
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

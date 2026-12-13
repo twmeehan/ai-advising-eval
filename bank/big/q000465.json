@@ -1,0 +1,400 @@
+{
+ "question": "I’m wrapping up an approved for-credit internship. What must my internship report contain, and how long does it have to be?",
+ "answer": "It must be at least 3,000 words. It must be a technical report that details your work experience, your accomplishments, and how the internship contributed to your academic and professional growth. It needs an abstract, an introduction, and other relevant sections. It must also meet academic standards: a properly cited bibliography, clearly captioned figures, and appropriately formatted mathematical equations where applicable.",
+ "key_points": [
+  "The report must be at least 3,000 words.",
+  "It must detail the work experience, accomplishments, and how the internship contributed to academic and professional growth.",
+  "It must be a technical report with an abstract, an introduction, and other relevant sections.",
+  "It must meet academic standards: a properly cited bibliography, clearly captioned figures, and appropriately formatted equations where applicable."
+ ],
+ "evidence": [
+  {
+   "page": 15,
+   "quote": "students must submit a technical report\ndetailing their work experience, accomplishments, and how the internship contributed to their academic\nand professional growth.",
+   "found_pages": [
+    15
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "The report must be written as a technical report, complete with an abstract,\nintroduction, and other relevant sections.",
+   "found_pages": [
+    15
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "It should adhere to academic standards, including properly\ncited bibliography, clearly captioned figures, and appropriately formatted mathematical equations\nwhere applicable.",
+   "found_pages": [
+    15
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "The report must be at least 3,000 words in length",
+   "found_pages": [
+    15
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "Internship report format",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "MS student completing an internship",
+ "id": "q000465",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:09:18",
+ "source": {
+  "idea": {
+   "category": "For-credit internship report format",
+   "theme": "An intern has a detailed employer slide deck and weekly activity logs and wants to determine what the academic report must contain.",
+   "tests": "The internship report must describe work experience, accomplishments, and academic and professional growth. It must use a technical report structure with an abstract, introduction, and other relevant sections, with proper citations, figure captions, and equation formatting where applicable.",
+   "bank_sim": 0.7671
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An intern has a detailed employer slide deck and weekly activity logs and wants to determine what the academic report mu",
+   "at": "2026-12-13T02:09:18"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:11:10",
+   "version": {
+    "id": "q000465",
+    "question": "I’m wrapping up an approved for-credit internship. My employer slide deck and weekly logs already cover what I did, what I accomplished, and what I learned academically and professionally. When I turn them into my internship report, what sections are explicitly required, and how should I handle references, figures, and equations?",
+    "answer": "Use a technical report structure with an abstract, an introduction, and any other relevant sections. Include a properly cited bibliography, clearly caption your figures, and format mathematical equations appropriately where applicable.",
+    "key_points": [
+     "Use a technical report structure with an abstract, an introduction, and other relevant sections.",
+     "Include a properly cited bibliography.",
+     "Clearly caption figures.",
+     "Format mathematical equations appropriately where applicable."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "The report must be written as a technical report, complete with an abstract,\nintroduction, and other relevant sections.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "It should adhere to academic standards, including properly\ncited bibliography, clearly captioned figures, and appropriately formatted mathematical equations\nwhere applicable.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship report format",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student completing an internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000465",
+     "answer": "The report must be written as a technical report with an abstract and an introduction, plus 'other relevant sections' (the handbook does not name a fixed list beyond abstract and introduction). It must cover your work experience, accomplishments, and how the internship contributed to your academic and professional growth. It needs a properly cited bibliography, clearly captioned figures, and appropriately formatted mathematical equations where applicable, at least 3,000 words. Submit to your supervising faculty within two weeks of finishing the internship. Faculty assessment and employer appraisal go to the Graduate Program Office within four weeks of completion. A slide deck and logs alone do not satisfy the format.",
+     "pages": [
+      15
+     ],
+     "confidence": "high",
+     "notes": "Only abstract and introduction are explicitly named; 'other relevant sections' is unspecified."
+    },
+    "fact_checker": {
+     "id": "q000465",
+     "my_answer": "Write it as a technical report with an abstract, an introduction and other relevant sections. Include a properly cited bibliography, clearly captioned figures, and appropriately formatted equations where applicable.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000465",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer omits the handbook's explicit requirements that the report be at least 3,000 words and submitted to the supervising faculty within two weeks of finishing the internship, which a student would need.",
+      "The question is mostly a lookup of required content, not a scenario requiring a verdict, so the scenario label does not fit.",
+      "The slide deck and weekly logs details are unused and do not change the answer."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the slide deck/logs framing and the 'explicitly required' phrasing. Ask: 'What must my internship report contain, and how long must it be?' Reference answer: a technical report with an abstract, an introduction, and other relevant sections; a properly cited bibliography; clearly captioned figures; appropriately formatted equations where applicable; at least 3,000 words. Add key points for the 3,000-word minimum and the two-week submission to the supervising faculty member (or drop the submission point if the question stays about content). Relabel question_type as direct and difficulty as easy.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unused slide-deck/logs framing and the 'explicitly required' phrasing. Narrowed the question to report content and length, and added the 3,000-word minimum to the answer, key points, and evidence. The two-week submission deadline is left out because the question asks only about content and length. Relabeled the item as direct/easy.",
+   "at": "2026-12-13T02:11:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:12:24",
+   "version": {
+    "id": "q000465",
+    "question": "I’m wrapping up an approved for-credit internship. What must my internship report contain, and how long does it have to be?",
+    "answer": "It must be at least 3,000 words and written as a technical report, with an abstract, an introduction, and other relevant sections. It must also meet academic standards: a properly cited bibliography, clearly captioned figures, and appropriately formatted mathematical equations where applicable.",
+    "key_points": [
+     "The report must be at least 3,000 words.",
+     "It must be a technical report with an abstract, an introduction, and other relevant sections.",
+     "It must include a properly cited bibliography.",
+     "Figures must be clearly captioned, and equations appropriately formatted where applicable."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "The report must be written as a technical report, complete with an abstract,\nintroduction, and other relevant sections.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "It should adhere to academic standards, including properly\ncited bibliography, clearly captioned figures, and appropriately formatted mathematical equations\nwhere applicable.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "The report must be at least 3,000 words in length",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship report format",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "MS student completing an internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000465",
+     "answer": "The report must be written as a technical report with an abstract, an introduction, and other relevant sections. It must follow academic standards: a properly cited bibliography, clearly captioned figures, and properly formatted equations where applicable. It must describe your work experience, accomplishments, and how the internship contributed to your academic and professional growth. It must be at least 3,000 words and submitted to the supervising faculty within two weeks of completing the internship. The faculty assessment and the employer appraisal are both due to the ECE Graduate Program Office within four weeks of completing the internship.",
+     "pages": [
+      15
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q000465",
+     "my_answer": "The report must be a technical report of at least 3,000 words, with an abstract, introduction and other relevant sections. It must describe your work experience, your accomplishments and how the internship contributed to your academic and professional growth. It must also meet academic standards: a properly cited bibliography, clearly captioned figures and appropriately formatted equations where applicable.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The question asks what the report must contain. The reference leaves out the required substantive content. Section 3.5 item 5 (p.15) says students must submit a technical report 'detailing their work experience, accomplishments, and how the internship contributed to their academic and professional growth.' The blind solver included this; the reference did not."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, add that the report must detail your work experience, accomplishments, and how the internship contributed to your academic and professional growth (p.15). Add a matching key point. Add an evidence quote from p.15: 'students must submit a technical report\ndetailing their work experience, accomplishments, and how the internship contributed to their academic\nand professional growth.' Do not add the submission deadlines; the question does not ask about them."
+    },
+    "quality": {
+     "id": "q000465",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer omits a required content element: the report must describe the work experience, accomplishments, and how the internship contributed to academic and professional growth. The question asks what the report must contain, so the answer is incomplete."
+     ],
+     "verdict": "revise",
+     "fix": "Add one sentence to the answer stating that the report must describe the work experience, accomplishments, and how the internship contributed to the student's academic and professional growth. Add a matching key point. Keep the answer under 80 words.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added the missing required content (work experience, accomplishments, contribution to academic and professional growth) to the answer, with a matching key point and an evidence quote from p.15. Merged the bibliography, figures and equations points to stay within four key points. Deadlines were left out because the question does not ask about them.",
+   "at": "2026-12-13T02:12:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:13:43",
+   "version": {
+    "id": "q000465",
+    "question": "I’m wrapping up an approved for-credit internship. What must my internship report contain, and how long does it have to be?",
+    "answer": "It must be at least 3,000 words. It must be a technical report that details your work experience, your accomplishments, and how the internship contributed to your academic and professional growth. It needs an abstract, an introduction, and other relevant sections. It must also meet academic standards: a properly cited bibliography, clearly captioned figures, and appropriately formatted mathematical equations where applicable.",
+    "key_points": [
+     "The report must be at least 3,000 words.",
+     "It must detail the work experience, accomplishments, and how the internship contributed to academic and professional growth.",
+     "It must be a technical report with an abstract, an introduction, and other relevant sections.",
+     "It must meet academic standards: a properly cited bibliography, clearly captioned figures, and appropriately formatted equations where applicable."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "students must submit a technical report\ndetailing their work experience, accomplishments, and how the internship contributed to their academic\nand professional growth.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "The report must be written as a technical report, complete with an abstract,\nintroduction, and other relevant sections.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "It should adhere to academic standards, including properly\ncited bibliography, clearly captioned figures, and appropriately formatted mathematical equations\nwhere applicable.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "The report must be at least 3,000 words in length",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship report format",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "MS student completing an internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000465",
+     "answer": "The report must be written as a technical report with an abstract, introduction and other relevant sections. It needs a properly cited bibliography, clearly captioned figures, and appropriately formatted mathematical equations where applicable. It should detail your work experience, accomplishments, and how the internship contributed to your academic and professional growth. It must be at least 3,000 words. Submit it to your supervising faculty within two weeks of finishing the internship. The faculty assessment and the employer appraisal are both due to the Graduate Program Office within four weeks.",
+     "pages": [
+      15
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q000465",
+     "my_answer": "A technical report of at least 3,000 words with an abstract, introduction and other relevant sections, detailing work experience, accomplishments and growth, and meeting academic standards (cited bibliography, captioned figures, formatted equations where applicable).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000465",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Two related parts (contents and length) of one report requirement, which is acceptable.",
+      "Mostly a lookup of a single handbook requirement, so the value is moderate."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T02:13:43"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:15:51"
+  }
+ ],
+ "updated": "2026-12-13T02:15:51",
+ "reviews": {
+  "solver": {
+   "id": "q000465",
+   "answer": "The report must be written as a technical report with an abstract, introduction and other relevant sections. It needs a properly cited bibliography, clearly captioned figures, and appropriately formatted mathematical equations where applicable. It should detail your work experience, accomplishments, and how the internship contributed to your academic and professional growth. It must be at least 3,000 words. Submit it to your supervising faculty within two weeks of finishing the internship. The faculty assessment and the employer appraisal are both due to the Graduate Program Office within four weeks.",
+   "pages": [
+    15
+   ],
+   "confidence": "high",
+   "notes": ""
+  },
+  "fact_checker": {
+   "id": "q000465",
+   "my_answer": "A technical report of at least 3,000 words with an abstract, introduction and other relevant sections, detailing work experience, accomplishments and growth, and meeting academic standards (cited bibliography, captioned figures, formatted equations where applicable).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000465",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Two related parts (contents and length) of one report requirement, which is acceptable.",
+    "Mostly a lookup of a single handbook requirement, so the value is moderate."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS internship report requirements",
+  "theme": "What content, format and minimum length the for-credit internship technical report must have.",
+  "tests": "Internship report must be a technical report of at least 3,000 words; details work experience, accomplishments, and contribution to academic/professional growth; includes abstract, introduction and other relevant sections; follows academic standards: cited bibliography, captioned figures, formatted equations where applicable.",
+  "skill": "single fact lookup (multi-part list)",
+  "text": "MS internship report requirements. What content, format and minimum length the for-credit internship technical report must have. Tests: Internship report must be a technical report of at least 3,000 words; details work experience, accomplishments, and contribution to academic/professional growth; includes abstract, introduction and other relevant sections; follows academic standards: cited bibliography, captioned figures, formatted equations where applicable. Skill: single fact lookup (multi-part list)."
+ },
+ "audit": {
+  "id": "q000465",
+  "my_answer": "Within two weeks of finishing, submit a technical report of at least 3,000 words to the faculty member supervising your internship credits. It must describe your work experience, your accomplishments, and how the internship contributed to your academic and professional growth. It must be written as a technical report with an abstract, an introduction and other relevant sections. It must meet academic standards: a properly cited bibliography, clearly captioned figures, and appropriately formatted mathematical equations where applicable.",
+  "pages": [
+   15
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

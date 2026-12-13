@@ -1,0 +1,281 @@
+{
+ "question": "I'm a non-thesis MS student and I'm thinking of taking a graduate electrical engineering course at Princeton through the Rutgers-Princeton exchange. Would that course count toward my 21 ECE residency credits?",
+ "answer": "No. ECE residency credits must come from graduate courses of the Rutgers ECE department (16:332:5xx or 6xx), and a Princeton course is not one of them.",
+ "key_points": [
+  "ECE residency credits must be Rutgers ECE department graduate courses (16:332:5xx or 6xx)",
+  "A Princeton exchange course is not a Rutgers ECE course, so it does not count toward residency"
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "students earn a specific number of credits from courses bearing ECE course numbers.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2"
+ ],
+ "topic": "Princeton exchange and residency",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "non-thesis MS student",
+ "id": "q000420",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T00:37:00",
+ "source": {
+  "idea": {
+   "category": "Rutgers-Princeton exchange and ECE residency",
+   "theme": "Whether a Princeton ECE course taken through the Rutgers-Princeton exchange counts toward the MS ECE residency minimum.",
+   "tests": "Section 3.2 residency counts graduate courses from the Rutgers ECE department numbered 16:332:5xx or 6xx. Section 6 allows credits from exchange courses to count toward a degree when the exchange rules are met, and says chosen courses must be fundamental to the degree and unavailable at Rutgers.",
+   "bank_sim": 0.8124
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a Princeton ECE course taken through the Rutgers-Princeton exchange counts toward the MS ECE residency minimum.",
+   "at": "2026-12-13T00:37:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T00:38:43",
+   "version": {
+    "id": "q000420",
+    "question": "I'm a non-thesis MS student and I'm thinking of taking a graduate electrical engineering course at Princeton through the Rutgers-Princeton exchange. Would that course count toward my 21 ECE residency credits?",
+    "answer": "No. Residency credits must come from graduate courses of the Rutgers ECE department (16:332:5xx or 6xx), and a Princeton course is not one. The exchange credit may apply toward your degree if the course is fundamental to your program and unavailable at Rutgers, but not toward residency.",
+    "key_points": [
+     "ECE residency credits must be Rutgers ECE department courses (16:332:5xx or 6xx)",
+     "A Princeton exchange course is not a Rutgers ECE course, so it does not count toward residency",
+     "Exchange courses must be fundamental to the degree and unavailable at Rutgers"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "chosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "6"
+    ],
+    "topic": "Princeton exchange and residency",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000420",
+     "answer": "The handbook does not say. Princeton exchange credits can be applied toward the degree, but the residency requirement counts only graduate courses from the Rutgers ECE department (16:332:5xx or 6xx). A Princeton course does not carry a Rutgers 332 course number, so it would most likely not count toward the 21 ECE residency credits. The course would need to be fundamental to your degree and unavailable at Rutgers. Confirm with the Graduate Program Office.",
+     "pages": [
+      11,
+      12,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly address whether exchange courses count for residency. The inference comes from the definition of residency credits as Rutgers ECE courses with 332 numbers. Section 6 says exchange credits 'can be applied towards their degrees' without addressing residency. The question's 'electrical engineering course' might be equated to an ECE course, but residency is tied to course numbers."
+    },
+    "fact_checker": {
+     "id": "q000420",
+     "my_answer": "No: ECE residency credits must be Rutgers ECE graduate courses (16:332:5xx/6xx), and a Princeton exchange course is not one, even though exchange credit can count toward the degree.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "Not wrong, but extraneous: the question asks only about residency. The clause 'if the course is fundamental to your program and unavailable at Rutgers' (p.26) and key point 3 address exchange eligibility, which was not asked."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The solver hedged ('does not say... most likely not'). The definition on p.12 ('courses bearing ECE course numbers'; '16:332:5xx or 16:332:6xx') clearly excludes a Princeton course, so a firm 'No' is justified."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete key point 3. Trim the answer to: 'No. Residency credits must come from Rutgers ECE department graduate courses (16:332:5xx or 6xx); a Princeton course is not one. Exchange credit may still count toward your 30 degree credits, but not toward the 21 residency credits.' Add the p.12 quote 'earn a specific number of credits from courses bearing ECE course numbers' as evidence."
+    },
+    "quality": {
+     "id": "q000420",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question asks only about residency credits, but the answer adds that exchange credit may apply toward the degree if the course is fundamental and unavailable at Rutgers. Key point 3 repeats this. Both go beyond what was asked.",
+      "Residency answer itself is correct per Section 3.2 (16:332:5xx or 6xx only)."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the answer ('The exchange credit may apply toward your degree...') and delete key_points[2] ('Exchange courses must be fundamental to the degree and unavailable at Rutgers').",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Deleted the extraneous exchange-eligibility sentence and key point 3, since the question asks only about residency. Removed the page 26 evidence and section 6. Added the page 12 'courses bearing ECE course numbers' quote to support a firm 'No'. Reclassified the question as scenario/easy because it is now a single-hop lookup.",
+   "at": "2026-12-13T00:39:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T00:40:06",
+   "version": {
+    "id": "q000420",
+    "question": "I'm a non-thesis MS student and I'm thinking of taking a graduate electrical engineering course at Princeton through the Rutgers-Princeton exchange. Would that course count toward my 21 ECE residency credits?",
+    "answer": "No. ECE residency credits must come from graduate courses of the Rutgers ECE department (16:332:5xx or 6xx), and a Princeton course is not one of them.",
+    "key_points": [
+     "ECE residency credits must be Rutgers ECE department graduate courses (16:332:5xx or 6xx)",
+     "A Princeton exchange course is not a Rutgers ECE course, so it does not count toward residency"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "students earn a specific number of credits from courses bearing ECE course numbers.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Princeton exchange and residency",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000420",
+     "answer": "No. The residency requirement counts only graduate courses from the Rutgers ECE department (16:332:5xx or 6xx). A Princeton course has a different course number and is not a Rutgers ECE course, so it would not count toward your 21 ECE residency credits. It could potentially count as general degree credit, but only if it is fundamental to your degree and unavailable at Rutgers, and there is a cap on courses per semester.",
+     "pages": [
+      11,
+      12,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not state explicitly that exchange courses do not count for residency; this is inferred from the definition of residency credits. Whether an exchange course counts as a general elective is not spelled out beyond 'credits can be applied towards their degrees'."
+    },
+    "fact_checker": {
+     "id": "q000420",
+     "my_answer": "No. ECE residency credits must come from Rutgers ECE department graduate courses (16:332:5xx or 16:332:6xx), and a Princeton exchange course is not one of them.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000420",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T00:40:06"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:45:13"
+  }
+ ],
+ "updated": "2026-12-13T00:45:13",
+ "reviews": {
+  "solver": {
+   "id": "q000420",
+   "answer": "No. The residency requirement counts only graduate courses from the Rutgers ECE department (16:332:5xx or 6xx). A Princeton course has a different course number and is not a Rutgers ECE course, so it would not count toward your 21 ECE residency credits. It could potentially count as general degree credit, but only if it is fundamental to your degree and unavailable at Rutgers, and there is a cap on courses per semester.",
+   "pages": [
+    11,
+    12,
+    26
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not state explicitly that exchange courses do not count for residency; this is inferred from the definition of residency credits. Whether an exchange course counts as a general elective is not spelled out beyond 'credits can be applied towards their degrees'."
+  },
+  "fact_checker": {
+   "id": "q000420",
+   "my_answer": "No. ECE residency credits must come from Rutgers ECE department graduate courses (16:332:5xx or 16:332:6xx), and a Princeton exchange course is not one of them.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000420",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "MS residency credits",
+  "theme": "Whether a Princeton exchange course counts toward ECE residency credits.",
+  "tests": "Residency credits must be from Rutgers ECE graduate courses numbered 16:332:5xx or 6xx; Princeton exchange courses are not such courses.",
+  "skill": "apply a rule to a case",
+  "text": "MS residency credits. Whether a Princeton exchange course counts toward ECE residency credits. Tests: Residency credits must be from Rutgers ECE graduate courses numbered 16:332:5xx or 6xx; Princeton exchange courses are not such courses. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000420",
+  "my_answer": "No. Non-thesis MS students need at least 21 ECE residency credits, and these must be graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx). A Princeton course, even in electrical engineering, does not carry a Rutgers ECE course number. Section 6 lets exchange credits count toward the degree in general, but it does not make them residency credits.",
+  "pages": [
+   12,
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "question": "I'm a domestic MS thesis student on a full-time GA appointment, registered for the 6 E-credits of 332:866. I've finished all my coursework and I'm doing thesis research this semester, and this is not my final term. What's the minimum number of 332:701 research credits I need to register for to be full-time?",
+ "answer": "3 credits. Full-time is 9 credits, and both GA appointment credits (6) and graduate research credits (332:701/702) count toward that load, so 6 + 3 = 9.",
+ "key_points": [
+  "Full-time study is 9 credits",
+  "GA appointment credits (6 for full-time) and 332:701/702 research credits both count toward the 9",
+  "Minimum of 3 research credits needed"
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "graduate research (codes 332:701 and 332:702), GA Appointment (codes 332:866 and 332:867)",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8.3",
+  "12.3"
+ ],
+ "topic": "Thesis GA full-time load",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "thesis MS student with GA",
+ "id": "q000441",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T01:05:17",
+ "source": {
+  "idea": {
+   "category": "Thesis-option full-time load with assistantship",
+   "theme": "Whether a thesis student holding a GA appointment reaches full-time status while completing thesis research in the defense semester.",
+   "tests": "Full-time is 9 credits, counting graduate research and assistantship codes; GA appointments register 6 credits per term; thesis research credits are 701/702 and the thesis defense requires completion of coursework in the same semester.",
+   "bank_sim": 0.8127
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a thesis student holding a GA appointment reaches full-time status while completing thesis research in the defen",
+   "at": "2026-12-13T01:05:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T01:06:33",
+   "version": {
+    "id": "q000441",
+    "question": "I'm a domestic MS thesis student on a full-time GA appointment, registered for the 6 E-credits of 332:866. I've finished all my coursework and I'm doing thesis research this semester, but I'm not sure it's my last term. What's the minimum number of 332:701 research credits I need to register for to be full-time?",
+    "answer": "3 credits. Full-time is 9 credits, and both GA appointment credits (6) and graduate research credits (332:701/702) count toward that load, so 6 + 3 = 9.",
+    "key_points": [
+     "Full-time study is 9 credits",
+     "GA appointment credits (6 for full-time) and 332:701/702 research credits both count",
+     "Minimum of 3 research credits needed"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "graduate research (codes 332:701 and 332:702)",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.3"
+    ],
+    "topic": "Thesis GA full-time load",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "thesis MS student with GA"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000441",
+     "answer": "Probably 3 credits of 332:701. Section 8.3 counts GA appointment credits (332:866) and graduate research (332:701) toward the 9-credit full-time load, and 6 E-credits plus 3 research credits reaches 9. Registering for fewer than 9 is only allowed in your final term once all course requirements are met, which you are not sure applies.",
+     "pages": [
+      28,
+      29,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "Section 12.3 says full-time GA registration is 6 credits per term, while 8.3 says full-time is 9 credits, so the 6 E-credits alone do not make 9. The handbook does not state outright that GA credits plus research credits sum to 9. If it is your last term and all requirements are met, fewer than 9 would be allowed. Also note thesis research credits (701/702) are 6 total for the MS thesis, and an on-campus thesis researcher must register for at least one research credit (12.1)."
+    },
+    "fact_checker": {
+     "id": "q000441",
+     "my_answer": "3 credits of 332:701, since 6 GA E-credits plus 3 research credits make 9, unless this is your final term with all course requirements met, in which case you may register for fewer than 9.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 8.3 (p.29) lets students in their final term who have met all course requirements register for fewer than 9 credits. The asker has finished coursework and explicitly says they are unsure whether this is their last term, which is exactly the trigger for that exception. The reference ignores it, so the answer is misleading for this asker."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Preferred: change the question to say 'this is not my final term', which removes the ambiguity. Alternatively, add to the answer: 'If this turns out to be your final term with all course requirements met, you may register for fewer than 9 credits (Sec. 8.3).' In either case, add the evidence quote 'The ECE Graduate Program defines full-time study as a load of 9 credits.' (p.28)."
+    },
+    "quality": {
+     "id": "q000441",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The student says 'I'm not sure it's my last term,' but the answer ignores the final-term exception in 8.3: a student in their final term who has met all course requirements may register for fewer than 9 credits. If this is the final term, the minimum is 0, not 3. The answer therefore does not fully cover the scenario the question sets up."
+     ],
+     "verdict": "revise",
+     "fix": "Add to the reference answer: 'This assumes it is not your final term. If it is your final term and you have met all course requirements, you may register for fewer than 9 credits, so no research credits are required.' Keep the 3-credit answer for the non-final-term case, and keep the key points, adding the final-term exception as a fourth point.",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to state that this is not the asker's final term. This removes the Section 8.3 final-term exception, which allows fewer than 9 credits, so 3 credits is the single defensible answer. Added evidence quotes for the 9-credit full-time definition and for GA appointment codes counting toward that load.",
+   "at": "2026-12-13T01:07:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T01:08:23",
+   "version": {
+    "id": "q000441",
+    "question": "I'm a domestic MS thesis student on a full-time GA appointment, registered for the 6 E-credits of 332:866. I've finished all my coursework and I'm doing thesis research this semester, and this is not my final term. What's the minimum number of 332:701 research credits I need to register for to be full-time?",
+    "answer": "3 credits. Full-time is 9 credits, and both GA appointment credits (6) and graduate research credits (332:701/702) count toward that load, so 6 + 3 = 9.",
+    "key_points": [
+     "Full-time study is 9 credits",
+     "GA appointment credits (6 for full-time) and 332:701/702 research credits both count toward the 9",
+     "Minimum of 3 research credits needed"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "graduate research (codes 332:701 and 332:702), GA Appointment (codes 332:866 and 332:867)",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.3"
+    ],
+    "topic": "Thesis GA full-time load",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "thesis MS student with GA"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000441",
+     "answer": "You need at least 3 credits of 332:701. Full-time status is 9 credits. Your 6 GA credits (332:866) count toward that, and graduate research credits (332:701/702) count as well. The final-term and qualifying-exam exceptions do not apply to you.",
+     "pages": [
+      28,
+      29,
+      32
+     ],
+     "confidence": "high",
+     "notes": "Page 32 requires on-campus thesis researchers to register for at least one research credit, but that applies to Matriculation Continued status, not to your situation. The thesis option's 6 research credits are a degree requirement separate from this full-time calculation."
+    },
+    "fact_checker": {
+     "id": "q000441",
+     "my_answer": "You need at least 3 credits of 332:701, because full-time is 9 credits and both your 6 GA credits (332:866) and graduate research credits count toward that load.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "None material. The page-32 rule that thesis researchers register for at least one research credit applies only to Matriculation Continued status, not to full-time load. The final-term and qualifying-exam exceptions (p.29) are excluded by the facts in the question. The RCL rule does not apply because the student is domestic."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000441",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Minor: the item is a two-rule calculation (9-credit full-time rule plus the 6-credit GA registration rule), but it is still a direct computation with a single gradeable answer. The 'domestic' detail is harmless, and the 'not my final term' clause correctly rules out the final-term exception."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T01:08:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T01:11:12"
+  }
+ ],
+ "updated": "2026-12-13T01:11:12",
+ "reviews": {
+  "solver": {
+   "id": "q000441",
+   "answer": "You need at least 3 credits of 332:701. Full-time status is 9 credits. Your 6 GA credits (332:866) count toward that, and graduate research credits (332:701/702) count as well. The final-term and qualifying-exam exceptions do not apply to you.",
+   "pages": [
+    28,
+    29,
+    32
+   ],
+   "confidence": "high",
+   "notes": "Page 32 requires on-campus thesis researchers to register for at least one research credit, but that applies to Matriculation Continued status, not to your situation. The thesis option's 6 research credits are a degree requirement separate from this full-time calculation."
+  },
+  "fact_checker": {
+   "id": "q000441",
+   "my_answer": "You need at least 3 credits of 332:701, because full-time is 9 credits and both your 6 GA credits (332:866) and graduate research credits count toward that load.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "None material. The page-32 rule that thesis researchers register for at least one research credit applies only to Matriculation Continued status, not to full-time load. The final-term and qualifying-exam exceptions (p.29) are excluded by the facts in the question. The RCL rule does not apply because the student is domestic."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000441",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Minor: the item is a two-rule calculation (9-credit full-time rule plus the 6-credit GA registration rule), but it is still a direct computation with a single gradeable answer. The 'domestic' detail is harmless, and the 'not my final term' clause correctly rules out the final-term exception."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Full-time status: GA appointment plus thesis research credits",
+  "theme": "Minimum 332:701 research credits needed with a 6-credit GA registration to reach full-time.",
+  "tests": "Full-time is 9 credits; GA appointment credits (6) and graduate research credits (332:701/702) both count toward load; 6 + 3 = 9.",
+  "skill": "count credits",
+  "text": "Full-time status: GA appointment plus thesis research credits. Minimum 332:701 research credits needed with a 6-credit GA registration to reach full-time. Tests: Full-time is 9 credits; GA appointment credits (6) and graduate research credits (332:701/702) both count toward load; 6 + 3 = 9. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000441",
+  "my_answer": "3 credits. Full-time is 9 credits (8.3), and GA appointment credits (332:866) and 332:701/702 research credits both count toward it. A full-time GA registers 6 credits (12.3), so 6 + 3 = 9. The final-term exception does not apply. The 1-research-credit rules in 12.1 (Matriculation Continued) and G.2.1 (CPT) concern different situations and do not define full-time status.",
+  "pages": [
+   28,
+   29,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

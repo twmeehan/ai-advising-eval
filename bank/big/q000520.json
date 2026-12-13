@@ -1,0 +1,325 @@
+{
+ "question": "I’m an ECE professor and my research grant currently funds a PhD student’s GA appointment. The grant ends this term, and I’d like to keep the student funded by having them TA my course next term. Can I make that appointment myself and have the student register for it while the official letter is pending?",
+ "answer": "No. Individual faculty members cannot select TAs independently; the Department Chair makes the final hiring and assignment decision. The student should not register for the TA appointment until an official TA appointment letter is issued.",
+ "key_points": [
+  "Faculty members cannot independently select TAs.",
+  "The Department Chair makes the final TA hiring and assignment decision.",
+  "The student should not register for the TA appointment until an official TA appointment letter is issued."
+ ],
+ "evidence": [
+  {
+   "page": 30,
+   "quote": "These positions are funded by individual faculty members through their\nresearch grants.",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "The hiring process does not permit individual faculty members to select TAs independently.",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "The final decision on hiring and assignments of TAs lies with the\nDepartment Chair, not the Graduate Director.",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "10",
+  "12.3"
+ ],
+ "topic": "GA to TA appointment",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "faculty research advisor",
+ "id": "q000520",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:49",
+ "source": {
+  "idea": {
+   "category": "Faculty funding and appointment authority",
+   "theme": "A professor with a research grant who wants to retain a student by switching the student from a grant-funded research role to a teaching assistantship.",
+   "tests": "How individual faculty fund graduate assistantships and who controls teaching assistant hiring and assignments.",
+   "bank_sim": 0.7924
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A professor with a research grant who wants to retain a student by switching the student from a grant-funded research ro",
+   "at": "2026-12-13T02:19:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000520",
+    "question": "I’m an ECE professor and my research grant currently funds a PhD student’s GA appointment. The grant ends this term, and I’d like to keep the student funded by having them TA my course next term. Can I make that appointment myself and have the student register for it while the official letter is pending?",
+    "answer": "No. The Department Chair makes the final decision on TA hiring and assignments. The student should wait for an official TA appointment letter before registering for the appointment.",
+    "key_points": [
+     "The Department Chair makes the final TA hiring and assignment decision.",
+     "The student should wait for an official TA appointment letter before registering for the appointment."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "These positions are funded by individual faculty members through their\nresearch grants.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "The hiring process does not permit individual faculty members to select TAs independently.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "The final decision on hiring and assignments of TAs lies with the\nDepartment Chair, not the Graduate Director.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "GA to TA appointment",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "faculty research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000520",
+     "answer": "No. The handbook says hiring does not let individual faculty members select TAs independently. TA positions are decided by the Department Chair, not the Graduate Director or the faculty member. A student may register for TA codes (16:332:877 full-time or 878 part-time) only if they hold an official TA appointment letter; those without a letter should not register. So you cannot make the appointment yourself or have the student register while the letter is pending. The student can apply to the department for a TA position, which is competitive. Your grant can continue funding a GA appointment, since GAs are funded by faculty research grants, but the grant is ending.",
+     "pages": [
+      30,
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not describe what happens during the interval between a GA grant ending and a TA letter being issued."
+    },
+    "fact_checker": {
+     "id": "q000520",
+     "my_answer": "No: individual faculty cannot select TAs independently, the Department Chair makes the final hiring and assignment decision, and students without an official TA appointment letter should not register for the TA appointment courses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000520",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer omits the handbook's core point that individual faculty members may not select TAs independently; only the Department Chair decision is stated, so the key point set does not fully reflect the rule the question tests.",
+      "The question bundles two related asks (can I make the appointment; can the student register while the letter is pending). This is acceptable but should be answered explicitly.",
+      "The 'procedural' label is less accurate than 'scenario', since the item applies rules to a concrete situation."
+     ],
+     "verdict": "revise",
+     "fix": "Revise the answer to: 'No. Individual faculty members cannot select TAs independently; the Department Chair makes the final hiring and assignment decision. The student should not register for the TA appointment until an official TA appointment letter is issued.' Add the key point 'Faculty members cannot independently select TAs.' Change question_type to 'scenario'.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The answer now states the handbook's core rule that individual faculty cannot select TAs independently, and still names the Department Chair as the final decision-maker. It also answers the registration sub-question explicitly. Added a matching key point and changed question_type from procedural to scenario, following the reviewer's feedback.",
+   "at": "2026-12-13T02:23:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:24:49",
+   "version": {
+    "id": "q000520",
+    "question": "I’m an ECE professor and my research grant currently funds a PhD student’s GA appointment. The grant ends this term, and I’d like to keep the student funded by having them TA my course next term. Can I make that appointment myself and have the student register for it while the official letter is pending?",
+    "answer": "No. Individual faculty members cannot select TAs independently; the Department Chair makes the final hiring and assignment decision. The student should not register for the TA appointment until an official TA appointment letter is issued.",
+    "key_points": [
+     "Faculty members cannot independently select TAs.",
+     "The Department Chair makes the final TA hiring and assignment decision.",
+     "The student should not register for the TA appointment until an official TA appointment letter is issued."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "These positions are funded by individual faculty members through their\nresearch grants.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "The hiring process does not permit individual faculty members to select TAs independently.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "The final decision on hiring and assignments of TAs lies with the\nDepartment Chair, not the Graduate Director.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "GA to TA appointment",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000520",
+     "answer": "No. The handbook says TA hiring does not permit individual faculty members to select TAs independently; the final decision on TA hiring and assignment rests with the Department Chair, not the Graduate Director. The professor can discuss TA opportunities, but cannot make the appointment alone. Also, the student should not register for TA courses (16:332:877/878) without an official TA appointment letter; those without one should refrain from registering. Registering for GA courses would also end with the grant.",
+     "pages": [
+      30,
+      32
+     ],
+     "confidence": "high",
+     "notes": "TAs also need to be rated highly and make satisfactory progress for reappointment (p.31). The student could alternatively look for GA funding from other faculty."
+    },
+    "fact_checker": {
+     "id": "q000520",
+     "my_answer": "No; faculty cannot select TAs independently, the Department Chair makes TA hiring and assignment decisions, and students without an official appointment letter should not register for the TA courses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000520",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two closely related asks (who selects the TA, and whether the student can register before the letter), which is within the allowed limit. The answer matches Section 10 and Section 12.3."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T02:24:49"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000520",
+   "answer": "No. The handbook says TA hiring does not permit individual faculty members to select TAs independently; the final decision on TA hiring and assignment rests with the Department Chair, not the Graduate Director. The professor can discuss TA opportunities, but cannot make the appointment alone. Also, the student should not register for TA courses (16:332:877/878) without an official TA appointment letter; those without one should refrain from registering. Registering for GA courses would also end with the grant.",
+   "pages": [
+    30,
+    32
+   ],
+   "confidence": "high",
+   "notes": "TAs also need to be rated highly and make satisfactory progress for reappointment (p.31). The student could alternatively look for GA funding from other faculty."
+  },
+  "fact_checker": {
+   "id": "q000520",
+   "my_answer": "No; faculty cannot select TAs independently, the Department Chair makes TA hiring and assignment decisions, and students without an official appointment letter should not register for the TA courses.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000520",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Two closely related asks (who selects the TA, and whether the student can register before the letter), which is within the allowed limit. The answer matches Section 10 and Section 12.3."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "TA/GA appointments and hiring",
+  "theme": "Whether a faculty member can unilaterally appoint a funded student as TA and have them register before the official letter.",
+  "tests": "Individual faculty cannot select TAs independently; the Department Chair makes final TA hiring and assignment decisions. Students without an official TA/GA appointment letter should not register for the appointment courses.",
+  "skill": "apply a rule to a case",
+  "text": "TA/GA appointments and hiring. Whether a faculty member can unilaterally appoint a funded student as TA and have them register before the official letter. Tests: Individual faculty cannot select TAs independently; the Department Chair makes final TA hiring and assignment decisions. Students without an official TA/GA appointment letter should not register for the appointment courses. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000520",
+  "my_answer": "No. Individual faculty cannot select TAs independently, and the Department Chair has the final say on TA hiring and assignment (p.30). Students without an official TA or GA appointment letter should not register for 16:332:877/878 (p.32). The student should therefore wait for the official letter before registering.",
+  "pages": [
+   30,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

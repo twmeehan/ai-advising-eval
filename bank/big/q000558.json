@@ -1,0 +1,628 @@
+{
+ "question": "I'm an ECE MS student staying enrolled part-time next fall. I saw 16:332:867 labeled as a part-time GA appointment, and a professor has encouraged me to ask about grant funding. Does that code mean I qualify for a GA while staying a part-time student?",
+ "answer": "The handbook does not specify whether a part-time student can hold a GA. Section 12.3 lists 16:332:867 as the part-time GA course, which you register for only with an official appointment letter; the label describes the appointment, not your student status. Section 10 describes GAs as available to full-time graduate students. Confirm your eligibility with the ECE Graduate Program Coordinator (ECEGradProgram@soe.rutgers.edu).",
+ "key_points": [
+  "The handbook does not explicitly settle whether a part-time student can hold a GA.",
+  "16:332:867 is the part-time GA course code, registered only with an official appointment letter.",
+  "Section 10 states that GAs are available to full-time graduate students.",
+  "The student should confirm with the ECE Graduate Program Coordinator."
+ ],
+ "evidence": [
+  {
+   "page": 30,
+   "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 2,
+   "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate\nProgram Coordinator",
+   "found_pages": [
+    2
+   ]
+  }
+ ],
+ "sections": [
+  "10",
+  "12.3"
+ ],
+ "topic": "GA enrollment eligibility",
+ "question_type": "unanswerable",
+ "difficulty": "hard",
+ "persona": "part-time MS student",
+ "id": "q000558",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:39",
+ "source": {
+  "idea": {
+   "category": "Part-time assistantship appointment and enrollment status",
+   "theme": "A part-time degree student sees a registration code for a part-time GA appointment and assumes the code makes part-time students eligible for GA funding.",
+   "tests": "Graduate assistantships are available to full-time graduate students. The registration policy provides separate codes for full-time and part-time GA appointments.",
+   "bank_sim": 0.781
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A part-time degree student sees a registration code for a part-time GA appointment and assumes the code makes part-time ",
+   "at": "2026-12-13T02:33:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000558",
+    "question": "I'm an ECE MS student staying enrolled part-time next fall. I saw 16:332:867 labeled as a part-time GA appointment, and a professor has encouraged me to ask about grant funding. Does that code mean I qualify for a GA while staying a part-time student?",
+    "answer": "No. GA eligibility requires full-time graduate student status. The part-time label on 16:332:867 refers to the GA appointment being registered.",
+    "key_points": [
+     "GA eligibility requires full-time graduate student enrollment.",
+     "16:332:867 is the registration code for a part-time GA appointment."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "GA enrollment eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000558",
+     "answer": "No. 16:332:867 is the part-time GA appointment code, but GA positions are available to full-time graduate students (at least 9 credits). Being a part-time student does not qualify you. You may register for 867 only with an official GA appointment letter. Reach out to faculty about grant-funded GA positions, but you would need to be full-time to be eligible.",
+     "pages": [
+      30,
+      32,
+      28
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says GAs are open to full-time graduate students. The 867 'part-time' label refers to the appointment, not the student's enrollment status. Only US citizens and permanent residents may be part-time students at admission. Full-time status is 9 credits."
+    },
+    "fact_checker": {
+     "id": "q000558",
+     "my_answer": "No. The handbook describes GAs as available to full-time graduate students. The 'part time' label on 16:332:867 refers to the GA appointment the holder registers for, not to the student's enrollment status.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'GA eligibility requires full-time graduate student status' slightly overstates the text. The handbook (p.30) says GAs, like TAs, are 'available to full-time graduate students'; it does not use 'require' or 'only'. The reading is reasonable but should track the handbook wording.",
+      "'refers to the GA appointment being registered' is an inference from p.32 ('register for their assistantship appointments'). It is acceptable but should be phrased to match that text."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the answer: 'No. The handbook describes GAs as available to full-time graduate students (p.30). 16:332:867 is the registration code for a part-time GA appointment (p.32); it describes the appointment, not your enrollment status.' Change key point 1 to 'The handbook makes GAs available to full-time graduate students; a part-time student does not qualify.'"
+    },
+    "quality": {
+     "id": "q000558",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook is internally inconsistent on this point: Section 10 says GAs are available to full-time students, and Section 8.3 counts codes 332:866 and 332:867 toward the full-time load, while Section 12.3 lists 16:332:867 as the part-time GA code.",
+      "The reference answer resolves the conflict by declaring 'No' and asserts that the 'part-time label' means the appointment is registered part-time, which the handbook does not state. This papers over the conflict the instructions say must not be smoothed over."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the reference answer to state the conflict: Section 10 says GA positions are for full-time students, but Section 12.3 lists 16:332:867 as the part-time GA code. The handbook does not resolve whether a part-time student can hold a GA appointment, so the student should ask the ECE Graduate Program Coordinator. Change question_type to unanswerable and keep the difficulty at hard.",
+     "question_type": "unanswerable",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: I reworded the answer to follow the handbook's wording ('available to full-time graduate students'), as the fact checker asked. The appointment reading of 'part time' is now grounded in Section 12.3's own phrase 'Full-time TA and GA positions'. The answer also states that the handbook never explicitly addresses part-time students holding GAs and refers the student to the Coordinator, so t",
+   "at": "2026-12-13T02:37:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:39:21",
+   "version": {
+    "id": "q000558",
+    "question": "I'm an ECE MS student staying enrolled part-time next fall. I saw 16:332:867 labeled as a part-time GA appointment, and a professor has encouraged me to ask about grant funding. Does that code mean I qualify for a GA while staying a part-time student?",
+    "answer": "No, the code doesn't establish that. Section 12.3 uses 'full time' and 'part time' for GA positions, so 16:332:867 describes the appointment, not your enrollment status. Section 10 describes GAs as available to full-time graduate students. The handbook doesn't explicitly address part-time students holding GAs, so confirm with the ECE Graduate Program Coordinator.",
+    "key_points": [
+     "The 'part time' label on 16:332:867 describes the GA appointment/position, not the student's enrollment status, so it does not show a part-time student qualifies.",
+     "The handbook describes GAs as available to full-time graduate students.",
+     "The handbook does not explicitly address part-time students holding GAs; the student should confirm with the ECE Graduate Program Coordinator."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 2,
+      "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate\nProgram Coordinator",
+      "found_pages": [
+       2
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "GA enrollment eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000558",
+     "answer": "No. The 16:332:867 code only marks the registration for a GA appointment that is part time. It does not make you eligible for one. GAs are funded by individual faculty from research grants, so you need to ask faculty directly. The handbook describes GA positions as available to full-time graduate students, and you should not register for 866/867 without an official GA appointment letter. Part-time student status is only an option for US citizens and permanent residents, and full-time is defined as 9 credits.",
+     "pages": [
+      32,
+      30,
+      28,
+      7
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is a bit unclear here. It lists a part-time GA code (867), and 866/867 credits count toward the 9-credit full-time load (p.28). But it also says GAs are open to full-time students (p.30). So it is unclear whether a part-time student could hold even a part-time GA. The handbook does not resolve this, so ask the Graduate Program Office. The question does not state citizenship status."
+    },
+    "fact_checker": {
+     "id": "q000558",
+     "my_answer": "No: the 'part time' label on 16:332:867 describes the GA appointment, the handbook describes GAs as available to full-time graduate students, and it does not explicitly address part-time students holding GAs, so confirm with the program office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000558",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Unflagged handbook tension: Section 12.3 lists a part-time GA appointment code (332:867), but Section 10 says GAs are 'available to full-time graduate students.' The answer mentions both but does not name the conflict.",
+      "Key point 1 ('the part time label describes the appointment, not enrollment status') is an inference, not a handbook statement, but it is stated as a fact.",
+      "The reference ends in a hedge ('confirm with the Coordinator'). This is acceptable for an unanswerable-style reference, but the answer should commit to what the handbook says."
+     ],
+     "verdict": "revise",
+     "fix": "Have the reference state directly: Section 10 says GAs are available to full-time graduate students; Section 12.3 lists a part-time GA code (332:867), so the handbook is internally inconsistent on whether part-time students can hold a GA. The handbook does not resolve this. Direct the student to the ECE Graduate Program Coordinator. Reword key point 1 as an inference (the handbook does not say what 'part time' means for eligibility) rather than as a stated fact.",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The answer now names the internal tension directly. Section 10 says GAs are available to full-time students, while Section 12.3 lists a part-time GA code. The answer states that the handbook does not resolve this and directs the student to the Coordinator. Key point 1 is reworded from an asserted fact ('the label describes the appointment') to the observation that the handbook does not de",
+   "at": "2026-12-13T02:39:52"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:41:00",
+   "version": {
+    "id": "q000558",
+    "question": "I'm an ECE MS student staying enrolled part-time next fall. I saw 16:332:867 labeled as a part-time GA appointment, and a professor has encouraged me to ask about grant funding. Does that code mean I qualify for a GA while staying a part-time student?",
+    "answer": "The handbook doesn't settle this. Section 10 says GAs are available to full-time graduate students. Section 12.3 also lists a part-time GA code (16:332:867) but never says whether 'part time' refers to the appointment or permits part-time students. Because the handbook is inconsistent on this point, confirm with the ECE Graduate Program Coordinator before counting on a GA while enrolled part-time.",
+    "key_points": [
+     "Section 10 states that GAs are available to full-time graduate students.",
+     "Section 12.3 lists a part-time GA code (16:332:867) but does not say whether it lets part-time students hold a GA, so the handbook is internally inconsistent and does not resolve the question.",
+     "The student should confirm with the ECE Graduate Program Coordinator."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 2,
+      "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate\nProgram Coordinator",
+      "found_pages": [
+       2
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "GA enrollment eligibility",
+    "question_type": "unanswerable",
+    "difficulty": "hard",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000558",
+     "answer": "No. The code 16:332:867 is only the registration code for a part-time GA appointment, and you should register for it only if you hold an official GA appointment letter. Section 10 says GA positions are available to full-time graduate students, and they are funded by individual faculty through research grants. As a part-time student you would not meet that eligibility, so the code does not make you eligible. You could still talk to the professor, but the handbook ties GA positions to full-time status.",
+     "pages": [
+      30,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say outright that part-time students cannot hold a GA. It says GAs are 'available to full-time graduate students', and the 867 code exists for part-time GA appointments, which is a mild tension. Section 12.3 also says that students without an official appointment letter should not register for these codes."
+    },
+    "fact_checker": {
+     "id": "q000558",
+     "my_answer": "No, not on its own. The 867 code marks a part-time GA position, not part-time student status, and Section 10 describes GAs as available to full-time students; the handbook doesn't explicitly address part-time students holding a GA, so confirm with the Coordinator.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says Section 12.3 'never says whether part time refers to the appointment'. It does: 12.3 says 'Full-time TA and GA positions require a registration of 6 credits per term' (p.32). That frames full-time/part-time as a property of the position, not the student.",
+      "The reference calls the handbook 'inconsistent' on this point. That is overstated. A part-time appointment held by a full-time student is consistent with Section 10 (p.30) saying GAs are 'available to full-time graduate students'. The only gap is that the handbook never explicitly excludes part-time students."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 12.3 (p.32) says students without an official GA appointment letter should not register for 866/867. The code therefore follows from an appointment; it does not confer eligibility."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as follows: 'No, the code doesn't establish eligibility. Section 12.3 uses full-time/part-time to describe GA positions (\"Full-time TA and GA positions require... 6 credits\"), and you register for 867 only with an official appointment letter. Section 10 describes GAs as available to full-time graduate students. The handbook doesn't explicitly address part-time students, so confirm with the ECE Graduate Program Coordinator.' Replace key point 2 with: '16:332:867 denotes a part-time GA position and is registered only with an appointment letter; it does not make part-time students eligible.' Remove the 'internally inconsistent' language. Add the p.32 quote 'Full-time TA and GA positions require a registration of 6 credits per term.' to the evidence. Consider reclassifying the item from 'unanswerable' to 'scenario' with hedged guidance."
+    },
+    "quality": {
+     "id": "q000558",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Deliberately tests the handbook's tension between Section 10 (GAs for full-time students) and the part-time GA code 16:332:867 in Section 12.3. The answer correctly says the handbook does not settle it and names the ECE Graduate Program Coordinator, which the handbook designates for questions it does not cover.",
+      "Section 10 does partly answer the question (full-time only), so the 'unanswerable' label is a close fit rather than exact. It still works as a tension item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the fact-checker fix. The bottom line is now 'No, the code doesn't establish eligibility.' The answer explains that Section 12.3 uses full-time and part-time to describe GA positions, not student status, and that 16:332:867 is registered only with an official appointment letter. I removed the 'internally inconsistent' language, replaced key point 2, and added two p.32 quotes to th",
+   "at": "2026-12-13T02:41:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:42:36",
+   "version": {
+    "id": "q000558",
+    "question": "I'm an ECE MS student staying enrolled part-time next fall. I saw 16:332:867 labeled as a part-time GA appointment, and a professor has encouraged me to ask about grant funding. Does that code mean I qualify for a GA while staying a part-time student?",
+    "answer": "No, the code doesn't establish eligibility. Section 12.3 uses full-time and part-time to describe GA positions: full-time positions require 6 credits of registration. You register for 867 only if you hold an official appointment letter. Section 10 describes GAs as available to full-time graduate students. The handbook doesn't explicitly address part-time students holding a GA, so confirm with the ECE Graduate Program Coordinator.",
+    "key_points": [
+     "16:332:867 denotes a part-time GA position and is registered only with an official appointment letter; it does not make part-time students eligible.",
+     "Section 10 states that GAs are available to full-time graduate students.",
+     "The student should confirm with the ECE Graduate Program Coordinator."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 2,
+      "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate\nProgram Coordinator",
+      "found_pages": [
+       2
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "GA enrollment eligibility",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000558",
+     "answer": "No, not as a part-time student. The handbook says GA positions are open to full-time graduate students. 16:332:867 is the registration code for a part-time GA appointment, meaning a reduced-effort appointment, but it does not make a part-time student eligible. Full-time means 9 credits, and GA appointment credits (332:866/867) count toward that 9. If you want a GA funded from a professor's grant, plan to be full-time and get an official appointment letter before registering under the GA code. Students without an appointment letter should not register for it.",
+     "pages": [
+      7,
+      28,
+      30,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "Page 32 lists a part-time GA code (867), which could suggest part-time GAs exist. Page 30 says GAs are 'available to full-time graduate students'. The handbook never says whether a 'part-time appointment' can be held by a part-time student. I read 'part-time' as describing the appointment, not the student's enrollment status. Page 7 lets US citizens and permanent residents be part-time students, but that is a separate point. International students must be full-time regardless."
+    },
+    "fact_checker": {
+     "id": "q000558",
+     "my_answer": "No; 16:332:867 is the registration code for a part-time GA appointment, used only by students holding an official appointment letter, and Section 10 describes GAs as available to full-time graduate students, so the code alone does not make a part-time student eligible.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver goes further and says outright that part-time students cannot hold a GA. Section 10 (p.30) says GAs are 'available to full-time graduate students' but never says 'only', so the reference's hedge (not explicitly addressed, so confirm with the Coordinator, p.2) is defensible. Both answer the question actually asked ('does the code mean I qualify?') with 'No', so the item is not ambiguous on that point."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000558",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer opens with a flat 'No', but the handbook does not settle whether a part-time student can hold a GA. Section 12.3 lists 16:332:867 as the part-time GA course, while Section 10 says GAs are available to full-time graduate students. The answer then concedes the handbook doesn't address it, so the verdict contradicts its own hedge.",
+      "key_point 1 claims 867 'does not make part-time students eligible.' The handbook does not say that, and it sits in tension with 12.3 listing 867 as a part-time GA code.",
+      "Because the handbook does not resolve the question, the item is closer to 'unanswerable' than 'scenario'."
+     ],
+     "verdict": "revise",
+     "fix": "Reframe the reference answer so it leads with 'The handbook does not specify whether a part-time student can hold a GA.' Then state the two relevant passages: Section 12.3 lists 16:332:867 as the part-time GA course and requires an official appointment letter before registering, and Section 10 describes GAs as available to full-time graduate students. Direct the student to the ECE Graduate Program Coordinator (ECEGradProgram@soe.rutgers.edu). Replace key_point 1 with: '16:332:867 is the part-time GA course code, registered only with an official appointment letter.' Drop the claim that it does not make part-time students eligible. Keep key_point 2 (Section 10) and key_point 3 (confirm with the Coordinator). Change question_type to 'unanswerable'.",
+     "question_type": "unanswerable",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unsupported flat 'No'. The answer now leads with the fact that the handbook does not specify whether a part-time student can hold a GA, then cites the two relevant passages and refers the student to the Coordinator. Replaced key_point 1 with a neutral statement of what the 867 code is, dropping the unsupported claim that it 'does not make part-time students eligible'. Added a ",
+   "at": "2026-12-13T02:43:11"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:44:01",
+   "version": {
+    "id": "q000558",
+    "question": "I'm an ECE MS student staying enrolled part-time next fall. I saw 16:332:867 labeled as a part-time GA appointment, and a professor has encouraged me to ask about grant funding. Does that code mean I qualify for a GA while staying a part-time student?",
+    "answer": "The handbook does not specify whether a part-time student can hold a GA. Section 12.3 lists 16:332:867 as the part-time GA course, which you register for only with an official appointment letter; the label describes the appointment, not your student status. Section 10 describes GAs as available to full-time graduate students. Confirm your eligibility with the ECE Graduate Program Coordinator (ECEGradProgram@soe.rutgers.edu).",
+    "key_points": [
+     "The handbook does not explicitly settle whether a part-time student can hold a GA.",
+     "16:332:867 is the part-time GA course code, registered only with an official appointment letter.",
+     "Section 10 states that GAs are available to full-time graduate students.",
+     "The student should confirm with the ECE Graduate Program Coordinator."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 2,
+      "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate\nProgram Coordinator",
+      "found_pages": [
+       2
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "GA enrollment eligibility",
+    "question_type": "unanswerable",
+    "difficulty": "hard",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000558",
+     "answer": "No. 16:332:867 is only the registration code for a part-time GA appointment. It is not an eligibility category, and it does not let a part-time student hold a GA. The handbook says GA positions are open to full-time graduate students (full-time means 9 credits). A GA is funded by a faculty member's grant, so the professor's support is the right first step. To qualify, you would need to be full-time. Only after you hold an official GA appointment letter do you register for 332:866 (full-time GA) or 332:867 (part-time GA). Don't register for these codes without a letter.",
+     "pages": [
+      30,
+      32,
+      28,
+      7
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't explain what 'part-time' means in the GA code (reduced appointment versus student status). It also doesn't say whether a part-time student could hold a part-time GA appointment. The eligibility sentence says GAs are 'available to full-time graduate students,' so I read it as excluding part-time students. Whether an exception is possible is not addressed; the Graduate Director would have to answer that. Separately, p32 says a full-time GA registers for 6 credits, while p28 and p29 say full-time status needs 9 credits. These figures are not reconciled in the text.",
+     "confidence_note": ""
+    },
+    "fact_checker": {
+     "id": "q000558",
+     "my_answer": "No. 16:332:867 is only the registration code for a part-time GA appointment, which you register for once you hold an appointment letter; Section 10 says GAs are available to full-time graduate students, so the code does not make a part-time student eligible.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The opening claim, 'The handbook does not specify whether a part-time student can hold a GA', understates the text. Section 10 (p30) states that GAs, like TAs, 'are also available to full-time graduate students'. That is an eligibility statement, and the solver reads it as a direct 'No'. Labelling the item 'unanswerable' is therefore debatable: the handbook answers the asked question (does the code mean I qualify?) with a clear no."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Two readings are defensible. One treats p30 as a full-time-only eligibility rule (solver). The other treats it as non-exclusive wording (reference). As written, the item's answer category depends on which reading is chosen."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change question_type from 'unanswerable' to scenario/factual. Rewrite the answer: 'No. 16:332:867 is the registration course for a part-time GA appointment, registered only once you hold an official appointment letter (Section 12.3). The label describes the appointment, not your student status. Section 10 describes GAs as available to full-time graduate students, so the code does not make you eligible while part-time. Confirm specifics with the Graduate Program Coordinator.' In key point 1, replace 'The handbook does not explicitly settle...' with 'The code does not establish eligibility; Section 10 describes GAs as available to full-time graduate students.' Optionally drop the evidence quote about 6 credits, which is not needed."
+    },
+    "quality": {
+     "id": "q000558",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer says the handbook 'does not specify' whether a part-time student can hold a GA, but Section 10 states that GAs are available to full-time graduate students. The answer cites that sentence and then says the handbook is silent, which is internally inconsistent.",
+      "The real tension (Section 10's full-time statement versus the part-time GA course code 16:332:867 in Section 12.3) is never named, so the student is not told why the answer is uncertain.",
+      "Key point 1 overstates the silence, since the handbook does say something on point."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the answer so it states the tension explicitly: Section 10 says GAs are available to full-time graduate students, and Section 12.3 lists 16:332:867 as the part-time GA course, which is registered only with an official appointment letter. The handbook does not explicitly resolve whether a part-time student can hold a GA. Direct the student to the ECE Graduate Program Coordinator (ECEGradProgram@soe.rutgers.edu). Change key point 1 to: 'The handbook says GAs are for full-time students but also lists a part-time GA course, and does not explicitly resolve whether a part-time student can hold a GA.' Keep the other key points.",
+     "question_type": "unanswerable",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-13T02:44:01"
+  }
+ ],
+ "updated": "2026-12-13T02:44:01",
+ "reviews": {
+  "solver": {
+   "id": "q000558",
+   "answer": "No. 16:332:867 is only the registration code for a part-time GA appointment. It is not an eligibility category, and it does not let a part-time student hold a GA. The handbook says GA positions are open to full-time graduate students (full-time means 9 credits). A GA is funded by a faculty member's grant, so the professor's support is the right first step. To qualify, you would need to be full-time. Only after you hold an official GA appointment letter do you register for 332:866 (full-time GA) or 332:867 (part-time GA). Don't register for these codes without a letter.",
+   "pages": [
+    30,
+    32,
+    28,
+    7
+   ],
+   "confidence": "medium",
+   "notes": "The handbook doesn't explain what 'part-time' means in the GA code (reduced appointment versus student status). It also doesn't say whether a part-time student could hold a part-time GA appointment. The eligibility sentence says GAs are 'available to full-time graduate students,' so I read it as excluding part-time students. Whether an exception is possible is not addressed; the Graduate Director would have to answer that. Separately, p32 says a full-time GA registers for 6 credits, while p28 and p29 say full-time status needs 9 credits. These figures are not reconciled in the text.",
+   "confidence_note": ""
+  },
+  "fact_checker": {
+   "id": "q000558",
+   "my_answer": "No. 16:332:867 is only the registration code for a part-time GA appointment, which you register for once you hold an appointment letter; Section 10 says GAs are available to full-time graduate students, so the code does not make a part-time student eligible.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The opening claim, 'The handbook does not specify whether a part-time student can hold a GA', understates the text. Section 10 (p30) states that GAs, like TAs, 'are also available to full-time graduate students'. That is an eligibility statement, and the solver reads it as a direct 'No'. Labelling the item 'unanswerable' is therefore debatable: the handbook answers the asked question (does the code mean I qualify?) with a clear no."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Two readings are defensible. One treats p30 as a full-time-only eligibility rule (solver). The other treats it as non-exclusive wording (reference). As written, the item's answer category depends on which reading is chosen."
+   ],
+   "evidence_ok": true,
+   "verdict": "revise",
+   "fix": "Change question_type from 'unanswerable' to scenario/factual. Rewrite the answer: 'No. 16:332:867 is the registration course for a part-time GA appointment, registered only once you hold an official appointment letter (Section 12.3). The label describes the appointment, not your student status. Section 10 describes GAs as available to full-time graduate students, so the code does not make you eligible while part-time. Confirm specifics with the Graduate Program Coordinator.' In key point 1, replace 'The handbook does not explicitly settle...' with 'The code does not establish eligibility; Section 10 describes GAs as available to full-time graduate students.' Optionally drop the evidence quote about 6 credits, which is not needed."
+  },
+  "quality": {
+   "id": "q000558",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The reference answer says the handbook 'does not specify' whether a part-time student can hold a GA, but Section 10 states that GAs are available to full-time graduate students. The answer cites that sentence and then says the handbook is silent, which is internally inconsistent.",
+    "The real tension (Section 10's full-time statement versus the part-time GA course code 16:332:867 in Section 12.3) is never named, so the student is not told why the answer is uncertain.",
+    "Key point 1 overstates the silence, since the handbook does say something on point."
+   ],
+   "verdict": "revise",
+   "fix": "Rewrite the answer so it states the tension explicitly: Section 10 says GAs are available to full-time graduate students, and Section 12.3 lists 16:332:867 as the part-time GA course, which is registered only with an official appointment letter. The handbook does not explicitly resolve whether a part-time student can hold a GA. Direct the student to the ECE Graduate Program Coordinator (ECEGradProgram@soe.rutgers.edu). Change key point 1 to: 'The handbook says GAs are for full-time students but also lists a part-time GA course, and does not explicitly resolve whether a part-time student can hold a GA.' Keep the other key points.",
+   "question_type": "unanswerable",
+   "difficulty": "hard"
+  }
+ }
+}

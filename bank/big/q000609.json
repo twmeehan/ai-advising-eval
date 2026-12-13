@@ -1,0 +1,183 @@
+{
+ "question": "I'm an MS student registered for 16:332:699. My PhD labmate is going to meet the Canvas attendance total entirely with Guest Speaker Series talks, which fit my work schedule too. If I hit the same total, can I skip the regular ECE Colloquium talks?",
+ "answer": "No. For MS colloquium credit, your attendance must draw from both the ECE Colloquium and the ECE Guest Speaker Series, following the requirements on Canvas. The PhD rule allows attendance from either or both series.",
+ "key_points": [
+  "MS colloquium attendance must include talks from both series.",
+  "Canvas specifies the MS attendance requirements.",
+  "PhD colloquium attendance can draw from either or both series."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "attend the minimum number of ECE Colloquium and/or Guest Speaker\ntalks required on the Canvas site of the colloquium course.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "4.1"
+ ],
+ "topic": "MS colloquium attendance mix",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student",
+ "id": "q000609",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "MS colloquium attendance mix",
+   "theme": "An MS student wants to copy a PhD labmate’s colloquium attendance plan and attend only Guest Speaker Series talks.",
+   "tests": "The MS provision describes attendance drawing from both series and refers to Canvas. The PhD provision expressly uses the ECE Colloquium and/or Guest Speaker talks, with the minimum set on Canvas.",
+   "bank_sim": 0.7861
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student wants to copy a PhD labmate’s colloquium attendance plan and attend only Guest Speaker Series talks.",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000609",
+    "question": "I'm an MS student registered for 16:332:699. My PhD labmate is going to meet the Canvas attendance total entirely with Guest Speaker Series talks, which fit my work schedule too. If I hit the same total, can I skip the regular ECE Colloquium talks?",
+    "answer": "No. For MS colloquium credit, your attendance must draw from both the ECE Colloquium and the ECE Guest Speaker Series, following the requirements on Canvas. The PhD rule allows attendance from either or both series.",
+    "key_points": [
+     "MS colloquium attendance must include talks from both series.",
+     "Canvas specifies the MS attendance requirements.",
+     "PhD colloquium attendance can draw from either or both series."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "attend the minimum number of ECE Colloquium and/or Guest Speaker\ntalks required on the Canvas site of the colloquium course.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "4.1"
+    ],
+    "topic": "MS colloquium attendance mix",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000609",
+     "answer": "Not clearly. The handbook says credit for 16:332:699 requires formal enrollment and attending a minimum number of seminars 'deriving from both the ECE Colloquium and the ECE Guest Speaker Series,' per the Colloquium Canvas site. So for MS students, meeting the total only with Guest Speaker talks is not supported by the MS wording; check the Canvas site requirements.",
+     "pages": [
+      11,
+      19
+     ],
+     "confidence": "medium",
+     "notes": "Inconsistency: MS section (p.11) says seminars from both the ECE Colloquium and the Guest Speaker Series; the PhD section (p.19) says 'Colloquium and/or Guest Speaker talks' as required on Canvas. The labmate (PhD) may be allowed an all-Guest-Speaker route, but the MS wording says 'both'. The actual minimum numbers are only on Canvas, not in the handbook. Do not assume the PhD rule applies to the MS student."
+    },
+    "fact_checker": {
+     "id": "q000609",
+     "my_answer": "The MS wording (p.11) says seminars 'deriving from both the ECE Colloquium and the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site', while the PhD wording (p.19) says 'and/or'. Whether MS students must attend talks from each series is not clearly settled; Canvas governs.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The flat 'No' and key point 'MS colloquium attendance must include talks from both series' overstate p.11. 'Seminars, deriving from both the ECE Colloquium and the ECE Guest Speaker Series' can also be read as saying both series are eligible sources, not that each must be represented. The handbook also defers the actual requirements to the Canvas site."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The MS text (p.11, 'deriving from both') and the PhD text (p.19, 'and/or') are in tension, and the handbook does not state any per-series minimum. The answer hinges on an unclear reading, and the blind solver hedged ('Not clearly') for this reason."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000609",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer and key point 3 go beyond what was asked by describing the PhD rule. The question concerns only MS colloquium credit.",
+      "Key point 3 is therefore not necessary for the answer to the question as posed."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the sentence 'The PhD rule allows attendance from either or both series.' from the answer and delete key point 3 ('PhD colloquium attendance can draw from either or both series.'). Keep the MS requirement that attendance must draw from both series, and the reference to the Canvas requirements.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The flat 'No' and key point 'MS colloquium attendance must include talks from both series' overstate p.11. 'Seminars, deriving from both the ECE Colloquium and the ECE Guest Speaker Series' can also be read as saying both series are eligible sources, not that each must be represented. The handbook also defers the actual requirements to the Canvas site.\"]",
+   "at": "2026-12-13T02:52:13"
+  }
+ ],
+ "updated": "2026-12-13T02:52:13",
+ "reviews": {
+  "solver": {
+   "id": "q000609",
+   "answer": "Not clearly. The handbook says credit for 16:332:699 requires formal enrollment and attending a minimum number of seminars 'deriving from both the ECE Colloquium and the ECE Guest Speaker Series,' per the Colloquium Canvas site. So for MS students, meeting the total only with Guest Speaker talks is not supported by the MS wording; check the Canvas site requirements.",
+   "pages": [
+    11,
+    19
+   ],
+   "confidence": "medium",
+   "notes": "Inconsistency: MS section (p.11) says seminars from both the ECE Colloquium and the Guest Speaker Series; the PhD section (p.19) says 'Colloquium and/or Guest Speaker talks' as required on Canvas. The labmate (PhD) may be allowed an all-Guest-Speaker route, but the MS wording says 'both'. The actual minimum numbers are only on Canvas, not in the handbook. Do not assume the PhD rule applies to the MS student."
+  },
+  "fact_checker": {
+   "id": "q000609",
+   "my_answer": "The MS wording (p.11) says seminars 'deriving from both the ECE Colloquium and the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site', while the PhD wording (p.19) says 'and/or'. Whether MS students must attend talks from each series is not clearly settled; Canvas governs.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The flat 'No' and key point 'MS colloquium attendance must include talks from both series' overstate p.11. 'Seminars, deriving from both the ECE Colloquium and the ECE Guest Speaker Series' can also be read as saying both series are eligible sources, not that each must be represented. The handbook also defers the actual requirements to the Canvas site."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The MS text (p.11, 'deriving from both') and the PhD text (p.19, 'and/or') are in tension, and the handbook does not state any per-series minimum. The answer hinges on an unclear reading, and the blind solver hedged ('Not clearly') for this reason."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000609",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer and key point 3 go beyond what was asked by describing the PhD rule. The question concerns only MS colloquium credit.",
+    "Key point 3 is therefore not necessary for the answer to the question as posed."
+   ],
+   "verdict": "revise",
+   "fix": "Delete the sentence 'The PhD rule allows attendance from either or both series.' from the answer and delete key point 3 ('PhD colloquium attendance can draw from either or both series.'). Keep the MS requirement that attendance must draw from both series, and the reference to the Canvas requirements.",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

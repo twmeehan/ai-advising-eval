@@ -1,0 +1,217 @@
+{
+ "question": "I’m a non-thesis MS student trying to graduate in October. My for-credit internship ends September 5, and my supervisor can accept the internship report on September 17. I’m adapting it into my MS Technical Paper, but the third reader can’t approve it until September 18. My graduation paperwork is due September 16. Does submitting the internship report on time keep me on track for October graduation?",
+ "answer": "No. September 17 is within the two-week window for submitting the internship report to your supervisor. The MS Technical Paper needs all three readers’ approvals before the September 16 graduation paperwork deadline, so the September 18 approval comes too late.",
+ "key_points": [
+  "September 17 is within the two-week deadline for submitting the internship report to the supervising faculty member.",
+  "All three technical-paper approvals are required before the September 16 graduation paperwork deadline.",
+  "The September 18 approval misses the cutoff for the intended graduation date."
+ ],
+ "evidence": [
+  {
+   "page": 15,
+   "quote": "submitted within two weeks\nof completing the internship to the faculty supervising their internship credits",
+   "found_pages": [
+    15
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "For MS students pursuing the non-thesis option, the report can also be turned into the MS Technical\nPaper needed for final graduation.",
+   "found_pages": [
+    15
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "securing the approval of all three\nreaders prior to the MS graduation paperwork deadlines",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.4",
+  "3.5"
+ ],
+ "topic": "Internship and graduation timing",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000583",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:54",
+ "source": {
+  "idea": {
+   "category": "Internship report and graduation timing",
+   "theme": "A non-thesis student counting on a late-ending internship for the technical paper wants to know whether meeting the internship reporting deadline preserves the intended graduation date.",
+   "tests": "The internship report is due to the supervising faculty member within two weeks after the internship. The student can adapt it into the technical paper and must secure all three readers' approvals before the graduation paperwork deadline.",
+   "bank_sim": 0.8226
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A non-thesis student counting on a late-ending internship for the technical paper wants to know whether meeting the inte",
+   "at": "2026-12-13T02:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000583",
+    "question": "I’m a non-thesis MS student trying to graduate in October. My for-credit internship ends September 5, and my supervisor can accept the internship report on September 17. I’m adapting it into my MS Technical Paper, but the third reader can’t approve it until September 18. My graduation paperwork is due September 16. Does submitting the internship report on time keep me on track for October graduation?",
+    "answer": "No. September 17 is within the two-week window for submitting the internship report to your supervisor. The MS Technical Paper needs all three readers’ approvals before the September 16 graduation paperwork deadline, so the September 18 approval comes too late.",
+    "key_points": [
+     "September 17 is within the two-week deadline for submitting the internship report to the supervising faculty member.",
+     "All three technical-paper approvals are required before the September 16 graduation paperwork deadline.",
+     "The September 18 approval misses the cutoff for the intended graduation date."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "submitted within two weeks\nof completing the internship to the faculty supervising their internship credits",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "For MS students pursuing the non-thesis option, the report can also be turned into the MS Technical\nPaper needed for final graduation.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "securing the approval of all three\nreaders prior to the MS graduation paperwork deadlines",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "3.5"
+    ],
+    "topic": "Internship and graduation timing",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000583",
+     "answer": "No. Submitting the internship report on time does not keep you on track for October. The report is due to your supervisor within two weeks of the internship ending, i.e., by September 19, so September 17 is fine. The Technical Paper is a separate requirement, though: all three readers must approve it before the MS graduation paperwork deadline. Your third reader's approval on September 18 comes after the September 16 deadline, so you would miss October and would likely graduate at the next degree date. The supervisor and employer evaluations are due within four weeks of completing the internship (October 3), but that does not fix the paper deadline.",
+     "pages": [
+      13,
+      15,
+      17
+     ],
+     "confidence": "high",
+     "notes": "The two-week date is computed from September 5 as September 19. The handbook also asks for requests at least three weeks before deadlines (page 6), and the date a reader can approve is not under the student's control. The handbook does not say whether the deadline can be extended."
+    },
+    "fact_checker": {
+     "id": "q000583",
+     "my_answer": "No: September 17 meets the two-week internship-report deadline (due by September 19), but the Technical Paper needs all three readers' approvals before the September 16 paperwork deadline, so the September 18 approval is too late.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000583",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Mostly clean. The Sept 17 report falls within the two-week window (Sept 5 + 14 days = Sept 19), and the three-reader approval must precede the Sept 16 paperwork deadline, so the verdict follows from the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:36:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000583",
+   "answer": "No. Submitting the internship report on time does not keep you on track for October. The report is due to your supervisor within two weeks of the internship ending, i.e., by September 19, so September 17 is fine. The Technical Paper is a separate requirement, though: all three readers must approve it before the MS graduation paperwork deadline. Your third reader's approval on September 18 comes after the September 16 deadline, so you would miss October and would likely graduate at the next degree date. The supervisor and employer evaluations are due within four weeks of completing the internship (October 3), but that does not fix the paper deadline.",
+   "pages": [
+    13,
+    15,
+    17
+   ],
+   "confidence": "high",
+   "notes": "The two-week date is computed from September 5 as September 19. The handbook also asks for requests at least three weeks before deadlines (page 6), and the date a reader can approve is not under the student's control. The handbook does not say whether the deadline can be extended."
+  },
+  "fact_checker": {
+   "id": "q000583",
+   "my_answer": "No: September 17 meets the two-week internship-report deadline (due by September 19), but the Technical Paper needs all three readers' approvals before the September 16 paperwork deadline, so the September 18 approval is too late.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000583",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Mostly clean. The Sept 17 report falls within the two-week window (Sept 5 + 14 days = Sept 19), and the three-reader approval must precede the Sept 16 paperwork deadline, so the verdict follows from the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Internship report and MS Technical Paper deadlines",
+  "theme": "Whether meeting the internship report deadline keeps a non-thesis MS student on track for graduation when technical paper approval comes after the paperwork deadline.",
+  "tests": "Internship report is due within two weeks of completing the internship to the supervising faculty. The report can be turned into the MS Technical Paper. Approval of all three readers is needed before the MS graduation paperwork deadline, so a later approval misses the graduation cycle.",
+  "skill": "combine two rules",
+  "text": "Internship report and MS Technical Paper deadlines. Whether meeting the internship report deadline keeps a non-thesis MS student on track for graduation when technical paper approval comes after the paperwork deadline. Tests: Internship report is due within two weeks of completing the internship to the supervising faculty. The report can be turned into the MS Technical Paper. Approval of all three readers is needed before the MS graduation paperwork deadline, so a later approval misses the graduation cycle. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000583",
+  "my_answer": "No. The internship report is due within two weeks of the internship ending, which is by September 19, so September 17 is on time. However, the technical paper needs approval from all three readers before the MS graduation paperwork deadline. Approval on September 18 misses the September 16 deadline, so you are not on track for October.",
+  "pages": [
+   13,
+   15
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

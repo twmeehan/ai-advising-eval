@@ -217,9 +217,12 @@ class Flow:
         try:
             if fake:
                 ids = [it["id"] for it in labelled]
-                scores = [{"bank_sim": round(random.uniform(0.45, 0.95), 4), "nearest": [[q, 0.5] for q in random.sample(ids, min(3, len(ids)))]} for _ in ideas]
-                for rank, i in enumerate(sorted(range(len(ideas)), key=lambda k: scores[k]["bank_sim"]), 1):
-                    scores[i].update(rank=rank, pick_sim=scores[i]["bank_sim"])
+                scores = [{"bank_sim": round(random.uniform(0.45, 0.95), 4), "density": round(random.uniform(0.4, 0.85), 4), "nearby": random.randint(0, 12),
+                           "nearest": [[q, 0.5] for q in random.sample(ids, min(3, len(ids)))]} for _ in ideas]
+                for s in scores:
+                    s["score"] = round((s["bank_sim"] + s["density"]) / 2, 4)
+                for rank, i in enumerate(sorted(range(len(ideas)), key=lambda k: scores[k]["score"]), 1):
+                    scores[i].update(rank=rank, pick_sim=scores[i]["score"])
             else:
                 vecs, _ = sim.vectors(self.bank, {it["id"]: sim.label_text(it["label"]) for it in labelled})
                 ids = list(vecs)
@@ -231,13 +234,15 @@ class Flow:
             idea.update(s, chosen=s["rank"] <= want)
         ideas.sort(key=lambda i: i["rank"])
         chosen = ideas[:want]
-        mean = lambda xs: round(sum(i["bank_sim"] for i in xs) / len(xs), 4)
+        mean = lambda xs, f="bank_sim": round(sum(i[f] for i in xs) / len(xs), 4)
         rec = {"at": now(), "wanted": want, "bank_size": len(labelled), "avg_all": mean(ideas), "avg_chosen": mean(chosen),
-               "avg_dropped": mean(ideas[want:]) if ideas[want:] else None, "ideas": ideas}
+               "avg_dropped": mean(ideas[want:]) if ideas[want:] else None,
+               "density_all": mean(ideas, "density"), "density_chosen": mean(chosen, "density"), "ideas": ideas}
         with open(self.bank.root / "ideas.jsonl", "a") as f:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")
         msg = (f"{len(ideas)} ideas scored against {len(labelled)} questions: average similarity to the nearest existing "
-               f"question {rec['avg_all']:.2f}; kept the {want} most novel (average {rec['avg_chosen']:.2f})")
+               f"question {rec['avg_all']:.2f}, average density {rec['density_all']:.2f}; kept the {want} with the best "
+               f"combined score (similarity {rec['avg_chosen']:.2f}, density {rec['density_chosen']:.2f})")
         log("scout: " + msg)
         self.bank.event("scout", msg)
         return chosen

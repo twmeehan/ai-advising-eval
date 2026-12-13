@@ -1,0 +1,207 @@
+{
+ "question": "I'm a U.S. citizen in the non-thesis MS program and expect to graduate in May. My technical paper is approved, but I still need one required three-credit course. If that's the only course I register for in spring, will ECE count me as full-time because it's my final semester?",
+ "answer": "No. The final-term exception applies only once you have met all degree course requirements. Since you still need that course, the usual nine-credit minimum applies for full-time status.",
+ "key_points": [
+  "Registering for the single three-credit course does not give the student full-time status.",
+  "The final-term exception requires all degree course requirements to have been met.",
+  "The regular full-time minimum is nine credits."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "The program mandates that students enroll in at least 9 credits to maintain full-time status, with only a\nfew exceptions:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.3"
+ ],
+ "topic": "Final-term enrollment load",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "domestic non-thesis MS student",
+ "id": "q000625",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Final-term full-time status",
+   "theme": "A domestic MS student with one required course still outstanding plans to register for that course alone and retain full-time status because graduation is scheduled for the same term.",
+   "tests": "The final-term exception to the nine-credit full-time load applies to students who have met all degree course requirements.",
+   "bank_sim": 0.8083
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A domestic MS student with one required course still outstanding plans to register for that course alone and retain full",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000625",
+    "question": "I'm a U.S. citizen in the non-thesis MS program and expect to graduate in May. My technical paper is approved, but I still need one required three-credit course. If that's the only course I register for in spring, will ECE count me as full-time because it's my final semester?",
+    "answer": "No. The final-term exception applies only once you have met all degree course requirements. Since you still need that course, the usual nine-credit minimum applies for full-time status.",
+    "key_points": [
+     "Registering for the single three-credit course does not give the student full-time status.",
+     "The final-term exception requires all degree course requirements to have been met.",
+     "The regular full-time minimum is nine credits."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "The program mandates that students enroll in at least 9 credits to maintain full-time status, with only a\nfew exceptions:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.3"
+    ],
+    "topic": "Final-term enrollment load",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "domestic non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000625",
+     "answer": "Probably, but the handbook's wording leaves room for doubt. As a U.S. citizen you may choose part-time status, so 9 credits is not strictly required for you. If full-time status matters, the final-term exception applies to students 'in their final term who have met all course requirements,' and your last required course is the one you are taking. A strict reading could say you haven't yet met all course requirements. To be safe, confirm with the Graduate Program Office.",
+     "pages": [
+      7,
+      28,
+      29
+     ],
+     "confidence": "low",
+     "notes": "Ambiguity and inconsistency. p.7 says citizens/permanent residents may be full-time or part-time, but p.29 says 'all students must maintain a 9-credit course load' outside the listed exceptions. The exception's phrase 'have met all course requirements' is ambiguous for a student whose last course is in progress. The handbook does not state whether ECE 'counts you as full-time' for this case."
+    },
+    "fact_checker": {
+     "id": "q000625",
+     "my_answer": "No. The final-term exception to the 9-credit full-time rule (p.29) covers only students who have already met all course requirements, and this student still needs a required course.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver treats 'have met all course requirements' as ambiguous. Elsewhere the handbook uses the same idea to mean coursework that is already finished: p.32, 'completed all course requirements but have yet to finish their MS Technical Paper'; p.59, 'who have finished all coursework requirements'. So the reference's strict reading is the handbook's own usage. The question asks only whether ECE counts the student as full-time; the part-time option for US citizens (p.7) does not change that answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000625",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The citizenship detail is irrelevant to the answer, although it is realistic and does not mislead.",
+      "Slightly leading in that the question states the one remaining course; the policy test is still meaningful."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:52:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:59:04"
+  }
+ ],
+ "updated": "2026-12-13T02:59:04",
+ "reviews": {
+  "solver": {
+   "id": "q000625",
+   "answer": "Probably, but the handbook's wording leaves room for doubt. As a U.S. citizen you may choose part-time status, so 9 credits is not strictly required for you. If full-time status matters, the final-term exception applies to students 'in their final term who have met all course requirements,' and your last required course is the one you are taking. A strict reading could say you haven't yet met all course requirements. To be safe, confirm with the Graduate Program Office.",
+   "pages": [
+    7,
+    28,
+    29
+   ],
+   "confidence": "low",
+   "notes": "Ambiguity and inconsistency. p.7 says citizens/permanent residents may be full-time or part-time, but p.29 says 'all students must maintain a 9-credit course load' outside the listed exceptions. The exception's phrase 'have met all course requirements' is ambiguous for a student whose last course is in progress. The handbook does not state whether ECE 'counts you as full-time' for this case."
+  },
+  "fact_checker": {
+   "id": "q000625",
+   "my_answer": "No. The final-term exception to the 9-credit full-time rule (p.29) covers only students who have already met all course requirements, and this student still needs a required course.",
+   "solver_agreement": "disagree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver treats 'have met all course requirements' as ambiguous. Elsewhere the handbook uses the same idea to mean coursework that is already finished: p.32, 'completed all course requirements but have yet to finish their MS Technical Paper'; p.59, 'who have finished all coursework requirements'. So the reference's strict reading is the handbook's own usage. The question asks only whether ECE counts the student as full-time; the part-time option for US citizens (p.7) does not change that answer."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000625",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The citizenship detail is irrelevant to the answer, although it is realistic and does not mislead.",
+    "Slightly leading in that the question states the one remaining course; the policy test is still meaningful."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Full-time status and final-term exception",
+  "theme": "Whether a final-semester student who still needs a required course can be full-time with fewer than nine credits.",
+  "tests": "Full-time requires at least 9 credits. The final-term exception for fewer than 9 credits applies only to students who have met all degree course requirements. A student who still needs a course does not qualify.",
+  "skill": "apply a rule to a case",
+  "text": "Full-time status and final-term exception. Whether a final-semester student who still needs a required course can be full-time with fewer than nine credits. Tests: Full-time requires at least 9 credits. The final-term exception for fewer than 9 credits applies only to students who have met all degree course requirements. A student who still needs a course does not qualify. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000625",
+  "my_answer": "No. ECE defines full-time as at least 9 credits. The final-term exception covers only students who have already met all course requirements for their degree. This student still needs a required course, so the exception doesn't apply and a 3-credit load is below the full-time minimum.",
+  "pages": [
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

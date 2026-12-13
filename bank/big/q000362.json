@@ -1,0 +1,293 @@
+{
+ "question": "I've arranged a Special Problems independent study with a professor, but I'm worried about the grade hurting my GPA. Can I register for it pass/fail?",
+ "answer": "No. ECE graduate students cannot opt for Pass/Fail grading, and Special Problems courses are assigned a standard letter grade upon completion.",
+ "key_points": [
+  "Graduate students cannot take courses Pass/Fail",
+  "Special Problems courses are assigned a standard letter grade"
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "Upon course completion, students will be assigned a standard letter grade.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Graduate students in the ECE Graduate Program cannot opt for “Pass/Fail” grades for their coursework.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.4",
+  "12.6"
+ ],
+ "topic": "Special Problems grading",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "graduate student",
+ "id": "q000362",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:52:58",
+ "source": {
+  "idea": {
+   "category": "Special Problems grading",
+   "theme": "Whether a student may take a Special Problems independent study course pass/fail to reduce grade risk.",
+   "tests": "Section 12.4 says Special Problems courses receive a standard letter grade. Section 12.6 says graduate students cannot choose Pass/Fail for coursework, and that the only non-letter option is not-for-credit registration with an N prefix.",
+   "bank_sim": 0.752
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a student may take a Special Problems independent study course pass/fail to reduce grade risk.",
+   "at": "2026-12-12T23:52:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:55:45",
+   "version": {
+    "id": "q000362",
+    "question": "I've arranged a Special Problems independent study with a professor, but I'm worried about the grade hurting my GPA. Can I register for it pass/fail? Is there any other non-letter-grade option?",
+    "answer": "No. Special Problems courses receive a standard letter grade, and ECE graduate students cannot opt for Pass/Fail. The only non-letter route is registering not-for-credit with an \"N\" prefix, where you do all assignments except the final exam and are graded S or U.",
+    "key_points": [
+     "Special Problems courses are assigned a standard letter grade",
+     "Graduate students cannot take courses Pass/Fail",
+     "The only alternative is not-for-credit registration with an N prefix, graded S/U"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Upon course completion, students will be assigned a standard letter grade.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate students in the ECE Graduate Program cannot opt for “Pass/Fail” grades for their coursework.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "they will be graded with either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     }
+    ],
+    "sections": [
+     "12.4",
+     "12.6"
+    ],
+    "topic": "Special Problems grading",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000362",
+     "answer": "No. Graduate students in the ECE program cannot take courses Pass/Fail, and Special Problems courses receive a standard letter grade. The only non-letter option is taking a course 'not for credit' using an 'N' prefix at registration, with all assignments except the final exam required and a grade of S or U; but that gives no degree credit, so it would not serve a Special Problems course counted toward your degree. Also, you must first arrange faculty supervision and submit the Special Problems Application form for approval.",
+     "pages": [
+      32,
+      33
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say explicitly whether an N-prefix audit is allowed for Special Problems; that is an inference from the general non-credit rule."
+    },
+    "fact_checker": {
+     "id": "q000362",
+     "my_answer": "No. ECE graduate students cannot take courses Pass/Fail, and Special Problems courses are assigned a standard letter grade.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'The only non-letter route is registering not-for-credit with an N prefix' is presented as an option for this Special Problems course. The handbook gives the N-prefix rule only for courses in general (pp.32-33). Section 12.4 says Special Problems students 'will be assigned a standard letter grade' (p.32), so whether N-prefix applies to Special Problems is not established and arguably conflicts.",
+      "The answer does not tell the student that N-prefix registration is 'not for credit'. That is misleading for a student who presumably wants the independent study to count. The 'all assignments except the final exam' description also fits an independent study poorly."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 12.4 (Special Problems always gets a standard letter grade) and Section 12.6 (N-prefix S/U grading) are in tension for this course type, and the handbook does not resolve it."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the second question ('Is there any other non-letter-grade option?'). Revised answer: 'No. ECE graduate students cannot opt for Pass/Fail grading, and Special Problems courses are assigned a standard letter grade upon completion.' Drop key point 3 and the p.33 S/U evidence quote. Keep the p.32 quotes."
+    },
+    "quality": {
+     "id": "q000362",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Answer and key point 3 say the N-prefix route is 'the only' non-letter option. The handbook names only that route, but does not say it is the only one, so 'only' overclaims."
+     ],
+     "verdict": "revise",
+     "fix": "Change the answer's 'The only non-letter route is' to 'The other non-letter option is', and change key point 3 to: 'Not-for-credit registration uses an N prefix and is graded S or U.' Otherwise keep the item unchanged.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the second question ('any other non-letter-grade option?'). The handbook does not establish whether N-prefix not-for-credit registration applies to Special Problems, which Section 12.4 says always gets a standard letter grade. Narrowing the question also removes the 'only' overclaim the quality reviewer flagged. Dropped key point 3 and the p.33 S/U evidence.",
+   "at": "2026-12-12T23:56:41"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:58:04",
+   "version": {
+    "id": "q000362",
+    "question": "I've arranged a Special Problems independent study with a professor, but I'm worried about the grade hurting my GPA. Can I register for it pass/fail?",
+    "answer": "No. ECE graduate students cannot opt for Pass/Fail grading, and Special Problems courses are assigned a standard letter grade upon completion.",
+    "key_points": [
+     "Graduate students cannot take courses Pass/Fail",
+     "Special Problems courses are assigned a standard letter grade"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Upon course completion, students will be assigned a standard letter grade.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate students in the ECE Graduate Program cannot opt for “Pass/Fail” grades for their coursework.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.4",
+     "12.6"
+    ],
+    "topic": "Special Problems grading",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000362",
+     "answer": "No. Graduate students in the ECE program cannot take courses Pass/Fail. Special Problems courses receive a standard letter grade, so it will count in your GPA. The only non-graded route is a 'not for credit' registration with an 'N' prefix, graded S/U, which would not give credit toward your degree.",
+     "pages": [
+      32,
+      33
+     ],
+     "confidence": "high",
+     "notes": "Also, a maximum of 6 Special Problems credits can apply to the master's degree (9 for PhD)."
+    },
+    "fact_checker": {
+     "id": "q000362",
+     "my_answer": "No: ECE graduate students cannot choose Pass/Fail grading, and Special Problems courses receive a standard letter grade.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000362",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer follows from the Pass/Fail rule in the non-credit course section alone. The Special Problems letter-grade detail only reinforces it, so multi_hop is overstated.",
+      "The question is simple and answerable directly from the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:58:04"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:01:12"
+  }
+ ],
+ "updated": "2026-12-13T00:01:12",
+ "reviews": {
+  "solver": {
+   "id": "q000362",
+   "answer": "No. Graduate students in the ECE program cannot take courses Pass/Fail. Special Problems courses receive a standard letter grade, so it will count in your GPA. The only non-graded route is a 'not for credit' registration with an 'N' prefix, graded S/U, which would not give credit toward your degree.",
+   "pages": [
+    32,
+    33
+   ],
+   "confidence": "high",
+   "notes": "Also, a maximum of 6 Special Problems credits can apply to the master's degree (9 for PhD)."
+  },
+  "fact_checker": {
+   "id": "q000362",
+   "my_answer": "No: ECE graduate students cannot choose Pass/Fail grading, and Special Problems courses receive a standard letter grade.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000362",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer follows from the Pass/Fail rule in the non-credit course section alone. The Special Problems letter-grade detail only reinforces it, so multi_hop is overstated.",
+    "The question is simple and answerable directly from the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Grading policy for Special Problems",
+  "theme": "Whether a Special Problems independent study can be taken pass/fail.",
+  "tests": "ECE graduate students cannot opt for Pass/Fail grading; Special Problems courses receive a standard letter grade.",
+  "skill": "apply a rule to a case",
+  "text": "Grading policy for Special Problems. Whether a Special Problems independent study can be taken pass/fail. Tests: ECE graduate students cannot opt for Pass/Fail grading; Special Problems courses receive a standard letter grade. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000362",
+  "my_answer": "No. ECE graduate students cannot choose Pass/Fail grading, and Special Problems courses receive a standard letter grade. The only alternative the handbook mentions is registering 'not for credit' with an N prefix, graded S/U, but then the course earns no credit.",
+  "pages": [
+   32,
+   33
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

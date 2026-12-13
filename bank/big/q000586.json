@@ -1,0 +1,219 @@
+{
+ "question": "I advise an ECE PhD student who took her first qualifying exam on March 25, 2027, in the spring of her third year, and failed. She wants to use the fall exam window in year four. Can her second attempt be in year four, and what’s the latest date she can retake it?",
+ "answer": "Yes. Her March 25, 2027 attempt met the end-of-third-year requirement, so she can retake the exam in the fall of year four. The second attempt must occur within one year of the first, by March 25, 2028.",
+ "key_points": [
+  "The first attempt satisfied the requirement to attempt the exam by the end of year three.",
+  "The fall exam window in year four is within the allowed retake period.",
+  "The second-attempt deadline is March 25, 2028."
+ ],
+ "evidence": [
+  {
+   "page": 20,
+   "quote": "they must\nabsolutely take it no later than the end of the third year. Students have a maximum of two attempts for\nthis exam. If a second try becomes essential, it needs to be within a year of the first.",
+   "found_pages": [
+    20
+   ]
+  },
+  {
+   "page": 27,
+   "quote": "Pre-qualifying PhD students who fail\nto attempt the qualifying exam by the end of their third year will also be placed on academic probation.",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 21,
+   "quote": "The oral component\nof the PhD qualifying exam is offered once each semester during a two-week period, typically in the latter\nparts of October and March.",
+   "found_pages": [
+    21
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "8"
+ ],
+ "topic": "Qualifying exam retake",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "PhD research advisor",
+ "id": "q000586",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:54",
+ "source": {
+  "idea": {
+   "category": "Qualifying-exam retake across academic years",
+   "theme": "Determining the retake deadline for a student whose first qualifying attempt was timely but unsuccessful near the end of the third year.",
+   "tests": "The initial qualifying attempt is due by the end of year three. A second attempt must occur within one year of the first, and students have at most two attempts.",
+   "bank_sim": 0.825
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Determining the retake deadline for a student whose first qualifying attempt was timely but unsuccessful near the end of",
+   "at": "2026-12-13T02:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000586",
+    "question": "I advise an ECE PhD student who took her first qualifying exam on March 25, 2027, in the spring of her third year, and failed. She wants to use the fall exam window in year four. Can her second attempt be in year four, and what’s the latest date she can retake it?",
+    "answer": "Yes. Her March 25, 2027 attempt met the end-of-third-year requirement, so she can retake the exam in the fall of year four. The second attempt must occur within one year of the first, by March 25, 2028.",
+    "key_points": [
+     "The first attempt satisfied the requirement to attempt the exam by the end of year three.",
+     "The fall exam window in year four is within the allowed retake period.",
+     "The second-attempt deadline is March 25, 2028."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "they must\nabsolutely take it no later than the end of the third year. Students have a maximum of two attempts for\nthis exam. If a second try becomes essential, it needs to be within a year of the first.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Pre-qualifying PhD students who fail\nto attempt the qualifying exam by the end of their third year will also be placed on academic probation.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 21,
+      "quote": "The oral component\nof the PhD qualifying exam is offered once each semester during a two-week period, typically in the latter\nparts of October and March.",
+      "found_pages": [
+       21
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "8"
+    ],
+    "topic": "Qualifying exam retake",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000586",
+     "answer": "Yes. A second attempt in the fall of year four fits the rule that a retake must be within one year of the first attempt. The exam is offered in a two-week window in the latter part of October. The latest she can retake it is one year after the first attempt, which is March 25, 2028. The oral exam can also be taken in the summer months. A second failure may lead to a dismissal recommendation.",
+     "pages": [
+      20,
+      21
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says only 'within a year of the first' and does not define the exact deadline. I read it as March 25, 2028. The spring exam window is 'typically latter parts of March', so the March 2028 window might close before March 25, and the practical last chance could be earlier. She should confirm the exact dates with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000586",
+     "my_answer": "Yes: the March 25, 2027 attempt met the end-of-third-year attempt rule, and the retake must be within one year of the first attempt, i.e., by March 25, 2028, so the fall year-four window qualifies.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000586",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Requires combining the end-of-year-three attempt rule with the one-year retake rule, plus date arithmetic. The 'within a year' boundary is inclusive at March 25, 2028, which is consistent with the reference answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:36:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000586",
+   "answer": "Yes. A second attempt in the fall of year four fits the rule that a retake must be within one year of the first attempt. The exam is offered in a two-week window in the latter part of October. The latest she can retake it is one year after the first attempt, which is March 25, 2028. The oral exam can also be taken in the summer months. A second failure may lead to a dismissal recommendation.",
+   "pages": [
+    20,
+    21
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says only 'within a year of the first' and does not define the exact deadline. I read it as March 25, 2028. The spring exam window is 'typically latter parts of March', so the March 2028 window might close before March 25, and the practical last chance could be earlier. She should confirm the exact dates with the Graduate Program Office."
+  },
+  "fact_checker": {
+   "id": "q000586",
+   "my_answer": "Yes: the March 25, 2027 attempt met the end-of-third-year attempt rule, and the retake must be within one year of the first attempt, i.e., by March 25, 2028, so the fall year-four window qualifies.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000586",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Requires combining the end-of-year-three attempt rule with the one-year retake rule, plus date arithmetic. The 'within a year' boundary is inclusive at March 25, 2028, which is consistent with the reference answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam attempts and retake timing",
+  "theme": "Whether a second qualifying exam attempt can fall in the fall of year four and the latest retake date.",
+  "tests": "PhD students must attempt the qualifying exam by the end of year three. Maximum two attempts. A second attempt must occur within one year of the first. Oral component is offered each semester (around October and March).",
+  "skill": "apply a rule and compute a date",
+  "text": "PhD qualifying exam attempts and retake timing. Whether a second qualifying exam attempt can fall in the fall of year four and the latest retake date. Tests: PhD students must attempt the qualifying exam by the end of year three. Maximum two attempts. A second attempt must occur within one year of the first. Oral component is offered each semester (around October and March). Skill: apply a rule and compute a date."
+ },
+ "audit": {
+  "id": "q000586",
+  "my_answer": "Yes. Her first attempt on March 25, 2027 met the rule that she must take the exam no later than the end of her third year. The handbook allows two attempts, and the second must come within a year of the first. A fall year-four attempt (the late-October 2027 window) qualifies, and the latest retake date is March 25, 2028.",
+  "pages": [
+   20,
+   21,
+   27,
+   29
+  ],
+  "problems": [
+   "Minor: 'within a year' could be read as before or on March 25, 2028. Stating 'by March 25, 2028' matches the handbook's wording."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,379 @@
+{
+ "question": "I'm a faculty research advisor supervising a new GA on my grant. A colleague's TAs get an assistantship review after their first semester and an annual review at the end of spring. Does the ECE handbook specify those same assistantship reviews for my GA?",
+ "answer": "No. The handbook specifies the first-semester review and the annual end-of-spring review only for TAs and Fellows. For GAs it states only reappointment criteria: satisfactory academic progress and a research advisor who confirms the research is advancing appropriately. It gives no GA-specific assistantship review schedule.",
+ "key_points": [
+  "The first-semester and annual end-of-spring reviews are specified only for TAs and Fellows, not GAs.",
+  "For GAs the handbook gives only reappointment criteria and no assistantship-specific review schedule."
+ ],
+ "evidence": [
+  {
+   "page": 31,
+   "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "• Graduate Assistants should be making satisfactory academic progress in the graduate program and must\nhave a research advisor who confirms that the student's research is advancing appropriately.",
+   "found_pages": [
+    31
+   ]
+  }
+ ],
+ "sections": [
+  "11"
+ ],
+ "topic": "GA review timing",
+ "question_type": "unanswerable",
+ "difficulty": "medium",
+ "persona": "faculty research advisor",
+ "id": "q000531",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:19:49",
+ "source": {
+  "idea": {
+   "category": "GA performance and reappointment",
+   "theme": "A faculty supervisor is planning a new GA’s review schedule and wants to distinguish the handbook’s scheduled reviews from the evidence required for GA renewal.",
+   "tests": "The first-semester and end-of-spring review provisions name TAs and Fellows. GA reappointment requires satisfactory academic progress and confirmation from the research advisor that the research is advancing appropriately.",
+   "bank_sim": 0.8048
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A faculty supervisor is planning a new GA’s review schedule and wants to distinguish the handbook’s scheduled reviews fr",
+   "at": "2026-12-13T02:19:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:22:15",
+   "version": {
+    "id": "q000531",
+    "question": "I'm a faculty research advisor supervising a new GA on my grant. A colleague schedules a first-semester review and an annual spring review for her TAs. Does ECE specify those same review times for my GA? What evidence is required when the GA is up for reappointment?",
+    "answer": "The handbook gives the first-semester and annual end-of-spring review schedule for TAs and Fellows and leaves the GA review schedule unspecified. For reappointment, the GA must make satisfactory academic progress and have their research advisor confirm that their research is advancing appropriately.",
+    "key_points": [
+     "The handbook leaves GA review timing unspecified and names TAs and Fellows in the scheduled review provisions.",
+     "GA reappointment requires satisfactory academic progress.",
+     "The GA's research advisor must confirm that the research is advancing appropriately."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Graduate Assistants should be making satisfactory academic progress in the graduate program and must\nhave a research advisor who confirms that the student's research is advancing appropriately.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "11"
+    ],
+    "topic": "GA review and reappointment",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "faculty research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000531",
+     "answer": "No. The handbook sets a first-semester review and an annual end-of-spring review for new TAs and Fellows only. It names no equivalent review schedule for GAs. For GA reappointment, the student must be making satisfactory academic progress, and you as research advisor must confirm that the student's research is advancing appropriately. That confirmation is the only evidence the handbook names.",
+     "pages": [
+      31
+     ],
+     "confidence": "high",
+     "notes": "The handbook is silent on any GA review timing, so this is an inference from what it lists for TAs and Fellows. It does not say how the advisor's confirmation must be documented."
+    },
+    "fact_checker": {
+     "id": "q000531",
+     "my_answer": "No. The handbook sets the first-semester and annual end-of-spring reviews only for TAs and Fellows and gives no review schedule for GAs; GA reappointment requires satisfactory academic progress plus a research advisor who confirms the research is advancing appropriately.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000531",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Bundles two questions. The first (GA review timing) is unanswerable, but the second (GA reappointment evidence) is directly answerable from Section 11. That mismatch makes the item's type unclear: an assistant that answers the second part is not showing the gap the item is meant to test.",
+      "The reference answer is correct: the handbook specifies review timing for TAs and Fellows only."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the sentence 'What evidence is required when the GA is up for reappointment?' and its key points (GA satisfactory progress; advisor confirmation). Keep only the question about whether ECE specifies review times for a GA. Keep the first key point and tighten the answer to say the handbook gives review timing for TAs and Fellows and does not specify it for GAs.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the answerable reappointment sub-question, along with its key points and evidence, so the item tests only the gap: the handbook gives no GA review timing. Tightened the question to the TA-style first-semester and annual spring reviews, and shortened the answer.",
+   "at": "2026-12-13T02:23:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:24:49",
+   "version": {
+    "id": "q000531",
+    "question": "I'm a faculty research advisor supervising a new GA on my grant. A colleague's TAs get a review after their first semester and an annual review at the end of spring. Does the ECE handbook specify those same review times for my GA?",
+    "answer": "No. The handbook specifies the first-semester review and the annual end-of-spring review only for TAs and Fellows. It does not specify any review timing for GAs.",
+    "key_points": [
+     "The handbook gives the first-semester and annual end-of-spring review schedule only for TAs and Fellows and does not specify review timing for GAs."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "11"
+    ],
+    "topic": "GA review timing",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "faculty research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000531",
+     "answer": "No. The handbook specifies the post-first-semester review and the end-of-spring annual review for new TAs and Fellows, not GAs. For GAs it only states reappointment criteria: satisfactory academic progress and a research advisor who confirms the student's research is advancing appropriately. No review schedule is given for GAs. (Separately, a GA pursuing thesis MS or PhD should have an advisor by end of first semester is stated only for TAs and Fellows.) Annual IDP submission applies to PhD students generally.",
+     "pages": [
+      31,
+      28
+     ],
+     "confidence": "high",
+     "notes": "The handbook is silent on GA review timing; it neither says GAs are reviewed on the same schedule nor that they are not. Check with the Graduate Director for any unwritten practice."
+    },
+    "fact_checker": {
+     "id": "q000531",
+     "my_answer": "No: the after-first-semester review and the annual end-of-spring review are stated only for TAs and Fellows, and for GAs the handbook gives only reappointment criteria.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'It does not specify any review timing for GAs' is overbroad. Section 8 (p.27) says the Graduate Academic Standing Committee reviews 'each student's performance after every semester' for all degree students, which includes GAs. PhD students, GAs included, also submit IDPs annually (p.27-28). These are academic-standing reviews, not assistantship reviews, but the absolute claim is still inaccurate."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The per-semester academic standing review on p.27 applies to every degree student, including GAs."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the second sentence of the answer and the key point with: 'For GAs the handbook states only reappointment criteria (satisfactory academic progress and an advisor confirming research is advancing appropriately) and gives no assistantship-specific review schedule.' Optionally sharpen the question to ask about 'the assistantship reviews TAs and Fellows receive'. Add the p.31 GA reappointment-criteria quote as evidence."
+    },
+    "quality": {
+     "id": "q000531",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "Correctly unanswerable: the handbook gives first-semester and end-of-spring review timing only for TAs and Fellows. The answer is accurate.",
+      "Low practical value; an advisor is unlikely to need this, and the answer omits that the handbook does give GA reappointment criteria (satisfactory progress and advisor confirmation), which a reader may expect to see mentioned."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to the assistantship reviews that TAs and Fellows receive, so the general per-semester academic-standing review and IDPs are out of scope. Replaced the overbroad claim that the handbook specifies no review timing for GAs. The answer now says GAs get only reappointment criteria and no assistantship review schedule. Added the p.31 GA reappointment quote as evidence.",
+   "at": "2026-12-13T02:25:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:26:36",
+   "version": {
+    "id": "q000531",
+    "question": "I'm a faculty research advisor supervising a new GA on my grant. A colleague's TAs get an assistantship review after their first semester and an annual review at the end of spring. Does the ECE handbook specify those same assistantship reviews for my GA?",
+    "answer": "No. The handbook specifies the first-semester review and the annual end-of-spring review only for TAs and Fellows. For GAs it states only reappointment criteria: satisfactory academic progress and a research advisor who confirms the research is advancing appropriately. It gives no GA-specific assistantship review schedule.",
+    "key_points": [
+     "The first-semester and annual end-of-spring reviews are specified only for TAs and Fellows, not GAs.",
+     "For GAs the handbook gives only reappointment criteria and no assistantship-specific review schedule."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "• Graduate Assistants should be making satisfactory academic progress in the graduate program and must\nhave a research advisor who confirms that the student's research is advancing appropriately.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "11"
+    ],
+    "topic": "GA review timing",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "faculty research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000531",
+     "answer": "No. The handbook specifies the first-semester review and the annual end-of-spring review only for TAs and Fellows, not GAs. For a GA to be reappointed, the handbook requires satisfactory academic progress and your confirmation, as research advisor, that the research is advancing appropriately.",
+     "pages": [
+      31
+     ],
+     "confidence": "high",
+     "notes": "The handbook is silent on any scheduled GA review, so it neither requires one nor forbids one."
+    },
+    "fact_checker": {
+     "id": "q000531",
+     "my_answer": "No; the first-semester review and the annual end-of-spring review are specified only for TAs and Fellows, and for GAs the handbook gives only reappointment criteria (satisfactory academic progress and an advisor who confirms the research is advancing appropriately).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000531",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Borderline: the 'no' answer rests on the handbook listing first-semester and annual reviews only for TAs and Fellows, so it is partly answerable from the text. Still, the handbook gives no GA review schedule, so 'unanswerable' is defensible."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T02:26:36"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:29:33"
+  }
+ ],
+ "updated": "2026-12-13T02:29:33",
+ "reviews": {
+  "solver": {
+   "id": "q000531",
+   "answer": "No. The handbook specifies the first-semester review and the annual end-of-spring review only for TAs and Fellows, not GAs. For a GA to be reappointed, the handbook requires satisfactory academic progress and your confirmation, as research advisor, that the research is advancing appropriately.",
+   "pages": [
+    31
+   ],
+   "confidence": "high",
+   "notes": "The handbook is silent on any scheduled GA review, so it neither requires one nor forbids one."
+  },
+  "fact_checker": {
+   "id": "q000531",
+   "my_answer": "No; the first-semester review and the annual end-of-spring review are specified only for TAs and Fellows, and for GAs the handbook gives only reappointment criteria (satisfactory academic progress and an advisor who confirms the research is advancing appropriately).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000531",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Borderline: the 'no' answer rests on the handbook listing first-semester and annual reviews only for TAs and Fellows, so it is partly answerable from the text. Still, the handbook gives no GA review schedule, so 'unanswerable' is defensible."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Assistantship reviews and reappointment",
+  "theme": "Whether the handbook's first-semester and annual assistantship reviews apply to Graduate Assistants as they do to TAs.",
+  "tests": "The first-semester review and the annual end-of-spring review are specified for TAs and Fellows only. For GAs the handbook gives only reappointment criteria: satisfactory academic progress and an advisor confirming research is advancing appropriately. No GA-specific review schedule exists.",
+  "skill": "recognise the document is silent",
+  "text": "Assistantship reviews and reappointment. Whether the handbook's first-semester and annual assistantship reviews apply to Graduate Assistants as they do to TAs. Tests: The first-semester review and the annual end-of-spring review are specified for TAs and Fellows only. For GAs the handbook gives only reappointment criteria: satisfactory academic progress and an advisor confirming research is advancing appropriately. No GA-specific review schedule exists. Skill: recognise the document is silent."
+ },
+ "audit": {
+  "id": "q000531",
+  "my_answer": "No. The first-semester review and the annual end-of-spring review are specified only for TAs and Fellows. For GAs the handbook gives only reappointment criteria: satisfactory academic progress, plus a research advisor who confirms the research is advancing appropriately. It sets no GA-specific review schedule. General academic-standing reviews each semester and PhD IDPs apply to all students, but these are not assistantship reviews.",
+  "pages": [
+   27,
+   28,
+   31
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

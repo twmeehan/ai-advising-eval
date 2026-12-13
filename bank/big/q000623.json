@@ -1,0 +1,540 @@
+{
+ "question": "My advisor and I confirmed our three initial committee members with ECE eight months after I passed my qualifying exam. I added a fourth member a month before my proposal defense, well after the one-year mark. Now that I've defended my proposal, does that fourth member automatically carry over to my dissertation committee the way my three initial members do?",
+ "answer": "No. Only members confirmed by the end of the year after your qualifying exam automatically become part of your dissertation committee after the proposal defense. Your fourth member was added later, so they are an additional member; per the handbook, you retain discretion to keep or change additional members for the dissertation committee.",
+ "key_points": [
+  "No; only members confirmed by the end of the year after the qualifying exam automatically join the dissertation committee.",
+  "The fourth member is an additional member; the handbook says students retain discretion to keep or change additional members for the dissertation committee."
+ ],
+ "evidence": [
+  {
+   "page": 23,
+   "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense.",
+   "found_pages": [
+    23
+   ]
+  },
+  {
+   "page": 23,
+   "quote": "However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+   "found_pages": [
+    23
+   ]
+  }
+ ],
+ "sections": [
+  "4.3"
+ ],
+ "topic": "Dissertation committee carryover",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD candidate",
+ "id": "q000623",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:49:36",
+ "source": {
+  "idea": {
+   "category": "Late-added proposal committee members",
+   "theme": "A student wants to replace a member added just before the proposal defense while assembling the dissertation committee and keeping the initial members.",
+   "tests": "Members confirmed during the initial one-year window carry over automatically. Students may keep or change additional proposal committee members when forming the dissertation committee.",
+   "bank_sim": 0.8075
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student wants to replace a member added just before the proposal defense while assembling the dissertation committee a",
+   "at": "2026-12-13T02:49:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:52:13",
+   "version": {
+    "id": "q000623",
+    "question": "My advisor and I confirmed our three initial committee members with ECE eight months after I passed my qualifying exam. I added a fourth member a month before my proposal defense, well after the one-year mark. I've now defended the proposal and am putting together my dissertation committee. Can I swap that fourth member for another eligible faculty member if I keep the original three and the new lineup meets the dissertation committee requirements?",
+    "answer": "Yes. When forming your dissertation committee, you may replace the additional proposal committee member. The three members confirmed within the first year after you passed the qualifying exam carry over automatically.",
+    "key_points": [
+     "The student may replace the additional proposal committee member while forming the dissertation committee.",
+     "The three members confirmed within one year of passing the qualifying exam carry over automatically."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.3"
+    ],
+    "topic": "Replacing additional committee members",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000623",
+     "answer": "Most likely yes. Your three initial members were confirmed within a year of the qualifying exam, so they automatically carry onto the dissertation committee. The fourth member was added after the one-year mark, so they are not an automatic member and you keep discretion to keep or change them. Removing any of the initial three would need the Graduate Director's approval, but you are keeping all three. The new lineup must still meet the dissertation committee rules: at least 4 members; a full-member ECE advisor as chair; at least 2 Full/Associate ECE graduate faculty; at least one person outside the ECE graduate faculty; at least 2 with a primary ECE appointment; and SGS approval of any external member from outside Rutgers.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "Tension in the handbook. p.23 says students keep discretion over additional members for the dissertation committee. p.24 says that once the committee is formed, changes need the Graduate Director (and only if a member can't serve or the topic shifts). The answer assumes you swap before the dissertation committee is formally formed. If it already counts as formed, the Director's approval and the narrow grounds would apply."
+    },
+    "fact_checker": {
+     "id": "q000623",
+     "my_answer": "Yes. The three members confirmed within a year of the qualifying exam carry over automatically to the dissertation committee, and you have discretion to keep or change the additional (fourth) member when forming it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "p.24 says that once the dissertation committee is formed, membership changes need the Graduate Director and are limited to specific grounds. The question places the student at the formation stage ('putting together my dissertation committee'), so the p.23 discretion rule governs and the p.24 rule does not make the answer misleading."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000623",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Handbook tension: Section 4.2.1 says students 'retain the discretion to keep or change the additional members' for the dissertation committee, but Section 4.4.1 says that once the committee is formed, changes can only be made by the ECE Graduate Director and only if a member cannot serve or the topic shifts. The reference answer ignores the second passage.",
+      "The reference answer does not address whether the swap is permitted under the dissertation-committee composition rules (advisor chair, two Full/Associate members, one non-ECE member, two core-faculty members), which the student's question explicitly makes a condition.",
+      "Key point 2 concerns the three automatically carried-over members, which the question does not really ask about; the eight-month detail adds little."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the scenario but make the reference answer address both handbook passages: the student may change the non-automatic fourth member (Section 4.2.1), but once the dissertation committee is formed, membership changes require the ECE Graduate Director's approval and are limited to cases such as a member being unable to serve or a topic shift (Section 4.4.1). Alternatively, reword the question to ask only whether the swap needs Director approval. Trim key point 2 to the part the question needs, or remove it.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to whether Graduate Director approval is needed. It now states that the dissertation committee has not yet been finalized, so the question no longer depends on composition rules. The answer now covers both passages. Under Sec. 4.3, the student has discretion over additional members while assembling the committee. Under Sec. 4.2.1, removing initial members requires Di",
+   "at": "2026-12-13T02:52:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T02:54:15",
+   "version": {
+    "id": "q000623",
+    "question": "My advisor and I confirmed our three initial committee members with ECE eight months after I passed my qualifying exam. I added a fourth member a month before my proposal defense, well after the one-year mark. I've now defended the proposal and am still putting together my dissertation committee; nothing has been finalized with the program yet. Do I need the Graduate Director's approval to drop that fourth member and invite a different eligible faculty member instead?",
+    "answer": "No. Your three initial members carry over automatically, and the handbook leaves it to your discretion to keep or change additional members such as your fourth. Director approval is required only to remove an initial member. Once the dissertation committee is formed, any change can be made only by the Graduate Director, and only if a member cannot serve or your topic shifts.",
+    "key_points": [
+     "No Graduate Director approval is needed to replace the fourth (additional) member while the dissertation committee is being assembled.",
+     "Once the dissertation committee is formed, membership changes can only be made by the ECE Graduate Director, and only if a member cannot serve or the topic shifts."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "however, removing any of the initial committee members requires the ECE\nGraduate Director’s approval.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "Once the committee is formed, changes to its membership can only be made by the ECE Graduate\nDirector and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation\ntopic necessitates a committee modification.",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3",
+     "4.4.1"
+    ],
+    "topic": "Replacing additional committee members",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000623",
+     "answer": "No. The Graduate Director's approval is required only to remove one of the initial committee members, meaning the three confirmed within a year of passing the qualifying exam. Your fourth member was added after that one-year mark, so the handbook leaves it to your discretion whether to keep or change that member. You can drop and replace them with another eligible faculty member. The Graduate Director's sign-off applies only to changes once the committee is formally formed.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is not fully explicit on when the committee counts as 'formed'. Section 4.4.1 says that after formation only the Graduate Director can change membership (p24). The user says nothing is finalized, so I read that rule as not yet applying. If the program treats the committee as formed at the proposal defense, approval could be needed. Also, p22 says the removal rule covers 'initial' members, and p23 says students keep discretion over the 'additional' members."
+    },
+    "fact_checker": {
+     "id": "q000623",
+     "my_answer": "No: Director approval is needed only to remove an initial member (p22), and you keep discretion over additional members such as your fourth (p23), assuming the dissertation committee has not yet been formed.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The final sentence and key point 2 say that after formation any change can be made 'only by the Graduate Director, and only if a member cannot serve or your topic shifts.' This is incomplete. p24 continues: 'In any other circumstances, approval must come from the Dean of the School of Graduate Studies.' Read alone, the answer implies no other change route exists."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook never defines when the dissertation committee is 'formed' (p24). Initial members join it automatically post-proposal defense (p23). The question's 'nothing has been finalized with the program yet' makes the pre-formation reading reasonable. Even so, the post-formation caveat goes beyond what was asked, and it is stated inaccurately."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the reference answer and delete key point 2; they are extraneous and omit the Dean-of-SGS route on p24. Remove the p24 'Once the committee is formed...' evidence quote, or keep it and change the sentence to read: 'Once the committee is formed, changes are made by the Graduate Director only if a member cannot serve or the topic shifts; otherwise the SGS Dean must approve.' Keep the answer under 80 words."
+    },
+    "quality": {
+     "id": "q000623",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 2 and the final sentence of the answer say that after the committee is formed, changes can be made only by the Director and only if a member cannot serve or the topic shifts. Section 4.4.1 adds that changes in any other circumstance require Dean approval, so the answer is incomplete and the key point is inaccurate.",
+      "The handbook ties the discretion to keep or change 'additional members' to members confirmed by the end of the year after the qualifying exam. The question's fourth member was added well after the one-year mark, so the answer's claim that discretion covers this member is an inference the handbook does not settle."
+     ],
+     "verdict": "revise",
+     "fix": "(1) Rewrite key point 2 and the final answer sentence to: 'After the dissertation committee is formed, membership changes are made by the ECE Graduate Director only if a member cannot serve or the dissertation topic shifts; other changes require Dean of the School of Graduate Studies approval.' (2) Make the fourth member's timing fit the handbook's rule by changing the question so the fourth member was confirmed within one year of passing the qualifying exam (for example, 'I added a fourth member a few months after passing'). Then the discretion point is supported directly.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: I removed the final answer sentence, key point 2 and the p24 evidence quote. They described post-formation changes, which the question does not ask about, and they left out the Dean-of-SGS route. I narrowed the question to say explicitly that the dissertation committee has not been formed yet, which removes the open 'when is it formed' reading. I did not move the fourth member inside the ",
+   "at": "2026-12-13T02:54:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:55:54",
+   "version": {
+    "id": "q000623",
+    "question": "My advisor and I confirmed our three initial committee members with ECE eight months after I passed my qualifying exam. I added a fourth member a month before my proposal defense, well after the one-year mark. I've now defended the proposal, but my dissertation committee hasn't been formed yet. Do I need the Graduate Director's approval to drop that fourth member and invite a different eligible faculty member instead?",
+    "answer": "No. Members confirmed by the end of the year after your qualifying exam carry over automatically to the dissertation committee, and removing any of those initial members requires the Graduate Director's approval. The handbook leaves the additional members to your discretion. Your fourth member was added after the one-year mark, so they count as an additional member.",
+    "key_points": [
+     "No Graduate Director approval is needed to replace the fourth (additional) member before the dissertation committee is formed; students retain discretion over additional members.",
+     "Graduate Director approval is required only to remove one of the initial committee members (those confirmed within a year of the qualifying exam)."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "As research progresses, students may wish to add more\nmembers to their committee; however, removing any of the initial committee members requires the ECE\nGraduate Director’s approval.",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "Replacing additional committee members",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000623",
+     "answer": "Most likely no, you do not need the Graduate Director's approval to drop the fourth member. The handbook requires approval to remove members only from the initial committee members, meaning the three confirmed within a year of the qualifying exam (p.22). Your three were confirmed at eight months, so those are the initial ones. The fourth was added after the one-year mark, so it is not an initial member and is not automatically carried onto your dissertation committee (p.23). You keep discretion to keep or change the additional members for the dissertation committee (p.23). Swapping in a different eligible faculty member is therefore allowed. Make sure the final dissertation committee meets the composition rules: at least four members, a full-member ECE advisor as chair, two or more Full or Associate ECE graduate faculty, at least one non-ECE-graduate-faculty member, and at least two core ECE-appointed faculty (p.24). Once the dissertation committee is formed, later changes require the Graduate Director, and in other circumstances SGS Dean approval (p.24). If the new member is outside Rutgers, SGS approval is needed (p.24). Also tell the Graduate Program Office who is on the committee.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say directly whether a member added after the one-year mark counts as 'initial'. The answer rests on reading the 'initial' wording on p.22 together with the p.23 statement that only members confirmed by the end of the post-qualifying year automatically join the dissertation committee. Also, the p.22 text says initial members can be removed only with Director approval, but p.23 says students retain discretion over additional members, with no explicit mention of removal approval for them. Note that p.24 places any change after the dissertation committee is formed under Director control. The fourth member was added before the proposal defense, which was needed to reach the minimum of four on the proposal committee (p.22-23). The question also does not say whether the proposal committee itself is considered finished, so a student could reasonably confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000623",
+     "my_answer": "No. Only removing initial members (those confirmed within a year of the qualifying exam) needs the Graduate Director's approval. A member added after the one-year mark is an 'additional member', and the student has discretion to keep or change additional members for the dissertation committee (pp.22-23).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000623",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Papers over a handbook tension. Section 4.2.1 says students keep discretion over additional members and only removing initial members needs GD approval. Section 4.4.1 says that once the dissertation committee is formed, membership changes can be made only by the ECE Graduate Director and otherwise require Dean approval. The reference's flat 'No' ignores 4.4.1.",
+      "Ignores the composition and minimum-size rules. The proposal committee needs at least four members, and the dissertation committee needs at least four, including two core ECE faculty and one non-ECE member. Dropping the fourth member may break those minimums, and the answer does not address this.",
+      "The question is about a committee that has not yet been formed, but the reference applies rules written for formed committees."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the question about dropping the fourth member before the dissertation committee is formed. Revise the reference so that it (a) says the handbook gives students discretion over additional members (Section 4.2.1), (b) notes that Section 4.4.1 says changes after formation are made by the ECE Graduate Director and otherwise need Dean approval, so the student should confirm with the Director, and (c) states that the dissertation committee must still meet the minimum of four members and the composition rules. Remove the flat 'No' from the answer.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The original question asked whether Graduate Director approval was needed to drop the late-added member. The handbook gives no single answer to that. Section 4.3 gives students discretion over additional members. Section 4.4.1 says that once the committee is formed, only the Graduate Director can make changes, with Dean approval in other cases. The handbook also does not say when the diss",
+   "at": "2026-12-13T02:56:29"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T02:57:08",
+   "version": {
+    "id": "q000623",
+    "question": "My advisor and I confirmed our three initial committee members with ECE eight months after I passed my qualifying exam. I added a fourth member a month before my proposal defense, well after the one-year mark. Now that I've defended my proposal, does that fourth member automatically carry over to my dissertation committee the way my three initial members do?",
+    "answer": "No. Only members confirmed by the end of the year after your qualifying exam automatically become part of your dissertation committee after the proposal defense. Your fourth member was added later, so they are an additional member, and the handbook leaves keeping or changing additional members to your discretion. Either way, your dissertation committee must still have at least four members.",
+    "key_points": [
+     "No; only members confirmed by the end of the year after the qualifying exam automatically join the dissertation committee.",
+     "The fourth member is an additional member whom the student has discretion to keep or change for the dissertation committee."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "The PhD Dissertation Committee should comprise at least four members, including:",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "4.3",
+     "4.4.1"
+    ],
+    "topic": "Dissertation committee carryover",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000623",
+     "answer": "No, not automatically. Only members confirmed by the end of the year after passing the qualifying exam automatically carry over to the dissertation committee after the proposal defense. Your three initial members (confirmed at eight months) carry over. The fourth member was added after the one-year mark, so they are not automatic. You keep the discretion to keep or change additional members, so you would need to choose and notify the ECE Graduate Program that this person is on your dissertation committee. The dissertation committee still needs at least four members, including a Full-member advisor as chair, at least one non-ECE-faculty member, and at least two core ECE faculty.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says students 'retain the discretion to keep or change the additional members' but does not spell out the procedure for adding a post-one-year member. Section 4.4.1 also says changes to a formed committee go through the ECE Graduate Director. The answer is therefore an inference about the procedure, though the non-automatic status follows from the text."
+    },
+    "fact_checker": {
+     "id": "q000623",
+     "my_answer": "No, only members confirmed by the end of the year after the qualifying exam carry over automatically (p.23); the later-added fourth member is an 'additional member' whom the student may keep or change for the dissertation committee.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The final sentence ('Either way, your dissertation committee must still have at least four members') is correct (p.24) but goes beyond the question, which only asks whether the fourth member carries over automatically. It is grading noise and should be removed."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 4.4.1 (p.24) says that once the committee is formed, membership changes can only be made by the ECE Graduate Director, and only if a member cannot serve or the topic shifts. This sits in tension with the p.23 discretion to 'keep or change the additional members.' The answer's unqualified 'leaves keeping or changing additional members to your discretion' should be tied to the p.23 wording so it does not imply unlimited later changes."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the last sentence of the reference answer and the p.24 'at least four members' evidence quote. Rephrase the discretion sentence to: 'Your fourth member was added later, so they are an additional member; per the handbook, you retain discretion to keep or change additional members for the dissertation committee.' Key points can stay as they are."
+    },
+    "quality": {
+     "id": "q000623",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The phrase 'well after the one-year mark' slightly signals the answer, but the timing facts are needed to reach the verdict.",
+      "The answer is consistent with Sections 4.2.1, 4.3 and 4.4.1: automatic carryover applies only to members confirmed by the end of the year after the exam, the student has discretion over additional members, and the dissertation committee needs at least four members.",
+      "Key points are atomic and match the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Deleted the out-of-scope final sentence about the four-member minimum and its p.24 evidence quote. Rephrased the discretion sentence to follow the p.23 wording so it does not imply unlimited later changes, given the Section 4.4.1 restrictions. Adjusted key point 2 to match, and limited sections to 4.3.",
+   "at": "2026-12-13T02:57:37"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T02:58:11",
+   "version": {
+    "id": "q000623",
+    "question": "My advisor and I confirmed our three initial committee members with ECE eight months after I passed my qualifying exam. I added a fourth member a month before my proposal defense, well after the one-year mark. Now that I've defended my proposal, does that fourth member automatically carry over to my dissertation committee the way my three initial members do?",
+    "answer": "No. Only members confirmed by the end of the year after your qualifying exam automatically become part of your dissertation committee after the proposal defense. Your fourth member was added later, so they are an additional member; per the handbook, you retain discretion to keep or change additional members for the dissertation committee.",
+    "key_points": [
+     "No; only members confirmed by the end of the year after the qualifying exam automatically join the dissertation committee.",
+     "The fourth member is an additional member; the handbook says students retain discretion to keep or change additional members for the dissertation committee."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.3"
+    ],
+    "topic": "Dissertation committee carryover",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000623",
+     "answer": "No, not automatically. Only members confirmed by the end of the year after passing the qualifying exam automatically carry over to the dissertation committee after the proposal defense. Your three members were confirmed at eight months, so they carry over. Your fourth member was added after the one-year mark, so they do not carry over automatically. You retain discretion to keep or change the additional members, so you would need to choose to include them on the dissertation committee.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "high",
+     "notes": "The handbook says students 'retain the discretion to keep or change the additional members for the dissertation committee', so the fourth member can be kept by choice. The dissertation committee must also meet the composition requirements (at least four members, an external member, and so on)."
+    },
+    "fact_checker": {
+     "id": "q000623",
+     "my_answer": "No, only members confirmed by the end of the year after the qualifying exam carry over automatically; the later-added fourth member is an additional member, whom you may keep or change for the dissertation committee.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000623",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The core answer ('No, members confirmed after the one-year window do not automatically join') is correct and supported by Section 4.2.1 and 4.3. The second key point adds the discretion rule (keep or change additional members), which is a consequence of the answer rather than something the question asks, so it goes slightly beyond the question's scope. The handbook's phrase 'additional members' is also not explicitly tied to late-added members, so the link is an inference."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite key point 2 to: 'The fourth member was confirmed after the one-year window, so they are not automatically part of the dissertation committee.' Move the discretion sentence out of the key points (it may stay in the answer text as context). Keep key point 1 unchanged.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-13T02:58:11"
+  }
+ ],
+ "updated": "2026-12-13T02:58:11",
+ "reviews": {
+  "solver": {
+   "id": "q000623",
+   "answer": "No, not automatically. Only members confirmed by the end of the year after passing the qualifying exam automatically carry over to the dissertation committee after the proposal defense. Your three members were confirmed at eight months, so they carry over. Your fourth member was added after the one-year mark, so they do not carry over automatically. You retain discretion to keep or change the additional members, so you would need to choose to include them on the dissertation committee.",
+   "pages": [
+    22,
+    23,
+    24
+   ],
+   "confidence": "high",
+   "notes": "The handbook says students 'retain the discretion to keep or change the additional members for the dissertation committee', so the fourth member can be kept by choice. The dissertation committee must also meet the composition requirements (at least four members, an external member, and so on)."
+  },
+  "fact_checker": {
+   "id": "q000623",
+   "my_answer": "No, only members confirmed by the end of the year after the qualifying exam carry over automatically; the later-added fourth member is an additional member, whom you may keep or change for the dissertation committee.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000623",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The core answer ('No, members confirmed after the one-year window do not automatically join') is correct and supported by Section 4.2.1 and 4.3. The second key point adds the discretion rule (keep or change additional members), which is a consequence of the answer rather than something the question asks, so it goes slightly beyond the question's scope. The handbook's phrase 'additional members' is also not explicitly tied to late-added members, so the link is an inference."
+   ],
+   "verdict": "revise",
+   "fix": "Rewrite key point 2 to: 'The fourth member was confirmed after the one-year window, so they are not automatically part of the dissertation committee.' Move the discretion sentence out of the key points (it may stay in the answer text as context). Keep key point 1 unchanged.",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

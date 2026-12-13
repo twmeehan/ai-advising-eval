@@ -1,0 +1,222 @@
+{
+ "question": "I'm an F-1 ECE PhD student with a part-time offer related to my research for next spring. I'll still be taking required courses. My GPA is 3.42 and I'm on academic probation, but I have no Incompletes. Am I eligible for pre-completion OPT while I'm on probation?",
+ "answer": "No. Pre-completion OPT requires good academic standing, and your 3.42 GPA puts you below the PhD minimum of 3.5 and on probation. Having no Incompletes satisfies the separate Incomplete-grade condition.",
+ "key_points": [
+  "Good academic standing is required for OPT.",
+  "A PhD GPA below 3.5 triggers academic probation.",
+  "Having no Incompletes satisfies only the separate Incomplete-grade condition."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "• Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+   "found_pages": [
+    59
+   ]
+  }
+ ],
+ "sections": [
+  "8.4",
+  "Appendix G.2.2"
+ ],
+ "topic": "OPT Academic Standing",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "F-1 PhD student",
+ "id": "q000578",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:33:54",
+ "source": {
+  "idea": {
+   "category": "OPT eligibility during GPA probation",
+   "theme": "An F-1 doctoral student with no Incompletes is already on GPA probation and wants to pursue pre-completion OPT.",
+   "tests": "OPT eligibility includes good academic standing as well as a separate limit on Incomplete grades, and a PhD GPA below 3.5 triggers academic probation.",
+   "bank_sim": 0.8138
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An F-1 doctoral student with no Incompletes is already on GPA probation and wants to pursue pre-completion OPT.",
+   "at": "2026-12-13T02:33:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T02:36:45",
+   "version": {
+    "id": "q000578",
+    "question": "I'm an F-1 ECE PhD student with a part-time offer related to my research for next spring. I'll still be taking required courses. My GPA is 3.42 and I'm on academic probation, but I have no Incompletes. Am I eligible for pre-completion OPT while I'm on probation?",
+    "answer": "No. Pre-completion OPT requires good academic standing, and your 3.42 GPA puts you below the PhD minimum of 3.5 and on probation. Having no Incompletes satisfies the separate Incomplete-grade condition.",
+    "key_points": [
+     "Good academic standing is required for OPT.",
+     "A PhD GPA below 3.5 triggers academic probation.",
+     "Having no Incompletes satisfies only the separate Incomplete-grade condition."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "• Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "Appendix G.2.2"
+    ],
+    "topic": "OPT Academic Standing",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000578",
+     "answer": "Probably not, though the handbook doesn't settle it explicitly. Pre-completion OPT requires good academic standing and no more than one Incomplete (from the immediately preceding semester). You have no Incompletes, and part-time pre-completion OPT while school is in session before finishing coursework fits your plan. But being on probation with a 3.42 GPA (below the PhD 3.5 threshold) strongly suggests you aren't in good academic standing. Confirm with the ECE Graduate Director (who reviews the ECE OPT Request Form) and Rutgers Global, which gives the final approval.",
+     "pages": [
+      59,
+      27,
+      29,
+      58
+     ],
+     "confidence": "low",
+     "notes": "The handbook never defines 'good academic standing' or says whether probation disqualifies. This is an inference. Also, any OPT time is deducted from the one-year post-degree practical training allotment."
+    },
+    "fact_checker": {
+     "id": "q000578",
+     "my_answer": "No. OPT eligibility requires good academic standing (p.59), and a PhD GPA below 3.5 automatically places a student on probation (p.29), so a student on probation does not meet that condition, even with no Incompletes.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000578",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The OPT section requires 'good academic standing', which the handbook does not define. The answer treats probation (a GPA below 3.5) as failing that standing, which is a reasonable inference but not stated outright.",
+      "The question needs Section 8 (probation triggers) plus Appendix G.2.2 (OPT conditions), so it is multi-hop rather than easy."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T02:36:45"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T02:44:54"
+  }
+ ],
+ "updated": "2026-12-13T02:44:54",
+ "reviews": {
+  "solver": {
+   "id": "q000578",
+   "answer": "Probably not, though the handbook doesn't settle it explicitly. Pre-completion OPT requires good academic standing and no more than one Incomplete (from the immediately preceding semester). You have no Incompletes, and part-time pre-completion OPT while school is in session before finishing coursework fits your plan. But being on probation with a 3.42 GPA (below the PhD 3.5 threshold) strongly suggests you aren't in good academic standing. Confirm with the ECE Graduate Director (who reviews the ECE OPT Request Form) and Rutgers Global, which gives the final approval.",
+   "pages": [
+    59,
+    27,
+    29,
+    58
+   ],
+   "confidence": "low",
+   "notes": "The handbook never defines 'good academic standing' or says whether probation disqualifies. This is an inference. Also, any OPT time is deducted from the one-year post-degree practical training allotment."
+  },
+  "fact_checker": {
+   "id": "q000578",
+   "my_answer": "No. OPT eligibility requires good academic standing (p.59), and a PhD GPA below 3.5 automatically places a student on probation (p.29), so a student on probation does not meet that condition, even with no Incompletes.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000578",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The OPT section requires 'good academic standing', which the handbook does not define. The answer treats probation (a GPA below 3.5) as failing that standing, which is a reasonable inference but not stated outright.",
+    "The question needs Section 8 (probation triggers) plus Appendix G.2.2 (OPT conditions), so it is multi-hop rather than easy."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "International students: pre-completion OPT eligibility and academic probation",
+  "theme": "Whether a PhD student on probation with a GPA below 3.5 is eligible for OPT.",
+  "tests": "OPT eligibility requires good academic standing and no more than one Incomplete from the immediately preceding semester. PhD GPA below 3.5 (MS below 3.0) automatically triggers academic probation, which means not in good standing.",
+  "skill": "combine two rules",
+  "text": "International students: pre-completion OPT eligibility and academic probation. Whether a PhD student on probation with a GPA below 3.5 is eligible for OPT. Tests: OPT eligibility requires good academic standing and no more than one Incomplete from the immediately preceding semester. PhD GPA below 3.5 (MS below 3.0) automatically triggers academic probation, which means not in good standing. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000578",
+  "my_answer": "No. ECE eligibility for OPT, including pre-completion OPT, requires good academic standing (p.59). A PhD GPA below 3.5 automatically triggers academic probation (pp.27, 29), so a student on probation is not in good standing. Having no Incompletes meets only the separate Incomplete-grade condition. The part-time, in-session, before-finishing-coursework conditions for pre-completion OPT otherwise fit this student.",
+  "pages": [
+   27,
+   29,
+   59
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

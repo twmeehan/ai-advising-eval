@@ -1,0 +1,183 @@
+{
+ "question": "I'm finishing my third year in the ECE PhD program with a 3.9 GPA, a passed qualifying exam, and a dissertation advisor. I've been actively working on a distinct dissertation topic, but I have no tangible research advances to show. Can the Academic Standing Committee still review whether I should be allowed to continue?",
+ "answer": "Yes. Reaching the end of the third year without substantial research progress requires a committee review for possible dismissal. The progress criteria include tangible research advances alongside having an advisor and actively pursuing a unique dissertation topic.",
+ "key_points": [
+  "Lack of substantial research progress at the end of year three triggers committee review.",
+  "The review determines whether the student may continue in the program.",
+  "Tangible research advances are a required part of the progress criteria."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "PhD students reaching the end of their third year without demonstrating substantial research progress.\nTo be deemed as making progress, students should have a research advisor, be actively pursuing a\nunique dissertation topic, and show tangible advancements in their research.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4"
+ ],
+ "topic": "Third-year research progress",
+ "question_type": "scenario",
+ "difficulty": "hard",
+ "persona": "third-year PhD candidate",
+ "id": "q000460",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T02:09:05",
+ "source": {
+  "idea": {
+   "category": "Third-year PhD research progress review",
+   "theme": "A doctoral candidate with a research advisor, a passed qualifying exam, and strong grades who reaches the end of year three without tangible dissertation progress.",
+   "tests": "Lack of substantial research progress at the end of the third year calls for committee review for possible dismissal. The progress criteria include an advisor, active pursuit of a unique dissertation topic, and tangible research advances.",
+   "bank_sim": 0.7585
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A doctoral candidate with a research advisor, a passed qualifying exam, and strong grades who reaches the end of year th",
+   "at": "2026-12-13T02:09:05"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T02:11:10",
+   "version": {
+    "id": "q000460",
+    "question": "I'm finishing my third year in the ECE PhD program with a 3.9 GPA, a passed qualifying exam, and a dissertation advisor. I've been actively working on a distinct dissertation topic, but I have no tangible research advances to show. Can the Academic Standing Committee still review whether I should be allowed to continue?",
+    "answer": "Yes. Reaching the end of the third year without substantial research progress requires a committee review for possible dismissal. The progress criteria include tangible research advances alongside having an advisor and actively pursuing a unique dissertation topic.",
+    "key_points": [
+     "Lack of substantial research progress at the end of year three triggers committee review.",
+     "The review determines whether the student may continue in the program.",
+     "Tangible research advances are a required part of the progress criteria."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "PhD students reaching the end of their third year without demonstrating substantial research progress.\nTo be deemed as making progress, students should have a research advisor, be actively pursuing a\nunique dissertation topic, and show tangible advancements in their research.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4"
+    ],
+    "topic": "Third-year research progress",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "third-year PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000460",
+     "answer": "Yes. The Academic Standing Committee reviews for possible dismissal any PhD student who reaches the end of the third year without demonstrating substantial research progress. Progress means having an advisor, actively pursuing a unique dissertation topic, and showing tangible advancements. You meet the first two but not the third. Your 3.9 GPA and passed qualifying exam do not exempt you from this review. It is a review for possible dismissal, not an automatic dismissal.",
+     "pages": [
+      29,
+      27,
+      28
+     ],
+     "confidence": "medium",
+     "notes": "Section 8 also describes the third-year evaluation as applying to students 'without dissertation advisors'. Section 8.4 states the progress criterion generally, and I applied that one."
+    },
+    "fact_checker": {
+     "id": "q000460",
+     "my_answer": "Section 8.4 (p. 29) lists end-of-third-year lack of substantial progress (including tangible advancements) as requiring Academic Standing Committee review. Section 8 (pp. 27-28), however, ties the third-year evaluation to students without dissertation advisors and says post-qualifying students with advisors are monitored by their advisor and Proposal/Dissertation Committees, so the handbook does not clearly answer this case.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'Yes ... requires a committee review' is stated without qualification. Section 8 (pp. 27-28) says the third-year evaluation applies to 'students without dissertation advisors'. It also says that once PhD students have passed the qualifying exam and identified a dissertation advisor, 'their progress is consistently monitored by both their research advisor and the PhD Proposal and Dissertation Committees'."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8 (pp. 27-28) and Section 8.4 (p. 29) are in tension for exactly this asker: a post-qualifying student who has an advisor. The question's 'still' targets this conflict directly, so the answer depends on which passage controls."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000460",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The 3.9 GPA, passed exam and advisor are distractors; the answer rests on a single academic-standing rule.",
+      "The 'hard' label overstates the reasoning required; one section applied directly to the facts is medium difficulty."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"'Yes ... requires a committee review' is stated without qualification. Section 8 (pp. 27-28) says the third-year evaluation applies to 'students without dissertation advisors'. It also says that once PhD students have passed the qualifying exam and identified a dissertation advisor, 'their progress is consistently monitored by both their research advisor and the PhD Proposal and Dissertation Com",
+   "at": "2026-12-13T02:11:10"
+  }
+ ],
+ "updated": "2026-12-13T02:11:10",
+ "reviews": {
+  "solver": {
+   "id": "q000460",
+   "answer": "Yes. The Academic Standing Committee reviews for possible dismissal any PhD student who reaches the end of the third year without demonstrating substantial research progress. Progress means having an advisor, actively pursuing a unique dissertation topic, and showing tangible advancements. You meet the first two but not the third. Your 3.9 GPA and passed qualifying exam do not exempt you from this review. It is a review for possible dismissal, not an automatic dismissal.",
+   "pages": [
+    29,
+    27,
+    28
+   ],
+   "confidence": "medium",
+   "notes": "Section 8 also describes the third-year evaluation as applying to students 'without dissertation advisors'. Section 8.4 states the progress criterion generally, and I applied that one."
+  },
+  "fact_checker": {
+   "id": "q000460",
+   "my_answer": "Section 8.4 (p. 29) lists end-of-third-year lack of substantial progress (including tangible advancements) as requiring Academic Standing Committee review. Section 8 (pp. 27-28), however, ties the third-year evaluation to students without dissertation advisors and says post-qualifying students with advisors are monitored by their advisor and Proposal/Dissertation Committees, so the handbook does not clearly answer this case.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "'Yes ... requires a committee review' is stated without qualification. Section 8 (pp. 27-28) says the third-year evaluation applies to 'students without dissertation advisors'. It also says that once PhD students have passed the qualifying exam and identified a dissertation advisor, 'their progress is consistently monitored by both their research advisor and the PhD Proposal and Dissertation Committees'."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Section 8 (pp. 27-28) and Section 8.4 (p. 29) are in tension for exactly this asker: a post-qualifying student who has an advisor. The question's 'still' targets this conflict directly, so the answer depends on which passage controls."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000460",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The 3.9 GPA, passed exam and advisor are distractors; the answer rests on a single academic-standing rule.",
+    "The 'hard' label overstates the reasoning required; one section applied directly to the facts is medium difficulty."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

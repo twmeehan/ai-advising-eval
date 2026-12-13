@@ -1,0 +1,325 @@
+{
+ "question": "I'm a PhD student in Machine Learning. Last semester I took a 3-credit Special Problems independent study with a professor, earned an A, and learned a lot of deep learning. I only have three listed core courses done, so can I just count that independent study as my fourth core course for the qualifying exam requirement?",
+ "answer": "Not on your own. Special Problems is not on the Machine Learning core list, so it counts only as an approved substitution. Approval from the ECE Graduate Program Office must be obtained before enrolling, and retrospective substitution requests might not be entertained. You should not assume it counts.",
+ "key_points": [
+  "Special Problems is not on the listed core courses for the specialization",
+  "Substitutions require approval from the ECE Graduate Program Office",
+  "Approval must be secured before enrolling; retrospective requests might not be entertained"
+ ],
+ "evidence": [
+  {
+   "page": 47,
+   "quote": "students are required to complete 4 Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+ or higher from the provided lists.",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "If students consider substituting any core or elective courses in their specialization with an unlisted course, they must seek approval from the ECE Graduate Program Office.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Importantly, students should secure this approval before enrolling in the intended course.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Retrospective substitution requests might not be entertained.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "Appendix C.5"
+ ],
+ "topic": "Special Problems as core course",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD student in Machine Learning",
+ "id": "q000437",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T01:05:17",
+ "source": {
+  "idea": {
+   "category": "PhD qualifying core courses and Special Problems",
+   "theme": "A PhD student asks whether a letter-graded Special Problems independent study can count as one of the four qualifying-exam core courses.",
+   "tests": "Qualifying-exam core courses must come from the area's listed core courses, and any substitution must be approved before enrollment; Special Problems is a separate course type graded with a letter and is not on the core lists.",
+   "bank_sim": 0.8008
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student asks whether a letter-graded Special Problems independent study can count as one of the four qualifying-ex",
+   "at": "2026-12-13T01:05:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T01:06:33",
+   "version": {
+    "id": "q000437",
+    "question": "I'm a PhD student in Machine Learning. Last semester I took a 3-credit Special Problems independent study with a professor, earned an A, and learned a lot of deep learning. I only have three listed core courses done, so can I just count that independent study as my fourth core course for the qualifying exam requirement?",
+    "answer": "Not on your own. Special Problems is not on the Machine Learning core list, so it counts only as an approved substitution. Approval from the ECE Graduate Program Office must be obtained before enrolling, and retrospective substitution requests might not be entertained. You should not assume it counts.",
+    "key_points": [
+     "Special Problems is not on the listed core courses for the specialization",
+     "Substitutions require approval from the ECE Graduate Program Office",
+     "Approval must be secured before enrolling; retrospective requests might not be entertained"
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Importantly, students should secure this approval before enrolling in the intended course.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Retrospective substitution requests might not be entertained.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.5"
+    ],
+    "topic": "Special Problems as core course",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD student in Machine Learning"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000437",
+     "answer": "No. The qualifying-exam prerequisite must come from the specialization's listed Core courses (for ML, Appendix C.5), with a combined GPA of at least 3.75 across four core courses, plus a math elective with B+ or higher. Special Problems (332:601/602) is not on the list. A substitution is possible only through a petition to the ECE Graduate Program Office, which must be approved before enrolling in the course, and retrospective requests may not be entertained. The substitute must be a Rutgers ECE course. Since you have already taken it, approval is unlikely, so plan to take a fourth listed core course.",
+     "pages": [
+      19,
+      47,
+      48
+     ],
+     "confidence": "high",
+     "notes": "A retroactive petition is not strictly prohibited, but the handbook says it may not be entertained. Whether a Special Problems course could be an acceptable substitute is not addressed."
+    },
+    "fact_checker": {
+     "id": "q000437",
+     "my_answer": "Not automatically: Special Problems is not on the C.5 Machine Learning core list, so it could count only as a substitution approved by the ECE Graduate Program Office, which should be secured before enrolling; retrospective requests might not be entertained.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The evidence does not support key points 1-2. No quote shows that substitutions need ECE Graduate Program Office approval, and nothing shows the ML core list (C.5, pp.47-48) omits Special Problems."
+     ],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "Add evidence from p.19: 'If students consider substituting any core or elective courses in their specialization with an unlisted course, they must seek approval from the ECE Graduate Program Office.' Also cite the C.5 heading or core list (pp.47-48), e.g. 'students are required to complete 4 Core courses with a collective GPA of at least 3.75' (p.47), to anchor that Special Problems is not listed. Answer and key points can stay as they are."
+    },
+    "quality": {
+     "id": "q000437",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook says retrospective requests 'might not be entertained' and are 'typically not favored.' The reference answer states this as a firmer 'should not assume it counts' verdict, which is advice rather than a rule. This is acceptable but should stay hedged."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added a p.19 quote showing that substitutions with unlisted courses need ECE Graduate Program Office approval. Added a p.47 C.5 quote showing that the qualifying-exam courses must come from the provided lists, which anchors the point that Special Problems is not on the list. The answer, key points, and question are unchanged.",
+   "at": "2026-12-13T01:07:17"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T01:08:23",
+   "version": {
+    "id": "q000437",
+    "question": "I'm a PhD student in Machine Learning. Last semester I took a 3-credit Special Problems independent study with a professor, earned an A, and learned a lot of deep learning. I only have three listed core courses done, so can I just count that independent study as my fourth core course for the qualifying exam requirement?",
+    "answer": "Not on your own. Special Problems is not on the Machine Learning core list, so it counts only as an approved substitution. Approval from the ECE Graduate Program Office must be obtained before enrolling, and retrospective substitution requests might not be entertained. You should not assume it counts.",
+    "key_points": [
+     "Special Problems is not on the listed core courses for the specialization",
+     "Substitutions require approval from the ECE Graduate Program Office",
+     "Approval must be secured before enrolling; retrospective requests might not be entertained"
+    ],
+    "evidence": [
+     {
+      "page": 47,
+      "quote": "students are required to complete 4 Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+ or higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "If students consider substituting any core or elective courses in their specialization with an unlisted course, they must seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Importantly, students should secure this approval before enrolling in the intended course.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Retrospective substitution requests might not be entertained.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.5"
+    ],
+    "topic": "Special Problems as core course",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD student in Machine Learning"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000437",
+     "answer": "No. The PhD qualifying coursework must come from the listed core, restricted elective, and math elective courses for the specialization (for Machine Learning: 4 core courses with a combined GPA of at least 3.75 plus 1 math elective with B+ or higher). An unlisted course such as Special Problems can only count through a substitution approved in advance by the ECE Graduate Program Office, and the substitution must be a Rutgers ECE course; retrospective requests may not be entertained. Since you already took it, approval is unlikely; instead take another listed core course.",
+     "pages": [
+      19,
+      44,
+      47,
+      48
+     ],
+     "confidence": "high",
+     "notes": "Special Problems is a Rutgers ECE course (332:601/602), so it technically meets the 'must be ECE' condition, but prior approval is required and retrospective requests might be refused. Special Problems credit limit for PhD is 9 credits (p.32)."
+    },
+    "fact_checker": {
+     "id": "q000437",
+     "my_answer": "No, not automatically: Special Problems is not on the Machine Learning PhD core list, so it could count only as a substitution approved by the ECE Graduate Program Office, which should be obtained before enrolling, and retrospective requests might not be entertained.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000437",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T01:08:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T01:11:12"
+  }
+ ],
+ "updated": "2026-12-13T01:11:12",
+ "reviews": {
+  "solver": {
+   "id": "q000437",
+   "answer": "No. The PhD qualifying coursework must come from the listed core, restricted elective, and math elective courses for the specialization (for Machine Learning: 4 core courses with a combined GPA of at least 3.75 plus 1 math elective with B+ or higher). An unlisted course such as Special Problems can only count through a substitution approved in advance by the ECE Graduate Program Office, and the substitution must be a Rutgers ECE course; retrospective requests may not be entertained. Since you already took it, approval is unlikely; instead take another listed core course.",
+   "pages": [
+    19,
+    44,
+    47,
+    48
+   ],
+   "confidence": "high",
+   "notes": "Special Problems is a Rutgers ECE course (332:601/602), so it technically meets the 'must be ECE' condition, but prior approval is required and retrospective requests might be refused. Special Problems credit limit for PhD is 9 credits (p.32)."
+  },
+  "fact_checker": {
+   "id": "q000437",
+   "my_answer": "No, not automatically: Special Problems is not on the Machine Learning PhD core list, so it could count only as a substitution approved by the ECE Graduate Program Office, which should be obtained before enrolling, and retrospective requests might not be entertained.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000437",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam core course substitution",
+  "theme": "Whether an unlisted Special Problems independent study can count as a specialization core course.",
+  "tests": "Specialization core lists (4 core courses plus 1 math elective); unlisted courses need approval from the ECE Graduate Program Office; approval must be secured before enrolling; retrospective substitution requests might not be entertained.",
+  "skill": "apply a rule to a case",
+  "text": "PhD qualifying exam core course substitution. Whether an unlisted Special Problems independent study can count as a specialization core course. Tests: Specialization core lists (4 core courses plus 1 math elective); unlisted courses need approval from the ECE Graduate Program Office; approval must be secured before enrolling; retrospective substitution requests might not be entertained. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000437",
+  "my_answer": "Not automatically. Special Problems is not on the C.5 Machine Learning core list (p.47-48), so it could count only as a substitution. Substitutions need ECE Graduate Program Office approval, which should be secured before enrolling (p.19, p.44). Retrospective requests might not be entertained, and late requests may be declined. Special Problems is a Rutgers ECE course, so it is not excluded on that ground. You could petition, but approval is not assured.",
+  "pages": [
+   19,
+   44,
+   47,
+   48
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

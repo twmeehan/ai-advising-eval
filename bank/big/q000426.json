@@ -1,0 +1,225 @@
+{
+ "question": "I'm a non-thesis MS student with 18 ECE residency credits from regular 332 courses so far. If I take a 3-credit for-credit internship registered as 16:332:601, does that count toward my ECE residency requirement, and would it get me to the required number?",
+ "answer": "Yes. Residency credits are graduate courses numbered 16:332:5xx or 6xx, and 332:601 is a 6xx course (only the 701/702 thesis credits are excluded). The 3 internship credits bring you from 18 to 21, the non-thesis minimum.",
+ "key_points": [
+  "Residency credits are 16:332:5xx or 16:332:6xx graduate courses, which includes 332:601",
+  "The non-thesis option requires at least 21 ECE residency credits",
+  "18 + 3 = 21, so the requirement would be met"
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "A minimum of 21 ECE residency credits is required, following the same",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 14,
+   "quote": "16:332:601 or 16:332:602 (Special Problems) under a faculty who agrees to supervise the internship credits.",
+   "found_pages": [
+    14
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "3.5"
+ ],
+ "topic": "Internship credit and residency",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000426",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T00:37:00",
+ "source": {
+  "idea": {
+   "category": "Internship credit and ECE residency for non-thesis MS",
+   "theme": "Whether 1 to 3 credits of Special Problems taken as a for-credit internship count toward the non-thesis ECE residency minimum.",
+   "tests": "Section 3.5 registers internship credit under 16:332:601 or 602 and says internship credit counts toward general elective requirements. Section 3.2 defines residency credit as graduate courses numbered 16:332:5xx or 6xx. Since 601 and 602 are 332-coded 6xx courses, the handbook's wording decides whether they count toward residency.",
+   "bank_sim": 0.8316
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether 1 to 3 credits of Special Problems taken as a for-credit internship count toward the non-thesis ECE residency mi",
+   "at": "2026-12-13T00:37:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T00:38:43",
+   "version": {
+    "id": "q000426",
+    "question": "I'm a non-thesis MS student with 18 ECE residency credits from regular 332 courses so far. If I take a 3-credit for-credit internship registered as 16:332:601, does that count toward my ECE residency requirement, and would it get me to the required number?",
+    "answer": "Yes. Residency credits are graduate courses numbered 16:332:5xx or 6xx, and 332:601 is a 6xx course (only the 701/702 thesis credits are excluded). The 3 internship credits bring you from 18 to 21, the non-thesis minimum.",
+    "key_points": [
+     "Residency credits are 16:332:5xx or 16:332:6xx graduate courses, which includes 332:601",
+     "The non-thesis option requires at least 21 ECE residency credits",
+     "18 + 3 = 21, so the requirement would be met"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "A minimum of 21 ECE residency credits is required, following the same",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 14,
+      "quote": "16:332:601 or 16:332:602 (Special Problems) under a faculty who agrees to supervise the internship credits.",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.5"
+    ],
+    "topic": "Internship credit and residency",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000426",
+     "answer": "Yes, most likely. The non-thesis residency requirement is 21 credits of Rutgers ECE graduate courses numbered 16:332:5xx or 6xx. 16:332:601 falls in that range, and the only credits explicitly excluded are the thesis research credits (701/702). So 18 + 3 = 21 would meet the requirement. Two limits apply: internship credits count toward your general elective slots, and no more than 6 internship credits (and 6 Special Problems credits) can be applied to the MS.",
+     "pages": [
+      11,
+      12,
+      14,
+      15,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never states outright that Special Problems or internship credits count as ECE residency credits. The conclusion is inferred from the definition (332:5xx or 6xx) and the fact that only 701/702 are excluded. The Graduate Program Office could confirm. The internship must also meet the for-credit internship requirements, including pre-approval and no unresolved INs."
+    },
+    "fact_checker": {
+     "id": "q000426",
+     "my_answer": "Yes. 16:332:601 is a 16:332:6xx graduate course, and only the 701/702 thesis credits are excluded from residency, so 18 + 3 = 21 meets the non-thesis minimum (p.12).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000426",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The difficulty label 'hard' is overstated. The reasoning is one inference (332:601 is a 6xx ECE course, so it counts) followed by addition. That fits 'medium'.",
+      "The key point that 332:601 counts toward residency is an inference from the 5xx/6xx rule and the thesis-credit exclusion, not an explicit statement. This is acceptable, but the answer could say so.",
+      "The question does not say whether the student already has Special Problems credits. The MS cap is 6 Special Problems credits (Section 12.4), so the 3 credits could push the total over the cap in some cases. The answer is still correct for the facts given, but the item would be more self-contained if it stated the student has no other 601/602 credits."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T00:38:43"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T00:45:13"
+  }
+ ],
+ "updated": "2026-12-13T00:45:13",
+ "reviews": {
+  "solver": {
+   "id": "q000426",
+   "answer": "Yes, most likely. The non-thesis residency requirement is 21 credits of Rutgers ECE graduate courses numbered 16:332:5xx or 6xx. 16:332:601 falls in that range, and the only credits explicitly excluded are the thesis research credits (701/702). So 18 + 3 = 21 would meet the requirement. Two limits apply: internship credits count toward your general elective slots, and no more than 6 internship credits (and 6 Special Problems credits) can be applied to the MS.",
+   "pages": [
+    11,
+    12,
+    14,
+    15,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never states outright that Special Problems or internship credits count as ECE residency credits. The conclusion is inferred from the definition (332:5xx or 6xx) and the fact that only 701/702 are excluded. The Graduate Program Office could confirm. The internship must also meet the for-credit internship requirements, including pre-approval and no unresolved INs."
+  },
+  "fact_checker": {
+   "id": "q000426",
+   "my_answer": "Yes. 16:332:601 is a 16:332:6xx graduate course, and only the 701/702 thesis credits are excluded from residency, so 18 + 3 = 21 meets the non-thesis minimum (p.12).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000426",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The difficulty label 'hard' is overstated. The reasoning is one inference (332:601 is a 6xx ECE course, so it counts) followed by addition. That fits 'medium'.",
+    "The key point that 332:601 counts toward residency is an inference from the 5xx/6xx rule and the thesis-credit exclusion, not an explicit statement. This is acceptable, but the answer could say so.",
+    "The question does not say whether the student already has Special Problems credits. The MS cap is 6 Special Problems credits (Section 12.4), so the 3 credits could push the total over the cap in some cases. The answer is still correct for the facts given, but the item would be more self-contained if it stated the student has no other 601/602 credits."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "MS non-thesis ECE residency credits",
+  "theme": "Whether a for-credit internship registered as 16:332:601 counts toward ECE residency credits and brings a non-thesis MS student to the minimum.",
+  "tests": "Residency credits are ECE graduate courses numbered 16:332:5xx or 6xx (thesis credits 701/702 excluded). The non-thesis MS requires a minimum of 21 ECE residency credits. Internship credits are taken as 16:332:601 or 602 (Special Problems) under a supervising faculty member. 18 + 3 = 21.",
+  "skill": "apply a rule to a case and count credits",
+  "text": "MS non-thesis ECE residency credits. Whether a for-credit internship registered as 16:332:601 counts toward ECE residency credits and brings a non-thesis MS student to the minimum. Tests: Residency credits are ECE graduate courses numbered 16:332:5xx or 6xx (thesis credits 701/702 excluded). The non-thesis MS requires a minimum of 21 ECE residency credits. Internship credits are taken as 16:332:601 or 602 (Special Problems) under a supervising faculty member. 18 + 3 = 21. Skill: apply a rule to a case and count credits."
+ },
+ "audit": {
+  "id": "q000426",
+  "my_answer": "Yes. ECE residency credits are Rutgers ECE graduate courses numbered 16:332:5xx or 16:332:6xx, and only the 701/702 thesis credits are excluded. 16:332:601 (Special Problems, which is how for-credit internships are registered) falls in the 6xx range. The non-thesis option requires at least 21 residency credits, so 18 + 3 = 21 meets it.",
+  "pages": [
+   12,
+   14
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}
