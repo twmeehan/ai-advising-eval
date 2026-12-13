@@ -26,6 +26,11 @@ Status of a question in the big bank:
 Everything is written to disk as it happens, so a crash or a stop loses nothing; the next run finishes
 whatever was part-way through.
 
+A run has three lanes working at the same time: one scouts ideas and generates questions in waves, one
+reviews and revises them in independent groups of 12 (so a question needing several revisions holds up only
+its own group), and one labels and audits questions as soon as they pass. `--concurrency` (default 12) caps
+reviewer-side agent calls in flight and `--gen-concurrency` (default 10) caps scout and generator calls.
+
 ## Pipeline
 
 ```

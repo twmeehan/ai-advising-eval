@@ -54,6 +54,11 @@ MODELS = {
 }
 IDEAS_PER_QUESTION = 3     # the scout proposes this many ideas for every question wanted; the most novel are kept
 IDEAS_PER_SCOUT_CALL = 32
+REVIEW_CHUNK = 12          # questions that go through review and revision together, as one independent group
+CONCURRENCY = 12           # reviewer-side agent calls in flight at once (solver, fact-checker, ..., auditor)
+GEN_CONCURRENCY = 10       # scout and generator calls in flight at once
+LANE_OF = {"scouting ideas": "make", "generating": "make", "reviewing": "review", "revising": "review",
+           "labeling": "finish", "auditing": "finish"}
 LABELS_SHOWN_TO_SCOUT = 1200
 TYPE_MIX = [("scenario", .34), ("direct", .18), ("multi_hop", .16), ("procedural", .14), ("numeric", .10), ("unanswerable", .08)]
 TYPES = [t for t, _ in TYPE_MIX]
@@ -93,20 +98,31 @@ def public(it: dict) -> dict:
 
 
 class Flow:
-    def __init__(self, bank_dir: Path, concurrency: int = 6, fake: bool = False):
+    def __init__(self, bank_dir: Path, concurrency: int = CONCURRENCY, fake: bool = False,
+                 gen_concurrency: int = GEN_CONCURRENCY):
         self.bank = Bank(bank_dir)
         self.agents = FakeAgents() if fake else Agents(self.bank.root, MODELS)
-        self.concurrency = concurrency
-        self.pool = ThreadPoolExecutor(max_workers=concurrency)
+        self.concurrency, self.gen_concurrency = concurrency, gen_concurrency
+        self.pool = ThreadPoolExecutor(max_workers=concurrency)           # reviewer-side calls
+        self.gen_pool = ThreadPoolExecutor(max_workers=gen_concurrency)   # scout and generator calls
         self.items: dict[str, dict] = copy.deepcopy(self.bank.all())
+        self._ilock = threading.Lock()          # guards adding to self.items while other lanes read it
+        self._claimed: set[str] = set()         # questions a review group is already working on
+        self._lanes: dict[str, str] = {}        # what each lane is doing, for the UI
+        self._run_ideas: list[dict] = []        # ideas already handed to the generator in this run
+        self._failed: list[str] = []
         self.stage, self.target, self.made = "starting", 0, 0
         self._alock = threading.Lock()
         self._active: dict[str, dict] = {}
         self._last: dict[str, float] = {}
 
     # ------------------------------------------------------------------ helpers
+    def all_items(self) -> list[dict]:
+        with self._ilock:
+            return list(self.items.values())
+
     def by(self, *statuses: str) -> list[dict]:
-        return sorted((it for it in self.items.values() if it["status"] in statuses), key=lambda it: it["id"])
+        return sorted((it for it in self.all_items() if it["status"] in statuses), key=lambda it: it["id"])
 
     def set_status(self, it: dict, status: str, why: str = "", role: str = "pipeline") -> None:
         it["status"] = status
@@ -119,9 +135,16 @@ class Flow:
             "pid": os.getpid(), "t": time.time(), "stage": self.stage, "target": self.target, "made": self.made,
             "active": {r: a for r, a in self._active.items() if a["calls"] > 0}, "last": self._last})
 
-    def set_stage(self, stage: str) -> None:
+    def set_stage(self, stage: str, lane: str | None = None) -> None:
+        """Record what a lane is doing. The three lanes (make, review, finish) run at the same time, so the
+        stage shown is whatever each is busy with, joined together."""
         with self._alock:
-            self.stage = stage
+            lane = lane or LANE_OF.get(stage)
+            if lane:
+                self._lanes[lane] = stage
+                self.stage = " · ".join(s for s in (self._lanes.get(k) for k in ("make", "review", "finish")) if s) or "working"
+            else:
+                self._lanes, self.stage = {}, stage
             self._publish()
 
     @contextmanager
@@ -184,9 +207,11 @@ class Flow:
         from . import similarity as sim
         self.set_stage("scouting ideas")
         fake = isinstance(self.agents, FakeAgents)
-        labelled = [it for it in self.items.values() if it["status"] != "rejected" and it.get("label")]
+        labelled = [it for it in self.all_items() if it["status"] != "rejected" and it.get("label")]
         shown = labelled if len(labelled) <= LABELS_SHOWN_TO_SCOUT else random.sample(labelled, LABELS_SHOWN_TO_SCOUT)
-        tested = "\n".join(f"- {it['label'].get('category', '')}: {it['label'].get('theme', '')}" for it in shown) or "(nothing yet)"
+        # ideas used earlier in this run count as tested: their questions may still be in review, unlabelled
+        tested = "\n".join([f"- {it['label'].get('category', '')}: {it['label'].get('theme', '')}" for it in shown] +
+                           [f"- {i['category']}: {i['theme']}" for i in self._run_ideas]) or "(nothing yet)"
         total = want * IDEAS_PER_QUESTION
         sizes = [min(IDEAS_PER_SCOUT_CALL, total - i) for i in range(0, total, IDEAS_PER_SCOUT_CALL)]
         pages = sorted(HANDBOOK_PAGES)
@@ -205,7 +230,7 @@ class Flow:
                 return []
 
         ideas = []
-        for out in self.pool.map(work, zip(sizes, spans)):
+        for out in self.gen_pool.map(work, zip(sizes, spans)):
             for raw in out:
                 if isinstance(raw, dict) and str(raw.get("theme", "")).strip():
                     idea = {k: str(raw.get(k, "")).strip() for k in ("category", "theme", "tests")}
@@ -222,8 +247,9 @@ class Flow:
                     scores[i].update(rank=rank, pick_sim=scores[i]["bank_sim"])
             else:
                 vecs, _ = sim.vectors(self.bank, {it["id"]: sim.label_text(it["label"]) for it in labelled})
-                ids = list(vecs)
-                scores = sim.rank_ideas(sim.embed_unit([sim.label_text(i) for i in ideas]), ids, [vecs[q] for q in ids])
+                ids = list(vecs) + ["(idea used earlier in this run)"] * len(self._run_ideas)
+                known = [vecs[q] for q in vecs] + (sim.embed_unit([sim.label_text(i) for i in self._run_ideas]) if self._run_ideas else [])
+                scores = sim.rank_ideas(sim.embed_unit([sim.label_text(i) for i in ideas]), ids, known)
         except (OSError, KeyError, ValueError) as e:
             log(f"scout: could not score the ideas (is Ollama running with {sim.MODEL}?): {e}; falling back to page coverage")
             return None
@@ -240,6 +266,7 @@ class Flow:
                f"question {rec['avg_all']:.2f}; kept the {want} most novel (average {rec['avg_chosen']:.2f})")
         log("scout: " + msg)
         self.bank.event("scout", msg)
+        self._run_ideas += [{k: i[k] for k in ("category", "theme", "tests")} for i in chosen]
         return chosen
 
     def generate_from_ideas(self, ideas: list[dict], state: dict) -> list[tuple]:
@@ -265,20 +292,20 @@ class Flow:
     def generate(self, want: int) -> int:
         """Ask the generator for `want` more questions. The idea scout says what to write about; if it
         cannot, each generator call is pointed at the least-covered pages instead."""
-        want = min(want, PER_GENERATOR_CALL * self.concurrency)
+        want = min(want, PER_GENERATOR_CALL * self.gen_concurrency)
         ideas = self.scout(want)
         self.set_stage("generating")
         pages = sorted(HANDBOOK_PAGES)
-        cover = Counter(e["page"] for it in self.items.values() if it["status"] != "rejected" for e in it["evidence"])
+        cover = Counter(e["page"] for it in self.all_items() if it["status"] != "rejected" for e in it["evidence"])
         state = self._gen_state()
         windows = [pages[i:i + FOCUS_WINDOW] for i in range(0, len(pages), FOCUS_WINDOW)]
         # "asked" stops pages that never yield questions (cover, contents) from being picked every time
         windows.sort(key=lambda w: ((sum(cover[p] for p in w) + state["asked"].get(str(w[0]), 0) / 2) / len(w), random.random()))
-        sizes = [min(PER_GENERATOR_CALL, want - i) for i in range(0, want, PER_GENERATOR_CALL)][:self.concurrency]
+        sizes = [min(PER_GENERATOR_CALL, want - i) for i in range(0, want, PER_GENERATOR_CALL)][:self.gen_concurrency]
         coverage = "  ".join(f"p{p}:{cover[p]}" for p in pages)
         jobs = self.generate_from_ideas(ideas, state) if ideas else []
         for n, w in zip(sizes, [] if ideas else windows):
-            near = [it for it in self.items.values() if any(e["page"] in w for e in it["evidence"])]
+            near = [it for it in self.all_items() if any(e["page"] in w for e in it["evidence"])]
             ok = [it for it in near if it["status"] != "rejected"][-30:]
             bad = [it for it in near if it["status"] == "rejected"][-8:]
             existing = "\n".join(
@@ -302,7 +329,7 @@ class Flow:
                 return w, []
 
         made = 0
-        for w, out in self.pool.map(work, jobs):
+        for w, out in self.gen_pool.map(work, jobs):
             for raw in out if isinstance(out, list) else []:
                 it = clean_item(raw) if isinstance(raw, dict) else None
                 if not it:
@@ -316,8 +343,9 @@ class Flow:
                     source, why = {"focus_pages": [w[0], w[-1]]}, f"focus pages {w[0]}-{w[-1]}"
                 it.update(id=self.bank.new_id(), status="generated", revisions=0, review_errors=0, feedback=[],
                           created=now(), source=source, history=[])
-                self.items[it["id"]] = it
                 self.set_status(it, "generated", why, role="generator")
+                with self._ilock:          # visible to the review lane only once it is fully set up and saved
+                    self.items[it["id"]] = it
                 made += 1
         log(f"generate: {made} new questions")
         return made
@@ -335,9 +363,12 @@ class Flow:
                 ev["page"] = found[0]
         return bad
 
-    def review(self) -> None:
+    def review(self, group: list[dict]) -> None:
+        """Take one group of questions through review and revision until every one of them is settled
+        (passed or rejected). Groups run independently, so a question that needs several revisions holds up
+        only its own group."""
         while True:   # ends because every pass settles, revises (limited) or counts an error (limited) for each question
-            cands = self.by("generated", "in_review")
+            cands = [it for it in group if it["status"] in ("generated", "in_review")]
             if not cands:
                 break
             self.set_stage("reviewing")
@@ -487,6 +518,74 @@ class Flow:
     def status(self) -> str:
         return " ".join(f"{k}={v}" for k, v in self.bank.counts().items())
 
+    def _run_lanes(self, new: int) -> None:
+        """Three lanes run at the same time and hand questions to each other through their status:
+          make    scouts ideas and generates questions, wave after wave, until `new` have been written
+          review  picks up new or revised questions in groups; each group is reviewed and revised on its own
+          finish  labels and audits questions as soon as they pass review
+        Anything an earlier run left part-way is picked up by the review and finish lanes straight away."""
+        made_done, review_done = threading.Event(), threading.Event()
+
+        def lane(name, fn):
+            def run():
+                try:
+                    fn()
+                except Exception as e:      # a lane must never die silently and leave the others waiting
+                    import traceback
+                    log(f"  ! the {name} lane failed: {e}\n{traceback.format_exc()}")
+                    self._failed.append(f"{name} lane: {e}")
+            t = threading.Thread(target=run, name=name, daemon=True)
+            t.start()
+            return t
+
+        def make():
+            try:
+                misses = 0
+                while self.made < new and misses < 3 and not self._failed:
+                    got = self.generate(new - self.made)
+                    self.made += got
+                    misses = 0 if got else misses + 1
+            finally:
+                self.set_stage("", "make")
+                made_done.set()
+
+        def review():
+            groups: list[threading.Thread] = []
+            try:
+                while not self._failed:
+                    waiting = [it for it in self.by("generated", "in_review") if it["id"] not in self._claimed]
+                    for group in chunks(waiting, REVIEW_CHUNK):
+                        self._claimed.update(it["id"] for it in group)
+
+                        def work(group=group):
+                            try:
+                                self.review(group)
+                            finally:
+                                self._claimed.difference_update(it["id"] for it in group)
+                        groups.append(lane("review group", work))
+                    groups = [t for t in groups if t.is_alive()]
+                    if not groups and made_done.is_set() and not [it for it in self.by("generated", "in_review")]:
+                        break
+                    time.sleep(0.5)
+            finally:
+                self.set_stage("", "review")
+                review_done.set()
+
+        def finish():
+            while not self._failed:
+                last = review_done.is_set()
+                self.label()
+                self.audit()
+                if last and not self.by("passed"):
+                    break
+                time.sleep(0.5)
+            self.set_stage("", "finish")
+
+        lanes = [lane("make", make), lane("review", review), lane("finish", finish)]
+        while any(t.is_alive() for t in lanes):     # short joins keep the main thread able to take a stop signal
+            for t in lanes:
+                t.join(0.3)
+
     def run(self, new: int) -> None:
         other = self.bank.pipeline_pid()
         if other and other != os.getpid():
@@ -497,16 +596,9 @@ class Flow:
         log(f"start: {self.status()} | generating {new} new")
         self.bank.event("pipeline", f"run started: {new} new questions requested")
         try:
-            misses = 0
-            while True:
-                self.review()      # first time round this also finishes anything an earlier run left part-way
-                self.label()
-                self.audit()
-                if self.made >= new or misses >= 3:
-                    break
-                got = self.generate(new - self.made)
-                self.made += got
-                misses = 0 if got else misses + 1
+            self._run_lanes(new)
+            if self._failed:
+                raise RuntimeError("; ".join(self._failed))
             if not isinstance(self.agents, FakeAgents):
                 from .similarity import refresh_quietly
                 self.set_stage("measuring similarity")
@@ -630,13 +722,14 @@ def main() -> None:
     ap.add_argument("cmd", choices=["run", "status"])
     ap.add_argument("--bank-dir", default="bank")
     ap.add_argument("--new", type=int, default=0, help="how many new questions to generate in this run")
-    ap.add_argument("--concurrency", type=int, default=6)
+    ap.add_argument("--concurrency", type=int, default=CONCURRENCY, help="reviewer-side agent calls at once")
+    ap.add_argument("--gen-concurrency", type=int, default=GEN_CONCURRENCY, help="scout and generator calls at once")
     ap.add_argument("--fake", action="store_true", help="no model calls; canned outputs (use a separate --bank-dir)")
     a = ap.parse_args()
     if a.fake and a.bank_dir == "bank":
         a.bank_dir = "bank_demo"       # never mix made-up questions into the real bank
     bank_dir = Path(a.bank_dir) if Path(a.bank_dir).is_absolute() else ROOT / a.bank_dir
-    flow = Flow(bank_dir, concurrency=a.concurrency, fake=a.fake)
+    flow = Flow(bank_dir, concurrency=a.concurrency, fake=a.fake, gen_concurrency=a.gen_concurrency)
     if a.cmd == "status":
         return print(flow.status())
 
