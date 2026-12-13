@@ -149,6 +149,11 @@ Write exactly one item for each of the ideas below, in the same order. Each idea
 bank does not test yet: "theme" is what the question should be getting at, "tests" is the rule or rules the
 idea's author thinks decide it, and "pages" is where they looked. The ideas were written quickly and their
 "tests" may be imprecise or wrong: the handbook is the authority, so work the answer out from it yourself.
+Be creative in how you turn an idea into a question. Do not just restate the idea as "what is the rule for
+X": build a concrete, believable situation around it, with a person, a history and a reason for asking. Vary
+who is asking and how: a student planning ahead, one who has just hit a problem, one who believes something
+that is not true, one choosing between two routes, an advisor checking on behalf of a student. A detail that
+tempts a wrong answer is welcome as long as the handbook still gives exactly one right answer.
 Keep the item on the idea's subject. If the handbook does not support a good item on exactly that idea, write
 the closest good item it does support on the same subject, not on something else.
 Give each item an extra field "idea" holding the number of the idea it was written for.
@@ -166,6 +171,20 @@ single rule, limit, deadline, exception or procedure. Just as welcome, and often
 where two or more rules meet (a student whose case touches several policies at once), or an edge of a rule
 that is easy to get wrong. A few ideas (no more than 1 in 10) may be natural questions that the handbook
 clearly does not answer.
+
+Be creative
+The obvious first question about each rule has usually been asked already, so do not stop at "what is the
+rule for X". Read the handbook the way an inventive examiner would and look for angles such as:
+- an unusual but realistic person or situation: part-time or returning students, someone switching option or
+  program midway, a transfer, an international student, a faculty advisor or applicant asking, not only the
+  typical full-time student;
+- two or three rules colliding in one case, or one rule's exception meeting another rule's deadline;
+- the boundary of a rule: exactly at the limit, one credit or one day over, the last moment something is
+  still allowed, the fewest or the most of something that still qualifies;
+- things going wrong: a failed attempt, a missed deadline, a lapsed status, a committee member who leaves;
+- a plan across several semesters, a choice between two allowed routes, or working backwards from a goal;
+- a belief a student could easily hold that the handbook contradicts.
+Surprising is good; made up is not. The creativity is in the angle, and the handbook must still settle it.
 
 Rules
 - Every idea must be something the handbook actually covers (apart from the few "does not answer" ideas).
@@ -208,6 +227,9 @@ What makes a good item
   Avoid open-ended questions ("what do I need to know/do about X?", "what are the rules for X?") — they have no
   crisp reference answer. The answer addresses exactly what was asked and nothing more.
 - No trivia: do not ask for URLs, phone numbers, room numbers, e-mail addresses, or lists of faculty names.
+- Be inventive. Avoid the plain, first-thing-anyone-would-ask version of a topic; look for the unusual but
+  realistic case, the boundary, the interaction between rules, or the mistaken assumption. Invent the asker's
+  circumstances freely, but never invent policy: every part of the answer must come from the handbook.
 - Prefer questions where a plausible wrong answer exists (a nearby number, a rule for a different student
   group, an exception that is easy to miss). These are the questions that discriminate between systems.
 
