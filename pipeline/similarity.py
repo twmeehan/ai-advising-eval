@@ -53,18 +53,24 @@ def _unit(v: list[float]) -> list[float]:
     return [x / n for x in v]
 
 
-def _all_pairs(ids: list[str], vecs: list[list[float]]) -> list[list[float]]:
+def _dots(a: list[list[float]], b: list[list[float]]) -> list[list[float]]:
+    """Cosine similarity of every unit vector in a with every one in b."""
+    if not a or not b:
+        return [[] for _ in a]
     try:
         import numpy as np     # much faster when it happens to be installed; not required
-        m = np.array(vecs)
-        return (m @ m.T).tolist()
+        return (np.array(a) @ np.array(b).T).tolist()
     except ImportError:
-        return [[sum(a * b for a, b in zip(u, v)) for v in vecs] for u in vecs]
+        return [[sum(x * y for x, y in zip(u, v)) for v in b] for u in a]
 
 
-def update(bank: Bank, model: str = MODEL) -> dict:
-    """Embed labels that are new or have changed, then recompute similarity for the final bank."""
-    final = {it["id"]: it for it in bank.final_items() if it.get("label")}
+def embed_unit(texts: list[str], model: str = MODEL) -> list[list[float]]:
+    return [_unit(v) for v in embed(texts, model)]
+
+
+def vectors(bank: Bank, texts: dict[str, str], model: str = MODEL) -> tuple[dict[str, list[float]], int]:
+    """Unit vectors for labelled questions by id, embedding only the ones that are new or have changed.
+    Returns the vectors and how many had to be embedded."""
     path = bank.root / "embeddings.json"
     try:
         store = json.loads(path.read_text())
@@ -72,17 +78,46 @@ def update(bank: Bank, model: str = MODEL) -> dict:
         store = {}
     if store.get("model") != model:
         store = {"model": model, "items": {}}
-    texts = {qid: label_text(it["label"]) for qid, it in final.items()}
     sig = {qid: hashlib.sha256(t.encode()).hexdigest()[:16] for qid, t in texts.items()}
-    todo = [qid for qid in final if store["items"].get(qid, {}).get("sig") != sig[qid]]
+    todo = [qid for qid in texts if store["items"].get(qid, {}).get("sig") != sig[qid]]
     if todo:
         for qid, vec in zip(todo, embed([texts[q] for q in todo], model)):
             store["items"][qid] = {"sig": sig[qid], "vec": [round(x, 6) for x in _unit(vec)]}
-        store["items"] = {q: v for q, v in store["items"].items() if q in final}
         write_atomic(path, json.dumps(store))
+    return {q: store["items"][q]["vec"] for q in texts}, len(todo)
+
+
+def rank_ideas(idea_vecs: list[list[float]], bank_ids: list[str], bank_vecs: list[list[float]]) -> list[dict]:
+    """Score each idea against the bank and order the ideas from most to least novel.
+
+    bank_sim is the idea's similarity to the closest existing question. The order is greedy: each next pick
+    is the idea least similar to both the bank and the ideas already picked, so that two copies of the same
+    fresh idea do not both land at the top. Returns one dict per idea, in the ideas' original order."""
+    to_bank = _dots(idea_vecs, bank_vecs)
+    among = _dots(idea_vecs, idea_vecs)
+    out = []
+    for row in to_bank:
+        near = sorted(((s, bank_ids[j]) for j, s in enumerate(row)), reverse=True)[:3]
+        out.append({"bank_sim": round(near[0][0], 4) if near else 0.0, "nearest": [[q, round(s, 4)] for s, q in near]})
+    worst = [o["bank_sim"] for o in out]          # similarity to the bank or to anything picked so far
+    left = set(range(len(out)))
+    for rank in range(1, len(out) + 1):
+        i = min(left, key=lambda k: (worst[k], k))
+        left.discard(i)
+        out[i].update(rank=rank, pick_sim=round(worst[i], 4))
+        for k in left:
+            worst[k] = max(worst[k], among[i][k])
+    return out
+
+
+def update(bank: Bank, model: str = MODEL) -> dict:
+    """Embed labels that are new or have changed, then recompute similarity for the final bank."""
+    final = {it["id"]: it for it in bank.final_items() if it.get("label")}
+    vecs, embedded = vectors(bank, {qid: label_text(it["label"]) for qid, it in final.items()}, model)
+    todo = [None] * embedded
 
     ids = sorted(final)
-    sims = _all_pairs(ids, [store["items"][q]["vec"] for q in ids])
+    sims = _dots([vecs[q] for q in ids], [vecs[q] for q in ids])
     pairs, nearest = [], {}
     for i, a in enumerate(ids):
         row = sorted(((sims[i][j], b) for j, b in enumerate(ids) if j != i), reverse=True)[:NEAREST]

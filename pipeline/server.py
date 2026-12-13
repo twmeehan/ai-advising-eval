@@ -156,6 +156,15 @@ def make_handler(app: App, port: int):
                 return self.send(200, app.rows())
             if path == "/api/final":
                 return self.send(200, app.bank.final_items())
+            if path == "/api/ideas":
+                try:
+                    lines = (app.bank.root / "ideas.jsonl").read_text().splitlines()
+                except OSError:
+                    lines = []
+                rounds = [json.loads(x) for x in lines[-40:] if x.strip()]
+                for r in rounds[:-1]:
+                    r.pop("ideas", None)        # only the latest round's ideas are listed
+                return self.send(200, rounds)
             if path == "/api/similarity":
                 try:
                     return self.send(200, (app.bank.root / "similarity.json").read_bytes())

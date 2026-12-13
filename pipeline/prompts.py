@@ -135,18 +135,61 @@ or {{"id": "<same id>", "drop": true, "reason": "..."}}
 Item schema:
 {schema}"""
 
-GENERATOR_BANK = """ROLE: Question Generator.
-
-Write {n} new candidate benchmark items (question + reference answer) grounded in the handbook.
-
-Where to look
+WHERE_PAGES = """Where to look
 The question bank should end up covering the whole handbook. The number of existing questions whose evidence
 comes from each handbook page is:
 {coverage}
 Start from pages {pages}, which are thinly covered so far, and prefer facts, exceptions and interactions
 that have few or no questions yet. You may draw on any other part of the handbook as well, and multi_hop
 items should. If those pages hold no policy content (cover, table of contents, blank forms), use the nearest
-pages that do.
+pages that do."""
+
+WHERE_IDEAS = """What to write about
+Write exactly one item for each of the ideas below, in the same order. Each idea names something the question
+bank does not test yet: "theme" is what the question should be getting at, "tests" is the rule or rules the
+idea's author thinks decide it, and "pages" is where they looked. The ideas were written quickly and their
+"tests" may be imprecise or wrong: the handbook is the authority, so work the answer out from it yourself.
+Keep the item on the idea's subject. If the handbook does not support a good item on exactly that idea, write
+the closest good item it does support on the same subject, not on something else.
+Give each item an extra field "idea" holding the number of the idea it was written for.
+{ideas}"""
+
+SCOUT = """ROLE: Idea Scout.
+
+A question bank is being built to test an AI advising assistant on the handbook. Propose {n} ideas for new
+questions that would test something the bank does not test yet. Ideas only: do not write the question and do
+not work out the answer.
+
+What an idea is
+One specific thing a student, applicant or faculty advisor could ask that the handbook settles. It can be a
+single rule, limit, deadline, exception or procedure. Just as welcome, and often more useful, is a situation
+where two or more rules meet (a student whose case touches several policies at once), or an edge of a rule
+that is easy to get wrong. A few ideas (no more than 1 in 10) may be natural questions that the handbook
+clearly does not answer.
+
+Rules
+- Every idea must be something the handbook actually covers (apart from the few "does not answer" ideas).
+  Do not invent policies.
+- Every idea must be different from everything in the "already tested" list and from your other ideas: a
+  different rule or a different combination of rules, not the same rule with another student or number.
+- Spread out. Look first at pages {pages}, then anywhere else in the handbook.
+- No trivia (URLs, phone numbers, room numbers, names of people).
+- Nothing about the handbook as a document: no ideas that hinge on its typos, numbering, broken
+  cross-references, or two passages that contradict each other.
+
+Already tested ({count} questions; each line is one question's policy area and what it gets at)
+{tested}
+
+Output: a JSON array of {n} objects, inside <json></json> tags and nothing else after it. Describe each idea
+the same way the list above is written:
+{{"category": "short free-form policy area", "theme": "one sentence: what the question would be getting at",
+  "tests": "the rule or rules in the handbook that decide it, stated plainly", "pages": [page numbers]}}"""
+
+GENERATOR_BANK = """ROLE: Question Generator.
+
+Write {n} new candidate benchmark items (question + reference answer) grounded in the handbook.
+
+{where}
 
 What makes a good item
 - It is something a real student, applicant or faculty advisor would ask an AI advising assistant. Write most
@@ -176,7 +219,7 @@ Aim for roughly this mix within the batch (skip a type if the material does not 
 Difficulty: about 30% easy, 45% medium, 25% hard. "hard" means multiple rules/exceptions or careful reading,
 not obscurity.
 
-Existing questions near these pages
+Existing questions closest to this
 These are already in the bank. Some overlap across the bank is acceptable, but do not simply rewrite one of
 these; look for what they have not touched. Items marked REJECTED failed review for the stated reason; do not
 produce variants with the same problem.

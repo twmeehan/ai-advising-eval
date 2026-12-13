@@ -43,14 +43,18 @@ from .common import HANDBOOK_PAGES, HANDBOOK_SYSTEM, ROOT, AgentError, Agents, f
 
 # Different models in different seats so that one model's blind spot is not shared by the whole chain.
 MODELS = {
+    "scout": "haiku",
     "generator": "opus",
     "solver": "sonnet",
     "fact_checker": "opus",
     "quality_reviewer": "sonnet",
     "reviser": "opus",
     "labeler": "opus",
-    "auditor": "fable",
+    "auditor": "opus",
 }
+IDEAS_PER_QUESTION = 2     # the scout proposes this many ideas for every question wanted; the most novel are kept
+IDEAS_PER_SCOUT_CALL = 32
+LABELS_SHOWN_TO_SCOUT = 1200
 TYPE_MIX = [("scenario", .34), ("direct", .18), ("multi_hop", .16), ("procedural", .14), ("numeric", .10), ("unanswerable", .08)]
 TYPES = [t for t, _ in TYPE_MIX]
 DIFFS = ["easy", "medium", "hard"]
@@ -172,8 +176,97 @@ class Flow:
         except (OSError, json.JSONDecodeError):
             return {"batch": 0, "asked": {}}
 
+    def scout(self, want: int) -> list[dict] | None:
+        """Ask the idea scout for twice as many ideas as questions wanted, score each against the labels
+        already in the bank, and return the `want` most novel. One pass, no retries: if ideas come back
+        close to the bank, that is the signal the bank is filling up. Returns None if it cannot be done
+        (no embedding model, scout failed), and the generator then falls back to page coverage."""
+        from . import similarity as sim
+        self.set_stage("scouting ideas")
+        fake = isinstance(self.agents, FakeAgents)
+        labelled = [it for it in self.items.values() if it["status"] != "rejected" and it.get("label")]
+        shown = labelled if len(labelled) <= LABELS_SHOWN_TO_SCOUT else random.sample(labelled, LABELS_SHOWN_TO_SCOUT)
+        tested = "\n".join(f"- {it['label'].get('category', '')}: {it['label'].get('theme', '')}" for it in shown) or "(nothing yet)"
+        total = want * IDEAS_PER_QUESTION
+        sizes = [min(IDEAS_PER_SCOUT_CALL, total - i) for i in range(0, total, IDEAS_PER_SCOUT_CALL)]
+        pages = sorted(HANDBOOK_PAGES)
+        step = math.ceil(len(pages) / len(sizes))
+        spans = [pages[i * step:(i + 1) * step] or pages for i in range(len(sizes))]
+        random.shuffle(spans)
+        log(f"scout: asking for {total} ideas in {len(sizes)} calls")
+
+        def work(job):
+            n, span = job
+            try:
+                out = self.call("scout", P.SCOUT.format(n=n, pages=f"{span[0]}-{span[-1]}", count=len(labelled), tested=tested), n=n)
+                return out if isinstance(out, list) else []
+            except AgentError as e:
+                log(f"  ! scout failed: {e}")
+                return []
+
+        ideas = []
+        for out in self.pool.map(work, zip(sizes, spans)):
+            for raw in out:
+                if isinstance(raw, dict) and str(raw.get("theme", "")).strip():
+                    idea = {k: str(raw.get(k, "")).strip() for k in ("category", "theme", "tests")}
+                    idea["pages"] = [p for p in raw.get("pages", []) if isinstance(p, int)][:6] if isinstance(raw.get("pages"), list) else []
+                    ideas.append(idea)
+        if len(ideas) < want:
+            log(f"scout: only {len(ideas)} usable ideas for {want} questions; falling back to page coverage")
+            return None
+        try:
+            if fake:
+                ids = [it["id"] for it in labelled]
+                scores = [{"bank_sim": round(random.uniform(0.45, 0.95), 4), "nearest": [[q, 0.5] for q in random.sample(ids, min(3, len(ids)))]} for _ in ideas]
+                for rank, i in enumerate(sorted(range(len(ideas)), key=lambda k: scores[k]["bank_sim"]), 1):
+                    scores[i].update(rank=rank, pick_sim=scores[i]["bank_sim"])
+            else:
+                vecs, _ = sim.vectors(self.bank, {it["id"]: sim.label_text(it["label"]) for it in labelled})
+                ids = list(vecs)
+                scores = sim.rank_ideas(sim.embed_unit([sim.label_text(i) for i in ideas]), ids, [vecs[q] for q in ids])
+        except (OSError, KeyError, ValueError) as e:
+            log(f"scout: could not score the ideas (is Ollama running with {sim.MODEL}?): {e}; falling back to page coverage")
+            return None
+        for idea, s in zip(ideas, scores):
+            idea.update(s, chosen=s["rank"] <= want)
+        ideas.sort(key=lambda i: i["rank"])
+        chosen = ideas[:want]
+        mean = lambda xs: round(sum(i["bank_sim"] for i in xs) / len(xs), 4)
+        rec = {"at": now(), "wanted": want, "bank_size": len(labelled), "avg_all": mean(ideas), "avg_chosen": mean(chosen),
+               "avg_dropped": mean(ideas[want:]) if ideas[want:] else None, "ideas": ideas}
+        with open(self.bank.root / "ideas.jsonl", "a") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+        msg = (f"{len(ideas)} ideas scored against {len(labelled)} questions: average similarity to the nearest existing "
+               f"question {rec['avg_all']:.2f}; kept the {want} most novel (average {rec['avg_chosen']:.2f})")
+        log("scout: " + msg)
+        self.bank.event("scout", msg)
+        return chosen
+
+    def generate_from_ideas(self, ideas: list[dict], state: dict) -> list[tuple]:
+        """One generator call per group of ideas, each shown the existing questions nearest its ideas."""
+        jobs = []
+        for group in chunks(ideas, PER_GENERATOR_CALL):
+            near, seen = [], set()
+            for idea in group:
+                for qid, _ in idea.get("nearest", [])[:3]:
+                    if qid not in seen and qid in self.items:
+                        seen.add(qid)
+                        near.append(self.items[qid])
+            existing = "\n".join(f"- Q: {it['question']}\n  A: {it['answer'][:200]}" for it in near[:24]) or "(none yet)"
+            listing = "\n".join(f"{k}. " + json.dumps({f: idea[f] for f in ("category", "theme", "tests", "pages")}, ensure_ascii=False)
+                                for k, idea in enumerate(group, 1))
+            state["batch"] += 1
+            mix = "\n".join(f"- {t}: about {max(1, round(len(group) * share))}" for t, share in TYPE_MIX)
+            jobs.append((group, P.GENERATOR_BANK.format(
+                n=len(group), where=P.WHERE_IDEAS.format(ideas=listing), types=P.QUESTION_TYPES, mix=mix,
+                existing=existing, batch=state["batch"], schema=P.ITEM_SCHEMA)))
+        return jobs
+
     def generate(self, want: int) -> int:
-        """Ask the generator for `want` more questions, pointing each call at the least-covered pages."""
+        """Ask the generator for `want` more questions. The idea scout says what to write about; if it
+        cannot, each generator call is pointed at the least-covered pages instead."""
+        want = min(want, PER_GENERATOR_CALL * self.concurrency)
+        ideas = self.scout(want)
         self.set_stage("generating")
         pages = sorted(HANDBOOK_PAGES)
         cover = Counter(e["page"] for it in self.items.values() if it["status"] != "rejected" for e in it["evidence"])
@@ -183,8 +276,8 @@ class Flow:
         windows.sort(key=lambda w: ((sum(cover[p] for p in w) + state["asked"].get(str(w[0]), 0) / 2) / len(w), random.random()))
         sizes = [min(PER_GENERATOR_CALL, want - i) for i in range(0, want, PER_GENERATOR_CALL)][:self.concurrency]
         coverage = "  ".join(f"p{p}:{cover[p]}" for p in pages)
-        jobs = []
-        for n, w in zip(sizes, windows):
+        jobs = self.generate_from_ideas(ideas, state) if ideas else []
+        for n, w in zip(sizes, [] if ideas else windows):
             near = [it for it in self.items.values() if any(e["page"] in w for e in it["evidence"])]
             ok = [it for it in near if it["status"] != "rejected"][-30:]
             bad = [it for it in near if it["status"] == "rejected"][-8:]
@@ -195,17 +288,17 @@ class Flow:
             state["asked"][str(w[0])] = state["asked"].get(str(w[0]), 0) + n
             mix = "\n".join(f"- {t}: about {max(1, round(n * share))}" for t, share in TYPE_MIX)
             jobs.append((w, P.GENERATOR_BANK.format(
-                n=n, coverage=coverage, pages=f"{w[0]}-{w[-1]}", types=P.QUESTION_TYPES, mix=mix,
+                n=n, where=P.WHERE_PAGES.format(coverage=coverage, pages=f"{w[0]}-{w[-1]}"), types=P.QUESTION_TYPES, mix=mix,
                 existing=existing, batch=state["batch"], schema=P.ITEM_SCHEMA)))
         write_atomic(self.bank.root / "generator_state.json", json.dumps(state))
-        log(f"generate: {sum(sizes)} questions in {len(jobs)} calls")
+        log(f"generate: {want} questions in {len(jobs)} calls" + (" from scouted ideas" if ideas else " by page coverage"))
 
         def work(job):
             w, prompt = job
             try:
                 return w, self.call("generator", prompt, n=int(re.search(r"Write (\d+) new", prompt).group(1)))
             except AgentError as e:
-                log(f"  ! generator failed for pages {w[0]}-{w[-1]}: {e}")
+                log(f"  ! generator call failed: {e}")
                 return w, []
 
         made = 0
@@ -214,10 +307,17 @@ class Flow:
                 it = clean_item(raw) if isinstance(raw, dict) else None
                 if not it:
                     continue
+                if ideas:      # w is the group of ideas this call was given
+                    k = raw.get("idea")
+                    idea = w[k - 1] if isinstance(k, int) and 1 <= k <= len(w) else None
+                    source = {"idea": {f: idea[f] for f in ("category", "theme", "tests", "bank_sim")}} if idea else {"idea": None}
+                    why = f"from idea: {idea['theme'][:120]}" if idea else "from a scouted idea"
+                else:
+                    source, why = {"focus_pages": [w[0], w[-1]]}, f"focus pages {w[0]}-{w[-1]}"
                 it.update(id=self.bank.new_id(), status="generated", revisions=0, review_errors=0, feedback=[],
-                          created=now(), source={"focus_pages": [w[0], w[-1]]}, history=[])
+                          created=now(), source=source, history=[])
                 self.items[it["id"]] = it
-                self.set_status(it, "generated", f"focus pages {w[0]}-{w[-1]}", role="generator")
+                self.set_status(it, "generated", why, role="generator")
                 made += 1
         log(f"generate: {made} new questions")
         return made
@@ -463,8 +563,15 @@ class FakeAgents:
 
     def _generator(self, prompt: str) -> list[dict]:
         n = int(re.search(r"Write (\d+) new", prompt).group(1))
-        lo, hi = map(int, re.search(r"Start from pages (\d+)-(\d+)", prompt).groups())
-        return [self._item(lo, hi) for _ in range(n)]
+        m = re.search(r"Start from pages (\d+)-(\d+)", prompt)
+        lo, hi = map(int, m.groups()) if m else (1, 10 ** 6)
+        return [dict(self._item(lo, hi), idea=k) for k in range(1, n + 1)]
+
+    def _scout(self, prompt: str) -> list[dict]:
+        n = int(re.search(r"Propose (\d+) ideas", prompt).group(1))
+        return [{"category": random.choice(["admissions", "MS coursework", "PhD qualifying exam", "registration"]),
+                 "theme": f"[demo] idea about: {self._sentence()[1][:70]}", "tests": "demo rule", "pages": [random.choice(list(HANDBOOK_PAGES))]}
+                for _ in range(n)]
 
     def _solver(self, prompt: str) -> list[dict]:
         return [{"id": i, "answer": "demo answer", "pages": [1], "confidence": "high", "notes": ""}

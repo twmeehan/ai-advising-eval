@@ -169,6 +169,7 @@ const tag = (s, text) => `<span class="tag ${esc(s)}">${esc(text ?? STATUS[s] ??
 
 // ---- pipeline diagram ---------------------------------------------------------------------------
 const NODES = [
+  [["scout","Idea Scout"]],
   [["generator","Generator"]],
   [["quote_check","Quote check"]],
   [["solver","Blind Solver"]],
@@ -201,6 +202,7 @@ function paint(){
   const c = S.counts, m = S.models, now = S.now;
   const act = r => S.running && (S.active[r] || (S.last[r] && now - S.last[r] < 1.5));
   const sub = (r, idle) => S.active[r] ? `working on ${S.active[r].items}…` : idle;
+  node("scout","Idea Scout", sub("scout", m.scout||""), null, "", act("scout"));
   node("generator","Generator", sub("generator", m.generator||""), S.running ? `${S.made}/${S.target}` : c.generated, S.running ? "written this run" : "not reviewed yet", act("generator"));
   node("quote_check","Quote check", sub("quote_check","code"), null, "", act("quote_check"));
   $("#revnote").textContent = `→ reviewed again (at most ${S.max_revisions} revisions)`;
@@ -214,7 +216,7 @@ function paint(){
   node("final","Final bank", "passed every check", c.final, "questions", false);
   node("reviser","Reviser", sub("reviser", m.reviser||""), c.in_review, "revised, back in review", act("reviser"));
   node("rejected","Rejected", "kept in the big bank", c.rejected, "questions", false);
-  const order = [["generator"],["quote_check"],["solver"],["fact_checker","quality_reviewer"],["labeler"],["auditor"]];
+  const order = [["scout"],["generator"],["quote_check"],["solver"],["fact_checker","quality_reviewer"],["labeler"],["auditor"]];
   order.forEach((rs,i) => $("#w-"+i).classList.toggle("live", rs.some(act) || (order[i+1]||[]).some(act)));
 
   const pill = $("#runpill");
@@ -235,11 +237,11 @@ function paint(){
 }
 
 // ---- tabs ---------------------------------------------------------------------------------------
-let sim = {}, simT = 0.90, tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
+let ideaRounds = [], sim = {}, simT = 0.90, tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
 function paintTabs(){
   const c = S.counts, total = Object.values(c).reduce((a,b)=>a+b,0);
   const t = (id, name, n, hot) => `<button class="tab${tab===id?" sel":""}" data-t="${id}">${name}${n===null?"":`<span class="c${hot?" hot":""}">${n}</span>`}</button>`;
-  const html = t("review","Needs your review",c.needs_human,c.needs_human>0) + t("big","Big bank",total) + t("final","Final bank",c.final) + t("similarity","Similarity",null) + t("activity","Activity",null) + t("usage","Usage",null);
+  const html = t("review","Needs your review",c.needs_human,c.needs_human>0) + t("big","Big bank",total) + t("final","Final bank",c.final) + t("similarity","Similarity",null) + t("ideas","Ideas",null) + t("activity","Activity",null) + t("usage","Usage",null);
   if (html === tabsHtml) return;   // do not rebuild buttons that may be mid-click
   $("#tabs").innerHTML = tabsHtml = html;
   $("#tabs").querySelectorAll(".tab").forEach(b => b.onclick = () => show(b.dataset.t));
@@ -255,6 +257,7 @@ async function refresh(){
   if (tab === "final")  { fin = await api("/api/final"); renderFinal(); }
   if (tab === "activity") renderActivity();
   if (tab === "usage") renderUsage();
+  if (tab === "ideas") { ideaRounds = await api("/api/ideas"); if (!fin.length) fin = await api("/api/final"); renderIdeas(); }
   if (tab === "similarity") { [sim, fin] = await Promise.all([api("/api/similarity"), api("/api/final")]); renderSimilarity(); }
 }
 
@@ -317,10 +320,27 @@ function renderFinal(){
   document.querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => openItem(tr.dataset.id));
 }
 
-const ROLE = {generator:"Generator", reviewers:"Reviewers", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor", human:"You", pipeline:"Pipeline"};
+const ROLE = {scout:"Idea Scout", generator:"Generator", reviewers:"Reviewers", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor", human:"You", pipeline:"Pipeline"};
 function renderActivity(){
   const evs = (S.events||[]).slice().reverse();
   $("#view").innerHTML = `<div class="feed">${evs.length ? evs.map(e => `<div class="ev"><span class="t">${esc(e.t.slice(11))}</span><span class="r">${esc(ROLE[e.role]||e.role)}</span><span>${esc(e.msg)}</span></div>`).join("") : `<div class="empty">Nothing has happened yet.</div>`}</div>`;
+}
+
+// ---- ideas ----------------------------------------------------------------------------------------
+function renderIdeas(){
+  if (!ideaRounds.length) { $("#view").innerHTML = `<div class="tablewrap"><div class="empty">No ideas yet. Before each batch of new questions, the idea scout proposes twice as many ideas as questions wanted and the most novel half go to the generator.</div></div>`; return; }
+  const last = ideaRounds[ideaRounds.length-1], f = x => x == null ? "" : x.toFixed(2), q = Object.fromEntries(fin.map(x => [x.id, x.question]));
+  const bar = x => `<span style="display:inline-block;width:90px;height:6px;border-radius:3px;background:var(--line);vertical-align:middle;margin-right:8px"><span style="display:block;height:6px;border-radius:3px;width:${Math.round(x*100)}%;background:${x>=0.85?"var(--bad)":x>=0.75?"var(--warn)":"var(--ok)"}"></span></span>`;
+  $("#view").innerHTML = `<p style="color:var(--muted);font-size:12px;margin:0 4px 10px">Each idea is scored by how similar it is to the closest question already in the bank (0 unrelated, 1 the same). If the averages climb from round to round, the scout is running out of new ground and the bank is filling up.</p>
+    <div class="tablewrap"><table><thead><tr><th>Round</th><th>Bank size</th><th>Ideas</th><th>Kept</th><th>Average, all ideas</th><th>Average, kept</th><th>Average, dropped</th></tr></thead><tbody>${
+      ideaRounds.slice().reverse().map(r => `<tr style="cursor:default"><td class="mono">${esc((r.at||"").replace("T"," ").slice(0,16))}</td><td>${r.bank_size}</td><td>${(r.ideas||[]).length || r.wanted*2}</td><td>${r.wanted}</td>
+        <td>${bar(r.avg_all)}<b>${f(r.avg_all)}</b></td><td>${bar(r.avg_chosen)}${f(r.avg_chosen)}</td><td>${r.avg_dropped==null?"":bar(r.avg_dropped)+f(r.avg_dropped)}</td></tr>`).join("")}</tbody></table></div>
+    <div class="lbl" style="margin:16px 4px 8px">Ideas from the latest round, most novel first</div>
+    <div class="tablewrap"><table><thead><tr><th>#</th><th>Similarity</th><th></th><th>Idea</th><th>Closest existing question</th></tr></thead><tbody>${
+      (last.ideas||[]).map(i => { const n = (i.nearest||[])[0]; return `<tr style="cursor:default"><td>${i.rank}</td><td><b>${f(i.bank_sim)}</b></td><td>${i.chosen ? tag("pass","kept") : tag("","dropped")}</td>
+        <td class="q"><b>${esc(i.category)}</b><br>${esc(i.theme)}</td>
+        <td class="q open" ${n ? `data-id="${esc(n[0])}" style="cursor:pointer"` : ""}>${n ? `<span class="mono">${esc(n[0])}</span><br>${esc(q[n[0]]||"")}` : ""}</td></tr>`; }).join("")}</tbody></table></div>`;
+  document.querySelectorAll("td.open[data-id]").forEach(td => td.onclick = () => openItem(td.dataset.id));
 }
 
 // ---- similarity ---------------------------------------------------------------------------------
@@ -356,7 +376,7 @@ function renderSimilarity(){
   draw();
 }
 
-const NAMES = {generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
+const NAMES = {scout:"Idea Scout", generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
 const num = n => Math.round(n).toLocaleString();
 function renderUsage(){
   const by = S.cost.by_role || {}, roles = Object.keys(NAMES).filter(r => by[r]).concat(Object.keys(by).filter(r => !NAMES[r]));

@@ -29,9 +29,11 @@ whatever was part-way through.
 ## Pipeline
 
 ```
+ Idea Scout (haiku) ─► ideas scored against the bank's labels ─► the most novel half go to the Generator
+
  Generator ─► quote check ─► Blind Solver ─► Fact-Checker ─┐
    (opus)        (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Final Auditor
-                                             Quality Reviewer ┘                (opus)      (fable)
+                                             Quality Reviewer ┘                (opus)      (opus)
                                                (sonnet)                                       │
                                                   │ revise                          pass ─► final bank
                                                   ▼                                 fail ─► rejected
@@ -41,14 +43,15 @@ whatever was part-way through.
 
 | Agent | What it does |
 |---|---|
-| **Generator** | Writes questions with reference answers, key points and handbook quotes. It is shown how many existing questions cite each handbook page and is pointed at the thinnest-covered pages, so coverage spreads without a hand-written list of areas. |
+| **Idea Scout** | Before each batch, reads the labels of everything already in the bank and proposes twice as many ideas as questions wanted: things the bank does not test yet, including combinations of rules. Ideas only, no questions or answers. Each idea is embedded and scored against the existing labels, and the most novel half are kept. One pass, no retries; the scores are logged to `bank/ideas.jsonl` and shown in the UI's Ideas tab, where a rising average means the bank is filling up. |
+| **Generator** | Writes one question per scouted idea, with reference answer, key points and handbook quotes, and is shown the existing questions closest to its ideas. If the scout or the embedding model is unavailable, it is instead pointed at the handbook pages with the fewest questions. |
 | **Quote check** (code) | Every evidence quote must appear verbatim in the handbook; page numbers are corrected automatically, missing quotes force a revision. |
 | **Blind Solver** | Answers each question from the handbook without the reference answer, as an independent second answer. |
 | **Fact-Checker** | Re-derives the answer, checks every claim and key point, searches the rest of the handbook for conflicts, and compares with the blind solver. |
 | **Quality Reviewer** | Judges the item as a test question: unambiguous, self-contained, realistic, not trivia, gradeable. |
 | **Reviser** | Applies reviewer feedback; the revised question is reviewed again from scratch. |
 | **Labeler** | Describes what a passed question really tests (category, theme, the rule tested, the skill needed). The text is stored with the question to be embedded later for similarity. Labels are free-form, not a fixed list. In the same call it marks each key point `required` or `optional` (stored as `key_point_roles`): a response earns credit by conveying every required point; optional points matter only if the response contradicts them. |
-| **Final Auditor** | A different model solves the question first, then compares. It passes it into the final bank, fails it, or, when unsure, sends it to you. |
+| **Final Auditor** | Solves the question first, then compares. It passes it into the final bank, fails it, or, when unsure, sends it to you. |
 
 There is deliberately no duplicate screen. Overlapping questions are allowed into the final bank.
 Instead, `pipeline/similarity.py` embeds each label with a local model (Ollama, `bge-m3`) and scores every
