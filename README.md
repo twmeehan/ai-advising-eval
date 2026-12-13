@@ -1,92 +1,104 @@
-# ECE Graduate Handbook — AI Advising Evaluation Benchmark
+# AI Advising Evaluation — question bank
 
-A multi-agent pipeline that turns the 2026 Rutgers ECE Graduate Student Handbook into a verified
-question/answer benchmark for an AI advising assistant, plus the curated benchmark it produced.
+A multi-agent pipeline that reads a program handbook (currently the 2026 Rutgers ECE Graduate Student
+Handbook) and keeps writing verified question/answer pairs for testing an AI advising assistant. Questions
+live in two banks on disk, and a small web UI shows the pipeline working and lets you make the calls the
+agents could not.
 
-```
-benchmark/ece_grad_handbook_benchmark.jsonl   the benchmark (question, answer, key points, evidence, labels)
-benchmark/ece_grad_handbook_benchmark.xlsx    same, in the sheet layout of the earlier evaluation_dataset.xlsx
-benchmark/ece_grad_handbook_benchmark.csv
-benchmark/REPORT.md                            how this set was produced and what the checks found
-benchmark/questions.md                         readable list of the questions and answers (no references)
-benchmark/OLD_QUESTIONS_REVIEW.md              what the reviewers flagged in the previous question set
-pipeline/                                      the generation pipeline (standard library only)
-scripts/                                       handbook extraction, import of the old question bank
-data/handbook.txt, handbook_pages.json         extracted handbook text
-data/old_questions.jsonl                       previously used evaluation questions (novelty screen)
-runs/v1/items.json                             full audit trail for every candidate (all versions, all reviews)
-```
+## The two banks
+
+| | What it holds | Where |
+|---|---|---|
+| **Big bank** | Every question ever generated, with its status, every review verdict and its full history. It only grows. | `bank/big/<id>.json` |
+| **Final bank** | Questions that passed every check: both reviewers, then the final auditor or you. Clean records, ready to draw a benchmark from. | `bank/final/<id>.json` |
+
+Status of a question in the big bank:
+
+| Status | Meaning |
+|---|---|
+| `generated` | written, not reviewed yet |
+| `in_review` | a reviewer sent it back and it was revised; waiting to be reviewed again |
+| `passed` | the fact-checker and the quality reviewer both passed it (within 2 revisions) |
+| `needs_human` | the final auditor was unsure; waiting for you in the UI |
+| `final` | in the final bank |
+| `rejected` | failed review, failed the final audit, or you rejected it |
+
+Everything is written to disk as it happens, so a crash or a stop loses nothing; the next run finishes
+whatever was part-way through.
 
 ## Pipeline
 
 ```
-                 ┌────────────────────────── coverage plan: 20 handbook areas × quota ─────────────────────────┐
-                 ▼                                                                                              │
- Generator (opus) ──► quote check ──► Blind Solver (sonnet) ──► Fact-Checker (opus) ─┐                          │
-   sees old + existing   (code)        answers without seeing     adjudicates ref vs  ├─► all pass ─► Novelty   │
-   questions to avoid                  the reference              solver vs handbook  │              Reviewer   │
-                                       Quality Reviewer (sonnet) ─────────────────────┘              (sonnet)   │
-                                              │ revise                                                   │      │
-                                              ▼                                                          ▼      │
-                                       Reviser (opus) ──► back through the whole review team      select per    │
-                                       (max 2 revisions, else rejected)                           area quota    │
-                                                                                                         ▼      │
-                                                                               Final Auditor (fable) ──► final  │
-                                                                                 fail → rejected, fix → reviser │
-                                                                                 shortfall → next round ────────┘
+ Generator ─► quote check ─► Blind Solver ─► Fact-Checker ─┐
+   (opus)        (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Final Auditor
+                                             Quality Reviewer ┘                (opus)      (fable)
+                                               (sonnet)                                       │
+                                                  │ revise                          pass ─► final bank
+                                                  ▼                                 fail ─► rejected
+                                             Reviser (opus) ─► reviewed again     unsure ─► you decide in the UI
+                                             (max 2 revisions, else rejected)
 ```
 
 | Agent | What it does |
 |---|---|
-| **Generator** | Writes candidates for one handbook area at a time, with a prescribed mix of question types and difficulty. It is shown the old question bank and everything already produced for that area (including rejected items and why) so it looks for untested facts. |
-| **Quote check** (code) | Every evidence quote must appear verbatim in the handbook PDF text; page numbers are corrected automatically, missing quotes force a revision. |
-| **Blind Solver** | Answers each question from the handbook *without* the reference answer. Disagreement with the reference exposes wrong answers and ambiguous questions. |
-| **Fact-Checker** | Re-derives the answer, checks every claim and key point, searches the rest of the handbook for conflicting or qualifying passages, and adjudicates against the blind solver. |
-| **Quality Reviewer** | Judges the item as a benchmark question: unambiguous, self-contained, realistic, not trivia, not leading, gradeable; corrects type/difficulty labels. |
-| **Reviser** | Applies reviewer feedback; the revised item is reviewed again from scratch. |
-| **Novelty Reviewer** | Rejects candidates that test the same fact with the same answer as an old question or another item in the pool (TF-IDF neighbours + the full old set in context). |
-| **Final Auditor** | A different model does a last independent solve-then-compare on every selected item. Only items it passes unchanged are published. |
+| **Generator** | Writes questions with reference answers, key points and handbook quotes. It is shown how many existing questions cite each handbook page and is pointed at the thinnest-covered pages, so coverage spreads without a hand-written list of areas. |
+| **Quote check** (code) | Every evidence quote must appear verbatim in the handbook; page numbers are corrected automatically, missing quotes force a revision. |
+| **Blind Solver** | Answers each question from the handbook without the reference answer, as an independent second answer. |
+| **Fact-Checker** | Re-derives the answer, checks every claim and key point, searches the rest of the handbook for conflicts, and compares with the blind solver. |
+| **Quality Reviewer** | Judges the item as a test question: unambiguous, self-contained, realistic, not trivia, gradeable. |
+| **Reviser** | Applies reviewer feedback; the revised question is reviewed again from scratch. |
+| **Labeler** | Describes what a passed question really tests (category, theme, the rule tested, the skill needed). The text is stored with the question to be embedded later for similarity. Labels are free-form, not a fixed list. |
+| **Final Auditor** | A different model solves the question first, then compares. It passes it into the final bank, fails it, or, when unsure, sends it to you. |
+
+There is deliberately no duplicate screen. Overlapping questions are allowed into the final bank; when a
+benchmark is published from it, the labels are what similarity will be measured on. Publishing a
+benchmark is not built yet.
 
 Agents are one-shot, tool-less `claude -p` calls (no API key needed; uses the Claude Code login). The
-handbook sits in a shared system prompt so it is prompt-cached. Every call is cached on disk, so a run
-can be interrupted and resumed.
+handbook sits in a shared system prompt so it is prompt-cached. Models per seat are at the top of
+`pipeline/flow.py`; all agent instructions are in `pipeline/prompts.py`.
 
 ## Run it
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt      # only needed for PDF/xlsx handling
-.venv/bin/python scripts/extract_handbook.py                             # PDF -> data/handbook.txt
-.venv/bin/python scripts/import_old_questions.py [old.xlsx ...]          # old question bank -> data/old_questions.jsonl
-
-caffeinate -i .venv/bin/python -m pipeline.run run --run-dir runs/v2 --target 100   # resumable
-.venv/bin/python -m pipeline.run harden --run-dir runs/v2                    # optional: extra round of hard, cross-cutting questions
-.venv/bin/python -m pipeline.run status --run-dir runs/v2
-.venv/bin/python -m pipeline.run export --run-dir runs/v2 --out benchmark
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt      # once; only needed for PDF handling
+.venv/bin/python scripts/extract_handbook.py                             # once; PDF -> data/handbook.txt
 ```
 
-`export` curates the published set from everything that passed the final audit (area quotas, harder items
-preferred, at most 30% easy). `scripts/review_old_questions.py` runs the reviewers over an existing question
-spreadsheet without changing it. `--smoke` runs a 4-question version over two areas. Coverage areas, quotas, type mix and the model in each
-seat are constants at the top of `pipeline/run.py`; all agent instructions are in `pipeline/prompts.py`.
-To generate a fresh set later that does not overlap this one, add this benchmark to
-`data/old_questions.jsonl` and run with a new `--run-dir`.
-
-## Use the benchmark
-
-Each line of the JSONL has `question`, `answer` (reference), `key_points` (what a response must contain),
-`evidence` (verbatim quotes with page numbers), `question_type`, `difficulty`, `area`, `persona`.
-
-Question types: `direct`, `scenario`, `multi_hop`, `procedural`, `numeric`, and `unanswerable` (the handbook
-does not say — the correct behaviour is to say so and point to the right office, not to invent an answer).
+Web UI (start and stop runs, browse both banks, review queue):
 
 ```bash
-# grade your system's answers: JSONL with {"id": "ECE26-001", "response": "..."} per line
-.venv/bin/python -m pipeline.evaluate grade --predictions my_system.jsonl
-
-# reference baselines
-.venv/bin/python -m pipeline.evaluate answer --mode closed --model haiku    # no handbook
-.venv/bin/python -m pipeline.evaluate answer --mode open   --model haiku    # whole handbook in context
+.venv/bin/python -m pipeline.server            # then open http://127.0.0.1:8765
+.venv/bin/python -m pipeline.server --demo     # same UI with made-up questions and no model calls
 ```
 
-The judge marks a response `correct` when it conveys every key point and contradicts nothing, `partial`
-when it conveys some, `incorrect` otherwise.
+Or from the command line:
+
+```bash
+caffeinate -i .venv/bin/python -m pipeline.flow run --new 40    # 40 more questions through every stage
+.venv/bin/python -m pipeline.flow run --new 0                   # only finish what is part-way through
+.venv/bin/python -m pipeline.flow status
+```
+
+The demo mode writes to `bank_demo/`, never to `bank/`.
+
+## Layout
+
+```
+pipeline/flow.py      the pipeline
+pipeline/bank.py      the two banks on disk
+pipeline/server.py    web UI server (standard library)      pipeline/ui.html   the page
+pipeline/prompts.py   agent instructions                    pipeline/common.py handbook text, quote check, agent calls
+pipeline/evaluate.py  grade a system's answers against a question set
+scripts/              handbook extraction; running an advising system over a question set
+data/                 extracted handbook text
+bank/                 the big bank and the final bank (created on the first run)
+```
+
+## Preliminary version
+
+Before the banks, a one-off run produced a fixed 100-question benchmark with a quota per handbook area, a
+novelty reviewer and a final auditor that could send items back for fixes. That code (`pipeline/run.py`),
+its output (`benchmark/`, `runs/v1/`), the earlier question list it screened against
+(`data/old_questions.jsonl`) and the baseline results (`runs/eval/`) are kept for reference and are not
+used by the pipeline above. See `benchmark/REPORT.md`.

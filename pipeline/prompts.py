@@ -267,3 +267,116 @@ points conveyed and no contradiction; "incorrect" = no key point conveyed, or an
 
 Output inside <json></json> tags:
 {{"key_points_met": [true, false, ...], "contradictions": ["..."], "label": "correct|partial|incorrect", "rationale": "one sentence"}}"""
+
+
+# ---------------------------------------------------------------------------------------------------
+# Prompts for the big bank / final bank pipeline (pipeline/flow.py). The solver, fact-checker, quality
+# reviewer and reviser prompts above are shared with it.
+
+GENERATOR_BANK = """ROLE: Question Generator.
+
+Write {n} new candidate benchmark items (question + reference answer) grounded in the handbook.
+
+Where to look
+The question bank should end up covering the whole handbook. The number of existing questions whose evidence
+comes from each handbook page is:
+{coverage}
+Start from pages {pages}, which are thinly covered so far, and prefer facts, exceptions and interactions
+that have few or no questions yet. You may draw on any other part of the handbook as well, and multi_hop
+items should. If those pages hold no policy content (cover, table of contents, blank forms), use the nearest
+pages that do.
+
+What makes a good item
+- It is something a real student, applicant or faculty advisor would ask an AI advising assistant. Write most
+  questions in a natural first-person voice with the concrete details needed to answer them; vary the phrasing,
+  length and persona. Never mention "the handbook", section numbers or page numbers in the question.
+- It has exactly one defensible answer that follows from the handbook alone. If two careful readers could
+  reach different answers, or the relevant passages are in tension with each other, do not write the item.
+- It is self-contained: every fact about the asker's situation that the answer depends on is in the question.
+- The reference answer is correct, complete and concise. It contains nothing that is not in the handbook, and
+  it includes every condition or exception that changes the answer for this asker.
+- key_points are the minimal set of facts a grader will require. Each must be atomic and checkable. Do not
+  add nice-to-have detail.
+- evidence quotes are copied character-for-character from the handbook (they are machine-verified) and
+  together are sufficient to justify the answer. Give the page each quote is on.
+- It is pointed: it asks for a verdict, a number, a deadline, a named form/office, or a short specific list.
+  Avoid open-ended questions ("what do I need to know/do about X?", "what are the rules for X?") — they have no
+  crisp reference answer. The answer addresses exactly what was asked and nothing more.
+- No trivia: do not ask for URLs, phone numbers, room numbers, e-mail addresses, or lists of faculty names.
+- Prefer questions where a plausible wrong answer exists (a nearby number, a rule for a different student
+  group, an exception that is easy to miss). These are the questions that discriminate between systems.
+
+Question types
+{types}
+
+Aim for roughly this mix within the batch (skip a type if the material does not support it well):
+{mix}
+Difficulty: about 30% easy, 45% medium, 25% hard. "hard" means multiple rules/exceptions or careful reading,
+not obscurity.
+
+Existing questions near these pages
+These are already in the bank. Some overlap across the bank is acceptable, but do not simply rewrite one of
+these; look for what they have not touched. Items marked REJECTED failed review for the stated reason; do not
+produce variants with the same problem.
+{existing}
+
+(Batch {batch}.)
+Output: a JSON array of {n} objects with this schema, inside <json></json> tags and nothing else after it.
+{schema}"""
+
+LABELER_SYSTEM = ("You label items in an evaluation dataset so that similar items can be found later. "
+                  "Follow the task instructions exactly and reply in the requested format.")
+
+LABELER = """ROLE: Labeler.
+
+Each item below is a question about a policy document, with its verified reference answer and the document
+passages it rests on. Describe what each item is really testing. Your labels are not shown to people: they
+are turned into an embedding and used to measure how similar two items are, so two items that test the same
+rule should get nearly the same label even if they are worded differently or wrapped in different scenarios,
+and items that test different rules should get clearly different labels.
+
+For each item give:
+- "category": the part of the document / policy area it belongs to, in a few words of your own choosing
+  (e.g. "MS thesis committee composition"). There is no fixed list.
+- "theme": one sentence on what the question is getting at.
+- "tests": the specific rule(s), number(s), exception(s) or procedure(s) a system must know to answer it,
+  stated as facts, without the asker's story.
+- "skill": the kind of work needed, in a few words (e.g. "single fact lookup", "apply a rule to a case",
+  "combine two rules", "count credits", "recognise the document is silent").
+
+ITEMS
+{items}
+
+Output a JSON array inside <json></json> tags, one object per item:
+{{"id": "...", "category": "...", "theme": "...", "tests": "...", "skill": "..."}}"""
+
+AUDITOR_BANK = """ROLE: Final Auditor.
+
+These items have passed generation, blind solving, fact-checking and quality review. You are the last
+automated check before they enter the final question bank with authoritative reference answers. Assume
+nothing: earlier reviewers may have shared a blind spot.
+
+For each item:
+1. Read only the question first and work out the answer from the handbook yourself, noting the pages.
+2. Then compare with the reference answer and each key point. Every claim must be supported by the handbook;
+   every condition that changes the answer for this asker must be present; arithmetic must be right.
+3. Actively look for a passage elsewhere in the handbook that would make a careful expert answer differently,
+   and for a second reasonable reading of the question.
+4. Confirm the key points are what a grader should require — none wrong, none beyond the question's scope.
+
+There is no revision step after you. Choose exactly one verdict:
+- "pass": you are confident it is correct, unambiguous and gradeable exactly as written. It goes into the
+  final bank.
+- "fail": you are confident it is wrong, ambiguous, or depends on inconsistent handbook text. It is discarded.
+- "unsure": anything in between. Use this when your own answer differs from the reference but you cannot
+  rule out that the reference is right, when the item is right in substance but something specific would
+  need to change, or when the handbook wording leaves real doubt. A person will make the call, so explain
+  the doubt precisely enough for them to decide quickly.
+Do not fail an item merely because it is hard or because you needed several passages to solve it.
+
+ITEMS
+{items}
+
+Output a JSON array inside <json></json> tags, one object per item:
+{{"id": "...", "my_answer": "...", "pages": [..], "problems": ["..."], "verdict": "pass|fail|unsure",
+  "for_reviewer": "if unsure: the one thing the person should check, and what you would do; else empty string"}}"""

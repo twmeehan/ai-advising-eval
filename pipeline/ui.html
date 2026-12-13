@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Question bank</title>
+<style>
+:root{
+  --bg:#f6f5f1; --panel:#fff; --ink:#1d1c1a; --muted:#6d6a63; --line:#e1ded6; --soft:#efede7;
+  --accent:#2f6f5e; --accent-soft:#dcebe6; --warn:#a8650c; --warn-soft:#f8ead2; --bad:#a23b32; --bad-soft:#f6dedb;
+  --info:#3a5f9a; --info-soft:#dfe7f4; --shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.04);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#171715; --panel:#201f1d; --ink:#ecebe6; --muted:#a09c93; --line:#34322e; --soft:#2a2926;
+  --accent:#6fc2aa; --accent-soft:#1f3a33; --warn:#e2ac5c; --warn-soft:#3b2d15; --bad:#e58a80; --bad-soft:#40211e;
+  --info:#8fb0e6; --info-soft:#1f2c44; --shadow:none;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif}
+button,input,select{font:inherit;color:inherit}
+header{display:flex;align-items:center;gap:16px;padding:14px 24px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
+h1{font-size:16px;margin:0;font-weight:650;letter-spacing:-.01em}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600;background:var(--soft);color:var(--muted)}
+.pill.on{background:var(--accent-soft);color:var(--accent)}
+.pill.on::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);animation:blink 1.1s infinite}
+.pill.demo{background:var(--warn-soft);color:var(--warn)}
+@keyframes blink{50%{opacity:.25}}
+.spacer{flex:1}
+.ctl{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px}
+.ctl input{width:64px;padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:var(--bg)}
+.btn{padding:7px 14px;border-radius:7px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-weight:600}
+.btn:hover{background:var(--soft)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.btn.primary{color:#10201b}}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn:disabled{opacity:.45;cursor:default}
+main{max-width:1280px;margin:0 auto;padding:20px 24px 60px}
+
+/* pipeline diagram */
+.flow{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 16px 14px;box-shadow:var(--shadow);overflow-x:auto}
+.track{display:flex;align-items:stretch;min-width:700px}
+.col{display:flex;flex-direction:column;gap:8px;justify-content:center;flex:1 1 0;min-width:0}
+.node{position:relative;border:1.5px solid var(--line);border-radius:10px;padding:9px 10px 8px;background:var(--panel);transition:border-color .3s,background .3s}
+.node .nm{font-weight:650;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.node .sub{font-size:11px;color:var(--muted);height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.node .n{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums;line-height:1.2;margin-top:2px}
+.node .cap{font-size:11px;color:var(--muted)}
+.node.active{border-color:var(--accent);background:var(--accent-soft)}
+.node.active::after{content:"";position:absolute;inset:-5px;border-radius:13px;border:2px solid var(--accent);opacity:0;animation:ring 1.4s ease-out infinite}
+@keyframes ring{0%{opacity:.55;transform:scale(.97)}100%{opacity:0;transform:scale(1.04)}}
+.node.active .sub{color:var(--accent);font-weight:600}
+.node.store{background:var(--soft);border-style:dashed}
+.node.you{border-color:var(--warn);background:var(--warn-soft)}
+.node.you .n,.node.you .nm{color:var(--warn)}
+.node.clickable{cursor:pointer}
+.wire{flex:0 0 18px;align-self:center;height:2px;margin:0 3px;background:repeating-linear-gradient(90deg,var(--line) 0 6px,transparent 6px 11px);background-size:11px 2px;position:relative}
+.wire::after{content:"";position:absolute;right:-1px;top:-4px;border-left:6px solid var(--line);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.wire.live{background-image:repeating-linear-gradient(90deg,var(--accent) 0 6px,transparent 6px 11px);animation:march .45s linear infinite}
+.wire.live::after{border-left-color:var(--accent)}
+@keyframes march{to{background-position:11px 0}}
+.side{display:flex;gap:10px;margin-top:12px;min-width:700px;align-items:center;color:var(--muted);font-size:12px}
+.side .node{flex:0 0 130px}
+.progress{height:4px;border-radius:2px;background:var(--soft);margin-top:14px;overflow:hidden;min-width:700px}
+.progress i{display:block;height:100%;background:var(--accent);width:0;transition:width .5s}
+.stage{margin-top:8px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;min-width:700px}
+
+/* tabs + tables */
+.tabs{display:flex;gap:4px;margin:22px 0 12px;border-bottom:1px solid var(--line)}
+.tab{padding:9px 14px;border:0;background:none;cursor:pointer;color:var(--muted);font-weight:600;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab.sel{color:var(--ink);border-bottom-color:var(--accent)}
+.tab .c{margin-left:6px;padding:1px 7px;border-radius:99px;background:var(--soft);font-size:12px}
+.tab .c.hot{background:var(--warn);color:#fff}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.chip{padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-size:12px;font-weight:600;color:var(--muted)}
+.chip.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search{margin-left:auto;padding:6px 10px;border:1px solid var(--line);border-radius:7px;background:var(--panel);width:240px}
+.tablewrap{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:9px 12px;border-bottom:1px solid var(--line);background:var(--soft);font-weight:650}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--soft)}
+td.q{max-width:520px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--muted);white-space:nowrap}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:650;white-space:nowrap;background:var(--soft);color:var(--muted)}
+.tag.final,.tag.pass{background:var(--accent-soft);color:var(--accent)}
+.tag.rejected,.tag.reject,.tag.fail{background:var(--bad-soft);color:var(--bad)}
+.tag.needs_human,.tag.unsure,.tag.revise{background:var(--warn-soft);color:var(--warn)}
+.tag.passed,.tag.in_review{background:var(--info-soft);color:var(--info)}
+.empty{padding:36px;text-align:center;color:var(--muted)}
+
+/* review cards */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 4px;font-size:15px;line-height:1.4;font-weight:600}
+.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}
+@media (max-width:860px){.two{grid-template-columns:1fr}}
+.box{border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:var(--bg)}
+.box.flag{border-color:var(--warn);background:var(--warn-soft)}
+.lbl{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:650;margin-bottom:4px}
+.box ul{margin:4px 0 0;padding-left:18px}
+blockquote{margin:6px 0 0;padding:6px 10px;border-left:3px solid var(--line);color:var(--muted);font-size:13px}
+.actions{display:flex;gap:10px;align-items:center;margin-top:14px}
+.actions input{flex:1;padding:8px 10px;border:1px solid var(--line);border-radius:7px;background:var(--bg)}
+.btn.ok,.btn.ok:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.no,.btn.no:hover{background:var(--bad);border-color:var(--bad);color:#fff}
+@media (prefers-color-scheme:dark){.btn.ok,.btn.no,.btn.ok:hover,.btn.no:hover{color:#161514}}
+.btn.ok:hover,.btn.no:hover{filter:brightness(1.1)}
+.big{font-size:16px;padding:7px 18px}
+
+/* activity feed */
+.feed{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 0;max-height:520px;overflow:auto}
+.ev{display:grid;grid-template-columns:74px 120px 1fr;gap:10px;padding:5px 16px;font-size:13px}
+.ev .t{color:var(--muted);font-variant-numeric:tabular-nums}
+.ev .r{color:var(--accent);font-weight:600}
+
+/* detail drawer */
+.veil{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;z-index:5}
+.veil.open{display:block}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(720px,100%);background:var(--panel);border-left:1px solid var(--line);z-index:6;transform:translateX(100%);transition:transform .2s;overflow:auto;padding:22px 26px 60px}
+.drawer.open{transform:none}
+.drawer h2{font-size:17px;line-height:1.4;margin:6px 0 12px;font-weight:600}
+.drawer .close{position:absolute;top:14px;right:16px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--muted)}
+.drawer section{margin-top:16px}
+.hist{border-left:2px solid var(--line);margin-left:4px;padding-left:14px}
+.hist div{margin-bottom:8px;font-size:13px}
+.hist b{font-weight:650}
+</style>
+</head>
+<body>
+<header>
+  <h1>Question bank</h1>
+  <span id="runpill" class="pill">idle</span>
+  <span id="demopill" class="pill demo" hidden>demo: made-up questions, no model calls</span>
+  <span class="spacer"></span>
+  <span id="cost" class="ctl"></span>
+  <span class="ctl">Generate <input id="newn" type="number" min="0" max="500" value="20"> new questions</span>
+  <button id="start" class="btn primary">Start</button>
+  <button id="stop" class="btn" disabled>Stop</button>
+</header>
+<main>
+  <div class="flow">
+    <div class="track" id="track"></div>
+    <div class="side">
+      <span>Sent back by a reviewer →</span><div id="n-reviser" class="node"></div>
+      <span>→ reviewed again (at most 2 revisions)</span>
+      <span class="spacer"></span>
+      <div id="n-rejected" class="node store clickable"></div>
+    </div>
+    <div class="progress"><i id="bar"></i></div>
+    <div class="stage"><span id="stage"></span><span id="bankdir"></span></div>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+  <div id="view"></div>
+</main>
+<div class="veil" id="veil"></div>
+<aside class="drawer" id="drawer"></aside>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const api = (p, body) => fetch(p, body ? {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)} : {}).then(r => r.json());
+const STATUS = {generated:"waiting for review", in_review:"revised, in review", passed:"passed review", needs_human:"needs your review", final:"final bank", rejected:"rejected"};
+const tag = (s, text) => `<span class="tag ${esc(s)}">${esc(text ?? STATUS[s] ?? s)}</span>`;
+
+// ---- pipeline diagram ---------------------------------------------------------------------------
+const NODES = [
+  [["generator","Generator"]],
+  [["quote_check","Quote check"]],
+  [["solver","Blind Solver"]],
+  [["fact_checker","Fact-Checker"],["quality_reviewer","Quality Reviewer"]],
+  [["labeler","Labeler"]],
+  [["auditor","Final Auditor"]],
+  [["you","Your review"],["final","Final bank"]],
+];
+function buildTrack(){
+  $("#track").innerHTML = NODES.map((col,i) =>
+    `<div class="col">${col.map(([id]) => `<div class="node${id==="final"?" store clickable":""}${id==="you"?" clickable":""}" id="n-${id}"></div>`).join("")}</div>` +
+    (i < NODES.length-1 ? `<div class="wire" id="w-${i}"></div>` : "")).join("");
+  $("#n-you").onclick = () => show("review");
+  $("#n-final").onclick = () => show("final");
+  $("#n-rejected").onclick = () => { filter = "rejected"; show("big"); };
+}
+function node(id, name, sub, n, cap, active){
+  const el = $("#n-"+id);
+  el.classList.toggle("active", !!active);
+  el.innerHTML = `<div class="nm">${esc(name)}</div><div class="sub">${esc(sub)}</div>` +
+    (n === null ? "" : `<div class="n">${n}</div><div class="cap">${esc(cap)}</div>`);
+}
+let S = null, lastCounts = "";
+function paint(){
+  const c = S.counts, m = S.models, now = S.now;
+  const act = r => S.running && (S.active[r] || (S.last[r] && now - S.last[r] < 1.5));
+  const sub = (r, idle) => S.active[r] ? `working on ${S.active[r].items}…` : idle;
+  const waitingReview = c.generated + c.in_review;
+  node("generator","Generator", sub("generator", m.generator||""), S.running ? `${S.made}/${S.target}` : c.generated, S.running ? "written this run" : "not reviewed yet", act("generator"));
+  node("quote_check","Quote check", sub("quote_check","code"), waitingReview, "waiting for review", act("quote_check"));
+  node("solver","Blind Solver", sub("solver", m.solver||""), null, "", act("solver"));
+  node("fact_checker","Fact-Checker", sub("fact_checker", m.fact_checker||""), null, "", act("fact_checker"));
+  node("quality_reviewer","Quality Reviewer", sub("quality_reviewer", m.quality_reviewer||""), null, "", act("quality_reviewer"));
+  node("labeler","Labeler", sub("labeler", m.labeler||""), c.passed, "passed review", act("labeler"));
+  node("auditor","Final Auditor", sub("auditor", m.auditor||""), null, "", act("auditor"));
+  node("you","Your review", c.needs_human ? "auditor was unsure" : "nothing waiting", c.needs_human, "to approve or reject", false);
+  $("#n-you").classList.toggle("you", c.needs_human > 0);
+  node("final","Final bank", "passed every check", c.final, "questions", false);
+  node("reviser","Reviser", sub("reviser", m.reviser||""), c.in_review, "revised, back in review", act("reviser"));
+  node("rejected","Rejected", "kept in the big bank", c.rejected, "questions", false);
+  const order = [["generator"],["quote_check"],["solver"],["fact_checker","quality_reviewer"],["labeler"],["auditor"]];
+  order.forEach((rs,i) => $("#w-"+i).classList.toggle("live", rs.some(act) || (order[i+1]||[]).some(act)));
+
+  const pill = $("#runpill");
+  pill.className = "pill" + (S.running ? " on" : "");
+  pill.textContent = S.running ? S.stage : "idle";
+  $("#demopill").hidden = !S.demo;
+  $("#start").disabled = S.running; $("#stop").disabled = !S.running;
+  $("#cost").textContent = S.cost.calls ? `$${S.cost.usd.toFixed(2)} spent · ${S.cost.calls} agent calls` : "";
+  const total = Object.values(c).reduce((a,b)=>a+b,0), done = c.final + c.rejected + c.needs_human;
+  $("#bar").style.width = total ? (100*done/total)+"%" : "0";
+  $("#stage").textContent = total ? `${total} questions in the big bank · ${done} settled · ${total-done} in progress` : "The big bank is empty. Press Start to generate the first questions.";
+  $("#bankdir").textContent = S.bank_dir;
+  paintTabs();
+  const key = JSON.stringify(c);
+  if (key !== lastCounts) { lastCounts = key; refresh(); }
+  else if (tab === "activity") renderActivity();
+}
+
+// ---- tabs ---------------------------------------------------------------------------------------
+let tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
+function paintTabs(){
+  const c = S.counts, total = Object.values(c).reduce((a,b)=>a+b,0);
+  const t = (id, name, n, hot) => `<button class="tab${tab===id?" sel":""}" data-t="${id}">${name}${n===null?"":`<span class="c${hot?" hot":""}">${n}</span>`}</button>`;
+  $("#tabs").innerHTML = t("review","Needs your review",c.needs_human,c.needs_human>0) + t("big","Big bank",total) + t("final","Final bank",c.final) + t("activity","Activity",null);
+  $("#tabs").querySelectorAll(".tab").forEach(b => b.onclick = () => show(b.dataset.t));
+}
+function show(t){ tab = t; $("#view").innerHTML = ""; paintTabs(); refresh(); }
+async function refresh(){
+  if (tab === "review") {
+    const before = queue.map(q => q.id).join();
+    queue = await api("/api/queue");
+    if (queue.map(q => q.id).join() !== before || !$("#view").children.length || !$(".card, #view .empty")) renderQueue();   // do not redraw under someone typing a note
+  }
+  if (tab === "big")    { big = await api("/api/big"); renderBig(); }
+  if (tab === "final")  { fin = await api("/api/final"); renderFinal(); }
+  if (tab === "activity") renderActivity();
+}
+
+const kp = xs => `<ul>${(xs||[]).map(k => `<li>${esc(k)}</li>`).join("")}</ul>`;
+const ev = xs => (xs||[]).map(e => `<blockquote>“${esc(e.quote)}” <span class="mono">p.${esc(e.page)}</span></blockquote>`).join("");
+
+function renderQueue(){
+  if (!queue.length) { $("#view").innerHTML = `<div class="tablewrap"><div class="empty">Nothing is waiting for you. Questions land here when the final auditor is not sure about them.</div></div>`; return; }
+  // keep notes the reviewer has started typing
+  const notes = {}; document.querySelectorAll(".card input").forEach(i => notes[i.dataset.id] = i.value);
+  $("#view").innerHTML = queue.map(it => { const a = it.audit || {}; return `
+    <div class="card" data-id="${esc(it.id)}">
+      <div class="meta"><span class="mono">${esc(it.id)}</span>${tag(it.question_type, it.question_type.replace("_"," "))}${tag(it.difficulty, it.difficulty)}
+        <span class="mono">${esc((it.label||{}).category||"")}</span><span class="spacer"></span><a href="#" class="mono more" data-id="${esc(it.id)}">full history</a></div>
+      <h3>${esc(it.question)}</h3>
+      <div class="two">
+        <div class="box"><div class="lbl">Reference answer</div>${esc(it.answer)}
+          <div class="lbl" style="margin-top:10px">A response must say</div>${kp(it.key_points)}
+          <div class="lbl" style="margin-top:10px">Handbook evidence</div>${ev(it.evidence)}</div>
+        <div class="box flag"><div class="lbl">Why the final auditor was unsure</div>${esc(a.for_reviewer || it.history.at(-1).why)}
+          ${(a.problems||[]).length ? `<div class="lbl" style="margin-top:10px">Problems it listed</div>${kp(a.problems)}` : ""}
+          ${a.my_answer ? `<div class="lbl" style="margin-top:10px">The auditor's own answer</div>${esc(a.my_answer)} <span class="mono">${(a.pages||[]).length ? "p."+esc(a.pages.join(", ")) : ""}</span>` : ""}</div>
+      </div>
+      <div class="actions"><input data-id="${esc(it.id)}" placeholder="Optional note" value="${esc(notes[it.id]||"")}">
+        <button class="btn ok big" data-d="approve" title="Approve: add to the final bank">✓</button>
+        <button class="btn no big" data-d="reject" title="Reject">✕</button></div>
+    </div>`; }).join("");
+  document.querySelectorAll(".card button").forEach(b => b.onclick = async () => {
+    const card = b.closest(".card"), id = card.dataset.id;
+    card.querySelectorAll("button").forEach(x => x.disabled = true);
+    const r = await api("/api/review", {id, decision: b.dataset.d, note: card.querySelector("input").value});
+    if (r.error) alert(r.error);
+    poll(); refresh();
+  });
+  document.querySelectorAll(".more").forEach(a => a.onclick = e => { e.preventDefault(); openItem(a.dataset.id); });
+}
+
+function renderBig(){
+  const counts = S.counts, q = query.toLowerCase();
+  const rows = big.filter(r => (filter==="all" || r.status===filter) && (!q || (r.question+" "+r.id+" "+r.category).toLowerCase().includes(q)))
+                  .sort((a,b) => b.id.localeCompare(a.id));
+  const chips = ["all",...Object.keys(STATUS)].map(s => `<button class="chip${filter===s?" sel":""}" data-s="${s}">${s==="all"?"All":STATUS[s]} ${s==="all"?big.length:counts[s]}</button>`).join("");
+  const had = document.activeElement && document.activeElement.id === "search";
+  $("#view").innerHTML = `<div class="bar">${chips}<input id="search" class="search" placeholder="Search questions" value="${esc(query)}"></div>
+    <div class="tablewrap">${rows.length ? `<table><thead><tr><th>ID</th><th>Status</th><th>Question</th><th>Type</th><th>Difficulty</th><th>Pages</th><th>Revisions</th><th>Label</th></tr></thead><tbody>${
+      rows.slice(0,600).map(r => `<tr data-id="${esc(r.id)}"><td class="mono">${esc(r.id)}</td><td>${tag(r.status)}</td><td class="q">${esc(r.question)}</td>
+        <td>${esc(r.type.replace("_"," "))}</td><td>${esc(r.difficulty)}</td><td class="mono">${esc(r.pages.join(", "))}</td><td>${r.revisions}</td><td>${esc(r.category)}</td></tr>`).join("")
+    }</tbody></table>` : `<div class="empty">No questions here yet.</div>`}</div>`;
+  document.querySelectorAll(".chip").forEach(c => c.onclick = () => { filter = c.dataset.s; renderBig(); });
+  const s = $("#search"); s.oninput = () => { query = s.value; renderBig(); };
+  if (had) { s.focus(); s.setSelectionRange(s.value.length, s.value.length); }
+  document.querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => openItem(tr.dataset.id));
+}
+
+function renderFinal(){
+  $("#view").innerHTML = `<div class="tablewrap">${fin.length ? `<table><thead><tr><th>ID</th><th>Question</th><th>Reference answer</th><th>Type</th><th>Difficulty</th><th>Label</th><th>Approved by</th></tr></thead><tbody>${
+    fin.slice().reverse().map(r => `<tr data-id="${esc(r.id)}"><td class="mono">${esc(r.id)}</td><td class="q">${esc(r.question)}</td><td class="q">${esc(r.answer)}</td>
+      <td>${esc(r.question_type.replace("_"," "))}</td><td>${esc(r.difficulty)}</td><td>${esc((r.label||{}).category||"")}</td><td>${r.approved_by==="human"?"you":"final auditor"}</td></tr>`).join("")
+  }</tbody></table>` : `<div class="empty">The final bank is empty. Questions arrive here once they pass the final auditor, or you approve them.</div>`}</div>`;
+  document.querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => openItem(tr.dataset.id));
+}
+
+const ROLE = {generator:"Generator", reviewers:"Reviewers", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor", human:"You", pipeline:"Pipeline"};
+function renderActivity(){
+  const evs = (S.events||[]).slice().reverse();
+  $("#view").innerHTML = `<div class="feed">${evs.length ? evs.map(e => `<div class="ev"><span class="t">${esc(e.t.slice(11))}</span><span class="r">${esc(ROLE[e.role]||e.role)}</span><span>${esc(e.msg)}</span></div>`).join("") : `<div class="empty">Nothing has happened yet.</div>`}</div>`;
+}
+
+// ---- detail drawer ------------------------------------------------------------------------------
+async function openItem(id){
+  const it = await api("/api/item/"+encodeURIComponent(id));
+  if (it.error) return;
+  const r = it.reviews || {}, a = it.audit, l = it.label, h = it.human;
+  const verdict = (name, v, body) => v ? `<div class="box" style="margin-top:8px"><div class="lbl">${name} ${tag(v.verdict||"", v.verdict||"")}</div>${body}</div>` : "";
+  $("#drawer").innerHTML = `<button class="close" aria-label="Close">×</button>
+    <div class="meta"><span class="mono">${esc(it.id)}</span>${tag(it.status)}${tag("", it.question_type.replace("_"," "))}${tag("", it.difficulty)}<span class="mono">${esc(it.persona)}</span></div>
+    <h2>${esc(it.question)}</h2>
+    <div class="box"><div class="lbl">Reference answer</div>${esc(it.answer)}<div class="lbl" style="margin-top:10px">A response must say</div>${kp(it.key_points)}
+      <div class="lbl" style="margin-top:10px">Handbook evidence</div>${ev(it.evidence)}</div>
+    ${l ? `<section><div class="lbl">Label (used for similarity later)</div><div class="box"><b>${esc(l.category)}</b> · ${esc(l.skill)}<br>${esc(l.theme)}<br><span style="color:var(--muted)">Tests: ${esc(l.tests)}</span></div></section>` : ""}
+    <section><div class="lbl">Reviews of the current version</div>
+      ${r.solver ? `<div class="box"><div class="lbl">Blind Solver's answer</div>${esc(r.solver.answer)}${r.solver.notes ? `<br><span style="color:var(--muted)">${esc(r.solver.notes)}</span>` : ""}</div>` : `<div class="cap" style="color:var(--muted)">Not reviewed yet.</div>`}
+      ${verdict("Fact-Checker", r.fact_checker, r.fact_checker ? esc(r.fact_checker.my_answer||"") + kp([...(r.fact_checker.unsupported_or_wrong||[]), ...(r.fact_checker.missing_conditions_or_conflicts||[])]) + esc(r.fact_checker.fix||"") : "")}
+      ${verdict("Quality Reviewer", r.quality, r.quality ? kp(r.quality.issues) + esc(r.quality.fix||"") : "")}
+      ${verdict("Final Auditor", a, a ? esc(a.my_answer||"") + kp(a.problems) + esc(a.for_reviewer||"") : "")}
+      ${h ? `<div class="box" style="margin-top:8px"><div class="lbl">Your review ${tag(h.decision==="approve"?"pass":"fail", h.decision==="approve"?"approved":"rejected")}</div>${esc(h.note||"")}</div>` : ""}
+    </section>
+    <section><div class="lbl">History</div><div class="hist">${it.history.map(e => `<div><b>${esc(STATUS[e.event]||e.event)}</b> <span class="mono">${esc((e.at||"").replace("T"," "))}</span><br>${esc(e.why||"")}${
+      e.version && e.version.question !== it.question ? `<br><span style="color:var(--muted)">Earlier wording: ${esc(e.version.question)}</span>` : ""}</div>`).join("")}</div></section>`;
+  $("#drawer").classList.add("open"); $("#veil").classList.add("open");
+  $("#drawer .close").onclick = closeItem;
+}
+function closeItem(){ $("#drawer").classList.remove("open"); $("#veil").classList.remove("open"); }
+$("#veil").onclick = closeItem;
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeItem(); });
+
+// ---- controls + polling -------------------------------------------------------------------------
+$("#start").onclick = async () => {
+  const n = Math.max(0, parseInt($("#newn").value || "0", 10));
+  if (!S.demo && n > 0 && !confirm(`Generate ${n} new questions? This runs the models and uses your Claude usage.`)) return;
+  const r = await api("/api/run", {new: n}); if (r.error) alert(r.error); poll();
+};
+$("#stop").onclick = async () => { const r = await api("/api/stop", {}); if (r.error) alert(r.error); poll(); };
+async function poll(){ try { S = await api("/api/state"); paint(); } catch (e) { $("#runpill").textContent = "server not reachable"; } }
+buildTrack(); poll(); setInterval(poll, 1000);
+</script>
+</body>
+</html>
