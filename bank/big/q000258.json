@@ -1,0 +1,329 @@
+{
+ "question": "I took 198:536 Machine Learning as a restricted elective in my Rutgers ECE MS (ML specialization) and got an A. I'm now continuing to the ECE PhD in the Machine Learning specialization. Can 198:536 count as one of my four qualifying-exam core courses, maybe through a substitution request?",
+ "answer": "No. 198:536 is not on the Machine Learning core course list for the PhD qualifying exam. A substitution request cannot fix this, because PhD qualifying-course substitutions must be Rutgers ECE courses, and 198:536 is not a Rutgers ECE (16:332) course.",
+ "key_points": [
+  "No, 198:536 cannot count toward the ML qualifying-exam core courses",
+  "198:536 is not on the ML PhD core list",
+  "PhD qualifying-course substitutions must be Rutgers ECE courses"
+ ],
+ "evidence": [
+  {
+   "page": 47,
+   "quote": "C.5. Machine Learning",
+   "found_pages": [
+    4,
+    47
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Also, the substitutions must be Rutgers ECE courses.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 38,
+   "quote": "198:536 Machine Learning",
+   "found_pages": [
+    38,
+    47
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "Appendix C.5",
+  "Appendix B.3"
+ ],
+ "topic": "PhD qualifying course substitution",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "MS-to-PhD student",
+ "id": "q000258",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:47:58",
+ "source": {
+  "focus_pages": [
+   37,
+   39
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 37-39",
+   "at": "2026-12-12T22:47:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T22:49:53",
+   "version": {
+    "id": "q000258",
+    "question": "I took 198:536 Machine Learning as a restricted elective in my Rutgers ECE MS (ML specialization) and got an A. I'm now continuing to the ECE PhD in the Machine Learning specialization. Can 198:536 count as one of my four qualifying-exam core courses, maybe through a substitution request?",
+    "answer": "No. 198:536 is not on the Machine Learning core course list for the PhD qualifying exam. A substitution request cannot fix this, because PhD qualifying-course substitutions must be Rutgers ECE courses, and 198:536 is a Computer Science course.",
+    "key_points": [
+     "No, 198:536 cannot count toward the ML qualifying-exam core courses",
+     "198:536 is not on the ML PhD core list",
+     "PhD qualifying-course substitutions must be Rutgers ECE courses"
+    ],
+    "evidence": [
+     {
+      "page": 47,
+      "quote": "Coursework Requirements: To be eligible for the Qualifying Exam, students are required to complete 4",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers ECE courses.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 38,
+      "quote": "198:536 Machine Learning",
+      "found_pages": [
+       38,
+       47
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.5",
+     "Appendix B.3"
+    ],
+    "topic": "PhD qualifying course substitution",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "MS-to-PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000258",
+     "answer": "No. 198:536 Machine Learning is not on the PhD Machine Learning qualifying-exam core list. The ML core list is 332:509, 514, 515, 530, 531, 532, 533, 534, 541, 549 and 561. (198:536 appears only as a core in Computational Sensing.) Substitutions need prior approval from the Graduate Program Office. The PhD course-requirements section states that substitutions must be Rutgers ECE courses, and 198:536 is not one. Substitutions should also be approved before enrolling, and retrospective requests might not be entertained. Since you have already taken the course, a substitution is very unlikely. Take an ECE core course instead.",
+     "pages": [
+      19,
+      44,
+      47,
+      48
+     ],
+     "confidence": "medium",
+     "notes": "The 'must be Rutgers ECE courses' rule appears only in Section 4.1 (p.19), not in Appendix C's substitution paragraph (p.44). The handbook does not directly address using a prior MS course for a PhD substitution."
+    },
+    "fact_checker": {
+     "id": "q000258",
+     "my_answer": "No: 198:536 is not on the C.5 Machine Learning core list, and PhD qualifying-course substitutions must be Rutgers ECE courses, which 198:536 is not.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'198:536 is a Computer Science course' names a department the handbook never names. The handbook only shows that 198 is an outside-department code, not a 16:332 ECE course (pp.19, 37-38)."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace 'and 198:536 is a Computer Science course' with 'and 198:536 is not a Rutgers ECE (16:332) course'. Optionally, replace the generic first evidence quote with one tied to C.5 (p.47), e.g. the '332:509 Convex Optimization for Engineering Applications' line under C.5 CORE COURSES."
+    },
+    "quality": {
+     "id": "q000258",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The answer calls 198:536 a 'Computer Science course', which is outside knowledge; the handbook only says it is an outside-department course.",
+      "The 'hard' label is a stretch, since the answer combines the Appendix C list with one substitution rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the unsupported 'Computer Science course' claim with 'not a Rutgers ECE (16:332) course'. Replaced the generic coursework-requirements quote with one tied to Appendix C.5.",
+   "at": "2026-12-12T22:50:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:51:21",
+   "version": {
+    "id": "q000258",
+    "question": "I took 198:536 Machine Learning as a restricted elective in my Rutgers ECE MS (ML specialization) and got an A. I'm now continuing to the ECE PhD in the Machine Learning specialization. Can 198:536 count as one of my four qualifying-exam core courses, maybe through a substitution request?",
+    "answer": "No. 198:536 is not on the Machine Learning core course list for the PhD qualifying exam. A substitution request cannot fix this, because PhD qualifying-course substitutions must be Rutgers ECE courses, and 198:536 is not a Rutgers ECE (16:332) course.",
+    "key_points": [
+     "No, 198:536 cannot count toward the ML qualifying-exam core courses",
+     "198:536 is not on the ML PhD core list",
+     "PhD qualifying-course substitutions must be Rutgers ECE courses"
+    ],
+    "evidence": [
+     {
+      "page": 47,
+      "quote": "C.5. Machine Learning",
+      "found_pages": [
+       4,
+       47
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers ECE courses.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 38,
+      "quote": "198:536 Machine Learning",
+      "found_pages": [
+       38,
+       47
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.5",
+     "Appendix B.3"
+    ],
+    "topic": "PhD qualifying course substitution",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "MS-to-PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000258",
+     "answer": "No. 198:536 is not on the Machine Learning PhD qualifying-exam core list (it appears only on the Computational Sensing list). A substitution would also need to be a Rutgers ECE (332) course, and 198:536 is not one. The approval must also be obtained before taking the course, and retrospective requests are unlikely to be entertained. The MS course would not retroactively count.",
+     "pages": [
+      19,
+      44,
+      47,
+      48
+     ],
+     "confidence": "high",
+     "notes": "The MS Machine Learning list does include 198:536, but the PhD qualifying lists in Appendix C are separate and stricter."
+    },
+    "fact_checker": {
+     "id": "q000258",
+     "my_answer": "No: 198:536 is not on the C.5 Machine Learning core list, and PhD qualifying-course substitutions must be Rutgers ECE courses, which 198:536 is not.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000258",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The phrase 'maybe through a substitution request' slightly telegraphs the substitution rule, but it is natural student phrasing.",
+      "Combines the MS elective list, the PhD qualifying core list and the Rutgers-ECE-only substitution rule, so it is a genuine multi-hop item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T22:51:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:53:35"
+  }
+ ],
+ "updated": "2026-12-12T22:53:35",
+ "reviews": {
+  "solver": {
+   "id": "q000258",
+   "answer": "No. 198:536 is not on the Machine Learning PhD qualifying-exam core list (it appears only on the Computational Sensing list). A substitution would also need to be a Rutgers ECE (332) course, and 198:536 is not one. The approval must also be obtained before taking the course, and retrospective requests are unlikely to be entertained. The MS course would not retroactively count.",
+   "pages": [
+    19,
+    44,
+    47,
+    48
+   ],
+   "confidence": "high",
+   "notes": "The MS Machine Learning list does include 198:536, but the PhD qualifying lists in Appendix C are separate and stricter."
+  },
+  "fact_checker": {
+   "id": "q000258",
+   "my_answer": "No: 198:536 is not on the C.5 Machine Learning core list, and PhD qualifying-course substitutions must be Rutgers ECE courses, which 198:536 is not.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000258",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "The phrase 'maybe through a substitution request' slightly telegraphs the substitution rule, but it is natural student phrasing.",
+    "Combines the MS elective list, the PhD qualifying core list and the Rutgers-ECE-only substitution rule, so it is a genuine multi-hop item."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam core courses and substitutions",
+  "theme": "Whether an outside-department MS elective can count as a PhD ML qualifying-exam core course, either directly or through substitution.",
+  "tests": "198:536 is not on the Machine Learning PhD qualifying core list (Appendix C.5). Substitutions for PhD qualifying courses must be Rutgers ECE (16:332) courses.",
+  "skill": "combine two rules",
+  "text": "PhD qualifying exam core courses and substitutions. Whether an outside-department MS elective can count as a PhD ML qualifying-exam core course, either directly or through substitution. Tests: 198:536 is not on the Machine Learning PhD qualifying core list (Appendix C.5). Substitutions for PhD qualifying courses must be Rutgers ECE (16:332) courses. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000258",
+  "my_answer": "No. 198:536 is not on the C.5 Machine Learning core list for the qualifying exam; it appears only as an MS ML restricted elective and as a Computational Sensing PhD core. A substitution cannot fix this, because PhD qualifying-course substitutions must be Rutgers ECE courses and 198:536 is a Computer Science course. Substitutions also need approval before enrolment, and retrospective requests might not be entertained.",
+  "pages": [
+   19,
+   38,
+   47,
+   48
+  ],
+  "problems": [
+   "Minor, not disqualifying: the handbook also allows an approved cross-cutting specialization (p. 19), under which a different five-course list could in principle be approved. The question is explicitly about the Machine Learning specialization and a substitution request, and retrospective cross-cutting approvals are disfavored, so the reference answer stands."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "question": "I'm an MS Cybersecurity student. Does 198:547 The Security and Dependability of Distributed Systems count as one of my restricted electives, and does it also count toward ECE residency?",
+ "answer": "It counts as a restricted elective but not toward ECE residency. 198:547 is on the Cybersecurity MS restricted elective list. Residency covers only Rutgers ECE graduate courses (16:332:5xx or 16:332:6xx), and 198:547 is an outside-department course.",
+ "key_points": [
+  "Yes, 198:547 is a Cybersecurity restricted elective",
+  "No, it does not count toward ECE residency, which covers only 16:332:5xx/6xx courses"
+ ],
+ "evidence": [
+  {
+   "page": 43,
+   "quote": "• 198:547 The Security and Dependability of Distributed Systems",
+   "found_pages": [
+    43
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.8"
+ ],
+ "topic": "Cybersecurity restricted elective",
+ "question_type": "multi_hop",
+ "difficulty": "easy",
+ "persona": "MS student (Cybersecurity)",
+ "id": "q000235",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:38:56",
+ "source": {
+  "focus_pages": [
+   4,
+   6
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 4-6",
+   "at": "2026-12-12T22:38:56"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T22:40:58",
+   "version": {
+    "id": "q000235",
+    "question": "I'm an MS Cybersecurity student. Does 198:547 The Security and Dependability of Distributed Systems count as one of my restricted electives, and does it also count toward ECE residency?",
+    "answer": "It counts as a restricted elective, but not toward residency. 198:547 is on the Cybersecurity MS restricted elective list. It is a Computer Science (198) course, though, and ECE residency only includes Rutgers ECE graduate courses (16:332:5xx or 16:332:6xx).",
+    "key_points": [
+     "Yes, 198:547 is a Cybersecurity restricted elective",
+     "No, it does not count toward ECE residency because only 16:332 courses do"
+    ],
+    "evidence": [
+     {
+      "page": 43,
+      "quote": "• 198:547 The Security and Dependability of Distributed Systems",
+      "found_pages": [
+       43
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.8"
+    ],
+    "topic": "Cybersecurity restricted elective",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "MS student (Cybersecurity)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000235",
+     "answer": "Yes to the first part, no to the second. 198:547 is listed among the Cybersecurity MS restricted elective courses, so it can count as one of your required restricted electives. It does not count toward ECE residency, because that requires Rutgers ECE graduate courses numbered 16:332:5xx or 6xx, and 198 is an outside department.",
+     "pages": [
+      43,
+      12
+     ],
+     "confidence": "high",
+     "notes": "The bolding was lost in extraction, so the residency conclusion rests on the 198 subject code."
+    },
+    "fact_checker": {
+     "id": "q000235",
+     "my_answer": "Yes, 198:547 is on the Cybersecurity MS restricted elective list (p.43), but it does not count toward ECE residency, which only includes 16:332:5xx/6xx courses (p.12).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000235",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer calls 198:547 a 'Computer Science' course. The handbook never says this; it only treats 198 as an outside-department code. Remove this unsupported claim.",
+      "The item needs two separate passages, the Cybersecurity restricted list and the residency definition, so multi_hop fits better than direct.",
+      "The two parts are closely related and acceptable."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'It counts as a Cybersecurity restricted elective because it is on that list, but it does not count toward ECE residency, since residency covers only Rutgers ECE graduate courses (16:332:5xx or 16:332:6xx) and 198:547 is an outside-department course.' Do not name the 198 department as Computer Science.",
+     "question_type": "multi_hop",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unsupported claim that 198 is Computer Science. The answer now just calls 198:547 an outside-department course, as the reviewer suggested. Changed question_type to multi_hop because the answer combines the B.8 restricted list with the residency definition.",
+   "at": "2026-12-12T22:41:47"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:43:00",
+   "version": {
+    "id": "q000235",
+    "question": "I'm an MS Cybersecurity student. Does 198:547 The Security and Dependability of Distributed Systems count as one of my restricted electives, and does it also count toward ECE residency?",
+    "answer": "It counts as a restricted elective but not toward ECE residency. 198:547 is on the Cybersecurity MS restricted elective list. Residency covers only Rutgers ECE graduate courses (16:332:5xx or 16:332:6xx), and 198:547 is an outside-department course.",
+    "key_points": [
+     "Yes, 198:547 is a Cybersecurity restricted elective",
+     "No, it does not count toward ECE residency, which covers only 16:332:5xx/6xx courses"
+    ],
+    "evidence": [
+     {
+      "page": 43,
+      "quote": "• 198:547 The Security and Dependability of Distributed Systems",
+      "found_pages": [
+       43
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.8"
+    ],
+    "topic": "Cybersecurity restricted elective",
+    "question_type": "multi_hop",
+    "difficulty": "easy",
+    "persona": "MS student (Cybersecurity)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000235",
+     "answer": "Yes on the first part: 198:547 is listed under the Cybersecurity MS Restricted Elective courses. No on the second part: ECE residency credits come only from Rutgers ECE graduate courses numbered 16:332:5xx or 6xx, and 198 is a Computer Science course, so it does not count toward residency. You need 15 residency credits for the thesis option or 21 for the non-thesis option from 332 courses.",
+     "pages": [
+      11,
+      12,
+      43
+     ],
+     "confidence": "high",
+     "notes": "The extracted text lost bolding, so the 332 vs. other-code rule was used to identify ECE courses."
+    },
+    "fact_checker": {
+     "id": "q000235",
+     "my_answer": "Yes, 198:547 is on the Cybersecurity MS restricted elective list. No, it does not count toward ECE residency, which covers only 16:332:5xx/6xx courses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000235",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Combines the Cybersecurity restricted elective list with the residency rule. It is a light multi-hop, and 'easy' is appropriate."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T22:43:00"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:46:41"
+  }
+ ],
+ "updated": "2026-12-12T22:46:41",
+ "reviews": {
+  "solver": {
+   "id": "q000235",
+   "answer": "Yes on the first part: 198:547 is listed under the Cybersecurity MS Restricted Elective courses. No on the second part: ECE residency credits come only from Rutgers ECE graduate courses numbered 16:332:5xx or 6xx, and 198 is a Computer Science course, so it does not count toward residency. You need 15 residency credits for the thesis option or 21 for the non-thesis option from 332 courses.",
+   "pages": [
+    11,
+    12,
+    43
+   ],
+   "confidence": "high",
+   "notes": "The extracted text lost bolding, so the 332 vs. other-code rule was used to identify ECE courses."
+  },
+  "fact_checker": {
+   "id": "q000235",
+   "my_answer": "Yes, 198:547 is on the Cybersecurity MS restricted elective list. No, it does not count toward ECE residency, which covers only 16:332:5xx/6xx courses.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000235",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Combines the Cybersecurity restricted elective list with the residency rule. It is a light multi-hop, and 'easy' is appropriate."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Cybersecurity MS electives and ECE residency",
+  "theme": "Whether an outside-department course on the Cybersecurity restricted-elective list also counts toward ECE residency.",
+  "tests": "198:547 Security and Dependability of Distributed Systems is on the MS Cybersecurity restricted elective list; ECE residency credits come only from 16:332:5xx/6xx courses, so 198 courses do not count toward residency.",
+  "skill": "combine two rules",
+  "text": "Cybersecurity MS electives and ECE residency. Whether an outside-department course on the Cybersecurity restricted-elective list also counts toward ECE residency. Tests: 198:547 Security and Dependability of Distributed Systems is on the MS Cybersecurity restricted elective list; ECE residency credits come only from 16:332:5xx/6xx courses, so 198 courses do not count toward residency. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000235",
+  "my_answer": "Yes, 198:547 is on the MS Cybersecurity restricted elective list. No, it does not count toward ECE residency, which covers only Rutgers ECE graduate courses (16:332:5xx or 16:332:6xx); 198 is an outside department.",
+  "pages": [
+   12,
+   42,
+   43
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

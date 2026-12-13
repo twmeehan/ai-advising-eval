@@ -1,0 +1,265 @@
+{
+ "question": "Who chairs a PhD student's proposal committee and dissertation committee?",
+ "answer": "The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee.",
+ "key_points": [
+  "The student's research advisor chairs both the proposal and dissertation committees"
+ ],
+ "evidence": [
+  {
+   "page": 18,
+   "quote": "This advisor not only provides direction in the student’s research journey but also chairs both the PhD Proposal and Dissertation Committees.",
+   "found_pages": [
+    18
+   ]
+  }
+ ],
+ "sections": [
+  "4"
+ ],
+ "topic": "PhD committee chair",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "PhD student",
+ "id": "q000275",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:48:06",
+ "source": {
+  "focus_pages": [
+   16,
+   18
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 16-18",
+   "at": "2026-12-12T22:48:06"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T22:49:53",
+   "version": {
+    "id": "q000275",
+    "question": "Who chairs a PhD student's proposal committee and dissertation committee? Is it the Graduate Director?",
+    "answer": "No. The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee. The advisor must be a member of the ECE Graduate Program's graduate faculty.",
+    "key_points": [
+     "The research advisor chairs both committees, not the Graduate Director",
+     "The advisor must be a member of the ECE graduate faculty"
+    ],
+    "evidence": [
+     {
+      "page": 18,
+      "quote": "This advisor not only provides direction in the student’s research journey but also chairs both the PhD Proposal and Dissertation Committees.",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 18,
+      "quote": "Every PhD student must be under the guidance of a research advisor, who is a member of the graduate faculty of the ECE Graduate Program",
+      "found_pages": [
+       18
+      ]
+     }
+    ],
+    "sections": [
+     "4"
+    ],
+    "topic": "PhD committee chair",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000275",
+     "answer": "No. The student's research advisor chairs both the PhD proposal committee and the dissertation committee. The advisor must be a full member of the ECE Graduate Faculty. The Graduate Director is not the chair. The Director does sit on the qualifying exam committee, and approves committee changes.",
+     "pages": [
+      18,
+      22,
+      24
+     ],
+     "confidence": "high",
+     "notes": "The qualifying exam committee is a different body. It includes the advisor and the Graduate Director, but the advisor does not conduct the oral exam."
+    },
+    "fact_checker": {
+     "id": "q000275",
+     "my_answer": "No. The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee, not the Graduate Director.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer says 'The advisor must be a member of the ECE Graduate Program's graduate faculty,' and key point 2 repeats this. That is imprecise. p.24 (4.4.1) says the research advisor 'must be a full member of the ECE Graduate Faculty and will serve as the Chair of the committee.' Appendix A.1 (p.34) adds that Associate Members can only co-advise PhD theses. p.18 says only 'a member of the graduate faculty,' so the handbook is internally loose on this point. The claim is also beyond what the question asks."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Tension between p.18 ('a member of the graduate faculty') and p.24 ('must be a full member'). This is not needed to answer who chairs, so it should be dropped rather than resolved in the answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the second sentence of the reference answer ('The advisor must be a member...'). Delete key point 2. Delete the second evidence quote, or replace it with the p.24 quote 'The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the Chair of the committee'. Keep the p.18 quote. The answer becomes: 'No. The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee.'"
+    },
+    "quality": {
+     "id": "q000275",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "Leading: 'Is it the Graduate Director?' puts a wrong candidate in the question, which hints at the answer.",
+      "The second key point and the last sentence of the answer go beyond what was asked.",
+      "The advisor requirement is stated inconsistently in the handbook: 'member' in the overview, but 'full member' for the dissertation committee. The answer glosses over this."
+     ],
+     "verdict": "revise",
+     "fix": "Reword to a natural single question, e.g. 'Who chairs a PhD student's proposal committee and dissertation committee?'. Drop the 'Is it the Graduate Director?' clause. Shorten the answer to 'The student's research advisor chairs both committees.' and keep only that as the key point. Remove the faculty-membership point, or, if it stays, state the 'full member' requirement for the dissertation committee.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the leading 'Is it the Graduate Director?' clause. Deleted the faculty-membership sentence, its key point, and its evidence. That point went beyond the question, and the handbook states it inconsistently ('member' on p.18 vs 'full member' on p.24).",
+   "at": "2026-12-12T22:50:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:51:21",
+   "version": {
+    "id": "q000275",
+    "question": "Who chairs a PhD student's proposal committee and dissertation committee?",
+    "answer": "The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee.",
+    "key_points": [
+     "The student's research advisor chairs both the proposal and dissertation committees"
+    ],
+    "evidence": [
+     {
+      "page": 18,
+      "quote": "This advisor not only provides direction in the student’s research journey but also chairs both the PhD Proposal and Dissertation Committees.",
+      "found_pages": [
+       18
+      ]
+     }
+    ],
+    "sections": [
+     "4"
+    ],
+    "topic": "PhD committee chair",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000275",
+     "answer": "The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee. For the dissertation committee, the advisor must be a Full member of the ECE Graduate Faculty.",
+     "pages": [
+      18,
+      22,
+      24
+     ],
+     "confidence": "high",
+     "notes": "The Proposal Committee text does not specify the Full-member requirement. That requirement is stated only for the dissertation committee."
+    },
+    "fact_checker": {
+     "id": "q000275",
+     "my_answer": "The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000275",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Straightforward lookup with a single gradeable answer. Value is modest but acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T22:51:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:53:35"
+  }
+ ],
+ "updated": "2026-12-12T22:53:35",
+ "reviews": {
+  "solver": {
+   "id": "q000275",
+   "answer": "The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee. For the dissertation committee, the advisor must be a Full member of the ECE Graduate Faculty.",
+   "pages": [
+    18,
+    22,
+    24
+   ],
+   "confidence": "high",
+   "notes": "The Proposal Committee text does not specify the Full-member requirement. That requirement is stated only for the dissertation committee."
+  },
+  "fact_checker": {
+   "id": "q000275",
+   "my_answer": "The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000275",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Straightforward lookup with a single gradeable answer. Value is modest but acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "PhD committee chair",
+  "theme": "Who chairs the PhD proposal and dissertation committees.",
+  "tests": "The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee.",
+  "skill": "single fact lookup",
+  "text": "PhD committee chair. Who chairs the PhD proposal and dissertation committees. Tests: The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000275",
+  "my_answer": "The student's research advisor chairs both the PhD Proposal Committee and the PhD Dissertation Committee.",
+  "pages": [
+   18,
+   24
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

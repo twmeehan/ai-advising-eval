@@ -1,0 +1,416 @@
+{
+ "question": "I'm a US citizen admitted as a non-degree student. I want to complete the full Machine Learning certificate using only 3-credit graduate (16:332:5xx) courses from the certificate lists, and then move into the ECE MS program. Can I finish the whole certificate within the credits I'm allowed to take as a non-degree student, and what grades do I need in order to apply to switch to the MS?",
+ "answer": "Yes. The Machine Learning certificate is 12 credits (4 courses), which exactly matches the 12-credit maximum for non-degree students. To apply to transition to matriculated (degree) status, you need a minimum grade of B in each of those 12 graduate credits.",
+ "key_points": [
+  "Yes, the 12-credit certificate fits within the 12-credit non-degree maximum",
+  "A minimum grade of B in each of the 12 graduate credits is required to apply for degree status"
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "Importantly, a maximum of 12 credits can be undertaken as a non-degree student.",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 10,
+   "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree students may apply to transition to matriculated (degree) status.",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "Machine Learning: 12 credits (equivalent to 4 courses)",
+   "found_pages": [
+    25
+   ]
+  }
+ ],
+ "sections": [
+  "2.4",
+  "2.5",
+  "5",
+  "Appendix D.2"
+ ],
+ "topic": "Non-degree to certificate and MS",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "non-degree student (US citizen)",
+ "id": "q000252",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:38:56",
+ "source": {
+  "focus_pages": [
+   52,
+   54
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 52-54",
+   "at": "2026-12-12T22:38:56"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T22:40:58",
+   "version": {
+    "id": "q000252",
+    "question": "I'm a US citizen admitted as a non-degree student. I want to complete the full Machine Learning certificate and then move into the ECE MS program. Can I finish the whole certificate within the credits I'm allowed to take as a non-degree student, and what grades do I need in order to apply to switch to the MS?",
+    "answer": "Yes. The Machine Learning certificate is 12 credits (4 courses), which exactly matches the 12-credit maximum for non-degree students. To apply to transition to matriculated (degree) status, you need a minimum grade of B in each of those 12 graduate credits. Separately, the certificate itself requires a combined GPA of at least 3.0.",
+    "key_points": [
+     "Yes, the 12-credit certificate fits within the 12-credit non-degree maximum",
+     "A minimum grade of B in each of the 12 graduate credits is required to apply for degree status",
+     "The certificate requires a combined GPA of at least 3.0"
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "Importantly, a maximum of 12 credits can be undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "maintaining a minimum combined grade point average (GPA) of 3.0",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "2.4",
+     "2.5",
+     "5"
+    ],
+    "topic": "Non-degree to certificate and MS",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "non-degree student (US citizen)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000252",
+     "answer": "Yes, it fits. The ML certificate is 12 credits (4 courses), and a non-degree student can take a maximum of 12 credits. To apply to switch to matriculated (degree) status you must complete 12 graduate credits with a minimum grade of B in each course. Note the certificate itself needs a combined GPA of 3.0, but the transition needs at least a B in every course. Admission criteria for the switch match standard MS admission.",
+     "pages": [
+      10,
+      25,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "Assumes all four certificate courses are graduate-level 3-credit courses. The certificate list includes 332:443 (an undergraduate-level number, 'or its graduate-level equivalent'), which might not count as graduate credit toward the 12 credits. Also completing the 12 credits does not guarantee admission."
+    },
+    "fact_checker": {
+     "id": "q000252",
+     "my_answer": "Yes. The 12-credit (4-course) ML certificate fits within the 12-credit non-degree maximum, and to apply for degree status you need a minimum grade of B in each of the 12 graduate credits; the certificate itself also requires a combined GPA of at least 3.0.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor point: List A includes 332:443, which is an undergraduate number ('or its graduate-level equivalent'). The student can still meet List A with graduate courses (515, 530, 549, 561), so the 'Yes' holds. The answer correctly says 'graduate credits' and 'apply'. This does not make the answer misleading."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000252",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question asks what grades are needed to apply to switch to the MS. The answer and key point 3 add the certificate's 3.0 GPA requirement, which was not asked and is redundant, since a B in every course already implies at least 3.0.",
+      "The multi_hop label is correct (non-degree credit cap and grade rule vs. certificate size from a different section).",
+      "'Hard' is overstated for a two-rule combination; medium is more accurate."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the answer ('Separately, the certificate itself requires a combined GPA of at least 3.0') and remove key point 3. Keep the two parts: (1) yes, the 12-credit certificate fits the 12-credit non-degree maximum, and (2) a minimum grade of B in each of the 12 graduate credits is needed to apply for degree status. Change difficulty to medium.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the certificate's 3.0 GPA sentence and key point, as the reviewer asked. The question asks only about the grades needed to switch to the MS, and a B in every course already implies a 3.0. Removed the now-unused p.25 GPA evidence quote and changed difficulty from hard to medium. Rechecked: section 2.4 confirms non-degree students may pursue the ML certificate, section 2.5 sets the ",
+   "at": "2026-12-12T22:41:48"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T22:43:00",
+   "version": {
+    "id": "q000252",
+    "question": "I'm a US citizen admitted as a non-degree student. I want to complete the full Machine Learning certificate and then move into the ECE MS program. Can I finish the whole certificate within the credits I'm allowed to take as a non-degree student, and what grades do I need in order to apply to switch to the MS?",
+    "answer": "Yes. The Machine Learning certificate is 12 credits (4 courses), which exactly matches the 12-credit maximum for non-degree students. To apply to transition to matriculated (degree) status, you need a minimum grade of B in each of those 12 graduate credits.",
+    "key_points": [
+     "Yes, the 12-credit certificate fits within the 12-credit non-degree maximum",
+     "A minimum grade of B in each of the 12 graduate credits is required to apply for degree status"
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "Importantly, a maximum of 12 credits can be undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "2.4",
+     "2.5",
+     "5"
+    ],
+    "topic": "Non-degree to certificate and MS",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "non-degree student (US citizen)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000252",
+     "answer": "Yes, the certificate fits within the non-degree credit cap. The ML certificate needs 12 credits (4 courses), and non-degree students may take at most 12 credits, so the certificate would use the whole allowance (assuming all four courses are taken as non-degree). To apply to move to matriculated MS status, you must complete 12 graduate credits with a minimum grade of B in each course, then apply; admission criteria are the same as for regular MS applicants. Certificate-specific requirements: at least 2 courses from List A and at most 2 from List B (Appendix D.2), with a combined GPA of at least 3.0.",
+     "pages": [
+      10,
+      25,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "Handbook does not say explicitly that certificate courses count toward the 12-credit non-degree cap, but it does not exclude them. Section 2.4 says the ML certificate is open to non-degree students. Also, transition is an application, not guaranteed; the handbook does not say whether certificate courses would later count toward the MS degree (Appendix B ML core/electives overlap with certificate lists, but credit application is not stated). Eligibility for the non-degree route: Section 2.5 says US citizens/permanent residents, consistent with the asker. Minor tension: 3.0 GPA for certificate vs B in each course for the switch; the stricter B-in-each applies to switching."
+    },
+    "fact_checker": {
+     "id": "q000252",
+     "my_answer": "Yes, the 12-credit ML certificate fits within the 12-credit non-degree cap, provided all four courses are graduate courses; to apply for matriculated status you need a minimum grade of B in each of 12 graduate credits.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer refers to 'those 12 graduate credits', which assumes all four certificate courses are graduate credits. The ML certificate List A includes 332:443 Machine Learning for Engineers, a 400-level undergraduate course, 'or its graduate-level equivalent course' (p.53). The transition rule requires 12 graduate credits with a minimum B in each (p.10). Undergraduate courses do not normally earn graduate credit without prior approval (Sec. 12.5, p.32)."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Suppose the student uses 332:443 itself for the certificate. They would then hold only 9 graduate credits at the 12-credit non-degree cap and could not meet the transition requirement. The answer must therefore require all four certificate courses to be graduate-level, i.e. the graduate equivalent of 332:443 rather than 332:443."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Revise the reference answer to: 'Yes, if all four courses are graduate-level. The ML certificate is 12 credits (4 courses), which uses the full 12-credit non-degree maximum. To apply to switch to degree status, you need a minimum grade of B in each of 12 graduate credits. Take the graduate-level equivalent of 332:443, not 332:443 itself, or you will not have 12 graduate credits.' Add a matching key point. Add evidence from p.53: '332:443 Machine Learning for Engineers (or its graduate-level equivalent course)'."
+    },
+    "quality": {
+     "id": "q000252",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The question cleanly combines the non-degree 12-credit cap and B-grade rule with the 12-credit ML certificate requirement.",
+      "The ML certificate's List A includes 332:443, which is an undergraduate-numbered course, so a fully graduate-credit path depends on course choice. This is a minor nuance and does not undermine the answer.",
+      "The certificate GPA requirement (3.0 combined) differs from the transition requirement (B in each course), and the answer correctly addresses only the latter."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The reviewer pointed out that the certificate can include 332:443, a 400-level course that is not graduate credit by default, which would leave the student short of the 12 graduate credits needed to transition. Instead of lengthening the answer with that caveat, I narrowed the question: the asker now says they will take only 3-credit graduate (16:332:5xx) courses from the certificate list",
+   "at": "2026-12-12T22:43:40"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:44:48",
+   "version": {
+    "id": "q000252",
+    "question": "I'm a US citizen admitted as a non-degree student. I want to complete the full Machine Learning certificate using only 3-credit graduate (16:332:5xx) courses from the certificate lists, and then move into the ECE MS program. Can I finish the whole certificate within the credits I'm allowed to take as a non-degree student, and what grades do I need in order to apply to switch to the MS?",
+    "answer": "Yes. The Machine Learning certificate is 12 credits (4 courses), which exactly matches the 12-credit maximum for non-degree students. To apply to transition to matriculated (degree) status, you need a minimum grade of B in each of those 12 graduate credits.",
+    "key_points": [
+     "Yes, the 12-credit certificate fits within the 12-credit non-degree maximum",
+     "A minimum grade of B in each of the 12 graduate credits is required to apply for degree status"
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "Importantly, a maximum of 12 credits can be undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree students may apply to transition to matriculated (degree) status.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "2.4",
+     "2.5",
+     "5",
+     "Appendix D.2"
+    ],
+    "topic": "Non-degree to certificate and MS",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "non-degree student (US citizen)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000252",
+     "answer": "Yes on credits. The ML certificate needs 12 credits (4 courses), with at least two from List A and at most two from List B. Four 3-credit courses equal 12 credits, exactly the non-degree maximum of 12. The 5xx-level List A courses are 515, 530, 549 and 561, and List B is all 5xx, so you can build a valid set. You need a combined 3.0 GPA for the certificate. To apply to move to matriculated MS status, you must complete 12 graduate credits with a minimum grade of B in each course. Your admission is then judged by the same criteria as standard MS applicants.",
+     "pages": [
+      10,
+      25,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether non-degree credits transfer or count toward the MS. The certificate GPA bar (3.0 combined) differs from the B-in-each-course bar for switching, and the B-in-each bar is the stricter one. List A also includes 332:443, which is not a 5xx course, so avoid it given your constraint. Machine Vision appears as 332:561 in Appendix D but as '322:561' (a typo) elsewhere."
+    },
+    "fact_checker": {
+     "id": "q000252",
+     "my_answer": "Yes: the ML certificate is 12 credits (4 courses), exactly the 12-credit non-degree maximum, and it can be built from 5xx courses (at least two List A, such as 515/530/549/561, and at most two List B). To apply for degree status you need a minimum grade of B in each of those 12 graduate credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000252",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The question combines the certificate credit total with the non-degree credit cap and the transition grade rule from separate sections. This is a good multi_hop item.",
+      "The '16:332:5xx 3-credit' stipulation is needed to make the arithmetic work. It is slightly contrived but acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-12T22:44:48"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:46:41"
+  }
+ ],
+ "updated": "2026-12-12T22:46:41",
+ "reviews": {
+  "solver": {
+   "id": "q000252",
+   "answer": "Yes on credits. The ML certificate needs 12 credits (4 courses), with at least two from List A and at most two from List B. Four 3-credit courses equal 12 credits, exactly the non-degree maximum of 12. The 5xx-level List A courses are 515, 530, 549 and 561, and List B is all 5xx, so you can build a valid set. You need a combined 3.0 GPA for the certificate. To apply to move to matriculated MS status, you must complete 12 graduate credits with a minimum grade of B in each course. Your admission is then judged by the same criteria as standard MS applicants.",
+   "pages": [
+    10,
+    25,
+    53
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether non-degree credits transfer or count toward the MS. The certificate GPA bar (3.0 combined) differs from the B-in-each-course bar for switching, and the B-in-each bar is the stricter one. List A also includes 332:443, which is not a 5xx course, so avoid it given your constraint. Machine Vision appears as 332:561 in Appendix D but as '322:561' (a typo) elsewhere."
+  },
+  "fact_checker": {
+   "id": "q000252",
+   "my_answer": "Yes: the ML certificate is 12 credits (4 courses), exactly the 12-credit non-degree maximum, and it can be built from 5xx courses (at least two List A, such as 515/530/549/561, and at most two List B). To apply for degree status you need a minimum grade of B in each of those 12 graduate credits.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000252",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "The question combines the certificate credit total with the non-degree credit cap and the transition grade rule from separate sections. This is a good multi_hop item.",
+    "The '16:332:5xx 3-credit' stipulation is needed to make the arithmetic work. It is slightly contrived but acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Non-degree status credit limit and transition to MS",
+  "theme": "Whether a non-degree student can complete the 12-credit Machine Learning certificate within the non-degree credit limit, and what grades are needed to transition to degree status.",
+  "tests": "Non-degree students may take at most 12 credits. The Machine Learning certificate is 12 credits (4 courses), so it fits exactly. After 12 graduate credits with a minimum grade of B in each, a non-degree student may apply to transition to matriculated (degree) status.",
+  "skill": "combine two rules",
+  "text": "Non-degree status credit limit and transition to MS. Whether a non-degree student can complete the 12-credit Machine Learning certificate within the non-degree credit limit, and what grades are needed to transition to degree status. Tests: Non-degree students may take at most 12 credits. The Machine Learning certificate is 12 credits (4 courses), so it fits exactly. After 12 graduate credits with a minimum grade of B in each, a non-degree student may apply to transition to matriculated (degree) status. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000252",
+  "my_answer": "Yes. The Machine Learning certificate is 12 credits (4 courses), and a non-degree student may take at most 12 credits, so four 3-credit 332:5xx courses fit exactly with no room to spare. To apply to move to matriculated (MS) status, you must have completed 12 graduate credits with at least a B in each. Admission to the MS still follows the standard degree admission criteria.",
+  "pages": [
+   6,
+   10,
+   25,
+   53
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

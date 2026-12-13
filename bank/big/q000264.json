@@ -1,0 +1,436 @@
+{
+ "question": "I'm a BS/MS student doing the non-thesis MS. I have 15 credits of unused, eligible 400-level ECE lecture courses, and I also took 12 credits of 16:332:5xx ECE graduate courses as an undergrad (all B or better) that weren't counted toward my BS. If I transfer as much as allowed, what's the minimum number of credits I still have to take after I officially become an MS student?",
+ "answer": "9 credits. Only 12 of your 15 unused undergraduate credits can count toward the MS. All 12 graduate credits can transfer because there is no cap on Rutgers graduate courses not used for the BS. That gives 24 of 30 credits. Although only 6 credits would remain, BS/MS students must complete at least 9 graduate credits after transitioning to the MS program.",
+ "key_points": [
+  "Answer: 9 credits",
+  "Only 12 of the 15 undergraduate credits can count toward the MS",
+  "The 12 graduate credits can all transfer, giving 24 of 30 credits",
+  "BS/MS students must complete at least 9 graduate credits after transitioning to the MS, which is more than the 6 credits that would otherwise remain"
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "BS/MS students are eligible to use up to a maximum of 12 undergraduate credits towards their 30 MS credits.",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "BS/MS students can transfer any number of graduate courses from Rutgers provided they were not counted towards their undergraduate degree.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Additionally, students must complete at least nine (9) graduate course credits after transitioning to the MS program.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.4",
+  "7"
+ ],
+ "topic": "BS/MS remaining credits",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "BS/MS student",
+ "id": "q000264",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:48:06",
+ "source": {
+  "focus_pages": [
+   55,
+   57
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 55-57",
+   "at": "2026-12-12T22:48:06"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T22:49:53",
+   "version": {
+    "id": "q000264",
+    "question": "I'm a BS/MS student doing the non-thesis MS. I have 15 credits of unused, eligible 400-level ECE lecture courses, and I also took 12 credits of graduate courses as an undergrad that weren't counted toward my BS. If I transfer as much as allowed, what's the minimum number of credits I still have to take after I officially become an MS student?",
+    "answer": "9 credits. At most 12 of your undergraduate credits can count, but all 12 unused graduate credits can transfer, which gives 24 of the 30 MS credits. Arithmetic alone would leave 6, but BS/MS students must complete at least 9 graduate course credits after transitioning to the MS program, so the minimum is 9.",
+    "key_points": [
+     "Answer: 9 credits",
+     "Only 12 of the 15 undergraduate credits can count toward the MS",
+     "The 12 unused graduate credits can all transfer",
+     "At least 9 graduate credits must be completed after transitioning to the MS, which overrides the 6 remaining credits"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "BS/MS students are eligible to use up to a maximum of 12 undergraduate credits towards their 30 MS credits.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "BS/MS students can transfer any number of graduate courses from Rutgers provided they were not counted towards their undergraduate degree.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "students must complete at least nine (9) graduate course credits after transitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "7"
+    ],
+    "topic": "BS/MS remaining credits",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000264",
+     "answer": "At least 9 credits. The most you can transfer is 12 unused undergraduate credits (a cap, so the 15 eligible credits stop at 12) plus the 12 graduate credits, for 24 transferred credits. That would leave 6 of the 30 credits, but BS/MS students must complete at least 9 graduate credits after becoming MS students, so 9 is the minimum.",
+     "pages": [
+      13,
+      14,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "Two rules interact. The arithmetic gives 6, but the 9-credit post-transition minimum governs. Assumes the 12 graduate credits transfer in full, which the handbook allows for Rutgers graduate courses not counted toward the BS, and that they do not count toward the 12-credit undergraduate cap. The handbook also says BS/MS students cannot complete all 30 MS credits before earning the BS."
+    },
+    "fact_checker": {
+     "id": "q000264",
+     "my_answer": "9 credits, provided the 12 graduate credits were ECE (16:332:5xx/6xx) courses: 12 undergraduate + 12 graduate transferred leaves 6, but at least 9 graduate credits must be taken after transitioning; if the graduate courses were not ECE, the 21-credit non-thesis residency requirement would force more.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The non-thesis ECE residency requirement is a minimum of 21 credits from 16:332:5xx or 16:332:6xx graduate courses (p.12). The 400-level undergraduate courses do not count toward it. The question does not say the 12 graduate credits were ECE (332) courses. If they were outside-department courses, the student would need 21 ECE graduate credits after transitioning, not 9. Even if they were ECE courses, 12 + 9 = 21 exactly, so all 9 remaining credits would have to be ECE graduate courses. As written, the answer of 9 rests on an unstated assumption."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Edit the question to say the 12 graduate credits were 16:332:5xx ECE graduate courses not counted toward the BS. Add a short clause to the answer: those 9 credits must be ECE (16:332) graduate courses to reach the 21-credit non-thesis residency (12 + 9 = 21). Add the p.12 residency quote as evidence, and add a key point that the 9 credits must be ECE graduate courses for residency. Keep the answer under 80 words."
+    },
+    "quality": {
+     "id": "q000264",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The question does not give the grades of the transferred courses, but the answer does not depend on them. Otherwise it is a good numeric multi-rule item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The answer of 9 assumed, without saying so, that the 12 graduate credits were ECE courses. I edited the question to state they were 16:332:5xx ECE graduate courses, taken with grades of B or better and not counted toward the BS. I also had the asker ask whether the remaining credits must be ECE courses, so the residency point is part of the question. The answer now explains why the 21-cre",
+   "at": "2026-12-12T22:50:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T22:51:21",
+   "version": {
+    "id": "q000264",
+    "question": "I'm a BS/MS student doing the non-thesis MS. I have 15 credits of unused, eligible 400-level ECE lecture courses, and I also took 12 credits of 16:332:5xx ECE graduate courses as an undergrad (all B or better) that weren't counted toward my BS. If I transfer as much as allowed, what's the minimum number of credits I still have to take after I officially become an MS student, and do they have to be ECE courses?",
+    "answer": "9 credits, and all 9 must be ECE (16:332:5xx/6xx) graduate courses. Only 12 of the 15 undergraduate credits can count, but all 12 graduate credits transfer, giving 24 of 30. That leaves 6, but BS/MS students must complete at least 9 graduate credits after transitioning. The non-thesis residency requirement is 21 ECE graduate credits, and 400-level courses don't count toward it. Since 12 + 9 = 21, all 9 must be 332 graduate courses.",
+    "key_points": [
+     "Answer: 9 credits",
+     "Only 12 of the 15 undergraduate credits count, while the 12 graduate credits transfer in full (24 of 30)",
+     "At least 9 graduate credits must be completed after transitioning to the MS, which overrides the 6 remaining credits",
+     "All 9 must be ECE (16:332) graduate courses to reach the 21-credit non-thesis residency requirement (12 + 9 = 21)"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "BS/MS students are eligible to use up to a maximum of 12 undergraduate credits towards their 30 MS credits.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "BS/MS students can transfer any number of graduate courses from Rutgers provided they were not counted towards their undergraduate degree.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Additionally, students must complete at least nine (9) graduate course credits after transitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "ECE residency credits, which are graduate courses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same guidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.4",
+     "7"
+    ],
+    "topic": "BS/MS remaining credits",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000264",
+     "answer": "At least 9 credits. You can transfer all 12 graduate ECE credits, since they were not used for the BS. You can also transfer up to 12 of the 15 eligible 400-level credits, which is the cap. That is 24 transferred credits, which leaves 6 to reach 30, but BS/MS students must complete at least 9 graduate credits after becoming MS students. So the minimum after transition is 9, for a total of 33. Residency for the non-thesis option is 21 ECE 5xx/6xx credits. Your 12 graduate ECE credits count toward it and the 400-level credits do not, so those 9 credits must all be ECE 332:5xx/6xx courses (12 + 9 = 21). They must also fit your specialization's core and elective requirements.",
+     "pages": [
+      13,
+      14,
+      12,
+      26,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "Tension: 24 transferred + 6 would reach 30, but the 9-credit post-transition minimum forces 9. The general transfer rule (page 26) requires 9 Rutgers graduate credits with B or higher before transfer, which BS/MS students seem exempt from. It is unclear whether 'transfer' of already-Rutgers grad credits is needed, or whether they simply count. It is also not stated whether 12 transfer-eligible ECE graduate credits count as ECE residency. I assumed yes, since they are 16:332:5xx courses. The question does not say which specialization applies."
+    },
+    "fact_checker": {
+     "id": "q000264",
+     "my_answer": "You need at least 9 post-transition credits, and all 9 must be 16:332:5xx/6xx courses. Transfers give 12 undergraduate credits (the cap) plus 12 graduate credits, which is 24. The 9-credit post-transition minimum outweighs the 6 remaining credits. The 21-credit non-thesis residency counts only ECE graduate courses, so 12 + 9 = 21.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000264",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer is about 90 words, over the ~80-word limit.",
+      "The 'all 9 must be ECE courses' conclusion assumes that graduate 332:5xx credits taken as an undergraduate count toward the MS ECE residency requirement. The handbook does not state this explicitly, so the item depends on an unstated inference.",
+      "The question bundles three separate rules (the 12-credit undergraduate cap, the 9-credit post-transition minimum and the residency requirement), which makes the grading chain fragile.",
+      "The key point saying the 9-credit rule 'overrides' the 6 remaining credits is an interpretation rather than a handbook statement."
+     ],
+     "verdict": "revise",
+     "fix": "Either (a) drop the residency part and ask only for the minimum credits still required after transferring the maximum, answer 9 credits, with key points for the 12-credit undergraduate cap, full transfer of the 12 graduate credits, and the 9-credit post-transition minimum; or (b) keep the residency part but state in the question that the transferred 332:5xx credits count toward ECE residency, and trim the answer to 80 words or fewer.",
+     "question_type": "numeric",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Took fix option (a). The question no longer asks whether the remaining credits must be ECE courses, which removes the unstated inference that undergraduate-era 332:5xx credits count toward MS residency. Dropped the residency sentence, its key point, and the two residency evidence quotes. Reworded the 'overrides' key point as plain arithmetic set against the handbook's 9-credit rule. Trimm",
+   "at": "2026-12-12T22:51:42"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:52:18",
+   "version": {
+    "id": "q000264",
+    "question": "I'm a BS/MS student doing the non-thesis MS. I have 15 credits of unused, eligible 400-level ECE lecture courses, and I also took 12 credits of 16:332:5xx ECE graduate courses as an undergrad (all B or better) that weren't counted toward my BS. If I transfer as much as allowed, what's the minimum number of credits I still have to take after I officially become an MS student?",
+    "answer": "9 credits. Only 12 of your 15 unused undergraduate credits can count toward the MS. All 12 graduate credits can transfer because there is no cap on Rutgers graduate courses not used for the BS. That gives 24 of 30 credits. Although only 6 credits would remain, BS/MS students must complete at least 9 graduate credits after transitioning to the MS program.",
+    "key_points": [
+     "Answer: 9 credits",
+     "Only 12 of the 15 undergraduate credits can count toward the MS",
+     "The 12 graduate credits can all transfer, giving 24 of 30 credits",
+     "BS/MS students must complete at least 9 graduate credits after transitioning to the MS, which is more than the 6 credits that would otherwise remain"
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "BS/MS students are eligible to use up to a maximum of 12 undergraduate credits towards their 30 MS credits.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "BS/MS students can transfer any number of graduate courses from Rutgers provided they were not counted towards their undergraduate degree.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Additionally, students must complete at least nine (9) graduate course credits after transitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "7"
+    ],
+    "topic": "BS/MS remaining credits",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000264",
+     "answer": "9 credits. As a BS/MS student you can transfer up to 12 unused undergraduate credits, so 12 of your 15 400-level credits count. Rutgers graduate courses not used for the BS can be transferred in any number, so your 12 credits of 5xx courses can also go in. That would be 24 transferred credits and leave 6 of the 30, but you must complete at least 9 graduate credits after becoming an MS student, so the minimum is 9. The 9 also happens to meet the 21-credit non-thesis ECE residency requirement: 12 credits of 5xx courses plus 9 new ones. The 400-level courses are not 5xx/6xx and do not count toward residency.",
+     "pages": [
+      13,
+      14,
+      26,
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is not fully explicit that the 12-credit undergraduate cap excludes graduate-numbered courses taken as an undergraduate. I read p.26 (any number of graduate courses, plus up to 12 undergraduate credits) as separate allowances. If both were counted under one 12-credit cap, the transfer would be 12 and you would still owe 18. The 9-credit post-transition minimum overrides the arithmetic that would give 6, and the transfer-eligibility conditions (9 Rutgers graduate credits at B or higher) are assumed to be met."
+    },
+    "fact_checker": {
+     "id": "q000264",
+     "my_answer": "You must take at least 9 credits after becoming an MS student: transferring 12 undergraduate credits (the cap) plus all 12 unused Rutgers graduate credits leaves 6 of 30, but BS/MS students must complete at least 9 graduate credits after the transition.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver flagged that the 12-credit undergraduate cap might also cover graduate-numbered courses. Section 7 (p.26) treats the two as separate allowances: 'any number of graduate courses' plus 'up to 12 undergraduate credits'. Section 3.4 (p.14) caps only 'undergraduate credits'. The reference reading is the right one.",
+      "The prerequisite of 9 Rutgers graduate credits at B or higher before any transfer (p.26) is met by the 12 graduate credits, so the answer does not change.",
+      "Residency (21 credits of 332:5xx/6xx, p.12) does not raise the minimum, because 12 + 9 = 21 when the 9 new credits are 332 courses."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000264",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Combines the 12-credit cap on unused undergraduate credits, the lack of a cap on Rutgers graduate courses, and the 9-credit post-transition minimum. This is a good multi-step item.",
+      "The numeric framing is sound, and the answer is within the length limit with all key points consistent.",
+      "Minor: 'eligible' in the question pre-resolves the course-eligibility step, but the item is still not leading."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-12T22:52:18"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:53:35"
+  }
+ ],
+ "updated": "2026-12-12T22:53:35",
+ "reviews": {
+  "solver": {
+   "id": "q000264",
+   "answer": "9 credits. As a BS/MS student you can transfer up to 12 unused undergraduate credits, so 12 of your 15 400-level credits count. Rutgers graduate courses not used for the BS can be transferred in any number, so your 12 credits of 5xx courses can also go in. That would be 24 transferred credits and leave 6 of the 30, but you must complete at least 9 graduate credits after becoming an MS student, so the minimum is 9. The 9 also happens to meet the 21-credit non-thesis ECE residency requirement: 12 credits of 5xx courses plus 9 new ones. The 400-level courses are not 5xx/6xx and do not count toward residency.",
+   "pages": [
+    13,
+    14,
+    26,
+    12
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is not fully explicit that the 12-credit undergraduate cap excludes graduate-numbered courses taken as an undergraduate. I read p.26 (any number of graduate courses, plus up to 12 undergraduate credits) as separate allowances. If both were counted under one 12-credit cap, the transfer would be 12 and you would still owe 18. The 9-credit post-transition minimum overrides the arithmetic that would give 6, and the transfer-eligibility conditions (9 Rutgers graduate credits at B or higher) are assumed to be met."
+  },
+  "fact_checker": {
+   "id": "q000264",
+   "my_answer": "You must take at least 9 credits after becoming an MS student: transferring 12 undergraduate credits (the cap) plus all 12 unused Rutgers graduate credits leaves 6 of 30, but BS/MS students must complete at least 9 graduate credits after the transition.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver flagged that the 12-credit undergraduate cap might also cover graduate-numbered courses. Section 7 (p.26) treats the two as separate allowances: 'any number of graduate courses' plus 'up to 12 undergraduate credits'. Section 3.4 (p.14) caps only 'undergraduate credits'. The reference reading is the right one.",
+    "The prerequisite of 9 Rutgers graduate credits at B or higher before any transfer (p.26) is met by the 12 graduate credits, so the answer does not change.",
+    "Residency (21 credits of 332:5xx/6xx, p.12) does not raise the minimum, because 12 + 9 = 21 when the 9 new credits are 332 courses."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000264",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "Combines the 12-credit cap on unused undergraduate credits, the lack of a cap on Rutgers graduate courses, and the 9-credit post-transition minimum. This is a good multi-step item.",
+    "The numeric framing is sound, and the answer is within the length limit with all key points consistent.",
+    "Minor: 'eligible' in the question pre-resolves the course-eligibility step, but the item is still not leading."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "optional",
+  "optional"
+ ],
+ "label": {
+  "category": "BS/MS credit transfer limits and residency minimum",
+  "theme": "The minimum number of credits a BS/MS student must still take after maximizing undergraduate and graduate credit transfers.",
+  "tests": "BS/MS students can count at most 12 undergraduate credits toward the 30 MS credits. Rutgers graduate courses not counted toward the BS can transfer with no limit. BS/MS students must complete at least 9 graduate credits after transitioning to the MS.",
+  "skill": "combine rules and count credits",
+  "text": "BS/MS credit transfer limits and residency minimum. The minimum number of credits a BS/MS student must still take after maximizing undergraduate and graduate credit transfers. Tests: BS/MS students can count at most 12 undergraduate credits toward the 30 MS credits. Rutgers graduate courses not counted toward the BS can transfer with no limit. BS/MS students must complete at least 9 graduate credits after transitioning to the MS. Skill: combine rules and count credits."
+ },
+ "audit": {
+  "id": "q000264",
+  "my_answer": "9 credits. Undergraduate credits are capped at 12 of the 15, and all 12 Rutgers graduate credits not used for the BS can transfer, which gives 24 of 30 and leaves 6. However, BS/MS students must complete at least 9 graduate course credits after transitioning to the MS, so the minimum is 9. This also fits the non-thesis ECE residency requirement of 21 credits: 12 transferred 16:332:5xx credits plus 9 new ECE graduate credits.",
+  "pages": [
+   12,
+   13,
+   14,
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

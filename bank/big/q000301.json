@@ -1,0 +1,182 @@
+{
+ "question": "I'm an MS student and I'm not doing any internships. I plan to take 3 credits of Special Problems (332:601/602) in each of three semesters with the same professor. Will all 9 of those credits count toward my MS degree?",
+ "answer": "No. At most 6 Special Problems credits can be applied to the Master's degree, so 3 of your 9 credits would not count. The 9-credit Special Problems limit applies only to the PhD.",
+ "key_points": [
+  "No, not all 9 credits count",
+  "Maximum of 6 Special Problems credits apply to the MS degree",
+  "The 9-credit limit applies to PhD students, not MS"
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "A maximum of 6 credits from Special Problems can be applied to the Master’s degree, while the limit is 9 credits for the PhD degree.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.4"
+ ],
+ "topic": "Special Problems credit cap",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student",
+ "id": "q000301",
+ "status": "needs_human",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:48:07",
+ "source": {
+  "focus_pages": [
+   34,
+   36
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 34-36",
+   "at": "2026-12-12T22:48:07"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:49:53",
+   "version": {
+    "id": "q000301",
+    "question": "I'm an MS student and I'm not doing any internships. I plan to take 3 credits of Special Problems (332:601/602) in each of three semesters with the same professor. Will all 9 of those credits count toward my MS degree?",
+    "answer": "No. At most 6 Special Problems credits can be applied to the Master's degree, so 3 of your 9 credits would not count. The 9-credit Special Problems limit applies only to the PhD.",
+    "key_points": [
+     "No, not all 9 credits count",
+     "Maximum of 6 Special Problems credits apply to the MS degree",
+     "The 9-credit limit applies to PhD students, not MS"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A maximum of 6 credits from Special Problems can be applied to the Master’s degree, while the limit is 9 credits for the PhD degree.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.4"
+    ],
+    "topic": "Special Problems credit cap",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000301",
+     "answer": "No. Only 6 Special Problems credits can be applied to the Master's degree, so one of your three 3-credit semesters would not count toward the 30 credits.",
+     "pages": [
+      32
+     ],
+     "confidence": "high",
+     "notes": "The 9-credit cap applies to PhD students. The question says no internship, so the internship credit rules do not apply."
+    },
+    "fact_checker": {
+     "id": "q000301",
+     "my_answer": "No. Only 6 Special Problems credits can be applied to the MS degree, so 3 of the 9 would not count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000301",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The clause 'not doing any internships' is slightly awkward but removes a confounder. The scenario is simple, with the answer coming straight from the 6-credit cap."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T22:49:53"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: The answer and evidence are correct (p.32). The only issue is whether key point 3 should be required: I would drop it or mark it optional and then accept the item. If key points are graded leniently, it can pass as is.",
+   "at": "2026-12-12T22:53:36"
+  }
+ ],
+ "updated": "2026-12-12T22:53:36",
+ "reviews": {
+  "solver": {
+   "id": "q000301",
+   "answer": "No. Only 6 Special Problems credits can be applied to the Master's degree, so one of your three 3-credit semesters would not count toward the 30 credits.",
+   "pages": [
+    32
+   ],
+   "confidence": "high",
+   "notes": "The 9-credit cap applies to PhD students. The question says no internship, so the internship credit rules do not apply."
+  },
+  "fact_checker": {
+   "id": "q000301",
+   "my_answer": "No. Only 6 Special Problems credits can be applied to the MS degree, so 3 of the 9 would not count.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000301",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The clause 'not doing any internships' is slightly awkward but removes a confounder. The scenario is simple, with the answer coming straight from the 6-credit cap."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Special Problems credit limits",
+  "theme": "Maximum Special Problems credits that count toward the MS degree.",
+  "tests": "At most 6 Special Problems credits count toward the MS degree; the limit is 9 credits for the PhD.",
+  "skill": "apply a numeric limit to a case",
+  "text": "Special Problems credit limits. Maximum Special Problems credits that count toward the MS degree. Tests: At most 6 Special Problems credits count toward the MS degree; the limit is 9 credits for the PhD. Skill: apply a numeric limit to a case."
+ },
+ "audit": {
+  "id": "q000301",
+  "my_answer": "No. A maximum of 6 Special Problems credits can be applied to the Master's degree, so only 6 of the 9 would count and 3 would not.",
+  "pages": [
+   32
+  ],
+  "problems": [
+   "Key point 3 (\"The 9-credit limit applies to PhD students, not MS\") goes beyond what an MS student asking this needs. A fully correct answer (\"No, only 6 count toward the MS\") would omit it and be marked down if all key points are required."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "The answer and evidence are correct (p.32). The only issue is whether key point 3 should be required: I would drop it or mark it optional and then accept the item. If key points are graded leniently, it can pass as is."
+ }
+}

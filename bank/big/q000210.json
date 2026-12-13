@@ -1,0 +1,276 @@
+{
+ "question": "I'm a Communications PhD student and plan to stay in Communications. Could I substitute 198:536 Machine Learning from the CS department for one of the four core courses I need for the qualifying exam?",
+ "answer": "No. 198:536 is not on the Communications core list, so using it would be a substitution. Qualifying-exam substitutions must be Rutgers ECE courses, and 198:536 is a Computer Science course.",
+ "key_points": [
+  "No, 198:536 cannot be used as a substitution",
+  "Substitutions for PhD qualifying-exam courses must be Rutgers ECE courses"
+ ],
+ "evidence": [
+  {
+   "page": 19,
+   "quote": "Also, the substitutions must be Rutgers ECE courses.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "Appendix C.1"
+ ],
+ "topic": "PhD qual course substitution",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "pre-qualifying PhD student (Communications)",
+ "id": "q000210",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:38:56",
+ "source": {
+  "focus_pages": [
+   43,
+   45
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 43-45",
+   "at": "2026-12-12T22:38:56"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T22:40:58",
+   "version": {
+    "id": "q000210",
+    "question": "I'm a Communications PhD student and plan to stay in Communications. Could I substitute 198:536 Machine Learning from the CS department for one of the four core courses I need for the qualifying exam?",
+    "answer": "No. Substitutions for qualifying-exam prerequisite courses must be Rutgers ECE courses, and 198:536 is a Computer Science course. Any qualifying-exam substitution also needs approval from the ECE Graduate Program Office before you enroll in the course.",
+    "key_points": [
+     "No, 198:536 cannot be used as a substitution",
+     "Substitutions for PhD qual courses must be Rutgers ECE courses",
+     "Substitutions need ECE Graduate Program Office approval before enrolling"
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers ECE courses.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Importantly, students should secure this approval before enrolling in the intended course.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 44,
+      "quote": "Students wishing to substitute any core or elective courses must seek approval from the ECE Graduate Program Office beforehand.",
+      "found_pages": [
+       44
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C"
+    ],
+    "topic": "PhD qual course substitution",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student (Communications)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000210",
+     "answer": "No, not as a simple swap. 198:536 is not on the Communications core list. Substitutions need Graduate Program Office approval before you enroll, and substitutions must be Rutgers ECE courses. 198:536 is a CS-department course, so it is not eligible under that rule.",
+     "pages": [
+      19,
+      44
+     ],
+     "confidence": "medium",
+     "notes": "198:536 appears on the Computational Sensing core list. Using it would need an approved cross-cutting specialization, which you said you do not plan. The handbook's 'must be Rutgers ECE courses' wording is clear, though Appendix C's substitution paragraph does not repeat it."
+    },
+    "fact_checker": {
+     "id": "q000210",
+     "my_answer": "No. PhD qualifying-exam substitutions must be Rutgers ECE courses (p.19), and 198:536 is a Computer Science course.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The third sentence ('Any qualifying-exam substitution also needs approval from the ECE Graduate Program Office before you enroll') is correct per p.19 and p.44. It is extraneous, though: the answer is already 'No' because the course is not an ECE course, so the pre-approval rule cannot apply. Key point 3 adds a grading criterion that does not bear on the question."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the reference answer. Delete key point 3 ('Substitutions need ECE Graduate Program Office approval before enrolling'). Remove the evidence quotes 'Importantly, students should secure this approval before enrolling in the intended course.' (p.19) and the p.44 quote. Keep the p.19 quote 'Also, the substitutions must be Rutgers ECE courses.'"
+    },
+    "quality": {
+     "id": "q000210",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The label multi_hop is inaccurate. The answer comes from the single substitution rule (Rutgers ECE courses only, approved before enrolling) applied to a stated CS course, so it is a scenario."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the fact-checker's fix. Removed the pre-approval sentence, its key point, and the two supporting evidence quotes, which have no bearing on the answer. Added that 198:536 is not on the Communications core list, which shows why this would be a substitution. The question already rules out the cross-cutting route.",
+   "at": "2026-12-12T22:41:47"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:43:00",
+   "version": {
+    "id": "q000210",
+    "question": "I'm a Communications PhD student and plan to stay in Communications. Could I substitute 198:536 Machine Learning from the CS department for one of the four core courses I need for the qualifying exam?",
+    "answer": "No. 198:536 is not on the Communications core list, so using it would be a substitution. Qualifying-exam substitutions must be Rutgers ECE courses, and 198:536 is a Computer Science course.",
+    "key_points": [
+     "No, 198:536 cannot be used as a substitution",
+     "Substitutions for PhD qualifying-exam courses must be Rutgers ECE courses"
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers ECE courses.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.1"
+    ],
+    "topic": "PhD qual course substitution",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student (Communications)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000210",
+     "answer": "No. 198:536 is a CS course and is not on the Communications core list. A PhD substitution for a prerequisite course must be a Rutgers ECE course, and must be approved by the Graduate Program Office before you enroll. Retrospective requests may be refused.",
+     "pages": [
+      19,
+      44
+     ],
+     "confidence": "high",
+     "notes": "The cross-cutting specialization paragraph (p.19) does not itself say the courses must be ECE, so a cross-cutting plan might allow outside courses. You said you are staying in Communications, so the ECE-only substitution rule applies."
+    },
+    "fact_checker": {
+     "id": "q000210",
+     "my_answer": "No. 198:536 is not on the Communications core list (p.44), and PhD qualifying-exam substitutions must be Rutgers ECE courses (p.19), which 198:536 is not.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The cross-cutting route (p.19/p.44) does not state an ECE-only rule. The asker explicitly stays in Communications, so this does not affect the answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000210",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Combines the Communications core list with the rule that substitutions must be Rutgers ECE courses, so the multi_hop label is defensible."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T22:43:00"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:46:40"
+  }
+ ],
+ "updated": "2026-12-12T22:46:40",
+ "reviews": {
+  "solver": {
+   "id": "q000210",
+   "answer": "No. 198:536 is a CS course and is not on the Communications core list. A PhD substitution for a prerequisite course must be a Rutgers ECE course, and must be approved by the Graduate Program Office before you enroll. Retrospective requests may be refused.",
+   "pages": [
+    19,
+    44
+   ],
+   "confidence": "high",
+   "notes": "The cross-cutting specialization paragraph (p.19) does not itself say the courses must be ECE, so a cross-cutting plan might allow outside courses. You said you are staying in Communications, so the ECE-only substitution rule applies."
+  },
+  "fact_checker": {
+   "id": "q000210",
+   "my_answer": "No. 198:536 is not on the Communications core list (p.44), and PhD qualifying-exam substitutions must be Rutgers ECE courses (p.19), which 198:536 is not.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The cross-cutting route (p.19/p.44) does not state an ECE-only rule. The asker explicitly stays in Communications, so this does not affect the answer."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000210",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Combines the Communications core list with the rule that substitutions must be Rutgers ECE courses, so the multi_hop label is defensible."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam course substitutions",
+  "theme": "Whether a non-ECE (Computer Science) course can substitute for a Communications core course for the qualifying exam.",
+  "tests": "198:536 is not on the Communications core list, so using it would be a substitution. Substitutions for PhD qualifying-exam core courses must be Rutgers ECE (332) courses. Courses from other departments are not allowed.",
+  "skill": "apply a rule to a case",
+  "text": "PhD qualifying exam course substitutions. Whether a non-ECE (Computer Science) course can substitute for a Communications core course for the qualifying exam. Tests: 198:536 is not on the Communications core list, so using it would be a substitution. Substitutions for PhD qualifying-exam core courses must be Rutgers ECE (332) courses. Courses from other departments are not allowed. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000210",
+  "my_answer": "No. 198:536 is not on the Communications core list (p. 44), so using it would be a substitution of an unlisted course. Section 4.1 says substitutions need prior Graduate Program Office approval and must be Rutgers ECE courses; 198:536 is a Computer Science course. The question rules out the cross-cutting route by saying the student is staying in Communications.",
+  "pages": [
+   19,
+   44
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

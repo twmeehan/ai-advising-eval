@@ -1,0 +1,433 @@
+{
+ "question": "I'm a non-thesis MS student, and I want to turn my 332:530 course project into my technical paper. Who has to approve the paper, and in what order?",
+ "answer": "Three ECE graduate faculty members must approve it, including your advisor. For a course-project paper, the 332:530 instructor serves as primary reader and approves it first. Appendix E.2 says the instructor 'must' be the primary reader; Section 3.4 says 'typically'. After that approval, you engage two additional ECE graduate faculty reviewers. The handbook doesn't say how your advisor fits in if they aren't the instructor.",
+ "key_points": [
+  "Three ECE graduate faculty members must approve the paper, including the student's advisor",
+  "The course instructor serves as primary reader and approves first (Appendix E.2 says 'must'; Section 3.4 says 'typically')",
+  "Two additional ECE graduate faculty reviewers are engaged after the primary reader approves"
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "it must be evaluated and approved by three ECE graduate faculty members, including the student’s advisor.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Typically, the course instructor in these scenarios becomes the primary reader for the technical paper, while the student identifies two additional ECE graduate faculty members to review the completed paper, following its approval by the primary reader.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 55,
+   "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was undertaken, must serve as the primary reader.",
+   "found_pages": [
+    55
+   ]
+  },
+  {
+   "page": 55,
+   "quote": "Once this primary reader has approved the technical paper, students need to engage two additional reviewers.",
+   "found_pages": [
+    55
+   ]
+  }
+ ],
+ "sections": [
+  "3.4",
+  "Appendix E.2"
+ ],
+ "topic": "Technical paper approval",
+ "question_type": "procedural",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000253",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:38:56",
+ "source": {
+  "focus_pages": [
+   52,
+   54
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 52-54",
+   "at": "2026-12-12T22:38:56"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T22:40:58",
+   "version": {
+    "id": "q000253",
+    "question": "I'm a non-thesis MS student, and I want to turn my 332:530 course project into my technical paper. Who has to approve the paper, and in what order?",
+    "answer": "Three ECE graduate faculty readers must approve it. First, the 332:530 instructor must serve as primary reader and approve the paper. Only after that approval do you engage two additional ECE graduate faculty reviewers. You must get approval from all three readers before the MS graduation paperwork deadlines.",
+    "key_points": [
+     "The course instructor must be the primary reader and approve the paper first",
+     "After the primary reader approves, two additional ECE graduate faculty reviewers are engaged",
+     "All three readers must approve before the MS graduation paperwork deadlines"
+    ],
+    "evidence": [
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was undertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "Once this primary reader has approved the technical paper, students need to engage two additional reviewers.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "securing the approval of all three readers prior to the MS graduation paperwork deadlines",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "Appendix E.2"
+    ],
+    "topic": "Technical paper approval",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000253",
+     "answer": "Three ECE graduate faculty members must approve the paper, including your advisor. The course instructor (for the 332:530 project) acts as the primary reader and approves first. After that approval, you find two additional ECE graduate faculty readers to review and approve. You must incorporate feedback and get all three approvals before the MS graduation paperwork deadlines. You get two opportunities to pass the evaluation.",
+     "pages": [
+      11,
+      13,
+      55
+     ],
+     "confidence": "high",
+     "notes": "Section 3.4 says the approvers include 'the student's advisor' and also says the course instructor typically is the primary reader; the handbook does not clarify whether the advisor and the course instructor are the same person. Instruct to consult the instructor on whether the project report needs adaptation first."
+    },
+    "fact_checker": {
+     "id": "q000253",
+     "my_answer": "Three ECE graduate faculty members, including your advisor, must approve the paper. The 332:530 instructor is the primary reader and approves first; after that, two additional ECE graduate faculty readers review it, and all three approvals are needed before the MS graduation paperwork deadlines.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 3.4 (p.13) says the paper 'must be evaluated and approved by three ECE graduate faculty members, including the student's advisor.' The reference answer leaves out the advisor requirement, so its answer to 'who has to approve' is incomplete. The blind solver includes it. The handbook does not say whether the advisor is the course instructor or one of the two additional readers. The answer should state the requirement without guessing which."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the first sentence of the answer to: 'Three ECE graduate faculty members, including your advisor, must approve it.' Add the key point 'The three approvers must include the student's advisor.' Add this p.13 evidence quote: 'it must be evaluated and approved by three ECE graduate faculty members, including the student's advisor'."
+    },
+    "quality": {
+     "id": "q000253",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Answer matches the technical-paper process: three ECE graduate faculty readers, the course instructor as primary reader first, then two more readers.",
+      "The handbook has a mild internal tension: it says 'typically' the instructor is the primary reader and also says approval comes from three faculty 'including the student's advisor', while Appendix E says the instructor 'must' be the primary reader for a course-project paper. The answer reasonably follows the Appendix E course-project case."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added the section 3.4 requirement that the student's advisor must be one of the three approving ECE graduate faculty members. This went into the answer, a new key point, and a new verbatim p.13 evidence quote. The answer does not say whether the advisor is the instructor or one of the two additional readers, because the handbook does not specify. The instructor-first ordering and the dead",
+   "at": "2026-12-12T22:41:48"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T22:43:00",
+   "version": {
+    "id": "q000253",
+    "question": "I'm a non-thesis MS student, and I want to turn my 332:530 course project into my technical paper. Who has to approve the paper, and in what order?",
+    "answer": "Three ECE graduate faculty members, including your advisor, must approve it. First, the 332:530 instructor must serve as primary reader and approve the paper. Only after that approval do you engage two additional ECE graduate faculty reviewers. You must get approval from all three readers before the MS graduation paperwork deadlines.",
+    "key_points": [
+     "The three approvers must include the student's advisor",
+     "The course instructor must be the primary reader and approve the paper first",
+     "After the primary reader approves, two additional ECE graduate faculty reviewers are engaged",
+     "All three readers must approve before the MS graduation paperwork deadlines"
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "it must be evaluated and approved by three ECE graduate faculty members, including the student’s advisor",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was undertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "Once this primary reader has approved the technical paper, students need to engage two additional reviewers.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "securing the approval of all three readers prior to the MS graduation paperwork deadlines",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "Appendix E.2"
+    ],
+    "topic": "Technical paper approval",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000253",
+     "answer": "The paper must be approved by three ECE graduate faculty members, including the student's advisor. Order: the 332:530 course instructor is the primary reader and approves first. After that approval, you find two additional ECE graduate faculty readers (ask the instructor for suggestions), who review the paper next. You must incorporate feedback and get all three approvals before the MS graduation paperwork deadline. You get two opportunities to pass the evaluation.",
+     "pages": [
+      11,
+      13,
+      55,
+      56
+     ],
+     "confidence": "medium",
+     "notes": "Section 3.4 says the three include 'the student's advisor' while Appendix E.2 says the course instructor serves as primary reader when the paper derives from a course project; the handbook does not clarify whether the instructor counts as the advisor, or whether a non-thesis student has a separate advisor. Also 332:530 is a graduate (ECE) course, so it fits the recommended route; the instructor may request modifications and collaborative projects need extra individual work. Section 3.1 says 'at least three members'; 3.4 says three."
+    },
+    "fact_checker": {
+     "id": "q000253",
+     "my_answer": "Three ECE graduate faculty members, including the advisor, must approve it. The 332:530 instructor approves first as primary reader. Two additional ECE graduate faculty readers then review it, and all three approvals are needed before the MS graduation paperwork deadlines.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor and not disqualifying. The handbook does not say how 'the student's advisor' (p.13) relates to the course instructor or the two additional readers. Sec. 3.4 says the instructor 'typically' becomes primary reader, while E.2 says 'must' for course-project papers. The more specific E.2 wording governs this question, and the reference reflects both passages accurately."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000253",
+     "scores": {
+      "clarity": 3,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The handbook is in tension here. The MS section says three readers 'including the student's advisor' and that the instructor is 'typically' the primary reader, while Appendix E says the instructor 'must' be the primary reader. The answer and key points merge these without saying whether the instructor and advisor are the same person.",
+      "The first key point (the three approvers must include the advisor) conflicts with the second (the course instructor is the primary reader) as written, and a non-thesis student may not have a formal advisor.",
+      "The fourth key point, about approval before the graduation paperwork deadlines, goes beyond who approves and in what order.",
+      "The 'must' vs 'typically' wording for the instructor's role is not flagged."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the answer to say: three ECE graduate faculty members must approve the paper, including the student's advisor. For a paper based on a course project, the course instructor serves as primary reader (the handbook says 'typically' in one place and 'must' in another). The student then recruits two additional ECE graduate faculty reviewers after the primary reader approves. Drop the deadline key point, or ask about the deadline in the question. Make the key points consistent by stating the instructor-is-primary-reader point with its hedge and not asserting that the instructor and the advisor are different people.",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the deadline key point and its evidence, since the question asks only who approves and in what order. The answer now flags the handbook's wording difference: Appendix E.2 says the course instructor 'must' be primary reader, while Section 3.4 says 'typically'. It also no longer implies the instructor and the advisor are different people, and notes that the handbook is silent on how",
+   "at": "2026-12-12T22:43:40"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:44:48",
+   "version": {
+    "id": "q000253",
+    "question": "I'm a non-thesis MS student, and I want to turn my 332:530 course project into my technical paper. Who has to approve the paper, and in what order?",
+    "answer": "Three ECE graduate faculty members must approve it, including your advisor. For a course-project paper, the 332:530 instructor serves as primary reader and approves it first. Appendix E.2 says the instructor 'must' be the primary reader; Section 3.4 says 'typically'. After that approval, you engage two additional ECE graduate faculty reviewers. The handbook doesn't say how your advisor fits in if they aren't the instructor.",
+    "key_points": [
+     "Three ECE graduate faculty members must approve the paper, including the student's advisor",
+     "The course instructor serves as primary reader and approves first (Appendix E.2 says 'must'; Section 3.4 says 'typically')",
+     "Two additional ECE graduate faculty reviewers are engaged after the primary reader approves"
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "it must be evaluated and approved by three ECE graduate faculty members, including the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Typically, the course instructor in these scenarios becomes the primary reader for the technical paper, while the student identifies two additional ECE graduate faculty members to review the completed paper, following its approval by the primary reader.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was undertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "Once this primary reader has approved the technical paper, students need to engage two additional reviewers.",
+      "found_pages": [
+       55
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "Appendix E.2"
+    ],
+    "topic": "Technical paper approval",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000253",
+     "answer": "Three ECE Graduate Faculty members must evaluate and approve the paper, including the student's advisor. In sequence: (1) the 332:530 course instructor serves as primary reader and approves the paper first, after any revisions they request; (2) then you secure two additional ECE graduate faculty readers, who review the paper once the primary reader has approved it; (3) you incorporate all feedback and obtain all three approvals before the MS graduation paperwork deadline. You get two attempts to pass the evaluation. If the project was collaborative, you must produce an individual paper, so ask the instructor what extra work is needed.",
+     "pages": [
+      11,
+      13,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "Section 3.4 says the three readers include 'the student's advisor' but also that typically the course instructor becomes the primary reader. Non-thesis students are not required to have a formal advisor, so it is unclear whether the advisor and the instructor are the same person or an extra reader. Appendix E.2 says the course instructor must serve as primary reader when the paper comes from a course project. The handbook also does not say whether readers must approve in a strict sequence beyond the primary reader going first. Section number 3.4 is used twice in the handbook."
+    },
+    "fact_checker": {
+     "id": "q000253",
+     "my_answer": "Three ECE graduate faculty members, including your advisor, must approve it. The 332:530 instructor acts as primary reader and approves first (E.2 says 'must', Sec. 3.4 says 'typically'). Two additional ECE graduate faculty reviewers then read the paper. The handbook leaves unclear how the advisor fits in if they are not the instructor.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Sec. 3.1 (p.11) says 'at least three members' while Sec. 3.4 (p.13) says 'three'. The two are compatible, and the answer's 'three' is supported by Sec. 3.4. The must/typically tension and the unclear advisor role are both flagged explicitly rather than smoothed over."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000253",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The handbook is in tension: Section 3.4 says the instructor 'typically' becomes primary reader, while Appendix E.2 says the instructor 'must'. The reference answer surfaces this and does not paper over it.",
+      "Key point 2 embeds the source-citation detail ('must' vs 'typically') inside the fact that the instructor approves first. A grader might fail an answer that gets the fact right but does not cite both passages. Consider keeping the fact as the key point and treating the tension as a note.",
+      "The closing sentence of the answer (how the advisor fits in if not the instructor) is a useful caveat but is not in the key points."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-12T22:44:48"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:46:41"
+  }
+ ],
+ "updated": "2026-12-12T22:46:41",
+ "reviews": {
+  "solver": {
+   "id": "q000253",
+   "answer": "Three ECE Graduate Faculty members must evaluate and approve the paper, including the student's advisor. In sequence: (1) the 332:530 course instructor serves as primary reader and approves the paper first, after any revisions they request; (2) then you secure two additional ECE graduate faculty readers, who review the paper once the primary reader has approved it; (3) you incorporate all feedback and obtain all three approvals before the MS graduation paperwork deadline. You get two attempts to pass the evaluation. If the project was collaborative, you must produce an individual paper, so ask the instructor what extra work is needed.",
+   "pages": [
+    11,
+    13,
+    55
+   ],
+   "confidence": "medium",
+   "notes": "Section 3.4 says the three readers include 'the student's advisor' but also that typically the course instructor becomes the primary reader. Non-thesis students are not required to have a formal advisor, so it is unclear whether the advisor and the instructor are the same person or an extra reader. Appendix E.2 says the course instructor must serve as primary reader when the paper comes from a course project. The handbook also does not say whether readers must approve in a strict sequence beyond the primary reader going first. Section number 3.4 is used twice in the handbook."
+  },
+  "fact_checker": {
+   "id": "q000253",
+   "my_answer": "Three ECE graduate faculty members, including your advisor, must approve it. The 332:530 instructor acts as primary reader and approves first (E.2 says 'must', Sec. 3.4 says 'typically'). Two additional ECE graduate faculty reviewers then read the paper. The handbook leaves unclear how the advisor fits in if they are not the instructor.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Sec. 3.1 (p.11) says 'at least three members' while Sec. 3.4 (p.13) says 'three'. The two are compatible, and the answer's 'three' is supported by Sec. 3.4. The must/typically tension and the unclear advisor role are both flagged explicitly rather than smoothed over."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000253",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "The handbook is in tension: Section 3.4 says the instructor 'typically' becomes primary reader, while Appendix E.2 says the instructor 'must'. The reference answer surfaces this and does not paper over it.",
+    "Key point 2 embeds the source-citation detail ('must' vs 'typically') inside the fact that the instructor approves first. A grader might fail an answer that gets the fact right but does not cite both passages. Consider keeping the fact as the key point and treating the tension as a note.",
+    "The closing sentence of the answer (how the advisor fits in if not the instructor) is a useful caveat but is not in the key points."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "procedural",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Non-thesis MS technical paper approval",
+  "theme": "Who must approve a non-thesis MS technical paper derived from a course project, and in what order.",
+  "tests": "The technical paper must be approved by three ECE graduate faculty members, including the student's advisor. When the paper comes from a course project, the course instructor is the primary reader and approves first. Appendix E.2 says the instructor 'must' be primary reader, while Section 3.4 says 'typically'. After the primary reader approves, the student engages two additional ECE graduate faculty reviewers.",
+  "skill": "procedure / sequence lookup",
+  "text": "Non-thesis MS technical paper approval. Who must approve a non-thesis MS technical paper derived from a course project, and in what order. Tests: The technical paper must be approved by three ECE graduate faculty members, including the student's advisor. When the paper comes from a course project, the course instructor is the primary reader and approves first. Appendix E.2 says the instructor 'must' be primary reader, while Section 3.4 says 'typically'. After the primary reader approves, the student engages two additional ECE graduate faculty reviewers. Skill: procedure / sequence lookup."
+ },
+ "audit": {
+  "id": "q000253",
+  "my_answer": "Three ECE graduate faculty members must approve the paper, including your advisor (Section 3.1 says 'at least three'). For a paper built on a course project, the course instructor is the primary reader and approves first; Appendix E.2 says 'must', Section 3.4 says 'typically'. After that, you find two additional ECE graduate faculty readers, and all three must approve before the MS graduation paperwork deadlines. The handbook does not say how the advisor fits in if the advisor is not the instructor.",
+  "pages": [
+   11,
+   13,
+   55
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

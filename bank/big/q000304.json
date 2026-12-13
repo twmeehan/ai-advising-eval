@@ -1,0 +1,218 @@
+{
+ "question": "I'm a PhD student in the Communications specialization (not cross-cutting). Last semester I took 198:536 Machine Learning in the CS department and got an A. Can I petition to substitute it for one of the four core courses I need for my qualifying exam?",
+ "answer": "No. 198:536 is not on the Communications core list. For PhD qualifying-exam prerequisites, any substitute course must be a Rutgers ECE course, and 198:536 is a Computer Science course. Substitution approval must also be obtained from the ECE Graduate Program Office before enrolling, and retrospective requests may not be entertained.",
+ "key_points": [
+  "No, 198:536 cannot be substituted for a Communications core course",
+  "PhD qualifying-exam substitutions must be Rutgers ECE courses, and 198:536 is not one",
+  "Substitution approval must be sought before enrolling; retrospective requests may not be entertained"
+ ],
+ "evidence": [
+  {
+   "page": 19,
+   "quote": "Also, the substitutions must be Rutgers ECE courses.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Importantly, students should secure this approval before enrolling in the intended course.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 44,
+   "quote": "Students wishing to substitute any core or elective courses must seek approval from the ECE Graduate Program Office beforehand.",
+   "found_pages": [
+    44
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "Appendix C",
+  "Appendix C.1"
+ ],
+ "topic": "PhD qual course substitution",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "Communications PhD student",
+ "id": "q000304",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:54:15",
+ "source": {
+  "focus_pages": [
+   43,
+   45
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 43-45",
+   "at": "2026-12-12T22:54:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:54:55",
+   "version": {
+    "id": "q000304",
+    "question": "I'm a PhD student in the Communications specialization (not cross-cutting). Last semester I took 198:536 Machine Learning in the CS department and got an A. Can I petition to substitute it for one of the four core courses I need for my qualifying exam?",
+    "answer": "No. 198:536 is not on the Communications core list. For PhD qualifying-exam prerequisites, any substitute course must be a Rutgers ECE course, and 198:536 is a Computer Science course. Substitution approval must also be obtained from the ECE Graduate Program Office before enrolling, and retrospective requests may not be entertained.",
+    "key_points": [
+     "No, 198:536 cannot be substituted for a Communications core course",
+     "PhD qualifying-exam substitutions must be Rutgers ECE courses, and 198:536 is not one",
+     "Substitution approval must be sought before enrolling; retrospective requests may not be entertained"
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers ECE courses.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Importantly, students should secure this approval before enrolling in the intended course.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 44,
+      "quote": "Students wishing to substitute any core or elective courses must seek approval from the ECE Graduate Program Office beforehand.",
+      "found_pages": [
+       44
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C",
+     "Appendix C.1"
+    ],
+    "topic": "PhD qual course substitution",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "Communications PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000304",
+     "answer": "Almost certainly not. The PhD substitution policy states that substitutions must be Rutgers ECE courses, and 198:536 is a CS course (code 198), not an ECE 332 course. Substitutions also need Graduate Program Office approval before you enroll, and retrospective requests might not be entertained. You already took the course, so this is doubly unlikely. 198:536 is not on the Communications core list.",
+     "pages": [
+      19,
+      44
+     ],
+     "confidence": "medium",
+     "notes": "Page 44 (Appendix C) says substitutions need prior approval but does not repeat the ECE-only rule. The rule appears only on page 19. Some other specializations (e.g., Computational Sensing C.4) list 198 courses as core, but Communications does not. If your goal is to count 198:536, the Computational Sensing list is the only place it appears as core. The 'Rutgers ECE courses' wording is not defined precisely, but 332 is the ECE subject code."
+    },
+    "fact_checker": {
+     "id": "q000304",
+     "my_answer": "No. 198:536 is not a Communications core course, PhD qualifying-exam substitutions must be Rutgers ECE courses (p.19), and approval must be obtained before enrolling, so a retrospective request might not be entertained.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000304",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "Difficulty is overstated. The item applies two fairly direct rules (the substitution must be a Rutgers ECE course, and approval must come before enrolling). It does not need deep multi-step reasoning, so 'medium' fits better than 'hard'.",
+      "The handbook has a tension here. Other specializations (Computational Sensing, Networking, Cybersecurity) list 198-coded courses as core, yet the substitution rule says substitutes must be Rutgers ECE courses. The reference answer correctly relies on the explicit substitution rule and the Communications core list."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T22:54:55"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:55:44"
+  }
+ ],
+ "updated": "2026-12-12T22:55:44",
+ "reviews": {
+  "solver": {
+   "id": "q000304",
+   "answer": "Almost certainly not. The PhD substitution policy states that substitutions must be Rutgers ECE courses, and 198:536 is a CS course (code 198), not an ECE 332 course. Substitutions also need Graduate Program Office approval before you enroll, and retrospective requests might not be entertained. You already took the course, so this is doubly unlikely. 198:536 is not on the Communications core list.",
+   "pages": [
+    19,
+    44
+   ],
+   "confidence": "medium",
+   "notes": "Page 44 (Appendix C) says substitutions need prior approval but does not repeat the ECE-only rule. The rule appears only on page 19. Some other specializations (e.g., Computational Sensing C.4) list 198 courses as core, but Communications does not. If your goal is to count 198:536, the Computational Sensing list is the only place it appears as core. The 'Rutgers ECE courses' wording is not defined precisely, but 332 is the ECE subject code."
+  },
+  "fact_checker": {
+   "id": "q000304",
+   "my_answer": "No. 198:536 is not a Communications core course, PhD qualifying-exam substitutions must be Rutgers ECE courses (p.19), and approval must be obtained before enrolling, so a retrospective request might not be entertained.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000304",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "Difficulty is overstated. The item applies two fairly direct rules (the substitution must be a Rutgers ECE course, and approval must come before enrolling). It does not need deep multi-step reasoning, so 'medium' fits better than 'hard'.",
+    "The handbook has a tension here. Other specializations (Computational Sensing, Networking, Cybersecurity) list 198-coded courses as core, yet the substitution rule says substitutes must be Rutgers ECE courses. The reference answer correctly relies on the explicit substitution rule and the Communications core list."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD qualifying exam core course substitution",
+  "theme": "Whether a non-ECE course can be substituted for a PhD qualifying-exam core course after it has already been taken.",
+  "tests": "Substitutions for PhD qualifying-exam prerequisite courses must be Rutgers ECE courses, so a Computer Science course (198:536) is not eligible. 198:536 is not on the Communications core list. Substitution approval must come from the ECE Graduate Program Office before enrolling, and retrospective requests may not be entertained.",
+  "skill": "combine two rules",
+  "text": "PhD qualifying exam core course substitution. Whether a non-ECE course can be substituted for a PhD qualifying-exam core course after it has already been taken. Tests: Substitutions for PhD qualifying-exam prerequisite courses must be Rutgers ECE courses, so a Computer Science course (198:536) is not eligible. 198:536 is not on the Communications core list. Substitution approval must come from the ECE Graduate Program Office before enrolling, and retrospective requests may not be entertained. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000304",
+  "my_answer": "No. 198:536 is not on the Communications PhD core list (p. 44). PhD qualifying-exam substitutions must be Rutgers ECE courses, and 198:536 is a Computer Science course (p. 19). Approval must also be obtained before enrolling, and retrospective requests might not be entertained (pp. 19, 44). The course appears on the Computational Sensing core list (p. 47), but that does not help a non-cross-cutting Communications student.",
+  "pages": [
+   19,
+   44,
+   47
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

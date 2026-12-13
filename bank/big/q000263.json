@@ -1,0 +1,220 @@
+{
+ "question": "I'm a BS/MS student, and three lecture courses show as \"unused\" in my Degree Navigator: a 400-level physics quantum mechanics course (01:750, B+), a 400-level computer science course on operating systems (01:198, B-), and a 200-level math course (01:640, A). Which of these can I transfer to my MS?",
+ "answer": "Only the 400-level quantum mechanics course qualifies. Unused 400-level lecture courses from any department are accepted if they are relevant to ECE, and its B+ meets the grade rule. The CS course is ruled out by its grade, because grades of B- are not accepted. The math course is ruled out by its level, because 01:640 courses must be 300-level or above.",
+ "key_points": [
+  "The 400-level physics (quantum mechanics) course is eligible",
+  "The CS course is not eligible because B- grades are not accepted for transfer",
+  "The 200-level 01:640 math course is not eligible because math courses must be 300-level or above"
+ ],
+ "evidence": [
+  {
+   "page": 57,
+   "quote": "400-Level Courses: We accept all 400-level unused undergraduate credits from any department, provided they are relevant to electrical and computer engineering.",
+   "found_pages": [
+    57
+   ]
+  },
+  {
+   "page": 57,
+   "quote": "Mathematics Courses: For the Department of Mathematics, courses coded as 01:640 that are 300-level or above qualify for transfer.",
+   "found_pages": [
+    57
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "have grades of B or above will be considered for transfer; grades of B- are not accepted.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "7",
+  "Appendix F.1"
+ ],
+ "topic": "BS/MS undergraduate credit transfer",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "BS/MS student",
+ "id": "q000263",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:48:06",
+ "source": {
+  "focus_pages": [
+   55,
+   57
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 55-57",
+   "at": "2026-12-12T22:48:06"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:49:53",
+   "version": {
+    "id": "q000263",
+    "question": "I'm a BS/MS student, and three lecture courses show as \"unused\" in my Degree Navigator: a 400-level physics quantum mechanics course (01:750, B+), a 400-level computer science course on operating systems (01:198, B-), and a 200-level math course (01:640, A). Which of these can I transfer to my MS?",
+    "answer": "Only the 400-level quantum mechanics course qualifies. Unused 400-level lecture courses from any department are accepted if they are relevant to ECE, and its B+ meets the grade rule. The CS course is ruled out by its grade, because grades of B- are not accepted. The math course is ruled out by its level, because 01:640 courses must be 300-level or above.",
+    "key_points": [
+     "The 400-level physics (quantum mechanics) course is eligible",
+     "The CS course is not eligible because B- grades are not accepted for transfer",
+     "The 200-level 01:640 math course is not eligible because math courses must be 300-level or above"
+    ],
+    "evidence": [
+     {
+      "page": 57,
+      "quote": "400-Level Courses: We accept all 400-level unused undergraduate credits from any department, provided they are relevant to electrical and computer engineering.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 57,
+      "quote": "Mathematics Courses: For the Department of Mathematics, courses coded as 01:640 that are 300-level or above qualify for transfer.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "have grades of B or above will be considered for transfer; grades of B- are not accepted.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "Appendix F.1"
+    ],
+    "topic": "BS/MS undergraduate credit transfer",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000263",
+     "answer": "Only the 400-level physics quantum mechanics course (B+) is potentially transferable. The 200-level math course is not, because math (640) courses must be 300-level or above. The operating systems course is a relevant 400-level lecture course, but its B- grade is not accepted for transfer (B or above is required). The physics course must still be relevant to ECE; confirm with the ECE Graduate Director. Transfers also require that the courses are unused in Degree Navigator and that you have completed 9 graduate credits at Rutgers with grades of B or higher.",
+     "pages": [
+      26,
+      27,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 400-level courses from any department are accepted if relevant to ECE, but gives no firm test of relevance for quantum mechanics. The B-minimum is in the general transfer policy. It is not restated in the BS/MS section, but it is stated to apply to all students. The course codes as written (01:750, 01:198) are the asker's."
+    },
+    "fact_checker": {
+     "id": "q000263",
+     "my_answer": "Only the 400-level physics quantum mechanics course (B+) can transfer, as long as it is relevant to ECE; the B- CS course fails the B-or-above grade rule, and the 200-level 01:640 math course fails the 300-level-or-above math rule.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The general rule that credits transfer only after 9 graduate credits at Rutgers with B or higher (p.26) is a timing condition, not a test of which course qualifies, so leaving it out does not make the answer wrong for this question. ECE relevance of quantum mechanics is a judgment call, but 750:501 Quantum Mechanics I appears as an EDCS restricted elective (p.42), and the answer already states the relevance condition."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000263",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Minor: whether the physics course counts as 'relevant to ECE' is a judgment call, though the handbook lists related physics courses elsewhere."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T22:49:53"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:53:35"
+  }
+ ],
+ "updated": "2026-12-12T22:53:35",
+ "reviews": {
+  "solver": {
+   "id": "q000263",
+   "answer": "Only the 400-level physics quantum mechanics course (B+) is potentially transferable. The 200-level math course is not, because math (640) courses must be 300-level or above. The operating systems course is a relevant 400-level lecture course, but its B- grade is not accepted for transfer (B or above is required). The physics course must still be relevant to ECE; confirm with the ECE Graduate Director. Transfers also require that the courses are unused in Degree Navigator and that you have completed 9 graduate credits at Rutgers with grades of B or higher.",
+   "pages": [
+    26,
+    27,
+    57
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says 400-level courses from any department are accepted if relevant to ECE, but gives no firm test of relevance for quantum mechanics. The B-minimum is in the general transfer policy. It is not restated in the BS/MS section, but it is stated to apply to all students. The course codes as written (01:750, 01:198) are the asker's."
+  },
+  "fact_checker": {
+   "id": "q000263",
+   "my_answer": "Only the 400-level physics quantum mechanics course (B+) can transfer, as long as it is relevant to ECE; the B- CS course fails the B-or-above grade rule, and the 200-level 01:640 math course fails the 300-level-or-above math rule.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The general rule that credits transfer only after 9 graduate credits at Rutgers with B or higher (p.26) is a timing condition, not a test of which course qualifies, so leaving it out does not make the answer wrong for this question. ECE relevance of quantum mechanics is a judgment call, but 750:501 Quantum Mechanics I appears as an EDCS restricted elective (p.42), and the answer already states the relevance condition."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000263",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "Minor: whether the physics course counts as 'relevant to ECE' is a judgment call, though the handbook lists related physics courses elsewhere."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS transfer of unused undergraduate credits",
+  "theme": "Which unused undergraduate lecture courses a BS/MS student can transfer to the MS, given the course level, department and grade rules.",
+  "tests": "Unused 400-level undergraduate courses from any department transfer if they are relevant to ECE. Math (01:640) courses must be 300-level or above. Transferred courses need a grade of B or better, and B- is not accepted.",
+  "skill": "apply multiple rules to several cases",
+  "text": "BS/MS transfer of unused undergraduate credits. Which unused undergraduate lecture courses a BS/MS student can transfer to the MS, given the course level, department and grade rules. Tests: Unused 400-level undergraduate courses from any department transfer if they are relevant to ECE. Math (01:640) courses must be 300-level or above. Transferred courses need a grade of B or better, and B- is not accepted. Skill: apply multiple rules to several cases."
+ },
+ "audit": {
+  "id": "q000263",
+  "my_answer": "Only the 400-level physics quantum mechanics course (B+) can transfer, assuming the program accepts it as relevant to ECE; unused 400-level lecture courses from any department are accepted on that condition. The CS operating systems course is excluded because the general transfer policy accepts only grades of B or above and explicitly rejects B-. The 200-level 01:640 math course is excluded because math courses must be 300-level or above.",
+  "pages": [
+   14,
+   26,
+   57
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

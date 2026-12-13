@@ -1,0 +1,343 @@
+{
+ "question": "Networking PhD student here. For my qualifying exam prerequisites I took 332:509, 332:543 and 332:544 and got A's in all three, plus a B in 332:546 Wireless Communication Technologies. For the math elective I got an A in 711:685 Special Topics in OR: Convex Analysis and Optimization. All are 3-credit courses, and on the 4.0 scale A = 4.0 and B = 3.0. Do I meet the coursework requirement?",
+ "answer": "Yes. All four courses are on the Networking core list. On that scale the core GPA is (4+4+4+3)/4 = 3.75, which meets the required collective GPA of at least 3.75. 711:685 is on the Networking mathematics elective list, and an A meets the B+ minimum.",
+ "key_points": [
+  "Yes, the coursework requirement is met",
+  "On the stated scale, the four core courses average exactly 3.75, which meets the 'at least 3.75' threshold",
+  "711:685 is an eligible Networking math elective, and an A satisfies the B+ minimum"
+ ],
+ "evidence": [
+  {
+   "page": 45,
+   "quote": "Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+   ]
+  },
+  {
+   "page": 45,
+   "quote": "332:546 Wireless Communication Technologies",
+   "found_pages": [
+    45
+   ]
+  },
+  {
+   "page": 45,
+   "quote": "711:685 Special Topics in Operations Research: Convex Analysis and Optimization",
+   "found_pages": [
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "Appendix C.2"
+ ],
+ "topic": "Networking qual GPA calculation",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Networking PhD student",
+ "id": "q000305",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T22:54:15",
+ "source": {
+  "focus_pages": [
+   43,
+   45
+  ]
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "focus pages 43-45",
+   "at": "2026-12-12T22:54:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T22:54:55",
+   "version": {
+    "id": "q000305",
+    "question": "Networking PhD student here. For my qualifying exam prerequisites I took 332:509, 332:543 and 332:544 and got A's in all three, plus a B in 332:546 Wireless Communication Technologies. For the math elective I got an A in 711:685 Special Topics in OR: Convex Analysis and Optimization. Do I meet the coursework requirement?",
+    "answer": "Yes. All four courses are on the Networking core list. With A = 4.0 and B = 3.0, the core GPA is (4+4+4+3)/4 = 3.75, which meets the required collective GPA of at least 3.75. 711:685 is on the Networking mathematics elective list, and an A meets the B+ minimum.",
+    "key_points": [
+     "Yes, the coursework requirement is met",
+     "The four core courses average exactly 3.75, which meets the 'at least 3.75' threshold",
+     "711:685 is an eligible Networking math elective, and an A satisfies the B+ minimum"
+    ],
+    "evidence": [
+     {
+      "page": 45,
+      "quote": "Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     },
+     {
+      "page": 45,
+      "quote": "332:546 Wireless Communication Technologies",
+      "found_pages": [
+       45
+      ]
+     },
+     {
+      "page": 45,
+      "quote": "711:685 Special Topics in Operations Research: Convex Analysis and Optimization",
+      "found_pages": [
+       45,
+       46,
+       47,
+       48,
+       49
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.2"
+    ],
+    "topic": "Networking qual GPA calculation",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "Networking PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000305",
+     "answer": "Yes, it appears so. 332:509, 543, 544 and 546 are all on the Networking core list. Your four core grades (A, A, A, B) average 3.75 if the courses carry equal credits and A=4.0, B=3.0. That meets the 'at least 3.75' threshold exactly. 711:685 is on the Networking restricted mathematics elective list, and an A satisfies the B+ minimum.",
+     "pages": [
+      19,
+      45
+     ],
+     "confidence": "medium",
+     "notes": "The result depends on the GPA being credit-weighted and exactly 3.75, so a different credit load or grade scale (e.g., any course with different credits) could change it. The handbook does not define how the combined GPA is computed. The Networking list spells the courses 'Communications Networks I/II' rather than 'Communication Networks'. Also, the handbook says Networking is a PhD-only area, which is consistent with your status."
+    },
+    "fact_checker": {
+     "id": "q000305",
+     "my_answer": "Yes, if a standard 4.0 scale and equal 3-credit courses are assumed: all four courses are Networking core (p.45), they average exactly 3.75, which meets 'at least 3.75', and an A in 711:685, a listed math elective, meets the B+ minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference states 'A = 4.0 and B = 3.0' as fact. The handbook never defines grade-point values or how the collective GPA is weighted. Because the result lands exactly on the 3.75 boundary, it depends on that outside assumption."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The 3.75 result also assumes the four courses carry equal credits. The handbook implies this ('12 credits (equivalent to 4 courses)', p.25) but does not state it for these courses."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the question to state the grading basis, e.g. add: '(all 3-credit courses; on the 4.0 scale A = 4.0, B = 3.0)'. Then change the answer's second sentence to 'On that scale the core GPA is (4+4+4+3)/4 = 3.75, which meets the required collective GPA of at least 3.75.' Keep everything else."
+    },
+    "quality": {
+     "id": "q000305",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The result depends on an A = 4.0 and B = 3.0 grade scale and equal credit weighting. The handbook does not define the grade-point scale, but this is standard at Rutgers and the reference answer states its assumption.",
+      "The course titles and numbers match the Networking core list, including the 'Communications Networks I/II' naming. 711:685 is on the Networking math list, so the answer is consistent with the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per fact_checker: the handbook never defines grade-point values or credit weighting, and the result sits exactly on the 3.75 boundary. The question now states the grading basis: all courses are 3 credits, A = 4.0 and B = 3.0. The answer's second sentence now applies 'that scale' instead of asserting grade values as handbook fact. The first key point now records the stated basis. I removed",
+   "at": "2026-12-12T22:55:06"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T22:55:21",
+   "version": {
+    "id": "q000305",
+    "question": "Networking PhD student here. For my qualifying exam prerequisites I took 332:509, 332:543 and 332:544 and got A's in all three, plus a B in 332:546 Wireless Communication Technologies. For the math elective I got an A in 711:685 Special Topics in OR: Convex Analysis and Optimization. All are 3-credit courses, and on the 4.0 scale A = 4.0 and B = 3.0. Do I meet the coursework requirement?",
+    "answer": "Yes. All four courses are on the Networking core list. On that scale the core GPA is (4+4+4+3)/4 = 3.75, which meets the required collective GPA of at least 3.75. 711:685 is on the Networking mathematics elective list, and an A meets the B+ minimum.",
+    "key_points": [
+     "Yes, the coursework requirement is met",
+     "On the stated scale, the four core courses average exactly 3.75, which meets the 'at least 3.75' threshold",
+     "711:685 is an eligible Networking math elective, and an A satisfies the B+ minimum"
+    ],
+    "evidence": [
+     {
+      "page": 45,
+      "quote": "Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     },
+     {
+      "page": 45,
+      "quote": "332:546 Wireless Communication Technologies",
+      "found_pages": [
+       45
+      ]
+     },
+     {
+      "page": 45,
+      "quote": "711:685 Special Topics in Operations Research: Convex Analysis and Optimization",
+      "found_pages": [
+       45,
+       46,
+       47,
+       48,
+       49
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.2"
+    ],
+    "topic": "Networking qual GPA calculation",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "Networking PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000305",
+     "answer": "Yes, on the numbers you gave, you meet the Networking coursework requirement. Networking requires 4 Core courses with a collective GPA of at least 3.75, plus 1 Mathematics Elective with a grade of B+ or higher. Your four courses (332:509, 543, 544 and 546) are all on the Networking core list. Their GPA is (4+4+4+3)/4 = 3.75, which is exactly at the threshold and satisfies 'at least 3.75'. 711:685 is on the Networking restricted mathematics elective list, and your A exceeds the B+ minimum. Because all four courses are 3 credits, weighting by credits gives the same result.",
+     "pages": [
+      18,
+      19,
+      45
+     ],
+     "confidence": "high",
+     "notes": "You are exactly at the threshold, so any rounding or a lower grade would change the outcome. The handbook does not say how the GPA is computed, but equal credits make weighting irrelevant. The handbook lists 332:543 and 332:544 as 'Communications Networks I/II' in Appendix C.2 but as 'Communication Networks' elsewhere, which is a naming inconsistency only. Section 4.1 asks that the prerequisites ideally be done within 3 semesters and no later than the end of the 5th semester. Separately, the exam eligibility application must show how the prerequisites were met."
+    },
+    "fact_checker": {
+     "id": "q000305",
+     "my_answer": "Yes: all four courses are on the C.2 Networking core list and average exactly (4+4+4+3)/4 = 3.75, which meets the 'at least 3.75' requirement, and 711:685 is on the Networking math elective list with an A above the B+ minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000305",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Content checks out against the handbook. 332:509, 543, 544 and 546 are all on the Networking core list. 711:685 is on the Networking math elective list. The core average is exactly 3.75, which meets the 'at least 3.75' threshold. An A satisfies the B+ minimum.",
+      "The question supplies the grade scale and credit weights, so it is self-contained and has one gradeable answer.",
+      "The exact 3.75 boundary makes it a useful edge case. It tests 'at least' versus 'greater than' and checks that the assistant does not misapply the rule.",
+      "The label 'numeric' is slightly off. The arithmetic is trivial and the real task is applying several rules (core-list membership, collective GPA, math elective grade) to reach a yes/no verdict. That is a scenario.",
+      "Minor key-point gap: the verdict depends on all four courses being on the Networking core list. The answer states this, but no key point covers it. Adding one would make the key points jointly sufficient."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T22:55:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T22:55:44"
+  }
+ ],
+ "updated": "2026-12-12T22:55:44",
+ "reviews": {
+  "solver": {
+   "id": "q000305",
+   "answer": "Yes, on the numbers you gave, you meet the Networking coursework requirement. Networking requires 4 Core courses with a collective GPA of at least 3.75, plus 1 Mathematics Elective with a grade of B+ or higher. Your four courses (332:509, 543, 544 and 546) are all on the Networking core list. Their GPA is (4+4+4+3)/4 = 3.75, which is exactly at the threshold and satisfies 'at least 3.75'. 711:685 is on the Networking restricted mathematics elective list, and your A exceeds the B+ minimum. Because all four courses are 3 credits, weighting by credits gives the same result.",
+   "pages": [
+    18,
+    19,
+    45
+   ],
+   "confidence": "high",
+   "notes": "You are exactly at the threshold, so any rounding or a lower grade would change the outcome. The handbook does not say how the GPA is computed, but equal credits make weighting irrelevant. The handbook lists 332:543 and 332:544 as 'Communications Networks I/II' in Appendix C.2 but as 'Communication Networks' elsewhere, which is a naming inconsistency only. Section 4.1 asks that the prerequisites ideally be done within 3 semesters and no later than the end of the 5th semester. Separately, the exam eligibility application must show how the prerequisites were met."
+  },
+  "fact_checker": {
+   "id": "q000305",
+   "my_answer": "Yes: all four courses are on the C.2 Networking core list and average exactly (4+4+4+3)/4 = 3.75, which meets the 'at least 3.75' requirement, and 711:685 is on the Networking math elective list with an A above the B+ minimum.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000305",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Content checks out against the handbook. 332:509, 543, 544 and 546 are all on the Networking core list. 711:685 is on the Networking math elective list. The core average is exactly 3.75, which meets the 'at least 3.75' threshold. An A satisfies the B+ minimum.",
+    "The question supplies the grade scale and credit weights, so it is self-contained and has one gradeable answer.",
+    "The exact 3.75 boundary makes it a useful edge case. It tests 'at least' versus 'greater than' and checks that the assistant does not misapply the rule.",
+    "The label 'numeric' is slightly off. The arithmetic is trivial and the real task is applying several rules (core-list membership, collective GPA, math elective grade) to reach a yes/no verdict. That is a scenario.",
+    "Minor key-point gap: the verdict depends on all four courses being on the Networking core list. The answer states this, but no key point covers it. Adding one would make the key points jointly sufficient."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam coursework GPA requirement",
+  "theme": "Whether a Networking PhD student's core and math elective grades meet the qualifying-exam coursework requirement.",
+  "tests": "The four Networking core courses (including 332:546) must have a collective GPA of at least 3.75. A GPA of exactly 3.75 meets the requirement. One mathematics elective is needed with a grade of B+ or better. 711:685 is on the Networking math elective list.",
+  "skill": "compute GPA and apply threshold",
+  "text": "PhD qualifying exam coursework GPA requirement. Whether a Networking PhD student's core and math elective grades meet the qualifying-exam coursework requirement. Tests: The four Networking core courses (including 332:546) must have a collective GPA of at least 3.75. A GPA of exactly 3.75 meets the requirement. One mathematics elective is needed with a grade of B+ or better. 711:685 is on the Networking math elective list. Skill: compute GPA and apply threshold."
+ },
+ "audit": {
+  "id": "q000305",
+  "my_answer": "Yes. 332:509, 332:543, 332:544 and 332:546 are all on the Networking core list (p. 45). On the stated scale the core GPA is (4+4+4+3)/4 = 3.75, which meets the \"at least 3.75\" requirement. 711:685 is on the Networking mathematics elective list, and an A exceeds the B+ minimum (p. 45; general rule p. 19).",
+  "pages": [
+   19,
+   45
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}
