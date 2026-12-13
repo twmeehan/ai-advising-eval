@@ -69,7 +69,7 @@ def main() -> None:
             return {"label": "incorrect", "rationale": "no response", "key_points_met": [], "contradictions": []}
         return agents.call_json("judge", P.JUDGE.format(
             question=q["question"], answer=q["answer"], response=resp,
-            key_points="\n".join(f"{i}. {k}" for i, k in enumerate(q["key_points"], 1))), system=P.NOVELTY_SYSTEM)
+            key_points="\n".join(f"{i}. {k}" for i, k in enumerate(q["key_points"], 1))), system=P.JUDGE_SYSTEM)
 
     results = [{"id": q["id"], "question_type": q["question_type"], "difficulty": q["difficulty"], **g}
                for q, g in zip(bench, pool.map(grade, bench))]

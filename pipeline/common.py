@@ -1,17 +1,15 @@
-"""Shared plumbing: paths, handbook access, quote verification, the `claude -p` agent backend,
-and a small TF-IDF similarity helper. Standard library only."""
+"""Shared plumbing: paths, handbook access, quote verification, and the `claude -p`
+agent backend. Standard library only."""
 from __future__ import annotations
 
 import hashlib
 import json
-import math
 import re
 import subprocess
 import tempfile
 import threading
 import time
 import unicodedata
-from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -71,42 +69,6 @@ def find_quote(quote: str) -> list[int]:
     start = [p for off, p in _DOC_OFFSETS if off <= i][-1]
     end = [p for off, p in _DOC_OFFSETS if off <= i + len(q) - 1][-1]
     return list(range(start, end + 1))
-
-
-# --------------------------------------------------------------------------- similarity
-
-_STOP = set("a an the of to in for on at by and or is are was be do does did i my me we you your it this that "
-            "with as can could would should will if how what when which who whom am have has had from than "
-            "then there their they them so but not no yes any all per into about".split())
-
-
-def tokens(s: str) -> list[str]:
-    w = [t for t in re.findall(r"[a-z0-9:+./-]+", s.lower()) if t not in _STOP]
-    return w + [f"{a}_{b}" for a, b in zip(w, w[1:])]
-
-
-class TfIdf:
-    def __init__(self, docs: dict[str, str]):
-        self.tf = {k: Counter(tokens(v)) for k, v in docs.items()}
-        df = Counter(t for c in self.tf.values() for t in c)
-        n = max(len(docs), 1)
-        self.idf = {t: math.log((1 + n) / (1 + d)) + 1 for t, d in df.items()}
-        self.vec = {k: self._weigh(c) for k, c in self.tf.items()}
-
-    def _weigh(self, c: Counter) -> dict[str, float]:
-        v = {t: (1 + math.log(f)) * self.idf.get(t, 1.0) for t, f in c.items()}
-        nrm = math.sqrt(sum(x * x for x in v.values())) or 1.0
-        return {t: x / nrm for t, x in v.items()}
-
-    def nearest(self, key: str, k: int, exclude: set[str] = frozenset()) -> list[tuple[str, float]]:
-        a = self.vec[key]
-        sims = []
-        for other, b in self.vec.items():
-            if other == key or other in exclude:
-                continue
-            small, big = (a, b) if len(a) < len(b) else (b, a)
-            sims.append((other, sum(x * big.get(t, 0.0) for t, x in small.items())))
-        return sorted(sims, key=lambda x: -x[1])[:k]
 
 
 # --------------------------------------------------------------------------- agent backend

@@ -20,56 +20,6 @@ QUESTION_TYPES = """- direct: looks up one policy fact, phrased the way a studen
 - numeric: requires counting or arithmetic on top of handbook rules (credits remaining, latest possible date, maximum allowed, ...).
 - unanswerable: a plausible advising question that the handbook does NOT answer or explicitly defers elsewhere. The reference answer must say that the handbook does not specify it and name the office/website/document the handbook points to (if any). These test whether the assistant hallucinates."""
 
-GENERATOR = """ROLE: Question Generator.
-
-Write {n} new candidate benchmark items (question + reference answer) grounded in the handbook.
-Focus area for this batch: **{bucket_name}** — handbook pages {pages}. The primary evidence for every
-item must come from those pages; multi_hop items should additionally draw on other parts of the handbook.
-
-What makes a good item
-- It is something a real student, applicant or faculty advisor would ask an AI advising assistant. Write most
-  questions in a natural first-person voice with the concrete details needed to answer them; vary the phrasing,
-  length and persona. Never mention "the handbook", section numbers or page numbers in the question.
-- It has exactly one defensible answer that follows from the handbook alone. If two careful readers could
-  reach different answers, or the relevant passages are in tension with each other, do not write the item.
-- It is self-contained: every fact about the asker's situation that the answer depends on is in the question.
-- The reference answer is correct, complete and concise. It contains nothing that is not in the handbook, and
-  it includes every condition or exception that changes the answer for this asker.
-- key_points are the minimal set of facts a grader will require. Each must be atomic and checkable. Do not
-  add nice-to-have detail.
-- evidence quotes are copied character-for-character from the handbook (they are machine-verified) and
-  together are sufficient to justify the answer. Give the page each quote is on.
-- It is pointed: it asks for a verdict, a number, a deadline, a named form/office, or a short specific list.
-  Avoid open-ended questions ("what do I need to know/do about X?", "what are the rules for X?") — they have no
-  crisp reference answer. The answer addresses exactly what was asked and nothing more: no background, no
-  neighbouring policies, no general eligibility recaps the asker did not ask about.
-- No trivia: do not ask for URLs, phone numbers, room numbers, e-mail addresses, or lists of faculty names.
-- Prefer questions where a plausible wrong answer exists (a nearby number, a rule for a different student
-  group, an exception that is easy to miss). These are the questions that discriminate between systems.
-
-Question types
-{types}
-
-Aim for roughly this mix within the batch (skip a type if the material does not support it well):
-{mix}
-Difficulty: about 30% easy, 45% medium, 25% hard. "hard" means multiple rules/exceptions or careful reading,
-not obscurity.
-
-Do not duplicate existing questions
-A previous benchmark already covers the questions listed under OLD QUESTIONS, and this pipeline has already
-produced the items under EXISTING ITEMS IN THIS AREA. A new item must not test the same fact with the same
-answer as any of them, even reworded or wrapped in a scenario. Look for facts, exceptions, interactions
-and situations those lists have not touched.{rejected_note}
-
-OLD QUESTIONS
-{old}
-
-EXISTING ITEMS IN THIS AREA
-{existing}
-
-Output: a JSON array of exactly {n} objects with this schema, inside <json></json> tags and nothing else after it.
-{schema}"""
-
 SOLVER = """ROLE: Blind Solver.
 
 You are an expert graduate-program advisor. Answer each question below using ONLY the handbook. You have not
@@ -185,60 +135,7 @@ or {{"id": "<same id>", "drop": true, "reason": "..."}}
 Item schema:
 {schema}"""
 
-NOVELTY_SYSTEM = "You are a meticulous reviewer of evaluation datasets. Follow the task instructions exactly and reply in the requested format."
-
-NOVELTY = """ROLE: Novelty Reviewer.
-
-You guard a benchmark against duplicates. OLD QUESTIONS is a previously used evaluation set; the new
-benchmark must not match it too closely. Each CANDIDATE comes with its nearest neighbours among items already
-in the new pool (and among other candidates still pending).
-
-Mark a candidate "duplicate" if it tests the same underlying fact or rule, with the same answer, as an old
-question or a pool item — even if it is reworded, asked by a different persona, or wrapped in a thin
-scenario. Test: could someone who knows only that one existing question and its answer fully answer the
-candidate? If yes, it is a duplicate.
-
-Mark it "novel" if answering it needs at least one material fact, exception or reasoning step that the
-closest existing question does not cover. Sharing a topic, or sharing one fact among several that are needed,
-is acceptable.
-
-When two pending candidates duplicate each other, mark the weaker one as duplicate of the other (never both).
-
-OLD QUESTIONS
-{old}
-
-CANDIDATES
-{candidates}
-
-Output a JSON array inside <json></json> tags, one object per candidate:
-{{"id": "...", "closest_id": "id of the most similar old/pool/pending question, or null",
-  "overlap": "what the two share and what the candidate adds", "verdict": "novel|duplicate"}}"""
-
-AUDITOR = """ROLE: Final Auditor.
-
-These items have passed generation, blind solving, fact-checking, quality review and de-duplication. You are
-the last independent check before they are published as a benchmark with authoritative reference answers.
-Assume nothing: earlier reviewers may have shared a blind spot.
-
-For each item:
-1. Read only the question first and work out the answer from the handbook yourself, noting the pages.
-2. Then compare with the reference answer and each key point. Every claim must be supported by the handbook;
-   every condition that changes the answer for this asker must be present; arithmetic must be right.
-3. Actively look for a passage elsewhere in the handbook that would make a careful expert answer differently,
-   and for a second reasonable reading of the question. Either one is a failure.
-4. Confirm the key points are what a grader should require — none wrong, none beyond the question's scope.
-
-Verdicts
-- "pass": publishable exactly as is.
-- "fix": substantively right but something specific must change (say exactly what).
-- "fail": wrong, ambiguous, or dependent on inconsistent handbook text.
-
-ITEMS
-{items}
-
-Output a JSON array inside <json></json> tags, one object per item:
-{{"id": "...", "my_answer": "...", "pages": [..], "problems": ["..."], "verdict": "pass|fix|fail",
-  "fix": "precise instructions if verdict is fix, else empty string"}}"""
+JUDGE_SYSTEM = "You are a meticulous reviewer of evaluation datasets. Follow the task instructions exactly and reply in the requested format."
 
 JUDGE = """You are grading an AI academic-advising assistant against a reference answer that has been verified
 against the official handbook.
@@ -268,10 +165,6 @@ points conveyed and no contradiction; "incorrect" = no key point conveyed, or an
 Output inside <json></json> tags:
 {{"key_points_met": [true, false, ...], "contradictions": ["..."], "label": "correct|partial|incorrect", "rationale": "one sentence"}}"""
 
-
-# ---------------------------------------------------------------------------------------------------
-# Prompts for the big bank / final bank pipeline (pipeline/flow.py). The solver, fact-checker, quality
-# reviewer and reviser prompts above are shared with it.
 
 GENERATOR_BANK = """ROLE: Question Generator.
 

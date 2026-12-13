@@ -61,7 +61,7 @@ handbook sits in a shared system prompt so it is prompt-cached. Models per seat 
 ## Run it
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt      # once; only needed for PDF handling
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt      # once; only needed to read the PDF
 .venv/bin/python scripts/extract_handbook.py                             # once; PDF -> data/handbook.txt
 ```
 
@@ -95,10 +95,10 @@ data/                 extracted handbook text
 bank/                 the big bank and the final bank (created on the first run)
 ```
 
-## Preliminary version
+## Earlier benchmark
 
-Before the banks, a one-off run produced a fixed 100-question benchmark with a quota per handbook area, a
-novelty reviewer and a final auditor that could send items back for fixes. That code (`pipeline/run.py`),
-its output (`benchmark/`, `runs/v1/`), the earlier question list it screened against
-(`data/old_questions.jsonl`) and the baseline results (`runs/eval/`) are kept for reference and are not
-used by the pipeline above. See `benchmark/REPORT.md`.
+`benchmark/` holds a fixed 100-question set from a preliminary, one-off version of this pipeline, and
+`runs/eval/` holds the results of running three systems over it (see `benchmark/REPORT.md`). They are what
+`pipeline/evaluate.py`, `scripts/run_set11.py` and `scripts/run_site.py` use by default until a benchmark
+is published from the final bank. The preliminary pipeline itself and its run records are in the first
+commit of this repository.
