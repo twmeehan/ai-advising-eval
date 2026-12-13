@@ -29,7 +29,7 @@ whatever was part-way through.
 ## Pipeline
 
 ```
- Idea Scout (haiku) ─► ideas scored against the bank's labels ─► the most novel half go to the Generator
+ Idea Scout (haiku) ─► ideas scored against the bank's labels ─► the most novel third go to the Generator
 
  Generator ─► quote check ─► Blind Solver ─► Fact-Checker ─┐
   (sonnet)       (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Final Auditor
@@ -43,7 +43,7 @@ whatever was part-way through.
 
 | Agent | What it does |
 |---|---|
-| **Idea Scout** | Before each batch, reads the labels of everything already in the bank and proposes twice as many ideas as questions wanted: things the bank does not test yet, including combinations of rules. Ideas only, no questions or answers. Each idea is embedded and scored against the existing labels, and the most novel half are kept. One pass, no retries; the scores are logged to `bank/ideas.jsonl` and shown in the UI's Ideas tab, where a rising average means the bank is filling up. |
+| **Idea Scout** | Before each batch, reads the labels of everything already in the bank and proposes three times as many ideas as questions wanted: things the bank does not test yet, including combinations of rules. Ideas only, no questions or answers. Each idea is embedded and scored against the existing labels, and the most novel third are kept. One pass, no retries; the scores are logged to `bank/ideas.jsonl` and shown in the UI's Ideas tab, where a rising average means the bank is filling up. |
 | **Generator** | Writes one question per scouted idea, with reference answer, key points and handbook quotes, and is shown the existing questions closest to its ideas. If the scout or the embedding model is unavailable, it is instead pointed at the handbook pages with the fewest questions. |
 | **Quote check** (code) | Every evidence quote must appear verbatim in the handbook; page numbers are corrected automatically, missing quotes force a revision. |
 | **Blind Solver** | Answers each question from the handbook without the reference answer, as an independent second answer. |

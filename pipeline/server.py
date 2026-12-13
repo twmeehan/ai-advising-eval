@@ -171,6 +171,8 @@ def make_handler(app: App, port: int):
                 except OSError:
                     lines = []
                 rounds = [json.loads(x) for x in lines[-40:] if x.strip()]
+                for r in rounds:
+                    r["n_ideas"] = len(r.get("ideas") or [])
                 for r in rounds[:-1]:
                     r.pop("ideas", None)        # only the latest round's ideas are listed
                 return self.send(200, rounds)

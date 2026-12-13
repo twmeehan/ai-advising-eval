@@ -52,7 +52,7 @@ MODELS = {
     "labeler": "sonnet",
     "auditor": "opus",
 }
-IDEAS_PER_QUESTION = 2     # the scout proposes this many ideas for every question wanted; the most novel are kept
+IDEAS_PER_QUESTION = 3     # the scout proposes this many ideas for every question wanted; the most novel are kept
 IDEAS_PER_SCOUT_CALL = 32
 LABELS_SHOWN_TO_SCOUT = 1200
 TYPE_MIX = [("scenario", .34), ("direct", .18), ("multi_hop", .16), ("procedural", .14), ("numeric", .10), ("unanswerable", .08)]
@@ -177,7 +177,7 @@ class Flow:
             return {"batch": 0, "asked": {}}
 
     def scout(self, want: int) -> list[dict] | None:
-        """Ask the idea scout for twice as many ideas as questions wanted, score each against the labels
+        """Ask the idea scout for three times as many ideas as questions wanted, score each against the labels
         already in the bank, and return the `want` most novel. One pass, no retries: if ideas come back
         close to the bank, that is the signal the bank is filling up. Returns None if it cannot be done
         (no embedding model, scout failed), and the generator then falls back to page coverage."""
