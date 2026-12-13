@@ -50,9 +50,12 @@ whatever was part-way through.
 | **Labeler** | Describes what a passed question really tests (category, theme, the rule tested, the skill needed). The text is stored with the question to be embedded later for similarity. Labels are free-form, not a fixed list. In the same call it marks each key point `required` or `optional` (stored as `key_point_roles`): a response earns credit by conveying every required point; optional points matter only if the response contradicts them. |
 | **Final Auditor** | A different model solves the question first, then compares. It passes it into the final bank, fails it, or, when unsure, sends it to you. |
 
-There is deliberately no duplicate screen. Overlapping questions are allowed into the final bank; when a
-benchmark is published from it, the labels are what similarity will be measured on. Publishing a
-benchmark is not built yet.
+There is deliberately no duplicate screen. Overlapping questions are allowed into the final bank.
+Instead, `pipeline/similarity.py` embeds each label with a local model (Ollama, `bge-m3`) and scores every
+pair of final-bank questions from 0 to 1 (`bank/similarity.json`). It runs at the end of each pipeline run
+when Ollama is running, or by hand with `python -m pipeline.similarity`. The UI's Similarity tab shows the
+closest pairs and how many questions would stay distinct at a chosen threshold. Nothing is removed;
+publishing a benchmark from the final bank is not built yet.
 
 Agents are one-shot, tool-less `claude -p` calls (no API key needed; uses the Claude Code login). The
 handbook sits in a shared system prompt so it is prompt-cached. Models per seat are at the top of
@@ -87,6 +90,7 @@ The demo mode writes to `bank_demo/`, never to `bank/`.
 ```
 pipeline/flow.py      the pipeline
 pipeline/bank.py      the two banks on disk
+pipeline/similarity.py  label embeddings and pairwise similarity for the final bank
 pipeline/server.py    web UI server (standard library)      pipeline/ui.html   the page
 pipeline/prompts.py   agent instructions                    pipeline/common.py handbook text, quote check, agent calls
 scripts/              handbook extraction (PDF -> text)

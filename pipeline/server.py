@@ -156,6 +156,11 @@ def make_handler(app: App, port: int):
                 return self.send(200, app.rows())
             if path == "/api/final":
                 return self.send(200, app.bank.final_items())
+            if path == "/api/similarity":
+                try:
+                    return self.send(200, (app.bank.root / "similarity.json").read_bytes())
+                except OSError:
+                    return self.send(200, {})
             if path == "/api/queue":
                 return self.send(200, app.queue())
             if path.startswith("/api/item/"):

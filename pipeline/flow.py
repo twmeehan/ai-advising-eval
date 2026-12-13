@@ -407,6 +407,10 @@ class Flow:
                 got = self.generate(new - self.made)
                 self.made += got
                 misses = 0 if got else misses + 1
+            if not isinstance(self.agents, FakeAgents):
+                from .similarity import refresh_quietly
+                self.set_stage("measuring similarity")
+                log(refresh_quietly(self.bank))
             log(f"finished: {self.status()}")
             self.bank.event("pipeline", f"run finished: {self.status()}")
         finally:

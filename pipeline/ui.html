@@ -235,11 +235,11 @@ function paint(){
 }
 
 // ---- tabs ---------------------------------------------------------------------------------------
-let tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
+let sim = {}, simT = 0.90, tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
 function paintTabs(){
   const c = S.counts, total = Object.values(c).reduce((a,b)=>a+b,0);
   const t = (id, name, n, hot) => `<button class="tab${tab===id?" sel":""}" data-t="${id}">${name}${n===null?"":`<span class="c${hot?" hot":""}">${n}</span>`}</button>`;
-  const html = t("review","Needs your review",c.needs_human,c.needs_human>0) + t("big","Big bank",total) + t("final","Final bank",c.final) + t("activity","Activity",null) + t("usage","Usage",null);
+  const html = t("review","Needs your review",c.needs_human,c.needs_human>0) + t("big","Big bank",total) + t("final","Final bank",c.final) + t("similarity","Similarity",null) + t("activity","Activity",null) + t("usage","Usage",null);
   if (html === tabsHtml) return;   // do not rebuild buttons that may be mid-click
   $("#tabs").innerHTML = tabsHtml = html;
   $("#tabs").querySelectorAll(".tab").forEach(b => b.onclick = () => show(b.dataset.t));
@@ -255,6 +255,7 @@ async function refresh(){
   if (tab === "final")  { fin = await api("/api/final"); renderFinal(); }
   if (tab === "activity") renderActivity();
   if (tab === "usage") renderUsage();
+  if (tab === "similarity") { [sim, fin] = await Promise.all([api("/api/similarity"), api("/api/final")]); renderSimilarity(); }
 }
 
 const kp = (xs, roles) => `<ul>${(xs||[]).map((k,i) => `<li>${roles && roles[i] ? tag(roles[i]==="required"?"pass":"", roles[i]) + " " : ""}${esc(k)}</li>`).join("")}</ul>`;
@@ -322,6 +323,39 @@ function renderActivity(){
   $("#view").innerHTML = `<div class="feed">${evs.length ? evs.map(e => `<div class="ev"><span class="t">${esc(e.t.slice(11))}</span><span class="r">${esc(ROLE[e.role]||e.role)}</span><span>${esc(e.msg)}</span></div>`).join("") : `<div class="empty">Nothing has happened yet.</div>`}</div>`;
 }
 
+// ---- similarity ---------------------------------------------------------------------------------
+// How many questions are left if, of every pair scoring at or above the threshold, only one is kept.
+function distinctAt(t){
+  const near = {};
+  (sim.pairs || []).forEach(([a,b,s]) => { if (s >= t) { (near[a] = near[a] || []).push(b); (near[b] = near[b] || []).push(a); } });
+  const kept = new Set();
+  fin.map(q => q.id).sort().forEach(id => { if (!(near[id] || []).some(n => kept.has(n))) kept.add(id); });
+  return kept.size;
+}
+function renderSimilarity(){
+  if (!sim.pairs) { $("#view").innerHTML = `<div class="tablewrap"><div class="empty">No similarity scores yet. They are computed at the end of each run when Ollama is running, or with <span class="mono">python -m pipeline.similarity</span>.</div></div>`; return; }
+  $("#view").innerHTML = `<div class="bar"><span>Treat two questions as too similar at</span>
+      <input id="simT" type="range" min="${sim.pair_floor}" max="1" step="0.01" value="${simT}" style="width:260px">
+      <b id="simV" style="font-variant-numeric:tabular-nums"></b><span id="simSum" class="pill"></span>
+      <span class="spacer"></span><span class="mono">${esc(sim.model)} on the labels · ${esc((sim.updated||"").replace("T"," "))}</span></div>
+    <div class="tablewrap" id="simTable"></div>
+    <p style="color:var(--muted);font-size:12px;margin:10px 4px">Scores compare what the labeler says each question tests, from 0 (unrelated) to 1 (the same). Nothing is removed from the final bank; this only shows what a threshold would do.</p>`;
+  const q = Object.fromEntries(fin.map(x => [x.id, x.question]));
+  const draw = () => {
+    const pairs = sim.pairs.filter(p => p[2] >= simT), left = distinctAt(simT);
+    $("#simV").textContent = simT.toFixed(2);
+    $("#simSum").textContent = `${pairs.length} pairs at or above · ${left} of ${fin.length} questions stay distinct`;
+    $("#simTable").innerHTML = pairs.length ? `<table><thead><tr><th>Score</th><th>Question</th><th>Similar to</th></tr></thead><tbody>${
+      pairs.slice(0,300).map(([a,b,s]) => `<tr style="cursor:default"><td><b>${s.toFixed(3)}</b></td>
+        <td class="q open" data-id="${esc(a)}" style="cursor:pointer"><span class="mono">${esc(a)}</span><br>${esc(q[a]||"")}</td>
+        <td class="q open" data-id="${esc(b)}" style="cursor:pointer"><span class="mono">${esc(b)}</span><br>${esc(q[b]||"")}</td></tr>`).join("")
+    }</tbody></table>${pairs.length > 300 ? `<div class="empty">Showing the 300 most similar of ${pairs.length} pairs.</div>` : ""}` : `<div class="empty">No pairs score this high.</div>`;
+    document.querySelectorAll("td.open").forEach(td => td.onclick = () => openItem(td.dataset.id));
+  };
+  $("#simT").oninput = e => { simT = parseFloat(e.target.value); draw(); };
+  draw();
+}
+
 const NAMES = {generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
 const num = n => Math.round(n).toLocaleString();
 function renderUsage(){
@@ -345,6 +379,9 @@ async function openItem(id){
   const it = await api("/api/item/"+encodeURIComponent(id));
   if (it.error) return;
   const r = it.reviews || {}, a = it.audit, l = it.label, h = it.human;
+  if (!sim.nearest) sim = await api("/api/similarity");
+  if (!fin.length) fin = await api("/api/final");
+  const near = (sim.nearest || {})[it.id] || [], nq = Object.fromEntries(fin.map(x => [x.id, x.question]));
   const verdict = (name, v, body) => v ? `<div class="box" style="margin-top:8px"><div class="lbl">${name} ${tag(v.verdict||"", v.verdict||"")}</div>${body}</div>` : "";
   $("#drawer").innerHTML = `<button class="close" aria-label="Close">×</button>
     <div class="meta"><span class="mono">${esc(it.id)}</span>${tag(it.status)}${tag("", it.question_type.replace("_"," "))}${tag("", it.difficulty)}<span class="mono">${esc(it.persona)}</span></div>
@@ -359,10 +396,13 @@ async function openItem(id){
       ${verdict("Final Auditor", a, a ? esc(a.my_answer||"") + kp(a.problems) + esc(a.for_reviewer||"") : "")}
       ${h ? `<div class="box" style="margin-top:8px"><div class="lbl">Your review ${tag(h.decision==="approve"?"pass":"fail", h.decision==="approve"?"approved":"rejected")}</div>${esc(h.note||"")}</div>` : ""}
     </section>
+    ${near.length ? `<section><div class="lbl">Most similar questions in the final bank</div><div class="box">${near.map(([id,s]) =>
+      `<div style="margin:3px 0"><b>${s.toFixed(3)}</b> <a href="#" class="mono nearlink" data-id="${esc(id)}">${esc(id)}</a> ${esc(nq[id]||"")}</div>`).join("")}</div></section>` : ""}
     <section><div class="lbl">History</div><div class="hist">${it.history.map(e => `<div><b>${esc(STATUS[e.event]||e.event)}</b> <span class="mono">${esc((e.at||"").replace("T"," "))}</span><br>${esc(e.why||"")}${
       e.version && e.version.question !== it.question ? `<br><span style="color:var(--muted)">Earlier wording: ${esc(e.version.question)}</span>` : ""}</div>`).join("")}</div></section>`;
   $("#drawer").classList.add("open"); $("#veil").classList.add("open");
   $("#drawer .close").onclick = closeItem;
+  document.querySelectorAll(".nearlink").forEach(a => a.onclick = e => { e.preventDefault(); openItem(a.dataset.id); });
 }
 function closeItem(){ $("#drawer").classList.remove("open"); $("#veil").classList.remove("open"); }
 $("#veil").onclick = closeItem;
