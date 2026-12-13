@@ -30,8 +30,6 @@ MODEL = "bge-m3"
 OLLAMA = "http://127.0.0.1:11434"
 PAIR_FLOOR = 0.70      # pairs scoring below this are not stored
 NEAREST = 5            # neighbours kept per question
-DENSITY_K = 10         # an idea's density is its average similarity to this many closest questions
-DENSITY_RADIUS = 0.75  # "nearby" counts the questions at least this similar to an idea
 
 
 def label_text(label: dict) -> str:
@@ -92,24 +90,16 @@ def vectors(bank: Bank, texts: dict[str, str], model: str = MODEL) -> tuple[dict
 def rank_ideas(idea_vecs: list[list[float]], bank_ids: list[str], bank_vecs: list[list[float]]) -> list[dict]:
     """Score each idea against the bank and order the ideas from most to least novel.
 
-    Two measures, both 0 to 1 and lower is better:
-      bank_sim  similarity to the single closest existing question (is this idea already asked?)
-      density   average similarity to the DENSITY_K closest existing questions (how crowded is the area?)
-    `nearby` counts the existing questions scoring DENSITY_RADIUS or more, as a readable form of density.
-    An idea's score is the average of bank_sim and density. The order is greedy: each next pick is the idea
-    with the lowest score that is also not close to an idea already picked, so that two copies of the same
+    bank_sim is the idea's similarity to the closest existing question. The order is greedy: each next pick
+    is the idea least similar to both the bank and the ideas already picked, so that two copies of the same
     fresh idea do not both land at the top. Returns one dict per idea, in the ideas' original order."""
     to_bank = _dots(idea_vecs, bank_vecs)
     among = _dots(idea_vecs, idea_vecs)
     out = []
     for row in to_bank:
-        near = sorted(((s, bank_ids[j]) for j, s in enumerate(row)), reverse=True)[:DENSITY_K]
-        best = near[0][0] if near else 0.0
-        density = sum(s for s, _ in near) / len(near) if near else 0.0
-        out.append({"bank_sim": round(best, 4), "density": round(density, 4),
-                    "nearby": sum(s >= DENSITY_RADIUS for s in row), "score": round((best + density) / 2, 4),
-                    "nearest": [[q, round(s, 4)] for s, q in near[:3]]})
-    worst = [o["score"] for o in out]             # the idea's score, or its similarity to anything picked so far
+        near = sorted(((s, bank_ids[j]) for j, s in enumerate(row)), reverse=True)[:3]
+        out.append({"bank_sim": round(near[0][0], 4) if near else 0.0, "nearest": [[q, round(s, 4)] for s, q in near]})
+    worst = [o["bank_sim"] for o in out]          # similarity to the bank or to anything picked so far
     left = set(range(len(out)))
     for rank in range(1, len(out) + 1):
         i = min(left, key=lambda k: (worst[k], k))
