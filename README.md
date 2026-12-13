@@ -64,12 +64,16 @@ the bank.
 
 The UI's Publish tab (`pipeline/publish.py`) builds a fixed benchmark from the final bank:
 
-1. Choose a similarity threshold. One question from every pair scoring at or above it is set aside.
-2. A Sonnet agent is shown the set-aside pairs as examples, looks for more pairs like them among the
-   remaining questions, and may put back set-aside questions it judges different enough.
-3. The remaining questions are listed most-unique first. Tick the top N automatically, then tick or untick
-   by hand (set-aside questions can be ticked back in too).
-4. Publish writes the ticked questions to `benchmark/vN/` (`benchmark.jsonl`, `benchmark.json`,
+1. Hard cutoff (slider). One question from every pair scoring at or above it is set aside.
+2. A Sonnet agent reads the set-aside pairs and puts back any question that is different enough after all.
+3. Grouping (slider, default 0.77). What is left is grouped by complete-linkage hierarchical clustering, so
+   a group holds questions on the same thing, including the same question with different inputs.
+4. Per group (slider, default 2). For each group of two or more the agent decides how many questions the
+   benchmark needs, from 1 up to N: one when they all come down to the same answer, more when they really
+   differ. The rest are set aside.
+5. The remaining questions are listed by group or most-unique first. Tick the top N automatically, then
+   tick or untick by hand (set-aside questions can be ticked back in too).
+6. Publish writes the ticked questions to `benchmark/vN/` (`benchmark.jsonl`, `benchmark.json`,
    `manifest.json`). Each key point carries its `required` / `optional` role. The final bank is unchanged.
 
 Agents are one-shot, tool-less `claude -p` calls (no API key needed; uses the Claude Code login). A seat whose

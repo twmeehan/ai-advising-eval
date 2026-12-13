@@ -238,7 +238,7 @@ function paint(){
 }
 
 // ---- tabs ---------------------------------------------------------------------------------------
-let pub = {}, pubLoaded = false, pubT = 0.90, ideaRounds = [], sim = {}, simT = 0.90, tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
+let pub = {}, pubLoaded = false, pubT = 0.90, pubG = 0.77, pubN = 2, pubSort = "group", ideaRounds = [], sim = {}, simT = 0.90, tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
 function paintTabs(){
   const c = S.counts, total = Object.values(c).reduce((a,b)=>a+b,0);
   const t = (id, name, n, hot) => `<button class="tab${tab===id?" sel":""}" data-t="${id}">${name}${n===null?"":`<span class="c${hot?" hot":""}">${n}</span>`}</button>`;
@@ -334,59 +334,71 @@ function renderActivity(){
 
 // ---- publish --------------------------------------------------------------------------------------
 async function pubPreview(){
-  const r = await api("/api/publish/preview?t=" + pubT);
-  if ($("#pubPrev")) $("#pubPrev").textContent = r.error ? r.error : `${r.set_aside} of ${r.questions} questions would be set aside, leaving ${r.remaining}`;
+  const r = await api(`/api/publish/preview?t=${pubT}&g=${pubG}&n=${pubN}`);
+  if ($("#pubPrev")) $("#pubPrev").textContent = r.error ? r.error :
+    `By the scores alone: ${r.set_aside} of ${r.questions} set aside by the cutoff · ${r.groups} groups (largest ${r.largest}), ${r.groups_multi} with two or more for the reviewer · between ${r.remaining_min} and ${r.remaining_max} would remain`;
 }
 function renderPublish(){
   const d = pub.draft, q = Object.fromEntries(fin.map(x => [x.id, x]));
-  const past = (pub.published||[]).length ? `<div class="lbl" style="margin:18px 4px 8px">Published benchmarks</div><div class="tablewrap"><table><thead><tr><th>Version</th><th>Published</th><th>Questions</th><th>Threshold</th><th>Folder</th></tr></thead><tbody>${
+  const past = (pub.published||[]).length ? `<div class="lbl" style="margin:18px 4px 8px">Published benchmarks</div><div class="tablewrap"><table><thead><tr><th>Version</th><th>Published</th><th>Questions</th><th>Cutoff</th><th>Folder</th></tr></thead><tbody>${
     pub.published.slice().reverse().map(m => `<tr style="cursor:default"><td><b>${esc(m.version)}</b></td><td class="mono">${esc((m.published||"").replace("T"," ").slice(0,16))}</td><td>${m.questions}</td><td>${m.similarity_threshold.toFixed(2)}</td><td class="mono">${esc(m.path)}</td></tr>`).join("")}</tbody></table></div>` : "";
-  const step1 = `<div class="box" style="margin-bottom:12px"><div class="lbl">Step 1 · Set aside questions that are too similar</div>
-      <div class="bar" style="margin:8px 0 0"><span>Treat two questions as too similar at</span>
-      <input id="pubT" type="range" min="0.6" max="1" step="0.01" value="${pubT}" style="width:240px"><b id="pubV" style="font-variant-numeric:tabular-nums">${pubT.toFixed(2)}</b>
-      <span id="pubPrev" class="pill"></span><span class="spacer"></span>
-      <button class="btn primary" id="pubGo" ${d && d.status==="reviewing" ? "disabled" : ""}>${d ? "Start over at this threshold" : "Set aside and review"}</button></div>
-      <p style="color:var(--muted);font-size:12px;margin:8px 0 0">The button sets aside one question from each too-similar pair, then a Sonnet agent looks for similar pairs the scores missed and may put some back. Nothing in the final bank changes.</p></div>`;
+  const sl = (id, label, min, max, step, val, show) => `<div class="bar" style="margin:8px 0 0"><span style="width:440px">${label}</span>
+      <input id="${id}" type="range" min="${min}" max="${max}" step="${step}" value="${val}" style="width:240px"><b id="${id}V" style="font-variant-numeric:tabular-nums">${show}</b></div>`;
+  const step1 = `<div class="box" style="margin-bottom:12px"><div class="lbl">Step 1 · Thin out similar questions</div>
+      ${sl("pubT", "Hard cutoff: set aside one of any pair scoring at least", 0.6, 1, 0.01, pubT, pubT.toFixed(2))}
+      ${sl("pubG", "Grouping: put questions in the same group at", 0.5, 0.95, 0.01, pubG, pubG.toFixed(2))}
+      ${sl("pubN", "Keep at most this many questions per group (the reviewer decides how many)", 1, 6, 1, pubN, pubN)}
+      <div class="bar" style="margin:10px 0 0"><span id="pubPrev" class="pill"></span><span class="spacer"></span>
+      <button class="btn primary" id="pubGo" ${d && d.status==="reviewing" ? "disabled" : ""}>${d ? "Start over with these settings" : "Set aside and review"}</button></div>
+      <p style="color:var(--muted);font-size:12px;margin:8px 0 0">The button applies the cutoff, has a Sonnet agent put back any set-aside question that is different enough after all, groups what is left, and has the agent decide how many questions each group needs (one if they all come down to the same answer, more if they really differ, never above the limit). Nothing in the final bank changes.</p></div>`;
   let body = "";
-  if (d && d.status === "reviewing") body = `<div class="tablewrap"><div class="empty">The similarity reviewer is reading ${Object.keys(d.items).length} questions at threshold ${d.threshold.toFixed(2)}. This usually takes a few minutes…</div></div>`;
+  if (d && d.status === "reviewing") body = `<div class="tablewrap"><div class="empty">The similarity reviewer is ${esc(d.stage || "working")} (${Object.keys(d.items).length} questions, cutoff ${d.threshold.toFixed(2)}, grouping ${d.group_threshold.toFixed(2)}). This usually takes a few minutes…</div></div>`;
   else if (d) {
     const ids = Object.keys(d.items), it = id => d.items[id];
-    const rem = ids.filter(id => it(id).state === "remaining").sort((a,b) => it(a).nearest_sim - it(b).nearest_sim || a.localeCompare(b));
-    const out = ids.filter(id => it(id).state === "set_aside").sort((a,b) => (it(a).by > it(b).by ? -1 : it(a).by < it(b).by ? 1 : it(b).score - it(a).score));
+    const byUnique = (a,b) => it(a).nearest_sim - it(b).nearest_sim || a.localeCompare(b);
+    const rem = ids.filter(id => it(id).state === "remaining").sort(pubSort === "group" ? ((a,b) => (it(b).group_size||1) - (it(a).group_size||1) || (it(a).group||0) - (it(b).group||0) || byUnique(a,b)) : byUnique);
+    const out = ids.filter(id => it(id).state === "set_aside").sort((a,b) => (it(a).by > it(b).by ? 1 : it(a).by < it(b).by ? -1 : (it(a).group||0) - (it(b).group||0) || it(b).score - it(a).score));
     const rv = d.review || {set_aside:[], restored:[]};
+    const grp = x => x.group ? `<span class="mono">G${x.group}</span><br><span style="color:var(--muted);font-size:12px">${x.group_size > 1 ? x.group_size + " in group" : "alone"}</span>` : "";
+    let last = null;
     const row = (id, k) => { const x = it(id), n = x.state === "set_aside" ? x.similar_to : x.nearest, s = x.state === "set_aside" ? x.score : x.nearest_sim;
-      return `<tr style="cursor:default"><td><input type="checkbox" class="pubck" data-id="${esc(id)}" ${x.selected ? "checked" : ""}></td><td>${k ?? ""}</td><td><b>${(s||0).toFixed(2)}</b></td>
-        <td class="q open" data-id="${esc(id)}" style="cursor:pointer"><span class="mono">${esc(id)}</span> ${x.restored ? tag("needs_human","put back by reviewer") : ""}${x.state==="set_aside" ? tag("", x.by === "reviewer" ? "set aside by reviewer" : "set aside by score") : ""}<br>${esc((q[id]||{}).question||"")}${x.why ? `<br><span style="color:var(--muted);font-size:12px">Reviewer: ${esc(x.why)}</span>` : ""}</td>
+      const edge = pubSort === "group" && x.state === "remaining" && last !== null && last !== x.group; if (x.state === "remaining") last = x.group;
+      return `<tr style="cursor:default${edge ? ";border-top:2px solid var(--line)" : ""}"><td><input type="checkbox" class="pubck" data-id="${esc(id)}" ${x.selected ? "checked" : ""}></td><td>${k ?? ""}</td><td>${grp(x)}</td><td><b>${(s||0).toFixed(2)}</b></td>
+        <td class="q open" data-id="${esc(id)}" style="cursor:pointer"><span class="mono">${esc(id)}</span> ${x.restored ? tag("needs_human","put back by reviewer") : ""}${x.state==="set_aside" ? tag("", x.by === "group" ? "set aside within its group" : "set aside by cutoff") : ""}<br>${esc((q[id]||{}).question||"")}${x.why ? `<br><span style="color:var(--muted);font-size:12px">Reviewer: ${esc(x.why)}</span>` : ""}</td>
         <td class="q open" data-id="${esc(n||"")}" style="cursor:pointer">${n ? `<span class="mono">${esc(n)}</span><br>${esc((q[n]||{}).question||"")}` : ""}</td></tr>`; };
-    body = (d.status === "error" ? `<div class="box flag" style="margin-bottom:12px">${esc(d.error||"")} The list below uses the similarity scores only.</div>` : "") +
+    body = (d.status === "error" ? `<div class="box flag" style="margin-bottom:12px">Part of the review failed: ${esc(d.error||"")} Where the agent gave no answer, the scores decided.</div>` : "") +
       `<div class="box" style="margin-bottom:12px"><div class="lbl">Step 2 · Choose the questions</div>
-        <div style="margin-top:6px">At ${d.threshold.toFixed(2)}: ${ids.length} in the final bank · ${out.filter(id => it(id).by==="threshold").length} set aside by score · ${rv.set_aside.length} more set aside by the reviewer · ${rv.restored.length} put back by the reviewer · <b>${rem.length} remaining</b></div>
+        <div style="margin-top:6px">Cutoff ${d.threshold.toFixed(2)}, grouping ${d.group_threshold.toFixed(2)}, at most ${d.per_group} per group: ${ids.length} in the final bank · ${out.filter(id => it(id).by==="cutoff").length} set aside by the cutoff · ${rv.restored.length} put back by the reviewer · ${rv.groups ?? "?"} groups, ${rv.groups_trimmed ?? "?"} reviewed · ${rv.set_aside.length} set aside within groups · <b>${rem.length} remaining</b></div>
         <div class="bar" style="margin:10px 0 0"><span>Tick the</span><input id="pubY" type="number" min="1" max="${rem.length}" value="${Math.min(rem.length, 100)}" style="width:80px;background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 8px"><span>most unique</span><button class="btn" id="pubTop">Apply</button>
-          <button class="btn" id="pubAll">Tick all remaining</button><button class="btn" id="pubNone">Untick all</button><span class="spacer"></span>
+          <button class="btn" id="pubAll">Tick all remaining</button><button class="btn" id="pubNone">Untick all</button>
+          <span style="margin-left:10px">Sort</span><button class="btn" id="pubSortBtn">${pubSort === "group" ? "by group" : "most unique first"}</button><span class="spacer"></span>
           <b id="pubCount"></b><button class="btn primary" id="pubPublish">Publish</button></div></div>
-      <div class="tablewrap"><table><thead><tr><th></th><th>#</th><th>Closest</th><th>Remaining questions, most unique first</th><th>Closest remaining question</th></tr></thead><tbody>${rem.map((id,k) => row(id,k+1)).join("")}</tbody></table></div>
+      <div class="tablewrap"><table><thead><tr><th></th><th>#</th><th>Group</th><th>Closest</th><th>Remaining questions, ${pubSort === "group" ? "by group, largest groups first" : "most unique first"}</th><th>Closest remaining question</th></tr></thead><tbody>${rem.map((id,k) => row(id,k+1)).join("")}</tbody></table></div>
       ${out.length ? `<div class="lbl" style="margin:18px 4px 8px">Set aside (${out.length}) · tick any you want to include anyway</div>
-      <div class="tablewrap"><table><thead><tr><th></th><th></th><th>Score</th><th>Set-aside question</th><th>Too similar to</th></tr></thead><tbody>${out.map(id => row(id)).join("")}</tbody></table></div>` : ""}`;
-    window._pubRem = rem;
+      <div class="tablewrap"><table><thead><tr><th></th><th></th><th>Group</th><th>Score</th><th>Set-aside question</th><th>Too similar to</th></tr></thead><tbody>${out.map(id => row(id)).join("")}</tbody></table></div>` : ""}`;
+    window._pubRem = rem.slice().sort(byUnique);
   }
   $("#view").innerHTML = step1 + body + past;
-  $("#pubT").oninput = e => { pubT = parseFloat(e.target.value); $("#pubV").textContent = pubT.toFixed(2); clearTimeout(window._pp); window._pp = setTimeout(pubPreview, 250); };
+  const slide = (id, set, fmt) => $("#"+id).oninput = e => { set(parseFloat(e.target.value)); $("#"+id+"V").textContent = fmt(parseFloat(e.target.value)); clearTimeout(window._pp); window._pp = setTimeout(pubPreview, 250); };
+  slide("pubT", v => pubT = v, v => v.toFixed(2)); slide("pubG", v => pubG = v, v => v.toFixed(2)); slide("pubN", v => pubN = v, v => v);
   pubPreview();
   $("#pubGo").onclick = async () => {
-    if (!S.demo && !confirm(`Set aside similar questions at ${pubT.toFixed(2)} and run the Sonnet similarity review? This uses your Claude usage${d ? " and replaces the current draft and its ticks" : ""}.`)) return;
-    const r = await api("/api/publish/draft", {threshold: pubT});
+    if (!S.demo && !confirm(`Apply cutoff ${pubT.toFixed(2)}, grouping ${pubG.toFixed(2)}, at most ${pubN} per group, and run the Sonnet similarity review? This uses your Claude usage${d ? " and replaces the current draft and its ticks" : ""}.`)) return;
+    const r = await api("/api/publish/draft", {threshold: pubT, group_threshold: pubG, per_group: pubN});
     if (r.error) return alert(r.error);
     pubLoaded = false; refresh();
   };
   if (!d || d.status === "reviewing") return;
   const cks = () => [...document.querySelectorAll(".pubck")];
   const count = () => { $("#pubCount").textContent = `${cks().filter(c => c.checked).length} selected`; };
-  const save = () => { count(); clearTimeout(window._ps); window._ps = setTimeout(() => api("/api/publish/select", {selected: cks().filter(c => c.checked).map(c => c.dataset.id)}), 400); };
+  const save = () => { count(); const sel = new Set(cks().filter(c => c.checked).map(c => c.dataset.id)); Object.keys(d.items).forEach(id => d.items[id].selected = sel.has(id));
+    clearTimeout(window._ps); window._ps = setTimeout(() => api("/api/publish/select", {selected: [...sel]}), 400); };
   const setAll = f => { cks().forEach(c => c.checked = f(c.dataset.id)); save(); };
   cks().forEach(c => c.onchange = save);
   $("#pubTop").onclick = () => { const top = new Set(window._pubRem.slice(0, Math.max(0, parseInt($("#pubY").value)||0))); setAll(id => top.has(id)); };
   $("#pubAll").onclick = () => { const all = new Set(window._pubRem); setAll(id => all.has(id)); };
   $("#pubNone").onclick = () => setAll(() => false);
+  $("#pubSortBtn").onclick = () => { pubSort = pubSort === "group" ? "unique" : "group"; renderPublish(); };
   $("#pubPublish").onclick = async () => {
     const sel = cks().filter(c => c.checked).map(c => c.dataset.id);
     if (!sel.length) return alert("No questions are ticked.");

@@ -257,40 +257,58 @@ Output: a JSON array of {n} objects with this schema, inside <json></json> tags 
 LABELER_SYSTEM = ("You label items in an evaluation dataset so that similar items can be found later. "
                   "Follow the task instructions exactly and reply in the requested format.")
 
-PUBLISH_REVIEW = """ROLE: Similarity Reviewer.
+_SAME_OR_DIFFERENT = """Two questions are TOO SIMILAR when they test the same rule or fact in the same way, so that a system which
+answers one correctly would answer the other correctly for the same reason. A different student, a different
+number or course plugged into the same rule, or different wording does not make them different. Two questions
+are DIFFERENT ENOUGH when they turn on different rules, on different parts or exceptions of a rule, or need a
+different kind of reasoning, even if they are on the same topic."""
+
+PUBLISH_RESTORE = """ROLE: Similarity Reviewer (put-back check).
 
 A benchmark is about to be published from a bank of questions about a policy document. It should not contain
 two questions that test the same thing.
 
-Two questions are TOO SIMILAR when they test the same rule or fact in the same way, so that a system which
-answers one correctly would answer the other correctly for the same reason. A different student, a different
-number plugged into the same rule, or different wording does not make them different. Two questions are
-DIFFERENT ENOUGH when they are on the same topic but turn on different rules, on different parts or
-exceptions of a rule, or need a different kind of reasoning.
+""" + _SAME_OR_DIFFERENT + """
 
 An embedding model compared what each question tests and set aside one question from every pair it scored at
-{threshold} or above. Those {n_pairs} pairs are listed first. Treat them as examples of the level of
-similarity that counts as too similar, but the embedding model is crude and some of them may be wrong.
+{threshold} or above. The model is crude, so some of these pairs are wrong. Below are {n} pairs: the question
+that was set aside and the question that was kept in its place.
 
-Do two things.
-1. remove: among the {n_remaining} REMAINING questions, find every question that is too similar, by the
-   standard above, to another remaining question. For each such pair give the one to set aside (the less
-   clear or less useful of the two) as "id" and the one it duplicates as "similar_to". If three or more
-   questions test the same thing, keep one and list each of the others.
-2. restore: from the SET-ASIDE pairs, name every set-aside question that is in fact different enough from
-   the question it was paired with, and from every remaining question, to belong in the benchmark.
-Be careful and conservative both ways: only list a question when you are confident. Use only ids that appear
-below.
+Name every set-aside question that is in fact DIFFERENT ENOUGH from the kept question it is paired with, so
+that it should go back into the pool. Leave out the pairs that really are too similar. Only list a question
+when you are confident; use only ids that appear below as "set_aside".
 
-SET-ASIDE PAIRS (one per line)
+PAIRS (one per line)
 {pairs}
 
-REMAINING QUESTIONS (one per line)
-{remaining}
-
 Output: one JSON object inside <json></json> tags and nothing else after it:
-{{"remove": [{{"id": "...", "similar_to": "...", "why": "one short sentence"}}],
-  "restore": [{{"id": "...", "why": "one short sentence"}}]}}"""
+{{"restore": [{{"id": "...", "why": "one short sentence"}}]}}"""
+
+PUBLISH_PICK = """ROLE: Similarity Reviewer (choosing within groups).
+
+A benchmark is about to be published from a bank of questions about a policy document. An embedding model has
+sorted the questions into groups of related questions. Within a group, many questions ask the same thing with
+different inputs, but some differ in what they really test.
+
+""" + _SAME_OR_DIFFERENT + """
+
+For each group below, decide how many of its questions the benchmark really needs, and which. Keep at
+least 1 and AT MOST {n} per group. The number is your judgment:
+- Keep just 1 when the questions in the group all come down to the same answer for the same reason. Example:
+  several questions asking whether some particular course will be offered next semester, when the document
+  gives the same answer whatever the course. One of them is enough.
+- Keep more than 1 (up to {n}) only when the questions are DIFFERENT ENOUGH by the standard above, so that
+  each one kept tests something the others kept do not. Example: questions asking whether a given set of
+  courses satisfies a requirement, where different course sets come out differently or turn on different
+  parts of the rule. Those can each earn a place.
+When you keep several, choose the ones most different from each other; when questions are interchangeable,
+keep the clearest and most useful one. Do not keep a question just to fill the allowance.
+Take every id from the group it is listed under.
+
+{groups}
+
+Output: a JSON array with one object per group, inside <json></json> tags and nothing else after it:
+[{{"group": <group number>, "keep": ["id", ...], "why": "one short sentence: why this many, and what sets the kept ones apart"}}]"""
 
 LABELER = """ROLE: Labeler.
 
