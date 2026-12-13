@@ -46,6 +46,7 @@ main{max-width:1280px;margin:0 auto;padding:20px 24px 60px}
 .node .sub{font-size:11px;color:var(--muted);height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .node .n{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums;line-height:1.2;margin-top:2px}
 .node .cap{font-size:11px;color:var(--muted)}
+.node .use{font-size:11px;font-weight:600;color:var(--info);margin-top:4px;padding-top:4px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:nowrap}
 .node.active{border-color:var(--accent);background:var(--accent-soft)}
 .node.active::after{content:"";position:absolute;inset:-5px;border-radius:13px;border:2px solid var(--accent);opacity:0;animation:ring 1.4s ease-out infinite}
 @keyframes ring{0%{opacity:.55;transform:scale(.97)}100%{opacity:0;transform:scale(1.04)}}
@@ -184,11 +185,16 @@ function buildTrack(){
   $("#n-final").onclick = () => show("final");
   $("#n-rejected").onclick = () => { filter = "rejected"; show("big"); };
 }
+// what this agent has used so far, shown at the bottom of its box
+function usage(id){
+  const u = (S.cost.by_role || {})[id];
+  return u && u.calls ? `<div class="use">$${u.usd.toFixed(2)} · ${u.calls} call${u.calls === 1 ? "" : "s"}</div>` : "";
+}
 function node(id, name, sub, n, cap, active){
   const el = $("#n-"+id);
   el.classList.toggle("active", !!active);
   el.innerHTML = `<div class="nm">${esc(name)}</div><div class="sub">${esc(sub)}</div>` +
-    (n === null ? "" : `<div class="n">${n}</div><div class="cap">${esc(cap)}</div>`);
+    (n === null ? "" : `<div class="n">${n}</div><div class="cap">${esc(cap)}</div>`) + usage(id);
 }
 let S = null, lastCounts = "";
 function paint(){
@@ -225,14 +231,17 @@ function paint(){
   const key = JSON.stringify(c);
   if (key !== lastCounts) { lastCounts = key; refresh(); }
   else if (tab === "activity") renderActivity();
+  else if (tab === "usage") renderUsage();
 }
 
 // ---- tabs ---------------------------------------------------------------------------------------
-let tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
+let tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
 function paintTabs(){
   const c = S.counts, total = Object.values(c).reduce((a,b)=>a+b,0);
   const t = (id, name, n, hot) => `<button class="tab${tab===id?" sel":""}" data-t="${id}">${name}${n===null?"":`<span class="c${hot?" hot":""}">${n}</span>`}</button>`;
-  $("#tabs").innerHTML = t("review","Needs your review",c.needs_human,c.needs_human>0) + t("big","Big bank",total) + t("final","Final bank",c.final) + t("activity","Activity",null);
+  const html = t("review","Needs your review",c.needs_human,c.needs_human>0) + t("big","Big bank",total) + t("final","Final bank",c.final) + t("activity","Activity",null) + t("usage","Usage",null);
+  if (html === tabsHtml) return;   // do not rebuild buttons that may be mid-click
+  $("#tabs").innerHTML = tabsHtml = html;
   $("#tabs").querySelectorAll(".tab").forEach(b => b.onclick = () => show(b.dataset.t));
 }
 function show(t){ tab = t; $("#view").innerHTML = ""; paintTabs(); refresh(); }
@@ -245,6 +254,7 @@ async function refresh(){
   if (tab === "big")    { big = await api("/api/big"); renderBig(); }
   if (tab === "final")  { fin = await api("/api/final"); renderFinal(); }
   if (tab === "activity") renderActivity();
+  if (tab === "usage") renderUsage();
 }
 
 const kp = xs => `<ul>${(xs||[]).map(k => `<li>${esc(k)}</li>`).join("")}</ul>`;
@@ -310,6 +320,24 @@ const ROLE = {generator:"Generator", reviewers:"Reviewers", reviser:"Reviser", l
 function renderActivity(){
   const evs = (S.events||[]).slice().reverse();
   $("#view").innerHTML = `<div class="feed">${evs.length ? evs.map(e => `<div class="ev"><span class="t">${esc(e.t.slice(11))}</span><span class="r">${esc(ROLE[e.role]||e.role)}</span><span>${esc(e.msg)}</span></div>`).join("") : `<div class="empty">Nothing has happened yet.</div>`}</div>`;
+}
+
+const NAMES = {generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
+const num = n => Math.round(n).toLocaleString();
+function renderUsage(){
+  const by = S.cost.by_role || {}, roles = Object.keys(NAMES).filter(r => by[r]).concat(Object.keys(by).filter(r => !NAMES[r]));
+  if (!roles.length) { $("#view").innerHTML = `<div class="tablewrap"><div class="empty">${S.demo ? "Demo mode makes no model calls, so there is no usage." : "No agent calls yet. Usage appears here once a run starts."}</div></div>`; return; }
+  const tot = {calls:0, retries:0, usd:0, secs:0, input:0, cache_write:0, cache_read:0, output:0};
+  roles.forEach(r => Object.keys(tot).forEach(k => tot[k] += by[r][k]));
+  const c = S.counts, total = Object.values(c).reduce((a,b)=>a+b,0);
+  const row = (name, model, u, strong) => `<tr style="cursor:default${strong?";font-weight:650":""}"><td>${esc(name)}</td><td class="mono">${esc(model)}</td><td>${num(u.calls)}</td><td>${num(u.retries)}</td>
+    <td>${num(u.input + u.cache_write)}</td><td>${num(u.cache_read)}</td><td>${num(u.output)}</td><td>${num(u.secs/60)} min</td><td>$${u.usd.toFixed(2)}</td></tr>`;
+  $("#view").innerHTML = `<div class="bar"><span class="pill">$${tot.usd.toFixed(2)} total</span>
+      ${total ? `<span class="pill">$${(tot.usd/total).toFixed(2)} per question generated</span>` : ""}
+      ${c.final ? `<span class="pill">$${(tot.usd/c.final).toFixed(2)} per question in the final bank</span>` : ""}</div>
+    <div class="tablewrap"><table><thead><tr><th>Agent</th><th>Model</th><th>Calls</th><th>Retries</th><th>Input tokens (new)</th><th>Input tokens (cached)</th><th>Output tokens</th><th>Agent time</th><th>Cost</th></tr></thead>
+    <tbody>${roles.map(r => row(NAMES[r]||r, by[r].model, by[r])).join("")}${row("Total","",tot,true)}</tbody></table></div>
+    <p style="color:var(--muted);font-size:12px;margin:10px 4px">Costs are what the Claude CLI reports for each call: the list-price equivalent of the tokens used. On a subscription plan this counts against your usage limits and is not a separate charge. Cached input tokens are the handbook being re-read at a reduced rate.</p>`;
 }
 
 // ---- detail drawer ------------------------------------------------------------------------------

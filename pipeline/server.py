@@ -32,7 +32,7 @@ class App:
     def __init__(self, bank_dir: Path, demo: bool):
         self.bank, self.demo = Bank(bank_dir), demo
         self.child: subprocess.Popen | None = None
-        self._cost = (0, 0.0, 0)  # bytes read, dollars, calls
+        self._cost_off, self._usage = 0, {}
 
     def running_pid(self) -> int | None:
         if self.child and self.child.poll() is not None:   # reap, so a finished run is not seen as alive
@@ -40,24 +40,38 @@ class App:
         return self.bank.pipeline_pid()
 
     def cost(self) -> dict:
+        """Usage so far, from the record the pipeline keeps of every agent call (bank/calls.jsonl).
+        Dollar figures are what the Claude CLI reports for each call: the list-price equivalent."""
         path = self.bank.root / "calls.jsonl"
         try:
-            off, usd, calls = self._cost
             with open(path, "rb") as f:
-                f.seek(off)
+                f.seek(self._cost_off)
                 data = f.read()
             data = data[: data.rfind(b"\n") + 1]
+            self._cost_off += len(data)
             for line in data.splitlines():
                 try:
                     rec = json.loads(line)
                 except json.JSONDecodeError:
                     continue
-                if rec.get("cost_usd"):
-                    usd, calls = usd + rec["cost_usd"], calls + 1
-            self._cost = (off + len(data), usd, calls)
+                r = self._usage.setdefault(rec.get("role", "?"), {
+                    "model": rec.get("model", ""), "calls": 0, "retries": 0, "usd": 0.0, "secs": 0.0,
+                    "input": 0, "cache_write": 0, "cache_read": 0, "output": 0})
+                if "error" in rec:
+                    r["retries"] += 1
+                    continue
+                u = rec.get("usage") or {}
+                r["calls"] += 1
+                r["usd"] += rec.get("cost_usd") or 0
+                r["secs"] += rec.get("secs") or 0
+                r["input"] += u.get("input_tokens") or 0
+                r["cache_write"] += u.get("cache_creation_input_tokens") or 0
+                r["cache_read"] += u.get("cache_read_input_tokens") or 0
+                r["output"] += u.get("output_tokens") or 0
         except OSError:
             pass
-        return {"usd": round(self._cost[1], 2), "calls": self._cost[2]}
+        return {"usd": round(sum(r["usd"] for r in self._usage.values()), 2),
+                "calls": sum(r["calls"] for r in self._usage.values()), "by_role": self._usage}
 
     def state(self) -> dict:
         pid = self.running_pid()
