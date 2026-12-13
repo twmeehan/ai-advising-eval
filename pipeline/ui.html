@@ -232,21 +232,22 @@ function paint(){
   paintTabs();
   const key = JSON.stringify(c);
   if (key !== lastCounts) { lastCounts = key; refresh(); }
+  else if (tab === "publish" && pub.draft && pub.draft.status === "reviewing") refresh();   // wait for the similarity review
   else if (tab === "activity") renderActivity();
   else if (tab === "usage") renderUsage();
 }
 
 // ---- tabs ---------------------------------------------------------------------------------------
-let ideaRounds = [], sim = {}, simT = 0.90, tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
+let pub = {}, pubLoaded = false, pubT = 0.90, ideaRounds = [], sim = {}, simT = 0.90, tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
 function paintTabs(){
   const c = S.counts, total = Object.values(c).reduce((a,b)=>a+b,0);
   const t = (id, name, n, hot) => `<button class="tab${tab===id?" sel":""}" data-t="${id}">${name}${n===null?"":`<span class="c${hot?" hot":""}">${n}</span>`}</button>`;
-  const html = t("review","Needs your review",c.needs_human,c.needs_human>0) + t("big","Big bank",total) + t("final","Final bank",c.final) + t("similarity","Similarity",null) + t("ideas","Ideas",null) + t("activity","Activity",null) + t("usage","Usage",null);
+  const html = t("review","Needs your review",c.needs_human,c.needs_human>0) + t("big","Big bank",total) + t("final","Final bank",c.final) + t("similarity","Similarity",null) + t("ideas","Ideas",null) + t("publish","Publish",null) + t("activity","Activity",null) + t("usage","Usage",null);
   if (html === tabsHtml) return;   // do not rebuild buttons that may be mid-click
   $("#tabs").innerHTML = tabsHtml = html;
   $("#tabs").querySelectorAll(".tab").forEach(b => b.onclick = () => show(b.dataset.t));
 }
-function show(t){ tab = t; $("#view").innerHTML = ""; paintTabs(); refresh(); }
+function show(t){ tab = t; pubLoaded = false; $("#view").innerHTML = ""; paintTabs(); refresh(); }
 async function refresh(){
   if (tab === "review") {
     const before = queue.map(q => q.id).join();
@@ -257,6 +258,11 @@ async function refresh(){
   if (tab === "final")  { fin = await api("/api/final"); renderFinal(); }
   if (tab === "activity") renderActivity();
   if (tab === "usage") renderUsage();
+  if (tab === "publish" && (!pubLoaded || (pub.draft && pub.draft.status === "reviewing"))) {
+    const was = pub.draft && pub.draft.status;
+    [pub, fin] = await Promise.all([api("/api/publish"), api("/api/final")]);
+    if (!pubLoaded || was !== (pub.draft && pub.draft.status)) { pubLoaded = true; renderPublish(); }
+  }
   if (tab === "ideas") { ideaRounds = await api("/api/ideas"); if (!fin.length) fin = await api("/api/final"); renderIdeas(); }
   if (tab === "similarity") { [sim, fin] = await Promise.all([api("/api/similarity"), api("/api/final")]); renderSimilarity(); }
 }
@@ -326,6 +332,76 @@ function renderActivity(){
   $("#view").innerHTML = `<div class="feed">${evs.length ? evs.map(e => `<div class="ev"><span class="t">${esc(e.t.slice(11))}</span><span class="r">${esc(ROLE[e.role]||e.role)}</span><span>${esc(e.msg)}</span></div>`).join("") : `<div class="empty">Nothing has happened yet.</div>`}</div>`;
 }
 
+// ---- publish --------------------------------------------------------------------------------------
+async function pubPreview(){
+  const r = await api("/api/publish/preview?t=" + pubT);
+  if ($("#pubPrev")) $("#pubPrev").textContent = r.error ? r.error : `${r.set_aside} of ${r.questions} questions would be set aside, leaving ${r.remaining}`;
+}
+function renderPublish(){
+  const d = pub.draft, q = Object.fromEntries(fin.map(x => [x.id, x]));
+  const past = (pub.published||[]).length ? `<div class="lbl" style="margin:18px 4px 8px">Published benchmarks</div><div class="tablewrap"><table><thead><tr><th>Version</th><th>Published</th><th>Questions</th><th>Threshold</th><th>Folder</th></tr></thead><tbody>${
+    pub.published.slice().reverse().map(m => `<tr style="cursor:default"><td><b>${esc(m.version)}</b></td><td class="mono">${esc((m.published||"").replace("T"," ").slice(0,16))}</td><td>${m.questions}</td><td>${m.similarity_threshold.toFixed(2)}</td><td class="mono">${esc(m.path)}</td></tr>`).join("")}</tbody></table></div>` : "";
+  const step1 = `<div class="box" style="margin-bottom:12px"><div class="lbl">Step 1 · Set aside questions that are too similar</div>
+      <div class="bar" style="margin:8px 0 0"><span>Treat two questions as too similar at</span>
+      <input id="pubT" type="range" min="0.6" max="1" step="0.01" value="${pubT}" style="width:240px"><b id="pubV" style="font-variant-numeric:tabular-nums">${pubT.toFixed(2)}</b>
+      <span id="pubPrev" class="pill"></span><span class="spacer"></span>
+      <button class="btn primary" id="pubGo" ${d && d.status==="reviewing" ? "disabled" : ""}>${d ? "Start over at this threshold" : "Set aside and review"}</button></div>
+      <p style="color:var(--muted);font-size:12px;margin:8px 0 0">The button sets aside one question from each too-similar pair, then a Sonnet agent looks for similar pairs the scores missed and may put some back. Nothing in the final bank changes.</p></div>`;
+  let body = "";
+  if (d && d.status === "reviewing") body = `<div class="tablewrap"><div class="empty">The similarity reviewer is reading ${Object.keys(d.items).length} questions at threshold ${d.threshold.toFixed(2)}. This usually takes a few minutes…</div></div>`;
+  else if (d) {
+    const ids = Object.keys(d.items), it = id => d.items[id];
+    const rem = ids.filter(id => it(id).state === "remaining").sort((a,b) => it(a).nearest_sim - it(b).nearest_sim || a.localeCompare(b));
+    const out = ids.filter(id => it(id).state === "set_aside").sort((a,b) => (it(a).by > it(b).by ? -1 : it(a).by < it(b).by ? 1 : it(b).score - it(a).score));
+    const rv = d.review || {set_aside:[], restored:[]};
+    const row = (id, k) => { const x = it(id), n = x.state === "set_aside" ? x.similar_to : x.nearest, s = x.state === "set_aside" ? x.score : x.nearest_sim;
+      return `<tr style="cursor:default"><td><input type="checkbox" class="pubck" data-id="${esc(id)}" ${x.selected ? "checked" : ""}></td><td>${k ?? ""}</td><td><b>${(s||0).toFixed(2)}</b></td>
+        <td class="q open" data-id="${esc(id)}" style="cursor:pointer"><span class="mono">${esc(id)}</span> ${x.restored ? tag("needs_human","put back by reviewer") : ""}${x.state==="set_aside" ? tag("", x.by === "reviewer" ? "set aside by reviewer" : "set aside by score") : ""}<br>${esc((q[id]||{}).question||"")}${x.why ? `<br><span style="color:var(--muted);font-size:12px">Reviewer: ${esc(x.why)}</span>` : ""}</td>
+        <td class="q open" data-id="${esc(n||"")}" style="cursor:pointer">${n ? `<span class="mono">${esc(n)}</span><br>${esc((q[n]||{}).question||"")}` : ""}</td></tr>`; };
+    body = (d.status === "error" ? `<div class="box flag" style="margin-bottom:12px">${esc(d.error||"")} The list below uses the similarity scores only.</div>` : "") +
+      `<div class="box" style="margin-bottom:12px"><div class="lbl">Step 2 · Choose the questions</div>
+        <div style="margin-top:6px">At ${d.threshold.toFixed(2)}: ${ids.length} in the final bank · ${out.filter(id => it(id).by==="threshold").length} set aside by score · ${rv.set_aside.length} more set aside by the reviewer · ${rv.restored.length} put back by the reviewer · <b>${rem.length} remaining</b></div>
+        <div class="bar" style="margin:10px 0 0"><span>Tick the</span><input id="pubY" type="number" min="1" max="${rem.length}" value="${Math.min(rem.length, 100)}" style="width:80px;background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 8px"><span>most unique</span><button class="btn" id="pubTop">Apply</button>
+          <button class="btn" id="pubAll">Tick all remaining</button><button class="btn" id="pubNone">Untick all</button><span class="spacer"></span>
+          <b id="pubCount"></b><button class="btn primary" id="pubPublish">Publish</button></div></div>
+      <div class="tablewrap"><table><thead><tr><th></th><th>#</th><th>Closest</th><th>Remaining questions, most unique first</th><th>Closest remaining question</th></tr></thead><tbody>${rem.map((id,k) => row(id,k+1)).join("")}</tbody></table></div>
+      ${out.length ? `<div class="lbl" style="margin:18px 4px 8px">Set aside (${out.length}) · tick any you want to include anyway</div>
+      <div class="tablewrap"><table><thead><tr><th></th><th></th><th>Score</th><th>Set-aside question</th><th>Too similar to</th></tr></thead><tbody>${out.map(id => row(id)).join("")}</tbody></table></div>` : ""}`;
+    window._pubRem = rem;
+  }
+  $("#view").innerHTML = step1 + body + past;
+  $("#pubT").oninput = e => { pubT = parseFloat(e.target.value); $("#pubV").textContent = pubT.toFixed(2); clearTimeout(window._pp); window._pp = setTimeout(pubPreview, 250); };
+  pubPreview();
+  $("#pubGo").onclick = async () => {
+    if (!S.demo && !confirm(`Set aside similar questions at ${pubT.toFixed(2)} and run the Sonnet similarity review? This uses your Claude usage${d ? " and replaces the current draft and its ticks" : ""}.`)) return;
+    const r = await api("/api/publish/draft", {threshold: pubT});
+    if (r.error) return alert(r.error);
+    pubLoaded = false; refresh();
+  };
+  if (!d || d.status === "reviewing") return;
+  const cks = () => [...document.querySelectorAll(".pubck")];
+  const count = () => { $("#pubCount").textContent = `${cks().filter(c => c.checked).length} selected`; };
+  const save = () => { count(); clearTimeout(window._ps); window._ps = setTimeout(() => api("/api/publish/select", {selected: cks().filter(c => c.checked).map(c => c.dataset.id)}), 400); };
+  const setAll = f => { cks().forEach(c => c.checked = f(c.dataset.id)); save(); };
+  cks().forEach(c => c.onchange = save);
+  $("#pubTop").onclick = () => { const top = new Set(window._pubRem.slice(0, Math.max(0, parseInt($("#pubY").value)||0))); setAll(id => top.has(id)); };
+  $("#pubAll").onclick = () => { const all = new Set(window._pubRem); setAll(id => all.has(id)); };
+  $("#pubNone").onclick = () => setAll(() => false);
+  $("#pubPublish").onclick = async () => {
+    const sel = cks().filter(c => c.checked).map(c => c.dataset.id);
+    if (!sel.length) return alert("No questions are ticked.");
+    if (!confirm(`Publish a benchmark of ${sel.length} questions?`)) return;
+    clearTimeout(window._ps);
+    await api("/api/publish/select", {selected: sel});
+    const m = await api("/api/publish/publish", {});
+    if (m.error) return alert(m.error);
+    alert(`Published ${m.version}: ${m.questions} questions\n${m.path}`);
+    pubLoaded = false; refresh();
+  };
+  document.querySelectorAll("#view td.open").forEach(td => td.onclick = () => td.dataset.id && openItem(td.dataset.id));
+  count();
+}
+
 // ---- ideas ----------------------------------------------------------------------------------------
 function renderIdeas(){
   if (!ideaRounds.length) { $("#view").innerHTML = `<div class="tablewrap"><div class="empty">No ideas yet. Before each batch of new questions, the idea scout proposes twice as many ideas as questions wanted and the most novel half go to the generator.</div></div>`; return; }
@@ -376,7 +452,7 @@ function renderSimilarity(){
   draw();
 }
 
-const NAMES = {scout:"Idea Scout", generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
+const NAMES = {publish_reviewer:"Similarity Reviewer", scout:"Idea Scout", generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
 const num = n => Math.round(n).toLocaleString();
 function renderUsage(){
   const by = S.cost.by_role || {}, roles = Object.keys(NAMES).filter(r => by[r]).concat(Object.keys(by).filter(r => !NAMES[r]));

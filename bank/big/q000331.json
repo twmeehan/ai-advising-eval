@@ -1,0 +1,228 @@
+{
+ "question": "I just did my PhD qualifying exam oral. One of the two examiners recommended pass and the other recommended fail. My advisor thinks I did great and says she'll back me. Did I pass? And if I think the outcome is wrong, who do I go to first?",
+ "answer": "No, you did not pass. Clearing the exam requires unanimous consent from both faculty members who administer the oral exam. Your advisor and the ECE Graduate Director only endorse that decision afterward, so your advisor's support cannot override a split vote. If you have concerns about the final decision, first approach the ECE Graduate Director. If that doesn't resolve it, you can submit a written appeal to the Graduate Academic Standing Committee.",
+ "key_points": [
+  "The student has not passed because a split decision is not a pass",
+  "Passing requires unanimous consent of both oral examiners",
+  "The advisor's support cannot override the examiners, since the advisor and Graduate Director only endorse the decision afterward",
+  "Concerns go first to the ECE Graduate Director, then by written appeal to the Graduate Academic Standing Committee"
+ ],
+ "evidence": [
+  {
+   "page": 21,
+   "quote": "To clear the examination, students need unanimous consent from both faculty members who administer the oral exam. This decision is subsequently endorsed by the student’s advisor and the ECE Graduate Director.",
+   "found_pages": [
+    21
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "Students who have concerns regarding the final decision of the PhD Qualifying Examination should first approach the ECE Graduate Director.",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "If a resolution is not reached, they have the option to submit a written appeal to the Graduate Academic Standing Committee for a comprehensive review.",
+   "found_pages": [
+    30
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "9"
+ ],
+ "topic": "Qualifying exam split decision",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "pre-qualifying PhD student",
+ "id": "q000331",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:50",
+ "source": {
+  "idea": {
+   "category": "PhD qualifying exam outcome",
+   "theme": "What happens when the two oral examiners disagree on whether a student passed the qualifying exam?",
+   "tests": "Clearing the examination requires unanimous consent from both faculty members who administer the oral exam. The decision is then endorsed by the student's advisor and the ECE Graduate Director.",
+   "bank_sim": 0.7861
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: What happens when the two oral examiners disagree on whether a student passed the qualifying exam?",
+   "at": "2026-12-12T23:15:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000331",
+    "question": "I just did my PhD qualifying exam oral. One of the two examiners recommended pass and the other recommended fail. My advisor thinks I did great and says she'll back me. Did I pass? And if I think the outcome is wrong, who do I go to first?",
+    "answer": "No, you did not pass. Clearing the exam requires unanimous consent from both faculty members who administer the oral exam. Your advisor and the ECE Graduate Director only endorse that decision afterward, so your advisor's support cannot override a split vote. If you have concerns about the final decision, first approach the ECE Graduate Director. If that doesn't resolve it, you can submit a written appeal to the Graduate Academic Standing Committee.",
+    "key_points": [
+     "The student has not passed because a split decision is not a pass",
+     "Passing requires unanimous consent of both oral examiners",
+     "The advisor's support cannot override the examiners, since the advisor and Graduate Director only endorse the decision afterward",
+     "Concerns go first to the ECE Graduate Director, then by written appeal to the Graduate Academic Standing Committee"
+    ],
+    "evidence": [
+     {
+      "page": 21,
+      "quote": "To clear the examination, students need unanimous consent from both faculty members who administer the oral exam. This decision is subsequently endorsed by the student’s advisor and the ECE Graduate Director.",
+      "found_pages": [
+       21
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "Students who have concerns regarding the final decision of the PhD Qualifying Examination should first approach the ECE Graduate Director.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "If a resolution is not reached, they have the option to submit a written appeal to the Graduate Academic Standing Committee for a comprehensive review.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "9"
+    ],
+    "topic": "Qualifying exam split decision",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000331",
+     "answer": "No, not on the current facts. Passing requires unanimous consent from both faculty members who administer the oral exam; this decision is then endorsed by your advisor and the ECE Graduate Director. With one examiner recommending fail, you have not met the unanimity requirement, and your advisor's support cannot override it. If you disagree with the outcome, go first to the ECE Graduate Director. If that does not resolve it, submit a written appeal to the Graduate Academic Standing Committee. You have up to two attempts, and a second attempt must come within a year of the first.",
+     "pages": [
+      21,
+      30,
+      20
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say explicitly what happens with a split examiner vote. It also lists a 'conditional pass' outcome on the evaluation form, which is not defined. The 'fail' conclusion is inferred from the unanimity rule. The Director's role is endorsement, not tie-breaking, as written."
+    },
+    "fact_checker": {
+     "id": "q000331",
+     "my_answer": "No: clearing the exam requires unanimous consent from both oral examiners, which your advisor and the Graduate Director only endorse afterward. Take concerns first to the ECE Graduate Director, then by written appeal to the Graduate Academic Standing Committee.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The committee-size text on p.21 is internally inconsistent ('minimum of three' vs 'totals four'), and 'conditional pass' (p.21) is undefined. Neither affects the unanimity rule (p.21), which settles this scenario."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000331",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "Label: the two parts draw on two separate sections. The unanimous-consent rule comes from the qualifying exam policy and the appeal route from the appeals section. That makes this multi_hop rather than scenario.",
+      "Difficulty is overstated. Each rule is stated plainly once it is found, so medium fits better than hard.",
+      "Key points 1-3 overlap a little, but they are still gradeable and consistent with the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T23:18:14"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000331",
+   "answer": "No, not on the current facts. Passing requires unanimous consent from both faculty members who administer the oral exam; this decision is then endorsed by your advisor and the ECE Graduate Director. With one examiner recommending fail, you have not met the unanimity requirement, and your advisor's support cannot override it. If you disagree with the outcome, go first to the ECE Graduate Director. If that does not resolve it, submit a written appeal to the Graduate Academic Standing Committee. You have up to two attempts, and a second attempt must come within a year of the first.",
+   "pages": [
+    21,
+    30,
+    20
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say explicitly what happens with a split examiner vote. It also lists a 'conditional pass' outcome on the evaluation form, which is not defined. The 'fail' conclusion is inferred from the unanimity rule. The Director's role is endorsement, not tie-breaking, as written."
+  },
+  "fact_checker": {
+   "id": "q000331",
+   "my_answer": "No: clearing the exam requires unanimous consent from both oral examiners, which your advisor and the Graduate Director only endorse afterward. Take concerns first to the ECE Graduate Director, then by written appeal to the Graduate Academic Standing Committee.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The committee-size text on p.21 is internally inconsistent ('minimum of three' vs 'totals four'), and 'conditional pass' (p.21) is undefined. Neither affects the unanimity rule (p.21), which settles this scenario."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000331",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "Label: the two parts draw on two separate sections. The unanimous-consent rule comes from the qualifying exam policy and the appeal route from the appeals section. That makes this multi_hop rather than scenario.",
+    "Difficulty is overstated. Each rule is stated plainly once it is found, so medium fits better than hard.",
+    "Key points 1-3 overlap a little, but they are still gradeable and consistent with the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam outcome and appeals",
+  "theme": "Whether a split examiner vote on the PhD qualifying oral exam counts as a pass, and where to take a dispute first.",
+  "tests": "Passing requires unanimous consent of both oral examiners. The advisor and the Graduate Director only endorse the decision afterward and cannot override it. Concerns go first to the ECE Graduate Director, then by written appeal to the Graduate Academic Standing Committee.",
+  "skill": "combine two rules",
+  "text": "PhD qualifying exam outcome and appeals. Whether a split examiner vote on the PhD qualifying oral exam counts as a pass, and where to take a dispute first. Tests: Passing requires unanimous consent of both oral examiners. The advisor and the Graduate Director only endorse the decision afterward and cannot override it. Concerns go first to the ECE Graduate Director, then by written appeal to the Graduate Academic Standing Committee. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000331",
+  "my_answer": "No. Clearing the exam requires unanimous consent from both faculty members who administer the oral exam. The advisor and the Graduate Director only endorse that decision afterward, so the advisor cannot override a split (p.21). Concerns about the final decision go first to the ECE Graduate Director. If that does not resolve it, the student can submit a written appeal to the Graduate Academic Standing Committee (p.30).",
+  "pages": [
+   21,
+   30
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -232,6 +232,41 @@ Output: a JSON array of {n} objects with this schema, inside <json></json> tags 
 LABELER_SYSTEM = ("You label items in an evaluation dataset so that similar items can be found later. "
                   "Follow the task instructions exactly and reply in the requested format.")
 
+PUBLISH_REVIEW = """ROLE: Similarity Reviewer.
+
+A benchmark is about to be published from a bank of questions about a policy document. It should not contain
+two questions that test the same thing.
+
+Two questions are TOO SIMILAR when they test the same rule or fact in the same way, so that a system which
+answers one correctly would answer the other correctly for the same reason. A different student, a different
+number plugged into the same rule, or different wording does not make them different. Two questions are
+DIFFERENT ENOUGH when they are on the same topic but turn on different rules, on different parts or
+exceptions of a rule, or need a different kind of reasoning.
+
+An embedding model compared what each question tests and set aside one question from every pair it scored at
+{threshold} or above. Those {n_pairs} pairs are listed first. Treat them as examples of the level of
+similarity that counts as too similar, but the embedding model is crude and some of them may be wrong.
+
+Do two things.
+1. remove: among the {n_remaining} REMAINING questions, find every question that is too similar, by the
+   standard above, to another remaining question. For each such pair give the one to set aside (the less
+   clear or less useful of the two) as "id" and the one it duplicates as "similar_to". If three or more
+   questions test the same thing, keep one and list each of the others.
+2. restore: from the SET-ASIDE pairs, name every set-aside question that is in fact different enough from
+   the question it was paired with, and from every remaining question, to belong in the benchmark.
+Be careful and conservative both ways: only list a question when you are confident. Use only ids that appear
+below.
+
+SET-ASIDE PAIRS (one per line)
+{pairs}
+
+REMAINING QUESTIONS (one per line)
+{remaining}
+
+Output: one JSON object inside <json></json> tags and nothing else after it:
+{{"remove": [{{"id": "...", "similar_to": "...", "why": "one short sentence"}}],
+  "restore": [{{"id": "...", "why": "one short sentence"}}]}}"""
+
 LABELER = """ROLE: Labeler.
 
 Each item below is a question about a policy document, with its verified reference answer and the document

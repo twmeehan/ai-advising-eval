@@ -1,0 +1,291 @@
+{
+ "question": "I'm a PhD student with a 3.6 overall GPA. I got a C+ in one course last year and a C this fall. Am I on academic probation even though my GPA is above 3.5? And will both courses count toward my degree?",
+ "answer": "Yes, you are on probation. For PhD students, two grades of C+ or below automatically trigger academic probation, regardless of GPA. No, they won't both count. Only one grade of C or C+ can count toward a PhD degree, so only one of the two courses can count.",
+ "key_points": [
+  "Yes, the student is on academic probation",
+  "For PhD students, two grades of C+ or below automatically trigger probation, even with a GPA above 3.5",
+  "Only one grade of C or C+ can count toward the PhD degree, so only one of the two courses counts"
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "PhD students can count only one grade of C or C+ towards their degree completion.",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8",
+  "8.4"
+ ],
+ "topic": "PhD low-grade limits",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "PhD student",
+ "id": "q000319",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:43",
+ "source": {
+  "idea": {
+   "category": "PhD grade limits and probation",
+   "theme": "How many low grades can a PhD student count toward the degree, and at what point do low grades trigger probation or a committee review?",
+   "tests": "PhD students may count only one grade of C or C+ toward their degree. Two grades of C+ or below trigger academic probation for PhD students. Three such grades require a committee review for possible dismissal.",
+   "bank_sim": 0.7351
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: How many low grades can a PhD student count toward the degree, and at what point do low grades trigger probation or a co",
+   "at": "2026-12-12T23:15:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000319",
+    "question": "I'm a PhD student with a 3.6 overall GPA. I got a C+ in one course last year and a C this fall. Am I on academic probation even though my GPA is above 3.5? And will both courses count toward my degree?",
+    "answer": "Yes, you are on probation. For PhD students, two grades of C+ or below automatically trigger academic probation, regardless of GPA. And no, both courses won't count: PhD students can count only one grade of C or C+ toward the degree.",
+    "key_points": [
+     "Yes, the student is on academic probation",
+     "For PhD students, two grades of C+ or below automatically trigger probation, even with a GPA above 3.5",
+     "Only one grade of C or C+ can count toward the PhD degree"
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "PhD students can count only one grade of C or C+ towards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "PhD low-grade limits",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000319",
+     "answer": "Yes, most likely you are on academic probation. Even though your 3.6 GPA is above the 3.5 PhD minimum, the handbook says PhD students can count only one grade of C or C+ toward the degree, and exceeding that limit puts you on probation. Accumulating 2 grades of C+ or below automatically triggers probation for PhD students. As for counting: only one of the two (the C+ or the C) can count toward your degree. Any further such grade beyond the limit would initiate a dismissal recommendation. A third C+ or lower would trigger committee review for possible dismissal.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Handbook is internally inconsistent about thresholds. Section 8 says PhD students exceeding the limit of one C/C+ (i.e., a second) are placed on probation, and further grades beyond that prompt a dismissal recommendation. Section 8.4 says probation is triggered at 2 grades of C+ or below and committee review at 3. Both give probation here. Also the handbook says 'C or C+' for counting but 'C+ or below' for probation triggers, so a C is treated as in the group. It does not say which of the two courses would be the one that counts; presumably the student chooses/it is the first, but this is unspecified."
+    },
+    "fact_checker": {
+     "id": "q000319",
+     "my_answer": "Yes: two grades of C+ or below automatically put a PhD student on probation whatever the GPA (p.29, also p.27), and only one C or C+ can count toward the PhD (p.27), so both courses cannot count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 8 (p.27: 'exceeding' the one-C/C+ limit) and Section 8.4 (p.29: 2 grades of C+ or below) both give probation for this student, so there is no conflict for this case. The handbook does not say which of the two grades counts, and the reference rightly does not claim to know."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000319",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The answer says 'both courses won't count', which could be read as neither counting. The handbook says only one C/C+ grade can count, so the wording must say that one of the two can count.",
+      "Difficulty is somewhat overstated, since both rules are simple lookups."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the second part of the answer to: 'No. Only one grade of C or C+ can count toward a PhD degree, so only one of the two courses can count.' Keep the key points as they are.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the second part of the answer so it says one of the two courses can count, not neither. Clarified the third key point the same way. Lowered difficulty from hard to medium, because both rules are direct lookups.",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000319",
+    "question": "I'm a PhD student with a 3.6 overall GPA. I got a C+ in one course last year and a C this fall. Am I on academic probation even though my GPA is above 3.5? And will both courses count toward my degree?",
+    "answer": "Yes, you are on probation. For PhD students, two grades of C+ or below automatically trigger academic probation, regardless of GPA. No, they won't both count. Only one grade of C or C+ can count toward a PhD degree, so only one of the two courses can count.",
+    "key_points": [
+     "Yes, the student is on academic probation",
+     "For PhD students, two grades of C+ or below automatically trigger probation, even with a GPA above 3.5",
+     "Only one grade of C or C+ can count toward the PhD degree, so only one of the two courses counts"
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "PhD students can count only one grade of C or C+ towards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "PhD low-grade limits",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000319",
+     "answer": "Yes, you are on academic probation, regardless of your GPA. Accumulating 2 grades of C+ or below automatically triggers probation for PhD students. The grade limits say PhD students may count only one grade of C or C+ toward the degree, so only one of the two courses can count. A third such grade would send your case to the Academic Standing Committee for possible dismissal. Separately, your 3.6 GPA is above the 3.5 requirement.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say which of the two courses counts toward the degree. Page 27 describes exceeding the limit as the trigger, while page 29 lists 2 grades of C+ or below as the trigger. Both lead to probation for this student."
+    },
+    "fact_checker": {
+     "id": "q000319",
+     "my_answer": "Yes, you are on probation: two grades of C+ or below automatically trigger probation for PhD students regardless of GPA (p.29), and only one C or C+ can count toward the PhD degree (p.27).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The p.27 wording (probation once the one-grade limit is exceeded) and the p.29 trigger (2 grades of C+ or below) agree for this student, so this is not a real conflict. The handbook does not say which of the two courses counts, and the answer correctly does not guess."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000319",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "None significant. Two related parts, and the answer is concise and consistent with the key points.",
+      "Key points 1 and 2 are partly redundant, but this is minor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:20:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000319",
+   "answer": "Yes, you are on academic probation, regardless of your GPA. Accumulating 2 grades of C+ or below automatically triggers probation for PhD students. The grade limits say PhD students may count only one grade of C or C+ toward the degree, so only one of the two courses can count. A third such grade would send your case to the Academic Standing Committee for possible dismissal. Separately, your 3.6 GPA is above the 3.5 requirement.",
+   "pages": [
+    27,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say which of the two courses counts toward the degree. Page 27 describes exceeding the limit as the trigger, while page 29 lists 2 grades of C+ or below as the trigger. Both lead to probation for this student."
+  },
+  "fact_checker": {
+   "id": "q000319",
+   "my_answer": "Yes, you are on probation: two grades of C+ or below automatically trigger probation for PhD students regardless of GPA (p.29), and only one C or C+ can count toward the PhD degree (p.27).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The p.27 wording (probation once the one-grade limit is exceeded) and the p.29 trigger (2 grades of C+ or below) agree for this student, so this is not a real conflict. The handbook does not say which of the two courses counts, and the answer correctly does not guess."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000319",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "None significant. Two related parts, and the answer is concise and consistent with the key points.",
+    "Key points 1 and 2 are partly redundant, but this is minor."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD academic probation and low grades (C/C+)",
+  "theme": "Whether two low grades put a PhD student on probation despite a GPA above 3.5, and how many C-range grades count toward the PhD.",
+  "tests": "PhD students are placed on academic probation after 2 grades of C+ or below, whatever their GPA (MS students: 3 such grades). Only one grade of C or C+ may count toward the PhD degree.",
+  "skill": "combine two rules",
+  "text": "PhD academic probation and low grades (C/C+). Whether two low grades put a PhD student on probation despite a GPA above 3.5, and how many C-range grades count toward the PhD. Tests: PhD students are placed on academic probation after 2 grades of C+ or below, whatever their GPA (MS students: 3 such grades). Only one grade of C or C+ may count toward the PhD degree. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000319",
+  "my_answer": "Yes, you are on probation. For PhD students, accumulating 2 grades of C+ or below automatically triggers academic probation, regardless of GPA. Exceeding the limit of one C/C+ also means probation. Only one grade of C or C+ can count toward the PhD, so both courses cannot count.",
+  "pages": [
+   27,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,504 @@
+{
+ "question": "I passed my PhD qualifying exam in April 2025. That summer my advisor and I told the program about two committee members. A third professor confirmed in late March 2026, and we notified the program then, a few weeks before the one-year mark. After my proposal defense, will she carry over onto my dissertation committee, or do I have to invite her again? And if I want to replace her after my dissertation committee is formed, can I just do that myself?",
+ "answer": "She carries over. She was confirmed within a year of your qualifying exam, so she automatically joins your Dissertation Committee after the proposal defense, with no re-invitation needed. You can't replace her yourself. Once the committee is formed, only the ECE Graduate Director can change membership, and only if a member can't serve or your dissertation topic shifts. Any other change needs approval from the Dean of the School of Graduate Studies.",
+ "key_points": [
+  "She automatically becomes a dissertation committee member after the proposal defense, because she was confirmed within the year after the qualifying exam",
+  "The student cannot replace her alone; once the committee is formed, only the ECE Graduate Director can change membership, and only if a member is unable to serve or the dissertation topic shift requires it",
+  "In any other circumstances, the change requires approval from the Dean of the School of Graduate Studies"
+ ],
+ "evidence": [
+  {
+   "page": 23,
+   "quote": "Members confirmed by the end of the year post-qualifying exam automatically become part of the student’s PhD Dissertation Committee post-proposal defense.",
+   "found_pages": [
+    23
+   ]
+  },
+  {
+   "page": 24,
+   "quote": "Once the committee is formed, changes to its membership can only be made by the ECE Graduate Director and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation topic necessitates a committee modification.",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 24,
+   "quote": "In any other circumstances, approval must come from the Dean of the School of Graduate Studies.",
+   "found_pages": [
+    24
+   ]
+  }
+ ],
+ "sections": [
+  "4.3",
+  "4.4.1"
+ ],
+ "topic": "PhD committee carryover",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "post-qualifying PhD student",
+ "id": "q000315",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:43",
+ "source": {
+  "idea": {
+   "category": "PhD committees: automatic membership of the dissertation committee",
+   "theme": "Whether a committee member confirmed late in the year after the qualifying exam still carries over to the dissertation committee.",
+   "tests": "Members confirmed by the end of the year after passing the qualifying exam automatically become part of the PhD Dissertation Committee after the proposal defense, though students may keep or change the additional members.",
+   "bank_sim": 0.7225
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a committee member confirmed late in the year after the qualifying exam still carries over to the dissertation c",
+   "at": "2026-12-12T23:15:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000315",
+    "question": "I passed my PhD qualifying exam in April 2025. That summer my advisor and I told the program about two committee members. A third professor confirmed in late March 2026, a few weeks before the one-year mark. After my proposal defense, will she automatically be on my dissertation committee, or do I have to invite her again? And if I want to replace her later, can I just do that myself?",
+    "answer": "She carries over automatically, because she was confirmed before the end of the year after your qualifying exam. Members confirmed by then automatically become part of your PhD Dissertation Committee after the proposal defense. You can't replace her on your own, though. Removing any of the initial committee members requires the ECE Graduate Director's approval.",
+    "key_points": [
+     "Yes, she automatically becomes a member of the dissertation committee after the proposal defense",
+     "This is because she was confirmed by the end of the year after the qualifying exam",
+     "Removing her requires the ECE Graduate Director's approval, so the student cannot do it alone"
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the year post-qualifying exam automatically become part of the student’s PhD Dissertation Committee post-proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "removing any of the initial committee members requires the ECE Graduate Director’s approval.",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "PhD committee carryover",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "post-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000315",
+     "answer": "Yes, she becomes automatically part of your dissertation committee, with no need to invite her again. Members confirmed by the end of the year after passing the qualifying exam automatically join the dissertation committee after the proposal defense, though you may keep or change the additional members. Her late-March 2026 confirmation was within a year of the April 2025 exam. If you want to replace her later, you cannot do it yourself: once the committee is formed, changes can be made only by the ECE Graduate Director, and only if a member cannot serve or your dissertation topic shifts and requires a modification. Otherwise the approval must come from the Dean of SGS.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "Tension: p.23 says students 'retain the discretion to keep or change the additional members for the dissertation committee,' and p.22 says removing any initial committee member requires Graduate Director approval, while p.24 restricts changes once formed to the Director for limited reasons. It is unclear whether 'additional members' includes her, since she was one of the three initial members. The handbook also says 'at least three members' within a year; she counts toward those three. Any replacement still needs the Graduate Director's approval."
+    },
+    "fact_checker": {
+     "id": "q000315",
+     "my_answer": "Yes, she carries over automatically because she was confirmed within a year of the April 2025 qualifying exam. You cannot replace her yourself: removing an initial member needs the Graduate Director's approval. The Director can change the committee only if she cannot serve or your topic shifts; any other change needs the SGS Dean's approval.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says removing her 'requires the ECE Graduate Director's approval' with no qualification. That is incomplete and misleading for a student who simply wants to replace her. p.24 says changes to a formed committee 'can only be made by the ECE Graduate Director and will be allowed solely if a member is unable to serve or if a shift in the student's dissertation topic necessitates a committee modification. In any other circumstances, approval must come from the Dean of the School of Graduate Studies.'"
+     ],
+     "missing_conditions_or_conflicts": [
+      "p.22 (Director approval to remove initial members) and p.24 (Director only for inability to serve or topic shift, otherwise the Dean) must be stated together.",
+      "p.23 says students 'retain the discretion to keep or change the additional members.' She is one of the initial three, so this discretion does not apply to her, but the solver flagged it as a possible point of confusion.",
+      "The question says she 'confirmed' but not that the program was notified. The handbook requires that students 'identify and notify the ECE Graduate Program' (p.22)."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Question: change 'A third professor confirmed in late March 2026' to 'A third professor confirmed in late March 2026, and we notified the program then.' Answer: keep the carry-over part. Replace the last sentence with: 'You can't replace her on your own. Removing an initial committee member requires the ECE Graduate Director's approval, and the Director may change the committee only if a member can't serve or your dissertation topic shifts. Any other change needs approval from the Dean of the School of Graduate Studies.' Key point 3: update to match. Evidence: add the p.24 quote 'Once the committee is formed, changes to its membership can only be made by the ECE Graduate Director and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation topic necessitates a committee modification. In any other circumstances, approval must come from the Dean of the School of Graduate Studies.'"
+    },
+    "quality": {
+     "id": "q000315",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Difficulty is overstated. The two parts come from adjacent passages and each is a direct application of one rule, so medium fits better than hard."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Question: added that the program was notified, since p.22 requires students to 'identify and notify'. Answer: kept the carry-over part. The replacement part now covers both the p.22 rule (Graduate Director approval to remove an initial member) and the p.24 rule (the Director may change the committee only if a member can't serve or the topic shifts; any other change needs the SGS Dean). I ",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000315",
+    "question": "I passed my PhD qualifying exam in April 2025. That summer my advisor and I told the program about two committee members. A third professor confirmed in late March 2026, and we notified the program then, a few weeks before the one-year mark. After my proposal defense, will she automatically be on my dissertation committee, or do I have to invite her again? And if I want to replace her later, can I just do that myself?",
+    "answer": "Yes, she carries over automatically. She was confirmed within a year of your qualifying exam, and members confirmed by then automatically join your PhD Dissertation Committee after the proposal defense. No, you can't replace her yourself. Removing an initial member requires the ECE Graduate Director's approval. The Director may change the committee only if a member can't serve or your dissertation topic shifts; any other change needs approval from the Dean of the School of Graduate Studies.",
+    "key_points": [
+     "She automatically becomes a dissertation committee member after the proposal defense, because she was confirmed within the year after the qualifying exam",
+     "The student cannot remove her alone; removing an initial committee member requires the ECE Graduate Director's approval",
+     "The Director may change membership only if a member is unable to serve or the dissertation topic shifts; otherwise the SGS Dean must approve"
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the year post-qualifying exam automatically become part of the student’s PhD Dissertation Committee post-proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "removing any of the initial committee members requires the ECE Graduate Director’s approval.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "changes to its membership can only be made by the ECE Graduate Director and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation topic necessitates a committee modification.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "In any other circumstances, approval must come from the Dean of the School of Graduate Studies.",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3",
+     "4.4.1"
+    ],
+    "topic": "PhD committee carryover",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "post-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000315",
+     "answer": "She is automatically on your dissertation committee. Members confirmed and notified to the program within one year of passing the qualifying exam automatically join the dissertation committee after the proposal defense. Late March 2026 is inside your April 2025 to April 2026 window, so you do not need to re-invite her. Replacing her is not something you can do on your own. Removing an initial committee member needs the ECE Graduate Director's approval. Once the committee is formed, changes are allowed only if a member is unable to serve or your dissertation topic changes enough to require it. Other changes need approval from the Dean of SGS.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is in tension here. Page 23 says students keep the discretion to 'keep or change the additional members' for the dissertation committee. Pages 22 and 24 require Graduate Director approval, or the Dean's, for removals. It is unclear whether 'additional members' means members beyond the initial three. If she is one of your initial three, the stricter rule applies. Also, the dissertation committee needs at least four members in total."
+    },
+    "fact_checker": {
+     "id": "q000315",
+     "my_answer": "She was confirmed within the year after the qualifying exam, so she automatically joins the dissertation committee after the proposal defense. You cannot remove her yourself: removing an initial member needs the Graduate Director's approval, which is allowed only if she can't serve or the topic shifts; otherwise the SGS Dean must approve.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The p.23 statement that students may 'keep or change the additional members' applies to members beyond the initial ones confirmed within the post-QE year. She is an initial member, so the stricter p.22/p.24 rules govern. The reference handles this correctly; no change needed."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000315",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer is about 85 words, over the concise limit.",
+      "The last sentence of the answer and key point 3 (the Director may change membership only if a member can't serve or the topic shifts, otherwise the SGS Dean) go beyond what was asked. The student only asked whether they can replace her themselves.",
+      "The scenario needs two separate passages (automatic carry-over of members confirmed within the year, and the Director's approval for removal), so it is multi_hop rather than a hard scenario. Difficulty is medium.",
+      "The two sub-questions are closely related, which is acceptable."
+     ],
+     "verdict": "revise",
+     "fix": "Shorten the answer to about 50 words: 'Yes. She was confirmed within a year of your qualifying exam, so she automatically joins your dissertation committee after the proposal defense. No, you can't remove her yourself; removing an initial committee member requires the ECE Graduate Director's approval.' Drop key point 3 (Director/Dean conditions), or fold it into key point 2 only if it is kept in the answer. Relabel as multi_hop, medium.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Shortened the answer to about 50 words. Removed the Director/Dean conditions from 4.4.1 because the student only asked whether they can replace her themselves. Dropped key point 3 and its two page-24 evidence quotes and section 4.4.1. Relabeled the item multi_hop/medium. Rechecked the handbook: the March 2026 confirmation falls within one year of the April 2025 exam, and she counts as one",
+   "at": "2026-12-12T23:20:44"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:21:30",
+   "version": {
+    "id": "q000315",
+    "question": "I passed my PhD qualifying exam in April 2025. That summer my advisor and I told the program about two committee members. A third professor confirmed in late March 2026, and we notified the program then, a few weeks before the one-year mark. After my proposal defense, will she automatically be on my dissertation committee, or do I have to invite her again? And if I want to replace her later, can I just do that myself?",
+    "answer": "Yes, she carries over automatically. She was confirmed within a year of your qualifying exam, so she automatically joins your PhD Dissertation Committee after the proposal defense. No, you can't remove her yourself. Removing an initial committee member requires the ECE Graduate Director's approval.",
+    "key_points": [
+     "She automatically becomes a dissertation committee member after the proposal defense, because she was confirmed within the year after the qualifying exam",
+     "The student cannot remove her alone; removing an initial committee member requires the ECE Graduate Director's approval"
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the year post-qualifying exam automatically become part of the student’s PhD Dissertation Committee post-proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "removing any of the initial committee members requires the ECE Graduate Director’s approval.",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "PhD committee carryover",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "post-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000315",
+     "answer": "Yes, most likely automatic. Members confirmed by the end of the year after the qualifying exam automatically become part of the Dissertation Committee after the proposal defense. You passed in April 2025, so the one-year mark was April 2026, and a late-March 2026 notification falls inside it. You can keep or change the additional members for the dissertation committee at your discretion. For later replacement, you cannot do it yourself. Once the committee is formed, only the ECE Graduate Director can change membership, and only if a member is unable to serve or the dissertation topic shifts. Any other change needs approval from the Dean of SGS. Separately, removing any of the initial committee members requires the Graduate Director's approval.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "Tension: p.23 says students 'retain the discretion to keep or change the additional members' for the dissertation committee, while p.22 and p.24 say removal of initial members needs Director approval and, once formed, changes only via the Director (or the Dean). It is unclear whether the 'discretion' applies before the dissertation committee is formed and what counts as 'initial'. The question does not say whether the third member counts as an 'initial' member. The proposal committee itself needs at least 4 members, so more may need to be invited beyond these three."
+    },
+    "fact_checker": {
+     "id": "q000315",
+     "my_answer": "Yes, she was confirmed within a year of the qualifying exam, so she automatically joins the dissertation committee after the proposal defense. You cannot replace her yourself: removing an initial member needs the Graduate Director's approval, and once the committee is formed the Director can change it only if a member can't serve or the topic shifts, with any other change needing the SGS Dean's approval.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer says removing her 'requires the ECE Graduate Director's approval', which is incomplete for a replacement 'later'. P.24 says that once the dissertation committee is formed, membership changes 'can only be made by the ECE Graduate Director and will be allowed solely if a member is unable to serve or if a shift in the student's dissertation topic necessitates a committee modification. In any other circumstances, approval must come from the Dean of the School of Graduate Studies.' Saying Director approval is enough suggests the Director alone can approve any replacement, which is wrong after formation."
+     ],
+     "missing_conditions_or_conflicts": [
+      "P.24's limits on changes after the committee is formed (Director only, only for inability to serve or a topic shift, otherwise Dean of SGS) are missing.",
+      "'Later' is ambiguous: before or after the dissertation committee is formed. Different passages govern each case (p.22 initial-member removal vs. p.24 post-formation changes).",
+      "P.23 says students 'retain the discretion to keep or change the additional members'. This does not apply to her, since she is one of the initial members confirmed within the year, but the answer should not imply that every member is locked in."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Question: change 'if I want to replace her later' to 'if I want to replace her after my dissertation committee is formed'. Answer: 'Yes. She was confirmed within a year of your qualifying exam, so she automatically joins your Dissertation Committee after the proposal defense; no re-invitation is needed. You can't replace her yourself. Removing an initial member needs the Graduate Director's approval, and once the committee is formed the Director may change it only if a member can't serve or your topic shifts; otherwise the SGS Dean must approve.' Key point 2: add these same conditions. Evidence: add the p.24 quote 'changes to its membership can only be made by the ECE Graduate Director and will be allowed solely if a member is unable to serve or if a shift in the student's dissertation topic necessitates a committee modification. In any other circumstances, approval must come from the Dean of the School of Graduate Studies.'"
+    },
+    "quality": {
+     "id": "q000315",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer is incomplete on the replacement part. The handbook has a second passage on committee changes: once the dissertation committee is formed, only the Graduate Director can change membership, and only if a member cannot serve or the dissertation topic shifts. Any other change needs approval from the SGS Dean. Saying only that the Director must approve could mislead a student.",
+      "The phrasing 'automatically' and 'invite her again' slightly gives away the expected answer."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the question. Revise the answer and key points to say that she carries over automatically and that the student cannot remove or replace her alone. A change needs the ECE Graduate Director's approval, and the Director can approve it only if she is unable to serve or the dissertation topic changes. Any other change needs the SGS Dean's approval.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed 'replace her later' to 'after my dissertation committee is formed', so the p.24 post-formation rule governs and there is one answer. Rephrased 'automatically' out of the question to avoid leaking the answer. The answer and key point 2 now state p.24's limits: the Director can make the change only if she cannot serve or the topic shifts, and any other change needs the SGS Dean's a",
+   "at": "2026-12-12T23:21:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:22:12",
+   "version": {
+    "id": "q000315",
+    "question": "I passed my PhD qualifying exam in April 2025. That summer my advisor and I told the program about two committee members. A third professor confirmed in late March 2026, and we notified the program then, a few weeks before the one-year mark. After my proposal defense, will she carry over onto my dissertation committee, or do I have to invite her again? And if I want to replace her after my dissertation committee is formed, can I just do that myself?",
+    "answer": "She carries over. She was confirmed within a year of your qualifying exam, so she automatically joins your Dissertation Committee after the proposal defense, with no re-invitation needed. You can't replace her yourself. Once the committee is formed, only the ECE Graduate Director can change membership, and only if a member can't serve or your dissertation topic shifts. Any other change needs approval from the Dean of the School of Graduate Studies.",
+    "key_points": [
+     "She automatically becomes a dissertation committee member after the proposal defense, because she was confirmed within the year after the qualifying exam",
+     "The student cannot replace her alone; once the committee is formed, only the ECE Graduate Director can change membership, and only if a member is unable to serve or the dissertation topic shift requires it",
+     "In any other circumstances, the change requires approval from the Dean of the School of Graduate Studies"
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the year post-qualifying exam automatically become part of the student’s PhD Dissertation Committee post-proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "Once the committee is formed, changes to its membership can only be made by the ECE Graduate Director and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation topic necessitates a committee modification.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "In any other circumstances, approval must come from the Dean of the School of Graduate Studies.",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "4.3",
+     "4.4.1"
+    ],
+    "topic": "PhD committee carryover",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "post-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000315",
+     "answer": "Yes, most likely she carries over automatically. The handbook says members confirmed by the end of the year after the qualifying exam automatically become part of the dissertation committee after the proposal defense. You passed in April 2025, so the cutoff is April 2026, and her late-March 2026 confirmation and notification fall inside it. You keep discretion to keep or change the additional members, so she is not locked in. Once the dissertation committee is formed, you cannot replace her yourself. Only the ECE Graduate Director can change membership, and only if a member is unable to serve or a change in your dissertation topic requires it. In any other circumstance, approval must come from the Dean of the School of Graduate Studies. Removing any of the initial committee members also requires the Graduate Director's approval.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says students keep discretion to keep or change the additional members for the dissertation committee, which is in some tension with the later rule that changes after formation need Director or Dean approval. The most natural reading is that discretion applies when the dissertation committee is being formed after the proposal defense, and the restrictions apply once it is formed. The handbook does not state exactly when the committee counts as formed. Also, the handbook says students must notify of 'at least three' members within a year, and the question says two were notified in summer 2025 plus this third one, which makes three, so the minimum is met. The exact one-year deadline date is not specified beyond 'within a year of passing'."
+    },
+    "fact_checker": {
+     "id": "q000315",
+     "my_answer": "She carries over automatically because she was confirmed before the April 2026 one-year mark. You cannot replace her yourself after the dissertation committee is formed: only the ECE Graduate Director can change membership, and only if a member cannot serve or a topic shift requires it; any other change needs approval from the Dean of the School of Graduate Studies.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "p.23 lets students 'keep or change the additional members' for the dissertation committee. That discretion covers members added beyond those confirmed within the post-qualifying year, so it does not apply to her. p.22 separately says removing any initial committee member requires Graduate Director approval. Both passages agree with the answer that the student cannot remove her unilaterally, so this does not undermine the reference."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000315",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook is slightly in tension on this point. One passage says members confirmed within the year after the qualifying exam automatically join the dissertation committee, but students 'retain the discretion to keep or change the additional members'. Another says removing any initial committee member needs Graduate Director approval. The scenario avoids the problem by making her one of the initial three members and asking about replacement after the committee is formed, so the answer is defensible.",
+      "The detail 'a few weeks before the one-year mark' mildly signals the expected answer, but it is a legitimate part of the scenario.",
+      "The reference answer is about 70 words and the key points match it. The two parts are closely related, which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-12T23:22:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000315",
+   "answer": "Yes, most likely she carries over automatically. The handbook says members confirmed by the end of the year after the qualifying exam automatically become part of the dissertation committee after the proposal defense. You passed in April 2025, so the cutoff is April 2026, and her late-March 2026 confirmation and notification fall inside it. You keep discretion to keep or change the additional members, so she is not locked in. Once the dissertation committee is formed, you cannot replace her yourself. Only the ECE Graduate Director can change membership, and only if a member is unable to serve or a change in your dissertation topic requires it. In any other circumstance, approval must come from the Dean of the School of Graduate Studies. Removing any of the initial committee members also requires the Graduate Director's approval.",
+   "pages": [
+    22,
+    23,
+    24
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says students keep discretion to keep or change the additional members for the dissertation committee, which is in some tension with the later rule that changes after formation need Director or Dean approval. The most natural reading is that discretion applies when the dissertation committee is being formed after the proposal defense, and the restrictions apply once it is formed. The handbook does not state exactly when the committee counts as formed. Also, the handbook says students must notify of 'at least three' members within a year, and the question says two were notified in summer 2025 plus this third one, which makes three, so the minimum is met. The exact one-year deadline date is not specified beyond 'within a year of passing'."
+  },
+  "fact_checker": {
+   "id": "q000315",
+   "my_answer": "She carries over automatically because she was confirmed before the April 2026 one-year mark. You cannot replace her yourself after the dissertation committee is formed: only the ECE Graduate Director can change membership, and only if a member cannot serve or a topic shift requires it; any other change needs approval from the Dean of the School of Graduate Studies.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "p.23 lets students 'keep or change the additional members' for the dissertation committee. That discretion covers members added beyond those confirmed within the post-qualifying year, so it does not apply to her. p.22 separately says removing any initial committee member requires Graduate Director approval. Both passages agree with the answer that the student cannot remove her unilaterally, so this does not undermine the reference."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000315",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook is slightly in tension on this point. One passage says members confirmed within the year after the qualifying exam automatically join the dissertation committee, but students 'retain the discretion to keep or change the additional members'. Another says removing any initial committee member needs Graduate Director approval. The scenario avoids the problem by making her one of the initial three members and asking about replacement after the committee is formed, so the answer is defensible.",
+    "The detail 'a few weeks before the one-year mark' mildly signals the expected answer, but it is a legitimate part of the scenario.",
+    "The reference answer is about 70 words and the key points match it. The two parts are closely related, which is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD dissertation committee formation and changes",
+  "theme": "Whether a committee member confirmed within a year of quals carries over to the dissertation committee, and who can change membership once the committee is formed.",
+  "tests": "Members confirmed by the end of the year after the qualifying exam automatically join the PhD Dissertation Committee after the proposal defense. Once the committee is formed, only the ECE Graduate Director can change membership, and only if a member is unable to serve or a shift in dissertation topic requires it. Any other change needs approval from the Dean of the School of Graduate Studies.",
+  "skill": "combine two rules",
+  "text": "PhD dissertation committee formation and changes. Whether a committee member confirmed within a year of quals carries over to the dissertation committee, and who can change membership once the committee is formed. Tests: Members confirmed by the end of the year after the qualifying exam automatically join the PhD Dissertation Committee after the proposal defense. Once the committee is formed, only the ECE Graduate Director can change membership, and only if a member is unable to serve or a shift in dissertation topic requires it. Any other change needs approval from the Dean of the School of Graduate Studies. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000315",
+  "my_answer": "Yes, she carries over. She was confirmed and the program was notified before the one-year mark after your April 2025 qualifying exam. Members confirmed by then automatically join the Dissertation Committee after the proposal defense (pp.22-23). You cannot replace her on your own once the dissertation committee is formed. Only the ECE Graduate Director can change membership, and only if a member is unable to serve or a shift in your dissertation topic requires it. Any other change needs approval from the Dean of the School of Graduate Studies (p.24). Even earlier, removing an initial member required the Graduate Director's approval (p.22). The p.23 note that students may keep or change 'additional' members applies to members added beyond the initial ones. She is an initial member, so it doesn't apply to her.",
+  "pages": [
+   22,
+   23,
+   24
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

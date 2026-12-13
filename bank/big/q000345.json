@@ -1,0 +1,260 @@
+{
+ "question": "I'm an MS student with a 3.8 GPA, and I'm applying for a TA position for next semester. I still have one Incomplete from last semester that I haven't finished. Can I hold a TA appointment while that Incomplete is on my record?",
+ "answer": "No. Students with Incomplete (IN) grades are not eligible for TA, GA or Fellowship support, regardless of GPA. You would need to resolve the Incomplete first.",
+ "key_points": [
+  "No: students with an Incomplete (IN) grade are ineligible for TA support regardless of GPA"
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2"
+ ],
+ "topic": "Incomplete grades and TA eligibility",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student seeking TA appointment",
+ "id": "q000345",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:50",
+ "source": {
+  "idea": {
+   "category": "Incomplete grades and TA eligibility",
+   "theme": "Whether a student with an unresolved Incomplete grade is eligible for a TA appointment.",
+   "tests": "Students with Incomplete grades are not eligible for TA, GA, or Fellowship support. An Incomplete must be resolved within one semester of the original semester, or it must be converted to a Permanent Incomplete.",
+   "bank_sim": 0.8356
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a student with an unresolved Incomplete grade is eligible for a TA appointment.",
+   "at": "2026-12-12T23:15:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000345",
+    "question": "I'm an MS student with a 3.8 GPA, and I'm applying for a TA position for next semester. I still have one Incomplete from last semester that I haven't finished. Can I hold a TA appointment while that Incomplete is on my record?",
+    "answer": "No. Students with Incomplete (IN) grades are not eligible for TA, GA or Fellowship support, regardless of GPA. You would need to resolve the Incomplete first. An IN must be resolved within one semester following the semester in which it was received.",
+    "key_points": [
+     "No, students with IN grades are not eligible for TA support",
+     "A strong GPA does not override the Incomplete restriction",
+     "An Incomplete must be resolved within one semester following the original semester"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original semester.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Incomplete grades and TA eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student seeking TA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000345",
+     "answer": "No, not while the Incomplete is on your record. Section 8.2 says students with IN grades are not eligible for TA/GA/Fellowship support, or for for-credit internships and practical training. A 3.8 GPA does not change this. Resolve the Incomplete first. It must be resolved within one semester of the original semester, or it must be converted to a Permanent Incomplete (PIN).",
+     "pages": [
+      28,
+      30
+     ],
+     "confidence": "high",
+     "notes": "TA hiring is competitive and decided by the Department Chair. The handbook does not say whether a pending TA application is treated differently from holding an appointment. The rule is phrased as eligibility for support."
+    },
+    "fact_checker": {
+     "id": "q000345",
+     "my_answer": "No. Students with IN grades are not eligible for TA/GA/Fellowship support (p.28), and a high GPA does not change that.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The final sentence and key point 3 ('An IN must be resolved within one semester following the original semester') are correct (p.28) but do not answer the question asked. They are also incomplete: p.28 lets an unresolved IN be converted to a Permanent Incomplete (PIN) instead, and the handbook does not say whether a PIN also blocks TA eligibility. A grader could therefore penalize correct answers that leave this out or phrase it differently."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the reference answer ('An IN must be resolved within one semester following the semester in which it was received.'), remove key point 3, and drop the second evidence quote. Keep: 'No. Students with Incomplete (IN) grades are not eligible for TA, GA or Fellowship support, regardless of GPA. You would need to resolve the Incomplete first.'"
+    },
+    "quality": {
+     "id": "q000345",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Key point 3 and the last answer sentence (an IN must be resolved within one semester) go beyond what was asked.",
+      "Key point 2 largely restates key point 1.",
+      "The question applies a single rule with a GPA distractor, so easy is more accurate than medium."
+     ],
+     "verdict": "revise",
+     "fix": "Drop key point 3 and the final sentence of the answer. Merge key point 2 into key point 1, for example 'No: students with an Incomplete are ineligible for TA support regardless of GPA'. Keep the question as is.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Deleted the out-of-scope final sentence about the one-semester resolution deadline. That sentence was also incomplete because it omitted the PIN conversion option. Removed the matching key point and evidence quote. Merged the GPA point into the main key point. Lowered difficulty to easy. The question is unchanged.",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000345",
+    "question": "I'm an MS student with a 3.8 GPA, and I'm applying for a TA position for next semester. I still have one Incomplete from last semester that I haven't finished. Can I hold a TA appointment while that Incomplete is on my record?",
+    "answer": "No. Students with Incomplete (IN) grades are not eligible for TA, GA or Fellowship support, regardless of GPA. You would need to resolve the Incomplete first.",
+    "key_points": [
+     "No: students with an Incomplete (IN) grade are ineligible for TA support regardless of GPA"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Incomplete grades and TA eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student seeking TA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000345",
+     "answer": "No. Students with Incomplete (IN) grades are not eligible for TA/GA/Fellowship support, so you should resolve the Incomplete before taking a TA appointment. Your 3.8 GPA does not change this. Also, an IN must be resolved within one semester of the original semester, or converted to a Permanent Incomplete through the ECE Graduate Program Office.",
+     "pages": [
+      28
+     ],
+     "confidence": "high",
+     "notes": "Handbook states IN grades make students ineligible for TA/GA/Fellowship support without exception for a single Incomplete. It is not clear whether the restriction applies at application time or at appointment time; the safe reading is to finish the IN first."
+    },
+    "fact_checker": {
+     "id": "q000345",
+     "my_answer": "No. Students with IN grades are not eligible for TA/GA/Fellowship support, and the handbook makes no GPA exception (p.28).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000345",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Mostly a single-fact lookup dressed as a scenario. The 3.8 GPA is a harmless distractor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:20:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000345",
+   "answer": "No. Students with Incomplete (IN) grades are not eligible for TA/GA/Fellowship support, so you should resolve the Incomplete before taking a TA appointment. Your 3.8 GPA does not change this. Also, an IN must be resolved within one semester of the original semester, or converted to a Permanent Incomplete through the ECE Graduate Program Office.",
+   "pages": [
+    28
+   ],
+   "confidence": "high",
+   "notes": "Handbook states IN grades make students ineligible for TA/GA/Fellowship support without exception for a single Incomplete. It is not clear whether the restriction applies at application time or at appointment time; the safe reading is to finish the IN first."
+  },
+  "fact_checker": {
+   "id": "q000345",
+   "my_answer": "No. Students with IN grades are not eligible for TA/GA/Fellowship support, and the handbook makes no GPA exception (p.28).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000345",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Mostly a single-fact lookup dressed as a scenario. The 3.8 GPA is a harmless distractor."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "Incomplete grades and assistantship eligibility",
+  "theme": "Whether a student with an outstanding Incomplete grade can hold a TA appointment.",
+  "tests": "Students with IN (Incomplete) grades are not eligible for TA, GA or Fellowship support, or for for-credit internships and practical training. This applies regardless of GPA.",
+  "skill": "apply a rule to a case",
+  "text": "Incomplete grades and assistantship eligibility. Whether a student with an outstanding Incomplete grade can hold a TA appointment. Tests: Students with IN (Incomplete) grades are not eligible for TA, GA or Fellowship support, or for for-credit internships and practical training. This applies regardless of GPA. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000345",
+  "my_answer": "No. Students with IN grades are not eligible for TA/GA/Fellowship support. A high GPA does not override this, so the Incomplete must be resolved first.",
+  "pages": [
+   28
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "question": "I'm a non-thesis MS student on an F-1 visa doing a 0-credit CPT this summer, registered under 16:332:844. I know I have to write a technical report on my CPT work. Where do I submit it, and who reviews it?",
+ "answer": "Submit the CPT technical report to the ECE Graduate Program Office. Both your advisor and the ECE Graduate Director review it.",
+ "key_points": [
+  "The report is submitted to the ECE Graduate Program Office",
+  "The report is reviewed by the student's advisor and the ECE Graduate Director"
+ ],
+ "evidence": [
+  {
+   "page": 58,
+   "quote": "Those pursuing the non-thesis MS track are obligated to write a technical report on their CPT work and submit it to the ECE Graduate Program Office. This report undergoes review by both the student’s advisor and the ECE Graduate Director.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "For those taking a 0-credit CPT, registration should be under 16:332:844 (Internship in ECE).",
+   "found_pages": [
+    59
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix G.2.1"
+ ],
+ "topic": "CPT technical report",
+ "question_type": "procedural",
+ "difficulty": "easy",
+ "persona": "international non-thesis MS student",
+ "id": "q000335",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:50",
+ "source": {
+  "idea": {
+   "category": "CPT: non-thesis MS technical report",
+   "theme": "Who reviews the report a non-thesis MS student must write on CPT work, and how that report relates to the technical paper.",
+   "tests": "Non-thesis MS students doing CPT must write a technical report submitted to the ECE Graduate Program Office, reviewed by the student's advisor and the ECE Graduate Director; activities pursued during CPT are incorporated into the MS technical paper or thesis.",
+   "bank_sim": 0.8
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Who reviews the report a non-thesis MS student must write on CPT work, and how that report relates to the technical pape",
+   "at": "2026-12-12T23:15:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000335",
+    "question": "I'm a non-thesis MS student on an F-1 visa doing CPT next semester. I know I have to write a technical report on my CPT work. Where do I submit it, who reviews it, and does the CPT work have to feed into my MS technical paper?",
+    "answer": "Submit the CPT technical report to the ECE Graduate Program Office. It is reviewed by your advisor and the ECE Graduate Director. Yes, the activities you pursue during CPT are to be incorporated into your MS technical paper.",
+    "key_points": [
+     "The report is submitted to the ECE Graduate Program Office",
+     "The report is reviewed by the student's advisor and the ECE Graduate Director",
+     "CPT activities must be incorporated into the MS technical paper"
+    ],
+    "evidence": [
+     {
+      "page": 58,
+      "quote": "Those pursuing the non-thesis MS track are obligated to write a technical report on their CPT work and submit it to the ECE Graduate Program Office. This report undergoes review by both the student’s advisor and the ECE Graduate Director.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Importantly, activities pursued during CPT will be incorporated into their MS technical paper or MS thesis.",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT technical report",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "international non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000335",
+     "answer": "Submit the technical report to the ECE Graduate Program Office. It is reviewed by both your advisor and the ECE Graduate Director. Yes, the CPT work must feed into your MS technical paper: CPT requires a collaborative project among you, your advisor, and the company that is an integral part of your MS technical paper (or thesis/dissertation). Your CPT activities will be incorporated into your MS technical paper.",
+     "pages": [
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook gives no deadline for the CPT report. The handbook is slightly in tension here: the technical report is a separate requirement, while the CPT project is required to be integral to the technical paper. Also, if you register for CPT credits, you need to follow the for-credit internship rules (Section 3.5), which separately require an internship report of at least 3,000 words to the supervising faculty, submitted within two weeks of finishing. The relationship between these two reports is unclear."
+    },
+    "fact_checker": {
+     "id": "q000335",
+     "my_answer": "You submit the CPT technical report to the ECE Graduate Program Office, and your advisor and the ECE Graduate Director review it. Your CPT activities will be incorporated into your MS technical paper, since the CPT project must be integral to it (pp. 58–59).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The question says only 'next semester'. In fall or spring, a non-thesis MS student doing CPT must register for 1–3 credits of 16:332:601/602. That registration is classed as a For-Credit Internship and triggers Section 3.5 (p.59, pp.14–15). Section 3.5 requires a separate internship report of at least 3,000 words. That report goes to the faculty supervising the internship credits within two weeks, and that faculty member sends an assessment to the Graduate Program Office. The handbook does not say whether this is the same report as the G.2.1 CPT report. For a fall/spring CPT, 'where do I submit it and who reviews it' therefore has two possible answers. The blind solver flagged this tension."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Make the question unambiguous by limiting it to a 0-credit summer CPT. For example: 'I'm a non-thesis MS student on an F-1 visa doing a 0-credit CPT this summer (registered under 16:332:844)...'. This keeps the for-credit internship report rules out of scope. Keep the answer and key points as they are. Optionally add the p.58 quote that the CPT project 'must form an integral part of the student's MS thesis, MS technical paper, or PhD dissertation'."
+    },
+    "quality": {
+     "id": "q000335",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Three separate sub-questions (where to submit, who reviews, whether it feeds the technical paper) exceed the limit of two closely related parts.",
+      "The item is a plain single-passage lookup, so it is easier than 'medium'.",
+      "'Next semester' is irrelevant detail."
+     ],
+     "verdict": "revise",
+     "fix": "Keep two parts: where the CPT technical report is submitted and who reviews it. Move the 'must it feed my technical paper' point into a separate item, or drop it. Remove it from the answer and key points, leaving two key points. Set difficulty to easy.",
+     "question_type": "procedural",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Limited the scenario to a 0-credit summer CPT registered under 16:332:844. This keeps the Section 3.5 for-credit internship report rules out of scope, so 'where/who' has a single answer. Dropped the third sub-question about feeding the technical paper, along with its key point and evidence. Replaced the irrelevant 'next semester' detail. Set difficulty to easy.",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000335",
+    "question": "I'm a non-thesis MS student on an F-1 visa doing a 0-credit CPT this summer, registered under 16:332:844. I know I have to write a technical report on my CPT work. Where do I submit it, and who reviews it?",
+    "answer": "Submit the CPT technical report to the ECE Graduate Program Office. Both your advisor and the ECE Graduate Director review it.",
+    "key_points": [
+     "The report is submitted to the ECE Graduate Program Office",
+     "The report is reviewed by the student's advisor and the ECE Graduate Director"
+    ],
+    "evidence": [
+     {
+      "page": 58,
+      "quote": "Those pursuing the non-thesis MS track are obligated to write a technical report on their CPT work and submit it to the ECE Graduate Program Office. This report undergoes review by both the student’s advisor and the ECE Graduate Director.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "For those taking a 0-credit CPT, registration should be under 16:332:844 (Internship in ECE).",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT technical report",
+    "question_type": "procedural",
+    "difficulty": "easy",
+    "persona": "international non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000335",
+     "answer": "Submit the technical report to the ECE Graduate Program Office. It is reviewed by your advisor and the ECE Graduate Director. This applies because you are a non-thesis MS student on CPT. The 0-credit registration under 16:332:844 does not change that requirement.",
+     "pages": [
+      58,
+      59
+     ],
+     "confidence": "high",
+     "notes": "The handbook gives no deadline or format for this CPT report. Section 3.5 has a two-week deadline and a 3,000-word minimum, but those apply to for-credit internship reports and not to 0-credit CPT. The handbook does not say whether a non-thesis student who has not chosen an advisor should use a different reviewer."
+    },
+    "fact_checker": {
+     "id": "q000335",
+     "my_answer": "Submit the CPT technical report to the ECE Graduate Program Office; your advisor and the ECE Graduate Director review it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000335",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:20:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000335",
+   "answer": "Submit the technical report to the ECE Graduate Program Office. It is reviewed by your advisor and the ECE Graduate Director. This applies because you are a non-thesis MS student on CPT. The 0-credit registration under 16:332:844 does not change that requirement.",
+   "pages": [
+    58,
+    59
+   ],
+   "confidence": "high",
+   "notes": "The handbook gives no deadline or format for this CPT report. Section 3.5 has a two-week deadline and a 3,000-word minimum, but those apply to for-credit internship reports and not to 0-credit CPT. The handbook does not say whether a non-thesis student who has not chosen an advisor should use a different reviewer."
+  },
+  "fact_checker": {
+   "id": "q000335",
+   "my_answer": "Submit the CPT technical report to the ECE Graduate Program Office; your advisor and the ECE Graduate Director review it.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000335",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "procedural",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "CPT technical report for non-thesis MS",
+  "theme": "Where a non-thesis MS student submits the CPT technical report and who reviews it.",
+  "tests": "Non-thesis MS students on CPT must write a technical report and submit it to the ECE Graduate Program Office. The student's advisor and the ECE Graduate Director both review it. A 0-credit CPT is registered under 16:332:844 (Internship in ECE).",
+  "skill": "single fact lookup",
+  "text": "CPT technical report for non-thesis MS. Where a non-thesis MS student submits the CPT technical report and who reviews it. Tests: Non-thesis MS students on CPT must write a technical report and submit it to the ECE Graduate Program Office. The student's advisor and the ECE Graduate Director both review it. A 0-credit CPT is registered under 16:332:844 (Internship in ECE). Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000335",
+  "my_answer": "Submit the CPT technical report to the ECE Graduate Program Office. It is reviewed by both your advisor and the ECE Graduate Director. This requirement applies to non-thesis MS students regardless of CPT credit count.",
+  "pages": [
+   58,
+   59
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

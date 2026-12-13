@@ -1,0 +1,286 @@
+{
+ "question": "I finished this fall with Incompletes in two of my grad courses. If both are still open a semester later, what happens to my registration?",
+ "answer": "You will be barred from registering for further courses until all of your IN grades are addressed. Students with more than one Incomplete get one semester to reduce the count to one or none, and both of yours would still be open.",
+ "key_points": [
+  "The student will be prohibited from registering for further courses",
+  "The bar lasts until all IN grades are addressed"
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with more than one IN grade are given one semester to decrease the count to one or none.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2"
+ ],
+ "topic": "Multiple Incomplete grades",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student",
+ "id": "q000317",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:43",
+ "source": {
+  "idea": {
+   "category": "Incomplete grades and registration",
+   "theme": "What happens to a student holding two Incomplete grades, and how many semesters do they have to fix it?",
+   "tests": "Students with more than one IN grade have one semester to reduce the count to one or none. If they do not, they are prohibited from registering for further courses until all IN grades are addressed.",
+   "bank_sim": 0.7315
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: What happens to a student holding two Incomplete grades, and how many semesters do they have to fix it?",
+   "at": "2026-12-12T23:15:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000317",
+    "question": "I finished this fall with Incompletes in two of my grad courses. How long do I have to deal with them? And what happens if both are still open after that?",
+    "answer": "You have one semester to get down to one Incomplete or none. If you still have more than one after that semester, you will be barred from registering for further courses until all of your IN grades are addressed.",
+    "key_points": [
+     "The student has one semester to reduce the number of Incompletes",
+     "The target is one Incomplete or none",
+     "If the student misses this, they are prohibited from registering for further courses until all IN grades are addressed"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are given one semester to decrease the count to one or none.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Multiple Incomplete grades",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000317",
+     "answer": "You have one semester after the original semester to resolve each Incomplete. If not resolved in that time, you must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Because you have more than one IN, you are given one semester to reduce the count to one or none. If that is not achieved, you will be prohibited from registering for further courses until all IN grades are addressed. Meanwhile, students with INs are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and cannot graduate. The program will not endorse degree applications with more than two PINs.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not clearly separate the two clocks: resolve within one semester following the original semester (and then request PIN), and reduce multiple INs to one or none within one semester. Also, p.29 says a retained IN not addressed in the next semester is a potential probation trigger, and 3 INs in a single semester is an automatic trigger, so two INs alone is not automatic probation."
+    },
+    "fact_checker": {
+     "id": "q000317",
+     "my_answer": "Each Incomplete must be resolved within the semester following fall; any you can't resolve must be converted to a Permanent Incomplete through the Graduate Program Office. If more than one is still open after that semester, you are barred from registering until all IN grades are addressed.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'You have one semester to get down to one Incomplete or none' presents the multi-IN threshold as the whole deadline. That implies you may keep one IN open. p.28 says each IN 'must be resolved within one semester following the original semester. If not addressed within this period, the student must request its conversion to a “Permanent Incomplete” (PIN)'."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Two p.28 rules run on the same clock and are in tension: resolve each IN within one semester or convert it to a PIN, and reduce multiple INs to one or none within one semester. The answer must state both.",
+      "p.29 lists 'Retaining an Incomplete grade that is not addressed in the immediate next semester' as a potential probation trigger. This bears directly on 'what happens if both are still open'."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'Each Incomplete must be resolved within one semester after fall (by the end of spring); any not resolved must be converted to a Permanent Incomplete through the ECE Graduate Program Office. Because you have two, if more than one is still open after that semester you'll be prohibited from registering until all IN grades are addressed, and an unaddressed IN may also lead to academic probation.' Update key points to match. Evidence: add the p.28 quote 'Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original semester.' and the p.29 quote 'Retaining an Incomplete grade that is not addressed in the immediate next semester.'"
+    },
+    "quality": {
+     "id": "q000317",
+     "scores": {
+      "clarity": 3,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The handbook has two overlapping Incomplete rules. Each IN must be resolved within one semester after the original semester, or converted to a Permanent Incomplete (PIN) through the Graduate Program Office. Students with more than one IN get one semester to get down to one or none, or they are barred from registering.",
+      "The question 'how long do I have to deal with them?' invites both rules, but the reference answer gives only the second and omits the PIN route. 'After that' is ambiguous as to which deadline it refers to.",
+      "The answer is therefore incomplete, and the key points are not jointly sufficient for the question as asked."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the question, but make the reference answer and key points cover both rules. Each IN must be resolved within one semester of the original semester, or the student must request conversion to a PIN via the ECE Graduate Program Office. With more than one IN, the student has one semester to get down to one or none, or is barred from registering until all INs are addressed. Alternatively, narrow the question to 'If I still have both Incompletes a semester later, what happens to my registration?' and keep the current answer.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers said the original question ('how long do I have...') was too open. It invited two overlapping p.28 rules: each IN must be resolved within one semester or converted to a PIN, and multiple INs must drop to one or none within one semester. It also invited the p.29 probation trigger. Following the quality reviewer's alternative, I narrowed the question to the registration conse",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000317",
+    "question": "I finished this fall with Incompletes in two of my grad courses. If both are still open a semester later, what happens to my registration?",
+    "answer": "You will be barred from registering for further courses until all of your IN grades are addressed. Students with more than one Incomplete get one semester to reduce the count to one or none, and both of yours would still be open.",
+    "key_points": [
+     "The student will be prohibited from registering for further courses",
+     "The bar lasts until all IN grades are addressed"
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are given one semester to decrease the count to one or none.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Multiple Incomplete grades",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000317",
+     "answer": "You will be barred from registering. Students with more than one IN get one semester to reduce the count to one or none. If you do not, you cannot register for further courses until all INs are addressed. Each IN should also be resolved within one semester, or you must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. While INs are open you are not eligible for TA/GA/Fellowship support, for-credit internships, or practical training. Unresolved INs can also lead to academic probation and block graduation.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "high",
+     "notes": "The handbook is slightly unclear on how the one-semester grace period relates to the one-semester resolution deadline. It also does not say whether converting both to PINs would end the registration block. More than two PINs prevents the program from endorsing a degree application."
+    },
+    "fact_checker": {
+     "id": "q000317",
+     "my_answer": "With more than one IN you get one semester to reduce the count to one or none; if both are still open, you are prohibited from registering for further courses until all IN grades are addressed.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000317",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The answer's second sentence restates the premise but is acceptable.",
+      "The handbook also says an unresolved IN must be converted to a PIN after one semester. Because the question asks only about registration, this does not affect the answer.",
+      "Single-passage rule applied to a simple case, so the difficulty is easy."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:20:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000317",
+   "answer": "You will be barred from registering. Students with more than one IN get one semester to reduce the count to one or none. If you do not, you cannot register for further courses until all INs are addressed. Each IN should also be resolved within one semester, or you must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. While INs are open you are not eligible for TA/GA/Fellowship support, for-credit internships, or practical training. Unresolved INs can also lead to academic probation and block graduation.",
+   "pages": [
+    28,
+    29
+   ],
+   "confidence": "high",
+   "notes": "The handbook is slightly unclear on how the one-semester grace period relates to the one-semester resolution deadline. It also does not say whether converting both to PINs would end the registration block. More than two PINs prevents the program from endorsing a degree application."
+  },
+  "fact_checker": {
+   "id": "q000317",
+   "my_answer": "With more than one IN you get one semester to reduce the count to one or none; if both are still open, you are prohibited from registering for further courses until all IN grades are addressed.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000317",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The answer's second sentence restates the premise but is acceptable.",
+    "The handbook also says an unresolved IN must be converted to a PIN after one semester. Because the question asks only about registration, this does not affect the answer.",
+    "Single-passage rule applied to a simple case, so the difficulty is easy."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Incomplete (IN) grades and registration holds",
+  "theme": "What happens to registration when a student with more than one Incomplete fails to reduce them within a semester.",
+  "tests": "Students with more than one IN grade have one semester to reduce the count to one or zero. If they do not, they are barred from registering for further courses until all IN grades are resolved.",
+  "skill": "apply a rule to a case",
+  "text": "Incomplete (IN) grades and registration holds. What happens to registration when a student with more than one Incomplete fails to reduce them within a semester. Tests: Students with more than one IN grade have one semester to reduce the count to one or zero. If they do not, they are barred from registering for further courses until all IN grades are resolved. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000317",
+  "my_answer": "A student with more than one IN grade gets one semester to reduce the count to one or none. If both are still open after that semester, you will be prohibited from registering for further courses until all IN grades are addressed.",
+  "pages": [
+   28
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

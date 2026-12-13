@@ -1,0 +1,301 @@
+{
+ "question": "I'm a Rutgers BS/MS student finishing my BS this fall and want to take two graduate courses now. Do I need anyone's approval, and how many graduate credits must I still take after I become an MS student?",
+ "answer": "Yes. To take graduate courses before completing your BS, you need permission from the Graduate Program Office (ECEGradProgram@soe.rutgers.edu). After you transition to the MS program, you must complete at least 9 graduate course credits.",
+ "key_points": [
+  "Taking graduate courses before completing the BS requires permission from the Graduate Program Office",
+  "At least 9 graduate course credits must be completed after transitioning to the MS program"
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "If students wish to enroll in graduate courses before completing their BS degree, they must obtain permission from the Graduate Program Office",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Additionally, students must complete at least nine (9) graduate course credits after transitioning to the MS program.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (Special Provisions for BS/MS Combined Program)"
+ ],
+ "topic": "BS/MS grad course rules",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "BS/MS student (Rutgers senior)",
+ "id": "q000356",
+ "status": "rejected",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:25:20",
+ "source": {
+  "idea": {
+   "category": "BS/MS students: application term, BS degree conferral and the post-transition graduate credit rule",
+   "theme": "A current Rutgers BS student who wants to start the MS in spring and take graduate courses during their final undergraduate term asks how the start term, the BS conferral date and the required post-transition graduate credits fit together.",
+   "tests": "The BS/MS application requires the student to choose a start term that ensures all BS requirements are completed and the BS degree is obtained before the MS program starts. BS/MS students may begin graduate courses while completing their BS, but must obtain the BS degree before being formally recognized as MS students. They must complete at least nine graduate credits after transitioning to the MS program. Enrolling in graduate courses before finishing the BS requires permission from the Graduate Program Office.",
+   "bank_sim": 0.8429
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A current Rutgers BS student who wants to start the MS in spring and take graduate courses during their final undergradu",
+   "at": "2026-12-12T23:25:20"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:25:39",
+   "version": {
+    "id": "q000356",
+    "question": "I'm a Rutgers ECE senior applying to the BS/MS program. I'll finish all my BS requirements this fall and have my BS before spring starts, so I want to begin the MS in spring. I'd also like to take two grad courses during my final fall semester. Which start term should I pick on the application, do I need anyone's permission for the fall grad courses, and how many grad credits do I have to take after I officially become an MS student?",
+    "answer": "Choose spring as your start term. The term must be one where all BS requirements are complete and the BS degree is obtained before the MS begins. To take graduate courses while still a BS student, you need permission from the Graduate Program Office. Once you transition to the MS program, you must complete at least 9 graduate course credits.",
+    "key_points": [
+     "Select spring as the start term, since the BS degree must be obtained before the MS program starts",
+     "Taking graduate courses before completing the BS requires permission from the Graduate Program Office",
+     "At least 9 graduate course credits must be completed after transitioning to the MS program"
+    ],
+    "evidence": [
+     {
+      "page": 8,
+      "quote": "Term: Choose the term when you plan to begin your MS program, ensuring all BS requirements",
+      "found_pages": [
+       8
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "they must complete their BS degree and obtain the degree before being formally recognized as MS students. Additionally, students must complete at least nine (9) graduate course credits after transitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "If students wish to enroll in graduate courses before completing their BS degree, they must obtain permission from the Graduate Program Office",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "2.2",
+     "3.4 (Special Provisions for BS/MS Combined Program)"
+    ],
+    "topic": "BS/MS start and transition",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "BS/MS applicant (Rutgers senior)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000356",
+     "answer": "Pick the spring term as your start term. The application says to choose the term when you plan to begin the MS, ensuring all BS requirements are completed and the BS degree is obtained before the MS starts. Yes, you need permission: to take graduate courses before completing your BS, you must get permission from the Graduate Program Office (ECEGradProgram@soe.rutgers.edu). After becoming an MS student you must complete at least 9 graduate course credits (you cannot finish all 30 MS credits before earning the BS).",
+     "pages": [
+      8,
+      13
+     ],
+     "confidence": "high",
+     "notes": "Handbook does not state whether fall grad courses taken as an undergrad count toward the 9 post-transition credits; it says the 9 must be completed after transitioning, so they do not. Also the BS/MS application timeline (mid-November start of senior year application) is given for a senior-year cycle; the handbook does not specify exact spring-start deadlines, see the admissions website."
+    },
+    "fact_checker": {
+     "id": "q000356",
+     "my_answer": "Choose spring, since the BS must be complete and conferred before the MS starts. Taking grad courses while still a BS student requires Graduate Program Office permission. You must complete at least 9 graduate course credits after transitioning to the MS.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000356",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question bundles three parts (start term, permission, credit count). The criteria allow at most two.",
+      "The start-term part is nearly trivial: the student has already said they'll finish the BS this fall and start the MS in spring.",
+      "The 'procedural' label doesn't fit well. The remaining parts are direct policy lookups."
+     ],
+     "verdict": "revise",
+     "fix": "Drop the start-term part. Rewrite as: 'I'm a Rutgers BS/MS student finishing my BS this fall and want to take two graduate courses now. Do I need anyone's approval, and how many graduate credits must I still take after I become an MS student?' Answer: you need permission from the Graduate Program Office, and at least 9 graduate credits must be completed after transitioning to the MS. Key points: (1) permission from the Graduate Program Office; (2) at least 9 graduate credits after transitioning to the MS program. Re-label as direct and easy.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Dropped the near-trivial start-term part so the question has two parts. Rewrote the question per the reviewer. Trimmed the answer and key points to the permission and 9-credit facts. Removed the start-term evidence and section 2.2. Re-labeled as direct and easy.",
+   "at": "2026-12-12T23:25:52"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:26:11",
+   "version": {
+    "id": "q000356",
+    "question": "I'm a Rutgers BS/MS student finishing my BS this fall and want to take two graduate courses now. Do I need anyone's approval, and how many graduate credits must I still take after I become an MS student?",
+    "answer": "Yes. To take graduate courses before completing your BS, you need permission from the Graduate Program Office (ECEGradProgram@soe.rutgers.edu). After you transition to the MS program, you must complete at least 9 graduate course credits.",
+    "key_points": [
+     "Taking graduate courses before completing the BS requires permission from the Graduate Program Office",
+     "At least 9 graduate course credits must be completed after transitioning to the MS program"
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "If students wish to enroll in graduate courses before completing their BS degree, they must obtain permission from the Graduate Program Office",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Additionally, students must complete at least nine (9) graduate course credits after transitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (Special Provisions for BS/MS Combined Program)"
+    ],
+    "topic": "BS/MS grad course rules",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "BS/MS student (Rutgers senior)"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000356",
+     "answer": "Yes, you need permission from the Graduate Program Office (ECEGradProgram@soe.rutgers.edu) to enroll in graduate courses before completing your BS degree. After you become an MS student (BS degree conferred), you must complete at least 9 graduate course credits; you cannot finish all 30 MS credits while still a BS student.",
+     "pages": [
+      13
+     ],
+     "confidence": "high",
+     "notes": "Handbook says 'at least nine (9) graduate course credits after transitioning to the MS program'. Related: those graduate courses must not be counted toward the BS degree if you want them to count toward the MS (Section 7, p.26). Transfer-related rules do not change the 9-credit figure."
+    },
+    "fact_checker": {
+     "id": "q000356",
+     "my_answer": "Yes, you need permission from the Graduate Program Office to take graduate courses before completing your BS, and you must complete at least 9 graduate course credits after transitioning to the MS program (p.13).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000356",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Both parts are closely related, self-contained, and answered directly by one BS/MS passage.",
+      "The labels are correct: direct and easy."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:26:11"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Decide whether 'how many must I still take' means the policy floor (9) or this student's actual remaining requirement. If it means the floor, keep the item but reword the answer and key point to say 'at least 9 (a minimum; the 30-credit total still applies)'. If it means the actual remaining requirement, rewrite the reference answer to give the 30-credit arithmetic: at least ",
+   "at": "2026-12-12T23:28:00"
+  },
+  {
+   "event": "rejected",
+   "why": "human review",
+   "at": "2026-12-12T23:32:39"
+  }
+ ],
+ "updated": "2026-12-12T23:32:39",
+ "reviews": {
+  "solver": {
+   "id": "q000356",
+   "answer": "Yes, you need permission from the Graduate Program Office (ECEGradProgram@soe.rutgers.edu) to enroll in graduate courses before completing your BS degree. After you become an MS student (BS degree conferred), you must complete at least 9 graduate course credits; you cannot finish all 30 MS credits while still a BS student.",
+   "pages": [
+    13
+   ],
+   "confidence": "high",
+   "notes": "Handbook says 'at least nine (9) graduate course credits after transitioning to the MS program'. Related: those graduate courses must not be counted toward the BS degree if you want them to count toward the MS (Section 7, p.26). Transfer-related rules do not change the 9-credit figure."
+  },
+  "fact_checker": {
+   "id": "q000356",
+   "my_answer": "Yes, you need permission from the Graduate Program Office to take graduate courses before completing your BS, and you must complete at least 9 graduate course credits after transitioning to the MS program (p.13).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000356",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Both parts are closely related, self-contained, and answered directly by one BS/MS passage.",
+    "The labels are correct: direct and easy."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS combined program provisions",
+  "theme": "Whether a BS/MS student needs approval to take graduate courses before finishing the BS, and the minimum graduate credits required after moving into the MS.",
+  "tests": "BS/MS students who take graduate courses before completing the BS must get permission from the Graduate Program Office; after transitioning to the MS program, at least 9 graduate course credits must be completed.",
+  "skill": "two-part fact lookup",
+  "text": "BS/MS combined program provisions. Whether a BS/MS student needs approval to take graduate courses before finishing the BS, and the minimum graduate credits required after moving into the MS. Tests: BS/MS students who take graduate courses before completing the BS must get permission from the Graduate Program Office; after transitioning to the MS program, at least 9 graduate course credits must be completed. Skill: two-part fact lookup."
+ },
+ "audit": {
+  "id": "q000356",
+  "my_answer": "Yes. Graduate courses taken before you finish the BS need permission from the Graduate Program Office (ECEGradProgram@soe.rutgers.edu) (p.13). The handbook also requires at least 9 graduate course credits after you transition to the MS program (p.13). That 9 is only a floor, though. You still need 30 MS credits in total (p.13). Pre-BS graduate courses count only if they were not used toward the BS (pp.26, 57). Unused undergraduate credits can supply at most 12 of the 30 (p.14). So with just two graduate courses (6 credits) taken now, you would still need at least 12 credits after transitioning (30 − 6 − 12) even with the maximum undergraduate transfer, and 24 with none. The 9-credit minimum would not be the binding number for you.",
+  "pages": [
+   13,
+   14,
+   26,
+   57
+  ],
+  "problems": [
+   "The question asks how many graduate credits 'I must still take' after becoming an MS student, and this asker has taken only two graduate courses (about 6 credits). For them the 9-credit minimum is not binding, because the 30-credit total requires at least 12 more credits even with the full 12-credit undergraduate transfer, and 24 without it. The reference answer and key point present 9 as the answer without saying it is only a lower bound. That could mislead the asker and makes grading ambiguous: an answer that does the 30-credit arithmetic correctly could be marked wrong.",
+   "The approval part is correct and fully supported."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Decide whether 'how many must I still take' means the policy floor (9) or this student's actual remaining requirement. If it means the floor, keep the item but reword the answer and key point to say 'at least 9 (a minimum; the 30-credit total still applies)'. If it means the actual remaining requirement, rewrite the reference answer to give the 30-credit arithmetic: at least 12 credits with the maximum undergraduate transfer, 24 without."
+ },
+ "human": {
+  "decision": "reject",
+  "note": "",
+  "at": "2026-12-12T23:32:39"
+ }
+}

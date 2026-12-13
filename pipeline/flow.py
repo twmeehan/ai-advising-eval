@@ -44,12 +44,12 @@ from .common import HANDBOOK_PAGES, HANDBOOK_SYSTEM, ROOT, AgentError, Agents, f
 # Different models in different seats so that one model's blind spot is not shared by the whole chain.
 MODELS = {
     "scout": "haiku",
-    "generator": "opus",
+    "generator": "sonnet",
     "solver": "sonnet",
     "fact_checker": "opus",
-    "quality_reviewer": "sonnet",
+    "quality_reviewer": "haiku",
     "reviser": "opus",
-    "labeler": "opus",
+    "labeler": "sonnet",
     "auditor": "opus",
 }
 IDEAS_PER_QUESTION = 2     # the scout proposes this many ideas for every question wanted; the most novel are kept

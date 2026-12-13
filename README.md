@@ -32,9 +32,9 @@ whatever was part-way through.
  Idea Scout (haiku) ─► ideas scored against the bank's labels ─► the most novel half go to the Generator
 
  Generator ─► quote check ─► Blind Solver ─► Fact-Checker ─┐
-   (opus)        (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Final Auditor
-                                             Quality Reviewer ┘                (opus)      (opus)
-                                               (sonnet)                                       │
+  (sonnet)       (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Final Auditor
+                                             Quality Reviewer ┘               (sonnet)     (opus)
+                                               (haiku)                                        │
                                                   │ revise                          pass ─► final bank
                                                   ▼                                 fail ─► rejected
                                              Reviser (opus) ─► reviewed again     unsure ─► you decide in the UI
@@ -57,8 +57,20 @@ There is deliberately no duplicate screen. Overlapping questions are allowed int
 Instead, `pipeline/similarity.py` embeds each label with a local model (Ollama, `bge-m3`) and scores every
 pair of final-bank questions from 0 to 1 (`bank/similarity.json`). It runs at the end of each pipeline run
 when Ollama is running, or by hand with `python -m pipeline.similarity`. The UI's Similarity tab shows the
-closest pairs and how many questions would stay distinct at a chosen threshold. Nothing is removed;
-publishing a benchmark from the final bank is not built yet.
+closest pairs and how many questions would stay distinct at a chosen threshold. Nothing is removed from
+the bank.
+
+## Publishing a benchmark
+
+The UI's Publish tab (`pipeline/publish.py`) builds a fixed benchmark from the final bank:
+
+1. Choose a similarity threshold. One question from every pair scoring at or above it is set aside.
+2. A Sonnet agent is shown the set-aside pairs as examples, looks for more pairs like them among the
+   remaining questions, and may put back set-aside questions it judges different enough.
+3. The remaining questions are listed most-unique first. Tick the top N automatically, then tick or untick
+   by hand (set-aside questions can be ticked back in too).
+4. Publish writes the ticked questions to `benchmark/vN/` (`benchmark.jsonl`, `benchmark.json`,
+   `manifest.json`). Each key point carries its `required` / `optional` role. The final bank is unchanged.
 
 Agents are one-shot, tool-less `claude -p` calls (no API key needed; uses the Claude Code login). The
 handbook sits in a shared system prompt so it is prompt-cached. Models per seat are at the top of
@@ -94,6 +106,7 @@ The demo mode writes to `bank_demo/`, never to `bank/`.
 pipeline/flow.py      the pipeline
 pipeline/bank.py      the two banks on disk
 pipeline/similarity.py  label embeddings and pairwise similarity for the final bank
+pipeline/publish.py     thin by similarity, similarity review, and writing benchmark/vN/
 pipeline/server.py    web UI server (standard library)      pipeline/ui.html   the page
 pipeline/prompts.py   agent instructions                    pipeline/common.py handbook text, quote check, agent calls
 scripts/              handbook extraction (PDF -> text)

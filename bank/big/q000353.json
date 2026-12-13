@@ -1,0 +1,272 @@
+{
+ "question": "I'm an MS student and I already have three C+ grades on my record. I'm worried I'll get another C+ in my current course. If that happens, can that fourth C+ still count toward my degree?",
+ "answer": "No. MS students may count no more than three grades of C or C+ toward the degree, so a fourth C+ could not be counted.",
+ "key_points": [
+  "No more than three C/C+ grades can count toward the MS degree, so the fourth cannot count"
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "For Master’s students, no more than three grades of C or C+ may be counted towards their degree.",
+   "found_pages": [
+    27
+   ]
+  }
+ ],
+ "sections": [
+  "8"
+ ],
+ "topic": "MS C-grade limits",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student",
+ "id": "q000353",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:57",
+ "source": {
+  "idea": {
+   "category": "Academic standing: MS grade limits and probation",
+   "theme": "What happens to an MS student who accumulates four C+ grades in total, and how that differs from the probation trigger at three.",
+   "tests": "MS students may count no more than three C or C+ grades toward the degree; three C+ or below triggers probation, and four grades of C+ or below triggers a committee review for possible dismissal.",
+   "bank_sim": 0.7516
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: What happens to an MS student who accumulates four C+ grades in total, and how that differs from the probation trigger a",
+   "at": "2026-12-12T23:15:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000353",
+    "question": "I'm an MS student and I already have three C+ grades on my record. I'm worried I'll get another C+ in my current course. If that happens, can that fourth C+ still count toward my degree, and would the Academic Standing Committee have to review my case?",
+    "answer": "No, a fourth C+ cannot count. MS students may count no more than three grades of C or C+ toward the degree. Yes, there would be a review: an MS student who receives 4 grades of C+ or below triggers an Academic Standing Committee review for possible dismissal.",
+    "key_points": [
+     "No more than three C/C+ grades can count toward the MS degree, so the fourth cannot count",
+     "Four grades of C+ or below triggers an Academic Standing Committee review for possible dismissal"
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "For Master’s students, no more than three grades of C or C+ may be counted towards their degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "MS students receiving 4 grades of C+ or below, or PhD students accumulating 3 such grades.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "MS C-grade limits",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000353",
+     "answer": "No, a fourth C+ could not count toward your degree. MS students may count no more than three grades of C or C+. On the committee question, yes: the handbook says MS students receiving 4 grades of C+ or below are subject to Academic Standing Committee review for possible dismissal. You are already on probation, since 3 such grades trigger probation.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is inconsistent here. Section 8 (p27) says exceeding the three-grade limit means probation, and any further such grades beyond the limit initiate a dismissal recommendation. By that reading the fourth C+ would mean probation and the fifth would mean dismissal. Section 8.4 (p29) says 3 grades trigger probation and 4 trigger committee review. Under the 8.4 reading, the fourth C+ triggers committee review. The handbook also does not say how a C+ that does not count affects the 30-credit requirement or GPA, but a replacement course would presumably be needed."
+    },
+    "fact_checker": {
+     "id": "q000353",
+     "my_answer": "The fourth C+ cannot count, because at most three C/C+ grades count toward the MS (p27). Section 8.4 (p29) says 4 grades of C+ or below trigger an Academic Standing Committee review for possible dismissal. Section 8 (p27), however, says exceeding the limit leads to probation and that a dismissal recommendation starts only with further grades beyond the limit.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference answer presents committee review as the settled consequence. It does not mention that p27 gives a different escalation for the same event: exceeding the three-grade limit leads to probation, and only 'any further such grades beyond the specified limits' initiate a dismissal recommendation."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8 (p27) and Section 8.4 (p29) are inconsistent on C+ escalation. Under p27, 3 C/C+ grades are within the limit, the 4th triggers probation and the 5th triggers a dismissal recommendation. Under p29, 3 grades of C+ or below trigger probation and the 4th triggers committee review for possible dismissal. The committee-review sub-question hinges on this tension."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Preferred fix: remove the committee-review sub-question, so the question asks only whether a fourth C+ can count toward the MS degree. Keep the answer 'No — no more than three C/C+ grades may count (p27)' and drop key point 2 and the p29 evidence. Alternative: keep the sub-question, but rewrite the answer and key point 2 to state the inconsistency. Section 8.4 (p29) lists 4 grades of C+ or below as requiring committee review for possible dismissal. Section 8 (p27) says exceeding the limit triggers probation, with a dismissal recommendation only for further grades. Add the p27 quote 'Students who exceed these limits by receiving grades of C+ or below will be placed on academic probation.' as evidence."
+    },
+    "quality": {
+     "id": "q000353",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The two thresholds (grade cap and committee review) come from different passages of the standing policy.",
+      "The handbook has overlapping probation triggers (3 C+ grades versus exceeding the limit), but this does not affect the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the fact-checker's preferred fix. Removed the committee-review sub-question, because the escalation for a fourth C+ is inconsistent between Section 8 (p27) and Section 8.4 (p29). The question now asks only whether a fourth C+ can count. Dropped key point 2, the p29 evidence and the 8.4 section, and lowered difficulty to easy.",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000353",
+    "question": "I'm an MS student and I already have three C+ grades on my record. I'm worried I'll get another C+ in my current course. If that happens, can that fourth C+ still count toward my degree?",
+    "answer": "No. MS students may count no more than three grades of C or C+ toward the degree, so a fourth C+ could not be counted.",
+    "key_points": [
+     "No more than three C/C+ grades can count toward the MS degree, so the fourth cannot count"
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "For Master’s students, no more than three grades of C or C+ may be counted towards their degree.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "8"
+    ],
+    "topic": "MS C-grade limits",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000353",
+     "answer": "No. For Master's students, no more than three grades of C or C+ may be counted toward the degree, so a fourth C+ would not count. A 4th grade of C+ or below also requires a committee review for possible dismissal, and you are already on academic probation at 3 such grades.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Sec 8 says exceeding the limits puts the student on probation and any further such grades start a dismissal recommendation; Sec 8.4 says 4 grades of C+ or below triggers committee review. Sec 8 and 8.4 differ slightly in wording (probation at exceeding vs. at 3). Handbook does not explicitly say the fourth C+ is excluded from the degree but implies it by the 3-grade cap; you could retake or replace is not addressed."
+    },
+    "fact_checker": {
+     "id": "q000353",
+     "my_answer": "No; MS students may count no more than three C or C+ grades toward the degree, so a fourth C+ could not count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Sec 8 (p.27) and Sec 8.4 (p.29) differ on when probation and dismissal review are triggered (exceeding the limit vs. accumulating 3 or 4 grades). This affects consequences only, not whether the fourth grade counts, so it does not affect this item."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000353",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Straightforward single-rule lookup.",
+      "The handbook also says a fourth C+ for an MS student triggers a committee review for possible dismissal. The question narrowly asks about counting toward the degree, which is acceptable, but it is a less consequential aspect than the probation/dismissal review."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:20:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000353",
+   "answer": "No. For Master's students, no more than three grades of C or C+ may be counted toward the degree, so a fourth C+ would not count. A 4th grade of C+ or below also requires a committee review for possible dismissal, and you are already on academic probation at 3 such grades.",
+   "pages": [
+    27,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "Sec 8 says exceeding the limits puts the student on probation and any further such grades start a dismissal recommendation; Sec 8.4 says 4 grades of C+ or below triggers committee review. Sec 8 and 8.4 differ slightly in wording (probation at exceeding vs. at 3). Handbook does not explicitly say the fourth C+ is excluded from the degree but implies it by the 3-grade cap; you could retake or replace is not addressed."
+  },
+  "fact_checker": {
+   "id": "q000353",
+   "my_answer": "No; MS students may count no more than three C or C+ grades toward the degree, so a fourth C+ could not count.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Sec 8 (p.27) and Sec 8.4 (p.29) differ on when probation and dismissal review are triggered (exceeding the limit vs. accumulating 3 or 4 grades). This affects consequences only, not whether the fourth grade counts, so it does not affect this item."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000353",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Straightforward single-rule lookup.",
+    "The handbook also says a fourth C+ for an MS student triggers a committee review for possible dismissal. The question narrowly asks about counting toward the degree, which is acceptable, but it is a less consequential aspect than the probation/dismissal review."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "MS grade requirements",
+  "theme": "Asks whether a fourth C or C+ grade can count toward the MS degree.",
+  "tests": "MS students may count no more than three grades of C or C+ toward the degree. A fourth such grade cannot be counted.",
+  "skill": "apply a numeric limit to a case",
+  "text": "MS grade requirements. Asks whether a fourth C or C+ grade can count toward the MS degree. Tests: MS students may count no more than three grades of C or C+ toward the degree. A fourth such grade cannot be counted. Skill: apply a numeric limit to a case."
+ },
+ "audit": {
+  "id": "q000353",
+  "my_answer": "No. MS students may count at most three grades of C or C+ toward the degree (p. 27), so a fourth C+ cannot count. A fourth such grade would also trigger an Academic Standing Committee review for possible dismissal (p. 29).",
+  "pages": [
+   27,
+   29
+  ],
+  "problems": [
+   "Outside the question's scope, the handbook is inconsistent about when probation starts. Page 27 says probation follows when a student exceeds the limit (a 4th grade). Page 29 says it starts automatically at 3 grades of C+ or below. The item does not rely on this, so it is not affected."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

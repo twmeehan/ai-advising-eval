@@ -1,0 +1,229 @@
+{
+ "question": "I'm an F-1 PhD student applying for CPT. My advisor's letter describes my dissertation project. The company's offer letter just says I'll be a general data engineering intern supporting their analytics team, and the company isn't involved in my dissertation work. Will that be enough for the department to approve my CPT?",
+ "answer": "No. CPT requires a collaborative project among you, your advisor, and the employing company, and that project must be an integral part of your PhD dissertation. Your advisor's letter must define the project topic and confirm it is central to your academic work. The company's letter must describe your job role consistently with the advisor's letter, so a generic role unrelated to that project doesn't qualify.",
+ "key_points": [
+  "No, this setup would not meet the CPT requirements",
+  "The student, advisor, and company must be engaged in a collaborative project that is integral to the dissertation",
+  "The advisor's letter must define the project topic and confirm its centrality to the student's academic work",
+  "The company's letter must describe the job role consistently with the advisor's letter"
+ ],
+ "evidence": [
+  {
+   "page": 58,
+   "quote": "The student, their advisor, and the employing company must be engaged in a collaborative project.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "This project must form an integral part of the student’s MS thesis, MS technical paper, or PhD dissertation.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "The advisor’s letter must define the project topic and confirm the centrality of this project to the student's academic work.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "Concurrently, the company’s letter should detail the job role in a manner consistent with the advisor’s letter.",
+   "found_pages": [
+    58
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix G.2.1"
+ ],
+ "topic": "CPT collaborative project letters",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "international PhD student",
+ "id": "q000309",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:37",
+ "source": {
+  "idea": {
+   "category": "CPT collaborative project requirement",
+   "theme": "What the advisor and company letters must establish for an F-1 student's CPT to be approved.",
+   "tests": "The student, advisor, and employer must be engaged in a collaborative project that forms an integral part of the MS thesis, MS technical paper, or PhD dissertation. The advisor's letter defines the project topic and its centrality, and the company's letter must describe a job role consistent with it.",
+   "bank_sim": 0.6933
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: What the advisor and company letters must establish for an F-1 student's CPT to be approved.",
+   "at": "2026-12-12T23:15:37"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000309",
+    "question": "I'm an F-1 PhD student applying for CPT. My advisor's letter describes my dissertation project. The company's offer letter just says I'll be a general data engineering intern supporting their analytics team, and the company isn't involved in my dissertation work. Will that be enough for the department to approve my CPT?",
+    "answer": "No. CPT requires a collaborative project among you, your advisor, and the employing company, and that project must be an integral part of your PhD dissertation. Your advisor's letter must define the project topic and confirm it is central to your academic work. The company's letter must describe your job role consistently with the advisor's letter, so a generic role unrelated to that project doesn't qualify.",
+    "key_points": [
+     "No, this setup would not meet the CPT requirements",
+     "The student, advisor, and company must be engaged in a collaborative project that is integral to the dissertation",
+     "The advisor's letter must define the project topic and confirm its centrality to the student's academic work",
+     "The company's letter must describe the job role consistently with the advisor's letter"
+    ],
+    "evidence": [
+     {
+      "page": 58,
+      "quote": "The student, their advisor, and the employing company must be engaged in a collaborative project.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "This project must form an integral part of the student’s MS thesis, MS technical paper, or PhD dissertation.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "The advisor’s letter must define the project topic and confirm the centrality of this project to the student's academic work.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Concurrently, the company’s letter should detail the job role in a manner consistent with the advisor’s letter.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT collaborative project letters",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "international PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000309",
+     "answer": "Probably not. CPT requires a collaborative project among the student, advisor, and company that is an integral part of the dissertation (or MS thesis or technical paper). The advisor's letter must define the project and confirm it is central to the academic work, and the company's letter must describe a job role consistent with the advisor's letter. A general analytics internship unrelated to your dissertation does not meet this. Rutgers Global makes the final approval.",
+     "pages": [
+      58,
+      59
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say how the department treats a mismatch. Rejection is implied by the stated criteria rather than spelled out."
+    },
+    "fact_checker": {
+     "id": "q000309",
+     "my_answer": "No; CPT requires a collaborative project among student, advisor and company that is integral to the dissertation, with the company's letter describing the role consistently with the advisor's letter (p. 58), and a generic unrelated internship does not meet that.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000309",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The difficulty label is slightly high. The item applies a single CPT passage (the collaborative-project requirement), with no multi-rule reasoning."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T23:18:14"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000309",
+   "answer": "Probably not. CPT requires a collaborative project among the student, advisor, and company that is an integral part of the dissertation (or MS thesis or technical paper). The advisor's letter must define the project and confirm it is central to the academic work, and the company's letter must describe a job role consistent with the advisor's letter. A general analytics internship unrelated to your dissertation does not meet this. Rutgers Global makes the final approval.",
+   "pages": [
+    58,
+    59
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say how the department treats a mismatch. Rejection is implied by the stated criteria rather than spelled out."
+  },
+  "fact_checker": {
+   "id": "q000309",
+   "my_answer": "No; CPT requires a collaborative project among student, advisor and company that is integral to the dissertation, with the company's letter describing the role consistently with the advisor's letter (p. 58), and a generic unrelated internship does not meet that.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000309",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The difficulty label is slightly high. The item applies a single CPT passage (the collaborative-project requirement), with no multi-rule reasoning."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional",
+  "optional"
+ ],
+ "label": {
+  "category": "F-1 CPT eligibility requirements",
+  "theme": "Whether a generic internship unrelated to the dissertation meets the department's CPT approval criteria.",
+  "tests": "CPT requires a collaborative project among the student, the advisor and the employing company that is integral to the MS thesis, technical paper or PhD dissertation. The advisor's letter must define the project topic and confirm its centrality. The company's letter must describe the job role consistently with the advisor's letter.",
+  "skill": "apply a rule to a case",
+  "text": "F-1 CPT eligibility requirements. Whether a generic internship unrelated to the dissertation meets the department's CPT approval criteria. Tests: CPT requires a collaborative project among the student, the advisor and the employing company that is integral to the MS thesis, technical paper or PhD dissertation. The advisor's letter must define the project topic and confirm its centrality. The company's letter must describe the job role consistently with the advisor's letter. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000309",
+  "my_answer": "No. For CPT, the student, the advisor and the employing company must be engaged in a collaborative project. That project must be an integral part of the PhD dissertation. The advisor's letter must define the project topic and confirm it is central to the student's academic work, and the company's letter should describe the job role consistently with the advisor's letter. A generic internship with a company that has no involvement in the dissertation fails the collaborative-project requirement.",
+  "pages": [
+   58
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,307 @@
+{
+ "question": "I'm an MS student. I was placed on academic probation when my GPA fell below 3.0, and I've now been on probation continuously for two regular semesters (a fall and the following spring) with my GPA still under 3.0. Am I automatically dismissed?",
+ "answer": "No, dismissal is not automatic. Being on academic probation continuously for two semesters requires the Academic Standing Committee to convene and decide whether you continue in the program. That review may lead to a recommendation for dismissal.",
+ "key_points": [
+  "Dismissal is not automatic",
+  "Two continuous semesters on probation trigger an Academic Standing Committee review of the student's continuation",
+  "The outcome may be a recommendation for dismissal"
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Certain scenarios necessitate the convening of the Academic Standing Committee to determine the student’s continuation in the ECE graduate program",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Being on academic probation continuously for two semesters.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 27,
+   "quote": "Should the GPA not be raised above the required level within the following two semesters, it may lead to a recommendation for dismissal from the graduate program.",
+   "found_pages": [
+    27
+   ]
+  }
+ ],
+ "sections": [
+  "8",
+  "8.4"
+ ],
+ "topic": "Continued probation, dismissal review",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student on probation",
+ "id": "q000328",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:44",
+ "source": {
+  "idea": {
+   "category": "Consecutive probation and GPA recovery",
+   "theme": "How a master's student whose GPA stays below 3.0 across two semesters on probation is handled, and when dismissal is considered.",
+   "tests": "If the GPA is not raised above the required level within the following two semesters, a dismissal recommendation may follow. Remaining on academic probation for two consecutive semesters requires an Academic Standing Committee review for possible dismissal.",
+   "bank_sim": 0.7797
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: How a master's student whose GPA stays below 3.0 across two semesters on probation is handled, and when dismissal is con",
+   "at": "2026-12-12T23:15:44"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000328",
+    "question": "I'm an MS student. My GPA fell below 3.0 last spring and I was put on academic probation. I took courses this fall and over the summer, but it's still under 3.0, so I've now been on probation for two straight semesters. Am I automatically dismissed?",
+    "answer": "No, dismissal is not automatic. Being on probation for two consecutive semesters, with your GPA not raised back above 3.0, means the Academic Standing Committee will convene to review whether you continue in the program. That review may lead to a recommendation for dismissal. You can appeal such a recommendation in writing to the Graduate Academic Standing Committee.",
+    "key_points": [
+     "Dismissal is not automatic",
+     "Two consecutive semesters on probation trigger an Academic Standing Committee review for possible dismissal",
+     "A dismissal recommendation can be appealed in writing to the Graduate Academic Standing Committee"
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "Should the GPA not be raised above the required level within the following two semesters, it may lead to a recommendation for dismissal from the graduate program.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Being on academic probation continuously for two semesters.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "Appeals of a decision to recommend dismissal from the graduate program must be made in writing to the Graduate Academic Standing Committee.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4",
+     "9"
+    ],
+    "topic": "Continued probation, dismissal review",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "MS student on probation"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000328",
+     "answer": "Not automatically. Being on probation for two consecutive semesters triggers a review by the Graduate Academic Standing Committee to determine whether you continue in the program; it is a situation requiring committee review for possible dismissal, not automatic dismissal. Separately, the policy says that if the GPA isn't raised above the required level within the following two semesters it 'may lead to a recommendation' for dismissal. You can appeal a dismissal recommendation in writing to the Standing Committee.",
+     "pages": [
+      27,
+      29,
+      30
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say whether summer counts as a semester for the two-semester clock. Your count is two semesters (fall plus summer), which already falls within the review trigger. The outcome is at the committee's discretion."
+    },
+    "fact_checker": {
+     "id": "q000328",
+     "my_answer": "No; two continuous semesters on probation trigger an Academic Standing Committee review that may lead to a dismissal recommendation, which can be appealed in writing to that committee (pp. 27, 29, 30).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The question's premise depends on counting summer as a semester. The student was put on probation last spring, then had summer and fall, and calls that 'two straight semesters'. The handbook never says whether summer counts toward 'on academic probation continuously for two semesters' (p. 29) or toward 'within the following two semesters' (p. 27). The blind solver flagged the same gap. The answer accepts the premise without support, so the review trigger may not yet apply."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the summer ambiguity from the question. For example: 'I'm an MS student. I was placed on academic probation because my GPA fell below 3.0, and I've now been on probation continuously for two regular semesters (a fall and the following spring) with my GPA still under 3.0. Am I automatically dismissed?' Keep the reference answer and key points as they are."
+    },
+    "quality": {
+     "id": "q000328",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 3 and the last answer sentence (appealing a dismissal recommendation) go beyond the question 'Am I automatically dismissed?'.",
+      "The timeline (probation after spring, then summer and fall counted as two semesters) is muddled, so what counts as 'two straight semesters' is unclear.",
+      "Difficulty 'hard' is overstated for applying a single rule."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the appeals sentence and key point 3. Restate the scenario cleanly, e.g. 'I was placed on probation after spring when my GPA fell below 3.0. It is still below 3.0 after both the summer and fall terms, so I've been on probation two consecutive semesters.' Set difficulty to medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Restated the scenario as two regular semesters (a fall and the following spring). This removes the unsupported assumption that summer counts as a semester. Also removed the appeals sentence and key point along with their evidence, since they go beyond 'Am I automatically dismissed?'. Added an evidence quote stating the committee's role. Lowered difficulty to medium.",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000328",
+    "question": "I'm an MS student. I was placed on academic probation when my GPA fell below 3.0, and I've now been on probation continuously for two regular semesters (a fall and the following spring) with my GPA still under 3.0. Am I automatically dismissed?",
+    "answer": "No, dismissal is not automatic. Being on academic probation continuously for two semesters requires the Academic Standing Committee to convene and decide whether you continue in the program. That review may lead to a recommendation for dismissal.",
+    "key_points": [
+     "Dismissal is not automatic",
+     "Two continuous semesters on probation trigger an Academic Standing Committee review of the student's continuation",
+     "The outcome may be a recommendation for dismissal"
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Certain scenarios necessitate the convening of the Academic Standing Committee to determine the student’s continuation in the ECE graduate program",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Being on academic probation continuously for two semesters.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Should the GPA not be raised above the required level within the following two semesters, it may lead to a recommendation for dismissal from the graduate program.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "Continued probation, dismissal review",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student on probation"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000328",
+     "answer": "Not automatically. Being on probation continuously for two semesters is a situation requiring Academic Standing Committee review for possible dismissal. The committee decides, and a dismissal recommendation can be appealed in writing to the Graduate Academic Standing Committee. Section 8 also says that if the GPA is not raised above the required level within the following two semesters, it may lead to a dismissal recommendation.",
+     "pages": [
+      27,
+      29,
+      30
+     ],
+     "confidence": "high",
+     "notes": "Handbook language is 'may'/'review', not automatic dismissal."
+    },
+    "fact_checker": {
+     "id": "q000328",
+     "my_answer": "No; two continuous semesters on probation require the Academic Standing Committee to convene and decide whether you continue, which may lead to a dismissal recommendation (pp. 27, 29).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000328",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:20:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000328",
+   "answer": "Not automatically. Being on probation continuously for two semesters is a situation requiring Academic Standing Committee review for possible dismissal. The committee decides, and a dismissal recommendation can be appealed in writing to the Graduate Academic Standing Committee. Section 8 also says that if the GPA is not raised above the required level within the following two semesters, it may lead to a dismissal recommendation.",
+   "pages": [
+    27,
+    29,
+    30
+   ],
+   "confidence": "high",
+   "notes": "Handbook language is 'may'/'review', not automatic dismissal."
+  },
+  "fact_checker": {
+   "id": "q000328",
+   "my_answer": "No; two continuous semesters on probation require the Academic Standing Committee to convene and decide whether you continue, which may lead to a dismissal recommendation (pp. 27, 29).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000328",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Academic probation and dismissal",
+  "theme": "Whether two continuous semesters on academic probation lead to automatic dismissal.",
+  "tests": "Dismissal is not automatic. Two continuous semesters on probation require the Academic Standing Committee to convene and decide whether the student continues. If the GPA is not raised within two semesters, the result may be a recommendation for dismissal.",
+  "skill": "apply a rule to a case",
+  "text": "Academic probation and dismissal. Whether two continuous semesters on academic probation lead to automatic dismissal. Tests: Dismissal is not automatic. Two continuous semesters on probation require the Academic Standing Committee to convene and decide whether the student continues. If the GPA is not raised within two semesters, the result may be a recommendation for dismissal. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000328",
+  "my_answer": "No, dismissal is not automatic. Being on academic probation continuously for two semesters is listed among the situations that require the Academic Standing Committee to convene and decide whether the student continues (p.29). The general policy says that if the GPA is not raised within the following two semesters, it 'may lead to a recommendation for dismissal' (p.27). So the result is a committee review that may end in a dismissal recommendation, not automatic dismissal.",
+  "pages": [
+   27,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

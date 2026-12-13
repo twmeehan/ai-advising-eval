@@ -1,0 +1,261 @@
+{
+ "question": "I'm a non-thesis MS student doing a for-credit summer internship that ends on August 15. What's the latest date I can submit my internship report, and who do I submit it to?",
+ "answer": "The latest date is August 29, because the report is due within two weeks of completing the internship. Submit it to the faculty member supervising your internship credits.",
+ "key_points": [
+  "Due by August 29 (within two weeks of completing the internship)",
+  "Submitted to the faculty member supervising the internship credits"
+ ],
+ "evidence": [
+  {
+   "page": 15,
+   "quote": "The report must be at least 3,000 words in length and submitted within two weeks of completing the internship to the faculty supervising their internship credits.",
+   "found_pages": [
+    15
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "Internship report deadline",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "non-thesis MS student",
+ "id": "q000340",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:50",
+ "source": {
+  "idea": {
+   "category": "MS internship report length",
+   "theme": "How long must a for-credit internship report be, and what does the length requirement mean for a student planning to reuse it?",
+   "tests": "The internship report must be written as a technical report with an abstract and introduction, and must be at least 3,000 words. It must be submitted within two weeks of completing the internship. For non-thesis students, the report can also become the MS Technical Paper.",
+   "bank_sim": 0.818
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: How long must a for-credit internship report be, and what does the length requirement mean for a student planning to reu",
+   "at": "2026-12-12T23:15:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000340",
+    "question": "I'm a non-thesis MS student doing a for-credit summer internship that ends on August 15. I plan to reuse the internship report as my technical paper later. What's the latest date I can submit the report, who do I submit it to, and how long does it have to be?",
+    "answer": "The latest date is August 29, because the report is due within two weeks of the internship ending. Submit it to the faculty member supervising your internship credits. It must be at least 3,000 words and written as a technical report, with an abstract, introduction and other relevant sections. As a non-thesis student, you may later turn the report into your MS Technical Paper.",
+    "key_points": [
+     "Due by August 29 (within two weeks of completing the internship)",
+     "Submitted to the faculty member supervising the internship credits",
+     "Minimum length of 3,000 words, written as a technical report"
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "The report must be at least 3,000 words in length and submitted within two weeks of completing the internship to the faculty supervising their internship credits.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "For MS students pursuing the non-thesis option, the report can also be turned into the MS Technical Paper needed for final graduation.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship report deadline",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000340",
+     "answer": "The report is due within two weeks of finishing the internship, so by August 29. Submit it to the faculty member supervising your internship credits (Special Problems 601/602). It must be at least 3,000 words, written as a technical report with abstract and introduction, citations, captioned figures and equations. Separately, the faculty assessment and the employer appraisal must reach the ECE Graduate Program Office within four weeks of completion, by September 12.",
+     "pages": [
+      14,
+      15
+     ],
+     "confidence": "high",
+     "notes": "Whether 'two weeks' counts calendar days is not stated; I assumed calendar days. The report may be reused as the non-thesis technical paper, but that still needs approval from three ECE graduate faculty readers."
+    },
+    "fact_checker": {
+     "id": "q000340",
+     "my_answer": "Submit it by August 29, within two weeks of the August 15 end date, to the faculty member supervising your internship credits; it must be a technical report of at least 3,000 words (p.15).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000340",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Bundles three separate sub-questions (deadline, recipient, length), which exceeds the two-part limit.",
+      "The answer adds the point that the report can be turned into the technical paper. The question did not ask for it.",
+      "Difficulty is closer to easy: a single rule plus simple date arithmetic."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the date arithmetic and one closely related part. For example, ask 'What's the latest date I can submit the report, and who do I submit it to?' and drop the length part. Then trim the answer and key points to 'August 29 (within two weeks of finishing)' and 'the faculty member supervising the internship credits'. Remove the 3,000-word key point and the technical-paper sentence.",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to two parts, the deadline and the recipient. I dropped the length sub-question and the sentence about reusing the report as a technical paper, since that sentence invited the extra content. I removed the 3,000-word key point and the technical-paper sentence from the answer, kept only the supporting p.15 quote, and lowered the difficulty to easy.",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000340",
+    "question": "I'm a non-thesis MS student doing a for-credit summer internship that ends on August 15. What's the latest date I can submit my internship report, and who do I submit it to?",
+    "answer": "The latest date is August 29, because the report is due within two weeks of completing the internship. Submit it to the faculty member supervising your internship credits.",
+    "key_points": [
+     "Due by August 29 (within two weeks of completing the internship)",
+     "Submitted to the faculty member supervising the internship credits"
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "The report must be at least 3,000 words in length and submitted within two weeks of completing the internship to the faculty supervising their internship credits.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship report deadline",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000340",
+     "answer": "The report is due within two weeks of completing the internship, so by August 29 if the internship ends August 15. Submit it to the faculty member supervising your internship credits. The report must be at least 3,000 words. Separately, the faculty assessment and the employer appraisal must reach the ECE Graduate Program Office within four weeks of completion, which is by September 12.",
+     "pages": [
+      15
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not address weekends or holidays. August 29 falls on a Saturday. It also does not say what counts as 'completing' the internship if the last day differs from the formal end date."
+    },
+    "fact_checker": {
+     "id": "q000340",
+     "my_answer": "Submit the report by August 29, which is within two weeks of the August 15 completion, to the faculty member supervising your internship credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000340",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Minor: 'two weeks' from August 15 gives August 29, which is correct. Only light date arithmetic, so the item is easy."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:20:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000340",
+   "answer": "The report is due within two weeks of completing the internship, so by August 29 if the internship ends August 15. Submit it to the faculty member supervising your internship credits. The report must be at least 3,000 words. Separately, the faculty assessment and the employer appraisal must reach the ECE Graduate Program Office within four weeks of completion, which is by September 12.",
+   "pages": [
+    15
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not address weekends or holidays. August 29 falls on a Saturday. It also does not say what counts as 'completing' the internship if the last day differs from the formal end date."
+  },
+  "fact_checker": {
+   "id": "q000340",
+   "my_answer": "Submit the report by August 29, which is within two weeks of the August 15 completion, to the faculty member supervising your internship credits.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000340",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Minor: 'two weeks' from August 15 gives August 29, which is correct. Only light date arithmetic, so the item is easy."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS non-thesis for-credit internship report",
+  "theme": "When the internship report is due after the internship ends, and who receives it.",
+  "tests": "The for-credit internship report (at least 3,000 words) must be submitted within two weeks of completing the internship. It goes to the faculty member supervising the internship credits. Applied to an August 15 end date, the deadline is August 29.",
+  "skill": "apply a deadline rule to a date",
+  "text": "MS non-thesis for-credit internship report. When the internship report is due after the internship ends, and who receives it. Tests: The for-credit internship report (at least 3,000 words) must be submitted within two weeks of completing the internship. It goes to the faculty member supervising the internship credits. Applied to an August 15 end date, the deadline is August 29. Skill: apply a deadline rule to a date."
+ },
+ "audit": {
+  "id": "q000340",
+  "my_answer": "The report is due within two weeks of the internship ending, so by August 29. Submit it to the faculty member supervising your internship credits.",
+  "pages": [
+   15
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

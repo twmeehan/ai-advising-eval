@@ -1,0 +1,568 @@
+{
+ "question": "I'm an ECE MS student and I ended this fall semester with Incompletes in three of my courses. Does that automatically put me on academic probation? And if I can only finish two of them by the end of spring, will I be blocked from registering?",
+ "answer": "Yes. Three Incompletes in a single semester automatically triggers academic probation. No, you won't be blocked. Students with more than one IN get one semester to reduce the count to one or none, and clearing two leaves you with one. However, your remaining Incomplete must also be resolved within one semester after fall. If it isn't, you must request its conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+ "key_points": [
+  "Three Incompletes in a single semester automatically triggers academic probation",
+  "Students with more than one IN get one semester to reduce the count to one or none; clearing two leaves one IN, so there is no registration block",
+  "The remaining IN, if not resolved within one semester after the original semester, must be converted to a Permanent Incomplete (PIN) via the ECE Graduate Program Office"
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic probation under the following circumstances:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Obtaining 3 Incomplete grades in a single semester.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students with more than one IN grade are given one semester to decrease the count to one or none. If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original semester. If not addressed within this period, the student must request its conversion to a “Permanent Incomplete” (PIN) through the ECE Graduate Program Office.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "8.4"
+ ],
+ "topic": "Incompletes and probation",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "MS student with multiple Incompletes",
+ "id": "q000355",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:25:20",
+ "source": {
+  "idea": {
+   "category": "Incomplete grades: probation trigger versus registration block",
+   "theme": "A student who receives three Incomplete grades in one semester asks what this does to their standing and whether they can keep registering, and how the one-semester clearing window applies.",
+   "tests": "Obtaining 3 Incomplete grades in a single semester automatically triggers academic probation. Students with more than one IN grade have one semester to reduce the count to one or none, and if they do not, they are prohibited from registering for further courses until all INs are addressed. Students with IN grades are not eligible for TA, GA or Fellowship support or for-credit internships. An IN not addressed in the next semester is a potential probation trigger.",
+   "bank_sim": 0.8378
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student who receives three Incomplete grades in one semester asks what this does to their standing and whether they ca",
+   "at": "2026-12-12T23:25:20"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:25:39",
+   "version": {
+    "id": "q000355",
+    "question": "I'm an ECE MS student and I ended this fall semester with Incompletes in three of my courses. Does that put me on academic probation right away? And if I can only finish two of them by the end of spring, will I be blocked from registering?",
+    "answer": "Yes, you are on probation now. Three Incomplete grades in a single semester automatically triggers academic probation. You would not be blocked from registering, though. The registration block applies only to students with more than one IN who fail to reduce the count to one or none within one semester. Clearing two leaves you with one. For that last Incomplete, you must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+    "key_points": [
+     "Three Incompletes in a single semester automatically triggers academic probation",
+     "Clearing two by end of spring leaves one IN, which satisfies the one-semester rule, so there is no registration block",
+     "The remaining unresolved Incomplete must be converted to a PIN through the ECE Graduate Program Office"
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are given one semester to decrease the count to one or none. If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent Incomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4"
+    ],
+    "topic": "Incompletes and probation",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "MS student with multiple Incompletes"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000355",
+     "answer": "Yes, most likely. Section 8.4 lists 'Obtaining 3 Incomplete grades in a single semester' as an automatic trigger for academic probation, so three INs in one semester puts you on probation. Registration block: students with more than one IN get one semester to reduce the count to one or none; if not achieved, they are prohibited from registering for further courses until all IN grades are addressed. Finishing two of three by end of spring leaves one IN, which meets the 'one or none' standard, so you should not be blocked. Note that an IN not resolved within one semester must be converted to a Permanent Incomplete (PIN) through the Graduate Program Office, and a lingering IN is a potential probation trigger, makes you ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and blocks graduation.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Handbook is slightly inconsistent/ambiguous: Section 8.2 says each IN must be resolved within one semester, while the registration-block rule allows reducing to one or none. The remaining third IN would still be past the one-semester window and would need conversion to PIN, so 'not blocked' relies on the 'one or none' rule. Also 'automatic' probation for 3 INs is from 8.4; 8.2 does not mention it."
+    },
+    "fact_checker": {
+     "id": "q000355",
+     "my_answer": "Yes. Three Incompletes in one semester automatically triggers academic probation (p.29). Clearing two of the three by the end of spring leaves one IN, which meets the 'reduce to one or none within one semester' rule, so there is no registration block (p.28). The remaining unresolved IN must be converted to a PIN through the ECE Graduate Program Office (p.28).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor wording issues only. 'Applies only to' is slightly strong, but it is accurate for IN-related blocks. The handbook says students 'will be placed' on probation rather than being on it 'now', but it lists 3 INs as an automatic trigger, so the answer is not misleading."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000355",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Key point 3 and the last answer sentence (convert the leftover IN to a PIN) go beyond what was asked. The question only asks about probation and the registration block.",
+      "The answer is longer than needed because of that extra sentence.",
+      "Difficulty 'hard' is overstated. It applies two straightforward rules (the 3-IN probation trigger and the more-than-one-IN registration rule).",
+      "Minor: the handbook separately lists an unresolved IN after one semester as a possible probation trigger. The answer doesn't mention it, but it isn't needed for what was asked."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the final sentence about requesting a PIN from the answer, and delete key point 3. Keep two key points: (1) three INs in one semester automatically triggers probation; (2) clearing two by the end of spring leaves one IN, which meets the 'one or none within one semester' rule, so there is no registration block. Re-label difficulty as medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the final answer sentence and key point 3 about converting the leftover IN to a PIN, because the question does not ask about it. Dropped the matching PIN evidence quote. Re-labeled difficulty from hard to medium. Re-checked both remaining claims against §8.2 and §8.4.",
+   "at": "2026-12-12T23:25:52"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T23:26:11",
+   "version": {
+    "id": "q000355",
+    "question": "I'm an ECE MS student and I ended this fall semester with Incompletes in three of my courses. Does that put me on academic probation right away? And if I can only finish two of them by the end of spring, will I be blocked from registering?",
+    "answer": "Yes, you are on probation now: three Incomplete grades in a single semester automatically triggers academic probation. You would not be blocked from registering, though. The registration block applies only to students with more than one IN who fail to reduce the count to one or none within one semester. Clearing two leaves you with one.",
+    "key_points": [
+     "Three Incompletes in a single semester automatically triggers academic probation",
+     "Clearing two by the end of spring leaves one IN, which meets the 'one or none within one semester' rule, so there is no registration block"
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are given one semester to decrease the count to one or none. If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4"
+    ],
+    "topic": "Incompletes and probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with multiple Incompletes"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000355",
+     "answer": "Yes. Obtaining 3 Incomplete grades in a single semester automatically triggers academic probation (Section 8.4), so you are on probation as a result of this semester. On registration: a student with more than one IN is given one semester to reduce the count to one or none. If you finish two by the end of spring, you will have one IN left, which meets the requirement, so you should not be blocked from registering. The block applies only if you still have more than one IN after that semester. Note also that an IN not resolved within one semester must be converted to a Permanent Incomplete (PIN) through the Graduate Program Office, and students with INs are not eligible for TA/GA/Fellowship support, for-credit internships, or practical training, and cannot graduate with INs outstanding.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Two handbook rules interact. Section 8.2 says each IN must be resolved within one semester of the original semester, otherwise it must be converted to a PIN, while the 'more than one IN' rule gives one semester to get down to one or none. The handbook does not say whether the leftover single IN is blocked or must become a PIN after spring. Section 8.4 also lists an unaddressed IN as only a 'potential' probation trigger. 'Blocked from registering' is only clearly triggered if more than one IN remains after the one-semester window. The 'end of spring' timing (the semester after fall) matches the one-semester window."
+    },
+    "fact_checker": {
+     "id": "q000355",
+     "my_answer": "Yes: three Incompletes in one semester automatically triggers probation (p.29). Getting down to one IN by the end of spring meets the 'one or none within one semester' rule, so registration is not blocked (p.28). The remaining IN, however, must be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 8.2 (p.28) says any IN not resolved within one semester after the original semester must be converted to a PIN through the ECE Graduate Program Office. The phrase 'Clearing two leaves you with one' implies the leftover IN needs no action, which is misleading for this asker. Section 8.4 (p.29) also lists retaining an IN not addressed in the immediate next semester as a potential probation trigger."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Add one sentence to the reference answer: 'However, the remaining IN, if unresolved after spring, must be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.' Add a matching key point. Add evidence quote from p.28: 'If not addressed within this period, the student must request its conversion to a “Permanent Incomplete” (PIN) through the ECE Graduate Program Office.' Keep the answer under about 80 words."
+    },
+    "quality": {
+     "id": "q000355",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The answer needs two separate passages: the probation trigger (three INs in one semester) and the registration-block rule (more than one IN, one semester to reduce to one or none). That makes it multi_hop rather than scenario.",
+      "The answer and key points are accurate, concise and atomic. The remaining IN would still need to be resolved or converted to a PIN, but the question does not ask about that, so leaving it out is fine."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Addressed the fact_checker's point that the answer implied the leftover IN needs no action. The handbook (8.2, p.28) requires an IN unresolved within one semester to be converted to a PIN. The answer, key points and evidence now include this, with the verbatim p.28 quote. The question gained a short clause asking about the unfinished course, so the PIN point answers something the asker ac",
+   "at": "2026-12-12T23:26:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:26:44",
+   "version": {
+    "id": "q000355",
+    "question": "I'm an ECE MS student and I ended this fall semester with Incompletes in three of my courses. Does that put me on academic probation right away? And if I can only finish two of them by the end of spring, will I be blocked from registering, and what happens to the one I don't finish?",
+    "answer": "Yes, you're on probation now: three Incompletes in a single semester automatically triggers academic probation. You would not be blocked from registering, because students with more than one IN get one semester to reduce the count to one or none, and clearing two leaves you with one. The unfinished IN, if not resolved within that semester, must be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+    "key_points": [
+     "Three Incompletes in a single semester automatically triggers academic probation",
+     "Clearing two by the end of spring leaves one IN, which meets the 'one or none within one semester' rule, so there is no registration block",
+     "The remaining IN, if unresolved within the semester, must be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office"
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are given one semester to decrease the count to one or none. If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent Incomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4"
+    ],
+    "topic": "Incompletes and probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with multiple Incompletes"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000355",
+     "answer": "Yes. Obtaining 3 Incomplete grades in a single semester automatically triggers academic probation (Sec. 8.4), so you are on probation now. On the registration block: a student with more than one IN gets one semester to reduce the count to one or none. If you finish two of the three by the end of spring, you will be down to one IN, so you meet the requirement and should not be blocked from registering. For the one you don't finish: an IN must be resolved within one semester after the original semester. If not, you must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Until it is resolved you are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and SGS will not let you graduate with an IN. The program also won't endorse degree applications with more than two PINs. Not clearing an IN by the next semester is a potential probation trigger as well.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Mild tension: Sec. 8.2 gives one semester to reduce INs to one or none, yet any IN unresolved after one semester must be converted to a PIN. The handbook does not say whether the single remaining IN gets an extra semester or must become a PIN at the end of spring; I read it as needing PIN conversion. Section 8.4 lists 'Retaining an Incomplete grade not addressed in the immediate next semester' as a potential (not automatic) probation trigger. The handbook does not say what probation concretely entails beyond the GPA/dismissal consequences, nor whether the probation ends when INs are cleared."
+    },
+    "fact_checker": {
+     "id": "q000355",
+     "my_answer": "Yes: three Incompletes in one semester automatically triggers probation (p.29). Clearing two by the end of spring brings you to one IN, which meets the 'one or none' rule, so you are not blocked from registering (p.28). The unfinished IN, if not resolved within that semester, must be converted to a PIN through the ECE Graduate Program Office (p.28), and retaining it unaddressed is also a listed potential probation trigger (p.29).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The answer omits a consequence that bears directly on 'what happens to the one I don't finish'. Sec. 8.4 (p.29) lists 'Retaining an Incomplete grade that is not addressed in the immediate next semester' as a potential trigger for academic probation. For a student already on probation this matters, because 'Being on academic probation continuously for two semesters' triggers a committee review for possible dismissal (p.29).",
+      "Mild textual tension on p.28: the count rule ('decrease the count to one or none') suggests one IN may remain, while the per-IN rule requires each IN to be resolved within one semester or converted to a PIN. The two rules are compatible, and the reference reading (the remaining IN must go to PIN) follows both. The item does not need rejection on this basis."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the answer with this text (about 80 words): \"Yes. Three Incompletes in a single semester automatically triggers academic probation. Clearing two by the end of spring leaves one IN, which satisfies the rule that students with more than one IN must reduce the count to one or none within one semester, so you won't be blocked from registering. If the remaining IN isn't resolved within that semester, you must request its conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. Retaining it unaddressed is also a potential probation trigger.\" Add a key point: 'Retaining an IN not addressed in the immediate next semester is a potential (not automatic) trigger for academic probation.' Add evidence from p.29: \"Retaining an Incomplete grade that is not addressed in the immediate next semester.\""
+    },
+    "quality": {
+     "id": "q000355",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question has three sub-questions (probation now, registration block, fate of the unfinished IN), which exceeds the two-part limit.",
+      "The third part (what happens to the leftover IN) is partly answered in the handbook's potential probation triggers, which list an Incomplete not addressed in the immediate next semester. The reference answer ignores this and only gives the PIN conversion, so it is incomplete on that part.",
+      "The item combines the probation trigger (an academic-standing section) with the Incomplete-resolution and registration-block rules (a different section), so it is multi_hop rather than scenario.",
+      "The scenario is otherwise self-contained and realistic. The reference answer is under 80 words and the key points are consistent with it."
+     ],
+     "verdict": "revise",
+     "fix": "Cut the question to two parts by removing 'and what happens to the one I don't finish?' Keep the probation question and the registration-block question. Delete key point 3 and the last sentence of the answer, so the answer is: yes, probation is triggered by three INs in one semester; no block, because clearing two leaves one IN, which meets the 'one or none within one semester' rule. Alternatively, keep the PIN part but add the related probation risk to the answer and key points.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Followed the quality reviewer's primary fix. I cut the third sub-question ('what happens to the one I don't finish') so the question has two parts. This also resolves the fact-checker's 'missing' point, because the PIN conversion and the potential probation trigger only answered that removed part. I deleted the matching answer sentence, key point, and evidence quote. I changed question_ty",
+   "at": "2026-12-12T23:26:53"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-12T23:27:12",
+   "version": {
+    "id": "q000355",
+    "question": "I'm an ECE MS student and I ended this fall semester with Incompletes in three of my courses. Does that put me on academic probation right away? And if I can only finish two of them by the end of spring, will I be blocked from registering?",
+    "answer": "Yes. Getting three Incompletes in a single semester automatically triggers academic probation. No, you won't be blocked. Students with more than one IN get one semester to bring the count down to one or none. Clearing two by the end of spring leaves you with one, which meets that rule. The registration block only applies if you don't get down to one or none.",
+    "key_points": [
+     "Three Incompletes in a single semester automatically triggers academic probation",
+     "Students with more than one IN get one semester to reduce the count to one or none; clearing two leaves one IN, so there is no registration block"
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are given one semester to decrease the count to one or none. If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4"
+    ],
+    "topic": "Incompletes and probation",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS student with multiple Incompletes"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000355",
+     "answer": "Yes, most likely. Obtaining 3 Incomplete grades in a single semester is listed as an automatic trigger for academic probation (p.29). On registration: a student with more than one IN gets one semester to reduce the count to one or none. If you finish two of the three by end of spring, you will have one IN left, which meets the requirement, so you should not be blocked from registering. The block applies only if more than one IN remains after that semester (p.28). Also note that the remaining IN must be resolved within one semester of the original semester, otherwise you must request conversion to a Permanent Incomplete (PIN) via the ECE Graduate Program Office. A single unresolved IN can also be a potential probation trigger (p.29), it blocks graduation, and INs make you ineligible for TA/GA/Fellowship support, for-credit internships and practical training (p.28).",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Ambiguity/tension: the 'one semester to decrease the count to one or none' rule (p.28) and the separate rule that each IN must be resolved within one semester of the original semester (or converted to PIN) overlap. Under the strict one-semester rule, all three INs from fall would be due by end of spring, so the remaining one would need PIN conversion rather than being allowed to linger. The handbook does not say whether the remaining IN is exempt from this. Also, the handbook does not say whether the probation is imposed immediately upon grade posting or after the Academic Standing Committee's post-semester review (p.27 says it reviews after every semester), so 'right away' is not exactly specified. The question says 'three of my courses', which matches 'three Incomplete grades in a single semester'."
+    },
+    "fact_checker": {
+     "id": "q000355",
+     "my_answer": "Yes, three Incompletes in one semester automatically trigger academic probation; clearing two by the end of spring leaves one IN, so the registration block should not apply, but the remaining fall IN was due within one semester and must now be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "\"which meets that rule\" plus \"No, you won't be blocked\" is correct for the count rule on p.28. However, the answer implies the leftover Incomplete can simply remain. Under p.28, each IN must be resolved within one semester after the original semester; otherwise the student must request conversion to a PIN through the ECE Graduate Program Office."
+     ],
+     "missing_conditions_or_conflicts": [
+      "p.28: 'Students receiving an \"Incomplete\" (IN) grade must resolve it within one semester following the original semester. If not addressed within this period, the student must request its conversion to a \"Permanent Incomplete\" (PIN) through the ECE Graduate Program Office.' The third fall IN is still unresolved after spring, so this applies directly to the asker.",
+      "p.29 also lists 'Retaining an Incomplete grade that is not addressed in the immediate next semester' as a potential probation trigger. This is relevant context but optional within the 80-word limit."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Add one sentence to the reference answer, e.g.: 'However, the remaining Incomplete was due within one semester, so you must request its conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.' Add a matching key point: 'The remaining IN, unresolved one semester after the original semester, must be converted to a PIN via the ECE Graduate Program Office.' Add an evidence quote from p.28: 'Students receiving an \"Incomplete\" (IN) grade must resolve it within one semester following the original semester. If not addressed within this period, the student must request its conversion to a \"Permanent Incomplete\" (PIN) through the ECE Graduate Program Office.' Keep the total answer under 80 words."
+    },
+    "quality": {
+     "id": "q000355",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The question and answer are correct and self-contained. Three INs in one semester automatically trigger probation, and the more-than-one-IN rule gives one semester to get down to one or none, so clearing two avoids the registration block.",
+      "Minor tension the answer doesn't touch: the handbook also says each IN must be resolved within one semester, otherwise it must be converted to a PIN. Retaining an unaddressed IN is also a potential probation trigger. The question only asks about the registration block, so the answer is acceptable as written, but the 'No, you won't be blocked' wording could imply the third IN needs no further action.",
+      "The multi_hop label is fair, since it combines the probation trigger with the IN-reduction rule from separate sections. Difficulty 'medium' is appropriate."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed 'right away' to 'automatically' in the question. The handbook lists three Incompletes as an automatic probation trigger but does not say when probation takes effect. Added the p.28 rule that an IN not resolved within one semester must be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office, with a matching key point and evidence quote. This fixes the i",
+   "at": "2026-12-12T23:27:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:27:44",
+   "version": {
+    "id": "q000355",
+    "question": "I'm an ECE MS student and I ended this fall semester with Incompletes in three of my courses. Does that automatically put me on academic probation? And if I can only finish two of them by the end of spring, will I be blocked from registering?",
+    "answer": "Yes. Three Incompletes in a single semester automatically triggers academic probation. No, you won't be blocked. Students with more than one IN get one semester to reduce the count to one or none, and clearing two leaves you with one. However, your remaining Incomplete must also be resolved within one semester after fall. If it isn't, you must request its conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+    "key_points": [
+     "Three Incompletes in a single semester automatically triggers academic probation",
+     "Students with more than one IN get one semester to reduce the count to one or none; clearing two leaves one IN, so there is no registration block",
+     "The remaining IN, if not resolved within one semester after the original semester, must be converted to a Permanent Incomplete (PIN) via the ECE Graduate Program Office"
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic probation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are given one semester to decrease the count to one or none. If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original semester. If not addressed within this period, the student must request its conversion to a “Permanent Incomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4"
+    ],
+    "topic": "Incompletes and probation",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS student with multiple Incompletes"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000355",
+     "answer": "Yes: earning 3 Incomplete grades in a single semester automatically triggers academic probation (Sec. 8.4). On the second part: you get one semester to resolve an IN (otherwise it must be converted to a Permanent Incomplete via the ECE Graduate Program Office). With more than one IN, you have one semester to reduce the count to one or none. If you finish two of three by end of spring, you would have one IN left, which meets the 'one or none' standard, so you should not be blocked from registering. A block applies only if you still have more than one IN after that semester. Also note: while you have any IN you are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and cannot graduate. An IN left unresolved past the immediate next semester may also be a potential (discretionary) probation trigger, and a remaining IN would need to be resolved or converted to a PIN (the program won't endorse degree applications with over two PINs).",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Section 8.2 says a single IN must be resolved within one semester or converted to PIN, so the one remaining IN after spring would still be out of time under that rule (though it is not covered by the registration-block sentence). The handbook does not say explicitly whether the 'one semester' for multiple INs runs from fall to spring, nor whether the remaining IN triggers a registration block. Section 8.4 lists 'Retaining an Incomplete grade not addressed in the immediate next semester' as a possible probation trigger, so a leftover IN could carry discretionary consequences. 'Ended this fall' assumed to be Fall 2026."
+    },
+    "fact_checker": {
+     "id": "q000355",
+     "my_answer": "Yes, three Incompletes in one semester automatically trigger probation (p. 29); clearing two by the end of spring brings you to one IN, which meets the 'one or none' rule, so you are not blocked from registering, but the leftover IN must then be converted to a PIN through the ECE Graduate Program Office (p. 28).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 8.4 (p. 29) lists 'Retaining an Incomplete grade that is not addressed in the immediate next semester' as a potential (discretionary) probation trigger. The question asks only about automatic probation and the registration block, so leaving this out does not make the answer wrong or misleading."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000355",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer and third key point go beyond what was asked. The question covers (a) automatic probation and (b) a registration block. The PIN-conversion requirement for the one remaining Incomplete is an extra third topic that the student did not ask about.",
+      "The answer is slightly long and stacks an extra rule onto a two-part question, which breaks the 'limited to what was asked' criterion. Because 'No, you won't be blocked' is followed by an extra caveat, graders may be unsure whether the PIN point is required.",
+      "'Finish two of them by the end of spring' is a little loose. It is not stated whether the third is still open at that point. This is acceptable, but the answer should say outright that one IN remains.",
+      "The question is accurate to the handbook: three INs in one semester triggers automatic probation, and the 'reduce to one or none within one semester' rule applies. It is a two-rule application and is self-contained, but it is better labeled 'scenario' than 'multi_hop' because each part is a single-rule application to a concrete situation."
+     ],
+     "verdict": "revise",
+     "fix": "Trim the reference answer to what was asked, e.g.: 'Yes, three Incompletes in a single semester automatically triggers academic probation. No registration block: students with more than one IN get one semester to reduce the count to one or none, and finishing two of three leaves exactly one.' Reduce key_points to two: (1) three INs in a single semester automatically triggers probation; (2) more than one IN gets one semester to reduce to one or none, so clearing two of three leaves one and avoids the block. Remove the PIN-conversion point, or move it into a separate question if desired. Relabel question_type as 'scenario' (difficulty 'medium' is fine).",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-12T23:27:44"
+  }
+ ],
+ "updated": "2026-12-12T23:27:44",
+ "reviews": {
+  "solver": {
+   "id": "q000355",
+   "answer": "Yes: earning 3 Incomplete grades in a single semester automatically triggers academic probation (Sec. 8.4). On the second part: you get one semester to resolve an IN (otherwise it must be converted to a Permanent Incomplete via the ECE Graduate Program Office). With more than one IN, you have one semester to reduce the count to one or none. If you finish two of three by end of spring, you would have one IN left, which meets the 'one or none' standard, so you should not be blocked from registering. A block applies only if you still have more than one IN after that semester. Also note: while you have any IN you are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and cannot graduate. An IN left unresolved past the immediate next semester may also be a potential (discretionary) probation trigger, and a remaining IN would need to be resolved or converted to a PIN (the program won't endorse degree applications with over two PINs).",
+   "pages": [
+    28,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "Section 8.2 says a single IN must be resolved within one semester or converted to PIN, so the one remaining IN after spring would still be out of time under that rule (though it is not covered by the registration-block sentence). The handbook does not say explicitly whether the 'one semester' for multiple INs runs from fall to spring, nor whether the remaining IN triggers a registration block. Section 8.4 lists 'Retaining an Incomplete grade not addressed in the immediate next semester' as a possible probation trigger, so a leftover IN could carry discretionary consequences. 'Ended this fall' assumed to be Fall 2026."
+  },
+  "fact_checker": {
+   "id": "q000355",
+   "my_answer": "Yes, three Incompletes in one semester automatically trigger probation (p. 29); clearing two by the end of spring brings you to one IN, which meets the 'one or none' rule, so you are not blocked from registering, but the leftover IN must then be converted to a PIN through the ECE Graduate Program Office (p. 28).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Section 8.4 (p. 29) lists 'Retaining an Incomplete grade that is not addressed in the immediate next semester' as a potential (discretionary) probation trigger. The question asks only about automatic probation and the registration block, so leaving this out does not make the answer wrong or misleading."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000355",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The reference answer and third key point go beyond what was asked. The question covers (a) automatic probation and (b) a registration block. The PIN-conversion requirement for the one remaining Incomplete is an extra third topic that the student did not ask about.",
+    "The answer is slightly long and stacks an extra rule onto a two-part question, which breaks the 'limited to what was asked' criterion. Because 'No, you won't be blocked' is followed by an extra caveat, graders may be unsure whether the PIN point is required.",
+    "'Finish two of them by the end of spring' is a little loose. It is not stated whether the third is still open at that point. This is acceptable, but the answer should say outright that one IN remains.",
+    "The question is accurate to the handbook: three INs in one semester triggers automatic probation, and the 'reduce to one or none within one semester' rule applies. It is a two-rule application and is self-contained, but it is better labeled 'scenario' than 'multi_hop' because each part is a single-rule application to a concrete situation."
+   ],
+   "verdict": "revise",
+   "fix": "Trim the reference answer to what was asked, e.g.: 'Yes, three Incompletes in a single semester automatically triggers academic probation. No registration block: students with more than one IN get one semester to reduce the count to one or none, and finishing two of three leaves exactly one.' Reduce key_points to two: (1) three INs in a single semester automatically triggers probation; (2) more than one IN gets one semester to reduce to one or none, so clearing two of three leaves one and avoids the block. Remove the PIN-conversion point, or move it into a separate question if desired. Relabel question_type as 'scenario' (difficulty 'medium' is fine).",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

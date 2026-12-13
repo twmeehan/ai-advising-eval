@@ -19,10 +19,11 @@ import sys
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 from .bank import STATUSES, Bank
 from .common import ROOT
+from .publish import Publisher
 
 UI = Path(__file__).with_name("ui.html")
 MODELS: dict[str, str] = {}
@@ -32,6 +33,7 @@ MAX_REVISIONS = [0]
 class App:
     def __init__(self, bank_dir: Path, demo: bool):
         self.bank, self.demo = Bank(bank_dir), demo
+        self.publisher = Publisher(self.bank, fake=demo)
         self.child: subprocess.Popen | None = None
         self._cost_off, self._usage = 0, {}
 
@@ -156,6 +158,13 @@ def make_handler(app: App, port: int):
                 return self.send(200, app.rows())
             if path == "/api/final":
                 return self.send(200, app.bank.final_items())
+            if path == "/api/publish":
+                return self.send(200, {"draft": app.publisher.draft(), "published": app.publisher.published()})
+            if path == "/api/publish/preview":
+                try:
+                    return self.send(200, app.publisher.preview(float(parse_qs(urlparse(self.path).query)["t"][0])))
+                except (KeyError, ValueError, OSError) as e:
+                    return self.send(200, {"error": f"could not score similarity (is Ollama running?): {e}"})
             if path == "/api/ideas":
                 try:
                     lines = (app.bank.root / "ideas.jsonl").read_text().splitlines()
@@ -188,6 +197,12 @@ def make_handler(app: App, port: int):
                     return self.send(200, {"ok": True, "status": it["status"]})
                 if path == "/api/run":
                     return self.send(200, app.start(max(0, min(int(body.get("new", 0)), 500))))
+                if path == "/api/publish/draft":
+                    return self.send(200, app.publisher.start(max(0.3, min(float(body["threshold"]), 1.0))))
+                if path == "/api/publish/select":
+                    return self.send(200, app.publisher.select([str(x) for x in body["selected"]]))
+                if path == "/api/publish/publish":
+                    return self.send(200, app.publisher.publish())
                 if path == "/api/stop":
                     return self.send(200, app.stop())
             except (KeyError, ValueError, OSError) as e:

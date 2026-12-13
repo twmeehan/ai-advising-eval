@@ -1,0 +1,273 @@
+{
+ "question": "I'm a PhD student. I took 3 credits of Special Problems in my first year, and I plan to take 3 in fall, 3 in spring, and 3 more next fall. Will all 12 of those Special Problems credits count toward my PhD?",
+ "answer": "No. A maximum of 9 Special Problems credits can be applied to the PhD degree, so 3 of your 12 planned credits would not count.",
+ "key_points": [
+  "At most 9 Special Problems credits count toward the PhD",
+  "3 of the 12 planned credits would not count"
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "A maximum of 6 credits from Special Problems can be applied to the Master’s degree, while the limit is 9 credits for the PhD degree.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.4"
+ ],
+ "topic": "PhD Special Problems cap",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "pre-qualifying PhD student without advisor",
+ "id": "q000351",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:57",
+ "source": {
+  "idea": {
+   "category": "PhD student without an advisor: Special Problems, credit cap and probation",
+   "theme": "How do the rules for a pre-qualifying PhD student with no research advisor interact, covering second-year registration, the credit cap and probation timing?",
+   "tests": "Without a research advisor, a student must register for Special Problems in the second doctoral year. Special Problems credits count toward the PhD only up to 9 credits. Pre-qualifying PhD students who spend two years without securing a dissertation advisor are placed on academic probation.",
+   "bank_sim": 0.8421
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: How do the rules for a pre-qualifying PhD student with no research advisor interact, covering second-year registration, ",
+   "at": "2026-12-12T23:15:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000351",
+    "question": "I'm a pre-qualifying PhD student starting my second year, and I don't have a research advisor. I took 3 credits of Special Problems in my first year. This year I plan to take 3 credits of Special Problems in fall and 3 in spring, and then 3 more next fall. Will all 12 of those credits count toward my PhD? And if I still don't have an advisor at the end of this year, what happens?",
+    "answer": "No, only 9 of the 12 credits can count. At most 9 Special Problems credits can be applied to the PhD, so 3 credits will not count. Taking Special Problems this year is required in any case, because students without an advisor must register for it in their second doctoral year. If you finish two years without securing a dissertation advisor, you will automatically be placed on academic probation.",
+    "key_points": [
+     "At most 9 Special Problems credits count toward the PhD",
+     "3 of the 12 planned credits would not count",
+     "Two years without securing an advisor automatically triggers academic probation"
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "In the absence of a research advisor, students must register for “Special Problems” in their second doctoral year.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "A maximum of 6 credits from Special Problems can be applied to the Master’s degree, while the limit is 9 credits for the PhD degree.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "A pre-qualifying PhD student spending two years without securing a dissertation advisor.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "12.4",
+     "8.4"
+    ],
+    "topic": "No-advisor PhD Special Problems",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "pre-qualifying PhD student without advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000351",
+     "answer": "No, not all 12 credits will count. A maximum of 9 Special Problems credits can be applied to the PhD degree (6 for the Master's). Your plan (3 last year, 3 fall, 3 spring, 3 next fall) totals 12, so 3 would not count toward the degree. If you still have no research advisor after two years, you are automatically placed on academic probation. During your third year the Graduate Academic Standing Committee evaluates your research progress. If you neither show satisfactory progress nor find a dissertation advisor, it may recommend dismissal.",
+     "pages": [
+      20,
+      27,
+      29,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether over-the-cap Special Problems credits can still be taken (they just would not count toward the degree). It also does not say how Special Problems credits are split between the 36 coursework credits and the 12 flexible credits. 'End of this year' is read as the end of year two, which triggers the two-years-without-advisor probation. Also, the Special Problems course requires a faculty supervisor and an approved Special Problems Application before registering. That is a catch-22 for a student with no advisor, and the handbook does not resolve it."
+    },
+    "fact_checker": {
+     "id": "q000351",
+     "my_answer": "No. At most 9 Special Problems credits can be applied to the PhD, so 3 of the 12 planned credits would not count. A pre-qualifying PhD student who goes two years without securing an advisor is automatically placed on academic probation.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000351",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The item bundles two unrelated parts: the Special Problems credit cap and the consequence of having no advisor.",
+      "'What happens' in the second part is vague, since the handbook also covers third-year committee review and dismissal.",
+      "The answer adds unrequested content ('Taking Special Problems is required in any case') that is not in the key points.",
+      "The arithmetic (12 minus the 9-credit cap) is trivial, so 'hard' is overstated."
+     ],
+     "verdict": "revise",
+     "fix": "Keep only the credit-cap question: 'I took 3 credits of Special Problems in my first year and plan 3 in fall, 3 in spring and 3 more next fall as a PhD student. Will all 12 count toward my degree?' Make the answer: 'No. A maximum of 9 Special Problems credits can be applied to the PhD, so 3 of the 12 won't count.' Drop the second key point and the advisor/probation content, or move it into a separate question: 'What is the consequence of reaching the end of my second year with no advisor?' Set difficulty to medium.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the advisor/probation sub-question, which was unrelated and vague. Also removed the unrequested 'Special Problems is required' content. The question now asks only about the Special Problems credit cap. Kept one key point plus the arithmetic point, dropped the p20 and p29 evidence and sections, and lowered difficulty to medium.",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000351",
+    "question": "I'm a PhD student. I took 3 credits of Special Problems in my first year, and I plan to take 3 in fall, 3 in spring, and 3 more next fall. Will all 12 of those Special Problems credits count toward my PhD?",
+    "answer": "No. A maximum of 9 Special Problems credits can be applied to the PhD degree, so 3 of your 12 planned credits would not count.",
+    "key_points": [
+     "At most 9 Special Problems credits count toward the PhD",
+     "3 of the 12 planned credits would not count"
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A maximum of 6 credits from Special Problems can be applied to the Master’s degree, while the limit is 9 credits for the PhD degree.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.4"
+    ],
+    "topic": "PhD Special Problems cap",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student without advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000351",
+     "answer": "No. A maximum of 9 credits of Special Problems can be applied to the PhD degree, so only 9 of your planned 12 credits will count; the extra 3 will not.",
+     "pages": [
+      32
+     ],
+     "confidence": "high",
+     "notes": "Handbook says nothing about whether the excess credits could still be taken for other purposes (e.g., full-time status)."
+    },
+    "fact_checker": {
+     "id": "q000351",
+     "my_answer": "No; at most 9 Special Problems credits count toward the PhD, so 3 of the 12 planned credits would not count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000351",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Simple arithmetic (12 minus 9). Difficulty is easy rather than medium. The persona label 'pre-qualifying PhD student without advisor' does not match the question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:20:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000351",
+   "answer": "No. A maximum of 9 credits of Special Problems can be applied to the PhD degree, so only 9 of your planned 12 credits will count; the extra 3 will not.",
+   "pages": [
+    32
+   ],
+   "confidence": "high",
+   "notes": "Handbook says nothing about whether the excess credits could still be taken for other purposes (e.g., full-time status)."
+  },
+  "fact_checker": {
+   "id": "q000351",
+   "my_answer": "No; at most 9 Special Problems credits count toward the PhD, so 3 of the 12 planned credits would not count.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000351",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Simple arithmetic (12 minus 9). Difficulty is easy rather than medium. The persona label 'pre-qualifying PhD student without advisor' does not match the question."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Special Problems course credit limits",
+  "theme": "Asks whether Special Problems credits beyond the PhD cap count toward the degree.",
+  "tests": "At most 9 Special Problems credits can be applied to the PhD degree. The Master's limit is 6. Credits above the cap do not count.",
+  "skill": "apply a numeric limit to a count",
+  "text": "Special Problems course credit limits. Asks whether Special Problems credits beyond the PhD cap count toward the degree. Tests: At most 9 Special Problems credits can be applied to the PhD degree. The Master's limit is 6. Credits above the cap do not count. Skill: apply a numeric limit to a count."
+ },
+ "audit": {
+  "id": "q000351",
+  "my_answer": "No. At most 9 Special Problems credits can be applied to the PhD. Of the 12 planned credits (3+3+3+3), 3 would not count.",
+  "pages": [
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

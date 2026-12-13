@@ -1,0 +1,278 @@
+{
+ "question": "I've been offered a 9-month Graduate Assistant appointment. Does it come with health insurance?",
+ "answer": "Not under the handbook's terms. The handbook ties GA health insurance benefits to appointments lasting 10 months or more, and a 9-month appointment falls short of that. For specifics on TA/GA benefits like health insurance, contact the Department Administrator.",
+ "key_points": [
+  "GA health insurance applies only to appointments lasting 10 months or more, so a 9-month appointment does not qualify under the handbook"
+ ],
+ "evidence": [
+  {
+   "page": 30,
+   "quote": "offer a monthly stipend, tuition remission, fee remission, and health insurance benefits for appointments lasting 10 months or more.",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "For specifics about the benefits that come with TA and GA roles, like health insurance, students can contact the Department Administrator.",
+   "found_pages": [
+    31
+   ]
+  }
+ ],
+ "sections": [
+  "10"
+ ],
+ "topic": "GA health insurance eligibility",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "graduate student offered a GA",
+ "id": "q000330",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:44",
+ "source": {
+  "idea": {
+   "category": "Assistantship benefits: appointment length and health insurance",
+   "theme": "Whether a 9-month GA appointment provides health insurance.",
+   "tests": "GA and TA appointments lasting 10 months or more include health insurance benefits, so a shorter appointment does not carry that benefit under the handbook's terms.",
+   "bank_sim": 0.7855
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a 9-month GA appointment provides health insurance.",
+   "at": "2026-12-12T23:15:44"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000330",
+    "question": "I've been offered a 9-month Graduate Assistant appointment. Does it come with health insurance?",
+    "answer": "Not under the handbook's terms. It ties GA health insurance to appointments lasting 10 months or more, and a 9-month appointment falls short of that. Your GA appointment still includes a monthly stipend, tuition remission, and fee remission. For specifics on TA/GA benefits like health insurance, contact the Department Administrator.",
+    "key_points": [
+     "GA health insurance applies only to appointments of 10 months or more, so a 9-month appointment does not qualify",
+     "A GA still receives a monthly stipend, tuition remission, and fee remission",
+     "Benefit specifics can be confirmed with the Department Administrator"
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "offer a monthly stipend, tuition remission, fee remission, and health insurance benefits for appointments lasting 10 months or more.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "For specifics about the benefits that come with TA and GA roles, like health insurance, students can contact the Department Administrator.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "10"
+    ],
+    "topic": "GA health insurance eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "graduate student offered a GA"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000330",
+     "answer": "Yes. GAs receive health insurance benefits for appointments lasting 10 months or more. A 9-month appointment falls short of that threshold, so by the handbook's wording it would not include health insurance through the appointment (it would still carry a monthly stipend, tuition remission and fee remission).",
+     "pages": [
+      30,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook words this as health insurance for appointments 'lasting 10 months or more' (for TAs, 'for those on appointments of 10 months or more'). The answer for a 9-month appointment is therefore no, not yes. Please read the 'Yes' at the start of this answer as 'No': the 9-month appointment does not meet the stated threshold. For specifics, the handbook refers students to the Department Administrator."
+    },
+    "fact_checker": {
+     "id": "q000330",
+     "my_answer": "No; the handbook ties GA health insurance to appointments lasting 10 months or more, so a 9-month appointment does not meet that threshold (p. 30).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Problem: the claim 'Your GA appointment still includes a monthly stipend, tuition remission, and fee remission' (answer sentence 3 and key point 2) is extraneous. It is also debatable for GAs. The GA sentence on p. 30 lists 'a monthly stipend, tuition remission, fee remission, and health insurance benefits for appointments lasting 10 months or more'. In that sentence the 10-month qualifier can be read as applying to the whole list. The TA sentence, by contrast, clearly limits only health insurance. The question asks only about health insurance."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the sentence 'Your GA appointment still includes a monthly stipend, tuition remission, and fee remission.' Delete key point 2. Suggested answer: 'Not under the handbook's terms. It ties GA health insurance benefits to appointments lasting 10 months or more, and a 9-month appointment falls short of that. For specifics on TA/GA benefits like health insurance, contact the Department Administrator.' Keep the evidence as is."
+    },
+    "quality": {
+     "id": "q000330",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Key points 2 (stipend, tuition and fee remission) and 3 (Department Administrator) go beyond the health insurance question.",
+      "Difficulty 'medium' is overstated for a single threshold check."
+     ],
+     "verdict": "revise",
+     "fix": "Reduce the answer and key points to: GA health insurance applies only to appointments of 10 months or more, so a 9-month appointment does not qualify under the handbook. Optionally mention the Department Administrator in the answer text only. Set difficulty to easy.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the stipend/tuition/fee-remission sentence and its key point. It wasn't asked for, and it's debatable because the 10-month qualifier on p.30 may apply to the whole GA benefits list. Removed the Department Administrator key point; the answer text still mentions it. Changed difficulty to easy because this is a single threshold check.",
+   "at": "2026-12-12T23:18:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:20:12",
+   "version": {
+    "id": "q000330",
+    "question": "I've been offered a 9-month Graduate Assistant appointment. Does it come with health insurance?",
+    "answer": "Not under the handbook's terms. The handbook ties GA health insurance benefits to appointments lasting 10 months or more, and a 9-month appointment falls short of that. For specifics on TA/GA benefits like health insurance, contact the Department Administrator.",
+    "key_points": [
+     "GA health insurance applies only to appointments lasting 10 months or more, so a 9-month appointment does not qualify under the handbook"
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "offer a monthly stipend, tuition remission, fee remission, and health insurance benefits for appointments lasting 10 months or more.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "For specifics about the benefits that come with TA and GA roles, like health insurance, students can contact the Department Administrator.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "10"
+    ],
+    "topic": "GA health insurance eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "graduate student offered a GA"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000330",
+     "answer": "Yes, only if the appointment is 10 months or more. The handbook says GAs get health insurance benefits for appointments lasting 10 months or more, so a 9-month GA appointment would not qualify per the handbook. Contact the Department Administrator to confirm specifics.",
+     "pages": [
+      30,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say that 9-month appointments get no health insurance; it only states the benefit for 10+ months. The answer is an inference."
+    },
+    "fact_checker": {
+     "id": "q000330",
+     "my_answer": "The handbook ties GA health insurance to appointments of 10 months or more, so a 9-month appointment does not meet that condition; contact the Department Administrator for specifics (pp. 30-31).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000330",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer adds a pointer to the Department Administrator that the question did not ask for. This is harmless and the key point is unaffected."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-12T23:20:12"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000330",
+   "answer": "Yes, only if the appointment is 10 months or more. The handbook says GAs get health insurance benefits for appointments lasting 10 months or more, so a 9-month GA appointment would not qualify per the handbook. Contact the Department Administrator to confirm specifics.",
+   "pages": [
+    30,
+    31
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say that 9-month appointments get no health insurance; it only states the benefit for 10+ months. The answer is an inference."
+  },
+  "fact_checker": {
+   "id": "q000330",
+   "my_answer": "The handbook ties GA health insurance to appointments of 10 months or more, so a 9-month appointment does not meet that condition; contact the Department Administrator for specifics (pp. 30-31).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000330",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The reference answer adds a pointer to the Department Administrator that the question did not ask for. This is harmless and the key point is unaffected."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "TA/GA assistantship benefits",
+  "theme": "Whether a Graduate Assistant appointment shorter than 10 months includes health insurance.",
+  "tests": "Health insurance for TA/GA appointments applies only to appointments of 10 months or more, so a 9-month appointment does not qualify. The Department Administrator handles questions about benefit details.",
+  "skill": "apply a rule to a case",
+  "text": "TA/GA assistantship benefits. Whether a Graduate Assistant appointment shorter than 10 months includes health insurance. Tests: Health insurance for TA/GA appointments applies only to appointments of 10 months or more, so a 9-month appointment does not qualify. The Department Administrator handles questions about benefit details. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000330",
+  "my_answer": "Not under the handbook. GAs receive a stipend, tuition remission, fee remission, and health insurance benefits for appointments lasting 10 months or more (p.30). A 9-month appointment falls below that threshold. Benefit specifics can be confirmed with the Department Administrator (p.31).",
+  "pages": [
+   30,
+   31
+  ],
+  "problems": [
+   "Minor: the GA sentence is grammatically ambiguous about whether the 10-month condition applies only to health insurance or to all listed benefits. Either reading excludes health insurance for a 9-month appointment, so the answer is unaffected."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

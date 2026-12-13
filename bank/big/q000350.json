@@ -1,0 +1,179 @@
+{
+ "question": "One of the three professors on my MS thesis committee is leaving Rutgers next month. My advisor and I have already found another ECE faculty member who is willing to step in. Can we make the swap ourselves and just let the office know?",
+ "answer": "No. Only the ECE Graduate Director can make substitutions to an MS thesis committee. A member who is unable to serve is one of the permitted reasons for a substitution, so you need to ask the Graduate Director to approve the change.",
+ "key_points": [
+  "Only the ECE Graduate Director can substitute MS thesis committee members",
+  "A member being unable to serve is a permitted reason for substitution"
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Substitutions in the committee membership may be made only by the ECE Graduate Director, either when a member is unable to serve or when a change in the student’s thesis topic requires modification of the committee.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.3"
+ ],
+ "topic": "MS thesis committee substitution",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "thesis-option MS student",
+ "id": "q000350",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:57",
+ "source": {
+  "idea": {
+   "category": "MS thesis committee changes",
+   "theme": "Who may replace a member of an MS thesis committee, and whether the student can make that change alone.",
+   "tests": "Substitutions in MS thesis committee membership may be made only by the ECE Graduate Director. This applies either when a member cannot serve or when a change in the thesis topic requires modifying the committee.",
+   "bank_sim": 0.8413
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Who may replace a member of an MS thesis committee, and whether the student can make that change alone.",
+   "at": "2026-12-12T23:15:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000350",
+    "question": "One of the three professors on my MS thesis committee is leaving Rutgers next month. My advisor and I have already found another ECE faculty member who is willing to step in. Can we make the swap ourselves and just let the office know?",
+    "answer": "No. Only the ECE Graduate Director can make substitutions to an MS thesis committee. A member who is unable to serve is one of the permitted reasons for a substitution, so you need to ask the Graduate Director to approve the change.",
+    "key_points": [
+     "Only the ECE Graduate Director can substitute MS thesis committee members",
+     "A member being unable to serve is a permitted reason for substitution"
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Substitutions in the committee membership may be made only by the ECE Graduate Director, either when a member is unable to serve or when a change in the student’s thesis topic requires modification of the committee.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "MS thesis committee substitution",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "thesis-option MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000350",
+     "answer": "No, you can't make the swap yourselves. Only the ECE Graduate Director can substitute MS thesis committee members, and this applies when a member is unable to serve or the thesis topic changes. Ask the Graduate Director to approve the replacement. The new member must be a member or associate member of the ECE graduate faculty, as all committee members must be (one additional non-program member is allowed only with Director approval).",
+     "pages": [
+      12
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not describe a specific form or process for the substitution request beyond the Director's authority. Letting the office know after the fact is not what the handbook describes."
+    },
+    "fact_checker": {
+     "id": "q000350",
+     "my_answer": "No. Only the ECE Graduate Director can make substitutions to an MS thesis committee, and a member being unable to serve is a permitted reason, so the request must go through the Graduate Director.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000350",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Single rule lookup (only the Graduate Director can substitute members), so difficulty is easy."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T23:18:14"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000350",
+   "answer": "No, you can't make the swap yourselves. Only the ECE Graduate Director can substitute MS thesis committee members, and this applies when a member is unable to serve or the thesis topic changes. Ask the Graduate Director to approve the replacement. The new member must be a member or associate member of the ECE graduate faculty, as all committee members must be (one additional non-program member is allowed only with Director approval).",
+   "pages": [
+    12
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not describe a specific form or process for the substitution request beyond the Director's authority. Letting the office know after the fact is not what the handbook describes."
+  },
+  "fact_checker": {
+   "id": "q000350",
+   "my_answer": "No. Only the ECE Graduate Director can make substitutions to an MS thesis committee, and a member being unable to serve is a permitted reason, so the request must go through the Graduate Director.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000350",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Single rule lookup (only the Graduate Director can substitute members), so difficulty is easy."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "MS thesis committee membership changes",
+  "theme": "Asks who has authority to substitute a member of an MS thesis committee.",
+  "tests": "Only the ECE Graduate Director may make substitutions to MS thesis committee membership. Substitutions are allowed when a member is unable to serve or when a change in thesis topic requires it. The student and advisor cannot make the swap themselves.",
+  "skill": "apply a rule to a case",
+  "text": "MS thesis committee membership changes. Asks who has authority to substitute a member of an MS thesis committee. Tests: Only the ECE Graduate Director may make substitutions to MS thesis committee membership. Substitutions are allowed when a member is unable to serve or when a change in thesis topic requires it. The student and advisor cannot make the swap themselves. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000350",
+  "my_answer": "No. Only the ECE Graduate Director can substitute members of an MS thesis committee. One of the two permitted reasons is that a member is unable to serve, so this case qualifies. The request has to go through the Graduate Director. The replacement must be a member or associate member of the ECE graduate faculty.",
+  "pages": [
+   12
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

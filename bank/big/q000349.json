@@ -1,0 +1,202 @@
+{
+ "question": "How long is the talk for the PhD qualifying exam supposed to be? Is it the same length as the talk for the proposal defense?",
+ "answer": "No, the lengths differ. The qualifying exam talk is a 45-minute oral presentation on your independent research, followed by an open-ended question-and-answer segment. The proposal defense talk is a 50-minute oral presentation.",
+ "key_points": [
+  "Qualifying exam presentation is 45 minutes",
+  "Proposal defense presentation is 50 minutes"
+ ],
+ "evidence": [
+  {
+   "page": 20,
+   "quote": "prepare a written report and deliver a 45- minute oral presentation on their independent research to the PhD Qualifying Examination Committee.",
+   "found_pages": [
+    20
+   ]
+  },
+  {
+   "page": 22,
+   "quote": "The formal defense of the proposal requires a 50-minute oral presentation",
+   "found_pages": [
+    22
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "4.3"
+ ],
+ "topic": "Qualifying exam talk length",
+ "question_type": "multi_hop",
+ "difficulty": "easy",
+ "persona": "pre-qualifying PhD student",
+ "id": "q000349",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-12T23:15:57",
+ "source": {
+  "idea": {
+   "category": "PhD qualifying exam presentation length",
+   "theme": "How long is the oral presentation for the PhD qualifying exam, and how does it compare to the proposal defense presentation?",
+   "tests": "Students deliver a 45-minute oral presentation to the PhD Qualifying Examination Committee, followed by open Q&A. The PhD proposal defense requires a 50-minute oral presentation before the proposal committee.",
+   "bank_sim": 0.8408
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: How long is the oral presentation for the PhD qualifying exam, and how does it compare to the proposal defense presentat",
+   "at": "2026-12-12T23:15:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-12T23:18:14",
+   "version": {
+    "id": "q000349",
+    "question": "How long is the talk for the PhD qualifying exam supposed to be? Is it the same length as the talk for the proposal defense?",
+    "answer": "No, the lengths differ. The qualifying exam talk is a 45-minute oral presentation on your independent research, followed by an open-ended question-and-answer segment. The proposal defense talk is a 50-minute oral presentation.",
+    "key_points": [
+     "Qualifying exam presentation is 45 minutes",
+     "Proposal defense presentation is 50 minutes"
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "prepare a written report and deliver a 45- minute oral presentation on their independent research to the PhD Qualifying Examination Committee.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "The formal defense of the proposal requires a 50-minute oral presentation",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "Qualifying exam talk length",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000349",
+     "answer": "No, the two talks are different lengths. The qualifying exam oral presentation is 45 minutes, followed by open-ended Q&A. The PhD proposal defense is a 50-minute oral presentation, also followed by open Q&A. The dissertation defense presentation is 50 minutes too.",
+     "pages": [
+      20,
+      22,
+      25
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q000349",
+     "my_answer": "No. The qualifying exam talk is 45 minutes and the proposal defense talk is 50 minutes.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000349",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Answering requires two separate passages, the qualifying exam section and the proposal defense section, so the type is multi_hop rather than direct.",
+      "The comparison is easy and mostly a numbers lookup."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-12T23:18:14"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-12T23:23:33"
+  }
+ ],
+ "updated": "2026-12-12T23:23:33",
+ "reviews": {
+  "solver": {
+   "id": "q000349",
+   "answer": "No, the two talks are different lengths. The qualifying exam oral presentation is 45 minutes, followed by open-ended Q&A. The PhD proposal defense is a 50-minute oral presentation, also followed by open Q&A. The dissertation defense presentation is 50 minutes too.",
+   "pages": [
+    20,
+    22,
+    25
+   ],
+   "confidence": "high",
+   "notes": ""
+  },
+  "fact_checker": {
+   "id": "q000349",
+   "my_answer": "No. The qualifying exam talk is 45 minutes and the proposal defense talk is 50 minutes.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000349",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Answering requires two separate passages, the qualifying exam section and the proposal defense section, so the type is multi_hop rather than direct.",
+    "The comparison is easy and mostly a numbers lookup."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam and proposal defense presentations",
+  "theme": "Compares the required oral presentation lengths for the PhD qualifying exam and the thesis proposal defense.",
+  "tests": "The PhD qualifying exam requires a 45-minute oral presentation on the student's independent research, followed by open-ended Q&A. The PhD proposal defense requires a 50-minute oral presentation. The two lengths differ.",
+  "skill": "combine two facts from different sections",
+  "text": "PhD qualifying exam and proposal defense presentations. Compares the required oral presentation lengths for the PhD qualifying exam and the thesis proposal defense. Tests: The PhD qualifying exam requires a 45-minute oral presentation on the student's independent research, followed by open-ended Q&A. The PhD proposal defense requires a 50-minute oral presentation. The two lengths differ. Skill: combine two facts from different sections."
+ },
+ "audit": {
+  "id": "q000349",
+  "my_answer": "No, they differ. The qualifying exam needs a written report plus a 45-minute oral presentation on your independent research, followed by open-ended Q&A (p.20). The proposal defense needs a 50-minute oral presentation, followed by open-ended Q&A (p.22).",
+  "pages": [
+   20,
+   22
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}
