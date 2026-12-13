@@ -89,16 +89,7 @@ pipeline/flow.py      the pipeline
 pipeline/bank.py      the two banks on disk
 pipeline/server.py    web UI server (standard library)      pipeline/ui.html   the page
 pipeline/prompts.py   agent instructions                    pipeline/common.py handbook text, quote check, agent calls
-pipeline/evaluate.py  grade a system's answers against a question set
-scripts/              handbook extraction; running an advising system over a question set
+scripts/              handbook extraction (PDF -> text)
 data/                 extracted handbook text
 bank/                 the big bank and the final bank (created on the first run)
 ```
-
-## Earlier benchmark
-
-`benchmark/` holds a fixed 100-question set from a preliminary, one-off version of this pipeline, and
-`runs/eval/` holds the results of running three systems over it (see `benchmark/REPORT.md`). They are what
-`pipeline/evaluate.py`, `scripts/run_set11.py` and `scripts/run_site.py` use by default until a benchmark
-is published from the final bank. The preliminary pipeline itself and its run records are in the first
-commit of this repository.

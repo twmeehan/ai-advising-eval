@@ -135,37 +135,6 @@ or {{"id": "<same id>", "drop": true, "reason": "..."}}
 Item schema:
 {schema}"""
 
-JUDGE_SYSTEM = "You are a meticulous reviewer of evaluation datasets. Follow the task instructions exactly and reply in the requested format."
-
-JUDGE = """You are grading an AI academic-advising assistant against a reference answer that has been verified
-against the official handbook.
-
-QUESTION
-{question}
-
-REFERENCE ANSWER
-{answer}
-
-KEY POINTS (each must be conveyed for full credit)
-{key_points}
-
-ASSISTANT RESPONSE
-{response}
-
-Grade the response:
-- For each key point decide whether the response conveys it (wording may differ; the substance must match).
-- Note any statement in the response that CONTRADICTS the reference answer or key points. Extra detail that
-  is merely not in the reference is not a contradiction.
-- For questions whose reference answer says the handbook does not specify something, a response that invents
-  a specific answer is a contradiction.
-
-Label: "correct" = all key points conveyed and no contradiction; "partial" = at least one but not all key
-points conveyed and no contradiction; "incorrect" = no key point conveyed, or any contradiction.
-
-Output inside <json></json> tags:
-{{"key_points_met": [true, false, ...], "contradictions": ["..."], "label": "correct|partial|incorrect", "rationale": "one sentence"}}"""
-
-
 GENERATOR_BANK = """ROLE: Question Generator.
 
 Write {n} new candidate benchmark items (question + reference answer) grounded in the handbook.
