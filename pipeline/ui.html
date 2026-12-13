@@ -257,7 +257,7 @@ async function refresh(){
   if (tab === "usage") renderUsage();
 }
 
-const kp = xs => `<ul>${(xs||[]).map(k => `<li>${esc(k)}</li>`).join("")}</ul>`;
+const kp = (xs, roles) => `<ul>${(xs||[]).map((k,i) => `<li>${roles && roles[i] ? tag(roles[i]==="required"?"pass":"", roles[i]) + " " : ""}${esc(k)}</li>`).join("")}</ul>`;
 const ev = xs => (xs||[]).map(e => `<blockquote>“${esc(e.quote)}” <span class="mono">p.${esc(e.page)}</span></blockquote>`).join("");
 
 function renderQueue(){
@@ -271,7 +271,7 @@ function renderQueue(){
       <h3>${esc(it.question)}</h3>
       <div class="two">
         <div class="box"><div class="lbl">Reference answer</div>${esc(it.answer)}
-          <div class="lbl" style="margin-top:10px">A response must say</div>${kp(it.key_points)}
+          <div class="lbl" style="margin-top:10px">Key points</div>${kp(it.key_points, it.key_point_roles)}
           <div class="lbl" style="margin-top:10px">Handbook evidence</div>${ev(it.evidence)}</div>
         <div class="box flag"><div class="lbl">Why the final auditor was unsure</div>${esc(a.for_reviewer || it.history.at(-1).why)}
           ${(a.problems||[]).length ? `<div class="lbl" style="margin-top:10px">Problems it listed</div>${kp(a.problems)}` : ""}
@@ -349,7 +349,7 @@ async function openItem(id){
   $("#drawer").innerHTML = `<button class="close" aria-label="Close">×</button>
     <div class="meta"><span class="mono">${esc(it.id)}</span>${tag(it.status)}${tag("", it.question_type.replace("_"," "))}${tag("", it.difficulty)}<span class="mono">${esc(it.persona)}</span></div>
     <h2>${esc(it.question)}</h2>
-    <div class="box"><div class="lbl">Reference answer</div>${esc(it.answer)}<div class="lbl" style="margin-top:10px">A response must say</div>${kp(it.key_points)}
+    <div class="box"><div class="lbl">Reference answer</div>${esc(it.answer)}<div class="lbl" style="margin-top:10px">Key points</div>${kp(it.key_points, it.key_point_roles)}
       <div class="lbl" style="margin-top:10px">Handbook evidence</div>${ev(it.evidence)}</div>
     ${l ? `<section><div class="lbl">Label (used for similarity later)</div><div class="box"><b>${esc(l.category)}</b> · ${esc(l.skill)}<br>${esc(l.theme)}<br><span style="color:var(--muted)">Tests: ${esc(l.tests)}</span></div></section>` : ""}
     <section><div class="lbl">Reviews of the current version</div>

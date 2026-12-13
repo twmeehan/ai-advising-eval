@@ -330,29 +330,37 @@ class Flow:
 
     # ------------------------------------------------------------------ stage 3: label
     def label(self) -> None:
-        """Describe what each passed question tests. The text is stored for a later similarity embedding."""
-        todo = [it for it in self.by("passed") if not it.get("label") and it.get("label_errors", 0) < 2]
+        """Describe what each passed question tests (stored for a later similarity embedding) and mark each
+        of its key points as required or optional for grading. Questions labelled before the marks existed,
+        including ones already in the final bank, are labelled again."""
+        todo = [it for it in self.by("passed", "needs_human", "final")
+                if not (it.get("label") and it.get("key_point_roles")) and it.get("label_errors", 0) < 2]
         if not todo:
             return
         self.set_stage("labeling")
         log(f"label: {len(todo)} questions")
         out = self.run_batched("labeler", todo, 8, lambda b: P.LABELER.format(items="\n\n".join(json.dumps({
             k: it[k] for k in ("id", "question", "answer", "key_points", "evidence", "sections", "question_type")
-        }, ensure_ascii=False, indent=1) for it in b)), system=P.LABELER_SYSTEM)
+        }, ensure_ascii=False, indent=1) for it in b)), system=P.LABELER_SYSTEM, valid=lambda r: bool(
+            r.get("tests") and isinstance(r.get("key_points"), list)
+            and len(r["key_points"]) == len(self.items[r["id"]]["key_points"])
+            and set(r["key_points"]) <= {"required", "optional"} and "required" in r["key_points"]))
         for it in todo:
             r = out.get(it["id"])
-            if not r or not r.get("tests"):
+            if not r:
                 it["label_errors"] = it.get("label_errors", 0) + 1
                 continue
+            it["key_point_roles"] = r["key_points"]
             lab = {k: str(r.get(k, "")).strip() for k in ("category", "theme", "tests", "skill")}
             lab["text"] = f"{lab['category']}. {lab['theme']} Tests: {lab['tests']} Skill: {lab['skill']}."
             it["label"] = lab
             self.bank.save(it)
-            self.bank.event("labeler", f"{it['id']} labelled: {lab['category']}", ids=[it["id"]])
+            self.bank.event("labeler", f"{it['id']} labelled: {lab['category']} "
+                            f"({r['key_points'].count('required')} required, {r['key_points'].count('optional')} optional)", ids=[it["id"]])
 
     # ------------------------------------------------------------------ stage 4: final audit
     def audit(self) -> None:
-        picks = [it for it in self.by("passed") if it.get("label") or it.get("label_errors", 0) >= 2]
+        picks = [it for it in self.by("passed") if it.get("key_point_roles") or it.get("label_errors", 0) >= 2]
         if not picks:
             return
         self.set_stage("auditing")
@@ -493,8 +501,10 @@ class FakeAgents:
         return out
 
     def _labeler(self, prompt: str) -> list[dict]:
-        return [{"id": i, "category": random.choice(["admissions", "MS coursework", "PhD qualifying exam", "registration"]),
-                 "theme": "demo theme", "tests": "demo rule", "skill": "single fact lookup"} for i in self._ids(prompt)]
+        return [{"id": o["id"], "category": random.choice(["admissions", "MS coursework", "PhD qualifying exam", "registration"]),
+                 "theme": "demo theme", "tests": "demo rule", "skill": "single fact lookup",
+                 "key_points": ["required"] + [random.choice(["required", "optional"]) for _ in o["key_points"][1:]]}
+                for o in _json_objects(prompt.split("ITEMS", 1)[1]) if re.fullmatch(r"q\d+", str(o.get("id", ""))) and "key_points" in o]
 
     def _auditor(self, prompt: str) -> list[dict]:
         return [{"id": i, "my_answer": "demo answer from the auditor", "pages": [1],

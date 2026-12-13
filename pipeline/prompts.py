@@ -205,12 +205,32 @@ For each item give:
   stated as facts, without the asker's story.
 - "skill": the kind of work needed, in a few words (e.g. "single fact lookup", "apply a rule to a case",
   "combine two rules", "count credits", "recognise the document is silent").
+- "key_points": one entry per key point of the item, in the same order, each either "required" or "optional".
+
+How to mark the key points
+The key points are used to grade an assistant's response. A response gets credit only if it conveys every
+REQUIRED key point. OPTIONAL key points earn nothing and cost nothing when they are left out; they matter
+only if the response contradicts one. So mark as "required" only what is absolutely necessary, and
+everything else as "optional". When in doubt, choose "optional".
+- required: the direct answer to what the asker asked (the verdict, the number, the date, the form, the
+  office, the listed items). If the question has two parts, the direct answer to each part. Also required:
+  the one fact that makes the answer right, when a response giving the bare verdict could be right by luck
+  (the rule, limit or list membership that decides a yes/no), and a condition or exception without which
+  the answer would be wrong or misleading for this asker.
+- optional: a second statement of something already covered by a required point; the working behind a
+  number or a count when the result itself is a required point; background; rules about neighbouring
+  topics; consequences, alternatives, next steps, advice or referrals the asker did not ask for; anything
+  the document only "encourages".
+For a question the document does not answer, "the document does not say" is required; where to look
+instead is required only if the asker asked where to look.
+Every item must have at least one required key point.
 
 ITEMS
 {items}
 
 Output a JSON array inside <json></json> tags, one object per item:
-{{"id": "...", "category": "...", "theme": "...", "tests": "...", "skill": "..."}}"""
+{{"id": "...", "category": "...", "theme": "...", "tests": "...", "skill": "...",
+  "key_points": ["required", "optional", ...]}}"""
 
 AUDITOR_BANK = """ROLE: Final Auditor.
 

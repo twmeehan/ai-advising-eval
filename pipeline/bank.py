@@ -137,6 +137,7 @@ class Bank:
     def _write_final(self, it: dict) -> None:
         rec = {"id": it["id"], **{k: it[k] for k in ITEM_FIELDS}}
         rec["evidence"] = [{"page": e["page"], "quote": e["quote"]} for e in it["evidence"]]
+        rec["key_point_roles"] = it.get("key_point_roles")   # "required" / "optional", one per key point
         rec["label"] = it.get("label")
         rec["approved_by"] = "human" if it.get("human") else "final_auditor"
         rec["added"] = (self._read(self.final / f"{it['id']}.json") or {}).get("added") or now()

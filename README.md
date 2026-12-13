@@ -47,7 +47,7 @@ whatever was part-way through.
 | **Fact-Checker** | Re-derives the answer, checks every claim and key point, searches the rest of the handbook for conflicts, and compares with the blind solver. |
 | **Quality Reviewer** | Judges the item as a test question: unambiguous, self-contained, realistic, not trivia, gradeable. |
 | **Reviser** | Applies reviewer feedback; the revised question is reviewed again from scratch. |
-| **Labeler** | Describes what a passed question really tests (category, theme, the rule tested, the skill needed). The text is stored with the question to be embedded later for similarity. Labels are free-form, not a fixed list. |
+| **Labeler** | Describes what a passed question really tests (category, theme, the rule tested, the skill needed). The text is stored with the question to be embedded later for similarity. Labels are free-form, not a fixed list. In the same call it marks each key point `required` or `optional` (stored as `key_point_roles`): a response earns credit by conveying every required point; optional points matter only if the response contradicts them. |
 | **Final Auditor** | A different model solves the question first, then compares. It passes it into the final bank, fails it, or, when unsure, sends it to you. |
 
 There is deliberately no duplicate screen. Overlapping questions are allowed into the final bank; when a
