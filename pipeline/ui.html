@@ -366,16 +366,36 @@ function renderPublish(){
       return `<tr style="cursor:default${edge ? ";border-top:2px solid var(--line)" : ""}"><td><input type="checkbox" class="pubck" data-id="${esc(id)}" ${x.selected ? "checked" : ""}></td><td>${k ?? ""}</td><td>${grp(x)}</td><td><b>${(s||0).toFixed(2)}</b></td>
         <td class="q open" data-id="${esc(id)}" style="cursor:pointer"><span class="mono">${esc(id)}</span> ${x.restored ? tag("needs_human","put back by reviewer") : ""}${x.state==="set_aside" ? tag("", x.by === "group" ? "set aside within its group" : "set aside by cutoff") : ""}<br>${esc((q[id]||{}).question||"")}${x.why ? `<br><span style="color:var(--muted);font-size:12px">Reviewer: ${esc(x.why)}</span>` : ""}</td>
         <td class="q open" data-id="${esc(n||"")}" style="cursor:pointer">${n ? `<span class="mono">${esc(n)}</span><br>${esc((q[n]||{}).question||"")}` : ""}</td></tr>`; };
+    // one drop-down per group: every question the clustering put together, kept ones first
+    const groupsView = () => {
+      const by = {}; ids.forEach(id => { const g = it(id).group; if (g) (by[g] = by[g] || []).push(id); });
+      const gs = Object.keys(by).map(Number).sort((a,b) => by[b].length - by[a].length || a - b);
+      const kept = g => by[g].filter(id => it(id).state === "remaining").sort(byUnique);
+      const line = id => { const x = it(id); return `<div style="display:flex;gap:12px;align-items:flex-start;padding:9px 16px;border-top:1px solid var(--line)">
+          <input type="checkbox" class="pubck" data-id="${esc(id)}" ${x.selected ? "checked" : ""} style="margin-top:3px">
+          <div class="q open" data-id="${esc(id)}" style="cursor:pointer;flex:1"><span class="mono">${esc(id)}</span> ${x.state === "remaining" ? tag("pass","kept") : tag("","set aside")}${x.restored ? " " + tag("needs_human","put back by reviewer") : ""}<br>${esc((q[id]||{}).question||"")}</div></div>`; };
+      const drop = (head, sub, inner) => `<details class="grp" style="border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--panel)">
+          <summary style="cursor:pointer;padding:10px 14px;list-style-position:inside">${head}<span style="color:var(--muted);margin-left:10px">${sub}</span></summary>${inner}</details>`;
+      const multi = gs.filter(g => by[g].length > 1), single = gs.filter(g => by[g].length === 1);
+      return `<div class="bar" style="margin:0 0 8px"><span class="lbl" style="margin:0">${multi.length} groups of two or more · ${single.length} questions alone</span><span class="spacer"></span>
+          <button class="btn" id="grpOpen">Open all</button><button class="btn" id="grpClose">Close all</button></div>` +
+        multi.map(g => { const k = kept(g), rest = by[g].filter(id => it(id).state !== "remaining"), why = by[g].map(id => it(id).why).find(Boolean);
+          const topic = ((q[by[g][0]]||{}).label||{}).category || "";
+          return drop(`<b>Group ${g}</b> · ${by[g].length} questions · ${k.length} kept`, esc(topic),
+            (why ? `<div style="padding:2px 16px 10px;color:var(--muted);font-size:12px">Reviewer: ${esc(why)}</div>` : "") + k.concat(rest).map(line).join("")); }).join("") +
+        (single.length ? drop(`<b>Questions alone</b> · ${single.length}`, "nothing else was close enough to group with them", single.map(g => line(by[g][0])).join("")) : "");
+    };
+    const shownOut = pubSort === "group" ? out.filter(id => it(id).by === "cutoff") : out;
     body = (d.status === "error" ? `<div class="box flag" style="margin-bottom:12px">Part of the review failed: ${esc(d.error||"")} Where the agent gave no answer, the scores decided.</div>` : "") +
       `<div class="box" style="margin-bottom:12px"><div class="lbl">Step 2 · Choose the questions</div>
         <div style="margin-top:6px">Cutoff ${d.threshold.toFixed(2)}, grouping ${d.group_threshold.toFixed(2)}, at most ${d.per_group} per group: ${ids.length} in the final bank · ${out.filter(id => it(id).by==="cutoff").length} set aside by the cutoff · ${rv.restored.length} put back by the reviewer · ${rv.groups ?? "?"} groups, ${rv.groups_trimmed ?? "?"} reviewed · ${rv.set_aside.length} set aside within groups · <b>${rem.length} remaining</b></div>
         <div class="bar" style="margin:10px 0 0"><span>Tick the</span><input id="pubY" type="number" min="1" max="${rem.length}" value="${Math.min(rem.length, 100)}" style="width:80px;background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 8px"><span>most unique</span><button class="btn" id="pubTop">Apply</button>
           <button class="btn" id="pubAll">Tick all remaining</button><button class="btn" id="pubNone">Untick all</button>
-          <span style="margin-left:10px">Sort</span><button class="btn" id="pubSortBtn">${pubSort === "group" ? "by group" : "most unique first"}</button><span class="spacer"></span>
+          <span style="margin-left:10px">View</span><button class="btn" id="pubSortBtn">${pubSort === "group" ? "groups" : "most unique first"}</button><span class="spacer"></span>
           <b id="pubCount"></b><button class="btn primary" id="pubPublish">Publish</button></div></div>
-      <div class="tablewrap"><table><thead><tr><th></th><th>#</th><th>Group</th><th>Closest</th><th>Remaining questions, ${pubSort === "group" ? "by group, largest groups first" : "most unique first"}</th><th>Closest remaining question</th></tr></thead><tbody>${rem.map((id,k) => row(id,k+1)).join("")}</tbody></table></div>
-      ${out.length ? `<div class="lbl" style="margin:18px 4px 8px">Set aside (${out.length}) · tick any you want to include anyway</div>
-      <div class="tablewrap"><table><thead><tr><th></th><th></th><th>Group</th><th>Score</th><th>Set-aside question</th><th>Too similar to</th></tr></thead><tbody>${out.map(id => row(id)).join("")}</tbody></table></div>` : ""}`;
+      ${pubSort === "group" ? groupsView() : `<div class="tablewrap"><table><thead><tr><th></th><th>#</th><th>Group</th><th>Closest</th><th>Remaining questions, most unique first</th><th>Closest remaining question</th></tr></thead><tbody>${rem.map((id,k) => row(id,k+1)).join("")}</tbody></table></div>`}
+      ${shownOut.length ? `<div class="lbl" style="margin:18px 4px 8px">Set aside${pubSort === "group" ? " by the cutoff" : ""} (${shownOut.length}) · tick any you want to include anyway</div>
+      <div class="tablewrap"><table><thead><tr><th></th><th></th><th>Group</th><th>Score</th><th>Set-aside question</th><th>Too similar to</th></tr></thead><tbody>${shownOut.map(id => row(id)).join("")}</tbody></table></div>` : ""}`;
     window._pubRem = rem.slice().sort(byUnique);
   }
   $("#view").innerHTML = step1 + body + past;
@@ -410,7 +430,8 @@ function renderPublish(){
     alert(`Published ${m.version}: ${m.questions} questions\n${m.path}`);
     pubLoaded = false; refresh();
   };
-  document.querySelectorAll("#view td.open").forEach(td => td.onclick = () => td.dataset.id && openItem(td.dataset.id));
+  document.querySelectorAll("#view .open").forEach(el => el.onclick = () => el.dataset.id && openItem(el.dataset.id));
+  if ($("#grpOpen")) { $("#grpOpen").onclick = () => document.querySelectorAll("details.grp").forEach(x => x.open = true); $("#grpClose").onclick = () => document.querySelectorAll("details.grp").forEach(x => x.open = false); }
   count();
 }
 
