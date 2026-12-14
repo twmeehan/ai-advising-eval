@@ -88,6 +88,25 @@ no cost, so those seats show $0 in the usage figures. The
 handbook sits in a shared system prompt so it is prompt-cached. Models per seat are at the top of
 `pipeline/flow.py`; all agent instructions are in `pipeline/prompts.py`.
 
+## Grading a system
+
+`pipeline/evaluate.py` grades a system's responses against a published benchmark. It is only the grading:
+getting questions into a system and responses out is done elsewhere, and handed over as a JSONL file with
+one `{"id": ..., "response": ...}` per line.
+
+```bash
+.venv/bin/python -m pipeline.evaluate --benchmark benchmark/v1/benchmark.jsonl --responses my_system.jsonl
+```
+
+Two small graders, Luna (`gpt-6-luna` through Codex) and Haiku, judge each response independently and say
+pass, fail or raise. Both pass is a pass and both fail is a fail. If they disagree, or either raises, the
+response goes to Opus, whose verdict is final. A response passes when it states every required key point
+and contradicts nothing in the reference answer; optional key points never decide the verdict.
+
+Results go to `runs/eval/<name>/`: `graded.jsonl` with every grader's verdict and reason, and `report.json`
+with the pass rate overall and by type and difficulty, how many responses went to Opus and why, and how
+often Opus agreed with each grader. `--fake` runs it with stand-in graders and no model calls.
+
 ## Run it
 
 ```bash

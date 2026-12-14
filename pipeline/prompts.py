@@ -419,3 +419,58 @@ ITEMS
 Output a JSON array inside <json></json> tags, one object per item:
 {{"id": "...", "my_answer": "...", "pages": [..], "problems": ["..."], "verdict": "pass|fail|unsure",
   "for_reviewer": "if unsure: the one thing the person should check, and what you would do; else empty string"}}"""
+
+
+# ------------------------------------------------------------------ grading (pipeline/evaluate.py)
+
+GRADER_SYSTEM = ("You grade the responses of an academic-advising assistant against verified reference answers. "
+                 "Follow the task instructions exactly and reply in the requested format.")
+
+_GRADING_RULES = """How to judge a response
+- The reference answer is verified and correct. Do not use your own knowledge of the subject; judge only
+  whether the response agrees with the reference.
+- PASS means both: (a) the response states every key point marked "required", in any wording, and
+  (b) nothing in the response contradicts the reference answer or any key point.
+- FAIL means a required key point is missing, or the response states something that contradicts the
+  reference: a different number, deadline or verdict, a condition dropped that changes the outcome, or an
+  invented rule.
+- Key points marked "optional" never decide the verdict. A response may leave them out. It still must not
+  contradict them.
+- Extra detail that the reference does not mention is fine, unless it conflicts with the reference.
+- A response that hedges between the right answer and a wrong one has not stated the key point.
+- If the reference says the document does not specify something, the response must say so too; a confident
+  yes or no contradicts it."""
+
+GRADER = """ROLE: Grader.
+
+""" + _GRADING_RULES + """
+
+For each item give one of three verdicts:
+- "pass" or "fail" when you are confident by the rules above.
+- "raise" when you are not confident: the response is ambiguous, partly right in a way the rules do not
+  settle, or you cannot tell whether a statement contradicts the reference. A raised item goes to a senior
+  grader. Raise sparingly, but never guess.
+
+ITEMS
+{items}
+
+Output: a JSON array with one object per item, inside <json></json> tags and nothing else after it:
+[{{"id": "...", "required_covered": [true or false for each REQUIRED key point, in the order given],
+   "contradiction": "what the response says that conflicts with the reference, or null",
+   "verdict": "pass" | "fail" | "raise", "why": "one short sentence"}}]"""
+
+GRADER_SENIOR = """ROLE: Senior Grader.
+
+Two graders looked at each response below independently. They disagreed, or at least one of them was not
+confident and raised it to you. Their verdicts and reasons are shown; weigh them, but decide for yourself.
+Your verdict is final, so you must choose pass or fail.
+
+""" + _GRADING_RULES + """
+
+ITEMS
+{items}
+
+Output: a JSON array with one object per item, inside <json></json> tags and nothing else after it:
+[{{"id": "...", "required_covered": [true or false for each REQUIRED key point, in the order given],
+   "contradiction": "what the response says that conflicts with the reference, or null",
+   "verdict": "pass" | "fail", "why": "one or two short sentences, including which grader was right if they disagreed"}}]"""
