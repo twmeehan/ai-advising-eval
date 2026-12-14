@@ -37,7 +37,7 @@ reviewer-side agent calls in flight and `--gen-concurrency` (default 10) caps sc
  Idea Scout (codex, gpt-6.2-sol) ─► ideas scored against the bank's labels ─► the most novel third go to the Generator
 
  Generator ─► quote check ─► Blind Solver ─► Fact-Checker ─┐
-  (codex)        (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Final Auditor
+  (codex)        (code)        (sonnet)        (opus)       ├─► both pass ─► Labeler ─► Key-Point Checker ─► Final Auditor
                                              Quality Reviewer ┘               (sonnet)     (opus)
                                                (haiku)                                        │
                                                   │ revise                          pass ─► final bank
@@ -56,6 +56,8 @@ reviewer-side agent calls in flight and `--gen-concurrency` (default 10) caps sc
 | **Quality Reviewer** | Judges the item as a test question: unambiguous, self-contained, realistic, not trivia, gradeable. |
 | **Reviser** | Applies reviewer feedback; the revised question is reviewed again from scratch. |
 | **Labeler** | Describes what a passed question really tests (category, theme, the rule tested, the skill needed). The text is stored with the question to be embedded later for similarity. Labels are free-form, not a fixed list. In the same call it marks each key point `required` or `optional` (stored as `key_point_roles`): a response earns credit by conveying every required point; optional points matter only if the response contradicts them. |
+| **Key-Point Checker** (Haiku) | Right after the labeler, checks each `required` key point against what the question asked: would a response that answers the question correctly but omits this point be wrong? If not, the point is demoted to `optional`. It can only demote. It escalates to the arbiter when a point needs splitting, the direct answer is not required, or it is unsure. |
+| **Key-Point Arbiter** (Opus) | Settles what the checker escalates, and any marking the Final Auditor disagrees with. It can change a marking either way and split a key point that bundles the direct answer with detail nobody asked for. Every change is kept in the question's history. |
 | **Final Auditor** | Solves the question first, then compares. It passes it into the final bank, fails it, or, when unsure, sends it to you. |
 
 There is deliberately no duplicate screen. Overlapping questions are allowed into the final bank.

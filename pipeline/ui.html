@@ -185,6 +185,7 @@ const NODES = [
   [["solver","Blind Solver"]],
   [["fact_checker","Fact-Checker"],["quality_reviewer","Quality Reviewer"]],
   [["labeler","Labeler"]],
+  [["key_checker","Key-Point Checker"],["key_arbiter","Key-Point Arbiter"]],
   [["auditor","Final Auditor"]],
   [["you","Your review"],["final","Final bank"]],
 ];
@@ -220,13 +221,15 @@ function paint(){
   node("fact_checker","Fact-Checker", sub("fact_checker", m.fact_checker||""), null, "", act("fact_checker"));
   node("quality_reviewer","Quality Reviewer", sub("quality_reviewer", m.quality_reviewer||""), null, "", act("quality_reviewer"));
   node("labeler","Labeler", sub("labeler", m.labeler||""), c.passed, "passed review", act("labeler"));
+  node("key_checker","Key-Point Checker", sub("key_checker", m.key_checker||""), null, "", act("key_checker"));
+  node("key_arbiter","Key-Point Arbiter", sub("key_arbiter", m.key_arbiter||""), null, "", act("key_arbiter"));
   node("auditor","Final Auditor", sub("auditor", m.auditor||""), null, "", act("auditor"));
   node("you","Your review", c.needs_human ? "auditor was unsure" : "nothing waiting", c.needs_human, "to approve or reject", false);
   $("#n-you").classList.toggle("you", c.needs_human > 0);
   node("final","Final bank", "passed every check", c.final, "questions", false);
   node("reviser","Reviser", sub("reviser", m.reviser||""), c.in_review, "revised, back in review", act("reviser"));
   node("rejected","Rejected", "kept in the big bank", c.rejected, "questions", false);
-  const order = [["scout"],["generator"],["quote_check"],["solver"],["fact_checker","quality_reviewer"],["labeler"],["auditor"]];
+  const order = [["scout"],["generator"],["quote_check"],["solver"],["fact_checker","quality_reviewer"],["labeler"],["key_checker","key_arbiter"],["auditor"]];
   order.forEach((rs,i) => $("#w-"+i).classList.toggle("live", rs.some(act) || (order[i+1]||[]).some(act)));
 
   const pill = $("#runpill");
@@ -340,7 +343,7 @@ function renderFinal(){
   document.querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => openItem(tr.dataset.id));
 }
 
-const ROLE = {scout:"Idea Scout", generator:"Generator", reviewers:"Reviewers", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor", human:"You", pipeline:"Pipeline"};
+const ROLE = {scout:"Idea Scout", generator:"Generator", reviewers:"Reviewers", reviser:"Reviser", labeler:"Labeler", key_checker:"Key-Point Checker", key_arbiter:"Key-Point Arbiter", auditor:"Final Auditor", human:"You", pipeline:"Pipeline"};
 function renderActivity(){
   const evs = (S.events||[]).slice().reverse();
   $("#view").innerHTML = `<div class="feed">${evs.length ? evs.map(e => `<div class="ev"><span class="t">${esc(e.t.slice(11))}</span><span class="r">${esc(ROLE[e.role]||e.role)}</span><span>${esc(e.msg)}</span></div>`).join("") : `<div class="empty">Nothing has happened yet.</div>`}</div>`;
@@ -584,7 +587,7 @@ function renderSimilarity(){
   draw();
 }
 
-const NAMES = {finalizer:"Finalizing Reviewer", publish_reviewer:"Similarity Reviewer", scout:"Idea Scout", generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
+const NAMES = {key_checker:"Key-Point Checker", key_arbiter:"Key-Point Arbiter", finalizer:"Finalizing Reviewer", publish_reviewer:"Similarity Reviewer", scout:"Idea Scout", generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
 const num = n => Math.round(n).toLocaleString();
 function renderUsage(){
   const by = S.cost.by_role || {}, roles = Object.keys(NAMES).filter(r => by[r]).concat(Object.keys(by).filter(r => !NAMES[r]));

@@ -401,7 +401,14 @@ For each item:
    every condition that changes the answer for this asker must be present; arithmetic must be right.
 3. Actively look for a passage elsewhere in the handbook that would make a careful expert answer differently,
    and for a second reasonable reading of the question.
-4. Confirm the key points are what a grader should require — none wrong, none beyond the question's scope.
+4. Check how each key point is marked. A response is graded correct only if it states every key point
+   marked (required), so a required point that goes beyond what the asker asked fails good responses, and a
+   direct answer that is only marked (optional) lets wrong responses through. For each required point ask:
+   would a response that answers every part of the question correctly, but leaves this point out, give the
+   asker a wrong or materially incomplete answer to what they asked? If not, it should be optional. Report
+   every marking you disagree with in "key_point_issues" (point number, and what it should be and why),
+   including a point that bundles the direct answer with detail nobody asked for and should be split.
+   A marking problem on its own is not a reason for "unsure" or "fail": it is corrected right after you.
 
 There is no revision step after you. Choose exactly one verdict:
 - "pass": you are confident it is correct, unambiguous and gradeable exactly as written. It goes into the
@@ -418,7 +425,9 @@ ITEMS
 
 Output a JSON array inside <json></json> tags, one object per item:
 {{"id": "...", "my_answer": "...", "pages": [..], "problems": ["..."], "verdict": "pass|fail|unsure",
-  "for_reviewer": "if unsure: the one thing the person should check, and what you would do; else empty string"}}"""
+  "key_point_issues": ["point 2 is required but ...; should be optional", "..."],
+  "for_reviewer": "if unsure: the one thing the person should check, and what you would do; else empty string"}}
+"key_point_issues" is an empty list when every marking is right."""
 
 
 # ------------------------------------------------------------------ grading (pipeline/evaluate.py)
@@ -476,3 +485,79 @@ Output: a JSON array with one object per item, inside <json></json> tags and not
 [{{"id": "...", "covered": [true or false for EACH key point, in the order given, required and optional alike],
    "contradiction": "what the response says that conflicts with the reference, or null",
    "verdict": "pass" | "fail", "why": "one or two short sentences, including which grader was right if they disagreed"}}]"""
+
+
+# ----------------------------------------------------------------------------------- key point checking
+
+KEY_SYSTEM = (
+    "You make sure an evaluation dataset grades answers fairly. You work only from the question, its verified "
+    "reference answer and its key points; assume the reference answer is correct. Follow the task instructions "
+    "exactly and reply in the requested format."
+)
+
+_KEY_TEST = """How grading works: a response is marked correct only if it states every key point marked REQUIRED and
+contradicts nothing. Optional key points earn nothing and cost nothing when left out. So a required point that
+goes beyond what the asker asked fails responses that answered the question correctly.
+
+The test for a required point: imagine a response that answers every part of the question correctly but does
+not state this point. Does that response give the asker a wrong or materially incomplete answer to what they
+actually asked?
+- If no, the point should be optional. Typical cases: a fact the question itself already states or concedes;
+  who approves or what happens next, when that was not asked; a rule about a neighbouring topic; advice,
+  referrals or consequences nobody asked for; the working behind a number when the number itself is a
+  required point; a second statement of something another required point already covers.
+- If yes, it stays required. Typical cases: the direct answer to each part of the question (the verdict, the
+  number, the form, the course); a condition that flips or limits that answer for this asker; the reason,
+  when the question asks why or asks which rule applies; each of several things the question asks to be
+  listed or to be satisfied together."""
+
+KEY_CHECKER = """ROLE: Key Point Checker.
+
+Each item is a question, its reference answer, and its key points, each marked required or optional.
+
+""" + _KEY_TEST + """
+
+For each item:
+1. "asked": in one sentence, exactly what the asker asked. Name every part if there are several.
+2. Apply the test to each REQUIRED key point and give the marking it should have. You may change required to
+   optional. You may not change optional to required, and you may not edit any text.
+3. Set "escalate" to true, so that a senior reviewer takes the item, when any of these holds:
+   - a required point bundles the direct answer together with detail that was not asked, so it needs
+     splitting rather than demoting;
+   - the direct answer to some part of the question is missing from the key points, or sits only in a point
+     marked optional;
+   - your changes would leave no required point;
+   - you cannot tell with confidence.
+   Still give your best marking when you escalate.
+
+ITEMS
+{items}
+
+Output a JSON array inside <json></json> tags, one object per item:
+{{"id": "...", "asked": "...", "key_points": ["required", "optional", ...], "escalate": false,
+  "why": "one line: which points you changed and why, or why you escalated, or 'no change'"}}
+"key_points" has one entry per key point of the item, in the same order."""
+
+KEY_ARBITER = """ROLE: Key Point Arbiter.
+
+These items were sent to you because the key point checker, or the final auditor, could not settle how their
+key points should be marked. "notes" says why. Your decision is final.
+
+""" + _KEY_TEST + """
+
+For each item decide the final list of key points. You may:
+- change any point's marking, in either direction;
+- split one point into two or more when it bundles the direct answer with something that was not asked, so
+  that the direct answer can be required and the rest optional;
+- reword a point slightly when a split needs it.
+You may not add any fact that is not already in the item's key points or reference answer, change what a
+point means, or drop a point: mark it optional instead. Leave an item exactly as it is when its marking is
+already right. Every item must end with at least one required point, and the required points together must
+be the direct answer to everything the asker asked.
+
+ITEMS
+{items}
+
+Output a JSON array inside <json></json> tags, one object per item:
+{{"id": "...", "key_points": [{{"text": "...", "role": "required|optional"}}, ...],
+  "why": "one line: what you changed and why, or 'no change'"}}"""

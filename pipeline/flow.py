@@ -50,6 +50,8 @@ MODELS = {
     "quality_reviewer": "haiku",
     "reviser": "opus",
     "labeler": "sonnet",
+    "key_checker": "haiku",                # checks which key points grading should require
+    "key_arbiter": "opus",                 # settles what the checker (or the final auditor) could not, and may split points
     "auditor": "opus",
 }
 IDEAS_PER_QUESTION = 3     # the scout proposes this many ideas for every question wanted; the most novel are kept
@@ -58,7 +60,7 @@ REVIEW_CHUNK = 12          # questions that go through review and revision toget
 CONCURRENCY = 12           # reviewer-side agent calls in flight at once (solver, fact-checker, ..., auditor)
 GEN_CONCURRENCY = 10       # scout and generator calls in flight at once
 LANE_OF = {"scouting ideas": "make", "generating": "make", "reviewing": "review", "revising": "review",
-           "labeling": "finish", "auditing": "finish"}
+           "labeling": "finish", "checking key points": "finish", "auditing": "finish"}
 LABELS_SHOWN_TO_SCOUT = 1200
 TYPE_MIX = [("scenario", .34), ("direct", .18), ("multi_hop", .16), ("procedural", .14), ("numeric", .10), ("unanswerable", .08)]
 TYPES = [t for t, _ in TYPE_MIX]
@@ -489,16 +491,101 @@ class Flow:
             self.bank.event("labeler", f"{it['id']} labelled: {lab['category']} "
                             f"({r['key_points'].count('required')} required, {r['key_points'].count('optional')} optional)", ids=[it["id"]])
 
+    # ------------------------------------------------------------------ stage 3b: are the key points fair to grade on?
+    @staticmethod
+    def _tagged(it: dict) -> list[str]:
+        roles = it.get("key_point_roles") or ["required"] * len(it["key_points"])
+        return [f"({r}) {k}" for r, k in zip(roles, it["key_points"])]
+
+    def _set_keys(self, it: dict, texts: list[str], roles: list[str], by: str, why: str, extra: dict | None = None) -> bool:
+        """Store a decision about an item's key points; the previous version goes into its history if it changed."""
+        changed = texts != it["key_points"] or roles != it.get("key_point_roles")
+        if changed:
+            it["history"].append({"event": "key points", "why": f"{by}: {why}"[:400], "at": now(),
+                                  "before": {"key_points": it["key_points"], "key_point_roles": it.get("key_point_roles")}})
+            it["key_points"], it["key_point_roles"] = texts, roles
+        it["key_check"] = {**(it.get("key_check") or {}), "by": by, "why": why, "changed": changed or (it.get("key_check") or {}).get("changed", False),
+                           "at": now(), **(extra or {})}
+        self.bank.save(it)
+        if changed:
+            self.bank.event("key_arbiter" if "arbiter" in by else "key_checker",
+                            f"{it['id']} key points changed ({roles.count('required')} required, {roles.count('optional')} optional): {why[:140]}", ids=[it["id"]])
+        return changed
+
+    def arbitrate(self, jobs: list[tuple[dict, str]], source: str) -> None:
+        """Opus settles items the checker or the final auditor could not; it may re-mark and split key points."""
+        if not jobs:
+            return
+        notes = {it["id"]: note for it, note in jobs}
+        def ok(r) -> bool:
+            kp = r.get("key_points")
+            return (isinstance(kp, list) and 1 <= len(kp) <= 8 and all(isinstance(k, dict) and str(k.get("text", "")).strip()
+                    and k.get("role") in ("required", "optional") for k in kp) and any(k["role"] == "required" for k in kp))
+        out = self.run_batched("key_arbiter", [it for it, _ in jobs], 4, lambda b: P.KEY_ARBITER.format(items="\n\n".join(json.dumps({
+            "id": it["id"], "question": it["question"], "answer": it["answer"], "key_points": self._tagged(it),
+            "notes": notes[it["id"]]}, ensure_ascii=False, indent=1) for it in b)), system=P.KEY_SYSTEM, valid=ok)
+        for it, note in jobs:
+            r = out.get(it["id"])
+            if not r:      # keep what we have; the auditor (or a person) still sees the item
+                self._set_keys(it, it["key_points"], it["key_point_roles"], f"unsettled (arbiter gave no answer, after {source})", note, {"escalated": source})
+                continue
+            self._set_keys(it, [str(k["text"]).strip() for k in r["key_points"]], [k["role"] for k in r["key_points"]],
+                           f"arbiter (after {source})", str(r.get("why", "")), {"escalated": source})
+
+    def check_keys(self, statuses: tuple = ("passed",)) -> None:
+        """After labelling: a checker demotes key points that grading should not require, and escalates to the
+        arbiter what it cannot settle (a point that needs splitting, a direct answer that is not required)."""
+        todo = [it for it in self.by(*statuses) if it.get("key_point_roles") and not it.get("key_check")
+                and it.get("key_check_errors", 0) < 2]
+        if not todo:
+            return
+        self.set_stage("checking key points")
+        log(f"key points: checking {len(todo)} questions")
+        out = self.run_batched("key_checker", todo, 8, lambda b: P.KEY_CHECKER.format(items="\n\n".join(json.dumps({
+            "id": it["id"], "question": it["question"], "answer": it["answer"], "key_points": self._tagged(it)},
+            ensure_ascii=False, indent=1) for it in b)), system=P.KEY_SYSTEM, valid=lambda r: bool(
+            isinstance(r.get("key_points"), list) and len(r["key_points"]) == len(self.items[r["id"]]["key_points"])
+            and set(r["key_points"]) <= {"required", "optional"}))
+        up = []
+        for it in todo:
+            r = out.get(it["id"])
+            if not r:
+                it["key_check_errors"] = it.get("key_check_errors", 0) + 1
+                if it["key_check_errors"] >= 2:
+                    self._set_keys(it, it["key_points"], it["key_point_roles"], "unchecked", "the key point checker gave no answer twice")
+                else:
+                    self.bank.save(it)
+                continue
+            old = it["key_point_roles"]
+            new = ["optional" if o == "required" and n == "optional" else o for o, n in zip(old, r["key_points"])]   # demote only
+            why, asked = str(r.get("why", "")), str(r.get("asked", ""))
+            if r.get("escalate") is True or "required" not in new:
+                it["key_check"] = {"asked": asked}
+                up.append((it, f"checker ({'no required point would remain' if 'required' not in new else 'escalated'}): {why} "
+                               f"Checker's suggested marking: {r['key_points']}"))
+            else:
+                self._set_keys(it, it["key_points"], new, "checker", why, {"asked": asked})
+        if up:
+            log(f"key points: {len(up)} escalated to the arbiter")
+            self.arbitrate(up, "checker")
+
     # ------------------------------------------------------------------ stage 4: final audit
     def audit(self) -> None:
-        picks = [it for it in self.by("passed") if it.get("key_point_roles") or it.get("label_errors", 0) >= 2]
+        picks = [it for it in self.by("passed") if it.get("key_check") or it.get("label_errors", 0) >= 2]
         if not picks:
             return
         self.set_stage("auditing")
         log(f"audit: {len(picks)} questions")
         out = self.run_batched("auditor", picks, 4, lambda b: P.AUDITOR_BANK.format(items="\n\n".join(
-            json.dumps({k: it[k] for k in ("id", "question", "answer", "key_points", "evidence", "question_type")},
+            json.dumps({**{k: it[k] for k in ("id", "question", "answer", "evidence", "question_type")}, "key_points": self._tagged(it)},
                        ensure_ascii=False, indent=1) for it in b)), valid=lambda r: r.get("verdict") in ("pass", "fail", "unsure"))
+        # key point markings the auditor disagrees with go to the arbiter before the question enters the final bank
+        flagged = [(it, "final auditor: " + "; ".join(map(str, out[it["id"]]["key_point_issues"]))[:900]) for it in picks
+                   if (out.get(it["id"]) or {}).get("verdict") == "pass" and out[it["id"]].get("key_point_issues")
+                   and isinstance(out[it["id"]]["key_point_issues"], list) and it.get("key_point_roles")]
+        if flagged:
+            log(f"audit: key points of {len(flagged)} questions sent to the arbiter")
+            self.arbitrate(flagged, "final auditor")
         for it in picks:
             r = out.get(it["id"])
             if not r or r.get("verdict") not in ("pass", "fail", "unsure"):
@@ -575,6 +662,7 @@ class Flow:
             while not self._failed:
                 last = review_done.is_set()
                 self.label()
+                self.check_keys()
                 self.audit()
                 if last and not self.by("passed"):
                     break
@@ -709,8 +797,32 @@ class FakeAgents:
                  "key_points": ["required"] + [random.choice(["required", "optional"]) for _ in o["key_points"][1:]]}
                 for o in _json_objects(prompt.split("ITEMS", 1)[1]) if re.fullmatch(r"q\d+", str(o.get("id", ""))) and "key_points" in o]
 
+    def _key_checker(self, prompt: str) -> list[dict]:
+        out = []
+        for o in _json_objects(prompt.split("ITEMS", 1)[1]):
+            if not (re.fullmatch(r"q\d+", str(o.get("id", ""))) and "key_points" in o):
+                continue
+            roles = [k.split(")")[0].strip("(") for k in o["key_points"]]
+            new = [roles[0]] + [("optional" if random.random() < .35 else r) for r in roles[1:]]
+            out.append({"id": o["id"], "asked": "demo: what the asker asked", "key_points": new, "escalate": random.random() < .2,
+                        "why": "demo: demoted a point nobody asked for" if new != roles else "no change"})
+        return out
+
+    def _key_arbiter(self, prompt: str) -> list[dict]:
+        out = []
+        for o in _json_objects(prompt.split("ITEMS", 1)[1]):
+            if not (re.fullmatch(r"q\d+", str(o.get("id", ""))) and "key_points" in o):
+                continue
+            kp = [{"role": k.split(")")[0].strip("("), "text": k.split(") ", 1)[1]} for k in o["key_points"]]
+            if random.random() < .5 and len(kp) < 6:       # split the first point in two
+                kp = [{"role": "required", "text": kp[0]["text"] + " (direct answer)"}, {"role": "optional", "text": kp[0]["text"] + " (detail)"}] + kp[1:]
+            kp[0]["role"] = "required"
+            out.append({"id": o["id"], "key_points": kp, "why": "demo: split the first point"})
+        return out
+
     def _auditor(self, prompt: str) -> list[dict]:
         return [{"id": i, "my_answer": "demo answer from the auditor", "pages": [1],
+                 "key_point_issues": ["demo: point 2 is required but was not asked"] if random.random() < .15 else [],
                  "verdict": (v := random.choices(["pass", "unsure", "fail"], [72, 22, 6])[0]),
                  "problems": [] if v == "pass" else ["demo: the second key point may ask for more than the question does"],
                  "for_reviewer": "demo: check key point 2 against the quoted passage" if v == "unsure" else ""}
@@ -719,7 +831,8 @@ class FakeAgents:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["run", "status"])
+    ap.add_argument("cmd", choices=["run", "status", "check-keys"],
+                    help="check-keys: run the key point checker over final-bank questions that have not had it")
     ap.add_argument("--bank-dir", default="bank")
     ap.add_argument("--new", type=int, default=0, help="how many new questions to generate in this run")
     ap.add_argument("--concurrency", type=int, default=CONCURRENCY, help="reviewer-side agent calls at once")
@@ -737,6 +850,17 @@ def main() -> None:
         raise KeyboardInterrupt
     signal.signal(signal.SIGTERM, stop)
     try:
+        if a.cmd == "check-keys":
+            if flow.bank.pipeline_pid() not in (None, os.getpid()):
+                raise SystemExit("the pipeline is running on this bank; wait for it to finish")
+            pidfile = flow.bank.root / "pipeline.pid"
+            pidfile.write_text(str(os.getpid()))
+            try:
+                flow.check_keys(("passed", "needs_human", "final"))
+            finally:
+                flow.set_stage("", "finish")
+                pidfile.unlink(missing_ok=True)
+            return log("key points checked: " + flow.status())
         flow.run(a.new)
     except KeyboardInterrupt:
         log("stopped; everything so far is saved")

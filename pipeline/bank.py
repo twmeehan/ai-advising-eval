@@ -10,7 +10,7 @@
 Status of a question in the big bank:
     generated     written by the generator, not reviewed yet
     in_review     sent back by a reviewer and revised; waiting to be reviewed again
-    passed        passed the fact-checker and the quality reviewer; waiting for the labeler / final auditor
+    passed        passed the fact-checker and the quality reviewer; waiting for the labeler, key point check / final auditor
     needs_human   the final auditor was not sure; waiting for a person to approve or reject it in the UI
     final         in the final bank
     rejected      failed review, failed the final audit, or rejected by a person
