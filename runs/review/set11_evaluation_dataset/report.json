@@ -1,0 +1,61 @@
+{
+ "dataset": "/Users/timothy/Repos/ai-advising/backend/set11/evaluation_dataset.xlsx",
+ "questions": 50,
+ "flagged": 28,
+ "flagged_rate": 0.56,
+ "flagged_by": {
+  "quality reviewer": 26,
+  "fact-checker": 14,
+  "final auditor": 7
+ },
+ "flagged_for_accuracy": 14,
+ "flagged_for_quality_only": 14,
+ "flagged_by_how_many_reviewers": {
+  "1": 14,
+  "2": 9,
+  "3": 5
+ },
+ "verdicts": {
+  "fact_checker": {
+   "pass": 36,
+   "revise": 13,
+   "reject": 1
+  },
+  "quality": {
+   "pass": 24,
+   "revise": 25,
+   "reject": 1
+  },
+  "auditor": {
+   "pass": 43,
+   "unsure": 5,
+   "fail": 2
+  }
+ },
+ "solver_agreement": {
+  "agree": 43,
+  "partial": 6,
+  "disagree": 1
+ },
+ "by_difficulty": {
+  "easy": {
+   "questions": 15,
+   "flagged": 2
+  },
+  "hard": {
+   "questions": 15,
+   "flagged": 11
+  },
+  "medium": {
+   "questions": 20,
+   "flagged": 15
+  }
+ },
+ "not_fully_reviewed": [],
+ "models": {
+  "solver": "sonnet",
+  "fact_checker": "opus",
+  "quality_reviewer": "haiku",
+  "auditor": "opus"
+ }
+}
