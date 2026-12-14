@@ -10,7 +10,7 @@
    },
    {
     "text": "Affiliate Members can only co-advise MS theses",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -211,12 +211,20 @@
   "answer": "You need 2 more courses, and both may be List B courses. The Machine Learning certificate requires 12 credits, which is 4 courses. You have already met the minimum of two List A courses with 332:515 and 332:561, and the cap on List B is two courses.",
   "key_points": [
    {
-    "text": "2 more courses are needed (certificate is 12 credits / 4 courses)",
+    "text": "2 more courses are needed",
     "role": "required"
    },
    {
-    "text": "Both remaining courses may be from List B (maximum of two List B courses)",
+    "text": "The certificate is 12 credits / 4 courses",
+    "role": "optional"
+   },
+   {
+    "text": "Both remaining courses may be from List B",
     "role": "required"
+   },
+   {
+    "text": "The maximum is two List B courses",
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -674,7 +682,7 @@
    },
    {
     "text": "642:581 is not on the Machine Learning Restricted Mathematics Elective list, so the A is irrelevant",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -720,8 +728,12 @@
     "role": "required"
    },
    {
-    "text": "Enrollment requires prior approval (graduate director per B.6 / ECE Graduate Program Office per 12.5)",
+    "text": "Enrollment requires prior approval (sign-off is needed)",
     "role": "required"
+   },
+   {
+    "text": "The approval comes from the graduate director per B.6 / the ECE Graduate Program Office per 12.5",
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -946,7 +958,7 @@
    },
    {
     "text": "Points to the 'Additional Requirements for International Students' document from the Office of Graduate Admissions",
-    "role": "optional"
+    "role": "required"
    }
   ],
   "evidence": [
@@ -1261,7 +1273,7 @@
    },
    {
     "text": "Networking (and Computational Sensing) is offered only at the PhD level",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -1372,8 +1384,12 @@
   "answer": "It is a Core course. The Cybersecurity PhD qualifying-exam list (Appendix C.9) includes 332:530 Introduction to Deep Learning among its Core courses, even though the MS Cybersecurity list (Appendix B.8) has it only as a Restricted Elective.",
   "key_points": [
    {
-    "text": "332:530 is a Core course on the Cybersecurity PhD qualifying-exam list, unlike its Restricted Elective status on the MS list",
+    "text": "332:530 is a Core course on the Cybersecurity PhD qualifying-exam list",
     "role": "required"
+   },
+   {
+    "text": "This differs from its Restricted Elective status on the MS list",
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -1630,7 +1646,11 @@
     "role": "required"
    },
    {
-    "text": "At the committee's recommendation, the student may switch to the non-thesis option (additional courses to 30 credits plus the MS Technical Paper)",
+    "text": "At the committee's recommendation, the student may instead switch to the non-thesis option",
+    "role": "required"
+   },
+   {
+    "text": "The non-thesis switch involves additional courses to reach 30 credits plus the MS Technical Paper",
     "role": "optional"
    }
   ],
@@ -1672,12 +1692,20 @@
   "answer": "Your internship report is due by Friday, August 27, 2027, two weeks after the internship ends. The faculty assessment and the employer appraisal must both reach the ECE Graduate Program Office by Friday, September 10, 2027, four weeks after the internship ends.",
   "key_points": [
    {
-    "text": "Report due by August 27, 2027 (within two weeks of completing the internship)",
+    "text": "Report due by August 27, 2027",
     "role": "required"
    },
    {
-    "text": "Faculty assessment and employer appraisal due to the ECE Graduate Program Office by September 10, 2027 (within four weeks of completing the internship)",
+    "text": "The report is due within two weeks of completing the internship",
+    "role": "optional"
+   },
+   {
+    "text": "Faculty assessment and employer appraisal due to the ECE Graduate Program Office by September 10, 2027",
     "role": "required"
+   },
+   {
+    "text": "The faculty assessment and employer appraisal are due within four weeks of completing the internship",
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -2100,7 +2128,7 @@
    },
    {
     "text": "198:512 is equivalent to 332:573 and credit is given for only one",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "A third core must come from the remaining core list (332:563, 332:566, 332:568, or 332:569)",
@@ -2442,12 +2470,16 @@
   "answer": "Not necessarily. A good grade doesn't automatically make the report a technical paper. Ask your instructor whether the report can be adapted to meet the technical paper requirement and what additions or changes are needed. Instructors may request modifications to the original report before endorsing it as a technical paper.",
   "key_points": [
    {
-    "text": "No automatic acceptance; the student must consult the instructor about whether the report can be adapted",
+    "text": "No automatic acceptance; a good grade does not by itself make the report a technical paper",
     "role": "required"
    },
    {
+    "text": "The student must consult the instructor about whether the report can be adapted",
+    "role": "optional"
+   },
+   {
     "text": "The instructor may require additions or modifications before endorsing it as a technical paper",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -2734,7 +2766,7 @@
    },
    {
     "text": "3.75 applies only to the combined GPA of the four core/restricted-elective qualifying-exam courses",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -2990,7 +3022,7 @@
    },
    {
     "text": "The SIP list's 642 options are only 642:550 and 642:581",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -3236,7 +3268,7 @@
    },
    {
     "text": "The proposal is drafted after advancing to PhD candidacy",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "Candidacy requires passing the qualifying exam and submitting the PhD Candidacy Form",
@@ -3343,12 +3375,12 @@
   "answer": "Not yet. The ECE Graduate Admissions Committee only recommends applicants for admission. Final approval lies with the School of Graduate Studies, so your admission is final only after SGS approves it.",
   "key_points": [
    {
-    "text": "The ECE Graduate Admissions Committee only recommends admission",
-    "role": "optional"
+    "text": "Not yet final: the ECE Graduate Admissions Committee only recommends admission",
+    "role": "required"
    },
    {
     "text": "Final approval lies with the School of Graduate Studies",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -3382,7 +3414,7 @@
    },
    {
     "text": "Associate Members can directly advise MS theses (the co-advising limit applies only to PhD theses)",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -3783,8 +3815,12 @@
   "answer": "No. The GRE isn't mandatory and doesn't substitute for English proficiency scores. Applicants whose primary language isn't English must submit TOEFL, IELTS, or DET scores. The handbook's only exception is based on prior study ('three years of undergraduate studies or... a master's degree taught in English'), not test scores. To request it, you first apply and then contact the ECE Graduate Program Coordinator.",
   "key_points": [
    {
-    "text": "The GRE cannot substitute for the English proficiency requirement (it is not mandatory at all)",
+    "text": "The GRE cannot substitute for the English proficiency requirement",
     "role": "required"
+   },
+   {
+    "text": "The GRE is not mandatory at all",
+    "role": "optional"
    },
    {
     "text": "Applicants whose primary language is not English must submit TOEFL, IELTS, or DET scores unless granted an exception",
@@ -4115,8 +4151,12 @@
     "role": "required"
    },
    {
-    "text": "Explain the situation in the personal statement (the handbook's term here; the PhD application lists a statement of purpose)",
+    "text": "Explain the situation in the personal statement",
     "role": "required"
+   },
+   {
+    "text": "'Personal statement' is the handbook's term here; the PhD application lists a statement of purpose",
+    "role": "optional"
    },
    {
     "text": "Provide evidence of capacity to excel, ideally through the recommendation letters",
@@ -4411,8 +4451,12 @@
   "answer": "First complete the ECE OPT Request Form with all required signatures and email it to the ECE Graduate Director. Only after the Director confirms do you apply for OPT through Rutgers Global.",
   "key_points": [
    {
-    "text": "Step 1: complete the ECE OPT Request Form with all required signatures and email it to the ECE Graduate Director",
+    "text": "Step 1: complete the ECE OPT Request Form and email it to the ECE Graduate Director",
     "role": "required"
+   },
+   {
+    "text": "The ECE OPT Request Form must have all required signatures",
+    "role": "optional"
    },
    {
     "text": "Step 2: after the Director's confirmation, apply for OPT through Rutgers Global",
@@ -4556,11 +4600,11 @@
   "key_points": [
    {
     "text": "TA positions are open to full-time graduate students",
-    "role": "required"
+    "role": "optional"
    },
    {
-    "text": "A part-time student therefore does not meet the TA eligibility requirement",
-    "role": "optional"
+    "text": "No, a part-time student does not meet the TA eligibility requirement",
+    "role": "required"
    }
   ],
   "evidence": [
@@ -4641,7 +4685,7 @@
    },
    {
     "text": "Must specify at least one specialization area in the online application and accompanying materials",
-    "role": "optional"
+    "role": "required"
    }
   ],
   "evidence": [
@@ -4738,8 +4782,12 @@
   "answer": "No. The TA courses are only for students with an official TA appointment letter, and those without one should refrain from registering for them. Grader positions are hourly roles, separate from TA appointments.",
   "key_points": [
    {
-    "text": "Students without an official TA or GA appointment letter should not register for the assistantship courses",
+    "text": "Students without an official TA appointment letter should not register for the TA courses",
     "role": "required"
+   },
+   {
+    "text": "The same applies to students without an official GA appointment letter and the assistantship courses",
+    "role": "optional"
    },
    {
     "text": "Grader positions are hourly roles, not TA appointments",
@@ -4854,11 +4902,11 @@
   "answer": "No. ECE residency credits must come from graduate courses of the Rutgers ECE department (16:332:5xx or 6xx), and a Princeton course is not one of them.",
   "key_points": [
    {
-    "text": "ECE residency credits must be Rutgers ECE department graduate courses (16:332:5xx or 6xx)",
+    "text": "A Princeton exchange course does not count toward the ECE residency credits",
     "role": "required"
    },
    {
-    "text": "A Princeton exchange course is not a Rutgers ECE course, so it does not count toward residency",
+    "text": "ECE residency credits must be Rutgers ECE department graduate courses (16:332:5xx or 6xx), and a Princeton exchange course is not one of them",
     "role": "optional"
    }
   ],
@@ -5099,7 +5147,7 @@
    },
    {
     "text": "Full-time study is defined as 9 credits",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The student needs 3 more credits (6 + 3 = 9)",
@@ -5259,8 +5307,12 @@
     "role": "required"
    },
    {
-    "text": "The proposal must reach the committee members (and the ECE Graduate Program Office) no less than two weeks before the proposal defense.",
+    "text": "The proposal must reach the committee members no less than two weeks before the proposal defense.",
     "role": "required"
+   },
+   {
+    "text": "The proposal must also be sent to the ECE Graduate Program Office.",
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -5561,7 +5613,7 @@
   "key_points": [
    {
     "text": "The ECE Graduate Office must announce the defense.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The defense must be open to the public.",
@@ -5594,8 +5646,12 @@
   "answer": "Yes, a course project isn't required. Section 3.4 calls building on course work or Special Problems research a recommended strategy, and Appendix E strongly advises using an ECE graduate course project. Any paper must be a technical essay on an ECE-related topic, and it must be evaluated and approved by three ECE graduate faculty members, including your advisor.",
   "key_points": [
    {
-    "text": "Basing the paper on a course project is recommended or strongly advised, not required.",
+    "text": "A standalone essay can qualify; basing the paper on a course project is not required.",
     "role": "required"
+   },
+   {
+    "text": "Basing the paper on a course project is recommended or strongly advised.",
+    "role": "optional"
    },
    {
     "text": "The technical paper must be a technical essay on a topic related to ECE.",
@@ -5603,7 +5659,7 @@
    },
    {
     "text": "The paper must be approved by three ECE graduate faculty members, including the student's advisor.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -5722,7 +5778,7 @@
   "key_points": [
    {
     "text": "Continuing Academic Training after coursework requires a DS-2019 extension.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "Financial backing must be verified before the extension.",
@@ -6198,7 +6254,7 @@
    },
    {
     "text": "MS thesis approval requires the advisor and all other committee members.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The PhD one-dissent rule does not apply to an MS thesis.",
@@ -6318,7 +6374,7 @@
    },
    {
     "text": "The student should be productive in publishing results.",
-    "role": "optional"
+    "role": "required"
    }
   ],
   "evidence": [
@@ -6364,7 +6420,7 @@
    },
    {
     "text": "Include the graduation approval deadline for the paper.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "State how many days the reader has to read the paper and suggest revisions.",
@@ -6440,7 +6496,7 @@
    },
    {
     "text": "GAs must make satisfactory academic progress.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The research advisor must confirm that research is advancing appropriately.",
@@ -6516,7 +6572,7 @@
    },
    {
     "text": "332:595 Design Methods in Socially Cognizant Robotics is the required course the student is missing.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -6857,7 +6913,7 @@
   "key_points": [
    {
     "text": "The final-term exception allows registration below nine credits once all course requirements are met.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The minimum registration for this student is one research credit.",
@@ -6900,7 +6956,7 @@
    },
    {
     "text": "The qualifying bachelor's degree must be in electrical engineering, computer engineering, or a similar program and be accompanied by relevant transcripts.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -7186,7 +7242,7 @@
    },
    {
     "text": "The initial appeal must be submitted in writing to the Graduate Academic Standing Committee.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The ECE Graduate Program Coordinator or ECE Graduate Director is a handbook-designated contact for questions the handbook does not cover.",
@@ -7321,7 +7377,7 @@
    },
    {
     "text": "The 3.5 minimum applies to continuation from the Rutgers ECE MS to the ECE PhD.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -7437,11 +7493,11 @@
   "key_points": [
    {
     "text": "The non-thesis ECE residency minimum is 21 credits.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The N-prefix enrollment contributes zero residency credits.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The student still needs 3 residency credits.",
@@ -7487,8 +7543,12 @@
   "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval. This application applies to students who have missed one or two semesters of registration.",
   "key_points": [
    {
-    "text": "After missing two semesters, the student must submit an Application for Readmission to the ECE Graduate Program Office for approval.",
+    "text": "After missing two semesters, the student must submit an Application for Readmission.",
     "role": "required"
+   },
+   {
+    "text": "The Application for Readmission is submitted to the ECE Graduate Program Office for approval.",
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -7569,7 +7629,7 @@
    },
    {
     "text": "The ECE Graduate Program Coordinator and the ECE Graduate Director are the contacts for questions the handbook does not cover.",
-    "role": "optional"
+    "role": "required"
    }
   ],
   "evidence": [
@@ -7932,7 +7992,7 @@
   "key_points": [
    {
     "text": "The handbook states the SGS style requirement for the MS thesis and PhD documents, not for the technical paper.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The handbook states no SGS or other mandatory formatting requirement for the non-thesis technical paper.",
@@ -8019,7 +8079,7 @@
    },
    {
     "text": "The one-year milestone applies to selecting and notifying the program of at least three initial members.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -8146,7 +8206,7 @@
    },
    {
     "text": "The two-F trigger for committee review for possible dismissal is not met.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -8595,7 +8655,7 @@
    },
    {
     "text": "A separate course from the C.3 mathematics elective list is required, with a grade of B+ or higher.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -8793,7 +8853,7 @@
    },
    {
     "text": "A 3.00 meets the MS 3.0 minimum, which is an academic-standing rule rather than a TA criterion.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "TA eligibility is described only qualitatively, as requiring outstanding grades (plus full-time status and English proficiency).",
@@ -8843,8 +8903,12 @@
     "role": "required"
    },
    {
-    "text": "The course instructor is the primary reader and must approve the paper before the two additional reviewers are engaged (App. E.2 says 'must'; Sec. 3.4 says 'typically').",
+    "text": "The course instructor reads the paper first as primary reader.",
     "role": "required"
+   },
+   {
+    "text": "The two additional reviewers are engaged only after the primary reader approves (App. E.2 says the instructor 'must' be primary reader; Sec. 3.4 says 'typically').",
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -8985,7 +9049,7 @@
    },
    {
     "text": "The student must complete a master's thesis.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The student must successfully defend the thesis.",
@@ -9149,7 +9213,7 @@
    },
    {
     "text": "Virtual attendance requires agreement from all committee members.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "An advance written vote cannot substitute for attendance.",
@@ -9277,11 +9341,11 @@
   "key_points": [
    {
     "text": "GA reappointment requires satisfactory academic progress.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "GA reappointment requires the research advisor to confirm appropriate research progress.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The service record requirement applies to fellowship reappointment, not GA reappointment.",
@@ -9323,11 +9387,11 @@
    },
    {
     "text": "The public announcement must occur at least one week before the defense.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The ECE Graduate Program Coordinator (ECEGradProgram@soe.rutgers.edu) or the ECE Graduate Director is the contact for the unspecified channel.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -9361,7 +9425,7 @@
   "key_points": [
    {
     "text": "Nine Rutgers graduate credits with grades of B or higher satisfy the local threshold.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "Each incoming course must independently have a grade of B or higher.",
@@ -9518,7 +9582,7 @@
   "key_points": [
    {
     "text": "ECE graduate students must also follow SGS policies.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The MS thesis must follow SGS style specifications.",
@@ -9612,7 +9676,7 @@
    },
    {
     "text": "The non-thesis MS requires 30 coursework credits, including the specialization's required core courses.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -9735,8 +9799,12 @@
     "role": "required"
    },
    {
-    "text": "The student must file a new Application for Admission through the Graduate Admissions Office.",
+    "text": "The student must file a new Application for Admission.",
     "role": "required"
+   },
+   {
+    "text": "The new application is filed through the Graduate Admissions Office.",
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -9770,7 +9838,7 @@
   "key_points": [
    {
     "text": "Regular MS admission requires three recommendation letters.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The regular MS admission requirements specify no ECE Graduate Faculty membership requirement for recommenders.",
@@ -9991,7 +10059,7 @@
    },
    {
     "text": "The exam deadline is the end of the third year of the PhD program.",
-    "role": "required"
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -10024,8 +10092,12 @@
     "role": "required"
    },
    {
-    "text": "The central emphasis is the student's critical thinking, meaning their capacity to critically analyze, interpret, and discuss the strengths and weaknesses of their work.",
+    "text": "The central emphasis is the student's critical thinking.",
     "role": "required"
+   },
+   {
+    "text": "Critical thinking means the student's capacity to critically analyze, interpret, and discuss the strengths and weaknesses of their work.",
+    "role": "optional"
    }
   ],
   "evidence": [
@@ -10101,7 +10173,7 @@
   "key_points": [
    {
     "text": "At a 3.45 GPA, the combined BS/MS application requires zero recommendation letters.",
-    "role": "required"
+    "role": "optional"
    },
    {
     "text": "The regular MS application requires three letters even for this BS/MS applicant.",
