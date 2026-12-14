@@ -1,0 +1,154 @@
+{
+ "questions": 100,
+ "graded": 100,
+ "ungraded": 0,
+ "no_response": 22,
+ "accuracy": {
+  "means": "every required key point stated and nothing contradicts the reference",
+  "questions": 100,
+  "count": 73,
+  "rate": 0.73,
+  "by_type": {
+   "multi_hop": {
+    "questions": 43,
+    "count": 31,
+    "rate": 0.7209
+   },
+   "numeric": {
+    "questions": 18,
+    "count": 11,
+    "rate": 0.6111
+   },
+   "procedural": {
+    "questions": 5,
+    "count": 2,
+    "rate": 0.4
+   },
+   "scenario": {
+    "questions": 24,
+    "count": 20,
+    "rate": 0.8333
+   },
+   "unanswerable": {
+    "questions": 10,
+    "count": 9,
+    "rate": 0.9
+   }
+  },
+  "by_difficulty": {
+   "hard": {
+    "questions": 100,
+    "count": 73,
+    "rate": 0.73
+   }
+  }
+ },
+ "completeness": {
+  "means": "accurate, and every key point stated, optional ones included",
+  "questions": 100,
+  "count": 64,
+  "rate": 0.64,
+  "by_type": {
+   "multi_hop": {
+    "questions": 43,
+    "count": 31,
+    "rate": 0.7209
+   },
+   "numeric": {
+    "questions": 18,
+    "count": 10,
+    "rate": 0.5556
+   },
+   "procedural": {
+    "questions": 5,
+    "count": 2,
+    "rate": 0.4
+   },
+   "scenario": {
+    "questions": 24,
+    "count": 19,
+    "rate": 0.7917
+   },
+   "unanswerable": {
+    "questions": 10,
+    "count": 2,
+    "rate": 0.2
+   }
+  },
+  "by_difficulty": {
+   "hard": {
+    "questions": 100,
+    "count": 64,
+    "rate": 0.64
+   }
+  },
+  "required_points_covered": "193/198",
+  "optional_points_covered": "66/82",
+  "questions_where_graders_split_on_a_point": 5
+ },
+ "grading": {
+  "graders": {
+   "luna": "codex:gpt-6-luna",
+   "haiku": "haiku"
+  },
+  "senior": "opus",
+  "sent_to_senior": 4,
+  "sent_to_senior_rate": 0.0513,
+  "why_sent": {
+   "graders disagreed": 2,
+   "raised by a grader": 2
+  },
+  "senior_agreed_with": {
+   "luna": 1,
+   "haiku": 2
+  },
+  "small_grader_verdicts": {
+   "luna": {
+    "pass": 74,
+    "fail": 4
+   },
+   "haiku": {
+    "pass": 73,
+    "fail": 3,
+    "raise": 2
+   }
+  }
+ },
+ "system": {
+  "system": "demo",
+  "endpoint": "https://ece-graduate-study-guide-v1.burlygoby6.chatgpt.site/api/ask",
+  "benchmark": "/Users/timothy/Repos/ai-advising-eval/benchmark/handbook-recall-hard-100/benchmark.jsonl",
+  "limit": null,
+  "model": "@aws-internal-dataset-models/openai.gpt-6.1-sol",
+  "inference": "live-portkey",
+  "sources": "ECE Handbook, SGS Handbook, and Supplemental Information"
+ },
+ "citations": {
+  "all evidence pages cited": {
+   "questions": 49,
+   "accurate": 48,
+   "complete": 45
+  },
+  "no evidence pages": {
+   "questions": 22,
+   "accurate": 0,
+   "complete": 0
+  },
+  "none cited": {
+   "questions": 3,
+   "accurate": 2,
+   "complete": 1
+  },
+  "some cited": {
+   "questions": 26,
+   "accurate": 23,
+   "complete": 18
+  }
+ },
+ "demo_flags": {
+  "unsupported": 13,
+  "asked_for_clarification": 1,
+  "referred_to_coordinator": 12
+ },
+ "seconds_per_question": 5.8
+}
