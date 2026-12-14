@@ -310,6 +310,42 @@ Take every id from the group it is listed under.
 Output: a JSON array with one object per group, inside <json></json> tags and nothing else after it:
 [{{"group": <group number>, "keep": ["id", ...], "why": "one short sentence: why this many, and what sets the kept ones apart"}}]"""
 
+FINALIZER_SYSTEM = ("You are the last reviewer of an evaluation benchmark before it is published. "
+                    "Follow the task instructions exactly and reply in the requested format.")
+
+FINALIZE = """ROLE: Finalizing Reviewer.
+
+A benchmark of {n_sel} questions about a policy document is about to be published. Earlier steps have already
+verified every answer against the document and thinned out near-duplicates pair by pair. Your job is the one
+thing those steps could not do: look at the selection AS A WHOLE and suggest swaps that would make it a
+better benchmark. Assume the answers are correct; do not re-check them.
+
+Suggest swapping a selected question OUT for an unselected question IN when, for example:
+- two or more selected questions still test the same rule in the same way (they slipped past the earlier
+  checks); swap all but the best one for questions on something the selection does not cover;
+- a selected question is weak next to the rest: trivial, vague, awkwardly worded, or about a detail nobody
+  would ask, and an unselected question is more robust;
+- the selection is lopsided: one topic is crowded while another that the unselected questions cover is thin
+  or missing.
+
+Rules
+- Every swap names one id from SELECTED (out) and one id from NOT SELECTED (in). Use each id at most once.
+- The incoming question must add something: do not bring in a question that tests what a selected question
+  that is staying already tests. A NOT SELECTED entry with "similar_to" was set aside as too similar to that
+  question; bring it in only if that question is the one going out, or is not selected.
+- Only suggest swaps that clearly improve the benchmark. A good selection needs few or none. At most
+  {max_swaps}, most valuable first.
+
+SELECTED ({n_sel})
+{selected}
+
+NOT SELECTED ({n_uns}), shown by what each one tests
+{unselected}
+
+Output: one JSON object inside <json></json> tags and nothing else after it:
+{{"overview": "two or three sentences on the selection as a whole: its balance and its weak spots",
+  "swaps": [{{"out": "id", "in": "id", "why": "one or two short sentences: what is wrong with the one going out and what the one coming in adds"}}]}}"""
+
 LABELER = """ROLE: Labeler.
 
 Each item below is a question about a policy document, with its verified reference answer and the document

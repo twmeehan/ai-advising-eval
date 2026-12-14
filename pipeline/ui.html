@@ -120,6 +120,15 @@ blockquote{margin:6px 0 0;padding:6px 10px;border-left:3px solid var(--line);col
 /* detail drawer */
 .veil{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;z-index:5}
 .veil.open{display:block}
+.finwin{position:fixed;inset:20px;z-index:4;background:var(--bg);border:1px solid var(--line);border-radius:14px;display:none;flex-direction:column;box-shadow:0 0 0 100vmax rgba(0,0,0,.45)}
+.finwin.open{display:flex}
+.finwin .fhd{padding:14px 18px;border-bottom:1px solid var(--line);background:var(--panel);border-radius:14px 14px 0 0}
+.finwin .fbody{flex:1;overflow:auto;padding:14px 18px 40px}
+.frow{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:8px;padding:10px 14px}
+.frow.flagged{border-color:var(--warn)}
+.frow summary{cursor:pointer;font-weight:600;line-height:1.45}
+.frow .cand{display:flex;gap:12px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+.fin-in{padding:6px 10px;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:inherit}
 .drawer{position:fixed;top:0;right:0;bottom:0;width:min(720px,100%);background:var(--panel);border-left:1px solid var(--line);z-index:6;transform:translateX(100%);transition:transform .2s;overflow:auto;padding:22px 26px 60px}
 .drawer.open{transform:none}
 .drawer h2{font-size:17px;line-height:1.4;margin:6px 0 12px;font-weight:600}
@@ -157,6 +166,7 @@ blockquote{margin:6px 0 0;padding:6px 10px;border-left:3px solid var(--line);col
   <div class="tabs" id="tabs"></div>
   <div id="view"></div>
 </main>
+<div class="finwin" id="finwin"><div class="fhd" id="finHd"></div><div class="fbody" id="finBody"></div></div>
 <div class="veil" id="veil"></div>
 <aside class="drawer" id="drawer"></aside>
 
@@ -392,7 +402,7 @@ function renderPublish(){
         <div class="bar" style="margin:10px 0 0"><span>Tick the</span><input id="pubY" type="number" min="1" max="${rem.length}" value="${Math.min(rem.length, 100)}" style="width:80px;background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 8px"><span>most unique</span><button class="btn" id="pubTop">Apply</button>
           <button class="btn" id="pubAll">Tick all remaining</button><button class="btn" id="pubNone">Untick all</button>
           <span style="margin-left:10px">View</span><button class="btn" id="pubSortBtn">${pubSort === "group" ? "groups" : "most unique first"}</button><span class="spacer"></span>
-          <b id="pubCount"></b><button class="btn primary" id="pubPublish">Publish</button></div></div>
+          <b id="pubCount"></b><button class="btn primary" id="pubNext">Next: finalize →</button></div></div>
       ${pubSort === "group" ? groupsView() : `<div class="tablewrap"><table><thead><tr><th></th><th>#</th><th>Group</th><th>Closest</th><th>Remaining questions, most unique first</th><th>Closest remaining question</th></tr></thead><tbody>${rem.map((id,k) => row(id,k+1)).join("")}</tbody></table></div>`}
       ${shownOut.length ? `<div class="lbl" style="margin:18px 4px 8px">Set aside${pubSort === "group" ? " by the cutoff" : ""} (${shownOut.length}) · tick any you want to include anyway</div>
       <div class="tablewrap"><table><thead><tr><th></th><th></th><th>Group</th><th>Score</th><th>Set-aside question</th><th>Too similar to</th></tr></thead><tbody>${shownOut.map(id => row(id)).join("")}</tbody></table></div>` : ""}`;
@@ -419,20 +429,98 @@ function renderPublish(){
   $("#pubAll").onclick = () => { const all = new Set(window._pubRem); setAll(id => all.has(id)); };
   $("#pubNone").onclick = () => setAll(() => false);
   $("#pubSortBtn").onclick = () => { pubSort = pubSort === "group" ? "unique" : "group"; renderPublish(); };
-  $("#pubPublish").onclick = async () => {
+  $("#pubNext").onclick = async () => {
     const sel = cks().filter(c => c.checked).map(c => c.dataset.id);
     if (!sel.length) return alert("No questions are ticked.");
-    if (!confirm(`Publish a benchmark of ${sel.length} questions?`)) return;
     clearTimeout(window._ps);
     await api("/api/publish/select", {selected: sel});
-    const m = await api("/api/publish/publish", {});
-    if (m.error) return alert(m.error);
-    alert(`Published ${m.version}: ${m.questions} questions\n${m.path}`);
-    pubLoaded = false; refresh();
+    openFinalize();
   };
   document.querySelectorAll("#view .open").forEach(el => el.onclick = () => el.dataset.id && openItem(el.dataset.id));
   if ($("#grpOpen")) { $("#grpOpen").onclick = () => document.querySelectorAll("details.grp").forEach(x => x.open = true); $("#grpClose").onclick = () => document.querySelectorAll("details.grp").forEach(x => x.open = false); }
   count();
+}
+
+// ---- publish, step 3: finalize --------------------------------------------------------------------
+let finFilter = "", finOnlyFlagged = false, finSwap = null, finCands = [], finSearch = "", finTimer = null, finOpenIds = new Set();
+async function openFinalize(){ finSwap = null; finFilter = ""; finOnlyFlagged = false; $("#finwin").classList.add("open"); await loadFinalize(); }
+function closeFinalize(){ clearInterval(finTimer); finTimer = null; $("#finwin").classList.remove("open"); pubLoaded = false; refresh(); }
+async function loadFinalize(){ pub = await api("/api/publish"); if (!fin.length) fin = await api("/api/final"); renderFinalize(); }
+async function finDo(path, body){ const r = await api(path, body); if (r.error) alert(r.error); await loadFinalize(); }
+function renderFinalize(){
+  const d = pub.draft; if (!d) return closeFinalize();
+  const q = Object.fromEntries(fin.map(x => [x.id, x])), it = id => d.items[id], ids = Object.keys(d.items);
+  const topic = id => ((q[id]||{}).label||{}).category || "";
+  const sel = ids.filter(id => it(id).selected).sort((a,b) => topic(a).localeCompare(topic(b)) || a.localeCompare(b));
+  const f = d.finalize, sugg = f ? f.suggestions.map((s,i) => ({...s, i})) : [], open = sugg.filter(s => s.state === "open");
+  const flagged = Object.fromEntries(open.map(s => [s.out, s])), running = f && f.status === "running";
+  const one = (id, extra) => `<span class="mono">${esc(id)}</span> <span class="mono">${esc(topic(id))}</span>${extra||""}<br><a href="#" class="fopen" data-id="${esc(id)}" style="color:inherit;text-decoration:none">${esc((q[id]||{}).question||"")}</a>`;
+  $("#finHd").innerHTML = `<div class="bar" style="margin:0"><button class="btn" id="finBack">← Back to step 2</button>
+      <div><div class="lbl" style="margin:0">Step 3 · Finalize</div><b>${sel.length} questions selected</b><span style="color:var(--muted)"> · ${(d.swaps||[]).length} swapped so far</span></div><span class="spacer"></span>
+      <button class="btn" id="finAsk" ${running ? "disabled" : ""}>${running ? "Finalizing agent is reading…" : f ? "Ask for swap suggestions again" : "Ask the finalizing agent for swap suggestions"}</button>
+      <button class="btn primary" id="finPublish">Publish ${sel.length} questions</button></div>`;
+  const state = {accepted: "accepted", dismissed: "dismissed", stale: "no longer applies"};
+  const sugHtml = !f ? `<div class="box" style="margin-bottom:12px;color:var(--muted)">Every selected question is listed below. Open one to read it in full, or press Swap to replace it with a question that is not selected. The finalizing agent (Sonnet) can read the whole selection and suggest swaps: leftover overlaps, weak questions, lopsided coverage. It only suggests; nothing changes until you accept.</div>`
+    : running ? `<div class="box" style="margin-bottom:12px">The finalizing agent is reading all ${sel.length} selected questions and what the unselected ones test. This can take a few minutes…</div>`
+    : f.status === "error" ? `<div class="box flag" style="margin-bottom:12px">${esc(f.error||"The finalizing review failed.")}</div>`
+    : `<div class="box" style="margin-bottom:12px"><div class="lbl">Finalizing agent · ${open.length} suggestion${open.length===1?"":"s"} open${sugg.length - open.length ? ` · ${sugg.length - open.length} settled` : ""}</div>${esc(f.overview||"")}
+        ${open.length ? `<div class="bar" style="margin:10px 0 0"><button class="btn" id="finAcceptAll">Accept all ${open.length}</button><button class="btn" id="finDismissAll">Dismiss all</button></div>` : sugg.length ? "" : `<div style="margin-top:6px;color:var(--muted)">It suggested no swaps.</div>`}</div>` +
+      sugg.map(s => `<div class="frow${s.state==="open"?" flagged":""}" style="${s.state==="open"?"":"opacity:.55"}"><div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div><div class="lbl" style="color:var(--bad)">Swap out</div>${one(s.out)}</div><div><div class="lbl" style="color:var(--accent)">Swap in</div>${one(s.in)}</div></div>
+          <div class="bar" style="margin:8px 0 0"><span style="color:var(--muted);flex:1">${esc(s.why)}</span>${s.state==="open" ? `<button class="btn ok sacc" data-i="${s.i}">Accept swap</button><button class="btn sdis" data-i="${s.i}">Dismiss</button>` : tag(s.state==="accepted"?"pass":"", state[s.state]||s.state)}</div></div>`).join("");
+  const ft = finFilter.toLowerCase();
+  const shown = sel.filter(id => (!finOnlyFlagged || flagged[id]) && (!ft || (id + " " + topic(id) + " " + ((q[id]||{}).question||"")).toLowerCase().includes(ft)));
+  const swapPanel = id => { const st = finSearch.toLowerCase();
+    const list = st ? ids.filter(x => !it(x).selected && (x + " " + topic(x) + " " + ((q[x]||{}).question||"")).toLowerCase().includes(st)).slice(0, 25).map(x => ({id: x, state: it(x).state, by: it(x).by, same_group: !!it(id).group && it(x).group === it(id).group})) : finCands;
+    return `<div class="box" style="margin-top:10px"><div class="bar" style="margin:0 0 4px"><div class="lbl" style="margin:0">Replace it with ${st ? "a question matching your search" : "one of these (same group first, then the closest unselected questions)"}</div><span class="spacer"></span>
+        <input id="finSearch" class="fin-in" placeholder="Search unselected questions" value="${esc(finSearch)}" style="width:260px"><button class="btn" id="finSwapCancel">Cancel</button></div>
+      ${list.length ? list.map(c => `<div class="cand"><div style="width:44px"><b>${c.sim == null ? "" : c.sim.toFixed(2)}</b></div><div style="flex:1">${one(c.id, (c.same_group ? " " + tag("passed","same group") : "") + " " + tag("", c.state === "set_aside" ? (c.by === "group" ? "set aside within its group" : "set aside by cutoff") : "not ticked"))}</div>
+          <button class="btn ok fuse" data-id="${esc(c.id)}">Swap in</button></div>`).join("") : `<div style="color:var(--muted);padding:8px 0">${st ? "No unselected question matches." : "There are no unselected questions to swap in."}</div>`}</div>`; };
+  const row = id => { const x = q[id] || {}, s = flagged[id];
+    return `<div class="frow${s ? " flagged" : ""}" data-id="${esc(id)}"><div class="bar" style="margin:0 0 4px"><span class="mono">${esc(id)}</span>${tag("", (x.question_type||"").replace("_"," "))}${tag("", x.difficulty||"")}<span class="mono">${esc(topic(id))}</span>
+        ${s ? tag("needs_human", "swap suggested") : ""}${it(id).state === "set_aside" ? tag("", "was set aside") : ""}<span class="spacer"></span><button class="btn fswap" data-id="${esc(id)}">Swap</button></div>
+      <details data-id="${esc(id)}" ${finOpenIds.has(id) ? "open" : ""}><summary>${esc(x.question||"")}</summary>
+        <div class="box" style="margin-top:8px"><div class="lbl">Reference answer</div>${esc(x.answer||"")}<div class="lbl" style="margin-top:10px">Key points</div>${kp(x.key_points, x.key_point_roles)}
+          <div class="lbl" style="margin-top:10px">Handbook evidence</div>${ev(x.evidence)}<div style="margin-top:8px"><a href="#" class="fopen mono" data-id="${esc(id)}">full history and reviews</a></div></div></details>
+      ${finSwap === id ? swapPanel(id) : ""}</div>`; };
+  const body = $("#finBody"), top = body.scrollTop, hadSearch = document.activeElement && document.activeElement.id, caret = document.activeElement && document.activeElement.selectionStart;
+  body.innerHTML = sugHtml + `<div class="bar" style="margin:16px 0 10px"><div class="lbl" style="margin:0">Selected questions · ${shown.length}${shown.length !== sel.length ? " of " + sel.length : ""}</div><span class="spacer"></span>
+      ${open.length ? `<label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="finFlag" ${finOnlyFlagged ? "checked" : ""}>only ones with a suggestion</label>` : ""}
+      <input id="finFilter" class="fin-in" placeholder="Filter by text, topic or id" value="${esc(finFilter)}" style="width:280px"></div>` +
+    (shown.length ? shown.map(row).join("") : `<div class="empty">No selected question matches.</div>`);
+  body.scrollTop = top;
+  if (hadSearch === "finFilter" || hadSearch === "finSearch") { const el = $("#" + hadSearch); if (el) { el.focus(); el.setSelectionRange(caret, caret); } }
+  $("#finBack").onclick = closeFinalize;
+  $("#finAsk").onclick = async () => {
+    if (!S.demo && !confirm(`Have a Sonnet agent read all ${sel.length} selected questions and suggest swaps? This uses your Claude usage${f ? " and replaces the current suggestions" : ""}.`)) return;
+    await finDo("/api/publish/finalize", {});
+  };
+  $("#finPublish").onclick = async () => {
+    if (!confirm(`Publish a benchmark of ${sel.length} questions?${open.length ? `\n\n${open.length} swap suggestion(s) are still open and will be left as they are.` : ""}`)) return;
+    const m = await api("/api/publish/publish", {});
+    if (m.error) return alert(m.error);
+    alert(`Published ${m.version}: ${m.questions} questions\n${m.path}`);
+    closeFinalize();
+  };
+  if ($("#finAcceptAll")) {
+    $("#finAcceptAll").onclick = async () => { for (const s of open) await api("/api/publish/suggestion", {index: s.i, action: "accept"}); loadFinalize(); };
+    $("#finDismissAll").onclick = async () => { for (const s of open) await api("/api/publish/suggestion", {index: s.i, action: "dismiss"}); loadFinalize(); };
+  }
+  body.querySelectorAll(".sacc").forEach(b => b.onclick = () => finDo("/api/publish/suggestion", {index: +b.dataset.i, action: "accept"}));
+  body.querySelectorAll(".sdis").forEach(b => b.onclick = () => finDo("/api/publish/suggestion", {index: +b.dataset.i, action: "dismiss"}));
+  body.querySelectorAll(".fopen").forEach(a => a.onclick = e => { e.preventDefault(); openItem(a.dataset.id); });
+  body.querySelectorAll("details[data-id]").forEach(x => x.ontoggle = () => x.open ? finOpenIds.add(x.dataset.id) : finOpenIds.delete(x.dataset.id));
+  body.querySelectorAll(".fswap").forEach(b => b.onclick = async () => {
+    if (finSwap === b.dataset.id) { finSwap = null; return renderFinalize(); }
+    finSwap = b.dataset.id; finSearch = ""; finCands = [];
+    const c = await api("/api/publish/candidates?id=" + encodeURIComponent(finSwap));
+    finCands = Array.isArray(c) ? c : []; renderFinalize();
+  });
+  body.querySelectorAll(".fuse").forEach(b => b.onclick = async () => { const out = finSwap; finSwap = null; await finDo("/api/publish/swap", {out, in: b.dataset.id}); });
+  if ($("#finSwapCancel")) { $("#finSwapCancel").onclick = () => { finSwap = null; renderFinalize(); }; $("#finSearch").oninput = e => { finSearch = e.target.value; renderFinalize(); }; }
+  $("#finFilter").oninput = e => { finFilter = e.target.value; renderFinalize(); };
+  if ($("#finFlag")) $("#finFlag").onchange = e => { finOnlyFlagged = e.target.checked; renderFinalize(); };
+  clearInterval(finTimer); finTimer = running ? setInterval(loadFinalize, 3000) : null;
 }
 
 // ---- ideas ----------------------------------------------------------------------------------------
@@ -485,7 +573,7 @@ function renderSimilarity(){
   draw();
 }
 
-const NAMES = {publish_reviewer:"Similarity Reviewer", scout:"Idea Scout", generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
+const NAMES = {finalizer:"Finalizing Reviewer", publish_reviewer:"Similarity Reviewer", scout:"Idea Scout", generator:"Generator", solver:"Blind Solver", fact_checker:"Fact-Checker", quality_reviewer:"Quality Reviewer", reviser:"Reviser", labeler:"Labeler", auditor:"Final Auditor"};
 const num = n => Math.round(n).toLocaleString();
 function renderUsage(){
   const by = S.cost.by_role || {}, roles = Object.keys(NAMES).filter(r => by[r]).concat(Object.keys(by).filter(r => !NAMES[r]));

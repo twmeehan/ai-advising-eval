@@ -166,6 +166,11 @@ def make_handler(app: App, port: int):
                     return self.send(200, app.publisher.preview(float(qs["t"][0]), float(qs["g"][0]), max(1, int(qs["n"][0]))))
                 except (KeyError, ValueError, OSError) as e:
                     return self.send(200, {"error": f"could not score similarity (is Ollama running?): {e}"})
+            if path == "/api/publish/candidates":
+                try:
+                    return self.send(200, app.publisher.candidates(parse_qs(urlparse(self.path).query)["id"][0]))
+                except (KeyError, ValueError, OSError) as e:
+                    return self.send(200, {"error": str(e)})
             if path == "/api/ideas":
                 try:
                     lines = (app.bank.root / "ideas.jsonl").read_text().splitlines()
@@ -206,6 +211,12 @@ def make_handler(app: App, port: int):
                         max(1, min(int(body["per_group"]), 20))))
                 if path == "/api/publish/select":
                     return self.send(200, app.publisher.select([str(x) for x in body["selected"]]))
+                if path == "/api/publish/swap":
+                    return self.send(200, app.publisher.swap(str(body["out"]), str(body["in"])))
+                if path == "/api/publish/suggestion":
+                    return self.send(200, app.publisher.suggestion(int(body["index"]), str(body["action"])))
+                if path == "/api/publish/finalize":
+                    return self.send(200, app.publisher.finalize())
                 if path == "/api/publish/publish":
                     return self.send(200, app.publisher.publish())
                 if path == "/api/stop":

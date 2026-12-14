@@ -10,8 +10,11 @@
    on the same thing, including the same question asked with different inputs.
 4. Pick per group. For each group of two or more, the Sonnet agent decides how many questions the
    benchmark needs from it, from 1 up to N, and which; the rest are set aside.
-5. A person ticks questions in the UI (sorted by group or by uniqueness) and publishes: the ticked
-   questions are written to benchmark/vN/.
+5. A person ticks questions in the UI (sorted by group or by uniqueness).
+6. Finalize. The selection is shown as one list where any question can be swapped for an unselected one.
+   A Sonnet agent reads the whole selection, plus what every unselected question tests, and suggests
+   swaps (leftover overlaps, weak questions, lopsided coverage); each is accepted or dismissed by hand.
+   Publishing writes the selected questions to benchmark/vN/.
 
 The draft lives in <bank>/publish_draft.json, so it survives a restart. All of this is driven from the
 UI's Publish tab (pipeline/server.py); nothing here changes the final bank.
@@ -35,6 +38,9 @@ REVIEW_MODEL = "sonnet"
 DRAFT_VERSION = 2
 PAIRS_PER_CALL = 60          # set-aside pairs shown to the put-back agent in one call
 QUESTIONS_PER_PICK_CALL = 60  # questions (whole groups) shown to the picking agent in one call
+FINAL_MODEL = "sonnet"
+FINALIZE_CHARS = 440_000     # the finalizing agent reads the whole selection in one call; past this, less of each question
+MAX_SWAP_SUGGESTIONS = 40
 
 
 def thin(ids: list[str], m, t: float) -> list[tuple[str, str, float]]:
@@ -100,6 +106,7 @@ class Publisher:
         self.out_dir = bank.root.parent / ("benchmark" if bank.root.name == "bank" else bank.root.name + "_benchmark")
         self._lock = threading.Lock()
         self._thread: threading.Thread | None = None
+        self._fthread: threading.Thread | None = None
         self._matrix = None        # (key, final, ids, m)
 
     # ------------------------------------------------------------------ similarity
@@ -137,6 +144,15 @@ class Publisher:
             return None
         if d.get("status") == "reviewing" and not (self._thread and self._thread.is_alive()):
             d.update(status="error", error="the review was interrupted; start it again")
+        f = d.get("finalize")
+        if f and f.get("status") == "running" and not (self._fthread and self._fthread.is_alive()):
+            f.update(status="error", error="the finalizing review was interrupted; run it again")
+        return d
+
+    def _ready(self) -> dict:
+        d = self.draft()
+        if not d or d["status"] == "reviewing":
+            raise ValueError("there is no finished draft yet")
         return d
 
     def _save(self, d: dict) -> None:
@@ -271,8 +287,136 @@ class Publisher:
             chosen = set(selected)
             for q, it in d["items"].items():
                 it["selected"] = q in chosen
+            self._restale(d)
             self._save(d)
             return {"ok": True, "selected": sum(it["selected"] for it in d["items"].values())}
+
+    # ------------------------------------------------------------------ finalize: swaps and suggestions
+    @staticmethod
+    def _restale(d: dict) -> None:
+        """A suggestion stops applying once its outgoing question has left the selection or its incoming one
+        has joined it."""
+        for s in (d.get("finalize") or {}).get("suggestions", []):
+            if s["state"] == "open" and not (d["items"].get(s["out"], {}).get("selected")
+                                             and s["in"] in d["items"] and not d["items"][s["in"]]["selected"]):
+                s["state"] = "stale"
+
+    def _swap(self, d: dict, out: str, inn: str) -> None:
+        items = d["items"]
+        if not items.get(out, {}).get("selected"):
+            raise ValueError(f"{out} is not in the selection")
+        if inn not in items or items[inn]["selected"]:
+            raise ValueError(f"{inn} is not available to swap in")
+        items[out]["selected"], items[inn]["selected"] = False, True
+        d.setdefault("swaps", []).append({"out": out, "in": inn, "at": now()})
+        for s in (d.get("finalize") or {}).get("suggestions", []):
+            if s["state"] == "open" and s["out"] == out and s["in"] == inn:
+                s["state"] = "accepted"
+        self._restale(d)
+
+    def swap(self, out: str, inn: str) -> dict:
+        with self._lock:
+            d = self._ready()
+            self._swap(d, out, inn)
+            self._save(d)
+            return {"ok": True}
+
+    def suggestion(self, index: int, action: str) -> dict:
+        with self._lock:
+            d = self._ready()
+            sugg = (d.get("finalize") or {}).get("suggestions", [])
+            if not 0 <= index < len(sugg) or sugg[index]["state"] != "open":
+                raise ValueError("that suggestion is no longer open")
+            if action == "accept":
+                self._swap(d, sugg[index]["out"], sugg[index]["in"])
+            else:
+                sugg[index]["state"] = "dismissed"
+            self._save(d)
+            return {"ok": True}
+
+    def candidates(self, q: str, limit: int = 15) -> list[dict]:
+        """Unselected questions to swap in for q: the ones from its own group first, then the closest by score."""
+        d = self._ready()
+        final, ids, m = self.matrix()
+        pos, items = {x: i for i, x in enumerate(ids)}, d["items"]
+        if q not in pos or q not in items:
+            return []
+        i, g = pos[q], items[q].get("group")
+        out = [{"id": x, "sim": round(float(m[i][pos[x]]), 4), "same_group": bool(g and items[x].get("group") == g),
+                "state": items[x]["state"], "by": items[x].get("by")}
+               for x in ids if x in items and x != q and not items[x]["selected"]]
+        return sorted(out, key=lambda c: (not c["same_group"], -c["sim"]))[:limit]
+
+    def finalize(self) -> dict:
+        with self._lock:
+            d = self._ready()
+            if self._fthread and self._fthread.is_alive():
+                raise ValueError("the finalizing review is already running")
+            if sum(it["selected"] for it in d["items"].values()) < 2:
+                raise ValueError("select at least two questions first")
+            d["finalize"] = {"status": "running", "started": now(), "overview": "", "suggestions": [], "error": None}
+            self._save(d)
+            self._fthread = threading.Thread(target=self._finalize, args=(d,), daemon=True)
+            self._fthread.start()
+            return {"ok": True}
+
+    def _finalize(self, snap: dict) -> None:
+        res = {"status": "ready", "started": snap["finalize"]["started"], "overview": "", "suggestions": [],
+               "error": None, "model": "demo" if self.fake else FINAL_MODEL}
+        try:
+            final = {it["id"]: it for it in self.bank.final_items()}
+            items = {q: it for q, it in snap["items"].items() if q in final}
+            sel = sorted(q for q, it in items.items() if it["selected"])
+            uns = sorted(q for q, it in items.items() if not it["selected"])
+            if self.fake:
+                _, ids, m = self.matrix()
+                pos, used, swaps = {x: i for i, x in enumerate(ids)}, set(), []
+                for q in sel:
+                    free = [x for x in uns if x not in used and x in pos]
+                    if len(swaps) >= 4 or not free or q not in pos:
+                        break
+                    x = max(free, key=lambda x: m[pos[q]][pos[x]])
+                    used.add(x)
+                    swaps.append({"out": q, "in": x, "why": "[demo] the incoming question covers something the selection is thin on."})
+                out = {"overview": "[demo] The selection is broadly balanced; a few questions overlap.", "swaps": swaps}
+            else:
+                lab = lambda q: (final[q].get("label") or {})
+                views = [lambda q: {"id": q, "topic": lab(q).get("category", ""), "question": final[q]["question"],
+                                    "answer": final[q]["answer"], "tests": lab(q).get("tests", "")},
+                         lambda q: {"id": q, "topic": lab(q).get("category", ""), "question": final[q]["question"],
+                                    "tests": lab(q).get("tests", "")},
+                         lambda q: {"id": q, "topic": lab(q).get("category", ""), "tests": lab(q).get("tests", "")}]
+                def other(q):
+                    r = {"id": q, "topic": lab(q).get("category", ""), "tests": lab(q).get("tests", "")}
+                    if items[q]["state"] == "set_aside":
+                        r["similar_to"] = items[q].get("similar_to")
+                    return r
+                unselected = "\n".join(json.dumps(other(q), ensure_ascii=False) for q in uns) or "(none)"
+                for view in views:      # the fullest view of the selected questions that fits in one call
+                    selected = "\n".join(json.dumps(view(q), ensure_ascii=False) for q in sel)
+                    if len(selected) + len(unselected) <= FINALIZE_CHARS:
+                        break
+                agents = Agents(self.bank.root, {"finalizer": FINAL_MODEL})
+                out = agents.call_json("finalizer", P.FINALIZE.format(
+                    n_sel=len(sel), n_uns=len(uns), max_swaps=MAX_SWAP_SUGGESTIONS, selected=selected, unselected=unselected),
+                    P.FINALIZER_SYSTEM)
+            out = out if isinstance(out, dict) else {}
+            res["overview"] = str(out.get("overview", ""))[:1200]
+            seen: set[str] = set()
+            for s in out.get("swaps", []) if isinstance(out.get("swaps"), list) else []:
+                a, b = (str(s.get("out", "")), str(s.get("in", ""))) if isinstance(s, dict) else ("", "")
+                if a in sel and b in uns and a not in seen and b not in seen:
+                    seen.update((a, b))
+                    res["suggestions"].append({"out": a, "in": b, "why": str(s.get("why", ""))[:500], "state": "open"})
+            res["suggestions"] = res["suggestions"][:MAX_SWAP_SUGGESTIONS]
+        except (AgentError, OSError, KeyError, ValueError) as e:
+            res.update(status="error", error=f"the finalizing review failed: {e}"[:600])
+        res["finished"] = now()
+        with self._lock:                 # the selection may have changed while the agent was reading
+            d = self.draft() or snap
+            d["finalize"] = res
+            self._restale(d)
+            self._save(d)
 
     # ------------------------------------------------------------------ publish
     def published(self) -> list[dict]:
@@ -316,6 +460,9 @@ class Publisher:
                 "groups": rv.get("groups"), "set_aside_within_groups": len(rv.get("set_aside", [])),
                 "remaining_after_review": sum(it["state"] == "remaining" for it in vals),
                 "included_from_set_aside": sum(d["items"][q]["state"] == "set_aside" for q in order),
+                "swaps_made": len(d.get("swaps", [])),
+                "swaps_suggested_by_agent": len((d.get("finalize") or {}).get("suggestions", [])),
+                "swaps_accepted_from_agent": sum(s["state"] == "accepted" for s in (d.get("finalize") or {}).get("suggestions", [])),
                 "by_type": _count(r["question_type"] for r in recs), "by_difficulty": _count(r["difficulty"] for r in recs),
                 "ids": order,
             }
