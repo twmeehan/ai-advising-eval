@@ -448,6 +448,10 @@ _GRADING_RULES = """How to judge a response
 - Separately from the verdict, say for EVERY key point, required and optional alike, whether the response
   states it. This is recorded on its own (as completeness) and does not change pass or fail.
 - Extra detail that the reference does not mention is fine, unless it conflicts with the reference.
+- "contradiction" is only for something the response asserts that conflicts with the reference answer or a
+  key point. A point the response leaves out is not a contradiction: record that in "covered" and leave
+  "contradiction" null. Do not use the field for notes or to say that something matches. If you do record
+  a contradiction, the verdict cannot be "pass".
 - A response that hedges between the right answer and a wrong one has not stated the key point.
 - If the reference says the document does not specify something, the response must say so too; a confident
   yes or no contradicts it."""

@@ -156,6 +156,8 @@ def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: boo
             return "a grader gave no answer"
         if "raise" in vs:
             return "raised by a grader"
+        if any(small[n][i]["verdict"] == "pass" and small[n][i].get("contradiction") for n in GRADERS):
+            return "a grader passed it but noted a contradiction"
         return None if len(set(vs)) == 1 else "graders disagreed"
     reasons = {q["id"]: why_escalated(q["id"]) for q in todo}
     up = [q for q in todo if reasons[q["id"]]]
@@ -185,7 +187,8 @@ def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: boo
         else:
             a = gs[next(iter(GRADERS))]
             row.update(accuracy=a["verdict"], decided_by="graders", why=" / ".join(f"{n}: {g.get('why', '')}" for n, g in gs.items()),
-                       contradiction=next((g.get("contradiction") for g in gs.values() if g.get("contradiction")), None))
+                       contradiction=next((g.get("contradiction") for g in gs.values() if g.get("contradiction")), None)
+                       if a["verdict"] == "fail" else None)
             covered = [all(g["covered"][k] for g in gs.values()) for k in range(len(kp))]     # both must say so
             row["coverage_disagreements"] = sum(len({g["covered"][k] for g in gs.values()}) > 1 for k in range(len(kp)))
         row["key_points"] = [{**k, "covered": covered[n] if covered else None,

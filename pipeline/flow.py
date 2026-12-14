@@ -24,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import copy
+import hashlib
 import json
 import math
 import os
@@ -541,15 +542,23 @@ class Flow:
             return
         self.set_stage("checking key points")
         log(f"key points: checking {len(todo)} questions")
-        out = self.run_batched("key_checker", todo, 8, lambda b: P.KEY_CHECKER.format(items="\n\n".join(json.dumps({
+        render = lambda b: P.KEY_CHECKER.format(items="\n\n".join(json.dumps({
             "id": it["id"], "question": it["question"], "answer": it["answer"], "key_points": self._tagged(it)},
-            ensure_ascii=False, indent=1) for it in b)), system=P.KEY_SYSTEM, valid=lambda r: bool(
-            isinstance(r.get("key_points"), list) and len(r["key_points"]) == len(self.items[r["id"]]["key_points"])
-            and set(r["key_points"]) <= {"required", "optional"}))
+            ensure_ascii=False, indent=1) for it in b))
+        valid = lambda r: bool(isinstance(r.get("key_points"), list) and len(r["key_points"]) == len(self.items[r["id"]]["key_points"])
+                               and set(r["key_points"]) <= {"required", "optional"})
+        # Two independent passes: one checker run alone changes its mind on roughly one question in six, so a
+        # marking is applied only when both passes agree; anything else goes to the arbiter. The second pass
+        # sees the questions in a different order and grouping, so it is a separate judgment.
+        second = sorted(todo, key=lambda it: hashlib.sha256(it["id"].encode()).hexdigest())
+        f1 = self.pool.submit(self.run_batched, "key_checker", todo, 8, render, P.KEY_SYSTEM, valid)
+        out2 = self.run_batched("key_checker", second, 7, lambda b: render(b) + "\n\n(This is an independent second check of these items.)",
+                                P.KEY_SYSTEM, valid)
+        out1 = f1.result()
         up = []
         for it in todo:
-            r = out.get(it["id"])
-            if not r:
+            rs = [r for r in (out1.get(it["id"]), out2.get(it["id"])) if r]
+            if not rs:
                 it["key_check_errors"] = it.get("key_check_errors", 0) + 1
                 if it["key_check_errors"] >= 2:
                     self._set_keys(it, it["key_points"], it["key_point_roles"], "unchecked", "the key point checker gave no answer twice")
@@ -557,14 +566,18 @@ class Flow:
                     self.bank.save(it)
                 continue
             old = it["key_point_roles"]
-            new = ["optional" if o == "required" and n == "optional" else o for o, n in zip(old, r["key_points"])]   # demote only
-            why, asked = str(r.get("why", "")), str(r.get("asked", ""))
-            if r.get("escalate") is True or "required" not in new:
+            news = [["optional" if o == "required" and n == "optional" else o for o, n in zip(old, r["key_points"])] for r in rs]   # demote only
+            whys, asked = [str(r.get("why", "")) for r in rs], str(rs[0].get("asked", ""))
+            reason = ("only one checker pass answered" if len(rs) < 2 else
+                      "a checker pass escalated" if any(r.get("escalate") is True for r in rs) else
+                      "the two checker passes disagreed" if news[0] != news[1] else
+                      "no required point would remain" if "required" not in news[0] else None)
+            if reason:
                 it["key_check"] = {"asked": asked}
-                up.append((it, f"checker ({'no required point would remain' if 'required' not in new else 'escalated'}): {why} "
-                               f"Checker's suggested marking: {r['key_points']}"))
+                up.append((it, f"checker ({reason}). " + " ".join(f"Pass {n + 1} suggested {r['key_points']}: {w}"
+                                                                   for n, (r, w) in enumerate(zip(rs, whys)))))
             else:
-                self._set_keys(it, it["key_points"], new, "checker", why, {"asked": asked})
+                self._set_keys(it, it["key_points"], news[0], "checker", whys[0], {"asked": asked})
         if up:
             log(f"key points: {len(up)} escalated to the arbiter")
             self.arbitrate(up, "checker")
