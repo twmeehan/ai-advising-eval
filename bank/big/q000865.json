@@ -1,0 +1,352 @@
+{
+ "question": "I’m an ECE PhD student earning the Machine Learning certificate. I’ve completed four three-credit courses that satisfy the certificate’s List A and B requirements. My combined GPA in those courses is exactly 3.0, with one C+. I’m already counting a different course with a C toward my PhD. Can the C+ course count toward the certificate and also be added to the coursework I’m counting toward the PhD?",
+ "answer": "The C+ course can count toward the certificate. Your four courses and combined 3.0 GPA meet its coursework criteria. You cannot also add the C+ course to the PhD coursework you’re counting, because the C already uses the PhD’s single allowance for a C or C+.",
+ "key_points": [
+  "The certificate's combined GPA minimum is 3.0, which the student meets.",
+  "The C+ course can count toward the certificate.",
+  "Only one C or C+ may count toward the PhD, so the C+ cannot be added while the C is counted."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "Machine Learning: 12 credits (equivalent to 4 courses)",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 53,
+   "quote": "The coursework for the machine learning certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+   "found_pages": [
+    53
+   ]
+  },
+  {
+   "page": 27,
+   "quote": "Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion.",
+   "found_pages": [
+    27
+   ]
+  }
+ ],
+ "sections": [
+  "5",
+  "8",
+  "Appendix D.2"
+ ],
+ "topic": "Certificate and PhD Grades",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "ECE PhD student pursuing a Machine Learning certificate",
+ "id": "q000865",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:35",
+ "source": {
+  "idea": {
+   "category": "Graduate certificate and academic standing",
+   "theme": "A Machine Learning certificate student has a C+ in one certificate course but a combined certificate GPA at the threshold, and also wants to use the C+ course toward a PhD that already includes a C.",
+   "tests": "Certificate eligibility uses a combined GPA of at least 3.0. Only one C or C+ may count toward the PhD degree.",
+   "bank_sim": 0.7838
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Machine Learning certificate student has a C+ in one certificate course but a combined certificate GPA at the threshol",
+   "at": "2026-12-13T19:27:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:29:07",
+   "version": {
+    "id": "q000865",
+    "question": "I’m an ECE PhD student earning the Machine Learning certificate. I’ve completed four three-credit courses that satisfy the certificate’s List A and B requirements. My combined GPA in those courses is exactly 3.0, with one C+. I’m already counting a different course with a C toward my PhD. Can the C+ course count toward the certificate and also be added to the coursework I’m counting toward the PhD?",
+    "answer": "The C+ course can count toward the certificate. Your approved course selection and combined 3.0 GPA meet its coursework criteria. You cannot also add the C+ course to the PhD coursework you’re counting because the C already uses the PhD’s single allowance for a C or C+.",
+    "key_points": [
+     "The certificate's combined GPA minimum is 3.0, which the student meets.",
+     "The C+ course can count toward the certificate.",
+     "Only one C or C+ may count toward the PhD, so the C+ cannot be added while the C is counted."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the machine learning certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "8",
+     "Appendix D.2"
+    ],
+    "topic": "Certificate and PhD Grades",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "ECE PhD student pursuing a Machine Learning certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000865",
+     "answer": "Certificate: probably yes. The Machine Learning certificate needs 12 credits (4 courses) with a minimum combined GPA of 3.0. A combined GPA of exactly 3.0 meets that minimum, and the handbook sets no per-course grade floor for certificates. PhD: no, do not add it. PhD students can count only one grade of C or C+ toward the degree, and you are already counting a C. A second C-range grade exceeds that limit and leads to probation. Any further such grade beyond the limit leads to a dismissal recommendation.",
+     "pages": [
+      25,
+      27,
+      29,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether one course may count toward both a certificate and a degree. It only says certificates can be pursued alongside a degree. The C+ has already been earned, and the 8.4 list puts PhD students on probation at 2 grades of C+ or below, so probation may be triggered regardless of which courses are counted. Section 8 says exceeding the limit brings probation and any further grade brings a dismissal recommendation. Section 8.4 says 3 such grades for a PhD student trigger a committee review. These do not line up cleanly. Check with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000865",
+     "my_answer": "The C+ course can count toward the certificate because the combined GPA meets the 3.0 minimum and no per-course grade floor is stated (p. 25). It cannot also be counted toward the PhD while the C is counted, because PhD students may count only one grade of C or C+ (p. 27).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'Your approved course selection' adds an approval the handbook does not describe for certificate course selection. The student only says the courses satisfy the List A/B requirements (pp. 25, 53)."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8.4 (p. 29) puts a PhD student on probation automatically for earning 2 grades of C+ or below, whichever grades are counted. The question asks only about counting, so this is outside scope and the answer's 'no' still holds.",
+      "The handbook does not say whether one course may count toward both a certificate and a degree. This does not change the answer, because the C+ is barred from the PhD by the one-C rule in any case."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, change 'Your approved course selection and combined 3.0 GPA meet its coursework criteria' to 'Your course selection meets the List A/B rules and your combined 3.0 GPA meets the certificate minimum.' Leave the rest unchanged."
+    },
+    "quality": {
+     "id": "q000865",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer says the student's 'approved course selection' meets certificate criteria, but the question never states that the courses were approved, and the handbook says nothing about certificate course approval. The word 'approved' is unsupported.",
+      "The item combines Section 5 (certificate GPA minimum of 3.0) with Section 8 (one C or C+ allowed for PhD students), which is a legitimate multi_hop.",
+      "Difficulty is closer to medium than hard, since the reasoning is two direct rules."
+     ],
+     "verdict": "revise",
+     "fix": "In the answer, replace 'Your approved course selection and combined 3.0 GPA meet its coursework criteria' with 'Your four courses and combined 3.0 GPA meet its coursework criteria.' Keep the rest. Change difficulty to medium.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced 'Your approved course selection' with wording that does not claim an approval the handbook never describes. Lowered difficulty to medium, since the answer applies two direct rules.",
+   "at": "2026-12-13T19:30:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:30:47",
+   "version": {
+    "id": "q000865",
+    "question": "I’m an ECE PhD student earning the Machine Learning certificate. I’ve completed four three-credit courses that satisfy the certificate’s List A and B requirements. My combined GPA in those courses is exactly 3.0, with one C+. I’m already counting a different course with a C toward my PhD. Can the C+ course count toward the certificate and also be added to the coursework I’m counting toward the PhD?",
+    "answer": "The C+ course can count toward the certificate. Your four courses and combined 3.0 GPA meet its coursework criteria. You cannot also add the C+ course to the PhD coursework you’re counting, because the C already uses the PhD’s single allowance for a C or C+.",
+    "key_points": [
+     "The certificate's combined GPA minimum is 3.0, which the student meets.",
+     "The C+ course can count toward the certificate.",
+     "Only one C or C+ may count toward the PhD, so the C+ cannot be added while the C is counted."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the machine learning certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "8",
+     "Appendix D.2"
+    ],
+    "topic": "Certificate and PhD Grades",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "ECE PhD student pursuing a Machine Learning certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000865",
+     "answer": "The C+ can count toward the certificate but should not be added to your PhD coursework. For the certificate, the requirement is four courses with a minimum combined GPA of 3.0. Exactly 3.0 meets it, and no per-course minimum grade is stated. For the PhD, only one grade of C or C+ may count toward the degree. You are already counting a C, so adding the C+ would exceed the limit and put you on academic probation. Also, accumulating 2 grades of C+ or below triggers probation for PhD students, and further grades beyond the limit lead to a dismissal recommendation. Talk to the Graduate Program Office before relying on this.",
+     "pages": [
+      25,
+      26,
+      27,
+      29,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether certificate courses may also be counted toward a degree, or whether a course used for a certificate is separate from the 'coursework counted toward the PhD'. It only says certificates can be pursued alongside degrees. The probation trigger on p.29 ('2 grades of C+ or below') may apply based on grades earned regardless of which program counts the course. Page 27 says 'C or C+' while p.29 says 'C+ or below'; these differ slightly in wording. Whether the C+ course is in List A or List B does not change the answer."
+    },
+    "fact_checker": {
+     "id": "q000865",
+     "my_answer": "Yes, the C+ course can count toward the ML certificate, since the requirement is four courses with a combined GPA of at least 3.0 and no per-course minimum is stated (p.25, p.53); no, it cannot also be added to your PhD coursework while the C is counted, because PhD students may count only one C or C+ (p.27).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Not required for this question: holding two grades of C+ or below automatically triggers PhD probation (p.29) regardless of which courses are counted. The answer does not deny this, so it is not misleading. The handbook is silent on double-counting certificate courses toward a degree, but the answer rests only on the C/C+ limit."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000865",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The item includes the necessary details: four three-credit courses, combined GPA of exactly 3.0, one C+, and an existing C counted toward the PhD. The handbook's 'maximum one C or C+ toward PhD' rule (Section 8) and the certificate GPA minimum (Section 5) support the answer.",
+      "The question packs two related sub-questions into one, which is acceptable. The answer does not address whether the certificate courses count toward PhD coursework, but the question does not ask that."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:30:47"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:34:16"
+  }
+ ],
+ "updated": "2026-12-13T19:34:16",
+ "reviews": {
+  "solver": {
+   "id": "q000865",
+   "answer": "The C+ can count toward the certificate but should not be added to your PhD coursework. For the certificate, the requirement is four courses with a minimum combined GPA of 3.0. Exactly 3.0 meets it, and no per-course minimum grade is stated. For the PhD, only one grade of C or C+ may count toward the degree. You are already counting a C, so adding the C+ would exceed the limit and put you on academic probation. Also, accumulating 2 grades of C+ or below triggers probation for PhD students, and further grades beyond the limit lead to a dismissal recommendation. Talk to the Graduate Program Office before relying on this.",
+   "pages": [
+    25,
+    26,
+    27,
+    29,
+    53
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether certificate courses may also be counted toward a degree, or whether a course used for a certificate is separate from the 'coursework counted toward the PhD'. It only says certificates can be pursued alongside degrees. The probation trigger on p.29 ('2 grades of C+ or below') may apply based on grades earned regardless of which program counts the course. Page 27 says 'C or C+' while p.29 says 'C+ or below'; these differ slightly in wording. Whether the C+ course is in List A or List B does not change the answer."
+  },
+  "fact_checker": {
+   "id": "q000865",
+   "my_answer": "Yes, the C+ course can count toward the ML certificate, since the requirement is four courses with a combined GPA of at least 3.0 and no per-course minimum is stated (p.25, p.53); no, it cannot also be added to your PhD coursework while the C is counted, because PhD students may count only one C or C+ (p.27).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Not required for this question: holding two grades of C+ or below automatically triggers PhD probation (p.29) regardless of which courses are counted. The answer does not deny this, so it is not misleading. The handbook is silent on double-counting certificate courses toward a degree, but the answer rests only on the C/C+ limit."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000865",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The item includes the necessary details: four three-credit courses, combined GPA of exactly 3.0, one C+, and an existing C counted toward the PhD. The handbook's 'maximum one C or C+ toward PhD' rule (Section 8) and the certificate GPA minimum (Section 5) support the answer.",
+    "The question packs two related sub-questions into one, which is acceptable. The answer does not address whether the certificate courses count toward PhD coursework, but the question does not ask that."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Graduate certificate and PhD grade limits",
+  "theme": "Whether a C+ course can count toward the Machine Learning certificate and also toward the PhD coursework.",
+  "tests": "Certificates require a combined GPA of at least 3.0. The ML certificate is 12 credits (4 courses), with List A/B limits. PhD students can count only one grade of C or C+ toward the degree.",
+  "skill": "combine two rules",
+  "text": "Graduate certificate and PhD grade limits. Whether a C+ course can count toward the Machine Learning certificate and also toward the PhD coursework. Tests: Certificates require a combined GPA of at least 3.0. The ML certificate is 12 credits (4 courses), with List A/B limits. PhD students can count only one grade of C or C+ toward the degree. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000865",
+  "my_answer": "The C+ course can count toward the certificate: the four courses meet the List A/B rules, and the combined GPA of exactly 3.0 meets the 3.0 minimum (pp.25, 53). Nothing restricts individual grades or double counting with a degree. It cannot also be counted toward the PhD while the C is counted, because PhD students may count only one grade of C or C+ (p.27). Separately, holding two grades of C+ or below automatically triggers PhD academic probation (p.29). The question does not ask about this.",
+  "pages": [
+   25,
+   27,
+   29,
+   53
+  ],
+  "problems": [
+   "The answer omits the automatic probation trigger from two C+/below grades (p.29). It is outside the question's scope and does not change the answer."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "question": "I'm a domestic thesis MS student in my final term and have finished all my coursework. I planned to register for just one research credit while I finish my thesis, but I still have two Incompletes from earlier research registrations. Both stayed on my record through the following semester, and my registration is now blocked. Can I use the final-term exception to register for that one credit while the block is active?",
+ "answer": "No. The final-term exception only lets students in their final term who have met all course requirements for their degree register for fewer than 9 credits. It does not lift the registration block, which stays in place until all outstanding IN grades are addressed.",
+ "key_points": [
+  "The final-term exception changes the credit-load requirement and cannot override the registration block.",
+  "All outstanding IN grades must be addressed before registration can resume."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "8.3"
+ ],
+ "topic": "Final-term registration block",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "domestic thesis MS student",
+ "id": "q000946",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:23",
+ "source": {
+  "idea": {
+   "category": "Incomplete grades and final-term registration",
+   "theme": "A domestic MS student with an active registration block from multiple Incompletes wants to use a final-term reduced load to enroll while the block is still in effect.",
+   "tests": "The Incomplete policy sets the condition for resuming registration after a block. The final-term exception concerns the number of credits required for full-time status.",
+   "bank_sim": 0.7897
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A domestic MS student with an active registration block from multiple Incompletes wants to use a final-term reduced load",
+   "at": "2026-12-13T19:30:23"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:32:28",
+   "version": {
+    "id": "q000946",
+    "question": "I'm a domestic thesis MS student and have finished all my coursework. I planned to register for just one research credit while I finish my thesis, but I still have two Incompletes from earlier research registrations. Both stayed on my record through the following semester, and my registration is now blocked. Can I use the final-term exception to register for that one credit while the block is active?",
+    "answer": "No. The final-term exception allows a load below 9 credits for students who have met their course requirements. The registration block stays in place until all outstanding IN grades are addressed.",
+    "key_points": [
+     "The final-term exception changes the credit-load requirement and cannot override the registration block.",
+     "All outstanding IN grades must be addressed before registration can resume."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.3"
+    ],
+    "topic": "Final-term registration block",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "domestic thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000946",
+     "answer": "No. The final-term exception lets a student who has met all course requirements register for fewer than 9 credits and still count as full-time. It does not lift a registration block. The block arises because students with more than one Incomplete get one semester to get down to one or none, and otherwise cannot register until all INs are addressed. You need to resolve the Incompletes (or have them converted to Permanent Incompletes through the Graduate Program Office) and get the block cleared. Until then you cannot register for the research credit. Thesis students on campus are expected to hold at least one research credit each term, so clearing this is urgent. Also, SGS will not let you graduate with INs, and the ECE program will not endorse your degree application if you have more than two PINs.",
+     "pages": [
+      28,
+      29,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether converting INs to PINs lifts the registration block, since the wording is 'until all IN grades are addressed'. It also does not say how INs from research registrations are resolved. The block relates to registration and the exception to the full-time credit load, so the exception does not cover this."
+    },
+    "fact_checker": {
+     "id": "q000946",
+     "my_answer": "No: the final-term exception only lets a student in their final term who has met all course requirements register for fewer than 9 credits; it does not lift the IN-related registration block, which stays until all IN grades are addressed.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference says the exception covers 'students who have met their course requirements'. The handbook (p.29) limits it to 'Students in their final term who have met all course requirements for their degree'. The reference drops the final-term condition, which makes the eligible group broader than the handbook allows."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, change 'for students who have met their course requirements' to 'for students in their final term who have met all course requirements for their degree'. No other changes are needed."
+    },
+    "quality": {
+     "id": "q000946",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer describes the final-term exception without its 'final term' condition, which is a precision gap in the reference answer.",
+      "The question does not say whether the student is in the final term, so the answer should note that the block applies regardless of that condition.",
+      "Key point 1 is an inference from the separate sections on the credit load and the registration block, and is reasonable."
+     ],
+     "verdict": "revise",
+     "fix": "In the answer, change 'for students who have met their course requirements' to 'for students in their final term who have met all course requirements', and add that the registration block applies regardless of whether this is the final term.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Question: the student now says this is their final term, so the final-term exception would otherwise apply on its face. This settles the reviewer's point about final-term status in the question itself rather than adding a caveat to the answer. Answer: restored the full condition, 'students in their final term who have met all course requirements for their degree', as the fact-checker aske",
+   "at": "2026-12-13T19:34:07"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:41",
+   "version": {
+    "id": "q000946",
+    "question": "I'm a domestic thesis MS student in my final term and have finished all my coursework. I planned to register for just one research credit while I finish my thesis, but I still have two Incompletes from earlier research registrations. Both stayed on my record through the following semester, and my registration is now blocked. Can I use the final-term exception to register for that one credit while the block is active?",
+    "answer": "No. The final-term exception only lets students in their final term who have met all course requirements for their degree register for fewer than 9 credits. It does not lift the registration block, which stays in place until all outstanding IN grades are addressed.",
+    "key_points": [
+     "The final-term exception changes the credit-load requirement and cannot override the registration block.",
+     "All outstanding IN grades must be addressed before registration can resume."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.3"
+    ],
+    "topic": "Final-term registration block",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "domestic thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000946",
+     "answer": "No, not safely. Having more than one Incomplete that is not reduced to one or none within a semester means you are prohibited from registering until the INs are addressed. The final-term exception only lets you register for fewer than 9 credits. It does not lift an Incomplete-based registration block. You must resolve the INs or request conversion to Permanent Incompletes through the ECE Graduate Program Office. Note that SGS will not let students with INs graduate, and the department won't endorse degree applications with more than two PINs.",
+     "pages": [
+      28,
+      29,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says whether the final-term exception overrides the IN block; this answer is an inference. It is also unclear whether converting to PINs counts as 'addressing' the INs for lifting the block. You should contact the Graduate Program Office. The one-research-credit rule for thesis students is on p.32."
+    },
+    "fact_checker": {
+     "id": "q000946",
+     "my_answer": "No: the final-term exception only allows a load below 9 credits; it does not lift the IN-based registration prohibition, which lasts until all IN grades are addressed.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000946",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The premise is consistent with the handbook: two IN grades persisted past one semester, which triggers the registration block until all IN grades are addressed. The answer follows the handbook text correctly."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:41"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000946",
+   "answer": "No, not safely. Having more than one Incomplete that is not reduced to one or none within a semester means you are prohibited from registering until the INs are addressed. The final-term exception only lets you register for fewer than 9 credits. It does not lift an Incomplete-based registration block. You must resolve the INs or request conversion to Permanent Incompletes through the ECE Graduate Program Office. Note that SGS will not let students with INs graduate, and the department won't endorse degree applications with more than two PINs.",
+   "pages": [
+    28,
+    29,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never says whether the final-term exception overrides the IN block; this answer is an inference. It is also unclear whether converting to PINs counts as 'addressing' the INs for lifting the block. You should contact the Graduate Program Office. The one-research-credit rule for thesis students is on p.32."
+  },
+  "fact_checker": {
+   "id": "q000946",
+   "my_answer": "No: the final-term exception only allows a load below 9 credits; it does not lift the IN-based registration prohibition, which lasts until all IN grades are addressed.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000946",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The premise is consistent with the handbook: two IN grades persisted past one semester, which triggers the registration block until all IN grades are addressed. The answer follows the handbook text correctly."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Registration blocks for Incomplete grades and final-term exception",
+  "theme": "Whether the final-term reduced-credit exception overrides a registration block caused by multiple IN grades.",
+  "tests": "Students with more than one IN grade get one semester to reduce the count to one or none, otherwise they are prohibited from registering until all INs are addressed. The final-term exception only allows students who have met all course requirements to register for fewer than 9 credits; it does not lift the block.",
+  "skill": "combine two rules, recognise exception does not apply",
+  "text": "Registration blocks for Incomplete grades and final-term exception. Whether the final-term reduced-credit exception overrides a registration block caused by multiple IN grades. Tests: Students with more than one IN grade get one semester to reduce the count to one or none, otherwise they are prohibited from registering until all INs are addressed. The final-term exception only allows students who have met all course requirements to register for fewer than 9 credits; it does not lift the block. Skill: combine two rules, recognise exception does not apply."
+ },
+ "audit": {
+  "id": "q000946",
+  "my_answer": "No. The final-term exception only lets a final-term student who has met all course requirements register for fewer than 9 credits. It is a credit-load rule. It does not lift the prohibition on registering for further courses, which applies when a student with more than one IN grade does not reduce the count to one or none within a semester. That prohibition stays until all IN grades are addressed. (SGS also will not let students with IN grades graduate.)",
+  "pages": [
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

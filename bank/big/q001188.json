@@ -1,0 +1,197 @@
+{
+ "question": "I defended my Rutgers ECE MS thesis, have a 3.62 cumulative GPA, and have a Rutgers ECE professor committed to advising my PhD. I still have one active Incomplete from last semester in an extra course outside my degree plan. Can I be approved to continue internally to the PhD while I'm still within the semester allowed to resolve it?",
+ "answer": "No. The internal route requires completion of the Rutgers ECE MS degree requirements, and SGS bars graduation with an active Incomplete. That bar applies even to an extra course and while the Incomplete is within its resolution window.",
+ "key_points": [
+  "Internal MS-to-PhD continuation requires completion of the Rutgers ECE MS degree requirements.",
+  "An active Incomplete blocks graduation even if it is in an extra course and the resolution window is open."
+ ],
+ "evidence": [
+  {
+   "page": 17,
+   "quote": "Students who have completed the ECE MS degree requirements at Rutgers and wish to continue to the ECE\nPhD program must have a minimum cumulative GPA of 3.5",
+   "found_pages": [
+    17
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "the School of Graduate Studies will not permit students with IN grades to graduate.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "3.8",
+  "8.2"
+ ],
+ "topic": "Continuation with an Incomplete",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "thesis MS student",
+ "id": "q001188",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "MS-to-PhD continuation and unresolved grades",
+   "theme": "A Rutgers ECE MS student who has finished the thesis and secured a PhD advisor wants to use the internal continuation route while an unrelated Incomplete is still active.",
+   "tests": "Internal continuation requires completed Rutgers ECE MS degree requirements, the stipulated cumulative GPA, and an advisor commitment. SGS does not allow graduation with an active Incomplete, even during its resolution window.",
+   "bank_sim": 0.8255
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Rutgers ECE MS student who has finished the thesis and secured a PhD advisor wants to use the internal continuation ro",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T23:43:50",
+   "version": {
+    "id": "q001188",
+    "question": "I defended my Rutgers ECE MS thesis, have a 3.62 cumulative GPA, and have a Rutgers ECE professor committed to advising my PhD. I still have one active Incomplete from last semester in an extra course outside my degree plan. Can I be approved to continue internally to the PhD while I'm still within the semester allowed to resolve it?",
+    "answer": "No. The internal route requires completion of the Rutgers ECE MS degree requirements, and SGS bars graduation with an active Incomplete. That bar applies even to an extra course and while the Incomplete is within its resolution window.",
+    "key_points": [
+     "Internal MS-to-PhD continuation requires completion of the Rutgers ECE MS degree requirements.",
+     "An active Incomplete blocks graduation even if it is in an extra course and the resolution window is open."
+    ],
+    "evidence": [
+     {
+      "page": 17,
+      "quote": "Students who have completed the ECE MS degree requirements at Rutgers and wish to continue to the ECE\nPhD program must have a minimum cumulative GPA of 3.5",
+      "found_pages": [
+       17
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "the School of Graduate Studies will not permit students with IN grades to graduate.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "3.8",
+     "8.2"
+    ],
+    "topic": "Continuation with an Incomplete",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001188",
+     "answer": "Probably yes. Section 3.8 requires a cumulative GPA of at least 3.5, a Rutgers ECE faculty member's commitment to advise, and a change of status form to the Graduate Program Office for approval. You meet the stated criteria (3.62, advisor committed), and the handbook does not make an Incomplete a bar to internal continuation. However, the Incomplete must be resolved within one semester or converted to a PIN. SGS will not let students with INs graduate, and INs make you ineligible for TA/GA/Fellowship support. So the MS conferral and funding could be affected, and approval of the change of status is at the Program Office's discretion.",
+     "pages": [
+      17,
+      28
+     ],
+     "confidence": "low",
+     "notes": "The handbook does not say whether an active IN blocks the MS-to-PhD change of status. Section 3.8 refers to students who have 'completed the ECE MS degree requirements', and an IN could prevent degree conferral. Confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q001188",
+     "my_answer": "The handbook does not settle this. §3.8 (p.17) requires having 'completed the ECE MS degree requirements', a 3.5 GPA, an advisor commitment and a change-of-status form. It does not say that an Incomplete in a course outside the degree plan defeats 'completed the degree requirements'. The SGS bar on INs (p.28) concerns graduation, not internal continuation.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [
+      "The reference treats 'completed the ECE MS degree requirements' (p.17) as if it meant 'eligible to graduate'. The SGS rule (p.28) only says students with IN grades will not be permitted to graduate. §3.8 does not require conferral, and an IN in an extra course outside the degree plan arguably leaves the degree requirements completed.",
+      "Key point 1 is stated correctly, but the inference that an IN in a non-degree course blocks continuation is not in the handbook."
+     ],
+     "missing_conditions_or_conflicts": [
+      "No handbook passage links Incomplete grades to MS-to-PhD change-of-status approval. The blind solver's opposite reading is defensible, so the item hinges on an interpretation the handbook does not resolve."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001188",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question combines the MS-to-PhD continuation rule (Section 3.8, which requires completed MS degree requirements) with the Incomplete-grade rule that blocks graduation (Section 8.2). Those come from different sections, so this is better labeled multi_hop than scenario.",
+      "The answer's extension of the graduation bar to 'an extra course' is a reasonable reading of 8.2's general language, since the handbook draws no distinction by course type."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference treats 'completed the ECE MS degree requirements' (p.17) as if it meant 'eligible to graduate'. The SGS rule (p.28) only says students with IN grades will not be permitted to graduate. §3.8 does not require conferral, and an IN in an extra course outside the degree plan arguably leaves the degree requirements completed.\", \"Key point 1 is stated correctly, but the inference that an ",
+   "at": "2026-12-13T23:43:50"
+  }
+ ],
+ "updated": "2026-12-13T23:43:50",
+ "reviews": {
+  "solver": {
+   "id": "q001188",
+   "answer": "Probably yes. Section 3.8 requires a cumulative GPA of at least 3.5, a Rutgers ECE faculty member's commitment to advise, and a change of status form to the Graduate Program Office for approval. You meet the stated criteria (3.62, advisor committed), and the handbook does not make an Incomplete a bar to internal continuation. However, the Incomplete must be resolved within one semester or converted to a PIN. SGS will not let students with INs graduate, and INs make you ineligible for TA/GA/Fellowship support. So the MS conferral and funding could be affected, and approval of the change of status is at the Program Office's discretion.",
+   "pages": [
+    17,
+    28
+   ],
+   "confidence": "low",
+   "notes": "The handbook does not say whether an active IN blocks the MS-to-PhD change of status. Section 3.8 refers to students who have 'completed the ECE MS degree requirements', and an IN could prevent degree conferral. Confirm with the Graduate Program Office."
+  },
+  "fact_checker": {
+   "id": "q001188",
+   "my_answer": "The handbook does not settle this. §3.8 (p.17) requires having 'completed the ECE MS degree requirements', a 3.5 GPA, an advisor commitment and a change-of-status form. It does not say that an Incomplete in a course outside the degree plan defeats 'completed the degree requirements'. The SGS bar on INs (p.28) concerns graduation, not internal continuation.",
+   "solver_agreement": "disagree",
+   "unsupported_or_wrong": [
+    "The reference treats 'completed the ECE MS degree requirements' (p.17) as if it meant 'eligible to graduate'. The SGS rule (p.28) only says students with IN grades will not be permitted to graduate. §3.8 does not require conferral, and an IN in an extra course outside the degree plan arguably leaves the degree requirements completed.",
+    "Key point 1 is stated correctly, but the inference that an IN in a non-degree course blocks continuation is not in the handbook."
+   ],
+   "missing_conditions_or_conflicts": [
+    "No handbook passage links Incomplete grades to MS-to-PhD change-of-status approval. The blind solver's opposite reading is defensible, so the item hinges on an interpretation the handbook does not resolve."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001188",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question combines the MS-to-PhD continuation rule (Section 3.8, which requires completed MS degree requirements) with the Incomplete-grade rule that blocks graduation (Section 8.2). Those come from different sections, so this is better labeled multi_hop than scenario.",
+    "The answer's extension of the graduation bar to 'an extra course' is a reasonable reading of 8.2's general language, since the handbook draws no distinction by course type."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "question": "The ECE office already announced my public MS thesis defense with my advisor and two other ECE graduate faculty members on the committee. A collaborator from another university is now available, and I'd like to add her as a formal fourth member without replacing anyone. Whose approval do I need, and is there a stated rule on whether the defense has to be announced again after the addition?",
+ "answer": "The ECE Graduate Director must approve the collaborator as the one additional non-program committee member. The handbook requires the ECE Graduate Office to announce the defense publicly, but it does not specify whether an approved addition requires a new announcement. Check with the ECE Graduate Program Office about the existing notice.",
+ "key_points": [
+  "The ECE Graduate Director must approve the additional non-program member.",
+  "The handbook does not specify whether adding a member requires a new announcement.",
+  "The ECE Graduate Program Office is the contact for the announcement question."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "One additional non-program member is permitted if appropriate but must be\napproved by the ECE Graduate Director.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "The thesis\ndefense must be announced by the ECE Graduate Office and is open to the public.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 2,
+   "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate Program Coordinator",
+   "found_pages": [
+    2
+   ]
+  }
+ ],
+ "sections": [
+  "3.3"
+ ],
+ "topic": "Thesis Committee Addition",
+ "question_type": "unanswerable",
+ "difficulty": "medium",
+ "persona": "MS thesis student",
+ "id": "q000954",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "MS thesis committee approval and defense announcement",
+   "theme": "An MS thesis student wants to invite a non-program collaborator as a voting fourth member after the defense has been announced and already has the three required ECE graduate faculty members.",
+   "tests": "One additional non-program thesis committee member is permitted with Graduate Director approval. Public announcement of the defense is a separate requirement.",
+   "bank_sim": 0.7983
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS thesis student wants to invite a non-program collaborator as a voting fourth member after the defense has been ann",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:32:28",
+   "version": {
+    "id": "q000954",
+    "question": "The ECE office already announced my public MS thesis defense with my advisor and two other ECE graduate faculty members on the committee. A collaborator from another university is now available, and I'd like to add her as a formal fourth member without replacing anyone. Whose approval do I need, and is there a stated rule on whether the defense has to be announced again after the addition?",
+    "answer": "The ECE Graduate Director must approve the collaborator as the one additional non-program committee member. The handbook requires the ECE Graduate Office to announce the defense publicly, but it does not specify whether an approved addition requires a new announcement. Check with the ECE Graduate Program Office about the existing notice.",
+    "key_points": [
+     "The ECE Graduate Director must approve the additional non-program member.",
+     "The handbook does not specify whether adding a member requires a new announcement.",
+     "The ECE Graduate Program Office is the contact for the announcement question."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "One additional non-program member is permitted if appropriate but must be\napproved by the ECE Graduate Director.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "The thesis\ndefense must be announced by the ECE Graduate Office and is open to the public.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 2,
+      "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate Program Coordinator",
+      "found_pages": [
+       2
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "Thesis Committee Addition",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000954",
+     "answer": "The ECE Graduate Director's approval. The committee needs at least three members, all members or associate members of the ECE graduate faculty, and the handbook permits one additional non-program member if appropriate, but only with the Graduate Director's approval. A collaborator from another university would count as that non-program member, since she is not ECE graduate faculty, so you can add her as a fourth member without replacing anyone. The handbook does not say whether the defense must be announced again after a member is added.",
+     "pages": [
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is silent on re-announcement after a committee change. It says only that the ECE Graduate Office announces the defense, that the defense must be scheduled 3 weeks ahead, and that the draft thesis goes to all committee members at least 3 weeks before. Ask the Graduate Office about re-announcing and about when she must receive the thesis draft. The page-12 rule says the Graduate Director alone makes substitutions in committee membership, and it does not explicitly cover adding a member beyond the non-program exception."
+    },
+    "fact_checker": {
+     "id": "q000954",
+     "my_answer": "The ECE Graduate Director must approve her as the one permitted additional non-program member (p. 12). The handbook does not say whether the defense must be announced again, so that question goes to the Graduate Program Office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000954",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The first part (ECE Graduate Director approves one additional non-program member) is supported by Section 3.3, and the second part (whether re-announcement is required) is genuinely not addressed, so the item correctly tests hallucination.",
+      "The reference answer directs the student to the ECE Graduate Program Office, which matches the handbook's guidance for questions not covered (page 2), so the pointer is valid."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:32:28"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Should key point 3 be required? I would drop it, or broaden it to 'directs the student to the Graduate Program Office/Coordinator or Graduate Director'. With that change the item passes.",
+   "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "final",
+   "why": "human review",
+   "at": "2026-12-13T19:50:55"
+  }
+ ],
+ "updated": "2026-12-13T19:50:55",
+ "reviews": {
+  "solver": {
+   "id": "q000954",
+   "answer": "The ECE Graduate Director's approval. The committee needs at least three members, all members or associate members of the ECE graduate faculty, and the handbook permits one additional non-program member if appropriate, but only with the Graduate Director's approval. A collaborator from another university would count as that non-program member, since she is not ECE graduate faculty, so you can add her as a fourth member without replacing anyone. The handbook does not say whether the defense must be announced again after a member is added.",
+   "pages": [
+    12
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is silent on re-announcement after a committee change. It says only that the ECE Graduate Office announces the defense, that the defense must be scheduled 3 weeks ahead, and that the draft thesis goes to all committee members at least 3 weeks before. Ask the Graduate Office about re-announcing and about when she must receive the thesis draft. The page-12 rule says the Graduate Director alone makes substitutions in committee membership, and it does not explicitly cover adding a member beyond the non-program exception."
+  },
+  "fact_checker": {
+   "id": "q000954",
+   "my_answer": "The ECE Graduate Director must approve her as the one permitted additional non-program member (p. 12). The handbook does not say whether the defense must be announced again, so that question goes to the Graduate Program Office.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000954",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The first part (ECE Graduate Director approves one additional non-program member) is supported by Section 3.3, and the second part (whether re-announcement is required) is genuinely not addressed, so the item correctly tests hallucination.",
+    "The reference answer directs the student to the ECE Graduate Program Office, which matches the handbook's guidance for questions not covered (page 2), so the pointer is valid."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "MS thesis committee composition and defense announcement",
+  "theme": "Approval needed to add an external fourth committee member and whether the handbook says the defense must be re-announced.",
+  "tests": "One additional non-program committee member is allowed with ECE Graduate Director approval; the ECE Graduate Office announces the defense publicly; the handbook is silent on re-announcement after adding a member; questions go to the Graduate Program Coordinator.",
+  "skill": "lookup plus recognise the document is silent",
+  "text": "MS thesis committee composition and defense announcement. Approval needed to add an external fourth committee member and whether the handbook says the defense must be re-announced. Tests: One additional non-program committee member is allowed with ECE Graduate Director approval; the ECE Graduate Office announces the defense publicly; the handbook is silent on re-announcement after adding a member; questions go to the Graduate Program Coordinator. Skill: lookup plus recognise the document is silent."
+ },
+ "audit": {
+  "id": "q000954",
+  "my_answer": "The ECE Graduate Director must approve the collaborator. One additional non-program member is permitted only with the Graduate Director's approval (p.12). The handbook requires the ECE Graduate Office to announce the defense and keep it open to the public, but it states no rule on re-announcing after a committee addition. Questions not covered by the handbook can go to the Graduate Program Coordinator or Graduate Director (p.2).",
+  "pages": [
+   2,
+   12
+  ],
+  "problems": [
+   "Key point 3 (the ECE Graduate Program Office is the contact) goes beyond what the question asks; the question only asks whether a stated rule exists. Page 2 also names both the Coordinator and the Graduate Director as contacts, so a correct answer that points to the Graduate Director could be marked down unfairly. The substance of key points 1 and 2 is correct."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Should key point 3 be required? I would drop it, or broaden it to 'directs the student to the Graduate Program Office/Coordinator or Graduate Director'. With that change the item passes."
+ },
+ "human": {
+  "decision": "approve",
+  "note": "",
+  "at": "2026-12-13T19:50:55"
+ }
+}

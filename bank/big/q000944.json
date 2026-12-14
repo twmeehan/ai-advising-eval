@@ -1,0 +1,306 @@
+{
+ "question": "I'm a PhD student with 12 Rutgers graduate credits, all A's. I want to transfer an A from an independent research course at my previous university taken for by-arrangement credit. It ended six years and two months before my planned request. The syllabus is gone, but my instructor wrote a letter covering the description, readings, topics, and grading. Is the course eligible now, and would the answer change if I'd taken it only five years ago?",
+ "answer": "No in either case. The instructor's letter can supply the missing syllabus information. However, the course is more than six years old, and research, independent study and other by-arrangement credits are non-transferable. At five years the age exclusion would no longer apply, but the credit-type exclusion still would.",
+ "key_points": [
+  "An instructor support letter can supply missing syllabus information.",
+  "The course is currently excluded because it was taken more than six years before the request.",
+  "By-arrangement independent research credit is non-transferable, so it is still ineligible at five years."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Additionally, research credits, lab\ncredits, independent study credits, and other such by-arrangement credits are non-transferable.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 27,
+   "quote": "If such syllabi are not available, support letters from the course instructors are required to\njustify the above information.",
+   "found_pages": [
+    27
+   ]
+  }
+ ],
+ "sections": [
+  "7"
+ ],
+ "topic": "Independent research transfer",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD transfer applicant",
+ "id": "q000944",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:23",
+ "source": {
+  "idea": {
+   "category": "Transfer eligibility and independent course exclusions",
+   "theme": "A PhD student seeks to transfer an old hybrid research seminar and obtains a strong instructor letter after discovering that the original syllabus is missing.",
+   "tests": "An instructor letter can supply missing syllabus information. The transfer rules independently exclude research and by-arrangement credits and courses older than six years.",
+   "bank_sim": 0.7873
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student seeks to transfer an old hybrid research seminar and obtains a strong instructor letter after discovering ",
+   "at": "2026-12-13T19:30:23"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:32:28",
+   "version": {
+    "id": "q000944",
+    "question": "I'm a PhD student with 12 Rutgers graduate credits, all A's. I want to transfer an A from a hybrid seminar at my previous university that awarded by-arrangement independent research credit. It ended six years and two months before my planned request. The syllabus is gone, but my instructor wrote a letter covering the description, readings, topics, and grading. Is the course eligible now, and would the answer change if I'd taken it only five years ago?",
+    "answer": "No in either case. The instructor's letter can supply the missing syllabus information, but the actual course is both more than six years old and classified as non-transferable by-arrangement independent research credit. At five years, the age exclusion would drop away and the credit-type exclusion would still apply.",
+    "key_points": [
+     "An instructor support letter can supply missing syllabus information.",
+     "The actual course is excluded because it was taken more than six years before the request.",
+     "By-arrangement independent research credit is ineligible even at five years."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Additionally, research credits, lab\ncredits, independent study credits, and other such by-arrangement credits are non-transferable.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "If such syllabi are not available, support letters from the course instructors are required to\njustify the above information.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "Independent research transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD transfer applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000944",
+     "answer": "No, the course is not eligible, for two independent reasons. First, any course taken more than six years before the transfer request is not considered, and yours is six years and two months old. Second, research, independent-study and other by-arrangement credits are non-transferable, so a course that awarded independent research credit fails on that basis. You do meet the basic prerequisite of 9 Rutgers graduate credits at B or higher. If the course were only five years old, the age limit would no longer apply. It would most likely still be ineligible because of the by-arrangement research credit. The letter in place of a syllabus would be acceptable support for the other requirements. PhD students can transfer up to 24 graduate credits in total.",
+     "pages": [
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The course is described as a hybrid seminar that awarded by-arrangement independent research credit. It is unclear whether the whole course or only part of it was by-arrangement. If a distinct, regularly graded seminar component existed, the five-year case could differ. The handbook excludes 'online' courses and says nothing explicit about hybrid ones."
+    },
+    "fact_checker": {
+     "id": "q000944",
+     "my_answer": "No: the course is more than six years old and is by-arrangement independent research credit, both of which are non-transferable; at five years the age bar is gone but the credit-type bar still applies, and the instructor letter is acceptable in place of the missing syllabus.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not address hybrid courses (p.26 excludes only online courses). This does not change the 'no' answer, because the by-arrangement exclusion applies in both scenarios."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000944",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "'Hybrid' is ambiguous: the handbook excludes online courses, and it does not define hybrid, so the reader cannot tell whether that exclusion also applies.",
+      "A 'seminar' that awarded by-arrangement independent research credit is an internally inconsistent course description.",
+      "The six-year age bar is a red herring for the 'now' question, which is fine, but the course-type issue should be unambiguous."
+     ],
+     "verdict": "revise",
+     "fix": "Replace 'a hybrid seminar at my previous university that awarded by-arrangement independent research credit' with 'an independent research course at my previous university taken for by-arrangement credit'. Keep the rest unchanged.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the reviewer's wording fix. The course is now 'an independent research course at my previous university taken for by-arrangement credit'. This removes the undefined 'hybrid' (and its possible online-course exclusion) and the inconsistent 'seminar' description. The rest of the question is unchanged. The answer now names the course type consistently. Re-checked against p.26–27: 12 R",
+   "at": "2026-12-13T19:34:07"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:41",
+   "version": {
+    "id": "q000944",
+    "question": "I'm a PhD student with 12 Rutgers graduate credits, all A's. I want to transfer an A from an independent research course at my previous university taken for by-arrangement credit. It ended six years and two months before my planned request. The syllabus is gone, but my instructor wrote a letter covering the description, readings, topics, and grading. Is the course eligible now, and would the answer change if I'd taken it only five years ago?",
+    "answer": "No in either case. The instructor's letter can supply the missing syllabus information. However, the course is more than six years old, and research, independent study and other by-arrangement credits are non-transferable. At five years the age exclusion would no longer apply, but the credit-type exclusion still would.",
+    "key_points": [
+     "An instructor support letter can supply missing syllabus information.",
+     "The course is currently excluded because it was taken more than six years before the request.",
+     "By-arrangement independent research credit is non-transferable, so it is still ineligible at five years."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Additionally, research credits, lab\ncredits, independent study credits, and other such by-arrangement credits are non-transferable.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "If such syllabi are not available, support letters from the course instructors are required to\njustify the above information.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "Independent research transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD transfer applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000944",
+     "answer": "No. The course is not eligible now, and it would not be eligible at five years either. The handbook says research, lab, independent-study and other by-arrangement credits are non-transferable, and that disqualifies this course whatever the date. Your Rutgers record meets the 9-graduate-credit, B-or-higher prerequisite, and PhD students can transfer up to 24 credits. The six-year age limit is also failed at 6 years 2 months, but the age limit is not the deciding issue. The instructor letter only substitutes for a missing syllabus on courses that are otherwise eligible.",
+     "pages": [
+      26,
+      27
+     ],
+     "confidence": "high",
+     "notes": "Two independent bars apply: the course type (independent study / by-arrangement) and the age (over six years). Changing the timing to five years removes only the age problem."
+    },
+    "fact_checker": {
+     "id": "q000944",
+     "my_answer": "No in both cases: independent-study, research and other by-arrangement credits are never transferable, and the course is also currently over the six-year age limit; at five years only the age bar would go away.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000944",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 2 says the course is excluded only because of the six-year age limit. The answer also (correctly) says the by-arrangement credit type is excluded, which is covered by key point 3. The key point is incomplete but not wrong.",
+      "The scenario has useful distractors (12 credits at B or above, which meets the 9-credit threshold) but is otherwise self-contained."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:41"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000944",
+   "answer": "No. The course is not eligible now, and it would not be eligible at five years either. The handbook says research, lab, independent-study and other by-arrangement credits are non-transferable, and that disqualifies this course whatever the date. Your Rutgers record meets the 9-graduate-credit, B-or-higher prerequisite, and PhD students can transfer up to 24 credits. The six-year age limit is also failed at 6 years 2 months, but the age limit is not the deciding issue. The instructor letter only substitutes for a missing syllabus on courses that are otherwise eligible.",
+   "pages": [
+    26,
+    27
+   ],
+   "confidence": "high",
+   "notes": "Two independent bars apply: the course type (independent study / by-arrangement) and the age (over six years). Changing the timing to five years removes only the age problem."
+  },
+  "fact_checker": {
+   "id": "q000944",
+   "my_answer": "No in both cases: independent-study, research and other by-arrangement credits are never transferable, and the course is also currently over the six-year age limit; at five years only the age bar would go away.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000944",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Key point 2 says the course is excluded only because of the six-year age limit. The answer also (correctly) says the by-arrangement credit type is excluded, which is covered by key point 3. The key point is incomplete but not wrong.",
+    "The scenario has useful distractors (12 credits at B or above, which meets the 9-credit threshold) but is otherwise self-contained."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Transfer credit eligibility",
+  "theme": "Whether an old by-arrangement independent research course from another university can be transferred, and whether a missing syllabus matters.",
+  "tests": "Courses taken more than six years before the transfer request are not considered. Research, lab, independent study and other by-arrangement credits are non-transferable. If syllabi are unavailable, instructor support letters can justify the required course information.",
+  "skill": "combine several rules to a case",
+  "text": "Transfer credit eligibility. Whether an old by-arrangement independent research course from another university can be transferred, and whether a missing syllabus matters. Tests: Courses taken more than six years before the transfer request are not considered. Research, lab, independent study and other by-arrangement credits are non-transferable. If syllabi are unavailable, instructor support letters can justify the required course information. Skill: combine several rules to a case."
+ },
+ "audit": {
+  "id": "q000944",
+  "my_answer": "No, the course is not eligible now, and it would still not be eligible at five years. You meet the threshold of 9 Rutgers graduate credits at B or higher, and an instructor support letter can stand in for the missing syllabus. But the course was taken more than six years before the request, so it is excluded on age. Separately, research, independent study and other by-arrangement credits are non-transferable. At five years the age bar would no longer apply, but the credit-type bar still would.",
+  "pages": [
+   26,
+   27
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

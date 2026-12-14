@@ -1,0 +1,244 @@
+{
+ "question": "I’m a Computer Engineering PhD student using the replacement option for one transferred qualifying core, in which I earned an A. At Rutgers, I earned A’s in my two qualifying cores, an A and a B in my two listed restricted electives, and a B+ in my listed restricted math elective. The courses are all equally weighted, with A = 4.0 and B = 3.0. What is my qualifying coursework GPA, and do I meet both grade requirements?",
+ "answer": "Your qualifying coursework GPA is 3.75, exactly the minimum, using the two Rutgers cores and the two restricted electives. The transferred A is excluded, and your B+ meets the separate mathematics requirement.",
+ "key_points": [
+  "The GPA uses the two Rutgers cores and two restricted electives.",
+  "The transferred core grade is excluded.",
+  "The calculated GPA is 3.75, which meets the threshold.",
+  "The B+ meets the separate mathematics grade requirement."
+ ],
+ "evidence": [
+  {
+   "page": 49,
+   "quote": "The combined GPA\nof the three Core and the Restricted Elective courses must be at least 3.75. Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+   "found_pages": [
+    49,
+    51
+   ]
+  },
+  {
+   "page": 49,
+   "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement. However, students can replace them with\nadditional Restricted Elective courses.",
+   "found_pages": [
+    49,
+    51
+   ]
+  },
+  {
+   "page": 49,
+   "quote": "A student with transfer credit for 1 Core course can take 2 Core courses, 2 Restricted Elective courses, and\n1 Restricted Mathematics Elective course.",
+   "found_pages": [
+    49,
+    51
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Out of these, four courses must be from the core and restricted elective lists, ensuring a combined\nminimum GPA of 3.75. Additionally, one course needs to be selected from the mathematics elective list\nwith a minimum grade of B+.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "Appendix C.7"
+ ],
+ "topic": "Qualifying GPA calculation",
+ "question_type": "numeric",
+ "difficulty": "hard",
+ "persona": "Computer Engineering PhD student",
+ "id": "q001243",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:44:06",
+ "source": {
+  "idea": {
+   "category": "Qualifying exam GPA and transfer replacements",
+   "theme": "A Computer Engineering student using the one-transferred-core provision wants to calculate the qualifying GPA using the two remaining courses labeled Core and the original transferred grade.",
+   "tests": "The transferred core cannot count toward qualifying. The replacement slate uses two Rutgers cores and two restricted electives for the four-course GPA, with a separate mathematics grade requirement.",
+   "bank_sim": 0.8344
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Computer Engineering student using the one-transferred-core provision wants to calculate the qualifying GPA using the ",
+   "at": "2026-12-13T23:44:06"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:46:56",
+   "version": {
+    "id": "q001243",
+    "question": "I’m a Computer Engineering PhD student using the replacement option for one transferred qualifying core, in which I earned an A. At Rutgers, I earned A’s in my two qualifying cores, an A and a B in my two listed restricted electives, and a B+ in my listed restricted math elective. The courses are all equally weighted, with A = 4.0 and B = 3.0. What is my qualifying coursework GPA, and do I meet both grade requirements?",
+    "answer": "Your qualifying coursework GPA is 3.75, exactly the minimum, using the two Rutgers cores and the two restricted electives. The transferred A is excluded, and your B+ meets the separate mathematics requirement.",
+    "key_points": [
+     "The GPA uses the two Rutgers cores and two restricted electives.",
+     "The transferred core grade is excluded.",
+     "The calculated GPA is 3.75, which meets the threshold.",
+     "The B+ meets the separate mathematics grade requirement."
+    ],
+    "evidence": [
+     {
+      "page": 49,
+      "quote": "The combined GPA\nof the three Core and the Restricted Elective courses must be at least 3.75. Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement. However, students can replace them with\nadditional Restricted Elective courses.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "A student with transfer credit for 1 Core course can take 2 Core courses, 2 Restricted Elective courses, and\n1 Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Out of these, four courses must be from the core and restricted elective lists, ensuring a combined\nminimum GPA of 3.75. Additionally, one course needs to be selected from the mathematics elective list\nwith a minimum grade of B+.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.7"
+    ],
+    "topic": "Qualifying GPA calculation",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "Computer Engineering PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001243",
+     "answer": "Your qualifying GPA is 3.75, and you meet both requirements. With a transferred core course, the transfer credit cannot count toward qualifying, so you take 2 Rutgers core courses, 2 restricted electives and 1 restricted math elective. The GPA covers the two cores (A, A) and the two restricted electives (A, B): (4+4+4+3)/4 = 3.75, which meets the 3.75 minimum. The B+ in the math elective meets the B+ minimum. The transferred A is not counted. Counting it would give 3.8, which would not change the outcome.",
+     "pages": [
+      19,
+      49
+     ],
+     "confidence": "high",
+     "notes": "The handbook says the 'three Core and the Restricted Elective courses' are combined. For the replacement option, the reasonable reading is the 2 cores plus 2 electives."
+    },
+    "fact_checker": {
+     "id": "q001243",
+     "my_answer": "Using the 1-core-transfer replacement option (2 Rutgers cores, 2 restricted electives, 1 math elective), the qualifying GPA is (4+4+4+3)/4 = 3.75, which meets the 3.75 minimum, and the B+ meets the math elective's B+ minimum; the transferred A is excluded.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "C.7 (p.49) describes the GPA as 'the three Core and the Restricted Elective courses' without restating it for the replacement option. Section 4.1 (p.19) says the GPA covers the four core and restricted-elective courses, so the 2-core + 2-elective reading is well supported. The item is not materially ambiguous."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001243",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The scenario is somewhat contrived, but the transfer-credit rule and the 3.75 combined GPA threshold are both stated in the Computer Engineering qualifying-exam section, so the item tests real handbook reasoning.",
+      "Using the replacement rule, the GPA covers two Rutgers cores and two restricted electives (4.0, 4.0, 4.0, 3.0 gives 3.75), which matches the reference answer. The B+ check against the math requirement is consistent with the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:46:56"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001243",
+   "answer": "Your qualifying GPA is 3.75, and you meet both requirements. With a transferred core course, the transfer credit cannot count toward qualifying, so you take 2 Rutgers core courses, 2 restricted electives and 1 restricted math elective. The GPA covers the two cores (A, A) and the two restricted electives (A, B): (4+4+4+3)/4 = 3.75, which meets the 3.75 minimum. The B+ in the math elective meets the B+ minimum. The transferred A is not counted. Counting it would give 3.8, which would not change the outcome.",
+   "pages": [
+    19,
+    49
+   ],
+   "confidence": "high",
+   "notes": "The handbook says the 'three Core and the Restricted Elective courses' are combined. For the replacement option, the reasonable reading is the 2 cores plus 2 electives."
+  },
+  "fact_checker": {
+   "id": "q001243",
+   "my_answer": "Using the 1-core-transfer replacement option (2 Rutgers cores, 2 restricted electives, 1 math elective), the qualifying GPA is (4+4+4+3)/4 = 3.75, which meets the 3.75 minimum, and the B+ meets the math elective's B+ minimum; the transferred A is excluded.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "C.7 (p.49) describes the GPA as 'the three Core and the Restricted Elective courses' without restating it for the replacement option. Section 4.1 (p.19) says the GPA covers the four core and restricted-elective courses, so the 2-core + 2-elective reading is well supported. The item is not materially ambiguous."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001243",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "The scenario is somewhat contrived, but the transfer-credit rule and the 3.75 combined GPA threshold are both stated in the Computer Engineering qualifying-exam section, so the item tests real handbook reasoning.",
+    "Using the replacement rule, the GPA covers two Rutgers cores and two restricted electives (4.0, 4.0, 4.0, 3.0 gives 3.75), which matches the reference answer. The B+ check against the math requirement is consistent with the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Computer Engineering PhD qualifying coursework GPA",
+  "theme": "Computing the qualifying coursework GPA when transfer credit for one core course is replaced, and checking both the GPA and math-elective grade thresholds.",
+  "tests": "The qualifying coursework option uses three Core and Restricted Elective courses (four courses total counting core and restricted electives) with a combined GPA of at least 3.75, plus a B+ or higher in the Restricted Mathematics Elective. Transfer credit for a core course cannot count toward the qualifying requirement; the student takes 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective course instead. Transferred grades are excluded from the GPA.",
+  "skill": "combine rules and compute a GPA",
+  "text": "Computer Engineering PhD qualifying coursework GPA. Computing the qualifying coursework GPA when transfer credit for one core course is replaced, and checking both the GPA and math-elective grade thresholds. Tests: The qualifying coursework option uses three Core and Restricted Elective courses (four courses total counting core and restricted electives) with a combined GPA of at least 3.75, plus a B+ or higher in the Restricted Mathematics Elective. Transfer credit for a core course cannot count toward the qualifying requirement; the student takes 2 Core, 2 Restricted Elective, and 1 Restricted Mathematics Elective course instead. Transferred grades are excluded from the GPA. Skill: combine rules and compute a GPA."
+ },
+ "audit": {
+  "id": "q001243",
+  "my_answer": "Using the Computer Engineering replacement option for one transferred core, you take 2 Core courses, 2 Restricted Electives and 1 Restricted Mathematics Elective at Rutgers. The transferred A cannot count toward the Qualifying Exam requirement. The GPA of the four Rutgers core/restricted-elective courses is (4+4+4+3)/4 = 3.75, which meets the 3.75 minimum. The B+ in the restricted math elective meets the separate B+ requirement. Both requirements are met.",
+  "pages": [
+   19,
+   49
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

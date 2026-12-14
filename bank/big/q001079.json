@@ -1,0 +1,220 @@
+{
+ "question": "I need a semester away from coursework to help a family member recover from surgery. I already have an official full-time GA appointment for that term. If my Matriculation Continued application is approved and the appointment stays in effect, can Matriculation Continued be my only registration? If I need a separate appointment entry, how many credits is it?",
+ "answer": "No. Matriculation Continued can maintain your enrollment during the break, and the official full-time GA appointment still requires a separate registration for 6 credits using the E prefix.",
+ "key_points": [
+  "Matriculation Continued alone does not satisfy the GA registration requirement.",
+  "Register for the full-time GA appointment for 6 credits.",
+  "Use the E credit prefix."
+ ],
+ "evidence": [
+  {
+   "page": 31,
+   "quote": "In such instances, the “Matriculation Continued” status provides a way for students to maintain their enrollment.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.1",
+  "12.3"
+ ],
+ "topic": "GA Registration During Leave",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "graduate student with a GA appointment",
+ "id": "q001079",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Assistantship registration and temporary leave",
+   "theme": "Whether Matriculation Continued can serve as the only registration for a student taking a temporary break who still holds an official GA appointment that term.",
+   "tests": "Matriculation Continued maintains enrollment during an approved hiatus, and appointment holders must register separately for their assistantship using the E prefix.",
+   "bank_sim": 0.8013
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether Matriculation Continued can serve as the only registration for a student taking a temporary break who still hold",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:39:56",
+   "version": {
+    "id": "q001079",
+    "question": "I need a semester away from coursework to help a family member recover from surgery. I already have an official full-time GA appointment for that term. If my Matriculation Continued application is approved and the appointment stays in effect, can Matriculation Continued be my only registration? If I need a separate appointment entry, how many credits is it?",
+    "answer": "No. Matriculation Continued can maintain your enrollment during the break, and the official full-time GA appointment still requires a separate registration for 6 credits using the E prefix.",
+    "key_points": [
+     "Matriculation Continued alone does not satisfy the GA registration requirement.",
+     "Register for the full-time GA appointment for 6 credits.",
+     "Use the E credit prefix."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "In such instances, the “Matriculation Continued” status provides a way for students to maintain their enrollment.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.1",
+     "12.3"
+    ],
+    "topic": "GA Registration During Leave",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "graduate student with a GA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001079",
+     "answer": "No, Matriculation Continued alone is not the way to go. It is for students taking a hiatus, but a student holding a TA/GA position must register for the assistantship using the 'E' prefix course: GAs register for 16:332:866 (full time), and full-time TA/GA positions require 6 credits per term. Neglecting to register may jeopardize the appointment renewal. So you would need the separate 16:332:866 entry at 6 credits.",
+     "pages": [
+      31,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether Matriculation Continued is compatible with holding an active assistantship, or whether it can be the sole registration. The conclusion comes from the assistantship registration rule. Also, 'official full-time GA appointment' implies 866 (full time), 6 credits.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q001079",
+     "my_answer": "No. Matriculation Continued can maintain your enrollment, but anyone holding a GA position must also register for the appointment with the 'E' credit prefix, and a full-time GA requires 6 credits per term.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001079",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer's first sentence asserts that Matriculation Continued can keep enrollment for this student. The handbook does not address whether a GA appointee may use the status. The question presupposes approval, so this is minor.",
+      "The answer combines two Section 12 subsections (12.1 and 12.3), so the difficulty is somewhat above easy."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:39:56"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Decide whether the stipulated premise (on Matriculation Continued yet holding a full-time GA) is acceptable, given that p.30 says GAs are for full-time students and p.28 defines full-time as 9 credits. If the premise is acceptable, the item is correct as written. I would lean toward discarding it, or adding a key point noting the full-time-status conflict.",
+   "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "rejected",
+   "why": "human review",
+   "at": "2026-12-13T23:44:39"
+  }
+ ],
+ "updated": "2026-12-13T23:44:39",
+ "reviews": {
+  "solver": {
+   "id": "q001079",
+   "answer": "No, Matriculation Continued alone is not the way to go. It is for students taking a hiatus, but a student holding a TA/GA position must register for the assistantship using the 'E' prefix course: GAs register for 16:332:866 (full time), and full-time TA/GA positions require 6 credits per term. Neglecting to register may jeopardize the appointment renewal. So you would need the separate 16:332:866 entry at 6 credits.",
+   "pages": [
+    31,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether Matriculation Continued is compatible with holding an active assistantship, or whether it can be the sole registration. The conclusion comes from the assistantship registration rule. Also, 'official full-time GA appointment' implies 866 (full time), 6 credits.",
+   "pages_note": ""
+  },
+  "fact_checker": {
+   "id": "q001079",
+   "my_answer": "No. Matriculation Continued can maintain your enrollment, but anyone holding a GA position must also register for the appointment with the 'E' credit prefix, and a full-time GA requires 6 credits per term.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001079",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer's first sentence asserts that Matriculation Continued can keep enrollment for this student. The handbook does not address whether a GA appointee may use the status. The question presupposes approval, so this is minor.",
+    "The answer combines two Section 12 subsections (12.1 and 12.3), so the difficulty is somewhat above easy."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Matriculation Continued and assistantship registration",
+  "theme": "Whether Matriculation Continued can be the sole registration for a student with a full-time GA appointment, and how the appointment is registered.",
+  "tests": "Matriculation Continued maintains enrollment during a break; TA/GA appointments must be registered with the E credit prefix; full-time TA/GA positions require 6 credits per term.",
+  "skill": "combine two rules",
+  "text": "Matriculation Continued and assistantship registration. Whether Matriculation Continued can be the sole registration for a student with a full-time GA appointment, and how the appointment is registered. Tests: Matriculation Continued maintains enrollment during a break; TA/GA appointments must be registered with the E credit prefix; full-time TA/GA positions require 6 credits per term. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001079",
+  "my_answer": "Under p.32, anyone holding a full-time GA must register for the appointment with the E prefix for 6 credits per term, so Matriculation Continued alone would not cover it. However, p.30 says GAs are available to full-time graduate students. Full-time means 9 credits (p.28), and GA codes count toward that. A student stepping away under Matriculation Continued with only a 6-credit GA registration would not be full-time. That casts doubt on whether the scenario (Matriculation Continued plus a continuing full-time GA) is coherent under the handbook.",
+  "pages": [
+   30,
+   31,
+   32,
+   28
+  ],
+  "problems": [
+   "The question stipulates the GA 'stays in effect' while the student is on Matriculation Continued. The handbook restricts GAs to full-time students (p.30), and 6 E-credits does not meet the 9-credit full-time definition (p.28). A careful expert would likely flag this conflict rather than simply answer 'register 6 E credits'.",
+   "The reference's literal claims (6 credits, E prefix, Matriculation Continued alone is insufficient) are supported by p.32."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Decide whether the stipulated premise (on Matriculation Continued yet holding a full-time GA) is acceptable, given that p.30 says GAs are for full-time students and p.28 defines full-time as 9 credits. If the premise is acceptable, the item is correct as written. I would lean toward discarding it, or adding a key point noting the full-time-status conflict."
+ },
+ "human": {
+  "decision": "reject",
+  "note": "",
+  "at": "2026-12-13T23:44:39"
+ }
+}

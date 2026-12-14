@@ -1,0 +1,228 @@
+{
+ "question": "I'm in the MS phase of the combined BS/MS program and chose the thesis track. A 3-credit senior lab where I built my prototype shows up as unused in Degree Navigator. My thesis will build on that prototype, and I haven't registered for any graduate research credits yet. Can I transfer the lab toward the thesis research requirement so that I only have to take three research credits now?",
+ "answer": "No. Unused undergraduate lab credits are ineligible for BS/MS transfer because only lecture-based courses qualify. You still need all 6 graduate thesis research credits through 16:332:701 and 16:332:702.",
+ "key_points": [
+  "An unused undergraduate lab is ineligible for BS/MS transfer.",
+  "The student still needs all 6 credits of graduate thesis research."
+ ],
+ "evidence": [
+  {
+   "page": 57,
+   "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars,\ndesign-centric courses (like capstone design), independent studies, internships, and similar formats are\nnot considered.",
+   "found_pages": [
+    57
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "o Thesis option: 24 credits of coursework, 6 credits of Research in ECE, plus the master’s thesis.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "the 6\ncredits of thesis work from 16:332:701 and 16:332:702",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "3.4 Special Provisions for BS/MS Combined Program",
+  "Appendix F.1"
+ ],
+ "topic": "BS/MS Thesis Research Credits",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "combined BS/MS thesis student",
+ "id": "q000957",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "BS/MS transfer credit and MS thesis research",
+   "theme": "An accelerated student with unused undergraduate laboratory credits wants to apply them to the six thesis research credits because the lab work will become part of the thesis.",
+   "tests": "The MS thesis option requires graduate thesis research credits. Appendix F limits unused undergraduate transfers to eligible lecture courses.",
+   "bank_sim": 0.8014
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An accelerated student with unused undergraduate laboratory credits wants to apply them to the six thesis research credi",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:32:47",
+   "version": {
+    "id": "q000957",
+    "question": "I'm in the MS phase of the combined BS/MS program and chose the thesis track. A 3-credit senior lab where I built my prototype shows up as unused in Degree Navigator. My thesis will build on that prototype, and I haven't registered for any graduate research credits yet. Can I transfer the lab toward the thesis research requirement so that I only have to take three research credits now?",
+    "answer": "No. Unused undergraduate lab credits are ineligible for BS/MS transfer because only lecture-based courses qualify. You still need all 6 graduate thesis research credits through 16:332:701 and 16:332:702.",
+    "key_points": [
+     "An unused undergraduate lab is ineligible for BS/MS transfer.",
+     "The student still needs all 6 credits of graduate thesis research."
+    ],
+    "evidence": [
+     {
+      "page": 57,
+      "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars,\ndesign-centric courses (like capstone design), independent studies, internships, and similar formats are\nnot considered.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "o Thesis option: 24 credits of coursework, 6 credits of Research in ECE, plus the master’s thesis.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "the 6\ncredits of thesis work from 16:332:701 and 16:332:702",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.4 Special Provisions for BS/MS Combined Program",
+     "Appendix F.1"
+    ],
+    "topic": "BS/MS Thesis Research Credits",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "combined BS/MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000957",
+     "answer": "No. The lab can't be transferred as thesis research credit, and it probably can't be transferred at all. Appendix F says only lecture-based undergraduate courses transfer, and labs, design-centric courses, independent studies and similar formats are excluded. Separately, the Section 7 general policy says research, lab, independent-study and other by-arrangement credits are non-transferable. The thesis option requires 24 credits of coursework plus 6 credits of research (16:332:701/702), so you would still need to register for all 6 research credits. You also must complete at least 9 graduate course credits after becoming an MS student.",
+     "pages": [
+      10,
+      13,
+      14,
+      26,
+      57,
+      12
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't say whether a lab might count as a general elective with special approval. It says lab courses are not eligible for transfer, so the answer is no even if it appears unused in Degree Navigator. The Graduate Director can confirm for edge cases."
+    },
+    "fact_checker": {
+     "id": "q000957",
+     "my_answer": "No. Labs are not eligible for BS/MS undergraduate credit transfer (p.57, and lab credits are non-transferable per p.26), so all 6 thesis research credits in 16:332:701/702 are still required (pp.12-13).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The question_type 'direct' is arguably mislabeled, since this is a scenario. This is a metadata issue only."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000957",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Labeled 'direct', but it applies the Appendix F.1 lecture-only rule and the research-credit requirement to a specific situation, so it is a scenario."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:32:47"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000957",
+   "answer": "No. The lab can't be transferred as thesis research credit, and it probably can't be transferred at all. Appendix F says only lecture-based undergraduate courses transfer, and labs, design-centric courses, independent studies and similar formats are excluded. Separately, the Section 7 general policy says research, lab, independent-study and other by-arrangement credits are non-transferable. The thesis option requires 24 credits of coursework plus 6 credits of research (16:332:701/702), so you would still need to register for all 6 research credits. You also must complete at least 9 graduate course credits after becoming an MS student.",
+   "pages": [
+    10,
+    13,
+    14,
+    26,
+    57,
+    12
+   ],
+   "confidence": "high",
+   "notes": "The handbook doesn't say whether a lab might count as a general elective with special approval. It says lab courses are not eligible for transfer, so the answer is no even if it appears unused in Degree Navigator. The Graduate Director can confirm for edge cases."
+  },
+  "fact_checker": {
+   "id": "q000957",
+   "my_answer": "No. Labs are not eligible for BS/MS undergraduate credit transfer (p.57, and lab credits are non-transferable per p.26), so all 6 thesis research credits in 16:332:701/702 are still required (pp.12-13).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [
+    "The question_type 'direct' is arguably mislabeled, since this is a scenario. This is a metadata issue only."
+   ],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000957",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Labeled 'direct', but it applies the Appendix F.1 lecture-only rule and the research-credit requirement to a specific situation, so it is a scenario."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS combined program transfer eligibility and thesis research credits",
+  "theme": "Whether an undergraduate lab can be transferred to satisfy thesis research credits in the BS/MS program.",
+  "tests": "Only lecture-based courses are eligible for BS/MS transfer; labs, seminars, design courses, independent studies and internships are excluded; thesis option requires 6 credits of research (16:332:701 and 702) plus 24 coursework credits.",
+  "skill": "apply a rule to a case",
+  "text": "BS/MS combined program transfer eligibility and thesis research credits. Whether an undergraduate lab can be transferred to satisfy thesis research credits in the BS/MS program. Tests: Only lecture-based courses are eligible for BS/MS transfer; labs, seminars, design courses, independent studies and internships are excluded; thesis option requires 6 credits of research (16:332:701 and 702) plus 24 coursework credits. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000957",
+  "my_answer": "No. BS/MS transfer of unused undergraduate credits is limited to lecture-based courses; labs are excluded (p.57), and lab credits are non-transferable in general (p.26). Transferred credits would also count as coursework, not thesis research. The student still needs the full 6 research credits (16:332:701/702) for the thesis option (pp.12-13).",
+  "pages": [
+   12,
+   13,
+   26,
+   57
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

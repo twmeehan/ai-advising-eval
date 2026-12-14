@@ -1,0 +1,265 @@
+{
+ "question": "I took two semesters off from my Rutgers ECE MS for family reasons and never registered or filed any leave paperwork during that time. Do I need to file anything before I come back to classes?",
+ "answer": "Yes. Because you missed two semesters of registration, you must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval.",
+ "key_points": [
+  "The student must file an Application for Readmission.",
+  "The application is submitted to the ECE Graduate Program Office for approval."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.2"
+ ],
+ "topic": "Readmission after missed semesters",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student returning after unregistered absence",
+ "id": "q000971",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Return from an approved enrollment break",
+   "theme": "An MS student spends two terms registered under approved Matriculation Continued status and wants to know whether returning to active coursework uses the same readmission process as two missed registrations.",
+   "tests": "Matriculation Continued maintains enrollment. The readmission process applies to students who missed one or two semesters of registration.",
+   "bank_sim": 0.8166
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student spends two terms registered under approved Matriculation Continued status and wants to know whether return",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:32:46",
+   "version": {
+    "id": "q000971",
+    "question": "I took two semesters away from MS coursework to care for my dad. The ECE office approved Matriculation Continued, and my record shows I registered under that status both semesters. Do I need to file an Application for Readmission before I return to classes?",
+    "answer": "No. Your Matriculation Continued registrations maintained your enrollment. The Application for Readmission applies when a student misses one or two semesters of registration.",
+    "key_points": [
+     "Matriculation Continued preserves enrollment.",
+     "The Application for Readmission is unnecessary because the student registered in both terms."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "In such instances, the “Matriculation\nContinued” status provides a way for students to maintain their enrollment.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.1",
+     "12.2"
+    ],
+    "topic": "Enrollment after approved leave",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "MS student returning from approved leave"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000971",
+     "answer": "Probably not. The Application for Readmission is for a student who has missed one or two semesters of registration. You registered under approved Matriculation Continued status both semesters, so you were not unregistered. Matriculation Continued is the mechanism for maintaining enrollment. Confirm with the Graduate Program Office that your return doesn't need any extra step.",
+     "pages": [
+      31,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never states outright that Matriculation Continued counts as registration for readmission purposes, and it doesn't give a maximum duration for the status. It describes the status as ordinarily for a brief hiatus. The answer is an inference from the wording."
+    },
+    "fact_checker": {
+     "id": "q000971",
+     "my_answer": "No. Your approved Matriculation Continued registrations maintained your enrollment, and the Application for Readmission is only for students who missed one or two semesters of registration.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not say outright that Matriculation Continued counts as registration for readmission purposes. However, p.31 says the status lets students 'maintain their enrollment', and the asker states they registered under it both terms. The answer is a direct reading, not a risky inference. The solver's hedge is only caution. Two semesters is consistent with the 'brief hiatus' language on p.31."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000971",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "The question states the outcome that determines the answer ('my record shows I registered under that status both semesters'), so it is nearly leading and tests little beyond reading the premise.",
+      "It is labeled 'direct' but requires applying the readmission rule (one or two missed semesters) to a concrete situation, which makes it a scenario.",
+      "The answer relies on the inference that Matriculation Continued counts as enrollment, which the handbook does not state verbatim."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the scenario so the student did not register and did not file for Matriculation Continued for two consecutive semesters, e.g., 'I took two semesters off from my MS for family reasons and did not register or file any leave paperwork. Do I need to file anything before returning?' Reference answer: 'Yes. Missing one or two semesters of registration requires an Application for Readmission, submitted to the ECE Graduate Program Office.' Change question_type to 'scenario' and difficulty to 'easy'.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per the reviewer, the scenario now describes a student who neither registered nor filed Matriculation Continued for two semesters. This removes the leading premise and the reliance on the unstated inference that Matriculation Continued counts as registration. The answer, key points and evidence now apply the Section 12.2 readmission rule directly. The type is now 'scenario'.",
+   "at": "2026-12-13T19:33:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:21",
+   "version": {
+    "id": "q000971",
+    "question": "I took two semesters off from my Rutgers ECE MS for family reasons and never registered or filed any leave paperwork during that time. Do I need to file anything before I come back to classes?",
+    "answer": "Yes. Because you missed two semesters of registration, you must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval.",
+    "key_points": [
+     "The student must file an Application for Readmission.",
+     "The application is submitted to the ECE Graduate Program Office for approval."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.2"
+    ],
+    "topic": "Readmission after missed semesters",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student returning after unregistered absence"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000971",
+     "answer": "Yes. Having missed one or two semesters of registration, you must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval before returning. If you had missed more than two semesters, the Office couldn't reinstate you and you would need a new application through the Graduate Admissions Office. The Matriculation Continued form is the leave mechanism, but the handbook doesn't say it can be filed retroactively.",
+     "pages": [
+      31,
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't say whether summer or intersession counts as a 'semester' for this rule. It also doesn't say whether a student who never filed Matriculation Continued can request it after the fact. Confirm with the Graduate Program Office that your gap is exactly two semesters, since a third missed semester would require a new application."
+    },
+    "fact_checker": {
+     "id": "q000971",
+     "my_answer": "Yes. Having missed two semesters of registration, the student must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000971",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Mostly a direct lookup of the readmission rule dressed as a scenario. The two-semester gap is clearly within the 'one or two semesters' rule, so the answer is correct and unambiguous."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000971",
+   "answer": "Yes. Having missed one or two semesters of registration, you must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval before returning. If you had missed more than two semesters, the Office couldn't reinstate you and you would need a new application through the Graduate Admissions Office. The Matriculation Continued form is the leave mechanism, but the handbook doesn't say it can be filed retroactively.",
+   "pages": [
+    31,
+    32
+   ],
+   "confidence": "high",
+   "notes": "The handbook doesn't say whether summer or intersession counts as a 'semester' for this rule. It also doesn't say whether a student who never filed Matriculation Continued can request it after the fact. Confirm with the Graduate Program Office that your gap is exactly two semesters, since a third missed semester would require a new application."
+  },
+  "fact_checker": {
+   "id": "q000971",
+   "my_answer": "Yes. Having missed two semesters of registration, the student must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000971",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Mostly a direct lookup of the readmission rule dressed as a scenario. The two-semester gap is clearly within the 'one or two semesters' rule, so the answer is correct and unambiguous."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Readmission after lapse in registration",
+  "theme": "What must be filed when returning after missing two semesters without leave.",
+  "tests": "A student who has missed one or two semesters of registration must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval.",
+  "skill": "single fact lookup",
+  "text": "Readmission after lapse in registration. What must be filed when returning after missing two semesters without leave. Tests: A student who has missed one or two semesters of registration must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000971",
+  "my_answer": "Yes. A student who has missed one or two semesters of registration must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval. Missing more than two semesters would instead require a new Application for Admission.",
+  "pages": [
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

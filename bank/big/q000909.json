@@ -1,0 +1,313 @@
+{
+ "question": "My transfer of three unused undergraduate credits from the Rutgers lecture course 332:443 Machine Learning for Engineers was approved for my non-thesis BS/MS. Before that transfer, I had 24 accepted MS coursework credits, including two Machine Learning core courses. What are my new coursework credit total and Machine Learning core course count?",
+ "answer": "You now have 27 MS coursework credits and three Machine Learning core courses. The approved transfer adds three credits, and 332:443 is listed as a Machine Learning core course.",
+ "key_points": [
+  "The approved transfer raises the MS coursework total to 27 credits.",
+  "332:443 raises the Machine Learning core total to three courses."
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "BS/MS students are eligible to use up to a\nmaximum of 12 undergraduate credits towards their 30 MS credits.",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 37,
+   "quote": "• 332:443 Machine Learning for Engineers (or its corresponding cross-listed course)",
+   "found_pages": [
+    37
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (Special Provisions for BS/MS Combined Program)",
+  "Appendix B.3"
+ ],
+ "topic": "ML transfer credit accounting",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "non-thesis Machine Learning BS/MS student",
+ "id": "q000909",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "BS/MS Machine Learning core, transfer credit, and residency",
+   "theme": "Tracking an unused lecture-based 332:443 course across the ML core checklist, the BS/MS transfer application, and the ECE residency calculation.",
+   "tests": "The ML MS core list includes 332:443. The BS/MS transfer rules cover eligible unused undergraduate coursework, while ECE residency uses Rutgers ECE graduate coursework at the 500 or 600 level.",
+   "bank_sim": 0.8026
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Tracking an unused lecture-based 332:443 course across the ML core checklist, the BS/MS transfer application, and the EC",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:30:00",
+   "version": {
+    "id": "q000909",
+    "question": "My transfer of three unused undergraduate credits from the Rutgers lecture course 332:443 Machine Learning for Engineers was approved for my non-thesis BS/MS. Before that transfer, I had 24 accepted MS coursework credits, including two Machine Learning core courses and 18 ECE residency credits. What are my new coursework credit, core course, and residency credit totals?",
+    "answer": "You now have 27 MS coursework credits, three Machine Learning core courses, and 18 ECE residency credits. The approved transfer adds three coursework credits and 332:443 is a listed core course. Residency for this calculation requires Rutgers ECE graduate coursework at the 500 or 600 level.",
+    "key_points": [
+     "The approved transfer raises the MS coursework total to 27 credits.",
+     "332:443 raises the Machine Learning core total to three courses.",
+     "The residency total stays at 18 credits because undergraduate 332:443 is outside the graduate 500- and 600-level residency range."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "BS/MS students are eligible to use up to a\nmaximum of 12 undergraduate credits towards their 30 MS credits.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 37,
+      "quote": "• 332:443 Machine Learning for Engineers (or its corresponding cross-listed course)",
+      "found_pages": [
+       37
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "• Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same\n guidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.4 (Special Provisions for BS/MS Combined Program)",
+     "Appendix B.3"
+    ],
+    "topic": "ML transfer credit accounting",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "non-thesis Machine Learning BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000909",
+     "answer": "Coursework credits: 27 (24 + 3). Machine Learning core courses: 3, because 332:443 is listed as an ML core course in Appendix B.3. ECE residency credits: still 18, because residency counts only graduate courses numbered 16:332:5xx or 6xx and 332:443 is a 400-level undergraduate course. A non-thesis student needs 21 residency credits, so 3 more are still needed.",
+     "pages": [
+      12,
+      14,
+      26,
+      37,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says explicitly whether a transferred undergraduate course counts as residency. The inference rests on the definition of residency credits as graduate 5xx/6xx courses. Treating 332:443 as a core course relies on its listing in B.3, 'or its corresponding cross-listed course'. Appendix F.2 speaks only of 493/494 Topics courses."
+    },
+    "fact_checker": {
+     "id": "q000909",
+     "my_answer": "Coursework rises to 27 credits and the student has three ML core courses; whether 332:443 adds residency credit cannot be settled cleanly from the handbook.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Key point 3 and the answer's residency claim ('stays at 18') are presented as settled, but the handbook is inconsistent on this point. The B.3 header (p.37) says that bolded ECE courses (subject code 332) 'count towards the ECE residency requirement', and 332:443 is a 332 course listed there. Section 3.2 (p.12) defines residency as 16:332:5xx/6xx graduate courses only. The handbook never explicitly excludes this course, unlike the 332:252/351 remedial exclusion on p.40."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Appendix B.3's 'bolded = counts toward residency' statement conflicts with the 5xx/6xx definition in Section 3.2 for 332:443. The residency part of the item hinges on this tension."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the residency component entirely. Change the question to ask only for the new coursework credit total and the Machine Learning core course count (drop '18 ECE residency credits' from the setup). Change the answer to: 'You now have 27 MS coursework credits and three Machine Learning core courses; the approved transfer adds three credits and 332:443 is listed as a Machine Learning core course.' Delete key point 3 and remove both p.12 residency evidence quotes."
+    },
+    "quality": {
+     "id": "q000909",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The core-course total assumes that an approved transferred undergraduate course counts toward the specialization core requirement. The handbook supports this only indirectly through Appendix F.2, and the answer presents it as settled.",
+      "The residency result (18 credits) is sound because residency requires 16:332:5xx or 6xx graduate courses (Sec. 3.2), and 332:443 is an undergraduate course.",
+      "Arithmetic is trivial. The difficulty comes from the rules, so 'numeric' is acceptable but the item leans on rule interpretation."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the residency component entirely, since the B.3 'bolded counts toward residency' statement conflicts with the Sec. 3.2 definition that residency means 5xx/6xx courses. Dropped the 18-residency-credit setup, key point 3, and both p.12 evidence quotes. The question now asks only for the coursework total and the ML core count. Lowered difficulty to medium.",
+   "at": "2026-12-13T19:30:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:33:37",
+   "version": {
+    "id": "q000909",
+    "question": "My transfer of three unused undergraduate credits from the Rutgers lecture course 332:443 Machine Learning for Engineers was approved for my non-thesis BS/MS. Before that transfer, I had 24 accepted MS coursework credits, including two Machine Learning core courses. What are my new coursework credit total and Machine Learning core course count?",
+    "answer": "You now have 27 MS coursework credits and three Machine Learning core courses. The approved transfer adds three credits, and 332:443 is listed as a Machine Learning core course.",
+    "key_points": [
+     "The approved transfer raises the MS coursework total to 27 credits.",
+     "332:443 raises the Machine Learning core total to three courses."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "BS/MS students are eligible to use up to a\nmaximum of 12 undergraduate credits towards their 30 MS credits.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 37,
+      "quote": "• 332:443 Machine Learning for Engineers (or its corresponding cross-listed course)",
+      "found_pages": [
+       37
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (Special Provisions for BS/MS Combined Program)",
+     "Appendix B.3"
+    ],
+    "topic": "ML transfer credit accounting",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "non-thesis Machine Learning BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000909",
+     "answer": "You now have 27 coursework credits (24 + 3). You still need 3 more to reach the 30 required for the non-thesis option. Your Machine Learning core count becomes 3, because 332:443 is listed as a Machine Learning core course, so you meet the 3-core minimum. You also still need 3 restricted electives, and you need a technical paper approved by three ECE graduate faculty members.",
+     "pages": [
+      11,
+      13,
+      14,
+      26,
+      37,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "This assumes the transferred credits count as MS coursework credits and that 332:443 counts as a core course for the specialization. The handbook lists 332:443 as ML core ('or its corresponding cross-listed course'), and BS/MS students can transfer up to 12 unused 400-level undergraduate credits. The handbook does not say explicitly that transferred 400-level courses can satisfy graduate core requirements, but the Appendix F.2 logic suggests they can."
+    },
+    "fact_checker": {
+     "id": "q000909",
+     "my_answer": "You now have 27 MS coursework credits (24 + 3) and three Machine Learning core courses, because 332:443 is on the ML core list.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000909",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "Scenario is somewhat contrived, but the rules needed (400-level lecture course transferable for BS/MS; 332:443 listed as an ML core course in Appendix B.3; 12-credit cap) are all in the handbook and the answer is determinate."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:33:37"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000909",
+   "answer": "You now have 27 coursework credits (24 + 3). You still need 3 more to reach the 30 required for the non-thesis option. Your Machine Learning core count becomes 3, because 332:443 is listed as a Machine Learning core course, so you meet the 3-core minimum. You also still need 3 restricted electives, and you need a technical paper approved by three ECE graduate faculty members.",
+   "pages": [
+    11,
+    13,
+    14,
+    26,
+    37,
+    57
+   ],
+   "confidence": "medium",
+   "notes": "This assumes the transferred credits count as MS coursework credits and that 332:443 counts as a core course for the specialization. The handbook lists 332:443 as ML core ('or its corresponding cross-listed course'), and BS/MS students can transfer up to 12 unused 400-level undergraduate credits. The handbook does not say explicitly that transferred 400-level courses can satisfy graduate core requirements, but the Appendix F.2 logic suggests they can."
+  },
+  "fact_checker": {
+   "id": "q000909",
+   "my_answer": "You now have 27 MS coursework credits (24 + 3) and three Machine Learning core courses, because 332:443 is on the ML core list.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000909",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "Scenario is somewhat contrived, but the rules needed (400-level lecture course transferable for BS/MS; 332:443 listed as an ML core course in Appendix B.3; 12-credit cap) are all in the handbook and the answer is determinate."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS undergraduate credit use and ML core courses",
+  "theme": "Computing the updated MS credit total and Machine Learning core count after an approved undergraduate credit transfer.",
+  "tests": "BS/MS students may use up to 12 undergraduate credits toward 30 MS credits; 332:443 Machine Learning for Engineers is a Machine Learning core course.",
+  "skill": "count credits and check list membership",
+  "text": "BS/MS undergraduate credit use and ML core courses. Computing the updated MS credit total and Machine Learning core count after an approved undergraduate credit transfer. Tests: BS/MS students may use up to 12 undergraduate credits toward 30 MS credits; 332:443 Machine Learning for Engineers is a Machine Learning core course. Skill: count credits and check list membership."
+ },
+ "audit": {
+  "id": "q000909",
+  "my_answer": "27 MS coursework credits and 3 Machine Learning core courses. 332:443 is a 400-level, relevant lecture course and is eligible to transfer (p.26, p.57). The 3 credits are well within the 12-credit BS/MS cap (p.14). 332:443 is on the MS Machine Learning core list (p.37). So 24 + 3 = 27, and 2 + 1 = 3 core courses.",
+  "pages": [
+   14,
+   26,
+   37,
+   57
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

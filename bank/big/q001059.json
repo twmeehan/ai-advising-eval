@@ -1,0 +1,288 @@
+{
+ "question": "I have an Incomplete from fall in an extra course outside my non-thesis MS degree plan. All my required coursework is done, and I'm registering under Matriculation Continued this spring to finish my technical paper. Can I push the work for that extra course to the semester after spring because my registration status changed, or is it still due this spring?",
+ "answer": "No. You still have only through spring, the semester immediately after the fall Incomplete. Section 8.2 contains no exception for Matriculation Continued status, so the spring deadline applies. If the grade stays unresolved past spring, request conversion to a Permanent Incomplete through the ECE Graduate Program Office.",
+ "key_points": [
+  "The fall Incomplete must be resolved within the following spring semester.",
+  "Section 8.2 provides no exception for Matriculation Continued status.",
+  "An unresolved grade after spring requires a PIN conversion request through the ECE Graduate Program Office."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester. If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "MS degree students who have completed all course requirements but have yet to finish their MS\nTechnical Paper can register under this status.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "12.1"
+ ],
+ "topic": "Incomplete deadline during leave",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q001059",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:37:47",
+ "source": {
+  "idea": {
+   "category": "Matriculation Continued and incomplete grades",
+   "theme": "A master’s student finishing a technical paper assumes that moving to Matriculation Continued starts a new clock for an outstanding Incomplete.",
+   "tests": "The Incomplete resolution window is measured from the original semester, and an unresolved grade after that window requires a request for conversion to PIN.",
+   "bank_sim": 0.782
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A master’s student finishing a technical paper assumes that moving to Matriculation Continued starts a new clock for an ",
+   "at": "2026-12-13T23:37:47"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:39:25",
+   "version": {
+    "id": "q001059",
+    "question": "I have an Incomplete from fall in an extra course outside my non-thesis MS degree plan. All my required coursework is done, and I'm registering under Matriculation Continued this spring to finish my technical paper. Can I push the work for that extra course to the semester after spring because my registration status changed, or is it still due this spring?",
+    "answer": "You still have through spring, the semester immediately after the fall Incomplete. Matriculation Continued does not restart the resolution window. If the grade stays unresolved past spring, request conversion to a Permanent Incomplete through the ECE Graduate Program Office.",
+    "key_points": [
+     "The fall Incomplete must be resolved within the following spring semester.",
+     "Matriculation Continued does not reset the deadline.",
+     "An unresolved grade after spring requires a PIN conversion request through the ECE Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester. If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "MS degree students who have completed all course requirements but have yet to finish their MS\nTechnical Paper can register under this status.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "12.1"
+    ],
+    "topic": "Incomplete deadline during leave",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001059",
+     "answer": "It is still due this spring. An Incomplete must be resolved within one semester after the original semester, and fall to spring is that one semester. Matriculation Continued status does not extend it. If it isn't resolved, you must request conversion to a Permanent Incomplete through the ECE Graduate Program Office. An unresolved IN also blocks graduation, so it could jeopardize finishing your technical paper.",
+     "pages": [
+      28,
+      31,
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't say that the extra course being outside the degree plan changes anything. The IN rules apply to any course. SGS won't let students with IN grades graduate."
+    },
+    "fact_checker": {
+     "id": "q001059",
+     "my_answer": "It is still due this spring: an IN must be resolved within one semester after the original semester, and the handbook gives no extension for Matriculation Continued status. If it is not resolved, you must request conversion to a PIN through the ECE Graduate Program Office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001059",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Section 8.2 sets the spring deadline for a fall Incomplete. The handbook says nothing about how Matriculation Continued status interacts with that deadline, so the claim that MC 'does not reset' the deadline goes beyond the text.",
+      "Key point 2 states as fact something the handbook does not say."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the answer's MC sentence and key point 2 to rest on the text. Replace 'Matriculation Continued does not restart the resolution window' with 'Section 8.2 contains no exception for Matriculation Continued status, so the spring deadline applies.' Make key point 2 match: 'Section 8.2 provides no exception for Matriculation Continued status.' Keep the rest unchanged.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The old answer claimed Matriculation Continued 'does not restart' the deadline, which goes beyond the handbook. I replaced that claim with a statement grounded in the text: Section 8.2 contains no exception for Matriculation Continued status. Key point 2 now matches. I added a 'No' to lead the answer with the bottom line. Everything else is unchanged, and I removed the non-schema found_pa",
+   "at": "2026-12-13T23:40:37"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:41:46",
+   "version": {
+    "id": "q001059",
+    "question": "I have an Incomplete from fall in an extra course outside my non-thesis MS degree plan. All my required coursework is done, and I'm registering under Matriculation Continued this spring to finish my technical paper. Can I push the work for that extra course to the semester after spring because my registration status changed, or is it still due this spring?",
+    "answer": "No. You still have only through spring, the semester immediately after the fall Incomplete. Section 8.2 contains no exception for Matriculation Continued status, so the spring deadline applies. If the grade stays unresolved past spring, request conversion to a Permanent Incomplete through the ECE Graduate Program Office.",
+    "key_points": [
+     "The fall Incomplete must be resolved within the following spring semester.",
+     "Section 8.2 provides no exception for Matriculation Continued status.",
+     "An unresolved grade after spring requires a PIN conversion request through the ECE Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester. If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "MS degree students who have completed all course requirements but have yet to finish their MS\nTechnical Paper can register under this status.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "12.1"
+    ],
+    "topic": "Incomplete deadline during leave",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001059",
+     "answer": "No, it is still due this spring. An Incomplete must be resolved within one semester after the original semester, which here is the spring term. Matriculation Continued status does not extend that deadline. If it isn't resolved, you must request conversion to a Permanent Incomplete through the ECE Graduate Program Office. Any IN also blocks SGS from letting you graduate, and the program won't endorse a degree application with more than two PINs.",
+     "pages": [
+      28,
+      31,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say whether the course being outside the degree plan changes anything, and it doesn't address Matriculation Continued in relation to Incompletes. The answer applies the general rule in 8.2. IN grades also bar TA/GA support, internships and practical training."
+    },
+    "fact_checker": {
+     "id": "q001059",
+     "my_answer": "It is still due this spring, because an Incomplete must be resolved within one semester after the original semester and the handbook gives no exception for Matriculation Continued status; if it stays unresolved, you must request a Permanent Incomplete through the ECE Graduate Program Office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001059",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Verified: Section 8.2 requires resolving an IN within one semester following the original semester (fall to spring), has no Matriculation Continued exception, and points unresolved grades to a PIN conversion request via the ECE Graduate Program Office. The answer is correct.",
+      "The scope is narrow (a single Incomplete deadline), but it tests a real advising edge case."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:41:46"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001059",
+   "answer": "No, it is still due this spring. An Incomplete must be resolved within one semester after the original semester, which here is the spring term. Matriculation Continued status does not extend that deadline. If it isn't resolved, you must request conversion to a Permanent Incomplete through the ECE Graduate Program Office. Any IN also blocks SGS from letting you graduate, and the program won't endorse a degree application with more than two PINs.",
+   "pages": [
+    28,
+    31,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook doesn't say whether the course being outside the degree plan changes anything, and it doesn't address Matriculation Continued in relation to Incompletes. The answer applies the general rule in 8.2. IN grades also bar TA/GA support, internships and practical training."
+  },
+  "fact_checker": {
+   "id": "q001059",
+   "my_answer": "It is still due this spring, because an Incomplete must be resolved within one semester after the original semester and the handbook gives no exception for Matriculation Continued status; if it stays unresolved, you must request a Permanent Incomplete through the ECE Graduate Program Office.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001059",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Verified: Section 8.2 requires resolving an IN within one semester following the original semester (fall to spring), has no Matriculation Continued exception, and points unresolved grades to a PIN conversion request via the ECE Graduate Program Office. The answer is correct.",
+    "The scope is narrow (a single Incomplete deadline), but it tests a real advising edge case."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Incomplete grade resolution deadline",
+  "theme": "Whether Matriculation Continued registration extends the deadline to resolve an Incomplete in an extra course.",
+  "tests": "An Incomplete (IN) must be resolved within one semester following the original semester; otherwise a conversion to Permanent Incomplete (PIN) must be requested through the ECE Graduate Program Office. No exception exists for Matriculation Continued status, which is for MS students who finished coursework but not the technical paper.",
+  "skill": "apply a rule to a case",
+  "text": "Incomplete grade resolution deadline. Whether Matriculation Continued registration extends the deadline to resolve an Incomplete in an extra course. Tests: An Incomplete (IN) must be resolved within one semester following the original semester; otherwise a conversion to Permanent Incomplete (PIN) must be requested through the ECE Graduate Program Office. No exception exists for Matriculation Continued status, which is for MS students who finished coursework but not the technical paper. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001059",
+  "my_answer": "It is still due this spring. Section 8.2 requires an Incomplete to be resolved within one semester after the original semester, with no exception for Matriculation Continued status or for courses outside the degree plan. If it is not resolved, the student must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+  "pages": [
+   28,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

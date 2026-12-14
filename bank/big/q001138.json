@@ -1,0 +1,452 @@
+{
+ "question": "I'm advising a U.S. citizen in the thesis MS who has completed her coursework, all six required research credits, and both colloquium semesters. This is her final semester, but she still needs to run experiments in our campus lab before defending. Since she qualifies for a final-term load below nine credits, what minimum registration does the handbook require while she does this on-campus thesis research?",
+ "answer": "At least one research credit. Because she is in her final term and has met all course requirements, she may register for fewer than nine credits. However, the handbook states that a student engaged in on-campus thesis research should register for at least one research credit.",
+ "key_points": [
+  "She should register for at least one research credit.",
+  "The final-term exception allows fewer than nine credits, but on-campus thesis research still requires at least one research credit (Sec. 12.1)."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "The exception is if they are engaged in on-campus thesis\nresearch; in this case, they should register for at least one research credit.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8.3",
+  "12.1"
+ ],
+ "topic": "Final Term Research Registration",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q001138",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:46",
+ "source": {
+  "idea": {
+   "category": "Final-term enrollment and thesis research location",
+   "theme": "A domestic thesis MS student who has completed all course requirements wants to distinguish the reduced-load exception from the registration rule for ongoing on-campus thesis research.",
+   "tests": "The final-term full-time load exception and the minimum research registration for an MS student doing on-campus thesis research.",
+   "bank_sim": 0.7831
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A domestic thesis MS student who has completed all course requirements wants to distinguish the reduced-load exception f",
+   "at": "2026-12-13T23:40:46"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:42:52",
+   "version": {
+    "id": "q001138",
+    "question": "I'm advising a U.S. citizen in the thesis MS who has finished all coursework, both colloquia and all six required thesis research credits. This is her final semester, but she still needs to run experiments in our campus lab before defending. Since she qualifies for a final-term load below nine credits, what is the minimum research registration while she does that lab work?",
+    "answer": "She should register for at least one research credit. The final-term exception lets her enroll below nine credits because she has completed the coursework requirements. The separate registration rule for ongoing on-campus thesis research still applies.",
+    "key_points": [
+     "A final-term student who has completed the coursework requirements may enroll below nine credits.",
+     "Ongoing on-campus thesis research calls for at least one research credit of registration even if the required research credits have already been earned."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "The exception is if they are engaged in on-campus thesis\nresearch; in this case, they should register for at least one research credit.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.1"
+    ],
+    "topic": "Final Term Research Registration",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001138",
+     "answer": "At least one research credit. A master's student who has completed all course requirements can normally register under Matriculation Continued, but the exception is for students doing on-campus thesis research, who must register for at least one research credit. Her fewer-than-nine-credit final-term load is allowed because she is in her final term with all course requirements met.",
+     "pages": [
+      29,
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook wording on Matriculation Continued mentions the MS Technical Paper, with the thesis-research case as an exception. The research courses are 16:332:701 and 702. She has already completed the six required research credits, but the one-credit minimum still applies."
+    },
+    "fact_checker": {
+     "id": "q001138",
+     "my_answer": "At least one research credit: the final-term exception (p.29) permits fewer than 9 credits, but an MS student doing on-campus thesis research after finishing course requirements should register for at least one research credit (p.32).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001138",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The at-least-one-research-credit rule sits in Sec. 12.1, which is written for MS students who have finished coursework but not the Technical Paper. Applying it to a thesis student is an inference, though the thesis-research exception text fits this case.",
+      "Key point 2 adds 'even if the required research credits have already been earned,' which the handbook does not state. That goes beyond what the question asks."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the clause 'even if the required research credits have already been earned' from key point 2 and reword it to: 'Ongoing on-campus thesis research requires registering for at least one research credit (Sec. 12.1).' Keep the reference answer as is, but drop the phrase 'the separate registration rule for ongoing on-campus thesis research still applies' in favor of citing the thesis-research exception directly.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unsupported clause 'even if the required research credits have already been earned' from key point 2. The answer now cites the Sec. 12.1 on-campus thesis-research exception directly instead of calling it a 'separate registration rule that still applies'. The question is unchanged.",
+   "at": "2026-12-13T23:44:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:46:17",
+   "version": {
+    "id": "q001138",
+    "question": "I'm advising a U.S. citizen in the thesis MS who has finished all coursework, both colloquia and all six required thesis research credits. This is her final semester, but she still needs to run experiments in our campus lab before defending. Since she qualifies for a final-term load below nine credits, what is the minimum research registration while she does that lab work?",
+    "answer": "At least one research credit. Because she is in her final term and has met all course requirements, she may register for fewer than nine credits. However, the handbook states that a student engaged in on-campus thesis research should register for at least one research credit.",
+    "key_points": [
+     "She should register for at least one research credit.",
+     "Ongoing on-campus thesis research requires registering for at least one research credit (Sec. 12.1)."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "The exception is if they are engaged in on-campus thesis\nresearch; in this case, they should register for at least one research credit.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.1"
+    ],
+    "topic": "Final Term Research Registration",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001138",
+     "answer": "At least one research credit (16:332:701/702) each semester. Section 12.1 says MS students who have finished all course requirements may use Matriculation Continued status, except those engaged in on-campus thesis research, who must register for at least one research credit. Her final-term load below nine credits is allowed under 8.3, so one credit is the minimum.",
+     "pages": [
+      29,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "Section 12.1 mainly addresses students who still owe the MS Technical Paper, and mentions on-campus thesis research as the exception. Applying it to a thesis student who has already completed her 6 research credits is a reasonable but inferred reading. The handbook does not say whether these extra credits count toward anything. Because she is a US citizen, no RCL issue arises."
+    },
+    "fact_checker": {
+     "id": "q001138",
+     "my_answer": "At least one research credit. The final-term exception (Sec. 8.3, p.29) allows fewer than 9 credits, and Sec. 12.1 (p.32) says MS students who have finished course requirements but are engaged in on-campus thesis research should register for at least one research credit.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The Sec. 12.1 bullet is framed around students finishing the Technical Paper, with on-campus thesis research named as the exception. Applying it to a thesis student who has completed her coursework is the natural reading, and the reference wording ('should register') mirrors the handbook. The solver's 'each semester' is extraneous but does not conflict. CPT/RCL rules do not apply because she is a US citizen."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001138",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Internal tension in the premise: saying she has completed all six thesis research credits makes it unclear why she needs research registration this semester, which is the point the answer depends on.",
+      "The 'final-term below nine credits' exception and the 'at least one research credit' rule (Section 12.1, which is framed around Matriculation Continued status) combine cleanly, so the multi-hop structure is sound."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the phrase 'and all six required thesis research credits' and replace it with 'has completed her coursework and both colloquium semesters and still has research credits to register for' or simply 'has completed her coursework and both colloquium semesters'. Keep the rest of the question and the reference answer as written.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the claim that she had completed all six thesis research credits, which clashed with needing research registration. She is now described as having finished her coursework and both colloquium semesters. Narrowed the ask to the minimum registration the handbook requires for on-campus thesis research. This keeps the single answer 'at least one research credit' and avoids a dispute ov",
+   "at": "2026-12-13T23:47:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:48:28",
+   "version": {
+    "id": "q001138",
+    "question": "I'm advising a U.S. citizen in the thesis MS who has completed her coursework and both colloquium semesters. This is her final semester, but she still needs to run experiments in our campus lab before defending. Since she qualifies for a final-term load below nine credits, what minimum registration does the handbook require while she does this on-campus thesis research?",
+    "answer": "At least one research credit. Because she is in her final term and has met all course requirements, she may register for fewer than nine credits. However, the handbook states that a student engaged in on-campus thesis research should register for at least one research credit.",
+    "key_points": [
+     "She should register for at least one research credit.",
+     "The final-term exception allows fewer than nine credits, but on-campus thesis research still requires at least one research credit (Sec. 12.1)."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "The exception is if they are engaged in on-campus thesis\nresearch; in this case, they should register for at least one research credit.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.1"
+    ],
+    "topic": "Final Term Research Registration",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001138",
+     "answer": "She must register for at least one research credit (e.g., 16:332:701/702) that semester. The final-term exception lets her register for fewer than 9 credits. Matriculation Continued status is available to MS students who have finished all course requirements, but the handbook makes an exception for those doing on-campus thesis research, who must register for at least one research credit instead.",
+     "pages": [
+      29,
+      32
+     ],
+     "confidence": "high",
+     "notes": "As a U.S. citizen she is not subject to the international-student RCL rules. The 6 thesis research credits still need to be completed to meet the 30-credit requirement; the handbook gives only the 1-credit minimum for the registration status."
+    },
+    "fact_checker": {
+     "id": "q001138",
+     "my_answer": "If she has finished all required credits, including the 6 research credits, she should register for at least one research credit (p.32); the final-term exception allows fewer than 9 credits (p.29).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The question says she has 'completed her coursework' but not that she has completed the 6 required research credits (16:332:701/702). The thesis option requires 6 research credits (p.10). Before the defense, all credit requirements must be completed or being completed in the same semester (p.12). If research credits are still outstanding, her minimum registration is those remaining credits, not 1. The solver flagged the same gap."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Edit the question to remove the ambiguity, e.g. 'has completed her coursework, all six required research credits, and both colloquium semesters'. Leave the answer and key points unchanged."
+    },
+    "quality": {
+     "id": "q001138",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The Section 12.1 exception is written for MS students who have finished coursework but not the technical paper. Applying it to a thesis student who is doing on-campus thesis research is a reasonable reading, since the clause names thesis research directly, but it is an inference.",
+      "The question's premise ('Since she qualifies for a final-term load below nine credits') partly states the conclusion. This is minor because the premise is accurate under Section 8.3.",
+      "Two key points are acceptable, but the second adds a section citation that is not needed to grade the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per the fact_checker, the question now states that she has completed all six required research credits as well as her coursework and both colloquium semesters. This removes the case where outstanding 701/702 credits would set her minimum load, so '1 research credit' is the only defensible answer. The answer, key points and evidence are unchanged; both quotes were re-verified as verbatim.",
+   "at": "2026-12-13T23:48:53"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:49:17",
+   "version": {
+    "id": "q001138",
+    "question": "I'm advising a U.S. citizen in the thesis MS who has completed her coursework, all six required research credits, and both colloquium semesters. This is her final semester, but she still needs to run experiments in our campus lab before defending. Since she qualifies for a final-term load below nine credits, what minimum registration does the handbook require while she does this on-campus thesis research?",
+    "answer": "At least one research credit. Because she is in her final term and has met all course requirements, she may register for fewer than nine credits. However, the handbook states that a student engaged in on-campus thesis research should register for at least one research credit.",
+    "key_points": [
+     "She should register for at least one research credit.",
+     "The final-term exception allows fewer than nine credits, but on-campus thesis research still requires at least one research credit (Sec. 12.1)."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "The exception is if they are engaged in on-campus thesis\nresearch; in this case, they should register for at least one research credit.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.1"
+    ],
+    "topic": "Final Term Research Registration",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001138",
+     "answer": "She must register for at least one research credit (16:332:701/702) that semester. The handbook says MS students who finished course requirements may use Matriculation Continued status, except those engaged in on-campus thesis research, who should register for at least one research credit. Her final-term load below 9 credits is permitted (final term, all course requirements met).",
+     "pages": [
+      32,
+      29
+     ],
+     "confidence": "high",
+     "notes": "Her 6 research credits are already complete, yet the handbook still requires at least one research credit while doing on-campus thesis research. Section 3.2 says thesis credits are 6, so an extra credit beyond 30 total is implied but the handbook does not address that. International-student RCL does not apply since she is a U.S. citizen."
+    },
+    "fact_checker": {
+     "id": "q001138",
+     "my_answer": "She should register for at least one research credit (Sec. 12.1, p.32); the final-term exception (Sec. 8.3, p.29) lets her go below 9 credits but sets no lower floor of its own.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor: the handbook says 'should register', while the question says 'require'. The p.32 exception also sits inside a Matriculation Continued bullet about technical-paper students. Applying it to a thesis student is the natural reading, and no other passage contradicts it."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001138",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "Premise is slightly contrived: the asker has already completed all six research credits yet still needs on-campus research registration, which is plausible only because of the final-term exception. The question also states the conclusion ('she qualifies for a final-term load below nine credits') as a given, which nudges the answerer rather than letting them check it.",
+      "The one-credit rule sits in the Matriculation Continued section (12.1) and is written for MS students who have completed course requirements but not the technical paper. Applying it to a thesis student is a reasonable reading but is an inference, and the reference answer does not flag this."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T23:49:17"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:49:55"
+  }
+ ],
+ "updated": "2026-12-13T23:49:55",
+ "reviews": {
+  "solver": {
+   "id": "q001138",
+   "answer": "She must register for at least one research credit (16:332:701/702) that semester. The handbook says MS students who finished course requirements may use Matriculation Continued status, except those engaged in on-campus thesis research, who should register for at least one research credit. Her final-term load below 9 credits is permitted (final term, all course requirements met).",
+   "pages": [
+    32,
+    29
+   ],
+   "confidence": "high",
+   "notes": "Her 6 research credits are already complete, yet the handbook still requires at least one research credit while doing on-campus thesis research. Section 3.2 says thesis credits are 6, so an extra credit beyond 30 total is implied but the handbook does not address that. International-student RCL does not apply since she is a U.S. citizen."
+  },
+  "fact_checker": {
+   "id": "q001138",
+   "my_answer": "She should register for at least one research credit (Sec. 12.1, p.32); the final-term exception (Sec. 8.3, p.29) lets her go below 9 credits but sets no lower floor of its own.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor: the handbook says 'should register', while the question says 'require'. The p.32 exception also sits inside a Matriculation Continued bullet about technical-paper students. Applying it to a thesis student is the natural reading, and no other passage contradicts it."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001138",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "Premise is slightly contrived: the asker has already completed all six research credits yet still needs on-campus research registration, which is plausible only because of the final-term exception. The question also states the conclusion ('she qualifies for a final-term load below nine credits') as a given, which nudges the answerer rather than letting them check it.",
+    "The one-credit rule sits in the Matriculation Continued section (12.1) and is written for MS students who have completed course requirements but not the technical paper. Applying it to a thesis student is a reasonable reading but is an inference, and the reference answer does not flag this."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "MS thesis registration requirements",
+  "theme": "Minimum registration for a thesis MS student in her final term who still does on-campus thesis research.",
+  "tests": "Students in their final term who have met all course requirements may register for fewer than 9 credits; those engaged in on-campus thesis research should still register for at least one research credit (Sec. 12.1).",
+  "skill": "combine two rules",
+  "text": "MS thesis registration requirements. Minimum registration for a thesis MS student in her final term who still does on-campus thesis research. Tests: Students in their final term who have met all course requirements may register for fewer than 9 credits; those engaged in on-campus thesis research should still register for at least one research credit (Sec. 12.1). Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001138",
+  "my_answer": "At least one research credit. The final-term exception (p.29) lets her register for fewer than 9 credits, but Sec. 12.1 (p.32) says MS students engaged in on-campus thesis research should register for at least one research credit rather than use Matriculation Continued.",
+  "pages": [
+   29,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

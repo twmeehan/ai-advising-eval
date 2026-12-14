@@ -1,0 +1,266 @@
+{
+ "question": "I've just formed my dissertation committee, and I'm putting recurring reminders on my calendar. Does ECE require me to send my committee a progress update at least once a semester?",
+ "answer": "No set frequency is required. The handbook advises PhD students to keep their dissertation committee members regularly informed of their progress, but it does not specify how often.",
+ "key_points": [
+  "Regular progress updates to dissertation committee members are advised.",
+  "No minimum frequency, such as once per semester, is specified for those updates."
+ ],
+ "evidence": [
+  {
+   "page": 24,
+   "quote": "Students are advised to regularly inform the members of their PhD Dissertation Committee about their\nprogress.",
+   "found_pages": [
+    24
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.1"
+ ],
+ "topic": "Committee update frequency",
+ "question_type": "unanswerable",
+ "difficulty": "medium",
+ "persona": "PhD candidate",
+ "id": "q000874",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Dissertation committee progress updates",
+   "theme": "A new candidate wants to know whether the handbook sets a minimum frequency for updating dissertation committee members in addition to submitting the annual IDP.",
+   "tests": "The IDP has an annual submission requirement. The handbook advises regular updates to dissertation committee members and leaves their frequency unspecified.",
+   "bank_sim": 0.7927
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A new candidate wants to know whether the handbook sets a minimum frequency for updating dissertation committee members ",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:30:07",
+   "version": {
+    "id": "q000874",
+    "question": "I've just formed my dissertation committee, and I'm putting recurring reminders on my calendar. I've already scheduled my annual IDP submission. Does ECE also require me to send my committee a progress update at least once a semester?",
+    "answer": "No. ECE advises students to update dissertation committee members regularly and leaves the frequency unspecified. The IDP has an annual submission requirement.",
+    "key_points": [
+     "Regular progress updates to dissertation committee members are advised.",
+     "No minimum frequency is specified for those updates.",
+     "The IDP must be submitted annually."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "Students are advised to regularly inform the members of their PhD Dissertation Committee about their\nprogress.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "The IDP must\nbe submitted annually through https://sgs-studentidp.rutgers.edu/.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.1",
+     "8"
+    ],
+    "topic": "Committee update frequency",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000874",
+     "answer": "No. The handbook does not require a progress update to your committee every semester. It only advises you to inform committee members regularly about your progress. The annual IDP submission, done with your advisor, is the formal requirement.",
+     "pages": [
+      24,
+      28
+     ],
+     "confidence": "high",
+     "notes": "The 'regularly inform' language is advisory with no frequency stated, so a once-per-semester update is not an ECE rule. It is still a reasonable habit."
+    },
+    "fact_checker": {
+     "id": "q000874",
+     "my_answer": "No. The handbook only advises regularly informing dissertation committee members of progress and sets no frequency; the IDP is the annual requirement.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000874",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "The answer and third key point bring in the annual IDP requirement, which the question does not ask about. This goes beyond the question and breaks the gradeability rule.",
+      "The 'No.' opener is accurate but slightly misleading. The handbook advises regular updates and does not require any frequency."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the IDP sentence from the answer and delete the third key point ('The IDP must be submitted annually.'). Reword the answer to: 'The handbook does not require a set frequency. It advises PhD students to keep dissertation committee members regularly informed of their progress, without specifying how often.' Optionally remove the IDP sentence from the question.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the IDP sentence from the question, the answer, and the key points, and dropped the IDP evidence quote and section 8, because the question does not ask about the IDP. Reworded the answer to lead with 'no required frequency', since the handbook advises regular updates rather than requiring none, per the reviewer.",
+   "at": "2026-12-13T19:30:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:33:33",
+   "version": {
+    "id": "q000874",
+    "question": "I've just formed my dissertation committee, and I'm putting recurring reminders on my calendar. Does ECE require me to send my committee a progress update at least once a semester?",
+    "answer": "No set frequency is required. The handbook advises PhD students to keep their dissertation committee members regularly informed of their progress, but it does not specify how often.",
+    "key_points": [
+     "Regular progress updates to dissertation committee members are advised.",
+     "No minimum frequency, such as once per semester, is specified for those updates."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "Students are advised to regularly inform the members of their PhD Dissertation Committee about their\nprogress.",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.1"
+    ],
+    "topic": "Committee update frequency",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000874",
+     "answer": "No. The handbook does not require a progress update to the committee every semester or at any set frequency. It only advises students to regularly inform dissertation committee members of their progress. The only fixed periodic requirement is the annual Individual Development Plan, which you prepare with your advisor and submit through the SGS site. That plan is not a committee update.",
+     "pages": [
+      24,
+      28
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q000874",
+     "my_answer": "No. The handbook only advises students to inform dissertation committee members regularly of their progress (p. 24) and sets no required frequency.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000874",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Mislabeled as direct. The handbook only says students are advised to keep committee members regularly informed and does not specify any frequency, so this is an unanswerable item. The reference answer correctly says the handbook does not specify the frequency. No office or document is named, which is acceptable because the handbook points to none for this topic.",
+      "Key point 1 (advised updates) is context beyond the yes/no requirement question but is consistent with the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:33:33"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000874",
+   "answer": "No. The handbook does not require a progress update to the committee every semester or at any set frequency. It only advises students to regularly inform dissertation committee members of their progress. The only fixed periodic requirement is the annual Individual Development Plan, which you prepare with your advisor and submit through the SGS site. That plan is not a committee update.",
+   "pages": [
+    24,
+    28
+   ],
+   "confidence": "high",
+   "notes": ""
+  },
+  "fact_checker": {
+   "id": "q000874",
+   "my_answer": "No. The handbook only advises students to inform dissertation committee members regularly of their progress (p. 24) and sets no required frequency.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000874",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Mislabeled as direct. The handbook only says students are advised to keep committee members regularly informed and does not specify any frequency, so this is an unanswerable item. The reference answer correctly says the handbook does not specify the frequency. No office or document is named, which is acceptable because the handbook points to none for this topic.",
+    "Key point 1 (advised updates) is context beyond the yes/no requirement question but is consistent with the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "PhD dissertation committee communication",
+  "theme": "Whether ECE mandates a set frequency of progress updates to the dissertation committee.",
+  "tests": "Students are advised to regularly inform PhD dissertation committee members of progress; the document specifies no required frequency (such as once per semester).",
+  "skill": "recognise the document is silent",
+  "text": "PhD dissertation committee communication. Whether ECE mandates a set frequency of progress updates to the dissertation committee. Tests: Students are advised to regularly inform PhD dissertation committee members of progress; the document specifies no required frequency (such as once per semester). Skill: recognise the document is silent."
+ },
+ "audit": {
+  "id": "q000874",
+  "my_answer": "No set frequency is required. Students are advised to regularly inform dissertation committee members of their progress (p24), but no frequency is given. The annual IDP is a separate requirement submitted through SGS, not an update to the committee.",
+  "pages": [
+   24,
+   28
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

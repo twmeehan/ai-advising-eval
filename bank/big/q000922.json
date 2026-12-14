@@ -1,0 +1,221 @@
+{
+ "question": "I’m a thesis MS student. My approved cross-cutting plan includes 9 credits of required in-person Rutgers graduate courses from outside ECE. So far I have those 9 credits, 9 credits of Rutgers 16:332:5xx coursework, and all 6 thesis research credits. How many of my remaining 6 coursework credits need to be ECE residency credits?",
+ "answer": "All 6 remaining coursework credits need to qualify for ECE residency. The approved cross-cutting plan governs specialization coursework, and the thesis option still requires 15 Rutgers graduate ECE residency credits. Your 9 credits of 16:332:5xx coursework count toward that minimum, while the outside-department coursework and thesis research contribute zero.",
+ "key_points": [
+  "Six ECE residency credits remain.",
+  "The approved cross-cutting plan leaves the thesis residency minimum at 15 credits.",
+  "The outside-department courses contribute zero residency credits.",
+  "The six thesis research credits contribute zero residency credits."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "the 6\ncredits of thesis work from 16:332:701 and 16:332:702 do not count towards ECE residency credits.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2"
+ ],
+ "topic": "Cross-cutting thesis residency",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "cross-cutting thesis MS student",
+ "id": "q000922",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Cross-cutting MS coursework and ECE residency",
+   "theme": "A thesis student has an approved interdisciplinary plan with several required courses from other Rutgers departments and wants to know how that plan affects the remaining ECE residency credits.",
+   "tests": "Formal cross-cutting approval governs the specialization coursework. The thesis degree separately requires at least 15 graduate ECE residency credits, excluding thesis research.",
+   "bank_sim": 0.8252
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis student has an approved interdisciplinary plan with several required courses from other Rutgers departments and",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:29:42",
+   "version": {
+    "id": "q000922",
+    "question": "I’m a thesis MS student. My approved cross-cutting plan includes 9 credits of required in-person Rutgers graduate courses from outside ECE. So far I have those 9 credits, 9 credits of Rutgers 16:332:5xx coursework, and all 6 thesis research credits. How many of my remaining 6 coursework credits need to be ECE residency credits?",
+    "answer": "All 6 remaining coursework credits need to qualify for ECE residency. The approved cross-cutting plan governs specialization coursework, and the thesis option still requires 15 Rutgers graduate ECE residency credits. Your 9 credits of 16:332:5xx coursework count toward that minimum, while the outside-department coursework and thesis research contribute zero.",
+    "key_points": [
+     "Six ECE residency credits remain.",
+     "The approved cross-cutting plan leaves the thesis residency minimum at 15 credits.",
+     "The outside-department courses contribute zero residency credits.",
+     "The six thesis research credits contribute zero residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "the 6\ncredits of thesis work from 16:332:701 and 16:332:702 do not count towards ECE residency credits.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Cross-cutting thesis residency",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "cross-cutting thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000922",
+     "answer": "All 6 of the remaining coursework credits must be ECE residency credits. Thesis MS students need at least 15 ECE residency credits, which come from 16:332:5xx or 6xx graduate courses. The 6 thesis credits (701/702) and the 9 outside-ECE credits do not count. You have 9 residency credits so far, so you need 6 more.",
+     "pages": [
+      10,
+      12
+     ],
+     "confidence": "high",
+     "notes": "Cross-cutting plans still carry the residency requirement. The 24 coursework credits are 9 outside + 9 ECE + 6 remaining. Any remaining ECE courses must not be online short courses."
+    },
+    "fact_checker": {
+     "id": "q000922",
+     "my_answer": "All 6 remaining credits must be ECE residency (16:332:5xx/6xx) credits: the thesis option needs 15 residency credits, the student has 9, and the outside-ECE courses and 701/702 thesis credits count for nothing.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000922",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The phrase 'required in-person' is slightly contrived and the in-person detail has no effect on the residency count.",
+      "The answer's claim that the cross-cutting plan 'governs specialization coursework' is an interpretation, not explicit handbook text. The handbook only requires formal approval for cross-disciplinary coursework.",
+      "Arithmetic checks: 9 outside + 9 ECE = 18 coursework, 6 remaining, and 9 + 6 = 15 ECE residency credits."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:29:42"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:31:31"
+  }
+ ],
+ "updated": "2026-12-13T19:31:31",
+ "reviews": {
+  "solver": {
+   "id": "q000922",
+   "answer": "All 6 of the remaining coursework credits must be ECE residency credits. Thesis MS students need at least 15 ECE residency credits, which come from 16:332:5xx or 6xx graduate courses. The 6 thesis credits (701/702) and the 9 outside-ECE credits do not count. You have 9 residency credits so far, so you need 6 more.",
+   "pages": [
+    10,
+    12
+   ],
+   "confidence": "high",
+   "notes": "Cross-cutting plans still carry the residency requirement. The 24 coursework credits are 9 outside + 9 ECE + 6 remaining. Any remaining ECE courses must not be online short courses."
+  },
+  "fact_checker": {
+   "id": "q000922",
+   "my_answer": "All 6 remaining credits must be ECE residency (16:332:5xx/6xx) credits: the thesis option needs 15 residency credits, the student has 9, and the outside-ECE courses and 701/702 thesis credits count for nothing.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000922",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "The phrase 'required in-person' is slightly contrived and the in-person detail has no effect on the residency count.",
+    "The answer's claim that the cross-cutting plan 'governs specialization coursework' is an interpretation, not explicit handbook text. The handbook only requires formal approval for cross-disciplinary coursework.",
+    "Arithmetic checks: 9 outside + 9 ECE = 18 coursework, 6 remaining, and 9 + 6 = 15 ECE residency credits."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "optional",
+  "optional"
+ ],
+ "label": {
+  "category": "MS thesis ECE residency credits",
+  "theme": "How many remaining coursework credits must be ECE residency credits given a cross-cutting plan with outside courses.",
+  "tests": "Thesis MS requires at least 15 ECE residency credits (Rutgers 16:332:5xx/6xx); cross-cutting approved courses outside ECE and 6 thesis credits (332:701/702) do not count toward residency; 9 credits ECE done so 6 remain.",
+  "skill": "count credits",
+  "text": "MS thesis ECE residency credits. How many remaining coursework credits must be ECE residency credits given a cross-cutting plan with outside courses. Tests: Thesis MS requires at least 15 ECE residency credits (Rutgers 16:332:5xx/6xx); cross-cutting approved courses outside ECE and 6 thesis credits (332:701/702) do not count toward residency; 9 credits ECE done so 6 remain. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000922",
+  "my_answer": "All 6 remaining coursework credits must be ECE residency credits. The thesis option requires at least 15 residency credits (p.12). You have 9 from 16:332:5xx coursework, so 6 remain. The outside-department courses do not count, and the 701/702 thesis credits are excluded by name (p.12). Coursework totals 24 credits (pp.10-11), and you have 9+9=18, leaving exactly 6. Nothing in the handbook says an approved cross-cutting plan (p.11) waives the residency requirement.",
+  "pages": [
+   10,
+   11,
+   12
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

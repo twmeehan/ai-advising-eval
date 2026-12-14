@@ -1,0 +1,390 @@
+{
+ "question": "I'm a non-thesis Computer Engineering MS student. Which of my restricted elective options also appear on the Cybersecurity certificate's List A, which appear on its List B, and what List A/List B mix does a four-course certificate set need?",
+ "answer": "The List A overlap is 332:507, 332:514, 332:530, and 332:543. The List B overlap is 332:544 and Machine Vision. Your restricted elective list prints Machine Vision as 322:561, while the certificate lists it as 332:561. The certificate's four courses must include at least two from List A and at most two from List B.",
+ "key_points": [
+  "The Computer Engineering restricted electives on certificate List A are 332:507, 332:514, 332:530, and 332:543.",
+  "The ones on certificate List B are 332:544 and Machine Vision (332:561, printed 322:561 in the CompE list).",
+  "The certificate requires at least two List A courses and at most two List B courses."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "• Cybersecurity: 12 credits (equivalent to 4 courses)",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "RESTRICTED ELECTIVE COURSES\n• 332:507 Security Engineering\n• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep Learning\n• 332:534 Distributed Deep Learning",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "• 332:543 Communication Networks I\n• 332:544 Communication Networks II\n• 332:560 Computer Graphics\n• 322:561 Machine Vision",
+   "found_pages": [
+    40,
+    41
+   ]
+  },
+  {
+   "page": 53,
+   "quote": "The coursework for the cybersecurity certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+   "found_pages": [
+    53
+   ]
+  },
+  {
+   "page": 53,
+   "quote": "LIST A\n• 332:506 Applied Controls\n• 332:507 Security Engineering\n• 332:514 Data-Driven Systems and Controls\n• 332:530 Introduction to Deep Learning\n• 332:543 Communication Networks I",
+   "found_pages": [
+    53
+   ]
+  },
+  {
+   "page": 53,
+   "quote": "LIST B\n• 332:501 Systems Analysis\n• 332:542 Information Theory and Coding\n• 332:544 Communication Networks II\n• 332:557 Quantum Computing and Communications Algorithms\n• 332:561 Machine Vision",
+   "found_pages": [
+    53
+   ]
+  }
+ ],
+ "sections": [
+  "5",
+  "Appendix B.5",
+  "Appendix D.1"
+ ],
+ "topic": "Certificate Course Overlap",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "non-thesis Computer Engineering MS student",
+ "id": "q001124",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Computer Engineering MS and Cybersecurity certificate",
+   "theme": "Whether a Computer Engineering student can assemble the Cybersecurity certificate using only Computer Engineering restricted electives and preserve both permitted certificate list distributions.",
+   "tests": "Compare the Computer Engineering restricted-elective list with both Cybersecurity certificate lists and apply the four-course total, List A minimum, and List B cap.",
+   "bank_sim": 0.8297
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a Computer Engineering student can assemble the Cybersecurity certificate using only Computer Engineering restri",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:40:17",
+   "version": {
+    "id": "q001124",
+    "question": "I’m planning four three-credit restricted electives for my non-thesis Computer Engineering MS and would like those same four courses to cover the Cybersecurity certificate. Assuming I meet the certificate GPA, can I make one schedule with exactly one certificate List B course and a fallback with exactly two? Which courses would go in each schedule?",
+    "answer": "Yes. For three List A courses and one List B course, take 332:507, 332:530, 332:543, and 332:544. For two from each list, take 332:507, 332:530, 332:544, and Machine Vision (332:561), which the Computer Engineering restricted elective list prints as 322:561.",
+    "key_points": [
+     "A valid three-A, one-B schedule uses three of 332:507, 332:514, 332:530, and 332:543 plus either 332:544 or 332:561.",
+     "A valid two-A, two-B schedule uses two of those List A courses plus both 332:544 and 332:561.",
+     "The Computer Engineering list prints Machine Vision as 322:561 while the certificate lists it as 332:561."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "• Cybersecurity: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "RESTRICTED ELECTIVE COURSES\n• 332:507 Security Engineering\n• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep Learning\n• 332:534 Distributed Deep Learning",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:543 Communication Networks I\n• 332:544 Communication Networks II\n• 332:560 Computer Graphics\n• 322:561 Machine Vision",
+      "found_pages": [
+       40,
+       41
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the cybersecurity certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "LIST A\n• 332:506 Applied Controls\n• 332:507 Security Engineering\n• 332:514 Data-Driven Systems and Controls\n• 332:530 Introduction to Deep Learning\n• 332:543 Communication Networks I",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "LIST B\n• 332:501 Systems Analysis\n• 332:542 Information Theory and Coding\n• 332:544 Communication Networks II\n• 332:557 Quantum Computing and Communications Algorithms\n• 332:561 Machine Vision",
+      "found_pages": [
+       53
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "Appendix B.5",
+     "Appendix D.1"
+    ],
+    "topic": "Certificate Course Overlap",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "Computer Engineering MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001124",
+     "answer": "Yes, both are possible. The certificate needs 4 courses with at least 2 from List A and at most 2 from List B. The Computer Engineering restricted electives that are also certificate courses are:\n- List A: 332:507, 332:514, 332:530, 332:543.\n- List B: 332:544 and Machine Vision (listed as '322:561', a typo for 332:561).\n\nSchedule with exactly one List B course: any three of {507, 514, 530, 543} plus one of {544, 561}. For example: 507, 514, 530 and 544.\n\nFallback with exactly two List B courses: any two of {507, 514, 530, 543} plus both 544 and 561. For example: 507, 530, 544 and 561.\n\nCourses 332:565 (certificate List A) and 332:501, 542 and 557 (List B) don't fit. 565 is a CompE Core List A course, not a restricted elective, and 501, 542 and 557 are not CompE restricted electives.",
+     "pages": [
+      40,
+      53,
+      25,
+      10,
+      15
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never explicitly says whether a course can count toward both the MS and a certificate. It only says certificates can be pursued 'alongside' degrees, so confirm double-counting with the Graduate Program Office. Also, 322:561 is a typo for 332:561. The 'one B' schedule has several valid combinations."
+    },
+    "fact_checker": {
+     "id": "q001124",
+     "my_answer": "Both schedules are possible from the list overlap. One List B course: three of 332:507, 514, 530, 543 plus either 332:544 or Machine Vision. Two List B courses: two of those List A courses plus both 332:544 and Machine Vision. Machine Vision is printed as 322:561 in the CompE list and is presumably 332:561. The handbook never says whether MS courses may also count toward a certificate.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The unqualified 'Yes' assumes the same four courses can count toward both the MS and the certificate. The handbook only says students 'can pursue these certificates alongside their degree programs' (p.25). It never says whether courses may double-count, and the blind solver flagged this. Everything else checks out: the CompE restricted elective list (p.40) and Cybersecurity certificate List A and List B (p.53) overlap in exactly A = {507, 514, 530, 543} and B = {544, 561}, and both example schedules are valid."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is silent on whether a course can count toward both an MS degree and a certificate.",
+      "The fallback schedule relies on reading the CompE entry '322:561 Machine Vision' (p.40) as 332:561. The answer flags this typo correctly."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the question so it no longer depends on double-counting. For example: 'Which four courses that appear both on the Computer Engineering MS restricted elective list and on the Cybersecurity certificate lists would give (a) exactly one certificate List B course and (b) exactly two, while meeting the certificate's List A/List B rule?' Change the answer's opening 'Yes.' to 'Based on list membership, yes' and add: 'the handbook does not say whether courses can count toward both the MS and the certificate; confirm with the Graduate Program Office.' Keep the example schedules, the key points and the evidence."
+    },
+    "quality": {
+     "id": "q001124",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The question asks for 'one schedule' and 'a fallback' with 'which courses,' but several valid schedules exist. The reference picks one, so the question has no single gradeable answer unless the grader accepts any valid set.",
+      "The question assumes one course can satisfy both the MS restricted-elective requirement and the certificate. The handbook does not address double counting, yet the reference answers 'Yes' without qualification.",
+      "The question contains a bundle of related parts (two schedules plus course lists), which is acceptable but makes grading heavier.",
+      "The handbook's Computer Engineering list prints Machine Vision as 322:561 (a typo). The answer and key point 3 handle this correctly, but key point 3 is a note about the typo rather than a direct answer to what was asked."
+     ],
+     "verdict": "revise",
+     "fix": "(1) Reword the question so it asks for one valid schedule with exactly one certificate List B course and one valid schedule with exactly two, without requiring a unique answer. (2) Remove the implied assumption that the same courses can count toward both the MS and the certificate, or add that the reference must state the handbook does not say whether overlapping courses can count toward both. (3) In the reference answer, keep the two example schedules, note that any valid combination from the Computer Engineering restricted electives overlapping the certificate lists is acceptable, and state the 322:561 typo only briefly. Keep the key points consistent with these changes.",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reviewers flagged two problems: the question assumed courses could double-count toward the MS and the certificate, which the handbook doesn't address, and it asked for 'which schedule' when many valid schedules exist. I narrowed the question to the list overlap plus the certificate's List A/List B rule, so it now has one crisp answer and no double-counting assumption. The 322:561 typo is ",
+   "at": "2026-12-13T23:41:01"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:44:08",
+   "version": {
+    "id": "q001124",
+    "question": "I'm a non-thesis Computer Engineering MS student. Which of my restricted elective options also appear on the Cybersecurity certificate's List A, which appear on its List B, and what List A/List B mix does a four-course certificate set need?",
+    "answer": "The List A overlap is 332:507, 332:514, 332:530, and 332:543. The List B overlap is 332:544 and Machine Vision. Your restricted elective list prints Machine Vision as 322:561, while the certificate lists it as 332:561. The certificate's four courses must include at least two from List A and at most two from List B.",
+    "key_points": [
+     "The Computer Engineering restricted electives on certificate List A are 332:507, 332:514, 332:530, and 332:543.",
+     "The ones on certificate List B are 332:544 and Machine Vision (332:561, printed 322:561 in the CompE list).",
+     "The certificate requires at least two List A courses and at most two List B courses."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "• Cybersecurity: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "RESTRICTED ELECTIVE COURSES\n• 332:507 Security Engineering\n• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep Learning\n• 332:534 Distributed Deep Learning",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:543 Communication Networks I\n• 332:544 Communication Networks II\n• 332:560 Computer Graphics\n• 322:561 Machine Vision",
+      "found_pages": [
+       40,
+       41
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the cybersecurity certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "LIST A\n• 332:506 Applied Controls\n• 332:507 Security Engineering\n• 332:514 Data-Driven Systems and Controls\n• 332:530 Introduction to Deep Learning\n• 332:543 Communication Networks I",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "LIST B\n• 332:501 Systems Analysis\n• 332:542 Information Theory and Coding\n• 332:544 Communication Networks II\n• 332:557 Quantum Computing and Communications Algorithms\n• 332:561 Machine Vision",
+      "found_pages": [
+       53
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "Appendix B.5",
+     "Appendix D.1"
+    ],
+    "topic": "Certificate Course Overlap",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "non-thesis Computer Engineering MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001124",
+     "answer": "Your CE restricted electives that are also on Cybersecurity certificate List A are 332:507 Security Engineering, 332:514 Data-Driven Systems and Controls, 332:530 Introduction to Deep Learning, and 332:543 Communication Networks I. On List B, the overlaps are 332:544 Communication Networks II and Machine Vision (listed in the CE section as '322:561', apparently a typo for 332:561). The certificate is 12 credits (4 courses) with a combined GPA of at least 3.0. It needs at least two courses from List A and at most two from List B, so a four-course set can be 2A+2B, 3A+1B, or 4A.",
+     "pages": [
+      40,
+      53,
+      25
+     ],
+     "confidence": "medium",
+     "notes": "Other List A and B courses are not on the CE restricted list. 332:565 is a CE core (List A) course, and 332:501 is a CE core List B course, so neither counts as a restricted elective. 332:548, 506, 558, 542 and 557 do not appear in the CE restricted list. The '322:561' typo makes the Machine Vision match an inference. The certificate lists also say '332:561 Machine Vision'."
+    },
+    "fact_checker": {
+     "id": "q001124",
+     "my_answer": "The List A overlaps are 332:507, 514, 530 and 543. The List B overlaps are 332:544 and Machine Vision, which the CompE list prints as 322:561. A four-course certificate set needs at least two List A courses and at most two List B courses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001124",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "Mostly a course-list lookup (overlap enumeration), which edges toward name-list trivia rather than advising judgment.",
+      "Overlap lists check out against Appendix B.5 (CompE restricted electives) and Appendix D.1 (Cybersecurity List A/B). 332:565 is correctly excluded because it sits in CompE core List A, not restricted electives.",
+      "Handles the 322:561 vs 332:561 typo correctly, and the List A/B constraint (at least two from A, at most two from B) is stated accurately."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:44:08"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:47:48"
+  }
+ ],
+ "updated": "2026-12-13T23:47:48",
+ "reviews": {
+  "solver": {
+   "id": "q001124",
+   "answer": "Your CE restricted electives that are also on Cybersecurity certificate List A are 332:507 Security Engineering, 332:514 Data-Driven Systems and Controls, 332:530 Introduction to Deep Learning, and 332:543 Communication Networks I. On List B, the overlaps are 332:544 Communication Networks II and Machine Vision (listed in the CE section as '322:561', apparently a typo for 332:561). The certificate is 12 credits (4 courses) with a combined GPA of at least 3.0. It needs at least two courses from List A and at most two from List B, so a four-course set can be 2A+2B, 3A+1B, or 4A.",
+   "pages": [
+    40,
+    53,
+    25
+   ],
+   "confidence": "medium",
+   "notes": "Other List A and B courses are not on the CE restricted list. 332:565 is a CE core (List A) course, and 332:501 is a CE core List B course, so neither counts as a restricted elective. 332:548, 506, 558, 542 and 557 do not appear in the CE restricted list. The '322:561' typo makes the Machine Vision match an inference. The certificate lists also say '332:561 Machine Vision'."
+  },
+  "fact_checker": {
+   "id": "q001124",
+   "my_answer": "The List A overlaps are 332:507, 514, 530 and 543. The List B overlaps are 332:544 and Machine Vision, which the CompE list prints as 322:561. A four-course certificate set needs at least two List A courses and at most two List B courses.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001124",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "Mostly a course-list lookup (overlap enumeration), which edges toward name-list trivia rather than advising judgment.",
+    "Overlap lists check out against Appendix B.5 (CompE restricted electives) and Appendix D.1 (Cybersecurity List A/B). 332:565 is correctly excluded because it sits in CompE core List A, not restricted electives.",
+    "Handles the 322:561 vs 332:561 typo correctly, and the List A/B constraint (at least two from A, at most two from B) is stated accurately."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Cybersecurity certificate and CompE restricted electives",
+  "theme": "Overlap between Computer Engineering non-thesis restricted electives and Cybersecurity certificate Lists A and B, plus certificate mix.",
+  "tests": "List A overlap: 332:507, 332:514, 332:530, 332:543; List B overlap: 332:544 and Machine Vision (322:561 in CompE list, 332:561 in certificate); certificate requires 4 courses with min two from List A and max two from List B.",
+  "skill": "cross-reference lists and combine rules",
+  "text": "Cybersecurity certificate and CompE restricted electives. Overlap between Computer Engineering non-thesis restricted electives and Cybersecurity certificate Lists A and B, plus certificate mix. Tests: List A overlap: 332:507, 332:514, 332:530, 332:543; List B overlap: 332:544 and Machine Vision (322:561 in CompE list, 332:561 in certificate); certificate requires 4 courses with min two from List A and max two from List B. Skill: cross-reference lists and combine rules."
+ },
+ "audit": {
+  "id": "q001124",
+  "my_answer": "The CompE restricted electives on Cybersecurity certificate List A are 332:507, 332:514, 332:530 and 332:543. 332:506, 548, 558 and 565 are not CompE restricted electives; 565 is a CompE List A core course. The ones on certificate List B are 332:544 and Machine Vision, which the CompE list prints as 322:561 and the certificate lists as 332:561. 332:501 is CompE core List B, and 542 and 557 are not on the CompE list. A four-course certificate set needs at least two List A courses and at most two List B courses.",
+  "pages": [
+   25,
+   40,
+   53
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

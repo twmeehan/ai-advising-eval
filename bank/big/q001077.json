@@ -1,0 +1,336 @@
+{
+ "question": "I'm auditing my Cybersecurity MS coursework before picking next semester's classes. I passed three regular Rutgers courses worth three credits each: 198:544 Computer Security online, 198:546 Computer System Security in person, and 16:332:507 Security Engineering in person. Which of these can I count toward the three Cybersecurity cores, and how many ECE residency credits do they give me?",
+ "answer": "Two courses count toward the core requirement: 198:546 and 16:332:507. The online outside-department course, 198:544, cannot be used for MS degree coursework even though it is on the core list. Only 16:332:507 earns ECE residency credit, so you have three residency credits. The 198 courses earn none.",
+ "key_points": [
+  "Online 198:544 is ineligible for MS degree coursework despite being listed as a core.",
+  "In-person 198:546 counts as a core and earns no ECE residency credit.",
+  "16:332:507 counts as a core and supplies all three ECE residency credits."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 42,
+   "quote": "CORE COURSES\n• 332:507 Security Engineering",
+   "found_pages": [
+    42,
+    51
+   ]
+  },
+  {
+   "page": 43,
+   "quote": "• 198:544 Computer Security\n• 198:546 Computer System Security\nRESTRICTED ELECTIVE COURSES",
+   "found_pages": [
+    43
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.8"
+ ],
+ "topic": "Online cybersecurity core eligibility",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Cybersecurity MS student",
+ "id": "q001077",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Cybersecurity MS and external coursework modality",
+   "theme": "Auditing a transcript with an online Rutgers Computer Science security course, an in-person Rutgers Computer Science security course, and an ECE security course for Cybersecurity core and residency planning.",
+   "tests": "The Cybersecurity core list includes courses from ECE and Computer Science. The MS online-course policy excludes online courses outside ECE, and ECE residency requires eligible graduate ECE courses.",
+   "bank_sim": 0.7992
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Auditing a transcript with an online Rutgers Computer Science security course, an in-person Rutgers Computer Science sec",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:39:56",
+   "version": {
+    "id": "q001077",
+    "question": "I'm auditing my Cybersecurity MS coursework before picking next semester's classes. I passed three regular Rutgers courses worth three credits each: 16:198:544 Computer Security online, 16:198:546 Computer System Security in person, and 16:332:507 Security Engineering in person. Which of these can I count toward the three Cybersecurity cores, and how many ECE residency credits do they give me?",
+    "answer": "Two courses count toward the core requirement, 16:198:546 and 16:332:507. The online Computer Science course, 16:198:544, is ineligible for MS degree coursework even though it appears on the core list. Only 16:332:507 earns ECE residency credit, for a total of three credits.",
+    "key_points": [
+     "Online 16:198:544 is ineligible for MS degree coursework despite being listed as a core.",
+     "In-person 16:198:546 counts as a core and earns no ECE residency credit.",
+     "16:332:507 counts as a core and supplies all three ECE residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 42,
+      "quote": "CORE COURSES\n• 332:507 Security Engineering",
+      "found_pages": [
+       42,
+       51
+      ]
+     },
+     {
+      "page": 43,
+      "quote": "• 198:544 Computer Security\n• 198:546 Computer System Security\nRESTRICTED ELECTIVE COURSES",
+      "found_pages": [
+       43
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.8"
+    ],
+    "topic": "Online cybersecurity core eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Cybersecurity MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001077",
+     "answer": "All three are on the Cybersecurity core list (198:544, 198:546, 332:507), so all three can count as cores (you need at least 3). Only 16:332:507 is a 332 ECE course and gives residency credit: 3 ECE residency credits. The two 198 courses are outside-department and give 0 residency credits. Online status matters: online courses outside ECE cannot satisfy MS course requirements, so 198:544 taken online does not count at all; that leaves 198:546 and 332:507 as countable cores (2 of 3), and you need one more core.",
+     "pages": [
+      12,
+      42,
+      43
+     ],
+     "confidence": "medium",
+     "notes": "Appendix B.8 lists 198:544 and 198:546 as cores. Section 3.2 excludes online courses taken outside ECE. The 198 courses are outside departments so the online 198:544 is ineligible. Whether 'Rutgers 198' is considered an outside department is per the extraction note (yes). 198:544 and 198:546 are also listed in B.8 without the 16: prefix; assumed the same.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q001077",
+     "my_answer": "Only 198:546 (in person) and 332:507 count as Cybersecurity cores, because the online 198:544 is an outside-department online course and is ineligible; only 332:507 gives ECE residency credit, for 3 credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference calls 16:198:544 'the online Computer Science course'. The handbook never identifies subject code 198 as Computer Science; it only distinguishes ECE (332) courses from courses outside the department (pp.12, 43)."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, replace 'The online Computer Science course, 16:198:544,' with 'The online outside-department course, 16:198:544,'. No other changes are needed."
+    },
+    "quality": {
+     "id": "q001077",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The course codes '16:198:544' and '16:198:546' do not match the handbook's notation, which uses '198:544' and '198:546' for non-ECE courses. This could confuse graders."
+     ],
+     "verdict": "revise",
+     "fix": "Replace '16:198:544' with '198:544' and '16:198:546' with '198:546' in both the question and the answer. Keep everything else unchanged.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed '16:198:544'/'16:198:546' to the handbook's notation '198:544'/'198:546' in the question, answer, and key points (quality reviewer). Replaced 'online Computer Science course' with 'online outside-department course', because the handbook never names subject code 198 (fact checker). Added a clause stating that the two 198 courses earn no residency credit. Re-checked all evidence quo",
+   "at": "2026-12-13T23:40:31"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:41:27",
+   "version": {
+    "id": "q001077",
+    "question": "I'm auditing my Cybersecurity MS coursework before picking next semester's classes. I passed three regular Rutgers courses worth three credits each: 198:544 Computer Security online, 198:546 Computer System Security in person, and 16:332:507 Security Engineering in person. Which of these can I count toward the three Cybersecurity cores, and how many ECE residency credits do they give me?",
+    "answer": "Two courses count toward the core requirement: 198:546 and 16:332:507. The online outside-department course, 198:544, cannot be used for MS degree coursework even though it is on the core list. Only 16:332:507 earns ECE residency credit, so you have three residency credits. The 198 courses earn none.",
+    "key_points": [
+     "Online 198:544 is ineligible for MS degree coursework despite being listed as a core.",
+     "In-person 198:546 counts as a core and earns no ECE residency credit.",
+     "16:332:507 counts as a core and supplies all three ECE residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "online courses taken outside of the ECE\ndepartment, as well as short courses (e.g., winter break, spring break, two-week courses), are not eligible\nto satisfy the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 42,
+      "quote": "CORE COURSES\n• 332:507 Security Engineering",
+      "found_pages": [
+       42,
+       51
+      ]
+     },
+     {
+      "page": 43,
+      "quote": "• 198:544 Computer Security\n• 198:546 Computer System Security\nRESTRICTED ELECTIVE COURSES",
+      "found_pages": [
+       43
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.8"
+    ],
+    "topic": "Online cybersecurity core eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Cybersecurity MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001077",
+     "answer": "Two of the three can count as cores: 16:332:507 Security Engineering and 198:546 Computer System Security, both on the Cybersecurity core list. 198:544 is also a listed core, but it was taken online outside the ECE department, and the handbook says online courses outside ECE cannot satisfy MS course requirements, so it does not count. You therefore still need one more core. Residency credits come only from ECE courses numbered 16:332:5xx/6xx, so you get 3 residency credits, all from 332:507. The two 198 courses give none.",
+     "pages": [
+      11,
+      12,
+      42,
+      43
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't say whether 198:544 online could be waived by petition. Substitution petitions exist for unlisted courses, not for the online ban. The Cybersecurity core list also shows 332:565 as 'Hardware and System Security', with minor naming variations."
+    },
+    "fact_checker": {
+     "id": "q001077",
+     "my_answer": "16:332:507 and the in-person 198:546 count as Cybersecurity cores; the online 198:544 cannot count because online courses outside ECE can't satisfy MS course requirements (p.12); only 332:507 gives ECE residency credit, so 3 residency credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001077",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Minor: 'the three Cybersecurity cores' presumes the student needs all three from this set, which matches the handbook's 'at least 3 Core courses' rule but is not stated in the question. This does not make the item ambiguous."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:41:27"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001077",
+   "answer": "Two of the three can count as cores: 16:332:507 Security Engineering and 198:546 Computer System Security, both on the Cybersecurity core list. 198:544 is also a listed core, but it was taken online outside the ECE department, and the handbook says online courses outside ECE cannot satisfy MS course requirements, so it does not count. You therefore still need one more core. Residency credits come only from ECE courses numbered 16:332:5xx/6xx, so you get 3 residency credits, all from 332:507. The two 198 courses give none.",
+   "pages": [
+    11,
+    12,
+    42,
+    43
+   ],
+   "confidence": "high",
+   "notes": "The handbook doesn't say whether 198:544 online could be waived by petition. Substitution petitions exist for unlisted courses, not for the online ban. The Cybersecurity core list also shows 332:565 as 'Hardware and System Security', with minor naming variations."
+  },
+  "fact_checker": {
+   "id": "q001077",
+   "my_answer": "16:332:507 and the in-person 198:546 count as Cybersecurity cores; the online 198:544 cannot count because online courses outside ECE can't satisfy MS course requirements (p.12); only 332:507 gives ECE residency credit, so 3 residency credits.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001077",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Minor: 'the three Cybersecurity cores' presumes the student needs all three from this set, which matches the handbook's 'at least 3 Core courses' rule but is not stated in the question. This does not make the item ambiguous."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Cybersecurity MS core eligibility and residency credit",
+  "theme": "Which completed courses count as Cybersecurity cores given online/outside-department restrictions, and how many ECE residency credits result.",
+  "tests": "Online courses outside ECE are ineligible for MS coursework even if on the core list. In-person 198:546 and 332:507 count as cores. Only 16:332:5xx/6xx ECE courses earn ECE residency credit, so 3 credits from 332:507; 198 courses earn none.",
+  "skill": "apply rules to a case / count credits",
+  "text": "Cybersecurity MS core eligibility and residency credit. Which completed courses count as Cybersecurity cores given online/outside-department restrictions, and how many ECE residency credits result. Tests: Online courses outside ECE are ineligible for MS coursework even if on the core list. In-person 198:546 and 332:507 count as cores. Only 16:332:5xx/6xx ECE courses earn ECE residency credit, so 3 credits from 332:507; 198 courses earn none. Skill: apply rules to a case / count credits."
+ },
+ "audit": {
+  "id": "q001077",
+  "my_answer": "Two courses count toward the core: 198:546 (in person) and 16:332:507. 198:544 cannot count because online courses from outside the ECE department are ineligible for MS course requirements. Only 16:332:507 earns ECE residency credit, so the total is 3 residency credits.",
+  "pages": [
+   12,
+   42,
+   43
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

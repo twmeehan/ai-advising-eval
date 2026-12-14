@@ -1,0 +1,217 @@
+{
+ "question": "I'm a full-time grad student, and my official GA letter says the appointment is part-time for exactly ten months. A labmate says I have to use the full-time GA registration code if I want the appointment to meet the health insurance criterion. Is that right, and which code and prefix should I use?",
+ "answer": "No. Register for the part-time GA appointment under 16:332:867 with the E credit prefix. The stated health insurance criterion is an appointment lasting at least ten months, which your appointment meets.",
+ "key_points": [
+  "The part-time GA registration code is 16:332:867.",
+  "Use the E credit prefix.",
+  "The ten-month appointment meets the stated GA health insurance duration criterion."
+ ],
+ "evidence": [
+  {
+   "page": 30,
+   "quote": "Like TAs, GAs are also available to full-time graduate students and\noffer a monthly stipend, tuition remission, fee remission, and health insurance benefits for appointments\nlasting 10 months or more.",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "10",
+  "12.3"
+ ],
+ "topic": "GA workload and insurance",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "full-time graduate student with a part-time GA appointment",
+ "id": "q000963",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Part-time assistantships and insurance",
+   "theme": "A student offered a ten-month part-time GA appointment wants to distinguish the registration code indicated by the appointment's workload from the duration criterion stated for health insurance.",
+   "tests": "GA registration uses different codes for full-time and part-time appointments, and the GA benefits description ties health insurance to appointments lasting at least ten months.",
+   "bank_sim": 0.8119
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student offered a ten-month part-time GA appointment wants to distinguish the registration code indicated by the appoi",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:32:47",
+   "version": {
+    "id": "q000963",
+    "question": "I'm a full-time grad student, and my official GA letter says the appointment is part-time for exactly ten months. A labmate says I have to use the full-time GA registration code if I want the appointment to meet the health insurance criterion. Is that right, and which code and prefix should I use?",
+    "answer": "No. Register for the part-time GA appointment under 16:332:867 with the E credit prefix. The stated health insurance criterion is an appointment lasting at least ten months, which your appointment meets.",
+    "key_points": [
+     "The part-time GA registration code is 16:332:867.",
+     "Use the E credit prefix.",
+     "The ten-month appointment meets the stated GA health insurance duration criterion."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Like TAs, GAs are also available to full-time graduate students and\noffer a monthly stipend, tuition remission, fee remission, and health insurance benefits for appointments\nlasting 10 months or more.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "GA workload and insurance",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "full-time graduate student with a part-time GA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000963",
+     "answer": "Your labmate is not right on the health insurance point. The handbook ties health insurance to appointment length (10 months or more), not to full-time status, so your 10-month appointment meets that criterion. Register according to your actual appointment type. Yours is part-time, so use 16:332:867 with the 'E' credit prefix, not the full-time code 16:332:866. Full-time GA appointments require 6 credits per term. You should not register for assistantship codes that do not match your appointment letter.",
+     "pages": [
+      30,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says GAs get health insurance \"for appointments lasting 10 months or more\" and never explicitly says whether part-time appointments qualify. It states only the duration criterion. The Department Administrator can confirm benefits specifics (p. 31)."
+    },
+    "fact_checker": {
+     "id": "q000963",
+     "my_answer": "No. Register under the part-time GA code 16:332:867 with the \"E\" credit prefix, as your letter states; the handbook's only stated health-insurance condition for GAs is an appointment lasting 10 months or more, which a ten-month appointment meets.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000963",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Answering requires combining the GA registration codes and E prefix in Section 12.3 with the 10-month health insurance criterion in Section 10, so the item is multi-hop rather than a single-section scenario.",
+      "The two parts (whether the labmate is right, and which code and prefix to use) are closely related and acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:32:47"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000963",
+   "answer": "Your labmate is not right on the health insurance point. The handbook ties health insurance to appointment length (10 months or more), not to full-time status, so your 10-month appointment meets that criterion. Register according to your actual appointment type. Yours is part-time, so use 16:332:867 with the 'E' credit prefix, not the full-time code 16:332:866. Full-time GA appointments require 6 credits per term. You should not register for assistantship codes that do not match your appointment letter.",
+   "pages": [
+    30,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says GAs get health insurance \"for appointments lasting 10 months or more\" and never explicitly says whether part-time appointments qualify. It states only the duration criterion. The Department Administrator can confirm benefits specifics (p. 31)."
+  },
+  "fact_checker": {
+   "id": "q000963",
+   "my_answer": "No. Register under the part-time GA code 16:332:867 with the \"E\" credit prefix, as your letter states; the handbook's only stated health-insurance condition for GAs is an appointment lasting 10 months or more, which a ten-month appointment meets.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000963",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Answering requires combining the GA registration codes and E prefix in Section 12.3 with the 10-month health insurance criterion in Section 10, so the item is multi-hop rather than a single-section scenario.",
+    "The two parts (whether the labmate is right, and which code and prefix to use) are closely related and acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Graduate assistantship registration",
+  "theme": "Which registration code and credit prefix a part-time GA uses, and whether a ten-month part-time appointment meets the GA health insurance criterion.",
+  "tests": "Part-time GA registers under 16:332:867 (full-time is 16:332:866); TA/GA appointments use the E credit prefix; GA health insurance benefit applies to appointments of 10 months or more, so a ten-month appointment qualifies regardless of full/part-time code.",
+  "skill": "combine two rules",
+  "text": "Graduate assistantship registration. Which registration code and credit prefix a part-time GA uses, and whether a ten-month part-time appointment meets the GA health insurance criterion. Tests: Part-time GA registers under 16:332:867 (full-time is 16:332:866); TA/GA appointments use the E credit prefix; GA health insurance benefit applies to appointments of 10 months or more, so a ten-month appointment qualifies regardless of full/part-time code. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000963",
+  "my_answer": "No. Your appointment is part-time, so register under 16:332:867 (GA part time) with the \"E\" credit prefix. The handbook ties GA health insurance benefits to appointments lasting 10 months or more, and a ten-month appointment meets that. It does not tie the benefit to the full-time code.",
+  "pages": [
+   30,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

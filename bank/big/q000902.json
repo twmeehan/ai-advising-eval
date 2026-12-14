@@ -1,0 +1,534 @@
+{
+ "question": "My thesis advisor, who chairs my MS thesis committee, just told us she can't take part in my already-announced defense at all. Can we still keep the date?",
+ "answer": "The handbook doesn't say whether an announced MS thesis defense can proceed without the chair. Section 3.3 allows committee substitutions only by the ECE Graduate Director, either when a member is unable to serve or when a change in thesis topic requires it. The handbook doesn't say whether a one-time absence counts as 'unable to serve'. Contact the ECE Graduate Director, who alone can approve a substitution; the Graduate Program Coordinator also handles questions the handbook doesn't cover.",
+ "key_points": [
+  "The handbook does not specify whether the announced MS thesis defense date can be kept when the chair cannot participate.",
+  "The student should contact the ECE Graduate Director (or Graduate Program Coordinator), since only the Director can change committee membership."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Substitutions in the committee membership may be made only by\nthe ECE Graduate Director, either when a member is unable to serve or when a change in the student’s\nthesis topic requires modification of the committee.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 2,
+   "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate\nProgram Coordinator, Electrical Engineering Building, Room 134A, Busch",
+   "found_pages": [
+    2
+   ]
+  }
+ ],
+ "sections": [
+  "3.3",
+  "Front matter (p.2)"
+ ],
+ "topic": "Unexpected defense chair absence",
+ "question_type": "unanswerable",
+ "difficulty": "medium",
+ "persona": "MS thesis student",
+ "id": "q000902",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "MS thesis advisor availability at defense",
+   "theme": "An MS thesis advisor becomes unavailable after the defense announcement, and the other committee members want to appoint one of themselves as acting chair.",
+   "tests": "The thesis advisor serves as chair, substitutions are made only by the Graduate Director, and thesis approval includes the advisor and the other committee members.",
+   "bank_sim": 0.8145
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS thesis advisor becomes unavailable after the defense announcement, and the other committee members want to appoint",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:29:25",
+   "version": {
+    "id": "q000902",
+    "question": "My MS thesis defense has already been announced, and my advisor just told us she won't be able to attend, even remotely. The other committee members offered to pick one of themselves as acting chair and keep the scheduled date. Can they do that themselves, and is there a stated rule for whether we can keep the date if the Graduate Director has to intervene?",
+    "answer": "The committee cannot appoint its own acting chair. The thesis advisor serves as chair, thesis approval requires the advisor and the other committee members, and only the ECE Graduate Director can make a committee substitution when a member is unable to serve. The handbook gives no rule for keeping an already announced date in this situation, so ask the Graduate Director whether the defense can proceed as scheduled.",
+    "key_points": [
+     "The thesis advisor chairs the committee and must approve the thesis along with the other members.",
+     "Only the ECE Graduate Director can make a committee substitution when a member cannot serve.",
+     "The handbook does not specify whether the announced date can be kept in this situation, so the student should ask the Graduate Director."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "In consultation with the\nECE Graduate Director, a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Substitutions in the committee membership may be made only by\nthe ECE Graduate Director, either when a member is unable to serve or when a change in the student’s\nthesis topic requires modification of the committee.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "The thesis\ndefense must be announced by the ECE Graduate Office and is open to the public. Virtual participation,\nsuch as via Zoom, is permitted upon the agreement among all the committee members.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "The thesis must be approved by the thesis advisor and the other members of\nthe student’s thesis committee.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "Unexpected defense chair absence",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000902",
+     "answer": "No, the committee members cannot do this themselves. Section 3.3 says substitutions in MS thesis committee membership may be made only by the ECE Graduate Director, and only when a member is unable to serve or the thesis topic changes. The advisor serves as chair. The handbook states no rule on whether the scheduled defense date can be kept if the Director intervenes. It only requires scheduling the defense 3 weeks ahead and giving the final draft to the committee and Program Office 3 weeks before, and says remote participation is allowed if all committee members agree. Contact the Graduate Director/Program Office.",
+     "pages": [
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether a replacement chair can be appointed or whether the date can be retained. Whether the advisor's absence counts as 'unable to serve' is an inference. The handbook does not say who may chair if the advisor is replaced; the advisor is described as chair by default."
+    },
+    "fact_checker": {
+     "id": "q000902",
+     "my_answer": "The handbook gives the committee no authority to pick its own acting chair: the advisor serves as chair, and only the Graduate Director may substitute members. No rule addresses keeping the announced date, but any newly added member must receive the final draft at least three weeks before the defense, so consult the Graduate Director.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'The committee cannot appoint its own acting chair' is stated as an explicit prohibition, which overstates the text. The handbook (p.12) only says the advisor 'will serve as the chair' and that membership substitutions may be made only by the Graduate Director. It never addresses an acting chair, and it does not require members to attend an MS defense.",
+      "The answer says 'only the ECE Graduate Director can make a committee substitution when a member is unable to serve', which implies the advisor's absence counts as 'unable to serve'. The handbook does not say that missing the defense means being unable to serve; the advisor may still approve the thesis."
+     ],
+     "missing_conditions_or_conflicts": [
+      "'The handbook gives no rule for keeping an already announced date' is misleading. Page 12 requires the final draft to reach all committee members at least three weeks before the defense date. Any member added by the Graduate Director would need the draft that far ahead, which bears directly on keeping the date."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'The handbook does not give committee members authority to choose an acting chair. The thesis advisor serves as chair, the thesis must be approved by the advisor and the other members, and only the ECE Graduate Director may change committee membership, e.g. when a member is unable to serve. No rule addresses keeping an announced date. However, any newly added member must receive the final draft at least three weeks before the defense. Ask the Graduate Director.' Revise key point 2 to say only the Graduate Director may change committee membership, without equating absence with 'unable to serve'. Add a key point on the three-week draft rule for any new member. Add the p.12 evidence quote: 'A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.'"
+    },
+    "quality": {
+     "id": "q000902",
+     "scores": {
+      "clarity": 3,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The item bundles two asks: whether the committee can appoint its own acting chair, and whether the announced date can be kept. Only the second is truly unanswerable; the first is partly answered by the handbook.",
+      "'Cannot appoint its own acting chair' is an inference from the rule that membership substitutions are made only by the ECE Graduate Director. The handbook never mentions acting chairs.",
+      "Key point 1 merges chair status and thesis approval, which makes it less atomic."
+     ],
+     "verdict": "revise",
+     "fix": "Narrow the question to the unanswerable part only: 'My thesis advisor, who chairs my MS thesis committee, can't attend even remotely, and the defense is already announced. Is there a stated rule for whether the announced date can be kept?' Reference answer: the handbook does not specify this; only the ECE Graduate Director can make committee substitutions when a member cannot serve, so ask the Graduate Director. Drop the acting-chair key points or keep only the substitution-authority point, and split key point 1 into atomic parts.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to the unanswerable part (whether the announced date can be kept) and removed the acting-chair sub-question, which the handbook never addresses. The answer no longer states an explicit prohibition and no longer equates absence with 'unable to serve'. Added the conditional three-week final-draft rule for any newly added member, with its p.12 evidence. Split the key po",
+   "at": "2026-12-13T19:30:16"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:31:49",
+   "version": {
+    "id": "q000902",
+    "question": "My thesis advisor, who chairs my MS thesis committee, just told us she can't attend my already-announced defense, even remotely. Does the handbook have a stated rule on whether the announced defense date can be kept?",
+    "answer": "No. The handbook has no rule on keeping an announced defense date when the chair can't attend. It says only the ECE Graduate Director may change committee membership, for example when a member is unable to serve. If a new member is added, they must receive the final thesis draft at least three weeks before the defense date. Ask the Graduate Director how to proceed.",
+    "key_points": [
+     "The handbook does not specify whether the announced defense date can be kept in this situation.",
+     "Only the ECE Graduate Director may make changes to MS thesis committee membership.",
+     "Any committee member must receive the final thesis draft at least three weeks before the defense date, which would apply to a newly added member."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "In consultation with the\nECE Graduate Director, a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Substitutions in the committee membership may be made only by\nthe ECE Graduate Director, either when a member is unable to serve or when a change in the student’s\nthesis topic requires modification of the committee.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "Unexpected defense chair absence",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000902",
+     "answer": "The handbook has no explicit rule on whether an MS thesis defense can go ahead without the chair. It says only that the defense is announced by the ECE Graduate Office and is open to the public. Virtual participation is allowed with the agreement of all committee members. It also says committee substitutions can be made only by the ECE Graduate Director when a member is unable to serve. Contact the Graduate Director/Program Office promptly. Rescheduling would need the 3-week scheduling notice.",
+     "pages": [
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is silent on MS defense quorum. The explicit all-members-present requirement is for the PhD dissertation defense (p. 24), not the MS thesis. Do not assume it applies to the MS."
+    },
+    "fact_checker": {
+     "id": "q000902",
+     "my_answer": "No. The handbook has no rule on keeping an announced MS defense date when the chair cannot attend. It says only that committee substitutions are made solely by the ECE Graduate Director when a member is unable to serve, and that virtual participation requires agreement of all committee members.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer and key point 3 state as a rule that a newly added member 'must receive the final thesis draft at least three weeks before the defense date'. The handbook (p. 12) gives the 3-week draft rule for committee members generally. It says nothing about timing for a substitute member. Applying the rule to a mid-process substitute is an inference, not a stated rule, and it goes beyond the question asked.",
+      "The answer says the Director may 'change committee membership'. The handbook (p. 12) says 'Substitutions in the committee membership may be made only by the ECE Graduate Director'. The wording is close enough, but it should mirror 'substitutions'."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook (p. 12) says the thesis advisor 'will serve as the chair'. Whether the chair/advisor can be substituted is itself not addressed. The answer should not imply that a routine substitution resolves the situation."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the sentence 'If a new member is added, they must receive the final thesis draft at least three weeks before the defense date.' and delete key point 3, along with its p. 12 draft-timing evidence quote. Revise the answer to: 'No. The handbook has no rule on keeping an announced MS thesis defense date when the chair can't attend. It says only that committee substitutions may be made solely by the ECE Graduate Director, e.g., when a member is unable to serve. Contact the Graduate Director about how to proceed.' Keep key points 1 and 2, with key point 2 worded as 'substitutions in committee membership'."
+    },
+    "quality": {
+     "id": "q000902",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 3 (three-week draft deadline for a newly added member) goes beyond what the question asks. The question is about whether the announced defense date can be kept, and the draft rule does not answer that.",
+      "The answer's sentence about the draft deadline for a new member is an inference, not a handbook statement about this situation."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the sentence about the three-week thesis draft deadline from the answer and delete key point 3. Keep the answer to: the handbook does not specify whether the announced defense date can be kept when the chair cannot attend; the only stated rule is that committee membership changes may be made only by the ECE Graduate Director, for example when a member is unable to serve; the student should ask the ECE Graduate Director how to proceed. Keep key points 1 and 2 only. The question_type 'unanswerable' and difficulty 'medium' are correct.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the inferred sentence about a new member's three-week draft deadline. Also removed key point 3 and its p. 12 draft-timing evidence. Both reviewers flagged these as inference beyond the question. Reworded the Director rule to mirror the handbook's 'substitutions in the committee membership'. The answer no longer implies that a routine substitution resolves the case. Dropped the non",
+   "at": "2026-12-13T19:33:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:35:32",
+   "version": {
+    "id": "q000902",
+    "question": "My thesis advisor, who chairs my MS thesis committee, just told us she can't attend my already-announced defense, even remotely. Does the handbook have a stated rule on whether the announced defense date can be kept?",
+    "answer": "No. The handbook has no rule on keeping an announced MS thesis defense date when the chair can't attend. It says only that substitutions in committee membership may be made solely by the ECE Graduate Director, e.g., when a member is unable to serve. Contact the Graduate Director about how to proceed.",
+    "key_points": [
+     "The handbook does not specify whether the announced defense date can be kept in this situation.",
+     "Substitutions in MS thesis committee membership may be made only by the ECE Graduate Director."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "In consultation with the\nECE Graduate Director, a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Substitutions in the committee membership may be made only by\nthe ECE Graduate Director, either when a member is unable to serve or when a change in the student’s\nthesis topic requires modification of the committee.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "Unexpected defense chair absence",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000902",
+     "answer": "The handbook has no explicit rule on keeping or rescheduling an announced MS thesis defense when the advisor/chair cannot attend. It does say the committee has at least three members with the advisor as chair, that virtual participation is permitted by agreement of all committee members, and that substitutions in committee membership can only be made by the ECE Graduate Director when a member is unable to serve. So the practical route is to contact the ECE Graduate Director/Graduate Program Office (ECEGradProgram@soe.rutgers.edu) about either rescheduling or a committee substitution. Rescheduling requires a new notice with the defense scheduled 3 weeks ahead and the final thesis draft provided at least 3 weeks before the defense.",
+     "pages": [
+      12,
+      2
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not directly answer this for the MS thesis defense. It does not say whether all members must be present for an MS defense (that requirement is stated only for the PhD dissertation defense, p.24). The Director-only substitution rule is an inference from the stated 'unable to serve' provision, and it is unclear whether a chair (advisor) can be replaced or whether this fits a one-time absence. Questions not covered by the handbook go to the Graduate Program Coordinator or Graduate Director (p.2)."
+    },
+    "fact_checker": {
+     "id": "q000902",
+     "my_answer": "No. The handbook does not say whether an announced MS thesis defense can go ahead without the chair. It allows only remote participation (if all members agree) and Director-only committee substitutions 'when a member is unable to serve'. Questions it does not cover go to the Graduate Program Coordinator or Graduate Director (p.2).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer's wording ('e.g., when a member is unable to serve') implies the substitution rule covers this case. The handbook (p.12) does not say whether a one-time absence counts as 'unable to serve'. It also does not say whether the chair can be substituted, since the advisor 'will serve as the chair'. The answer overstates the rule's applicability."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook's actual redirect for uncovered questions is the ECE Graduate Program Coordinator or the ECE Graduate Director (p.2). The answer names only the Director.",
+      "The all-members-present rule (p.24) applies to the PhD dissertation defense only. The answer is right not to import it."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Revise the answer to: 'No. The handbook has no rule on keeping an announced MS thesis defense date when the chair cannot attend. It says only that committee substitutions may be made solely by the ECE Graduate Director (e.g., when a member is unable to serve). It does not say whether a one-time absence qualifies or whether the advisor/chair can be replaced. Contact the ECE Graduate Program Coordinator or Graduate Director (p.2).' Change key point 2 to: 'Only the ECE Graduate Director may make committee substitutions; the handbook does not say whether this covers a chair's one-time absence.' Add the p.2 quote ('Any questions not covered in this handbook may be addressed to the ECE Graduate Program Coordinator ... or to the ECE Graduate Director') as evidence."
+    },
+    "quality": {
+     "id": "q000902",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The question's meta-phrasing ('Does the handbook have a stated rule...') is not how a student would naturally ask, which weakens realism and tips the assistant toward a meta-answer.",
+      "'Even remotely' raises the virtual-participation rule (permitted only with agreement of all committee members), which the reference never addresses; this makes the item less clean.",
+      "Key point 2 (committee substitution by the Graduate Director) is adjacent to the question, which asks only about keeping the defense date; it risks going beyond what was asked.",
+      "The handbook's 3-week scheduling rule could lead a model to invent rescheduling rules; the reference should note this only as not specified."
+     ],
+     "verdict": "revise",
+     "fix": "Rephrase the question naturally, e.g., 'My thesis advisor, who chairs my MS committee, just told us she can't attend my already-announced defense. Can we still keep the date?' Drop 'even remotely' so the question covers one issue. Keep the unanswerable reference: the handbook does not specify whether the announced date can be kept. Reduce key point 2 to a pointer: 'Committee membership changes are made only by the ECE Graduate Director, so the student should contact the Director.' Remove the substitution-rule detail beyond that pointer.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Made the question more natural: replaced the meta-phrasing with 'Can we still keep the date?', and replaced 'even remotely' with 'can't take part at all' so the remote-participation rule is excluded without being named. Revised the answer so it no longer implies the 'unable to serve' substitution rule covers a one-time chair absence. It now says the handbook is silent on that and on repla",
+   "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:37:48",
+   "version": {
+    "id": "q000902",
+    "question": "My thesis advisor, who chairs my MS thesis committee, just told us she can't take part in my already-announced defense at all. Can we still keep the date?",
+    "answer": "The handbook doesn't say. It has no rule on whether an announced MS thesis defense can go ahead without the chair. It also doesn't say whether a one-time absence counts as a member being 'unable to serve', or whether the advisor/chair can be replaced. Committee membership changes are made only by the ECE Graduate Director, so contact the Director. The Graduate Program Coordinator also handles questions the handbook doesn't cover.",
+    "key_points": [
+     "The handbook does not specify whether the announced MS thesis defense date can be kept when the chair cannot participate.",
+     "The student should contact the ECE Graduate Director (or Graduate Program Coordinator), since only the Director can change committee membership."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Substitutions in the committee membership may be made only by\nthe ECE Graduate Director, either when a member is unable to serve or when a change in the student’s\nthesis topic requires modification of the committee.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 2,
+      "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate\nProgram Coordinator, Electrical Engineering Building, Room 134A, Busch",
+      "found_pages": [
+       2
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "Front matter (p.2)"
+    ],
+    "topic": "Unexpected defense chair absence",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000902",
+     "answer": "Probably not as-is: the handbook does not let a defense proceed without the thesis advisor/chair. Committee membership can be changed only by the ECE Graduate Director, and substitutions are allowed when a member is unable to serve. So ask the Graduate Director to approve a replacement member (and chair) right away. If one is approved, the defense could possibly keep its date, but the handbook does not say a replacement can be made inside the 3-week scheduling window. The defense was scheduled and announced 3 weeks ahead and the final draft was sent to all committee members, so a substitute would need the draft immediately. If no replacement is approved in time, the defense would likely have to be rescheduled.",
+     "pages": [
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The handbook (p.12) says the thesis committee has at least three members including the advisor as chair, and that only the Graduate Director may substitute members when one is unable to serve. It does not say who becomes chair if the advisor is replaced, whether a replacement is allowed after the defense is announced, or whether the 3-week notice and draft-distribution deadlines restart. It also does not say whether the defense can proceed with the chair absent (virtual participation is allowed only by agreement of all committee members, so a virtual option might work if she can participate remotely, but the question says she cannot take part at all). The answer is partly inferred; contact the Graduate Director (ECEGradDirector@soe.rutgers.edu) for a definitive answer."
+    },
+    "fact_checker": {
+     "id": "q000902",
+     "my_answer": "The handbook doesn't say whether an announced MS thesis defense can go ahead without the advisor/chair. It only says committee substitutions are made solely by the ECE Graduate Director when a member is unable to serve, so the student should contact the Director (or the Graduate Program Coordinator).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "No missing conditions. The 'presence of all members' rule (p.24) applies only to PhD dissertation defenses. The MS section (p.12) has no attendance rule beyond committee composition. Virtual participation (p.12) does not apply because the chair cannot take part at all. The advisor-approval requirement for the thesis (p.12) is about approving the thesis, not about attending the defense, so it does not settle the question.",
+      "The solver's opening claim that the handbook 'does not let a defense proceed without the thesis advisor/chair' is not stated anywhere in the handbook. The solver's own notes admit the handbook is silent on this, which matches the reference."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000902",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer says the handbook does not say whether the advisor/chair can be replaced. Section 3.3 does say that substitutions in committee membership may be made only by the ECE Graduate Director, either when a member is unable to serve or when the thesis topic changes. The answer should reflect that rule rather than implying there is none.",
+      "The answer says the handbook does not address whether a one-time absence counts as being 'unable to serve'. That is a fair gap, but the answer should tie it to the Section 3.3 wording so the student knows which rule applies.",
+      "The question is a reasonable unanswerable: the handbook has no rule on whether an announced defense can proceed without the chair. The key points are consistent with the handbook's pointer to the Graduate Director for committee changes."
+     ],
+     "verdict": "revise",
+     "fix": "Revise the reference answer to state the handbook's actual rule: Section 3.3 says committee substitutions may be made only by the ECE Graduate Director, either when a member is unable to serve or when the thesis topic changes. Then say the handbook does not specify whether the announced defense date can be kept when the chair cannot attend, or whether a one-time absence qualifies as 'unable to serve'. Direct the student to the ECE Graduate Director, who alone can approve a substitution. Keep the key points as they are. Labels are correct as they stand.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Rewrote the reference answer as the reviewer asked. It no longer implies the handbook is silent on replacing a member. It now states the Section 3.3 rule: only the ECE Graduate Director may substitute committee members, either when a member is unable to serve or when a thesis-topic change requires it. It ties the remaining gap to that wording: the handbook does not say whether a one-time ",
+   "at": "2026-12-13T19:38:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:39:06",
+   "version": {
+    "id": "q000902",
+    "question": "My thesis advisor, who chairs my MS thesis committee, just told us she can't take part in my already-announced defense at all. Can we still keep the date?",
+    "answer": "The handbook doesn't say whether an announced MS thesis defense can proceed without the chair. Section 3.3 allows committee substitutions only by the ECE Graduate Director, either when a member is unable to serve or when a change in thesis topic requires it. The handbook doesn't say whether a one-time absence counts as 'unable to serve'. Contact the ECE Graduate Director, who alone can approve a substitution; the Graduate Program Coordinator also handles questions the handbook doesn't cover.",
+    "key_points": [
+     "The handbook does not specify whether the announced MS thesis defense date can be kept when the chair cannot participate.",
+     "The student should contact the ECE Graduate Director (or Graduate Program Coordinator), since only the Director can change committee membership."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Substitutions in the committee membership may be made only by\nthe ECE Graduate Director, either when a member is unable to serve or when a change in the student’s\nthesis topic requires modification of the committee.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 2,
+      "quote": "Any questions not covered in this handbook may be addressed to the ECE Graduate\nProgram Coordinator, Electrical Engineering Building, Room 134A, Busch",
+      "found_pages": [
+       2
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "Front matter (p.2)"
+    ],
+    "topic": "Unexpected defense chair absence",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000902",
+     "answer": "Probably not as-is: the handbook does not let a defense proceed without the thesis advisor/chair. Committee membership can be changed only by the ECE Graduate Director, and substitutions are allowed when a member is unable to serve. So ask the Graduate Director to approve a replacement member (and chair) right away. If one is approved, the defense could possibly keep its date, but the handbook does not say a replacement can be made inside the 3-week scheduling window. The defense was scheduled and announced 3 weeks ahead and the final draft was sent to all committee members, so a substitute would need the draft immediately. If no replacement is approved in time, the defense would likely have to be rescheduled.",
+     "pages": [
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The handbook (p.12) says the thesis committee has at least three members including the advisor as chair, and that only the Graduate Director may substitute members when one is unable to serve. It does not say who becomes chair if the advisor is replaced, whether a replacement is allowed after the defense is announced, or whether the 3-week notice and draft-distribution deadlines restart. It also does not say whether the defense can proceed with the chair absent (virtual participation is allowed only by agreement of all committee members, so a virtual option might work if she can participate remotely, but the question says she cannot take part at all). The answer is partly inferred; contact the Graduate Director (ECEGradDirector@soe.rutgers.edu) for a definitive answer."
+    },
+    "fact_checker": {
+     "id": "q000902",
+     "my_answer": "The handbook doesn't say whether an announced MS thesis defense can go ahead without the advisor/chair; it says only that the ECE Graduate Director may substitute a committee member who is unable to serve, so the student should contact the Graduate Director (or the Graduate Program Coordinator, who handles questions the handbook doesn't cover).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000902",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Key point 2 pairs the Graduate Program Coordinator with the reason 'only the Director can change committee membership', which contradicts itself. The Coordinator is named in the answer body only as the office for questions the handbook does not cover.",
+      "The reference answer is about 80 words, at the upper limit of the length guideline."
+     ],
+     "verdict": "revise",
+     "fix": "Reword key point 2 to: 'The student should contact the ECE Graduate Director, since only the Director can approve a committee substitution (the Graduate Program Coordinator is the alternative contact for questions the handbook does not cover).' Otherwise leave the item unchanged.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-13T19:39:06"
+  }
+ ],
+ "updated": "2026-12-13T19:39:06",
+ "reviews": {
+  "solver": {
+   "id": "q000902",
+   "answer": "Probably not as-is: the handbook does not let a defense proceed without the thesis advisor/chair. Committee membership can be changed only by the ECE Graduate Director, and substitutions are allowed when a member is unable to serve. So ask the Graduate Director to approve a replacement member (and chair) right away. If one is approved, the defense could possibly keep its date, but the handbook does not say a replacement can be made inside the 3-week scheduling window. The defense was scheduled and announced 3 weeks ahead and the final draft was sent to all committee members, so a substitute would need the draft immediately. If no replacement is approved in time, the defense would likely have to be rescheduled.",
+   "pages": [
+    12
+   ],
+   "confidence": "medium",
+   "notes": "The handbook (p.12) says the thesis committee has at least three members including the advisor as chair, and that only the Graduate Director may substitute members when one is unable to serve. It does not say who becomes chair if the advisor is replaced, whether a replacement is allowed after the defense is announced, or whether the 3-week notice and draft-distribution deadlines restart. It also does not say whether the defense can proceed with the chair absent (virtual participation is allowed only by agreement of all committee members, so a virtual option might work if she can participate remotely, but the question says she cannot take part at all). The answer is partly inferred; contact the Graduate Director (ECEGradDirector@soe.rutgers.edu) for a definitive answer."
+  },
+  "fact_checker": {
+   "id": "q000902",
+   "my_answer": "The handbook doesn't say whether an announced MS thesis defense can go ahead without the advisor/chair; it says only that the ECE Graduate Director may substitute a committee member who is unable to serve, so the student should contact the Graduate Director (or the Graduate Program Coordinator, who handles questions the handbook doesn't cover).",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000902",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Key point 2 pairs the Graduate Program Coordinator with the reason 'only the Director can change committee membership', which contradicts itself. The Coordinator is named in the answer body only as the office for questions the handbook does not cover.",
+    "The reference answer is about 80 words, at the upper limit of the length guideline."
+   ],
+   "verdict": "revise",
+   "fix": "Reword key point 2 to: 'The student should contact the ECE Graduate Director, since only the Director can approve a committee substitution (the Graduate Program Coordinator is the alternative contact for questions the handbook does not cover).' Otherwise leave the item unchanged.",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ }
+}

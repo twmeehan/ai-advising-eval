@@ -1,0 +1,227 @@
+{
+ "question": "My thesis-track MS advisee in Electronic Devices, Circuits and Systems has exchange approval for a Princeton solid-state course that is fundamental to her degree and unavailable at Rutgers. The course is absent from her specialization's restricted elective list. Can she use the exchange approval to fill that slot, or does she need a separate request, and what goes in it?",
+ "answer": "She needs a separate substitution petition to the ECE Graduate Program Office. The petition must explain why the Princeton course should replace a listed restricted elective and include her thesis advisor’s endorsement.",
+ "key_points": [
+  "Exchange approval alone does not fill the restricted elective slot.",
+  "The substitution petition goes to the ECE Graduate Program Office.",
+  "The petition must include a rationale for the substitution.",
+  "The petition must include the thesis advisor’s endorsement."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "any\nchosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "If students wish to replace one or more core and/or elective courses within their\nspecialization area with an unlisted course, they may petition the Graduate Program Office.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "Such\npetitions must include a rationale for the replacement and, if applicable, endorsement from the\nstudent’s thesis advisor.",
+   "found_pages": [
+    11
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "6"
+ ],
+ "topic": "Exchange course substitution",
+ "question_type": "procedural",
+ "difficulty": "hard",
+ "persona": "faculty thesis advisor",
+ "id": "q000939",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:21",
+ "source": {
+  "idea": {
+   "category": "Electronic Devices MS and Princeton exchange",
+   "theme": "An Electronic Devices student requests a Princeton solid-state course that is fundamental to the degree and unavailable at Rutgers, then assumes exchange approval also fills a named MS restricted elective slot.",
+   "tests": "The exchange has its own degree relevance and availability conditions. An unlisted MS specialization course requires a substitution petition with a rationale and thesis advisor endorsement when applicable.",
+   "bank_sim": 0.7779
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An Electronic Devices student requests a Princeton solid-state course that is fundamental to the degree and unavailable ",
+   "at": "2026-12-13T19:30:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:31:32",
+   "version": {
+    "id": "q000939",
+    "question": "My thesis-track MS advisee in Electronic Devices, Circuits and Systems has exchange approval for a Princeton solid-state course that is fundamental to her degree and unavailable at Rutgers. The course is absent from her specialization's restricted elective list. Can she use the exchange approval to fill that slot, or does she need a separate request, and what goes in it?",
+    "answer": "She needs a separate substitution petition to the ECE Graduate Program Office. The petition must explain why the Princeton course should replace a listed restricted elective and include her thesis advisor’s endorsement.",
+    "key_points": [
+     "Exchange approval alone does not fill the restricted elective slot.",
+     "The substitution petition goes to the ECE Graduate Program Office.",
+     "The petition must include a rationale for the substitution.",
+     "The petition must include the thesis advisor’s endorsement."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "any\nchosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "If students wish to replace one or more core and/or elective courses within their\nspecialization area with an unlisted course, they may petition the Graduate Program Office.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "Such\npetitions must include a rationale for the replacement and, if applicable, endorsement from the\nstudent’s thesis advisor.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "6"
+    ],
+    "topic": "Exchange course substitution",
+    "question_type": "procedural",
+    "difficulty": "hard",
+    "persona": "faculty thesis advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000939",
+     "answer": "No, the exchange approval alone does not fill the slot. The Princeton exchange (SGS) only covers enrollment: the course must be fundamental to the degree and unavailable at Rutgers. Because the course is not on the Electronic Devices, Circuits and Systems restricted elective list, she must petition the ECE Graduate Program Office for a substitution (an unlisted course replacing a listed core/elective). The petition must include a rationale for the replacement and, since she is on the thesis track, an endorsement from her thesis advisor (you), if applicable. Note that Princeton credits would not count as ECE residency credits (16:332:5xx/6xx), so she needs 15 residency credits elsewhere.",
+     "pages": [
+      26,
+      11,
+      12,
+      35
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say explicitly that exchange approval and the substitution petition are separate, nor whether exchange courses count as general electives or can substitute. The inference that a separate petition is needed comes from the substitution policy (Sec 3.2, App B). Residency treatment of exchange courses is not stated; I inferred they do not count since they lack ECE course numbers. The substitution petition timing is not specified for MS (the PhD version says approval before enrolling). Exchange policy also notes a cap on courses per semester."
+    },
+    "fact_checker": {
+     "id": "q000939",
+     "my_answer": "The exchange approval does not by itself fill the restricted-elective slot. Because the Princeton course is not on the EDCS list, she must petition the ECE Graduate Program Office for a substitution, giving a rationale for the replacement and, as a thesis-track student, her thesis advisor's endorsement.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000939",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 1 ('exchange approval alone does not fill the restricted elective slot') is an inference. The handbook does not state it directly, but it follows from Section 3.2's substitution rule.",
+      "Key point 4 says the advisor's endorsement must be included. Section 3.2 says the endorsement is required 'if applicable'. For a thesis-track student it applies, so this is acceptable but worth keeping in mind.",
+      "The question is a two-hop procedural item (Section 6 exchange plus Section 3.2 substitution). 'Hard' is defensible."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:31:32"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000939",
+   "answer": "No, the exchange approval alone does not fill the slot. The Princeton exchange (SGS) only covers enrollment: the course must be fundamental to the degree and unavailable at Rutgers. Because the course is not on the Electronic Devices, Circuits and Systems restricted elective list, she must petition the ECE Graduate Program Office for a substitution (an unlisted course replacing a listed core/elective). The petition must include a rationale for the replacement and, since she is on the thesis track, an endorsement from her thesis advisor (you), if applicable. Note that Princeton credits would not count as ECE residency credits (16:332:5xx/6xx), so she needs 15 residency credits elsewhere.",
+   "pages": [
+    26,
+    11,
+    12,
+    35
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say explicitly that exchange approval and the substitution petition are separate, nor whether exchange courses count as general electives or can substitute. The inference that a separate petition is needed comes from the substitution policy (Sec 3.2, App B). Residency treatment of exchange courses is not stated; I inferred they do not count since they lack ECE course numbers. The substitution petition timing is not specified for MS (the PhD version says approval before enrolling). Exchange policy also notes a cap on courses per semester."
+  },
+  "fact_checker": {
+   "id": "q000939",
+   "my_answer": "The exchange approval does not by itself fill the restricted-elective slot. Because the Princeton course is not on the EDCS list, she must petition the ECE Graduate Program Office for a substitution, giving a rationale for the replacement and, as a thesis-track student, her thesis advisor's endorsement.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000939",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Key point 1 ('exchange approval alone does not fill the restricted elective slot') is an inference. The handbook does not state it directly, but it follows from Section 3.2's substitution rule.",
+    "Key point 4 says the advisor's endorsement must be included. Section 3.2 says the endorsement is required 'if applicable'. For a thesis-track student it applies, so this is acceptable but worth keeping in mind.",
+    "The question is a two-hop procedural item (Section 6 exchange plus Section 3.2 substitution). 'Hard' is defensible."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "procedural",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Course substitution petition for specialization electives",
+  "theme": "Whether Princeton exchange approval fills a restricted elective slot or a separate petition is needed, and its contents.",
+  "tests": "Exchange courses must be fundamental to the degree and unavailable at Rutgers. Replacing a listed core or elective with an unlisted course requires a petition to the ECE Graduate Program Office. The petition must include a rationale and, if applicable, the thesis advisor's endorsement.",
+  "skill": "combine two rules",
+  "text": "Course substitution petition for specialization electives. Whether Princeton exchange approval fills a restricted elective slot or a separate petition is needed, and its contents. Tests: Exchange courses must be fundamental to the degree and unavailable at Rutgers. Replacing a listed core or elective with an unlisted course requires a petition to the ECE Graduate Program Office. The petition must include a rationale and, if applicable, the thesis advisor's endorsement. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000939",
+  "my_answer": "Exchange approval only lets her take the course and apply the credits to her degree. MS students must otherwise follow their specialization's listed core and restricted elective courses. To use an unlisted course in a restricted elective slot, she must petition the Graduate Program Office. The petition needs a rationale for the replacement and, because she is on the thesis track, her thesis advisor's endorsement.",
+  "pages": [
+   11,
+   26,
+   35
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

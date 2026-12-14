@@ -1,0 +1,212 @@
+{
+ "question": "My committee recommended the non-thesis option after I failed my thesis defense. I’m planning my remaining semesters and have already completed one semester of ECE Colloquium. Once I switch, do I need to schedule one more semester or two?",
+ "answer": "One more semester of 16:332:699. The two-semester colloquium requirement applies across the MS program, so the semester you already completed counts after the switch.",
+ "key_points": [
+  "The MS colloquium requirement is two semesters total across either option.",
+  "The student needs one additional semester of 16:332:699."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "Colloquium (0 credit): MS students must complete two (2) semesters of 16:332:699—Colloquium in\nElectrical and Computer Engineering.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Students choosing the MS without thesis option must complete the credit and coursework\nrequirements (described in Section 3.1 and Section 3.2) and an MS technical paper.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "3.4 (MS without Thesis)"
+ ],
+ "topic": "Colloquium after track change",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student switching options",
+ "id": "q001242",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:44:06",
+ "source": {
+  "idea": {
+   "category": "MS thesis to non-thesis switch and colloquium",
+   "theme": "A student switching options after a failed thesis defense wants to budget for graduation and assumes the switch restarts the colloquium requirement.",
+   "tests": "The two-semester colloquium requirement applies to the MS as a whole. The non-thesis route has its own coursework total and technical paper requirement.",
+   "bank_sim": 0.8343
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student switching options after a failed thesis defense wants to budget for graduation and assumes the switch restarts",
+   "at": "2026-12-13T23:44:06"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:46:56",
+   "version": {
+    "id": "q001242",
+    "question": "My committee recommended the non-thesis option after I failed my thesis defense. I’m planning my remaining semesters and have already completed one semester of ECE Colloquium. Once I switch, do I need to schedule one more semester or two?",
+    "answer": "One more semester of 16:332:699. The two-semester colloquium requirement applies across the MS program, so the semester you already completed counts after the switch.",
+    "key_points": [
+     "The MS colloquium requirement is two semesters total across either option.",
+     "The student needs one additional semester of 16:332:699."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Colloquium (0 credit): MS students must complete two (2) semesters of 16:332:699—Colloquium in\nElectrical and Computer Engineering.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Students choosing the MS without thesis option must complete the credit and coursework\nrequirements (described in Section 3.1 and Section 3.2) and an MS technical paper.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Colloquium after track change",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "MS student switching options"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001242",
+     "answer": "One more semester. The MS requires two semesters of 16:332:699 Colloquium, and you have completed one. The handbook sets the same requirement for both MS options and says nothing about it changing when a student moves from thesis to non-thesis. After switching you still need to reach 30 credits of coursework and write and get the MS Technical Paper approved.",
+     "pages": [
+      11,
+      13
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not address colloquium credit on a thesis-to-non-thesis switch. The answer relies on the general two-semester rule."
+    },
+    "fact_checker": {
+     "id": "q001242",
+     "my_answer": "One more semester: the MS requires two semesters of 16:332:699 under either option, and you have already completed one.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001242",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer's claim that the completed semester counts after switching is inferred from Section 3.2, which applies the two-semester colloquium rule to all MS students. The handbook does not explicitly address a thesis-to-non-thesis switch, but the inference is reasonable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:46:56"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Decide whether the p.12 defense prerequisite (all Section 3.2 requirements, including colloquium, completed or in progress in the defense semester) makes the premise inconsistent. I would fix the scenario, e.g. state that the student is not currently enrolled in colloquium and their completed count is final, or else discard the item.",
+   "at": "2026-12-13T23:48:58"
+  },
+  {
+   "event": "rejected",
+   "why": "human review",
+   "at": "2026-12-13T23:50:42"
+  }
+ ],
+ "updated": "2026-12-13T23:50:42",
+ "reviews": {
+  "solver": {
+   "id": "q001242",
+   "answer": "One more semester. The MS requires two semesters of 16:332:699 Colloquium, and you have completed one. The handbook sets the same requirement for both MS options and says nothing about it changing when a student moves from thesis to non-thesis. After switching you still need to reach 30 credits of coursework and write and get the MS Technical Paper approved.",
+   "pages": [
+    11,
+    13
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not address colloquium credit on a thesis-to-non-thesis switch. The answer relies on the general two-semester rule."
+  },
+  "fact_checker": {
+   "id": "q001242",
+   "my_answer": "One more semester: the MS requires two semesters of 16:332:699 under either option, and you have already completed one.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001242",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer's claim that the completed semester counts after switching is inferred from Section 3.2, which applies the two-semester colloquium rule to all MS students. The handbook does not explicitly address a thesis-to-non-thesis switch, but the inference is reasonable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS colloquium requirement across thesis and non-thesis options",
+  "theme": "How many more colloquium semesters are needed after switching from thesis to non-thesis.",
+  "tests": "MS students must complete two semesters of 16:332:699 Colloquium regardless of option; completed semesters carry over after switching to the non-thesis option.",
+  "skill": "apply a rule to a case",
+  "text": "MS colloquium requirement across thesis and non-thesis options. How many more colloquium semesters are needed after switching from thesis to non-thesis. Tests: MS students must complete two semesters of 16:332:699 Colloquium regardless of option; completed semesters carry over after switching to the non-thesis option. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001242",
+  "my_answer": "The MS colloquium requirement is two semesters of 16:332:699 total. It applies to all MS students regardless of option (p.11), and switching to non-thesis does not reset it (p.13). With one semester completed, the student needs one more. However, a thesis defense requires that all Section 3.1/3.2 requirements, which include the colloquium, be completed or in progress that same semester (p.12). A student who defended therefore was likely enrolled in the second colloquium during the defense semester. If they pass that enrollment, they may need zero more semesters.",
+  "pages": [
+   11,
+   12,
+   13
+  ],
+  "problems": [
+   "The scenario conflicts with the p.12 defense prerequisite that all coursework requirements, including colloquium, be completed or being completed in the defense semester. The reference answer ignores this.",
+   "If the student was enrolled in the second colloquium during the defense semester, the correct answer could be 'none further', not 'one more'."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Decide whether the p.12 defense prerequisite (all Section 3.2 requirements, including colloquium, completed or in progress in the defense semester) makes the premise inconsistent. I would fix the scenario, e.g. state that the student is not currently enrolled in colloquium and their completed count is final, or else discard the item."
+ },
+ "human": {
+  "decision": "reject",
+  "note": "",
+  "at": "2026-12-13T23:50:42"
+ }
+}

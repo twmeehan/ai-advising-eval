@@ -1,0 +1,306 @@
+{
+ "question": "I’m the research advisor and chair of a four-person PhD dissertation committee. Everyone agreed I could join by Zoom, and all four of us attended. The other three voted to approve, but I withheld approval. A colleague wants us to sign the final defense form and title page and have me send a dissent letter so we can file the result as a pass. Is that the right procedure for this vote?",
+ "answer": "No. A successful defense requires approval from the research advisor and from all but one committee member, so your withheld approval means the defense did not pass. The signature and dissent-letter procedure applies only to an approved dissertation and cannot be used to file this vote as a pass.",
+ "key_points": [
+  "The defense did not pass because the research advisor's approval is required and was withheld.",
+  "The signature and dissent-letter procedure applies only to an approved dissertation and cannot turn this vote into a pass."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "When the dissertation is approved, all committee members must sign the student’s final defense form\nand the dissertation’s title page.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "In the event the approval is not unanimous, the dissenting members are\nrequired to draft a letter outlining their reasons for disapproval.",
+   "found_pages": [
+    25
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.2"
+ ],
+ "topic": "Advisor dissent at defense",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD dissertation committee chair",
+ "id": "q001182",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "Dissertation defense participation and dissent procedure",
+   "theme": "A committee member who joined the defense virtually with unanimous consent dissents and wants to know which post-defense duties still apply.",
+   "tests": "Virtual participation requires committee agreement. After a non-unanimous approval, all committee members sign the specified documents and the dissenting member sends a written explanation to the specified recipients.",
+   "bank_sim": 0.8223
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A committee member who joined the defense virtually with unanimous consent dissents and wants to know which post-defense",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:44:18",
+   "version": {
+    "id": "q001182",
+    "question": "I’m the research advisor and chair of a four-person PhD dissertation committee. Everyone agreed I could join by Zoom, and all four of us attended. The other three voted to approve, but I withheld approval. A colleague wants us to sign the final defense form and title page and have me send a dissent letter so we can file the result as a pass. Is that the right procedure for this vote?",
+    "answer": "No. The unanimous agreement made your virtual participation permissible, and a successful defense requires the research advisor’s approval. The signatures on the final defense form and title page and the dissent letter procedure apply after an approval, so they cannot be used to file this vote as a pass.",
+    "key_points": [
+     "Unanimous committee agreement permitted the advisor to participate virtually.",
+     "The defense did not pass because the research advisor withheld approval.",
+     "The signatures and dissent letter procedure apply to an approved dissertation and cannot turn this vote into an approval."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "Ensure the presence of all members of the dissertation committee. virtual participation, such as via\nZoom is permitted upon the agreement among all the committee members.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "When the dissertation is approved, all committee members must sign the student’s final defense form\nand the dissertation’s title page.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "In the event the approval is not unanimous, the dissenting members are\nrequired to draft a letter outlining their reasons for disapproval.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2"
+    ],
+    "topic": "Remote advisor dissent",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "PhD dissertation committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001182",
+     "answer": "No. A successful dissertation defense requires approval from the research advisor and all but one of the other committee members. Your withheld approval means the defense does not pass, even though 3 of 4 voted to approve. The sign-everything-and-send-a-dissent-letter procedure applies only when the approval is not unanimous but the defense was approved, meaning the advisor and all but one of the other members approved. You should not sign the title page and final defense form as an approval. Instead, the committee should try to reconcile your concerns, and any change requests must be put in writing. If differences stay unresolved, the dissertation is deemed unsatisfactory, and the student may appeal to the SGS Dean. Zoom attendance was fine, since all committee members agreed to it.",
+     "pages": [
+      24,
+      25
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly spell out the case where the advisor is the sole dissenter, so this is derived from the rule that advisor approval is required. The wording 'if two or more members voice dissent' reconciliation applies to a different case. The proposal defense rule (only one non-approval vote allowed, no advisor requirement stated) differs from the dissertation rule."
+    },
+    "fact_checker": {
+     "id": "q001182",
+     "my_answer": "No: a successful defense needs the research advisor's approval, so the advisor's withheld vote means it did not pass, and the sign-and-dissent-letter procedure applies only to an approved dissertation; Zoom attendance was permissible because everyone agreed.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001182",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The Zoom detail is a distractor. Key point 1 ('Unanimous committee agreement permitted the advisor to participate virtually') is not needed for the verdict, which turns on the advisor's approval, so it fails the 'all key points necessary' criterion.",
+      "The answer's 'The signatures ... apply after an approval' framing is a correct reading of the handbook, which ties the signature and dissent-letter steps to approved dissertations.",
+      "This is a rule-application verdict, not a procedure lookup, so 'procedural' is the wrong label."
+     ],
+     "verdict": "revise",
+     "fix": "Delete key point 1 from key_points. Optionally trim the virtual-participation sentence from the answer so that it reads: 'A successful defense requires approval from the research advisor and all but one committee member; the advisor's withheld approval means the defense did not pass. The signature and dissent-letter procedure applies only to an approved dissertation and cannot be used to file this vote as a pass.' Keep the Zoom detail in the question as realistic context. Set question_type to scenario and keep difficulty as medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per quality review: removed the virtual-participation key point because the verdict does not depend on it. Trimmed the answer to the reviewer's suggested wording so it rests only on the advisor-approval rule and the approved-dissertation signature and dissent-letter procedure. Dropped the now-unneeded Zoom evidence quote. Kept the Zoom detail in the question as realistic context. Changed ",
+   "at": "2026-12-13T23:45:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:47:32",
+   "version": {
+    "id": "q001182",
+    "question": "I’m the research advisor and chair of a four-person PhD dissertation committee. Everyone agreed I could join by Zoom, and all four of us attended. The other three voted to approve, but I withheld approval. A colleague wants us to sign the final defense form and title page and have me send a dissent letter so we can file the result as a pass. Is that the right procedure for this vote?",
+    "answer": "No. A successful defense requires approval from the research advisor and from all but one committee member, so your withheld approval means the defense did not pass. The signature and dissent-letter procedure applies only to an approved dissertation and cannot be used to file this vote as a pass.",
+    "key_points": [
+     "The defense did not pass because the research advisor's approval is required and was withheld.",
+     "The signature and dissent-letter procedure applies only to an approved dissertation and cannot turn this vote into a pass."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "When the dissertation is approved, all committee members must sign the student’s final defense form\nand the dissertation’s title page.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "In the event the approval is not unanimous, the dissenting members are\nrequired to draft a letter outlining their reasons for disapproval.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2"
+    ],
+    "topic": "Advisor dissent at defense",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD dissertation committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001182",
+     "answer": "No. A successful defense requires approval from the research advisor and all but one of the committee members. Because you, as advisor, withheld approval, the defense is not successful even though three of four approved. The committee should not sign the final defense form and title page as a pass. The dissent-letter procedure applies when the dissertation is approved but the vote is not unanimous. Here the advisor's approval is a separate requirement, so you should try to resolve your concerns, and if they stay unresolved the dissertation is deemed unsatisfactory. The student may appeal to the Dean of SGS. Joining by Zoom was fine, since virtual participation is allowed with the agreement of all committee members.",
+     "pages": [
+      24,
+      25
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say what happens in a 3-1 vote where the single dissenter is the advisor. The conclusion follows from 'approval is needed from the student's research advisor and all but one of the committee members'. The reconcile-efforts sentence refers to two or more dissenting members, so it does not strictly apply here, and the handbook gives no further process for advisor dissent."
+    },
+    "fact_checker": {
+     "id": "q001182",
+     "my_answer": "No. A successful defense needs approval from the research advisor and from all but one committee member, so with the advisor withholding approval it cannot be filed as a pass. The sign-and-dissent-letter procedure applies only once the dissertation is approved.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001182",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Clear single verdict. The Zoom detail is a harmless distractor that tests whether the answer stays on the approval rule. The reference correctly treats the advisor's withheld approval as disqualifying regardless of the others' votes, and the dissent-letter procedure is tied to approved dissertations."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:47:32"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001182",
+   "answer": "No. A successful defense requires approval from the research advisor and all but one of the committee members. Because you, as advisor, withheld approval, the defense is not successful even though three of four approved. The committee should not sign the final defense form and title page as a pass. The dissent-letter procedure applies when the dissertation is approved but the vote is not unanimous. Here the advisor's approval is a separate requirement, so you should try to resolve your concerns, and if they stay unresolved the dissertation is deemed unsatisfactory. The student may appeal to the Dean of SGS. Joining by Zoom was fine, since virtual participation is allowed with the agreement of all committee members.",
+   "pages": [
+    24,
+    25
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say what happens in a 3-1 vote where the single dissenter is the advisor. The conclusion follows from 'approval is needed from the student's research advisor and all but one of the committee members'. The reconcile-efforts sentence refers to two or more dissenting members, so it does not strictly apply here, and the handbook gives no further process for advisor dissent."
+  },
+  "fact_checker": {
+   "id": "q001182",
+   "my_answer": "No. A successful defense needs approval from the research advisor and from all but one committee member, so with the advisor withholding approval it cannot be filed as a pass. The sign-and-dissent-letter procedure applies only once the dissertation is approved.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001182",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Clear single verdict. The Zoom detail is a harmless distractor that tests whether the answer stays on the approval rule. The reference correctly treats the advisor's withheld approval as disqualifying regardless of the others' votes, and the dissent-letter procedure is tied to approved dissertations."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD dissertation defense approval and signatures",
+  "theme": "Whether a defense passes when the research advisor withholds approval, and whether the signature and dissent-letter procedure can be used to file it as a pass.",
+  "tests": "A successful dissertation defense requires approval from the research advisor and all but one committee member. Signing the final defense form and title page applies when the dissertation is approved. Dissenting members write a letter explaining their reasons when approval is not unanimous.",
+  "skill": "apply a rule to a case",
+  "text": "PhD dissertation defense approval and signatures. Whether a defense passes when the research advisor withholds approval, and whether the signature and dissent-letter procedure can be used to file it as a pass. Tests: A successful dissertation defense requires approval from the research advisor and all but one committee member. Signing the final defense form and title page applies when the dissertation is approved. Dissenting members write a letter explaining their reasons when approval is not unanimous. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001182",
+  "my_answer": "No. A successful defense needs approval from the research advisor and from all but one committee member (p.25). The advisor withheld approval, so the defense was not successful, even though the other three approved. Signing the form and title page and filing a dissent letter applies only when the dissertation is approved but the approval is not unanimous. The Zoom attendance is irrelevant because all members agreed to it (p.24).",
+  "pages": [
+   24,
+   25
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

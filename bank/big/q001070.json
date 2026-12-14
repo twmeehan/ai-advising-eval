@@ -1,0 +1,195 @@
+{
+ "question": "My PhD dissertation committee is already formed. I’d like to replace one of its ECE members with another eligible Rutgers ECE faculty member. The current member can still serve and my dissertation topic is unchanged. Who has to approve that change, and where do I send a written appeal if I believe the ECE Graduate Director handled my request unfairly?",
+ "answer": "The Dean of the School of Graduate Studies must approve the change because the current member can still serve and your topic has stayed the same. Send a written appeal to that same Dean if you believe the ECE Graduate Director’s decision was reached through an unfair process.",
+ "key_points": [
+  "The Dean of the School of Graduate Studies must approve the proposed committee change.",
+  "A procedural fairness appeal of the ECE Graduate Director’s decision goes in writing to the Dean of the School of Graduate Studies."
+ ],
+ "evidence": [
+  {
+   "page": 24,
+   "quote": "changes to its membership can only be made by the ECE Graduate\nDirector and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation\ntopic necessitates a committee modification.",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 24,
+   "quote": "In any other circumstances, approval must come from the\nDean of the School of Graduate Studies.",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "Students may appeal decisions of the ECE Graduate Director, Graduate Academic Standing Committee,\nor graduate faculty, in writing, to the Dean of the School of Graduate Studies if they feel that the process\nby which the ECE Graduate Program reached its decision was unfair.",
+   "found_pages": [
+    30
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.1",
+  "9"
+ ],
+ "topic": "Committee replacement and appeal",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD candidate with a formed committee",
+ "id": "q001070",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "PhD dissertation committee changes and appeal",
+   "theme": "Routing a request to replace an available dissertation committee member on an unchanged topic, and identifying the written appeal route if the student disputes the fairness of the program's handling.",
+   "tests": "Dissertation committee changes for reasons other than a member's inability to serve or a shift in topic require SGS Dean approval. A student may appeal in writing to the SGS Dean when alleging unfair program procedure.",
+   "bank_sim": 0.7941
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Routing a request to replace an available dissertation committee member on an unchanged topic, and identifying the writt",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T23:40:43",
+   "version": {
+    "id": "q001070",
+    "question": "My PhD dissertation committee is already formed. I’d like to replace one of its ECE members with another eligible Rutgers ECE faculty member. The current member can still serve and my dissertation topic is unchanged. Who has to approve that change, and where do I send a written appeal if I believe the ECE Graduate Director handled my request unfairly?",
+    "answer": "The Dean of the School of Graduate Studies must approve the change because the current member can still serve and your topic has stayed the same. Send a written appeal to that same Dean if you believe the ECE Graduate Director’s decision was reached through an unfair process.",
+    "key_points": [
+     "The Dean of the School of Graduate Studies must approve the proposed committee change.",
+     "A procedural fairness appeal of the ECE Graduate Director’s decision goes in writing to the Dean of the School of Graduate Studies."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "changes to its membership can only be made by the ECE Graduate\nDirector and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation\ntopic necessitates a committee modification.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "In any other circumstances, approval must come from the\nDean of the School of Graduate Studies.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "Students may appeal decisions of the ECE Graduate Director, Graduate Academic Standing Committee,\nor graduate faculty, in writing, to the Dean of the School of Graduate Studies if they feel that the process\nby which the ECE Graduate Program reached its decision was unfair.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.1",
+     "9"
+    ],
+    "topic": "Committee replacement and appeal",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate with a formed committee"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001070",
+     "answer": "Because the current member can still serve and your topic is unchanged, the ECE Graduate Director cannot approve the swap. The Director may change dissertation committee membership only when a member is unable to serve or a topic shift requires it. In any other circumstance, approval must come from the Dean of the School of Graduate Studies (SGS). If you believe the Graduate Director's handling of your request was unfair, send your written appeal to the Dean of SGS.",
+     "pages": [
+      24,
+      30
+     ],
+     "confidence": "medium",
+     "notes": "Page 22 says that removing any of the initial three committee members requires the ECE Graduate Director's approval. That sits in tension with page 24, which sends non-qualifying changes to the SGS Dean. The more specific dissertation-committee rule on p.24 is used here, but the inconsistency should be flagged. The handbook does not say who may be the replacement beyond the committee composition rules (at least four members, two or more Full/Associate ECE faculty, at least two core ECE faculty)."
+    },
+    "fact_checker": {
+     "id": "q001070",
+     "my_answer": "The handbook is inconsistent. Page 24 says changes to a formed dissertation committee for any reason other than inability to serve or a topic shift need approval from the Dean of SGS. Page 22 says removing any initial committee member needs the ECE Graduate Director's approval, and page 23 gives students discretion to change additional members. Appeals of the Director's decisions on grounds of an unfair process go in writing to the Dean of SGS.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer states that the Dean of SGS 'must approve' the change without qualification. Page 22 says 'removing any of the initial committee members requires the ECE Graduate Director's approval.' Members confirmed within a year of the qualifying exam automatically join the dissertation committee (p.23), so an ECE member being replaced may well be one of those initial members, which would point to the Director instead."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Pages 22, 23 and 24 conflict on who controls dissertation committee membership changes. Page 22 assigns removal of initial members to the Graduate Director. Page 23 says 'students retain the discretion to keep or change the additional members.' Page 24 says changes are made only by the Graduate Director on two grounds, otherwise by the SGS Dean. The question gives no way to tell which rule applies, and the handbook does not reconcile them."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001070",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two related parts, both routing decisions to the Dean of SGS, so the scope is acceptable.",
+      "Section 4.4.1 says committee changes 'can only be made by the ECE Graduate Director' and that other changes require Dean approval. The reference reads this as Dean approval for changes outside the Director's exceptions, which fits the handbook's wording but is slightly interpretive."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The answer states that the Dean of SGS 'must approve' the change without qualification. Page 22 says 'removing any of the initial committee members requires the ECE Graduate Director's approval.' Members confirmed within a year of the qualifying exam automatically join the dissertation committee (p.23), so an ECE member being replaced may well be one of those initial members, which would point t",
+   "at": "2026-12-13T23:40:43"
+  }
+ ],
+ "updated": "2026-12-13T23:40:43",
+ "reviews": {
+  "solver": {
+   "id": "q001070",
+   "answer": "Because the current member can still serve and your topic is unchanged, the ECE Graduate Director cannot approve the swap. The Director may change dissertation committee membership only when a member is unable to serve or a topic shift requires it. In any other circumstance, approval must come from the Dean of the School of Graduate Studies (SGS). If you believe the Graduate Director's handling of your request was unfair, send your written appeal to the Dean of SGS.",
+   "pages": [
+    24,
+    30
+   ],
+   "confidence": "medium",
+   "notes": "Page 22 says that removing any of the initial three committee members requires the ECE Graduate Director's approval. That sits in tension with page 24, which sends non-qualifying changes to the SGS Dean. The more specific dissertation-committee rule on p.24 is used here, but the inconsistency should be flagged. The handbook does not say who may be the replacement beyond the committee composition rules (at least four members, two or more Full/Associate ECE faculty, at least two core ECE faculty)."
+  },
+  "fact_checker": {
+   "id": "q001070",
+   "my_answer": "The handbook is inconsistent. Page 24 says changes to a formed dissertation committee for any reason other than inability to serve or a topic shift need approval from the Dean of SGS. Page 22 says removing any initial committee member needs the ECE Graduate Director's approval, and page 23 gives students discretion to change additional members. Appeals of the Director's decisions on grounds of an unfair process go in writing to the Dean of SGS.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The answer states that the Dean of SGS 'must approve' the change without qualification. Page 22 says 'removing any of the initial committee members requires the ECE Graduate Director's approval.' Members confirmed within a year of the qualifying exam automatically join the dissertation committee (p.23), so an ECE member being replaced may well be one of those initial members, which would point to the Director instead."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Pages 22, 23 and 24 conflict on who controls dissertation committee membership changes. Page 22 assigns removal of initial members to the Graduate Director. Page 23 says 'students retain the discretion to keep or change the additional members.' Page 24 says changes are made only by the Graduate Director on two grounds, otherwise by the SGS Dean. The question gives no way to tell which rule applies, and the handbook does not reconcile them."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001070",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Two related parts, both routing decisions to the Dean of SGS, so the scope is acceptable.",
+    "Section 4.4.1 says committee changes 'can only be made by the ECE Graduate Director' and that other changes require Dean approval. The reference reads this as Dean approval for changes outside the Director's exceptions, which fits the handbook's wording but is slightly interpretive."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

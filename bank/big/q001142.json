@@ -1,0 +1,641 @@
+{
+ "question": "I started my PhD fellowship this fall and ended the term with three Incompletes. I plan to clear two early in spring. A labmate says that once I'm down to one, my first fellowship review can wait until the regular spring review. Is that right, and do the three fall Incompletes trigger probation even if I clear two in spring?",
+ "answer": "No. New Fellows are reviewed after their first semester, and the end-of-spring annual review is in addition to that, so your first review does not wait for it. And yes: three Incompletes in a single semester automatically trigger academic probation, and the handbook gives no exception for clearing them later. Note also that students with IN grades are not eligible for TA/GA/Fellowship support.",
+ "key_points": [
+  "New Fellows are reviewed after their first semester; the first review does not wait for the end-of-spring annual review.",
+  "Three Incompletes in one semester automatically trigger academic probation; the handbook does not provide an exception for clearing them later.",
+  "Students with IN grades are not eligible for TA/GA/Fellowship support."
+ ],
+ "evidence": [
+  {
+   "page": 31,
+   "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Graduate students will be placed on academic\nprobation under the following circumstances:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Obtaining 3 Incomplete grades in a single semester.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "8.4",
+  "11"
+ ],
+ "topic": "First Semester Fellowship Review",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "first-year PhD Fellow",
+ "id": "q001142",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:46",
+ "source": {
+  "idea": {
+   "category": "Academic probation and the first-year funding review",
+   "theme": "A newly appointed PhD Fellow earns three Incompletes in the first term and assumes that resolving two before the annual review removes the need for a first-semester review.",
+   "tests": "Automatic probation for three Incompletes in a single semester, the separate registration rule for multiple Incompletes, and review timing for new Fellows.",
+   "bank_sim": 0.7869
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A newly appointed PhD Fellow earns three Incompletes in the first term and assumes that resolving two before the annual ",
+   "at": "2026-12-13T23:40:46"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:42:52",
+   "version": {
+    "id": "q001142",
+    "question": "I started my PhD fellowship this fall and ended the term with three Incompletes. I plan to clear two early in spring. A labmate says that once I'm down to one, my first fellowship review can wait until the regular spring review. When is the first review due, and do the three fall Incompletes trigger probation even if I clear two in spring?",
+    "answer": "Your first fellowship review is after your first semester, and the annual review is at the end of spring. Three Incompletes in one semester automatically trigger academic probation. Clearing two the following semester meets the separate requirement to reduce the number of Incompletes to one or none within a semester.",
+    "key_points": [
+     "New Fellows are reviewed after their first semester.",
+     "The annual fellowship review occurs at the end of spring.",
+     "Three Incompletes in a single semester automatically trigger probation.",
+     "Clearing two of the three within the following semester meets the separate registration threshold of one or no Incompletes."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4",
+     "11"
+    ],
+    "topic": "First Semester Fellowship Review",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "first-year PhD Fellow"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001142",
+     "answer": "Your labmate is wrong. New Fellows are reviewed after their first semester, so your first review is for this fall term, which has just ended. It does not wait for the regular end-of-spring annual review, and clearing two Incompletes in spring does not change that. The three fall Incompletes automatically place you on academic probation, because obtaining 3 Incompletes in a single semester triggers it. Clearing two later does not undo that trigger. Separately, with more than one IN you get one semester to get down to one or none, or you are blocked from registering. Students with IN grades are also not eligible for TA/GA/Fellowship support, which puts your fellowship and reappointment at risk.",
+     "pages": [
+      31,
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook gives no exact due date or deadline for the first review, only 'after their first semester', so I cannot name a calendar date. The handbook does not say whether probation is lifted once the Incompletes are cleared. It says IN grades make a student ineligible for fellowship support but does not say how that interacts with the fellowship review, so the effect on your fellowship is unclear. Contact the Graduate Director."
+    },
+    "fact_checker": {
+     "id": "q001142",
+     "my_answer": "Your labmate is wrong: new Fellows are reviewed after their first semester, separately from the end-of-spring annual review (p.31), and three Incompletes in one semester automatically trigger academic probation (p.29); clearing two later does not undo that trigger.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The last sentence of the answer and key point 4 ('Clearing two... meets the separate requirement / registration threshold') go beyond the question. They are also potentially misleading. Reducing to one IN avoids the registration block (p.28). But the remaining IN must still be resolved within one semester of the original term or converted to a PIN (p.28). Retaining an unaddressed IN is a potential probation trigger (p.29). Students with IN grades are also ineligible for Fellowship support (p.28). Read alone, the sentence suggests the asker's situation is resolved, which it is not."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the reference answer. Delete key point 4. Remove the p.28 evidence quote ('Students with more than one IN grade...'). Optionally begin the answer with 'No — your labmate is wrong.' The revised answer would read: 'No. Your first fellowship review comes after your first semester; it does not wait for the annual end-of-spring review. Three Incompletes in a single semester automatically trigger academic probation, even if you clear two of them in spring.'"
+    },
+    "quality": {
+     "id": "q001142",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Multi-hop across Sec. 11 (new-fellow review), Sec. 8.2 (IN count threshold), and Sec. 8.4 (automatic probation). Connections are direct, so 'hard' overstates the difficulty.",
+      "The labmate's claim is implicitly rebutted by the answer. The question is two related parts about consequences of the same Incompletes."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Deleted the misleading final sentence, key point 4 and the p.28 evidence quote. The answer now leads with 'No, your labmate is wrong'. I narrowed 'When is the first review due' to whether the first review waits for spring, because the handbook gives only 'after their first semester' and no calendar date.",
+   "at": "2026-12-13T23:44:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:46:17",
+   "version": {
+    "id": "q001142",
+    "question": "I started my PhD fellowship this fall and ended the term with three Incompletes. I plan to clear two early in spring. A labmate says that once I'm down to one, my first fellowship review can wait until the regular spring review. Is that right, and do the three fall Incompletes trigger probation even if I clear two in spring?",
+    "answer": "No, your labmate is wrong. New Fellows are reviewed after their first semester. That review is separate from the annual review at the end of spring and does not wait for it. Getting three Incompletes in a single semester automatically triggers academic probation, even if you clear two of them in spring.",
+    "key_points": [
+     "New Fellows are reviewed after their first semester; the first review does not wait for the end-of-spring annual review.",
+     "Three Incompletes in a single semester automatically trigger academic probation, regardless of clearing two later."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "11"
+    ],
+    "topic": "First Semester Fellowship Review",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "first-year PhD Fellow"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001142",
+     "answer": "Your labmate is wrong. New Fellows are reviewed after their first semester, and the annual review at the end of spring is separate. Nothing lets the first review wait until spring because you are down to one Incomplete. Also, students with any IN grades are not eligible for TA/GA/Fellowship support. Having more than one IN gives you one semester to get down to one or none. Yes, three Incompletes in a single semester automatically trigger academic probation, and the handbook does not say clearing them in spring removes that.",
+     "pages": [
+      28,
+      29,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether probation is lifted once Incompletes are cleared, or how the fellowship ineligibility interacts with the first-semester review. The review applies to Fellows 'after their first semester', and you ended your first term with the Incompletes, so the review is presumably due now. Section 8.2 (one semester to reduce INs) and 8.4 (3 INs in one semester triggers probation) are separate rules and can both apply."
+    },
+    "fact_checker": {
+     "id": "q001142",
+     "my_answer": "No. New Fellows are reviewed after their first semester, separately from the end-of-spring annual review. Three Incompletes in one semester automatically trigger probation. Also, students with any IN grade are ineligible for Fellowship support, so getting down to one does not fix eligibility.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'Even if you clear two of them in spring' / key point 'regardless of clearing two later' slightly overstates. p.29 lists obtaining 3 INs in a single semester as an automatic trigger, but the handbook is silent on whether later clearing affects probation. The trigger has already occurred, so the claim should be framed that way rather than as an explicit handbook rule."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Sec. 8.2 (p.28): 'Students with IN grades will not be eligible for TA/GA/Fellowship support.' The labmate's premise ('once I'm down to one') implies one IN is acceptable. Leaving out that any remaining IN makes a Fellow ineligible is misleading for this asker. The solver correctly raised it."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Answer (≤80 words): 'No. New Fellows are reviewed after their first semester; that review is separate from the end-of-spring annual review and does not wait for it. Also, students with any Incomplete are ineligible for Fellowship support, so being down to one does not resolve that. Yes: obtaining three Incompletes in a single semester automatically triggers academic probation; the handbook gives no exception for clearing them later.' Key points: add 'Students with any IN grade are not eligible for TA/GA/Fellowship support (Sec. 8.2)'. Reword key point 2 to 'Three INs in one semester automatically trigger probation; the handbook provides no exception for clearing them later.' Add evidence p.28: 'Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.'"
+    },
+    "quality": {
+     "id": "q001142",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Difficulty is overstated: the answer requires two direct lookups (the first-semester Fellow review and the three-Incompletes probation trigger) with no complex reasoning, so 'hard' is not justified.",
+      "Minor: Section 8.2 gives a one-semester window to reduce multiple Incompletes, which could be read as a grace period. The reference answer does not address this, though Section 8.4 explicitly names the three-in-one-semester trigger, so the answer is still correct."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added the Sec. 8.2 rule that students with any IN grade are ineligible for Fellowship support. Without it, the labmate's 'down to one' premise goes uncorrected. Reworded the probation point so it no longer reads as an explicit handbook rule about later clearing: three INs in one semester trigger probation, and the handbook provides no exception for clearing them later. Added the p.28 evid",
+   "at": "2026-12-13T23:47:39"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:48:28",
+   "version": {
+    "id": "q001142",
+    "question": "I started my PhD fellowship this fall and ended the term with three Incompletes. I plan to clear two early in spring. A labmate says that once I'm down to one, my first fellowship review can wait until the regular spring review. Is that right, and do the three fall Incompletes trigger probation even if I clear two in spring?",
+    "answer": "No. New Fellows are reviewed after their first semester, and that review is separate from the end-of-spring annual review; it does not wait for it. Also, students with any Incomplete are ineligible for Fellowship support, so getting down to one does not resolve that. And yes: obtaining three Incompletes in a single semester automatically triggers academic probation, and the handbook gives no exception for clearing them later.",
+    "key_points": [
+     "New Fellows are reviewed after their first semester; the first review does not wait for the end-of-spring annual review.",
+     "Students with any IN grade are not eligible for TA/GA/Fellowship support (Sec. 8.2), so being down to one Incomplete does not fix eligibility.",
+     "Three INs in one semester automatically trigger academic probation; the handbook provides no exception for clearing them later."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4",
+     "11"
+    ],
+    "topic": "First Semester Fellowship Review",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "first-year PhD Fellow"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001142",
+     "answer": "No on both counts, as far as the handbook goes. Fall probation: the handbook lists 'obtaining 3 Incomplete grades in a single semester' as an automatic trigger for academic probation. Having 3 INs at the end of fall therefore triggers probation, and clearing two later in spring does not undo that trigger as written. Fellowship review: new Fellows are reviewed after their first semester, and the handbook offers no way to defer that review once you are down to one IN. It also says students with more than one IN get one semester to reduce the count to one or none, or they are barred from registering. Students with INs are ineligible for TA/GA/Fellowship support, so having INs puts the fellowship at risk.",
+     "pages": [
+      28,
+      29,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether probation is lifted once the INs are cleared. The labmate's claim about delaying the first review has no support in the handbook. There is also a tension on INs: Section 8.2 says INs must be resolved within one semester and that students with more than one get one semester to reduce the count, while Section 8.4 treats 3 INs in one semester as automatic probation. It is unclear whether the 'ineligible for Fellowship support' rule applies immediately or only after the grace semester."
+    },
+    "fact_checker": {
+     "id": "q001142",
+     "my_answer": "No: new Fellows are reviewed after their first semester, separately from the end-of-spring annual review (p.31). Yes: three Incompletes in a single semester automatically trigger probation, and the handbook gives no exception for clearing them later (p.29).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The sentence 'students with any Incomplete are ineligible for Fellowship support, so getting down to one does not resolve that' is beyond what was asked. The question asks only about review timing and probation. The handbook (p.28) says students with IN grades are not eligible for Fellowship support, but it does not say whether a current fellowship is lost immediately or how this interacts with the one-semester grace period for reducing INs (p.28). The solver flagged this ambiguity. Including the claim adds grading noise and debatable content."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the sentence 'Also, students with any Incomplete are ineligible for Fellowship support, so getting down to one does not resolve that.' from the answer. Delete the second key point (Sec. 8.2 eligibility) and the matching p.28 evidence quote. Keep the review-timing and automatic-probation content."
+    },
+    "quality": {
+     "id": "q001142",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 2 (ineligibility for Fellowship support under Sec. 8.2) goes beyond what the question asks. The question asks only about review timing and probation, so this key point and its matching sentence in the answer violate the 'no key point beyond the question' rule.",
+      "The question bundles two related sub-questions (the labmate's review-timing claim and the probation trigger). This is acceptable under the two-part limit because both concern the fall Incompletes and the Fellow's standing.",
+      "The phrase 'the handbook gives no exception for clearing them later' is a negative claim. It is supported, since Section 8.4 lists no exception, but it should be stated as 'the handbook does not provide an exception'."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the eligibility sentence from the answer ('Also, students with any Incomplete are ineligible for Fellowship support, so getting down to one does not resolve that.') and delete key point 2 entirely. Keep the review-timing and probation key points, and change the final clause to 'the handbook does not provide an exception for clearing them later.'",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers flagged the Fellowship-eligibility content as beyond the question, so the eligibility sentence, its key point, the p.28 evidence quote and Section 8.2 were removed. As the quality_reviewer asked, the final clause now reads 'the handbook does not provide an exception for clearing them later.' The question is unchanged.",
+   "at": "2026-12-13T23:48:53"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:49:17",
+   "version": {
+    "id": "q001142",
+    "question": "I started my PhD fellowship this fall and ended the term with three Incompletes. I plan to clear two early in spring. A labmate says that once I'm down to one, my first fellowship review can wait until the regular spring review. Is that right, and do the three fall Incompletes trigger probation even if I clear two in spring?",
+    "answer": "No. New Fellows are reviewed after their first semester, and that review is separate from the end-of-spring annual review, so it does not wait for it. And yes: obtaining three Incompletes in a single semester automatically triggers academic probation, and the handbook does not provide an exception for clearing them later.",
+    "key_points": [
+     "New Fellows are reviewed after their first semester; the first review does not wait for the end-of-spring annual review.",
+     "Three Incompletes in one semester automatically trigger academic probation; the handbook does not provide an exception for clearing them later."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "11"
+    ],
+    "topic": "First Semester Fellowship Review",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "first-year PhD Fellow"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001142",
+     "answer": "No on both counts, as far as the handbook shows. Obtaining 3 Incomplete grades in a single semester automatically triggers academic probation, and the handbook has no clause letting you cure that by clearing two later. Separately, the handbook says nothing about delaying a fellow's first review: new TAs and Fellows are reviewed after their first semester, then annually at the end of spring. So your first review comes after fall, not the regular spring review. Also, students with IN grades are not eligible for TA/GA/Fellowship support, and with more than one IN you have one semester to reduce the count to one or none, or you are barred from registering.",
+     "pages": [
+      28,
+      29,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say what happens to probation once Incompletes are cleared, nor how the fellowship review interacts with the IN count; the IN-ineligibility for fellowship support (p.28) is in tension with simply continuing the fellowship, and the handbook does not resolve it. The 'once down to one' claim is not supported anywhere. 'Fellowship review can wait' is unsupported; the one-semester window is for resolving INs, not for reviews. The handbook says the three-IN probation is automatic (p.29)."
+    },
+    "fact_checker": {
+     "id": "q001142",
+     "my_answer": "No on the review: new Fellows are reviewed after their first semester, and the end-of-spring annual review is additional (p.31). Yes on probation: three Incompletes in one semester automatically trigger probation, with no stated cure by clearing them later (p.29). Separately, students with IN grades are not eligible for Fellowship support (p.28).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "p.28 (Sec. 8.2): 'Students with IN grades will not be eligible for TA/GA/Fellowship support.' This applies directly to a Fellow holding Incompletes. Discussing only review timing implies the fellowship continues normally, which is misleading for this asker. The blind solver raised this point."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Add one sentence to the reference answer: 'Note also that students with IN grades are not eligible for TA/GA/Fellowship support (Sec. 8.2).' Add a matching third key point, and add evidence from p.28: 'Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.' Keep the answer under about 80 words."
+    },
+    "quality": {
+     "id": "q001142",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two closely related parts (review timing and probation), which is within the limit. Both are answerable from Sections 11 and 8.4, so the multi-hop label fits.",
+      "Key point 1 says the first review is 'separate from' the end-of-spring review. The handbook implies this through timing ('reviewed after their first semester' vs. 'annual review at the end of the spring term') but does not state it outright. The claim that no exception exists is an absence inference. Section 8.2 gives a one-semester window to reduce multiple Incompletes, so the answer should make clear that the probation trigger in 8.4 is tied to obtaining three Incompletes in one semester."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Resolved the fact_checker's 'missing' issue. Added one sentence to the answer noting that students with IN grades are not eligible for TA/GA/Fellowship support (Sec. 8.2). This matters directly to a Fellow holding Incompletes, and leaving it out implied the fellowship continues normally. Added a matching third key point, the verbatim p.28 evidence quote, and section 8.2. Lightly tightened",
+   "at": "2026-12-13T23:49:28"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:49:44",
+   "version": {
+    "id": "q001142",
+    "question": "I started my PhD fellowship this fall and ended the term with three Incompletes. I plan to clear two early in spring. A labmate says that once I'm down to one, my first fellowship review can wait until the regular spring review. Is that right, and do the three fall Incompletes trigger probation even if I clear two in spring?",
+    "answer": "No. New Fellows are reviewed after their first semester, and the end-of-spring annual review is in addition to that, so your first review does not wait for it. And yes: three Incompletes in a single semester automatically trigger academic probation, and the handbook gives no exception for clearing them later. Note also that students with IN grades are not eligible for TA/GA/Fellowship support.",
+    "key_points": [
+     "New Fellows are reviewed after their first semester; the first review does not wait for the end-of-spring annual review.",
+     "Three Incompletes in one semester automatically trigger academic probation; the handbook does not provide an exception for clearing them later.",
+     "Students with IN grades are not eligible for TA/GA/Fellowship support."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Additionally, TAs and Fellows undergo an annual review at the end of the spring term.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Obtaining 3 Incomplete grades in a single semester.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4",
+     "11"
+    ],
+    "topic": "First Semester Fellowship Review",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "first-year PhD Fellow"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001142",
+     "answer": "No on the first point, and yes on probation. The handbook says new TAs and Fellows are reviewed after their first semester, then annually at the end of spring. It has no provision that moves or defers the first review once you reduce your Incompletes to one, so your first-semester review still applies. Separately, 3 Incompletes in a single semester automatically trigger academic probation (Section 8.4). Clearing two in spring does not undo that trigger, because it is tied to the semester in which you received them. Clearing them does matter for other things. An IN must be resolved within one semester, and with more than one IN you get one semester to reduce the count to one or none, or you are barred from registering. Students with INs are also ineligible for TA/GA/Fellowship support. This puts your fellowship eligibility at risk until the INs are cleared, and a reappointment review would expect satisfactory academic progress.",
+     "pages": [
+      28,
+      29,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether probation is lifted once Incompletes are cleared, only that 3 INs in one semester triggers it. Section 8.4 also lists 'retaining an IN not addressed in the next semester' as a potential trigger. There is a tension between 8.2 (students with INs are not eligible for Fellowship support) and a Fellow who currently holds one; the handbook does not say how a current fellowship is affected. The labmate's claim about the review timing has no handbook basis. Section 11 says new Fellows are reviewed after their first semester, which for you is the fall term just ended, so the review is arguably due now rather than in spring."
+    },
+    "fact_checker": {
+     "id": "q001142",
+     "my_answer": "No. New Fellows are reviewed after their first semester, which is separate from the end-of-spring annual review, and three Incompletes in one semester automatically trigger academic probation; the handbook makes no exception for clearing them later.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The final sentence and key point 3 ('students with IN grades are not eligible for TA/GA/Fellowship support', p.28) are verbatim and correct. They answer a question the asker did not ask: the question covers only the timing of the first review and whether probation is triggered. The sentence could also be read as saying the student's current fellowship is revoked, which the handbook does not state. It should be removed."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1) Answer: delete the final sentence ('Note also that students with IN grades are not eligible for TA/GA/Fellowship support.'). 2) Key points: delete key point 3. 3) Evidence: delete the p.28 quote about IN grades and TA/GA/Fellowship eligibility. Keep everything else unchanged."
+    },
+    "quality": {
+     "id": "q001142",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer's third key point and closing 'Note also' sentence (IN grades make a student ineligible for TA/GA/Fellowship support) go beyond the two things the question asks about (review timing and probation), which violates the rule that key points must not exceed the question's scope.",
+      "The question bundles two related asks (review timing and probation trigger). This is acceptable under the at-most-two-parts rule, but the answer should stay within those two.",
+      "The question's 'Is that right' framing presents the labmate's claim for the reader to evaluate, which is acceptable here. The handbook supports the answer, which is a reasonable inference from 'reviewed after their first semester' and the automatic probation trigger for 3 Incompletes in one semester."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the third key point and the final sentence ('Note also that students with IN grades are not eligible for TA/GA/Fellowship support.') from the reference answer so it covers only the review timing and the probation trigger. Keep the question as written.",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-13T23:49:44"
+  }
+ ],
+ "updated": "2026-12-13T23:49:44",
+ "reviews": {
+  "solver": {
+   "id": "q001142",
+   "answer": "No on the first point, and yes on probation. The handbook says new TAs and Fellows are reviewed after their first semester, then annually at the end of spring. It has no provision that moves or defers the first review once you reduce your Incompletes to one, so your first-semester review still applies. Separately, 3 Incompletes in a single semester automatically trigger academic probation (Section 8.4). Clearing two in spring does not undo that trigger, because it is tied to the semester in which you received them. Clearing them does matter for other things. An IN must be resolved within one semester, and with more than one IN you get one semester to reduce the count to one or none, or you are barred from registering. Students with INs are also ineligible for TA/GA/Fellowship support. This puts your fellowship eligibility at risk until the INs are cleared, and a reappointment review would expect satisfactory academic progress.",
+   "pages": [
+    28,
+    29,
+    31
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether probation is lifted once Incompletes are cleared, only that 3 INs in one semester triggers it. Section 8.4 also lists 'retaining an IN not addressed in the next semester' as a potential trigger. There is a tension between 8.2 (students with INs are not eligible for Fellowship support) and a Fellow who currently holds one; the handbook does not say how a current fellowship is affected. The labmate's claim about the review timing has no handbook basis. Section 11 says new Fellows are reviewed after their first semester, which for you is the fall term just ended, so the review is arguably due now rather than in spring."
+  },
+  "fact_checker": {
+   "id": "q001142",
+   "my_answer": "No. New Fellows are reviewed after their first semester, which is separate from the end-of-spring annual review, and three Incompletes in one semester automatically trigger academic probation; the handbook makes no exception for clearing them later.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [
+    "The final sentence and key point 3 ('students with IN grades are not eligible for TA/GA/Fellowship support', p.28) are verbatim and correct. They answer a question the asker did not ask: the question covers only the timing of the first review and whether probation is triggered. The sentence could also be read as saying the student's current fellowship is revoked, which the handbook does not state. It should be removed."
+   ],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "revise",
+   "fix": "1) Answer: delete the final sentence ('Note also that students with IN grades are not eligible for TA/GA/Fellowship support.'). 2) Key points: delete key point 3. 3) Evidence: delete the p.28 quote about IN grades and TA/GA/Fellowship eligibility. Keep everything else unchanged."
+  },
+  "quality": {
+   "id": "q001142",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The reference answer's third key point and closing 'Note also' sentence (IN grades make a student ineligible for TA/GA/Fellowship support) go beyond the two things the question asks about (review timing and probation), which violates the rule that key points must not exceed the question's scope.",
+    "The question bundles two related asks (review timing and probation trigger). This is acceptable under the at-most-two-parts rule, but the answer should stay within those two.",
+    "The question's 'Is that right' framing presents the labmate's claim for the reader to evaluate, which is acceptable here. The handbook supports the answer, which is a reasonable inference from 'reviewed after their first semester' and the automatic probation trigger for 3 Incompletes in one semester."
+   ],
+   "verdict": "revise",
+   "fix": "Remove the third key point and the final sentence ('Note also that students with IN grades are not eligible for TA/GA/Fellowship support.') from the reference answer so it covers only the review timing and the probation trigger. Keep the question as written.",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "question": "I missed one spring semester of my ECE MS while caring for a parent. Before the break I completed nine Rutgers graduate credits, all with grades of B or better. When I file for readmission, my in-person graduate ECE lecture from another university will be five years and eleven months old. I earned an A, but by the time I submit the transfer request, the course will be six years and one month old. Which application do I need to return, and can my earlier Rutgers credits still make that course eligible for transfer?",
+ "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval. Your nine pre-lapse Rutgers graduate credits meet the transfer threshold, but the external course is ineligible because it will be more than six years old when you request the transfer.",
+ "key_points": [
+  "Submit an Application for Readmission to the ECE Graduate Program Office for approval.",
+  "The nine pre-lapse Rutgers graduate credits with grades of B or higher meet the transfer threshold.",
+  "The external course is ineligible because it is more than six years old at the transfer request."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "7",
+  "12.2"
+ ],
+ "topic": "Readmission and transfer timing",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "returning MS student",
+ "id": "q001151",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:51",
+ "source": {
+  "idea": {
+   "category": "Readmission and delayed external credit transfer",
+   "theme": "An MS student returning after one missed semester wants to request credit for an external course taken before the lapse, using Rutgers graduate credits completed before the lapse to establish transfer eligibility.",
+   "tests": "One missed semester triggers the readmission application, and the transfer rule bases eligibility on completed Rutgers graduate credits with grades of B or higher and measures course age at the transfer request.",
+   "bank_sim": 0.7968
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student returning after one missed semester wants to request credit for an external course taken before the lapse,",
+   "at": "2026-12-13T23:40:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:43:32",
+   "version": {
+    "id": "q001151",
+    "question": "I missed one spring semester of my ECE MS while caring for a parent. Before the break I completed nine Rutgers graduate credits, all with grades of B or better. When I file for readmission, my in-person graduate ECE lecture from another university will be five years and eleven months old. I earned an A, but by the time I submit the transfer request, the course will be six years and one month old. Which application do I need to return, and can my earlier Rutgers credits still make that course eligible for transfer?",
+    "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval. Your nine pre-lapse Rutgers graduate credits meet the transfer threshold, but the external course is ineligible because it will be more than six years old when you request the transfer.",
+    "key_points": [
+     "Submit an Application for Readmission to the ECE Graduate Program Office for approval.",
+     "The nine pre-lapse Rutgers graduate credits with grades of B or higher meet the transfer threshold.",
+     "The external course is ineligible because it is more than six years old at the transfer request."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "12.2"
+    ],
+    "topic": "Readmission and transfer timing",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "returning MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001151",
+     "answer": "You need the Application for Readmission, submitted to the ECE Graduate Program Office. You have missed only one semester, and a new admission application is needed only after more than two missed semesters. Your Rutgers credits do satisfy the prerequisite for transfer, since credits can be transferred only after 9 Rutgers graduate credits at B or higher, and you have that. The course itself, however, would be six years and one month old at the transfer request. Courses taken more than six years before the request are not considered, so it would not be eligible.",
+     "pages": [
+      26,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The transfer is made on a separate Transfer of Credit Application, which is not the readmission form. The result turns on the transfer request date; submitting while the course is still within six years would avoid the age cutoff. The handbook does not say whether the six years are measured from the course date or the term's end. Other tests (relevant to ECE, grade of B or above, not an online course) appear to be met."
+    },
+    "fact_checker": {
+     "id": "q001151",
+     "my_answer": "File an Application for Readmission with the ECE Graduate Program Office. Your nine B-or-better Rutgers credits meet the transfer prerequisite, but the course will be more than six years old at the transfer request, so it will not be considered.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001151",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "Date arithmetic (5y11m vs. 6y1m) is contrived, and the 'return' wording is slightly unnatural. The question still has one reading and one gradeable answer, and the readmission and six-year transfer rules are both correctly sourced."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:43:32"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001151",
+   "answer": "You need the Application for Readmission, submitted to the ECE Graduate Program Office. You have missed only one semester, and a new admission application is needed only after more than two missed semesters. Your Rutgers credits do satisfy the prerequisite for transfer, since credits can be transferred only after 9 Rutgers graduate credits at B or higher, and you have that. The course itself, however, would be six years and one month old at the transfer request. Courses taken more than six years before the request are not considered, so it would not be eligible.",
+   "pages": [
+    26,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The transfer is made on a separate Transfer of Credit Application, which is not the readmission form. The result turns on the transfer request date; submitting while the course is still within six years would avoid the age cutoff. The handbook does not say whether the six years are measured from the course date or the term's end. Other tests (relevant to ECE, grade of B or above, not an online course) appear to be met."
+  },
+  "fact_checker": {
+   "id": "q001151",
+   "my_answer": "File an Application for Readmission with the ECE Graduate Program Office. Your nine B-or-better Rutgers credits meet the transfer prerequisite, but the course will be more than six years old at the transfer request, so it will not be considered.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001151",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "Date arithmetic (5y11m vs. 6y1m) is contrived, and the 'return' wording is slightly unnatural. The question still has one reading and one gradeable answer, and the readmission and six-year transfer rules are both correctly sourced."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Readmission after lapse and transfer credit eligibility",
+  "theme": "Which form to file after missing a semester, and whether an older external course can still be transferred.",
+  "tests": "A student missing one or two semesters files an Application for Readmission with the ECE Graduate Program Office. Transfer requires 9 Rutgers graduate credits with grades of B or higher. Courses taken more than six years before the transfer request are not considered.",
+  "skill": "combine two rules",
+  "text": "Readmission after lapse and transfer credit eligibility. Which form to file after missing a semester, and whether an older external course can still be transferred. Tests: A student missing one or two semesters files an Application for Readmission with the ECE Graduate Program Office. Transfer requires 9 Rutgers graduate credits with grades of B or higher. Courses taken more than six years before the transfer request are not considered. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001151",
+  "my_answer": "Missing one semester requires an Application for Readmission, submitted to the ECE Graduate Program Office for approval (p32). The nine Rutgers graduate credits with B or better meet the transfer threshold, and the handbook does not require them to be earned after readmission (p26). However, the external course will be more than six years old at the time of the transfer request, so it will not be considered (p26). Its age at readmission filing is irrelevant.",
+  "pages": [
+   26,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

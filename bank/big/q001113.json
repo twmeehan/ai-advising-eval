@@ -1,0 +1,280 @@
+{
+ "question": "I'm chairing an MS thesis defense set for April 20. The original committee and the ECE Graduate Program Office got the complete final draft on March 25, but one reader has since become unavailable. The chair and student found an eligible replacement who has only seen the abstract and can get the complete draft on April 6. Who can authorize the swap, and what's the earliest defense date that meets the three-week draft deadline for the replacement?",
+ "answer": "Only the ECE Graduate Director can authorize the substitution. If the replacement receives the final draft with all figures and references on April 6, April 27 is the earliest defense date that meets the three-week draft deadline for that reader.",
+ "key_points": [
+  "Only the ECE Graduate Director can make the substitution.",
+  "The replacement must receive the final draft with all figures and references at least three weeks before the defense.",
+  "April 27 is the earliest defense date that meets the replacement's draft deadline."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Substitutions in the committee membership may be made only by\nthe ECE Graduate Director, either when a member is unable to serve or when a change in the student’s\nthesis topic requires modification of the committee.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.3"
+ ],
+ "topic": "Replacement Reader Deadline",
+ "question_type": "procedural",
+ "difficulty": "medium",
+ "persona": "MS thesis committee chair",
+ "id": "q001113",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "MS thesis committee changes during scheduling",
+   "theme": "Whether an MS thesis chair can swap a reader who becomes unavailable after the draft has been sent and proceed without sending the replacement the complete draft.",
+   "tests": "The Graduate Director controls thesis committee substitutions, and every committee member must receive the complete final draft at least three weeks before the defense.",
+   "bank_sim": 0.8245
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an MS thesis chair can swap a reader who becomes unavailable after the draft has been sent and proceed without s",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:40:10",
+   "version": {
+    "id": "q001113",
+    "question": "I'm chairing an MS thesis defense set for April 20. The original committee and the ECE Graduate Program Office got the complete final draft on March 25, but one reader has since become unavailable. The chair and student found an eligible replacement who has only seen the abstract and can get the complete draft on April 6. Who can authorize the swap, and what's the earliest date that meets the draft deadline for the replacement?",
+    "answer": "Only the ECE Graduate Director can authorize the substitution. If the replacement receives the final draft with all figures and references on April 6, April 27 is the earliest date that meets the three-week draft deadline for that reader.",
+    "key_points": [
+     "Only the ECE Graduate Director can make the substitution.",
+     "The replacement must receive the final draft with all figures and references at least three weeks before the defense.",
+     "April 27 is the earliest date that meets the replacement's draft deadline."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Substitutions in the committee membership may be made only by\nthe ECE Graduate Director, either when a member is unable to serve or when a change in the student’s\nthesis topic requires modification of the committee.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "Replacement Reader Deadline",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "MS thesis committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001113",
+     "answer": "Only the ECE Graduate Director can authorize a substitution of a thesis committee member, here because a member can no longer serve. The complete final draft must reach all committee members and the Graduate Program Office at least three weeks before the defense. For an April 20 defense that deadline was March 30, so a replacement receiving the draft April 6 does not meet it. With an April 6 draft, the earliest defense date that satisfies the three-week rule is April 27.",
+     "pages": [
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether a late-added replacement can have a shorter review period. The Director might grant flexibility, but the handbook does not say so. Moving the defense also means rescheduling it, and the defense must be scheduled 3 weeks ahead per the paperwork document. The replacement must be a member or associate member of the ECE graduate faculty, or one non-program member approved by the Director."
+    },
+    "fact_checker": {
+     "id": "q001113",
+     "my_answer": "Only the ECE Graduate Director can substitute a committee member who cannot serve; with the replacement getting the full draft on April 6, the earliest defense date that meets the three-week draft rule is April 27.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001113",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "\"Earliest date that meets the draft deadline\" is ambiguous: it could mean the draft date or the defense date. The reference answer means the earliest defense date.",
+      "The rule that the Graduate Director alone authorizes committee substitutions is correctly sourced. The three-week draft rule is also correctly applied (April 6 + 21 days = April 27)."
+     ],
+     "verdict": "revise",
+     "fix": "Change the final clause to \"...and what's the earliest defense date that meets the three-week draft deadline for the replacement?\" Keep the rest unchanged.",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per quality_reviewer, the last clause now asks for the earliest *defense* date that meets the three-week draft deadline. This removes the doubt over whether it meant the draft date or the defense date. Answer and key points now say 'defense date' to match. I re-checked the substance: April 6 + 21 days = April 27, and only the Graduate Director can substitute a member who is unable to serv",
+   "at": "2026-12-13T23:40:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:43:35",
+   "version": {
+    "id": "q001113",
+    "question": "I'm chairing an MS thesis defense set for April 20. The original committee and the ECE Graduate Program Office got the complete final draft on March 25, but one reader has since become unavailable. The chair and student found an eligible replacement who has only seen the abstract and can get the complete draft on April 6. Who can authorize the swap, and what's the earliest defense date that meets the three-week draft deadline for the replacement?",
+    "answer": "Only the ECE Graduate Director can authorize the substitution. If the replacement receives the final draft with all figures and references on April 6, April 27 is the earliest defense date that meets the three-week draft deadline for that reader.",
+    "key_points": [
+     "Only the ECE Graduate Director can make the substitution.",
+     "The replacement must receive the final draft with all figures and references at least three weeks before the defense.",
+     "April 27 is the earliest defense date that meets the replacement's draft deadline."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Substitutions in the committee membership may be made only by\nthe ECE Graduate Director, either when a member is unable to serve or when a change in the student’s\nthesis topic requires modification of the committee.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "Replacement Reader Deadline",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "MS thesis committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001113",
+     "answer": "Only the ECE Graduate Director can authorize the substitution. Substitutions are allowed when a member cannot serve, and the student and chair cannot make them on their own. The replacement must be an ECE graduate faculty member or associate member. A final draft with all figures and references must reach all committee members at least three weeks before the defense. The replacement gets it April 6, so the earliest compliant date is April 27.",
+     "pages": [
+      12
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say explicitly whether a replacement member's three-week clock restarts when they join. April 27 applies the rule literally to every committee member. The original members already had the draft, so April 20 would work only if the Director waives the requirement, and the handbook offers no such waiver. The scheduling form is also due 3 weeks before the defense, so the date change may need re-filing. A non-program member would also need Director approval."
+    },
+    "fact_checker": {
+     "id": "q001113",
+     "my_answer": "Only the ECE Graduate Director can substitute a committee member. Because every committee member must receive the complete final draft at least three weeks before the defense, a replacement who gets it on April 6 makes April 27 the earliest compliant date.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001113",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Authorization is correct: Section 3.3 says only the ECE Graduate Director may make committee substitutions.",
+      "Date arithmetic is correct: April 6 plus 21 days is April 27, matching the three-week rule for the complete final draft.",
+      "The question omits the separate rule that the defense must be scheduled three weeks ahead. This is not needed to answer what is asked, so it is not a defect."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:43:35"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001113",
+   "answer": "Only the ECE Graduate Director can authorize the substitution. Substitutions are allowed when a member cannot serve, and the student and chair cannot make them on their own. The replacement must be an ECE graduate faculty member or associate member. A final draft with all figures and references must reach all committee members at least three weeks before the defense. The replacement gets it April 6, so the earliest compliant date is April 27.",
+   "pages": [
+    12
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say explicitly whether a replacement member's three-week clock restarts when they join. April 27 applies the rule literally to every committee member. The original members already had the draft, so April 20 would work only if the Director waives the requirement, and the handbook offers no such waiver. The scheduling form is also due 3 weeks before the defense, so the date change may need re-filing. A non-program member would also need Director approval."
+  },
+  "fact_checker": {
+   "id": "q001113",
+   "my_answer": "Only the ECE Graduate Director can substitute a committee member. Because every committee member must receive the complete final draft at least three weeks before the defense, a replacement who gets it on April 6 makes April 27 the earliest compliant date.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001113",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Authorization is correct: Section 3.3 says only the ECE Graduate Director may make committee substitutions.",
+    "Date arithmetic is correct: April 6 plus 21 days is April 27, matching the three-week rule for the complete final draft.",
+    "The question omits the separate rule that the defense must be scheduled three weeks ahead. This is not needed to answer what is asked, so it is not a defect."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "procedural",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis committee substitution and draft deadline",
+  "theme": "Who may substitute a committee member and the earliest defense date given the three-week draft rule.",
+  "tests": "Only the ECE Graduate Director can make committee substitutions; final draft with all figures and references must be given to all committee members at least three weeks before defense; April 6 plus three weeks is April 27.",
+  "skill": "apply a rule to a case, date calculation",
+  "text": "MS thesis committee substitution and draft deadline. Who may substitute a committee member and the earliest defense date given the three-week draft rule. Tests: Only the ECE Graduate Director can make committee substitutions; final draft with all figures and references must be given to all committee members at least three weeks before defense; April 6 plus three weeks is April 27. Skill: apply a rule to a case, date calculation."
+ },
+ "audit": {
+  "id": "q001113",
+  "my_answer": "The swap is a committee substitution because a member can't serve, so only the ECE Graduate Director can authorize it (p.12). The final draft with all figures and references must reach all committee members at least three weeks before the defense (p.12). That includes the replacement. Counting from April 6, three weeks (21 days) is April 27. Scheduling the defense on April 6 also meets the three-week scheduling notice for April 27.",
+  "pages": [
+   12
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

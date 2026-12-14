@@ -1,0 +1,341 @@
+{
+ "question": "I'm advising an MS student whose committee recommended a switch to the non-thesis option after an unsuccessful thesis defense. The switch is approved, and 12 of the student's existing coursework credits were already transferred from another university. Can the student bring in one more otherwise eligible 3-credit graduate lecture from that university because the new option calls for more coursework? What coursework total and written requirement should we plan for?",
+ "answer": "No. The external transfer cap is 12 graduate course credits for the MS degree, and the student has already reached it. The non-thesis option requires 30 coursework credits and an MS Technical Paper approved by at least three ECE Graduate Faculty members.",
+ "key_points": [
+  "No: the 12-credit external transfer cap still applies after the switch, and it has already been reached.",
+  "The non-thesis option requires 30 coursework credits.",
+  "The MS Technical Paper requires approval by at least three ECE Graduate Faculty members."
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "MS students can transfer up to 12 graduate course credits from an external\ninstitution towards their MS degree.",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "candidates need to complete 30 credits of coursework",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "They are also required to author a Technical Paper (refer to Section\n3.4. MS ), which must receive approval from at least three members of the ECE Graduate Faculty",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "3.3",
+  "7"
+ ],
+ "topic": "Transfer cap after switching",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q000950",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "External MS transfer cap after an option change",
+   "theme": "A thesis student who has already reached the external graduate transfer cap plans to import another external lecture after switching to the non-thesis option.",
+   "tests": "The external transfer cap applies to the MS degree. The non-thesis option changes the coursework total and written requirement.",
+   "bank_sim": 0.7955
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis student who has already reached the external graduate transfer cap plans to import another external lecture aft",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:32:28",
+   "version": {
+    "id": "q000950",
+    "question": "I'm advising an MS student whose committee recommended a switch to the non-thesis option after an unsuccessful thesis defense. The switch is approved, and 12 of the student's existing coursework credits were already transferred from another university. Can the student bring in one more otherwise eligible 3-credit graduate lecture from that university because the new option calls for more coursework? What coursework total and written requirement should we plan for?",
+    "answer": "No. The external transfer cap is 12 graduate course credits for the MS degree, and the student has already reached it. The non-thesis option requires 30 coursework credits with a minimum 3.0 GPA and an MS Technical Paper approved by at least three ECE Graduate Faculty members.",
+    "key_points": [
+     "The 12-credit external transfer cap still applies after the switch.",
+     "The non-thesis option requires 30 coursework credits.",
+     "The non-thesis coursework minimum GPA is 3.0.",
+     "The MS Technical Paper requires approval by at least three ECE Graduate Faculty members."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "MS students can transfer up to 12 graduate course credits from an external\ninstitution towards their MS degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "They are also required to author a Technical Paper (refer to Section\n3.4. MS ), which must receive approval from at least three members of the ECE Graduate Faculty",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3",
+     "7"
+    ],
+    "topic": "Transfer cap after switching",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000950",
+     "answer": "No. MS students can transfer at most 12 external graduate credits, and the student has already used all 12, so another course cannot be transferred even if it is eligible. After a failed defense, the student switching to the non-thesis option must accumulate 30 credits of coursework with a GPA of at least 3.0. The student must also write the MS Technical Paper, which three ECE graduate faculty members must approve, and complete at least 21 ECE residency credits. Courses taken at Rutgers can still fill the remaining credits.",
+     "pages": [
+      10,
+      11,
+      12,
+      13,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "Page 13 says the student takes 'additional courses to accumulate 30 credits'. It does not say whether any thesis research credits already taken (701/702) count toward the 30. Those credits do not count as ECE residency credits (page 12). The handbook also does not say whether transferred credits count toward the 21 ECE residency credits (it only says residency means graduate courses from the Rutgers ECE department, page 12), so this is worth confirming with the Graduate Office."
+    },
+    "fact_checker": {
+     "id": "q000950",
+     "my_answer": "No. MS students can transfer at most 12 external graduate credits, and the student has already used all 12 (p.27). Plan for 30 coursework credits plus an MS Technical Paper approved by at least three ECE Graduate Faculty members (pp.11, 13).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The 3.0 minimum GPA claim and its key point are correct (p.11), but the question asks only for the coursework total and the written requirement. This is extraneous grading noise."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Minor handbook tension: p.11 says the paper needs approval from 'at least three members of the ECE Graduate Faculty', while p.13 says 'three ECE graduate faculty members, including the student's advisor'. The reference follows p.11 wording, which is acceptable."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove 'with a minimum 3.0 GPA' from the reference answer. Delete the key point 'The non-thesis coursework minimum GPA is 3.0.' Keep everything else unchanged."
+    },
+    "quality": {
+     "id": "q000950",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question combines a yes/no transfer-cap question with a request for the requirements. These are two closely related parts, which is acceptable.",
+      "The answer is accurate: the 12-credit external transfer cap applies to the MS degree, and the non-thesis option requires 30 coursework credits, a 3.0 GPA, and a technical paper approved by at least three ECE Graduate Faculty members."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the 3.0 GPA claim from the answer and deleted its key point, as the fact-checker asked, because the question asks only for the coursework total and the written requirement. Removed the matching GPA evidence fragment. Nothing else changed.",
+   "at": "2026-12-13T19:34:07"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:41",
+   "version": {
+    "id": "q000950",
+    "question": "I'm advising an MS student whose committee recommended a switch to the non-thesis option after an unsuccessful thesis defense. The switch is approved, and 12 of the student's existing coursework credits were already transferred from another university. Can the student bring in one more otherwise eligible 3-credit graduate lecture from that university because the new option calls for more coursework? What coursework total and written requirement should we plan for?",
+    "answer": "No. The external transfer cap is 12 graduate course credits for the MS degree, and the student has already reached it. The non-thesis option requires 30 coursework credits and an MS Technical Paper approved by at least three ECE Graduate Faculty members.",
+    "key_points": [
+     "No: the 12-credit external transfer cap still applies after the switch, and it has already been reached.",
+     "The non-thesis option requires 30 coursework credits.",
+     "The MS Technical Paper requires approval by at least three ECE Graduate Faculty members."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "MS students can transfer up to 12 graduate course credits from an external\ninstitution towards their MS degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "candidates need to complete 30 credits of coursework",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "They are also required to author a Technical Paper (refer to Section\n3.4. MS ), which must receive approval from at least three members of the ECE Graduate Faculty",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3",
+     "7"
+    ],
+    "topic": "Transfer cap after switching",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000950",
+     "answer": "No. MS students may transfer at most 12 graduate credits from an external institution, and 12 have already been transferred, so the cap is reached even though the new option needs more coursework. Plan for 30 credits of coursework with a minimum 3.0 GPA, at least 21 ECE residency credits (16:332:5xx/6xx), and an MS Technical Paper approved by three ECE graduate faculty including the advisor. The student gets two attempts at the paper.",
+     "pages": [
+      11,
+      12,
+      13,
+      27
+     ],
+     "confidence": "high",
+     "notes": "The 12 transferred credits count toward the 30, so the student needs additional courses at Rutgers. Thesis research credits (701/702) do not count toward residency, and the handbook doesn't say how any already-taken research credits would be treated in the switch."
+    },
+    "fact_checker": {
+     "id": "q000950",
+     "my_answer": "No. MS students may transfer at most 12 graduate credits from an external institution, and this student has already reached that cap. Plan for 30 coursework credits plus an MS Technical Paper approved by three ECE Graduate Faculty members.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000950",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Verified: the external transfer cap is 12 graduate credits (Section 7), the switch to non-thesis requires 30 coursework credits (Section 3.1), and the technical paper needs three ECE Graduate Faculty approvals. The answer is correct."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:41"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000950",
+   "answer": "No. MS students may transfer at most 12 graduate credits from an external institution, and 12 have already been transferred, so the cap is reached even though the new option needs more coursework. Plan for 30 credits of coursework with a minimum 3.0 GPA, at least 21 ECE residency credits (16:332:5xx/6xx), and an MS Technical Paper approved by three ECE graduate faculty including the advisor. The student gets two attempts at the paper.",
+   "pages": [
+    11,
+    12,
+    13,
+    27
+   ],
+   "confidence": "high",
+   "notes": "The 12 transferred credits count toward the 30, so the student needs additional courses at Rutgers. Thesis research credits (701/702) do not count toward residency, and the handbook doesn't say how any already-taken research credits would be treated in the switch."
+  },
+  "fact_checker": {
+   "id": "q000950",
+   "my_answer": "No. MS students may transfer at most 12 graduate credits from an external institution, and this student has already reached that cap. Plan for 30 coursework credits plus an MS Technical Paper approved by three ECE Graduate Faculty members.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000950",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Verified: the external transfer cap is 12 graduate credits (Section 7), the switch to non-thesis requires 30 coursework credits (Section 3.1), and the technical paper needs three ECE Graduate Faculty approvals. The answer is correct."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Switch to non-thesis MS and external transfer cap",
+  "theme": "Whether more external credits can be transferred after switching to non-thesis, and the non-thesis requirements.",
+  "tests": "MS students can transfer at most 12 graduate credits from an external institution. The non-thesis MS requires 30 coursework credits and an MS Technical Paper approved by at least three ECE Graduate Faculty members.",
+  "skill": "combine two rules",
+  "text": "Switch to non-thesis MS and external transfer cap. Whether more external credits can be transferred after switching to non-thesis, and the non-thesis requirements. Tests: MS students can transfer at most 12 graduate credits from an external institution. The non-thesis MS requires 30 coursework credits and an MS Technical Paper approved by at least three ECE Graduate Faculty members. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000950",
+  "my_answer": "No. MS students may transfer at most 12 graduate course credits from an external institution, and the student has already used all 12. Switching to the non-thesis option does not change that cap. Plan for 30 credits of coursework at a minimum 3.0 GPA, plus an MS Technical Paper approved by three ECE Graduate Faculty members, including the student's advisor.",
+  "pages": [
+   11,
+   13,
+   27
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "question": "I’m in my first semester as a PhD Fellow. A Rutgers professor who is an Affiliate Member of the ECE Graduate Faculty supervises my approved Special Problems project and is willing to advise me next term. Can I list that professor as my PhD research advisor for my first-semester fellowship review? I haven’t secured another advisor.",
+ "answer": "No. A Rutgers faculty member can supervise Special Problems, and ECE Affiliate Members can only co-advise MS theses. You still need to secure an eligible PhD research advisor by the end of your first semester to meet the fellowship review expectation.",
+ "key_points": [
+  "A Rutgers faculty member can supervise Special Problems.",
+  "An Affiliate Member can only co-advise MS theses and cannot serve as the PhD research advisor.",
+  "A new PhD Fellow is expected to secure a research advisor by the end of the first semester."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "For students enrolling in a Special Problems course (16:332:601 or 16:332:602), it is mandatory to first\narrange supervision with a Rutgers faculty member.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 34,
+   "quote": "• Full Members: Can advise both PhD and MS theses.\n• Associate Members: Can co-advise PhD theses and directly advise MS theses.\n• Affiliate Members: Can co-advise MS theses only.",
+   "found_pages": [
+    34
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "Furthermore, if they are pursuing the MS with a\nthesis option or a PhD, they should have secured a research advisor by the end of their first semester.",
+   "found_pages": [
+    31
+   ]
+  }
+ ],
+ "sections": [
+  "11",
+  "12.4",
+  "Appendix A.1"
+ ],
+ "topic": "Affiliate supervision and fellowship",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "first-semester PhD Fellow",
+ "id": "q001164",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "Research supervision and first-semester fellowship review",
+   "theme": "A new PhD Fellow has an Affiliate Member overseeing a Special Problems project and plans to list that arrangement as having secured a PhD research advisor for the first-semester review.",
+   "tests": "A Rutgers faculty member can supervise Special Problems. Graduate faculty membership tiers govern PhD advising, and new PhD Fellows are expected to secure a research advisor by the end of the first semester.",
+   "bank_sim": 0.8067
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A new PhD Fellow has an Affiliate Member overseeing a Special Problems project and plans to list that arrangement as hav",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:42:58",
+   "version": {
+    "id": "q001164",
+    "question": "I’m in my first semester as a PhD Fellow. A Rutgers professor who is an Affiliate Member of the ECE Graduate Faculty supervises my approved Special Problems project and is willing to advise me next term. Can I list that professor as my PhD research advisor for my first-semester fellowship review? I haven’t secured another advisor.",
+    "answer": "No. A Rutgers faculty member can supervise Special Problems, and ECE Affiliate Members can only co-advise MS theses. You still need to secure an eligible PhD research advisor by the end of your first semester to meet the fellowship review expectation.",
+    "key_points": [
+     "A Rutgers faculty member can supervise Special Problems.",
+     "An Affiliate Member can only co-advise MS theses and cannot serve as the PhD research advisor.",
+     "A new PhD Fellow is expected to secure a research advisor by the end of the first semester."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "For students enrolling in a Special Problems course (16:332:601 or 16:332:602), it is mandatory to first\narrange supervision with a Rutgers faculty member.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "• Full Members: Can advise both PhD and MS theses.\n• Associate Members: Can co-advise PhD theses and directly advise MS theses.\n• Affiliate Members: Can co-advise MS theses only.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Furthermore, if they are pursuing the MS with a\nthesis option or a PhD, they should have secured a research advisor by the end of their first semester.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "11",
+     "12.4",
+     "Appendix A.1"
+    ],
+    "topic": "Affiliate supervision and fellowship",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "first-semester PhD Fellow"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001164",
+     "answer": "Probably not as a research advisor. Affiliate Members can only co-advise MS theses; they cannot advise PhD theses. Full Members can advise PhD and MS theses, and Associate Members can co-advise PhD theses. Also, every PhD student's research advisor must be a member of the ECE graduate faculty, and the dissertation committee chair must be a Full Member. For your first-semester review, a new Fellow who pursues a PhD should have secured a research advisor by the end of the first semester. So you should find a Full (or at least Associate co-advising with Full) member. The Affiliate professor could perhaps serve as a committee member, but not as your PhD advisor. Contact the Graduate Director about options.",
+     "pages": [
+      18,
+      24,
+      31,
+      34
+     ],
+     "confidence": "medium",
+     "notes": "Handbook says PhD advisor must be a member of graduate faculty (Section 4, which includes Affiliates per Appendix A.1), while A.1 limits Affiliates to co-advising MS theses and Section 4.4.1 requires the chair to be a Full Member. This is a tension; I resolved it by the tier limits. The Special Problems supervision does not make someone a research advisor."
+    },
+    "fact_checker": {
+     "id": "q001164",
+     "my_answer": "No. Affiliate Members can only co-advise MS theses, and the PhD research advisor/dissertation chair must be a Full Member, so as a new PhD Fellow you still need to secure an eligible advisor by the end of your first semester.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001164",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Question is clear and self-contained. The Affiliate-Member rule and the end-of-first-semester advisor expectation both check out against the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:42:58"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001164",
+   "answer": "Probably not as a research advisor. Affiliate Members can only co-advise MS theses; they cannot advise PhD theses. Full Members can advise PhD and MS theses, and Associate Members can co-advise PhD theses. Also, every PhD student's research advisor must be a member of the ECE graduate faculty, and the dissertation committee chair must be a Full Member. For your first-semester review, a new Fellow who pursues a PhD should have secured a research advisor by the end of the first semester. So you should find a Full (or at least Associate co-advising with Full) member. The Affiliate professor could perhaps serve as a committee member, but not as your PhD advisor. Contact the Graduate Director about options.",
+   "pages": [
+    18,
+    24,
+    31,
+    34
+   ],
+   "confidence": "medium",
+   "notes": "Handbook says PhD advisor must be a member of graduate faculty (Section 4, which includes Affiliates per Appendix A.1), while A.1 limits Affiliates to co-advising MS theses and Section 4.4.1 requires the chair to be a Full Member. This is a tension; I resolved it by the tier limits. The Special Problems supervision does not make someone a research advisor."
+  },
+  "fact_checker": {
+   "id": "q001164",
+   "my_answer": "No. Affiliate Members can only co-advise MS theses, and the PhD research advisor/dissertation chair must be a Full Member, so as a new PhD Fellow you still need to secure an eligible advisor by the end of your first semester.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001164",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Question is clear and self-contained. The Affiliate-Member rule and the end-of-first-semester advisor expectation both check out against the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Graduate faculty membership and PhD advisor eligibility",
+  "theme": "Whether an Affiliate Member who supervises Special Problems can serve as a new PhD Fellow's research advisor for the first-semester review.",
+  "tests": "Special Problems requires supervision by a Rutgers faculty member. Affiliate Members can co-advise MS theses only; Associate can co-advise PhD theses; Full can advise PhD. New Fellows are reviewed after the first semester and PhD students should have secured a research advisor by then.",
+  "skill": "combine two rules",
+  "text": "Graduate faculty membership and PhD advisor eligibility. Whether an Affiliate Member who supervises Special Problems can serve as a new PhD Fellow's research advisor for the first-semester review. Tests: Special Problems requires supervision by a Rutgers faculty member. Affiliate Members can co-advise MS theses only; Associate can co-advise PhD theses; Full can advise PhD. New Fellows are reviewed after the first semester and PhD students should have secured a research advisor by then. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001164",
+  "my_answer": "No. Affiliate Members can only co-advise MS theses (p.34). A PhD research advisor must be on the ECE graduate faculty (p.18), and the dissertation chair must be a full member (p.24). Any Rutgers faculty member may supervise Special Problems (p.32). New Fellows pursuing a PhD should have secured a research advisor by the end of their first semester (p.31), so the student still needs an eligible advisor (a Full Member).",
+  "pages": [
+   18,
+   24,
+   31,
+   32,
+   34
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "question": "One of my PhD research assistants received a single IN this spring. Their academic progress is otherwise satisfactory, and I’m ready to confirm that their research is advancing appropriately. They plan to finish the course in the fall. Does the semester allowed for resolving the grade let them receive GA support in the meantime?",
+ "answer": "No. The student has one semester after the original semester to resolve the IN, but they are ineligible for GA support while it remains outstanding. Satisfactory academic progress and the advisor’s confirmation satisfy the GA reappointment performance criteria but do not restore eligibility while the IN remains.",
+ "key_points": [
+  "An IN must be resolved within one semester after the original semester.",
+  "GA support is unavailable while the IN is outstanding, including during that resolution window.",
+  "Satisfactory academic progress and advisor confirmation do not override the IN restriction."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "Graduate Assistants should be making satisfactory academic progress in the graduate program and must\nhave a research advisor who confirms that the student's research is advancing appropriately.",
+   "found_pages": [
+    31
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "11"
+ ],
+ "topic": "GA grade resolution window",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "PhD research advisor",
+ "id": "q000917",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "GA renewal and an outstanding Incomplete",
+   "theme": "Whether strong research progress and an advisor's endorsement are sufficient for a GA seeking renewal while an IN remains within its resolution window.",
+   "tests": "GA reappointment calls for satisfactory academic progress and advisor confirmation of research progress. Students with an IN are ineligible for GA support during the period the grade remains outstanding. The grade-resolution window is a separate rule.",
+   "bank_sim": 0.8116
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether strong research progress and an advisor's endorsement are sufficient for a GA seeking renewal while an IN remain",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:30:00",
+   "version": {
+    "id": "q000917",
+    "question": "One of my PhD research assistants received a single IN this spring. Their academic progress is otherwise satisfactory, and I’m ready to confirm that their research is advancing appropriately. They plan to finish the course in the fall. Does the semester allowed for resolving the grade let them receive GA support in the meantime?",
+    "answer": "No. The student has one semester after the original semester to resolve the IN, but they are ineligible for GA support while it remains outstanding. Satisfactory academic progress and the advisor’s confirmation satisfy the GA reappointment performance criteria but do not restore eligibility while the IN remains.",
+    "key_points": [
+     "An IN must be resolved within one semester after the original semester.",
+     "GA support is unavailable while the IN is outstanding, including during that resolution window.",
+     "Satisfactory academic progress and advisor confirmation do not override the IN restriction."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Graduate Assistants should be making satisfactory academic progress in the graduate program and must\nhave a research advisor who confirms that the student's research is advancing appropriately.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "11"
+    ],
+    "topic": "GA grade resolution window",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000917",
+     "answer": "No. Under the Incomplete policy, students with IN grades are not eligible for TA/GA/Fellowship support. The one semester allowed to resolve a single IN does not create an exception, so GA support is not available while the IN is outstanding. Your confirmation of research progress satisfies the GA reappointment criterion but does not override the IN rule. Support would become possible after the IN is replaced by a grade. The student should resolve it promptly.",
+     "pages": [
+      28,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether an existing GA appointment is cancelled mid-term or only new or renewed appointments are blocked, nor whether eligibility resumes immediately once the IN is cleared. The text says 'will not be eligible', and the resolution window is described only as a time to avoid registration blocks and probation."
+    },
+    "fact_checker": {
+     "id": "q000917",
+     "my_answer": "No: an IN must be resolved within one semester after the original semester, but students with IN grades are not eligible for GA support, and satisfactory progress plus advisor confirmation do not override that rule.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000917",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer is directly supported by the Section 8.2 IN rule (ineligible for GA support while an IN is outstanding) and the GA reappointment criteria in Section 11.",
+      "Key point 3 ('do not override the IN restriction') is a reasonable inference from the explicit ineligibility rule, not an explicit handbook statement. It is acceptable because the question raises the advisor-confirmation point.",
+      "Minor: 'research assistants' is loosely used for GA positions. The persona is accurate enough."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:30:00"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:31:31"
+  }
+ ],
+ "updated": "2026-12-13T19:31:31",
+ "reviews": {
+  "solver": {
+   "id": "q000917",
+   "answer": "No. Under the Incomplete policy, students with IN grades are not eligible for TA/GA/Fellowship support. The one semester allowed to resolve a single IN does not create an exception, so GA support is not available while the IN is outstanding. Your confirmation of research progress satisfies the GA reappointment criterion but does not override the IN rule. Support would become possible after the IN is replaced by a grade. The student should resolve it promptly.",
+   "pages": [
+    28,
+    31
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether an existing GA appointment is cancelled mid-term or only new or renewed appointments are blocked, nor whether eligibility resumes immediately once the IN is cleared. The text says 'will not be eligible', and the resolution window is described only as a time to avoid registration blocks and probation."
+  },
+  "fact_checker": {
+   "id": "q000917",
+   "my_answer": "No: an IN must be resolved within one semester after the original semester, but students with IN grades are not eligible for GA support, and satisfactory progress plus advisor confirmation do not override that rule.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000917",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer is directly supported by the Section 8.2 IN rule (ineligible for GA support while an IN is outstanding) and the GA reappointment criteria in Section 11.",
+    "Key point 3 ('do not override the IN restriction') is a reasonable inference from the explicit ineligibility rule, not an explicit handbook statement. It is acceptable because the question raises the advisor-confirmation point.",
+    "Minor: 'research assistants' is loosely used for GA positions. The persona is accurate enough."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Incomplete grades and GA eligibility",
+  "theme": "Whether the one-semester window to resolve an IN allows continued GA support.",
+  "tests": "An IN must be resolved within one semester after the original semester; students with an IN are ineligible for TA/GA/Fellowship support while it is outstanding; satisfactory progress and advisor confirmation are GA criteria but do not override the IN restriction.",
+  "skill": "combine two rules",
+  "text": "Incomplete grades and GA eligibility. Whether the one-semester window to resolve an IN allows continued GA support. Tests: An IN must be resolved within one semester after the original semester; students with an IN are ineligible for TA/GA/Fellowship support while it is outstanding; satisfactory progress and advisor confirmation are GA criteria but do not override the IN restriction. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000917",
+  "my_answer": "No. The student has one semester after the original semester to resolve the IN. However, students with IN grades are not eligible for TA/GA/Fellowship support, so GA support is unavailable until the IN is cleared. Meeting the GA reappointment criteria (satisfactory progress and advisor confirmation) does not override this restriction.",
+  "pages": [
+   28,
+   31
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

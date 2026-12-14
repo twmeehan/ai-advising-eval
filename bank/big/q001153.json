@@ -1,0 +1,204 @@
+{
+ "question": "My PhD advisee is already a candidate and has finished all formal coursework. Two Incompletes stayed on her record through the following semester, so her registration is blocked. She wants to keep working on her dissertation. Can she register for her required single research credit while the block is active, or use Matriculation Continued in the meantime?",
+ "answer": "Neither route is available while the block is active. She must address all Incompletes before registering, including for the research credit. As a post-qualifying student she is ineligible for Matriculation Continued and must register for at least one research credit each semester until degree completion.",
+ "key_points": [
+  "The research credit cannot be registered while the Incomplete block is active.",
+  "All Incompletes must be addressed before registration resumes.",
+  "Post-qualifying students are ineligible for Matriculation Continued.",
+  "Post-qualifying students must register for at least one research credit each semester until degree completion."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "12.1"
+ ],
+ "topic": "Blocked doctoral research registration",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "faculty advisor",
+ "id": "q001153",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:51",
+ "source": {
+  "idea": {
+   "category": "Incomplete resolution and research-only registration",
+   "theme": "A PhD candidate with several unresolved Incompletes proposes registering only for the required research credit once the Incomplete registration block takes effect.",
+   "tests": "Students who fail to reduce multiple Incompletes within the allowed semester face a registration block until all Incompletes are addressed, and post-qualifying students ordinarily register for at least one research credit each semester.",
+   "bank_sim": 0.7973
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD candidate with several unresolved Incompletes proposes registering only for the required research credit once the ",
+   "at": "2026-12-13T23:40:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:43:32",
+   "version": {
+    "id": "q001153",
+    "question": "My PhD advisee is already a candidate and has finished all formal coursework. Two Incompletes stayed on her record through the following semester, so her registration is blocked. She wants to keep working on her dissertation. Can she register for her required single research credit while the block is active, or use Matriculation Continued in the meantime?",
+    "answer": "Neither route is available while the block is active. She must address all Incompletes before registering, including for the research credit. As a post-qualifying student she is ineligible for Matriculation Continued and must register for at least one research credit each semester until degree completion.",
+    "key_points": [
+     "The research credit cannot be registered while the Incomplete block is active.",
+     "All Incompletes must be addressed before registration resumes.",
+     "Post-qualifying students are ineligible for Matriculation Continued.",
+     "Post-qualifying students must register for at least one research credit each semester until degree completion."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "12.1"
+    ],
+    "topic": "Blocked doctoral research registration",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001153",
+     "answer": "No. The handbook does not give her an option here. Post-qualifying PhD students are not eligible for Matriculation Continued status and must register for at least one research credit each semester. However, a student with more than one Incomplete who has not cut the count to one or none within a semester is prohibited from registering for further courses until the Incompletes are resolved. She needs to resolve them, or request conversion to Permanent Incompletes through the ECE Graduate Program Office, and then register.",
+     "pages": [
+      28,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say whether the registration block covers the required research credit, and it does not carve out an exception, so the block reads as applying. The two rules are in tension: she must register every semester, yet she is blocked. The advisee should contact the Graduate Program Office. Having more than two PINs would also block degree endorsement."
+    },
+    "fact_checker": {
+     "id": "q001153",
+     "my_answer": "No to both: she cannot register for further courses, including the 16:332:701/702 research credit, until all IN grades are addressed, and as a post-qualifying student she is never eligible for Matriculation Continued.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001153",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Combines Section 8.2 (Incomplete block, 'prohibited from registering for further courses until all IN grades are addressed') with Section 12.1 (post-qualifying students ineligible for Matriculation Continued, and required to register for at least one research credit each semester) and the post-qualifying definition in 4.2. That makes it multi-hop rather than a single-passage scenario. The handbook says 'further courses', so applying the block to the research credit is a reasonable but inferred reading; the reference answer should acknowledge that."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:43:32"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001153",
+   "answer": "No. The handbook does not give her an option here. Post-qualifying PhD students are not eligible for Matriculation Continued status and must register for at least one research credit each semester. However, a student with more than one Incomplete who has not cut the count to one or none within a semester is prohibited from registering for further courses until the Incompletes are resolved. She needs to resolve them, or request conversion to Permanent Incompletes through the ECE Graduate Program Office, and then register.",
+   "pages": [
+    28,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say whether the registration block covers the required research credit, and it does not carve out an exception, so the block reads as applying. The two rules are in tension: she must register every semester, yet she is blocked. The advisee should contact the Graduate Program Office. Having more than two PINs would also block degree endorsement."
+  },
+  "fact_checker": {
+   "id": "q001153",
+   "my_answer": "No to both: she cannot register for further courses, including the 16:332:701/702 research credit, until all IN grades are addressed, and as a post-qualifying student she is never eligible for Matriculation Continued.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001153",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "Combines Section 8.2 (Incomplete block, 'prohibited from registering for further courses until all IN grades are addressed') with Section 12.1 (post-qualifying students ineligible for Matriculation Continued, and required to register for at least one research credit each semester) and the post-qualifying definition in 4.2. That makes it multi-hop rather than a single-passage scenario. The handbook says 'further courses', so applying the block to the research credit is a reasonable but inferred reading; the reference answer should acknowledge that."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Registration block from Incompletes and post-qualifying continuous registration",
+  "theme": "Whether a PhD candidate blocked by Incompletes can register for a research credit or use Matriculation Continued.",
+  "tests": "Students with more than one IN get one semester to reduce to one or none, else are prohibited from registering until all INs are addressed. Post-qualifying PhD students are ineligible for Matriculation Continued and must register for at least one research credit each semester until degree completion.",
+  "skill": "combine two rules",
+  "text": "Registration block from Incompletes and post-qualifying continuous registration. Whether a PhD candidate blocked by Incompletes can register for a research credit or use Matriculation Continued. Tests: Students with more than one IN get one semester to reduce to one or none, else are prohibited from registering until all INs are addressed. Post-qualifying PhD students are ineligible for Matriculation Continued and must register for at least one research credit each semester until degree completion. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001153",
+  "my_answer": "No to both. She had more than one IN grade and did not reduce the count within one semester, so she is prohibited from registering for further courses until all IN grades are addressed (p28). This includes the 16:332:701/702 research credit. Matriculation Continued is not an option because post-qualifying PhD students are ineligible for it and must register for at least one research credit each semester until degree completion (p32).",
+  "pages": [
+   28,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

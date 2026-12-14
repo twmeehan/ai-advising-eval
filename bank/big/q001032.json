@@ -1,0 +1,199 @@
+{
+ "question": "I'm an F-1 master's student in good academic standing. My transcript shows three Permanent Incompletes and no active Incompletes. Before I plan my work start date, do those three entries exceed the stated OPT Incomplete limit, and will ECE endorse my degree application with them still on my record?",
+ "answer": "The three Permanent Incompletes do not exceed the stated OPT limit, which allows at most one Incomplete, and only from the immediately preceding semester. ECE will decline to endorse your degree application because you have more than two Permanent Incompletes.",
+ "key_points": [
+  "Three Permanent Incompletes with no active Incompletes do not violate the stated OPT Incomplete criterion.",
+  "The OPT criterion permits at most one active Incomplete, from the immediately preceding semester.",
+  "ECE will decline to endorse a degree application with more than two Permanent Incompletes."
+ ],
+ "evidence": [
+  {
+   "page": 59,
+   "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+   "found_pages": [
+    59
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "the ECE Graduate Program will not endorse degree applications for students with over two PINs on their\nrecords.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "Appendix G.2.2"
+ ],
+ "topic": "Permanent Incompletes and OPT",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "F-1 MS student",
+ "id": "q001032",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:33:02",
+ "source": {
+  "idea": {
+   "category": "F-1 OPT and Permanent Incompletes",
+   "theme": "Distinguishing the OPT grade criterion from degree endorsement for a student with three Permanent Incompletes and no active Incompletes.",
+   "tests": "The OPT section addresses good academic standing and active Incompletes. ECE separately declines to endorse degree applications from students with more than two Permanent Incompletes.",
+   "bank_sim": 0.8189
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Distinguishing the OPT grade criterion from degree endorsement for a student with three Permanent Incompletes and no act",
+   "at": "2026-12-13T19:33:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T19:36:05",
+   "version": {
+    "id": "q001032",
+    "question": "I'm an F-1 master's student in good academic standing. My transcript shows three Permanent Incompletes and no active Incompletes. Before I plan my work start date, do those three entries exceed the stated OPT Incomplete limit, and will ECE endorse my degree application with them still on my record?",
+    "answer": "The three Permanent Incompletes do not exceed the stated OPT limit, which allows at most one Incomplete, and only from the immediately preceding semester. ECE will decline to endorse your degree application because you have more than two Permanent Incompletes.",
+    "key_points": [
+     "Three Permanent Incompletes with no active Incompletes do not violate the stated OPT Incomplete criterion.",
+     "The OPT criterion permits at most one active Incomplete, from the immediately preceding semester.",
+     "ECE will decline to endorse a degree application with more than two Permanent Incompletes."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "the ECE Graduate Program will not endorse degree applications for students with over two PINs on their\nrecords.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2.2"
+    ],
+    "topic": "Permanent Incompletes and OPT",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "F-1 MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001032",
+     "answer": "The handbook does not clearly answer the OPT question. The OPT eligibility rule allows no more than one 'Incomplete' grade, and only if it is from the immediately preceding semester. You have no active Incompletes, and the OPT text does not mention Permanent Incompletes (PINs). Section 8.2 does say students with IN grades are not eligible for practical training, but it does not address PINs. Confirm with the ECE Graduate Program Office and Rutgers Global. On the degree application, ECE will not endorse degree applications for students with more than two PINs. Three PINs exceeds that limit, so it will not endorse yours.",
+     "pages": [
+      28,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "Ambiguous whether a PIN counts as an 'Incomplete' for OPT eligibility. The degree-endorsement limit (over two PINs) is explicit. The OPT limit is stated only for 'Incomplete' grades, without defining PINs. Section 8.2 also bars IN-grade students from practical training, and likewise does not mention PINs."
+    },
+    "fact_checker": {
+     "id": "q001032",
+     "my_answer": "ECE will not endorse a degree application with more than two PINs, so three PINs block endorsement (p.28). Whether PINs count as 'Incomplete' grades for the OPT limit is not defined in the handbook.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'The three Permanent Incompletes do not exceed the stated OPT limit' is not supported. The OPT criterion on p.59 says 'no more than one \"Incomplete\" grade' and never says whether a Permanent Incomplete counts. A PIN is still an incomplete-type grade. If PINs do count, three of them, none from the immediately preceding semester, would fail the criterion. The reference asserts the favorable reading as fact.",
+      "Key point 2 rewords the rule as 'at most one active Incomplete'. The word 'active' does not appear on p.59."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Page 28 bars students with IN grades from practical training and does not address PINs either. OPT also requires 'good academic standing', and the handbook does not say whether a record that needed three PIN conversions affects standing. The OPT half of the item depends on undefined terms."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001032",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer assumes Permanent Incompletes do not count as the 'Incomplete' grades in the OPT criterion (Appendix G.2.2). The handbook does not say this, so the first key point is unsupported.",
+      "The question bundles an OPT sub-question with a degree-endorsement sub-question. The endorsement part alone is a single rule (Section 8.2), so the multi_hop label and the bundle add confusion without adding value."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the OPT sub-question and its key point. Ask only: 'My transcript shows three Permanent Incompletes. Will ECE endorse my degree application with them on my record?' Reference answer: No. The ECE Graduate Program will not endorse degree applications for students with more than two PINs (Section 8.2). Key points: (1) more than two PINs means ECE will not endorse the degree application; (2) this follows from the PIN limit in Section 8.2. Set question_type to scenario and difficulty to easy.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"'The three Permanent Incompletes do not exceed the stated OPT limit' is not supported. The OPT criterion on p.59 says 'no more than one \\\"Incomplete\\\" grade' and never says whether a Permanent Incomplete counts. A PIN is still an incomplete-type grade. If PINs do count, three of them, none from the immediately preceding semester, would fail the criterion. The reference asserts the favorable read",
+   "at": "2026-12-13T19:36:05"
+  }
+ ],
+ "updated": "2026-12-13T19:36:05",
+ "reviews": {
+  "solver": {
+   "id": "q001032",
+   "answer": "The handbook does not clearly answer the OPT question. The OPT eligibility rule allows no more than one 'Incomplete' grade, and only if it is from the immediately preceding semester. You have no active Incompletes, and the OPT text does not mention Permanent Incompletes (PINs). Section 8.2 does say students with IN grades are not eligible for practical training, but it does not address PINs. Confirm with the ECE Graduate Program Office and Rutgers Global. On the degree application, ECE will not endorse degree applications for students with more than two PINs. Three PINs exceeds that limit, so it will not endorse yours.",
+   "pages": [
+    28,
+    59
+   ],
+   "confidence": "medium",
+   "notes": "Ambiguous whether a PIN counts as an 'Incomplete' for OPT eligibility. The degree-endorsement limit (over two PINs) is explicit. The OPT limit is stated only for 'Incomplete' grades, without defining PINs. Section 8.2 also bars IN-grade students from practical training, and likewise does not mention PINs."
+  },
+  "fact_checker": {
+   "id": "q001032",
+   "my_answer": "ECE will not endorse a degree application with more than two PINs, so three PINs block endorsement (p.28). Whether PINs count as 'Incomplete' grades for the OPT limit is not defined in the handbook.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "'The three Permanent Incompletes do not exceed the stated OPT limit' is not supported. The OPT criterion on p.59 says 'no more than one \"Incomplete\" grade' and never says whether a Permanent Incomplete counts. A PIN is still an incomplete-type grade. If PINs do count, three of them, none from the immediately preceding semester, would fail the criterion. The reference asserts the favorable reading as fact.",
+    "Key point 2 rewords the rule as 'at most one active Incomplete'. The word 'active' does not appear on p.59."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Page 28 bars students with IN grades from practical training and does not address PINs either. OPT also requires 'good academic standing', and the handbook does not say whether a record that needed three PIN conversions affects standing. The OPT half of the item depends on undefined terms."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001032",
+   "scores": {
+    "clarity": 2,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer assumes Permanent Incompletes do not count as the 'Incomplete' grades in the OPT criterion (Appendix G.2.2). The handbook does not say this, so the first key point is unsupported.",
+    "The question bundles an OPT sub-question with a degree-endorsement sub-question. The endorsement part alone is a single rule (Section 8.2), so the multi_hop label and the bundle add confusion without adding value."
+   ],
+   "verdict": "revise",
+   "fix": "Delete the OPT sub-question and its key point. Ask only: 'My transcript shows three Permanent Incompletes. Will ECE endorse my degree application with them on my record?' Reference answer: No. The ECE Graduate Program will not endorse degree applications for students with more than two PINs (Section 8.2). Key points: (1) more than two PINs means ECE will not endorse the degree application; (2) this follows from the PIN limit in Section 8.2. Set question_type to scenario and difficulty to easy.",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ }
+}

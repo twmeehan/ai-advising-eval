@@ -1,0 +1,369 @@
+{
+ "question": "I'm a full-time J-1 student in the non-thesis MS track. I've finished two semesters with a 3.5 GPA, and a company in my field has offered me a placement. The employer describes it as a part-time role: 15 weeks at 20 hours a week, starting and ending during the fall semester. If I get pre-completion Academic Training for it, can I register for three MS internship credits?",
+ "answer": "No. For-credit MS internships must be full-time and last at least 10 weeks. The employer itself describes this role as part-time, so it fails the full-time requirement even though 15 weeks meets the duration minimum. The handbook's internship rules make no exception for placements covered by Academic Training.",
+ "key_points": [
+  "No; the placement is ineligible for MS internship credit because for-credit internships must be full-time and the employer describes this role as part-time.",
+  "The 15-week length meets the 10-week minimum duration.",
+  "Academic Training approval does not exempt the placement from the full-time requirement."
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+   "found_pages": [
+    14
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "Academic Training internship credit",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "J-1 non-thesis MS student",
+ "id": "q000991",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Academic Training and MS internship credit",
+   "theme": "A J-1 non-thesis MS student plans a part-time pre-completion Academic Training placement and wants to register for three internship credits because the placement will last a full semester.",
+   "tests": "Pre-completion Academic Training occurs during enrolled studies. The ECE for-credit internship rules independently require a full-time placement of at least ten weeks and ECE pre-approval.",
+   "bank_sim": 0.8265
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A J-1 non-thesis MS student plans a part-time pre-completion Academic Training placement and wants to register for three",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:33:27",
+   "version": {
+    "id": "q000991",
+    "question": "I'm a full-time J-1 student in the non-thesis MS track. I've finished two semesters with a 3.5 GPA, and a company in my field has offered me a 15-week, 20-hour-a-week placement that starts and ends during the fall semester. If I get pre-completion Academic Training for it, can I register for three MS internship credits?",
+    "answer": "No. The placement fits the timing of pre-completion Academic Training, but MS internship credit requires a full-time placement of at least 10 weeks and preapproval from the ECE Graduate Program Office. The 15-week placement meets the duration minimum but is part-time.",
+    "key_points": [
+     "The placement's timing fits pre-completion Academic Training.",
+     "The part-time placement is ineligible for MS internship credit.",
+     "The placement meets the 10-week minimum.",
+     "The ECE Graduate Program Office must preapprove for-credit internships."
+    ],
+    "evidence": [
+     {
+      "page": 60,
+      "quote": "Pre-completion Academic Training: This refers to training initiated and concluded during your period\nof enrolled coursework or studies.",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration. It must be pre-approved by the ECE Graduate Program Office before\nthe start of the internship",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "Appendix G.2.3"
+    ],
+    "topic": "Academic Training internship credit",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "J-1 non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000991",
+     "answer": "Almost certainly not. The MS for-credit internship (1-3 credits of 16:332:601/602) requires the internship to be full-time and at least 10 weeks long. A 20-hour-a-week placement is not full-time by any ordinary reading, even though your 15-week length, two completed semesters, and 3.0+ GPA would otherwise meet the other criteria. Even a qualifying internship must be pre-approved by the Graduate Program Office before it starts, so allow about 3 weeks. Academic Training approval through Rutgers Global is a separate immigration step and does not by itself create the credit eligibility.",
+     "pages": [
+      14,
+      15,
+      58,
+      60
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never defines 'full-time' for internships (no hours-per-week figure), so the 20-hour reading rests on ordinary usage. The handbook's credit-registration rules for training appear only under CPT (F-1), and the AT section (J-1) says nothing about registering for credits. It only says to email the Graduate Program Office when applying. Whether a J-1 AT placement can be run as a for-credit internship is therefore not explicitly addressed beyond the Section 3.5 criteria."
+    },
+    "fact_checker": {
+     "id": "q000991",
+     "my_answer": "No: the timing fits pre-completion AT, but a 20-hour-a-week placement is not the full-time, 10+-week, Office-pre-approved internship that MS internship credit requires.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook never defines 'full-time' for internships in hours per week. A 20-hour-a-week placement is part-time by any ordinary reading, so the conclusion still holds and the item is not ambiguous in practice."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000991",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook never defines 'full-time' in hours. The answer's 'part-time' verdict rests on a threshold the handbook does not state, so the reference is not fully gradeable from the text.",
+      "The answer's claim that the placement 'fits the timing of pre-completion Academic Training' is an inference that the handbook does not explicitly connect to internship credit. It is supportable, but it is not the reason the answer is 'No'."
+     ],
+     "verdict": "revise",
+     "fix": "Change the placement description so its part-time status comes from the employer, for example: 'The employer describes it as a part-time role: 15 weeks at 20 hours a week, starting and ending during the fall semester.' Then revise the answer to: 'No. MS internship credit requires a full-time placement of at least 10 weeks, preapproved by the ECE Graduate Program Office. This placement is part-time, so it is ineligible even though it meets the 10-week minimum. Its fall timing would fit pre-completion Academic Training, but that does not make it eligible for internship credit.' Keep the key points consistent with this text.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the reviewer's fix. The placement's part-time status now comes from the employer, so the verdict no longer depends on an hours threshold the handbook never states. The answer now leads with the actual reason for 'No' (full-time is required). The Academic Training timing is kept only as a side remark and removed from the key points, since it does not drive the verdict.",
+   "at": "2026-12-13T19:34:45"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:37:31",
+   "version": {
+    "id": "q000991",
+    "question": "I'm a full-time J-1 student in the non-thesis MS track. I've finished two semesters with a 3.5 GPA, and a company in my field has offered me a placement. The employer describes it as a part-time role: 15 weeks at 20 hours a week, starting and ending during the fall semester. If I get pre-completion Academic Training for it, can I register for three MS internship credits?",
+    "answer": "No. MS internship credit requires a full-time placement of at least 10 weeks, preapproved by the ECE Graduate Program Office. This placement is part-time, so it is ineligible even though it meets the 10-week minimum. Its fall timing would fit pre-completion Academic Training, but that does not make it eligible for internship credit.",
+    "key_points": [
+     "No, the placement is ineligible for MS internship credit because it is part-time; for-credit internships must be full-time.",
+     "The 15-week placement meets the 10-week minimum duration.",
+     "For-credit internships must be preapproved by the ECE Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration. It must be pre-approved by the ECE Graduate Program Office before\nthe start of the internship",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "Pre-completion Academic Training: This refers to training initiated and concluded during your period\nof enrolled coursework or studies.",
+      "found_pages": [
+       60
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "Appendix G.2.3"
+    ],
+    "topic": "Academic Training internship credit",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "J-1 non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000991",
+     "answer": "No, not as described. The handbook's for-credit internship rules require the internship to be full-time and at least 10 weeks. A 20-hour-per-week role, which the employer itself calls part-time, fails the full-time requirement even though the 15 weeks, your two completed semesters and your 3.5 GPA would otherwise qualify. The other conditions are met: full-time MS enrollment, at least two semesters done, GPA of 3.0 or higher, and approval by the ECE Graduate Program Office before the start. Credit would be 1 to 3 credits of 16:332:601 or 602 under a supervising faculty member, with a 6-credit cap.",
+     "pages": [
+      14,
+      15,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define 'full-time' in hours, so the 20 hrs/week judgment rests on the employer's own 'part-time' label. The handbook never links J-1 Academic Training (G.2.3) to credit registration. The CPT section ties the 601/602 registration to the internship rules for F-1 students only. Getting AT approval does not by itself make the placement eligible for credit. Confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000991",
+     "my_answer": "No: for-credit MS internships must be full-time and at least 10 weeks long, and this placement is described as part-time, so it is ineligible whatever its AT status.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer and key point 3 state that the internship must be preapproved by the ECE Graduate Program Office. This is correct (p.14, p.58) but does not bear on the question, which turns only on the full-time requirement. It is extraneous grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete 'preapproved by the ECE Graduate Program Office' from the reference answer, which should read: 'No. MS internship credit requires a full-time placement of at least 10 weeks. This placement is part-time, so it is ineligible even though it meets the 10-week minimum. Its fall timing would fit pre-completion Academic Training, but that does not make it eligible for internship credit.' Remove key point 3. Optionally add a key point saying that pre-completion AT does not make a part-time placement eligible for internship credit."
+    },
+    "quality": {
+     "id": "q000991",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer says the fall timing 'would fit pre-completion Academic Training.' The handbook's AT section does not tie eligibility to the semester or placement timing, so this claim is unsupported and goes beyond what the question asks.",
+      "The employer's 20-hour/week description is treated as 'part-time,' but the handbook never defines full-time for internships. The inference is reasonable but should not be stated as settled."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the answer ('Its fall timing would fit pre-completion Academic Training, but that does not make it eligible for internship credit.'). Keep the rest, which correctly rests on the full-time and 10-week rules and the preapproval requirement.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the preapproval clause from the answer and dropped key point 3, because preapproval does not bear on the question. Deleted the unsupported claim that fall timing fits pre-completion AT, and dropped the AT evidence quote and section. Tied the part-time judgment to the employer's own label instead of the 20-hour figure, since the handbook does not define full-time in hours. Added a ",
+   "at": "2026-12-13T19:38:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:39:19",
+   "version": {
+    "id": "q000991",
+    "question": "I'm a full-time J-1 student in the non-thesis MS track. I've finished two semesters with a 3.5 GPA, and a company in my field has offered me a placement. The employer describes it as a part-time role: 15 weeks at 20 hours a week, starting and ending during the fall semester. If I get pre-completion Academic Training for it, can I register for three MS internship credits?",
+    "answer": "No. For-credit MS internships must be full-time and last at least 10 weeks. The employer itself describes this role as part-time, so it fails the full-time requirement even though 15 weeks meets the duration minimum. The handbook's internship rules make no exception for placements covered by Academic Training.",
+    "key_points": [
+     "No; the placement is ineligible for MS internship credit because for-credit internships must be full-time and the employer describes this role as part-time.",
+     "The 15-week length meets the 10-week minimum duration.",
+     "Academic Training approval does not exempt the placement from the full-time requirement."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Academic Training internship credit",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "J-1 non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000991",
+     "answer": "No. The for-credit internship (16:332:601/602 Special Problems, 1-3 credits) requires the internship to be full-time and at least 10 weeks, and a 20 hours/week role is part-time. You do meet the other tests: full-time MS student, two semesters done, cumulative GPA at least 3.0, and 15 weeks is over 10. The placement must also be related to your area of study and be pre-approved by the Graduate Program Office before it starts (about 3 weeks of processing). If the employer can make it full-time, you could apply for the credits.",
+     "pages": [
+      14,
+      15,
+      58,
+      60
+     ],
+     "confidence": "medium",
+     "notes": "The handbook describes J-1 Academic Training only as an immigration authorization (Rutgers Global approval, plus an email to the ECE office). It does not say that AT carries or allows internship credit, so AT approval alone would not make the placement credit-eligible. The handbook does not define 'full-time' for an internship (hours per week). The 20 hr/week role is presumably not full-time, but the ECE office would make the final call."
+    },
+    "fact_checker": {
+     "id": "q000991",
+     "my_answer": "No. A for-credit MS internship must be full-time and at least 10 weeks long, so a role the employer calls part-time does not qualify, and the handbook's Academic Training section creates no exception.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The CPT section (p.59) ties fall/spring CPT to 1–3 credits of 601/602 as a For-Credit Internship, which sits uneasily with the full-time requirement. That passage applies only to F-1 CPT, though. The AT section (p.60) says nothing about credit, so this J-1 asker is unaffected."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000991",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook does not define 'full-time' for internships, so the verdict rests on the employer's part-time description and 20 hours/week, which is a reasonable but unstated inference.",
+      "The handbook says nothing about Academic Training and internship credit, so 'makes no exception' is an inference from silence. It is acceptable as written."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T19:39:19"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q000991",
+   "answer": "No. The for-credit internship (16:332:601/602 Special Problems, 1-3 credits) requires the internship to be full-time and at least 10 weeks, and a 20 hours/week role is part-time. You do meet the other tests: full-time MS student, two semesters done, cumulative GPA at least 3.0, and 15 weeks is over 10. The placement must also be related to your area of study and be pre-approved by the Graduate Program Office before it starts (about 3 weeks of processing). If the employer can make it full-time, you could apply for the credits.",
+   "pages": [
+    14,
+    15,
+    58,
+    60
+   ],
+   "confidence": "medium",
+   "notes": "The handbook describes J-1 Academic Training only as an immigration authorization (Rutgers Global approval, plus an email to the ECE office). It does not say that AT carries or allows internship credit, so AT approval alone would not make the placement credit-eligible. The handbook does not define 'full-time' for an internship (hours per week). The 20 hr/week role is presumably not full-time, but the ECE office would make the final call."
+  },
+  "fact_checker": {
+   "id": "q000991",
+   "my_answer": "No. A for-credit MS internship must be full-time and at least 10 weeks long, so a role the employer calls part-time does not qualify, and the handbook's Academic Training section creates no exception.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The CPT section (p.59) ties fall/spring CPT to 1–3 credits of 601/602 as a For-Credit Internship, which sits uneasily with the full-time requirement. That passage applies only to F-1 CPT, though. The AT section (p.60) says nothing about credit, so this J-1 asker is unaffected."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000991",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook does not define 'full-time' for internships, so the verdict rests on the employer's part-time description and 20 hours/week, which is a reasonable but unstated inference.",
+    "The handbook says nothing about Academic Training and internship credit, so 'makes no exception' is an inference from silence. It is acceptable as written."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "MS internship for credit eligibility",
+  "theme": "Whether a part-time placement, even with Academic Training approval, can earn MS internship credits.",
+  "tests": "For-credit MS internships must be related to the area of study, full-time, and at least 10 weeks long. Academic Training approval creates no exception to the full-time requirement.",
+  "skill": "apply a rule to a case",
+  "text": "MS internship for credit eligibility. Whether a part-time placement, even with Academic Training approval, can earn MS internship credits. Tests: For-credit MS internships must be related to the area of study, full-time, and at least 10 weeks long. Academic Training approval creates no exception to the full-time requirement. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000991",
+  "my_answer": "No. A for-credit MS internship must be related to the student's area of study, be full-time, and last at least 10 weeks (p.14). The 15-week length meets the duration minimum, but the employer itself describes the role as part-time, so it fails the full-time requirement. The student's own eligibility conditions are met: full-time MS enrollment, two completed semesters and a GPA of at least 3.0. The handbook's Academic Training section (p.60) does not connect AT to internship credit or create any exception to the internship rules.",
+  "pages": [
+   14,
+   15,
+   58,
+   60
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

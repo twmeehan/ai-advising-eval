@@ -1,0 +1,283 @@
+{
+ "question": "The Graduate Program Office has already scheduled my MS thesis defense. I'm ready to send the complete final draft, with all figures and references, to the office and every committee member exactly three weeks before the defense. A labmate says the office's three-week lead time means the draft was due six weeks before the defense. Is my delivery on time?",
+ "answer": "Yes. The MS thesis rule requires the complete final draft to reach all committee members and the ECE Graduate Program Office at least three weeks before the defense, so delivery exactly three weeks before meets it. The Introduction's three-week lead time is stated for students' requests, and the thesis section sets no six-week requirement for the draft.",
+ "key_points": [
+  "The complete draft is due to all committee members and the ECE Graduate Program Office at least three weeks before the defense.",
+  "The Introduction's three-week lead time is stated for requests; the thesis rule itself sets the draft deadline at three weeks."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 6,
+   "quote": "the\nGraduate Program Office insists that students submit their requests at least three weeks prior to any\ngiven deadline.",
+   "found_pages": [
+    6
+   ]
+  }
+ ],
+ "sections": [
+  "1",
+  "3.3"
+ ],
+ "topic": "Thesis draft lead time",
+ "question_type": "procedural",
+ "difficulty": "medium",
+ "persona": "MS thesis student",
+ "id": "q001212",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:43:36",
+ "source": {
+  "idea": {
+   "category": "Thesis draft submission and request lead time",
+   "theme": "A thesis student plans to submit the complete final draft exactly three weeks before the defense and wonders whether the general office lead time pushes the draft deadline another three weeks earlier.",
+   "tests": "The general lead time applies to requests that require office processing. The thesis rule separately sets a deadline for delivering the complete draft to the committee and office.",
+   "bank_sim": 0.7755
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis student plans to submit the complete final draft exactly three weeks before the defense and wonders whether the",
+   "at": "2026-12-13T23:43:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:45:44",
+   "version": {
+    "id": "q001212",
+    "question": "The Graduate Program Office has already scheduled my MS thesis defense. I'm ready to send the complete final draft, with all figures and references, to the office and every committee member exactly three weeks before the defense. A labmate says the office's three-week lead time means the draft was due six weeks before the defense. Is my delivery on time?",
+    "answer": "Yes. Deliver the complete final draft to every committee member and the ECE Graduate Program Office at least three weeks before the defense. The general three-week lead time applies to requests, so it adds no time to the draft delivery deadline.",
+    "key_points": [
+     "The complete draft is due to all committee members and the ECE Graduate Program Office at least three weeks before the defense.",
+     "The general lead time for requests does not add another three weeks to the draft deadline."
+    ],
+    "evidence": [
+     {
+      "page": 6,
+      "quote": "the\nGraduate Program Office insists that students submit their requests at least three weeks prior to any\ngiven deadline.",
+      "found_pages": [
+       6
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "1",
+     "3.3"
+    ],
+    "topic": "Thesis draft lead time",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001212",
+     "answer": "Yes, your delivery is on time. The thesis-specific rule requires the final draft, with all figures and references, to be provided to all committee members and the Graduate Program Office at least three weeks before the defense. Exactly three weeks meets that rule. The general three-week lead time applies to student requests submitted before deadlines, not to the thesis draft, so it does not make the draft due at six weeks.",
+     "pages": [
+      6,
+      12
+     ],
+     "confidence": "medium",
+     "notes": "There is slight tension. The general lead-time statement says to submit requests at least three weeks before any deadline, and a loose reading could stack it on the three-week draft rule. The specific thesis rule says 'at least three weeks' and should control. The Graduate Program Office should confirm if you want certainty."
+    },
+    "fact_checker": {
+     "id": "q001212",
+     "my_answer": "Yes, delivering the complete final draft exactly three weeks before an already-scheduled defense meets the 'at least three weeks' rule (p.12); the general three-week lead time (p.6) is for requests submitted before deadlines, not for the draft distribution.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001212",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook's three-week deadline for the final thesis draft is clear, so the core answer ('Yes') is supported.",
+      "The answer and key_point 2 assert that the general three-week lead time 'applies to requests, so it adds no time to the draft delivery deadline.' The handbook's Introduction only says students should submit 'requests' three weeks ahead; it does not explicitly address whether that rule stacks with the thesis draft rule. The stated reasoning goes beyond what the handbook explicitly says."
+     ],
+     "verdict": "revise",
+     "fix": "Reword key_point 2 and the last answer sentence so they state only what the handbook supports: e.g., 'The thesis rule sets the draft deadline at three weeks before the defense; the general three-week lead time in the Introduction is stated for requests.' Remove the claim that the lead time 'adds no time' to the draft deadline, or qualify it as the reading the handbook's wording supports.",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unsupported claim that the general lead time 'adds no time' to the draft deadline. The answer and key point 2 now state only what the text says: the thesis rule sets the draft deadline at three weeks before the defense, and the Introduction's three-week lead time is stated for requests.",
+   "at": "2026-12-13T23:46:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:48:06",
+   "version": {
+    "id": "q001212",
+    "question": "The Graduate Program Office has already scheduled my MS thesis defense. I'm ready to send the complete final draft, with all figures and references, to the office and every committee member exactly three weeks before the defense. A labmate says the office's three-week lead time means the draft was due six weeks before the defense. Is my delivery on time?",
+    "answer": "Yes. The MS thesis rule requires the complete final draft to reach all committee members and the ECE Graduate Program Office at least three weeks before the defense, so delivery exactly three weeks before meets it. The Introduction's three-week lead time is stated for students' requests, and the thesis section sets no six-week requirement for the draft.",
+    "key_points": [
+     "The complete draft is due to all committee members and the ECE Graduate Program Office at least three weeks before the defense.",
+     "The Introduction's three-week lead time is stated for requests; the thesis rule itself sets the draft deadline at three weeks."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 6,
+      "quote": "the\nGraduate Program Office insists that students submit their requests at least three weeks prior to any\ngiven deadline.",
+      "found_pages": [
+       6
+      ]
+     }
+    ],
+    "sections": [
+     "1",
+     "3.3"
+    ],
+    "topic": "Thesis draft lead time",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001212",
+     "answer": "Yes, your delivery is on time. The handbook requires the final draft, with all figures and references, to go to all committee members and the ECE Graduate Program Office at least three weeks before the defense date. Exactly three weeks meets that requirement. Your labmate is wrong: the three-week 'lead time' is about submitting requests ahead of deadlines. It does not double the draft deadline to six weeks.",
+     "pages": [
+      12,
+      6
+     ],
+     "confidence": "high",
+     "notes": "Page 12 also says the defense must be scheduled 3 weeks before the defense date. That is a separate requirement. The user says the office has already scheduled it, so no issue. The general lead-time language on p. 6 is about requests before deadlines and is not stated to apply to the draft."
+    },
+    "fact_checker": {
+     "id": "q001212",
+     "my_answer": "Yes; the thesis rule requires the complete final draft to reach all committee members and the Graduate Program Office at least three weeks before the defense, so exactly three weeks complies.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The general lead-time sentence on p. 6 applies to 'requests' submitted before deadlines. Delivering a thesis draft is not a request, and p. 12 sets the specific draft rule. No real conflict, and the defense is already scheduled."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001212",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The labmate's six-week claim rests on a loose reading of the Introduction's 'requests... any given deadline' sentence. The answer resolves it correctly, but the second key point is needed only to rebut that claim, which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:48:06"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:49:25"
+  }
+ ],
+ "updated": "2026-12-13T23:49:25",
+ "reviews": {
+  "solver": {
+   "id": "q001212",
+   "answer": "Yes, your delivery is on time. The handbook requires the final draft, with all figures and references, to go to all committee members and the ECE Graduate Program Office at least three weeks before the defense date. Exactly three weeks meets that requirement. Your labmate is wrong: the three-week 'lead time' is about submitting requests ahead of deadlines. It does not double the draft deadline to six weeks.",
+   "pages": [
+    12,
+    6
+   ],
+   "confidence": "high",
+   "notes": "Page 12 also says the defense must be scheduled 3 weeks before the defense date. That is a separate requirement. The user says the office has already scheduled it, so no issue. The general lead-time language on p. 6 is about requests before deadlines and is not stated to apply to the draft."
+  },
+  "fact_checker": {
+   "id": "q001212",
+   "my_answer": "Yes; the thesis rule requires the complete final draft to reach all committee members and the Graduate Program Office at least three weeks before the defense, so exactly three weeks complies.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The general lead-time sentence on p. 6 applies to 'requests' submitted before deadlines. Delivering a thesis draft is not a request, and p. 12 sets the specific draft rule. No real conflict, and the defense is already scheduled."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001212",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The labmate's six-week claim rests on a loose reading of the Introduction's 'requests... any given deadline' sentence. The answer resolves it correctly, but the second key point is needed only to rebut that claim, which is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "procedural",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "MS thesis final draft deadline",
+  "theme": "Whether delivering the complete thesis draft exactly three weeks before the defense meets the deadline, versus a mistaken six-week reading of the office's lead time.",
+  "tests": "The complete final draft with all figures and references must reach all committee members and the ECE Graduate Program Office at least three weeks before the defense. The Introduction's three-week lead time applies to students' requests for deadlines, not the draft; no six-week requirement exists.",
+  "skill": "combine two rules / resolve a distractor",
+  "text": "MS thesis final draft deadline. Whether delivering the complete thesis draft exactly three weeks before the defense meets the deadline, versus a mistaken six-week reading of the office's lead time. Tests: The complete final draft with all figures and references must reach all committee members and the ECE Graduate Program Office at least three weeks before the defense. The Introduction's three-week lead time applies to students' requests for deadlines, not the draft; no six-week requirement exists. Skill: combine two rules / resolve a distractor."
+ },
+ "audit": {
+  "id": "q001212",
+  "my_answer": "Yes. The final draft, with all figures and references, must reach all committee members and the ECE Graduate Program Office at least three weeks before the defense, so delivering it exactly three weeks before is on time. The Introduction's three-week lead time covers students' requests submitted ahead of a deadline. The draft delivery is itself the deadline, not a request, and nothing in the handbook creates a six-week requirement.",
+  "pages": [
+   6,
+   12
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

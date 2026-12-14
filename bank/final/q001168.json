@@ -1,0 +1,42 @@
+{
+ "id": "q001168",
+ "question": "I'm advising a Software Engineering thesis MS student with 12 ECE residency credits and one MS core slot left. She has taken neither 16:332:573 nor 16:198:512 (each is 3 credits). Which should she take to fill the core slot and meet the thesis residency minimum?",
+ "answer": "Take 16:332:573. It fills the Software Engineering core slot and raises her ECE residency credits from 12 to 15, the thesis minimum. 16:198:512 is equivalent for core purposes, but it is not an ECE course and adds no residency credits.",
+ "key_points": [
+  "16:332:573 fills the Software Engineering MS core slot.",
+  "16:332:573 raises ECE residency from 12 to the 15-credit thesis minimum.",
+  "16:198:512 contributes no ECE residency credits."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Thesis Option: Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)."
+  },
+  {
+   "page": 41,
+   "quote": "• 332:573 Data Structures and Algorithms\n• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)\nRESTRICTED ELECTIVE COURSES: LIST A"
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.6"
+ ],
+ "topic": "Data structures course choice",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS Software Engineering core and thesis residency credits",
+  "theme": "Choosing between two equivalent core courses based on ECE residency credit requirements for the thesis option.",
+  "tests": "Thesis option requires at least 15 ECE residency credits from 16:332:5xx/6xx courses; 332:573 and 198:512 are equivalent for the SE core (credit for only one); 198:512 is not an ECE course so gives no residency credit.",
+  "skill": "combine two rules, count credits",
+  "text": "MS Software Engineering core and thesis residency credits. Choosing between two equivalent core courses based on ECE residency credit requirements for the thesis option. Tests: Thesis option requires at least 15 ECE residency credits from 16:332:5xx/6xx courses; 332:573 and 198:512 are equivalent for the SE core (credit for only one); 198:512 is not an ECE course so gives no residency credit. Skill: combine two rules, count credits."
+ },
+ "approved_by": "final_auditor",
+ "added": "2026-12-13T23:48:58"
+}

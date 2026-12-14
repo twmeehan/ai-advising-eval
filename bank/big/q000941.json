@@ -1,0 +1,195 @@
+{
+ "question": "I'm an F-1 ECE student thinking about adding a course with the N prefix. What grades can I earn in that course, and would an unsatisfactory result count as an Incomplete under the department's practical-training restriction for IN grades?",
+ "answer": "An N-prefix course uses S (satisfactory) or U (unsatisfactory). A U carries the unsatisfactory grade designation, so it does not trigger the practical-training restriction tied to an IN.",
+ "key_points": [
+  "An N-prefix course awards S or U.",
+  "A U does not count as an IN for the IN-based practical-training restriction."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 33,
+   "quote": "courses, students are required to complete all assignments except the final exam, and they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+   "found_pages": [
+    33
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "12.6"
+ ],
+ "topic": "N-prefix training implications",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "F-1 graduate student",
+ "id": "q000941",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:21",
+ "source": {
+  "idea": {
+   "category": "International grading options and practical training",
+   "theme": "An F-1 student considering a course on an N-prefix basis wants to know which grades that registration can produce and whether an unsatisfactory result is the same grade as an Incomplete for training purposes.",
+   "tests": "N-prefix courses use S or U grading and exclude the final exam from required work. The practical-training restriction in the Incomplete policy is expressly tied to IN grades.",
+   "bank_sim": 0.7526
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An F-1 student considering a course on an N-prefix basis wants to know which grades that registration can produce and wh",
+   "at": "2026-12-13T19:30:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: reject",
+   "at": "2026-12-13T19:31:32",
+   "version": {
+    "id": "q000941",
+    "question": "I'm an F-1 ECE student thinking about adding a course with the N prefix. What grades can I earn in that course, and would an unsatisfactory result count as an Incomplete under the department's practical-training restriction for IN grades?",
+    "answer": "An N-prefix course uses S (satisfactory) or U (unsatisfactory). A U carries the unsatisfactory grade designation, so it does not trigger the practical-training restriction tied to an IN.",
+    "key_points": [
+     "An N-prefix course awards S or U.",
+     "A U does not count as an IN for the IN-based practical-training restriction."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "courses, students are required to complete all assignments except the final exam, and they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "12.6"
+    ],
+    "topic": "N-prefix training implications",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "F-1 graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000941",
+     "answer": "In an N-prefix (not-for-credit) course you complete all assignments except the final exam and are graded either S (satisfactory) or U (unsatisfactory); Pass/Fail is not allowed. The handbook does not say that a U counts as an Incomplete (IN); S/U and IN are separate grading outcomes, so a U would not by itself be an IN under the practical-training restriction. (The OPT rule limits you to no more than one Incomplete, from the immediately preceding semester; IN grades also bar for-credit internships and practical training.)",
+     "pages": [
+      32,
+      33,
+      28,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't explicitly address whether a U triggers the IN restriction; the answer is inferred from the fact that U and IN are distinct grades. The handbook doesn't say how a U would affect other standing, GPA, or CPT/OPT. Rutgers Global makes final immigration decisions. Also, the N course may count toward credit load: handbook does not say."
+    },
+    "fact_checker": {
+     "id": "q000941",
+     "my_answer": "An N-prefix course is graded S (satisfactory) or U (unsatisfactory). A U is a different grade from an Incomplete (IN), so it is not an IN under the Section 8.2 restriction on practical training.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000941",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "The answer is nearly common sense. An S/U grade is obviously not an IN, so the item does not really require the handbook.",
+      "The question has two parts (grade options and whether U counts as IN), and the second part is trivially answered by the first.",
+      "The 'practical-training restriction for IN grades' comes from Section 8.2, but Appendix G.2.2 allows OPT with one IN from the immediately preceding semester. The handbook is in tension on this point, and the answer does not acknowledge it, so it could mislead an F-1 student.",
+      "The item labeled 'hard' is not hard. The multi_hop label is also questionable because the second hop adds nothing."
+     ],
+     "verdict": "reject",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "quality reviewer: [\"The answer is nearly common sense. An S/U grade is obviously not an IN, so the item does not really require the handbook.\", \"The question has two parts (grade options and whether U counts as IN), and the second part is trivially answered by the first.\", \"The 'practical-training restriction for IN grades' comes from Section 8.2, but Appendix G.2.2 allows OPT with one IN from the immediately prece",
+   "at": "2026-12-13T19:31:32"
+  }
+ ],
+ "updated": "2026-12-13T19:31:32",
+ "reviews": {
+  "solver": {
+   "id": "q000941",
+   "answer": "In an N-prefix (not-for-credit) course you complete all assignments except the final exam and are graded either S (satisfactory) or U (unsatisfactory); Pass/Fail is not allowed. The handbook does not say that a U counts as an Incomplete (IN); S/U and IN are separate grading outcomes, so a U would not by itself be an IN under the practical-training restriction. (The OPT rule limits you to no more than one Incomplete, from the immediately preceding semester; IN grades also bar for-credit internships and practical training.)",
+   "pages": [
+    32,
+    33,
+    28,
+    59
+   ],
+   "confidence": "medium",
+   "notes": "The handbook doesn't explicitly address whether a U triggers the IN restriction; the answer is inferred from the fact that U and IN are distinct grades. The handbook doesn't say how a U would affect other standing, GPA, or CPT/OPT. Rutgers Global makes final immigration decisions. Also, the N course may count toward credit load: handbook does not say."
+  },
+  "fact_checker": {
+   "id": "q000941",
+   "my_answer": "An N-prefix course is graded S (satisfactory) or U (unsatisfactory). A U is a different grade from an Incomplete (IN), so it is not an IN under the Section 8.2 restriction on practical training.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000941",
+   "scores": {
+    "clarity": 3,
+    "realism": 3,
+    "value": 2
+   },
+   "issues": [
+    "The answer is nearly common sense. An S/U grade is obviously not an IN, so the item does not really require the handbook.",
+    "The question has two parts (grade options and whether U counts as IN), and the second part is trivially answered by the first.",
+    "The 'practical-training restriction for IN grades' comes from Section 8.2, but Appendix G.2.2 allows OPT with one IN from the immediately preceding semester. The handbook is in tension on this point, and the answer does not acknowledge it, so it could mislead an F-1 student.",
+    "The item labeled 'hard' is not hard. The multi_hop label is also questionable because the second hop adds nothing."
+   ],
+   "verdict": "reject",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "question": "I'm a Software Engineering MS student. This fall I'm taking six graduate credits plus the three-credit undergraduate 332:351. I was missing Programming Methodology II from my undergraduate transcript, and the Graduate Director approved my enrollment in 332:351 as remediation. Will that schedule count as full-time even though 332:351 is excluded from ECE residency?",
+ "answer": "Yes. The three approved undergraduate remedial credits count toward your nine-credit full-time load, so six graduate credits plus 332:351 give you full-time status. You still earn zero ECE residency credits from 332:351.",
+ "key_points": [
+  "Undergraduate remedial credits can count toward the nine-credit full-time load.",
+  "The stated schedule totals nine credits for full-time status.",
+  "332:351 contributes zero ECE residency credits."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "• 332:351 Programming Methodology II\nEnrollment in these courses requires the graduate director’s approval. Please note, these remedial courses\ndo not contribute to the ECE residency requirement.",
+   "found_pages": [
+    40
+   ]
+  }
+ ],
+ "sections": [
+  "8.3",
+  "Appendix B.6"
+ ],
+ "topic": "Remediation and full-time status",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "Software Engineering MS student",
+ "id": "q000910",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Software Engineering remediation and full-time registration",
+   "theme": "Whether a Software Engineering MS student missing Programming Methodology II can include that remedial course in a full-time semester while still needing separate ECE residency credits.",
+   "tests": "Missing programming methodology courses must be completed with Graduate Director approval for enrollment. Undergraduate remedial credits can count toward the nine-credit full-time load. The Software Engineering remedial courses are excluded from ECE residency.",
+   "bank_sim": 0.8185
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a Software Engineering MS student missing Programming Methodology II can include that remedial course in a full-",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:30:00",
+   "version": {
+    "id": "q000910",
+    "question": "I'm a Software Engineering MS student taking six graduate credits this fall. I was missing Programming Methodology II from my undergraduate transcript, and the Graduate Director approved my enrollment in the three-credit 332:351 as remediation. Will that schedule count as full-time even though 332:351 is excluded from ECE residency?",
+    "answer": "Yes. The three approved undergraduate remedial credits count toward your nine-credit full-time load, so six graduate credits plus 332:351 give you full-time status. You still earn zero ECE residency credits from 332:351.",
+    "key_points": [
+     "Undergraduate remedial credits can count toward the nine-credit full-time load.",
+     "The stated schedule totals nine credits for full-time status.",
+     "332:351 contributes zero ECE residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:351 Programming Methodology II\nEnrollment in these courses requires the graduate director’s approval. Please note, these remedial courses\ndo not contribute to the ECE residency requirement.",
+      "found_pages": [
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "Appendix B.6"
+    ],
+    "topic": "Remediation and full-time status",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "Software Engineering MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000910",
+     "answer": "Probably yes, if the 332:351 is on top of the six graduate credits. Full-time status is 9 credits, and undergraduate remedial courses count toward that load (Section 8.3). Six graduate credits plus three remedial credits equals nine. Being excluded from ECE residency does not affect full-time status. If the three credits are already inside your six, you have only six and are not full-time unless an exception applies (final term with all requirements met, or PhD qualifying exam preparation). International students under 9 credits would also need an approved RCL.",
+     "pages": [
+      28,
+      29,
+      40,
+      60
+     ],
+     "confidence": "medium",
+     "notes": "The question is ambiguous about whether the 332:351 credits are part of the six or additional. The answer depends on that."
+    },
+    "fact_checker": {
+     "id": "q000910",
+     "my_answer": "Yes: undergraduate remedial courses count toward the 9-credit full-time load (p.28), so six graduate credits plus the three-credit 332:351 make nine, even though 332:351 earns no ECE residency credit (p.40).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver read the question as possibly placing 332:351 inside the six credits. Because 332:351 is an undergraduate course it cannot really be one of the 'six graduate credits', but the wording still invites that misreading. The schedule should be stated explicitly."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the question to say 'I'm taking six graduate credits plus the three-credit undergraduate 332:351 this fall' so the total of nine is explicit. Leave the answer and key points unchanged."
+    },
+    "quality": {
+     "id": "q000910",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Labeled 'direct', but the question applies handbook rules to a concrete schedule (credits, remedial course, residency), which is a scenario.",
+      "The three-credit value for 332:351 is supplied by the question, since the handbook does not state the credit value of the remedial courses. The answer treats it as given, which is acceptable but should be noted.",
+      "Sec. 8.3 explicitly lists undergraduate remedial courses as counting toward the 9-credit full-time load, so the verdict is supported."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the question to say explicitly that the three-credit undergraduate 332:351 is taken in addition to the six graduate credits, so the nine-credit total is unambiguous (fact_checker fix). The answer, key points, and evidence are unchanged; both quotes were re-verified as verbatim.",
+   "at": "2026-12-13T19:30:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:33:37",
+   "version": {
+    "id": "q000910",
+    "question": "I'm a Software Engineering MS student. This fall I'm taking six graduate credits plus the three-credit undergraduate 332:351. I was missing Programming Methodology II from my undergraduate transcript, and the Graduate Director approved my enrollment in 332:351 as remediation. Will that schedule count as full-time even though 332:351 is excluded from ECE residency?",
+    "answer": "Yes. The three approved undergraduate remedial credits count toward your nine-credit full-time load, so six graduate credits plus 332:351 give you full-time status. You still earn zero ECE residency credits from 332:351.",
+    "key_points": [
+     "Undergraduate remedial credits can count toward the nine-credit full-time load.",
+     "The stated schedule totals nine credits for full-time status.",
+     "332:351 contributes zero ECE residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:351 Programming Methodology II\nEnrollment in these courses requires the graduate director’s approval. Please note, these remedial courses\ndo not contribute to the ECE residency requirement.",
+      "found_pages": [
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "Appendix B.6"
+    ],
+    "topic": "Remediation and full-time status",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "Software Engineering MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000910",
+     "answer": "Yes. The ECE program defines full-time as a 9-credit load, and that load may include undergraduate remedial courses. Your 6 graduate credits plus 3 credits of 332:351 add up to 9, so you count as full-time. The residency exclusion only affects whether the course counts toward the ECE residency requirement. It does not affect full-time status.",
+     "pages": [
+      28,
+      40
+     ],
+     "confidence": "high",
+     "notes": "International students should also check Reduced Credit Load rules with Rutgers Global, but 9 credits is the full-time minimum (pp. 29, 60). Section 12.5 says undergraduate courses need ECE Graduate Program Office approval. Here the Graduate Director already approved enrollment."
+    },
+    "fact_checker": {
+     "id": "q000910",
+     "my_answer": "Yes: undergraduate remedial courses can count toward the 9-credit full-time load, so 6 graduate credits plus the 3-credit 332:351 make you full-time, even though 332:351 earns no ECE residency credit.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000910",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Label 'direct' is wrong: the item applies the full-time rule (Sec. 8.3) and the remedial-course rule (Appendix B.6) to a concrete schedule, combining two passages from different sections. It is not a single-fact lookup.",
+      "The 'three-credit' value for 332:351 is supplied by the asker and is not stated in the handbook; acceptable as a given detail."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:33:37"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000910",
+   "answer": "Yes. The ECE program defines full-time as a 9-credit load, and that load may include undergraduate remedial courses. Your 6 graduate credits plus 3 credits of 332:351 add up to 9, so you count as full-time. The residency exclusion only affects whether the course counts toward the ECE residency requirement. It does not affect full-time status.",
+   "pages": [
+    28,
+    40
+   ],
+   "confidence": "high",
+   "notes": "International students should also check Reduced Credit Load rules with Rutgers Global, but 9 credits is the full-time minimum (pp. 29, 60). Section 12.5 says undergraduate courses need ECE Graduate Program Office approval. Here the Graduate Director already approved enrollment."
+  },
+  "fact_checker": {
+   "id": "q000910",
+   "my_answer": "Yes: undergraduate remedial courses can count toward the 9-credit full-time load, so 6 graduate credits plus the 3-credit 332:351 make you full-time, even though 332:351 earns no ECE residency credit.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000910",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Label 'direct' is wrong: the item applies the full-time rule (Sec. 8.3) and the remedial-course rule (Appendix B.6) to a concrete schedule, combining two passages from different sections. It is not a single-fact lookup.",
+    "The 'three-credit' value for 332:351 is supplied by the asker and is not stated in the handbook; acceptable as a given detail."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "Full-time status and remedial courses",
+  "theme": "Whether approved undergraduate remedial credits count toward full-time load despite not counting for ECE residency.",
+  "tests": "Full-time is 9 credits and may include undergraduate remedial courses; 332:351 requires graduate director approval and does not count toward ECE residency.",
+  "skill": "combine two rules",
+  "text": "Full-time status and remedial courses. Whether approved undergraduate remedial credits count toward full-time load despite not counting for ECE residency. Tests: Full-time is 9 credits and may include undergraduate remedial courses; 332:351 requires graduate director approval and does not count toward ECE residency. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000910",
+  "my_answer": "Yes, the schedule counts as full-time. Section 8.3 defines full-time as 9 credits and says this can include undergraduate remedial courses (p.28). Six graduate credits plus the 3-credit approved remedial 332:351 makes 9. Appendix B.6 calls 332:351 a remedial course and says it does not count toward ECE residency, so it earns 0 residency credits (p.40).",
+  "pages": [
+   28,
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

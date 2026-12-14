@@ -1,0 +1,243 @@
+{
+ "question": "I'm an F-1 MS student in good standing with one Incomplete from last semester. I'm weighing OPT against a possible new TA appointment. For OPT, what does the OPT-specific wording say about the age and number of Incompletes? For TA registration, if I clear the grade before the term starts but only have a professor's verbal offer, should I register for TA credits yet?",
+ "answer": "The OPT-specific wording allows at most one Incomplete, from the immediately preceding semester, and requires good academic standing. Section 8.2 separately bars practical training while an Incomplete is active, so the OPT-specific wording alone leaves your eligibility unresolved. For TA registration, wait for the official appointment letter even if you clear the grade.",
+ "key_points": [
+  "The OPT-specific provision allows at most one Incomplete, from the immediately preceding semester.",
+  "The OPT-specific provision requires good academic standing.",
+  "The general practical-training bar for active Incompletes is in tension with the OPT-specific allowance.",
+  "TA registration requires an official appointment letter."
+ ],
+ "evidence": [
+  {
+   "page": 59,
+   "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+   "found_pages": [
+    59
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "12.3",
+  "Appendix G.2.2"
+ ],
+ "topic": "OPT and TA registration",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "F-1 MS student",
+ "id": "q001110",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "OPT and new TA appointments",
+   "theme": "An F-1 graduate student with one immediately preceding-semester Incomplete compares the handbook’s OPT-specific eligibility wording with its requirements for starting a TA appointment.",
+   "tests": "The OPT section specifies good standing and a narrow allowance for one recent Incomplete, while the academic-standing section bars students with active Incompletes from TA support.",
+   "bank_sim": 0.8227
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An F-1 graduate student with one immediately preceding-semester Incomplete compares the handbook’s OPT-specific eligibil",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:40:10",
+   "version": {
+    "id": "q001110",
+    "question": "I'm an F-1 MS student in good standing with one Incomplete from last semester. I'm weighing OPT against a possible new TA appointment. For OPT, what does the OPT-specific wording say about the age and number of Incompletes? For TA registration, if I clear the grade before the term starts but only have a professor's verbal offer, should I register for TA credits yet?",
+    "answer": "The OPT-specific wording allows at most one Incomplete, from the immediately preceding semester, and requires good academic standing. Section 8.2 separately bars practical training while an Incomplete is active, so the OPT-specific wording alone leaves your eligibility unresolved. For TA registration, wait for the official appointment letter even if you clear the grade.",
+    "key_points": [
+     "The OPT-specific provision allows at most one Incomplete, from the immediately preceding semester.",
+     "The OPT-specific provision requires good academic standing.",
+     "The general practical-training bar for active Incompletes is in tension with the OPT-specific allowance.",
+     "TA registration requires an official appointment letter."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "12.3",
+     "Appendix G.2.2"
+    ],
+    "topic": "OPT and TA registration",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001110",
+     "answer": "OPT wording (App. G.2.2): eligibility needs good academic standing and no more than one Incomplete, and that one must be from the immediately preceding semester. One Incomplete from last semester therefore fits. Do not register for TA credits (16:332:877/878) on a verbal offer alone. The handbook says people without an official TA/GA appointment letter should refrain from registering for these courses, so wait for the letter.",
+     "pages": [
+      59,
+      32,
+      28
+     ],
+     "confidence": "high",
+     "notes": "Tension: Section 8.2 says students with IN grades are not eligible for TA/GA/Fellowship support, for-credit internships or practical training, with no one-IN exception. G.2.2 allows one recent IN for OPT. Clearing the Incomplete before the term would avoid the conflict for the TA question. Confirm OPT with the Graduate Director and Rutgers Global."
+    },
+    "fact_checker": {
+     "id": "q001110",
+     "my_answer": "G.2.2 requires good academic standing and no more than one Incomplete, which must be from the immediately preceding semester; Section 8.2's blanket bar on practical training with IN grades conflicts with this. For the TA, do not register for TA credits on a verbal offer and wait for the official appointment letter.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver concluded that one Incomplete from last semester 'fits' and put the 8.2 conflict only in its notes. The reference correctly treats eligibility as unresolved. Flagging the tension is needed so the answer does not mislead; it is not extraneous."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001110",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two parts (OPT Incomplete rule and TA registration timing) concern different appointments, but both address the same student's options under one Incomplete, so this is borderline acceptable.",
+      "The OPT answer correctly reports the Section 8.2 vs OPT-specific tension rather than resolving it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:40:10"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Decide whether key points 2 and 3 should be required, given that the question asks only what the OPT-specific wording says about Incomplete age and number. I would demote both to optional (keep key points 1 and 4) and pass. If they must stay required, I would fail the item as over-scoped.",
+   "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "rejected",
+   "why": "human review",
+   "at": "2026-12-13T23:44:36"
+  }
+ ],
+ "updated": "2026-12-13T23:44:36",
+ "reviews": {
+  "solver": {
+   "id": "q001110",
+   "answer": "OPT wording (App. G.2.2): eligibility needs good academic standing and no more than one Incomplete, and that one must be from the immediately preceding semester. One Incomplete from last semester therefore fits. Do not register for TA credits (16:332:877/878) on a verbal offer alone. The handbook says people without an official TA/GA appointment letter should refrain from registering for these courses, so wait for the letter.",
+   "pages": [
+    59,
+    32,
+    28
+   ],
+   "confidence": "high",
+   "notes": "Tension: Section 8.2 says students with IN grades are not eligible for TA/GA/Fellowship support, for-credit internships or practical training, with no one-IN exception. G.2.2 allows one recent IN for OPT. Clearing the Incomplete before the term would avoid the conflict for the TA question. Confirm OPT with the Graduate Director and Rutgers Global."
+  },
+  "fact_checker": {
+   "id": "q001110",
+   "my_answer": "G.2.2 requires good academic standing and no more than one Incomplete, which must be from the immediately preceding semester; Section 8.2's blanket bar on practical training with IN grades conflicts with this. For the TA, do not register for TA credits on a verbal offer and wait for the official appointment letter.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver concluded that one Incomplete from last semester 'fits' and put the 8.2 conflict only in its notes. The reference correctly treats eligibility as unresolved. Flagging the tension is needed so the answer does not mislead; it is not extraneous."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001110",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Two parts (OPT Incomplete rule and TA registration timing) concern different appointments, but both address the same student's options under one Incomplete, so this is borderline acceptable.",
+    "The OPT answer correctly reports the Section 8.2 vs OPT-specific tension rather than resolving it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "F-1 OPT eligibility with Incompletes and TA registration",
+  "theme": "What the OPT-specific provision says about Incomplete grades, how it conflicts with the general practical training bar, and whether to register for TA credits without an appointment letter.",
+  "tests": "OPT eligibility requires good academic standing and no more than one Incomplete, from the immediately preceding semester. Section 8.2 says students with IN grades are not eligible for TA/GA/fellowship support or for-credit internships and practical training. Students without an official TA/GA appointment letter should not register for TA/GA courses.",
+  "skill": "combine two rules and recognise tension between provisions",
+  "text": "F-1 OPT eligibility with Incompletes and TA registration. What the OPT-specific provision says about Incomplete grades, how it conflicts with the general practical training bar, and whether to register for TA credits without an appointment letter. Tests: OPT eligibility requires good academic standing and no more than one Incomplete, from the immediately preceding semester. Section 8.2 says students with IN grades are not eligible for TA/GA/fellowship support or for-credit internships and practical training. Students without an official TA/GA appointment letter should not register for TA/GA courses. Skill: combine two rules and recognise tension between provisions."
+ },
+ "audit": {
+  "id": "q001110",
+  "my_answer": "OPT-specific wording (p.59): you may have no more than one Incomplete, and it must be from the immediately preceding semester. One Incomplete from last semester fits that wording. (Section 8.2 on p.28 separately says students with IN grades are not eligible for practical training, which is in tension with this.) TA registration (p.32): do not register for TA credits without an official TA appointment letter. A verbal offer is not enough, even if the grade is cleared.",
+  "pages": [
+   28,
+   32,
+   59
+  ],
+  "problems": [
+   "The question explicitly limits the OPT part to what the OPT-specific wording says about the age and number of Incompletes. Key point 2 (good academic standing) goes beyond that scope.",
+   "Key point 3 requires discussing the Section 8.2 tension, which the question's scoping deliberately excludes. A correct, fully responsive answer that sticks to the OPT-specific wording would be marked down.",
+   "The item touches inconsistent handbook text (OPT allowance vs the 8.2 bar on practical training with IN grades). It handles this openly, but the required key points depend on the inconsistency."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Decide whether key points 2 and 3 should be required, given that the question asks only what the OPT-specific wording says about Incomplete age and number. I would demote both to optional (keep key points 1 and 4) and pass. If they must stay required, I would fail the item as over-scoped."
+ },
+ "human": {
+  "decision": "reject",
+  "note": "",
+  "at": "2026-12-13T23:44:36"
+ }
+}

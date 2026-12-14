@@ -1,0 +1,205 @@
+{
+ "question": "I’m mapping out the thesis option in the combined BS/MS program. I was going to bring in 21 approved coursework credits from my BS years, then take one three-credit graduate lecture and all six thesis research credits after I switch to MS status. If I want to finish with exactly 24 coursework credits and six research credits, how many of those 24 coursework credits can come from before the switch?",
+ "answer": "At most 15 coursework credits can come from before the switch. At least nine of the 24 must be graduate course credits completed after you enter the MS program, so your planned lecture leaves six more graduate coursework credits to take in the MS phase. The six thesis research credits fulfill the separate research requirement.",
+ "key_points": [
+  "At most 15 of the 24 coursework credits can come from before the transition.",
+  "The planned lecture leaves six more post-transition graduate coursework credits to complete.",
+  "The six thesis research credits fulfill a separate requirement from the nine post-transition graduate course credits."
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "candidates are required to complete 24 credits of coursework,\nmaintaining a minimum grade point average (GPA) of 3.0. Additionally, they must undertake 6\ncredits of research",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "o Thesis option: 24 credits of coursework, 6 credits of Research in ECE, plus the master’s thesis.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Additionally, students must complete at least nine (9) graduate course credits after\ntransitioning to the MS program.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "3.4 Special Provisions for BS/MS Combined Program"
+ ],
+ "topic": "Thesis coursework sequencing",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "BS/MS thesis student",
+ "id": "q001178",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "BS/MS thesis credit sequencing",
+   "theme": "A thesis-track BS/MS student plans to finish the MS phase with one graduate lecture course and six thesis research credits and wants to audit the post-transition minimum.",
+   "tests": "The post-transition graduate course credit minimum and the separate thesis-option allocations for coursework and research.",
+   "bank_sim": 0.8165
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis-track BS/MS student plans to finish the MS phase with one graduate lecture course and six thesis research credi",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T23:44:18",
+   "version": {
+    "id": "q001178",
+    "question": "I’m mapping out the thesis option in the combined BS/MS program. I was going to bring in 21 approved coursework credits from my BS years, then take one three-credit graduate lecture and all six thesis research credits after I switch to MS status. If I want to finish with exactly 24 coursework credits and six research credits, how many of those 24 coursework credits can come from before the switch?",
+    "answer": "At most 15 coursework credits can come from before the switch. At least nine of the 24 must be graduate course credits completed after you enter the MS program, so your planned lecture leaves six more graduate coursework credits to take in the MS phase. The six thesis research credits fulfill the separate research requirement.",
+    "key_points": [
+     "At most 15 of the 24 coursework credits can come from before the transition.",
+     "The planned lecture leaves six more post-transition graduate coursework credits to complete.",
+     "The six thesis research credits fulfill a separate requirement from the nine post-transition graduate course credits."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "candidates are required to complete 24 credits of coursework,\nmaintaining a minimum grade point average (GPA) of 3.0. Additionally, they must undertake 6\ncredits of research",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "o Thesis option: 24 credits of coursework, 6 credits of Research in ECE, plus the master’s thesis.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Additionally, students must complete at least nine (9) graduate course credits after\ntransitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.4 Special Provisions for BS/MS Combined Program"
+    ],
+    "topic": "Thesis coursework sequencing",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "BS/MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001178",
+     "answer": "At most 12 of the 24 coursework credits can come from before the switch, if the 21 credits are undergraduate courses. BS/MS students may apply up to 12 unused undergraduate credits toward the 30 MS credits. Those credits must appear as 'unused' in Degree Navigator and meet the Appendix F course rules. So you cannot bring in 21 undergraduate credits. If some of the 21 are actual graduate courses taken during the BS and not used for the BS degree, there is no stated cap on those, because BS/MS students can transfer any number of such courses. In that case up to 21 could precede the switch, leaving 3 coursework credits after it, which matches your plan of one 3-credit lecture. Either way, you must complete at least 9 graduate course credits after becoming an MS student. Your plan (3 lecture + 6 research) reaches exactly 9 if research credits count. The thesis option also needs 15 ECE residency credits (332:5xx/6xx, excluding thesis research), and undergraduate credits will not count toward those.",
+     "pages": [
+      13,
+      14,
+      26,
+      12,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "Ambiguous: the question does not say whether the 21 BS-year credits are undergraduate or graduate-level courses, and the cap differs (12 for undergraduate, none stated for graduate-level). It is also unclear whether the 'at least nine graduate course credits after transitioning' rule counts research credits. The handbook says 'graduate course credits', which may exclude research."
+    },
+    "fact_checker": {
+     "id": "q001178",
+     "my_answer": "The handbook does not determine this cleanly: if the BS-year credits are undergraduate courses, only 12 can count (p.14, p.26). If they are unused graduate courses, any number can transfer, but it is unclear whether thesis research credits count toward the 'at least nine graduate course credits after transitioning' (p.13), so the cap is either 15 or 21.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [
+      "The reference answer's 'At most 15' assumes that the 6 research credits do not count toward the 'at least nine (9) graduate course credits after transitioning' (p.13). The handbook does not say this. The same passage frames the limit in terms of 'all 30 MS credits', which include research credits, so research could count, and then 21 pre-switch coursework credits would be allowed.",
+      "The answer ignores the 12-credit cap on undergraduate credits (p.14, p.26). If the 21 BS-year credits are undergraduate courses, 15 is already wrong; the maximum would be 12."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The question does not say whether the 21 'approved coursework credits from my BS years' are undergraduate or graduate courses. The two cases have different caps: 12 for undergraduate credits, none stated for graduate courses (p.26).",
+      "The handbook does not say whether 16:332:701/702 research credits are 'graduate course credits' for the post-transition 9-credit minimum (p.13), so the numeric answer depends on unclear text."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001178",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Checked: at least nine post-transition graduate course credits are required, so at most 15 of 24 coursework credits can come from before the switch. The 12-credit undergraduate cap does not reduce this maximum. Thesis research credits are not treated as course credits for the nine-credit rule, which is a reasonable reading."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference answer's 'At most 15' assumes that the 6 research credits do not count toward the 'at least nine (9) graduate course credits after transitioning' (p.13). The handbook does not say this. The same passage frames the limit in terms of 'all 30 MS credits', which include research credits, so research could count, and then 21 pre-switch coursework credits would be allowed.\", \"The answer ",
+   "at": "2026-12-13T23:44:18"
+  }
+ ],
+ "updated": "2026-12-13T23:44:18",
+ "reviews": {
+  "solver": {
+   "id": "q001178",
+   "answer": "At most 12 of the 24 coursework credits can come from before the switch, if the 21 credits are undergraduate courses. BS/MS students may apply up to 12 unused undergraduate credits toward the 30 MS credits. Those credits must appear as 'unused' in Degree Navigator and meet the Appendix F course rules. So you cannot bring in 21 undergraduate credits. If some of the 21 are actual graduate courses taken during the BS and not used for the BS degree, there is no stated cap on those, because BS/MS students can transfer any number of such courses. In that case up to 21 could precede the switch, leaving 3 coursework credits after it, which matches your plan of one 3-credit lecture. Either way, you must complete at least 9 graduate course credits after becoming an MS student. Your plan (3 lecture + 6 research) reaches exactly 9 if research credits count. The thesis option also needs 15 ECE residency credits (332:5xx/6xx, excluding thesis research), and undergraduate credits will not count toward those.",
+   "pages": [
+    13,
+    14,
+    26,
+    12,
+    57
+   ],
+   "confidence": "medium",
+   "notes": "Ambiguous: the question does not say whether the 21 BS-year credits are undergraduate or graduate-level courses, and the cap differs (12 for undergraduate, none stated for graduate-level). It is also unclear whether the 'at least nine graduate course credits after transitioning' rule counts research credits. The handbook says 'graduate course credits', which may exclude research."
+  },
+  "fact_checker": {
+   "id": "q001178",
+   "my_answer": "The handbook does not determine this cleanly: if the BS-year credits are undergraduate courses, only 12 can count (p.14, p.26). If they are unused graduate courses, any number can transfer, but it is unclear whether thesis research credits count toward the 'at least nine graduate course credits after transitioning' (p.13), so the cap is either 15 or 21.",
+   "solver_agreement": "disagree",
+   "unsupported_or_wrong": [
+    "The reference answer's 'At most 15' assumes that the 6 research credits do not count toward the 'at least nine (9) graduate course credits after transitioning' (p.13). The handbook does not say this. The same passage frames the limit in terms of 'all 30 MS credits', which include research credits, so research could count, and then 21 pre-switch coursework credits would be allowed.",
+    "The answer ignores the 12-credit cap on undergraduate credits (p.14, p.26). If the 21 BS-year credits are undergraduate courses, 15 is already wrong; the maximum would be 12."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The question does not say whether the 21 'approved coursework credits from my BS years' are undergraduate or graduate courses. The two cases have different caps: 12 for undergraduate credits, none stated for graduate courses (p.26).",
+    "The handbook does not say whether 16:332:701/702 research credits are 'graduate course credits' for the post-transition 9-credit minimum (p.13), so the numeric answer depends on unclear text."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001178",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Checked: at least nine post-transition graduate course credits are required, so at most 15 of 24 coursework credits can come from before the switch. The 12-credit undergraduate cap does not reduce this maximum. Thesis research credits are not treated as course credits for the nine-credit rule, which is a reasonable reading."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ }
+}

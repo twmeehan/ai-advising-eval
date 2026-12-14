@@ -1,0 +1,296 @@
+{
+ "question": "I'm advising a Software Engineering thesis MS student with 12 ECE residency credits and one MS core slot left. She has taken neither 16:332:573 nor 16:198:512 (each is 3 credits). Which should she take to fill the core slot and meet the thesis residency minimum?",
+ "answer": "Take 16:332:573. It fills the Software Engineering core slot and raises her ECE residency credits from 12 to 15, the thesis minimum. 16:198:512 is equivalent for core purposes, but it is not an ECE course and adds no residency credits.",
+ "key_points": [
+  "16:332:573 fills the Software Engineering MS core slot.",
+  "16:332:573 raises ECE residency from 12 to the 15-credit thesis minimum.",
+  "16:198:512 contributes no ECE residency credits."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Thesis Option: Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 41,
+   "quote": "• 332:573 Data Structures and Algorithms\n• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)\nRESTRICTED ELECTIVE COURSES: LIST A",
+   "found_pages": [
+    41
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.6"
+ ],
+ "topic": "Data structures course choice",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q001168",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "Networking qualifying coursework and Software Engineering MS residency",
+   "theme": "Choosing between ECE and Computer Science versions of a data structures course when planning for both Networking qualifying coursework and a Software Engineering thesis residency shortfall.",
+   "tests": "The Networking and Software Engineering lists recognize the specified data structures equivalents with credit for only one. Only Rutgers ECE graduate coursework can fill the thesis residency shortfall.",
+   "bank_sim": 0.8103
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Choosing between ECE and Computer Science versions of a data structures course when planning for both Networking qualify",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:42:58",
+   "version": {
+    "id": "q001168",
+    "question": "I'm advising a Software Engineering thesis MS student who is comparing courses against the Networking PhD qualifying list for future planning. She has 12 ECE residency credits and one MS core slot left. She's taken neither 16:332:573 nor 16:198:512, and each is a 3-credit in-person course. Which should she choose to fill both gaps, and do both versions appear as Networking qualifying cores?",
+    "answer": "Choose 16:332:573. It fills the Software Engineering core slot and brings her to the 15-credit thesis residency minimum. Both versions appear on the Networking qualifying core list and the Software Engineering MS core list, with credit for only one, and only the ECE version adds residency credits.",
+    "key_points": [
+     "16:332:573 fills the Software Engineering MS core slot.",
+     "16:332:573 raises ECE residency from 12 to 15 credits.",
+     "Both versions appear as Networking qualifying cores, with credit for only one.",
+     "16:198:512 contributes no ECE residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Thesis Option: Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "• 332:573 Data Structures and Algorithms\n• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)\nRESTRICTED ELECTIVE COURSES: LIST A",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 45,
+      "quote": "• 332:573 Data Structures and Algorithms\n• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)\n• 198:513 Design and Analysis of Data Structures and Algorithms",
+      "found_pages": [
+       39,
+       45
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.6",
+     "Appendix C.2"
+    ],
+    "topic": "Data structures course choice",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001168",
+     "answer": "She should choose 16:332:573. It is an ECE course, so it adds 3 ECE residency credits (12 to 15, meeting the thesis-option minimum of 15), and it also fills the Software Engineering core slot. 198:512 is an outside course, so it would fill the core slot but not the residency gap. Both versions appear on the Networking PhD qualifying core list (C.2), where 198:512 is marked equivalent to 332:573 with credit given for only one.",
+     "pages": [
+      11,
+      12,
+      41,
+      45
+     ],
+     "confidence": "high",
+     "notes": "The Networking list also includes 198:513, a different course. The thesis credits (701/702) don't count toward residency."
+    },
+    "fact_checker": {
+     "id": "q001168",
+     "my_answer": "She should take 16:332:573: it fills the Software Engineering MS core slot and raises her ECE residency from 12 to 15 credits, the thesis minimum; both 332:573 and 198:512 appear on the Networking PhD qualifying core list, with credit given for only one.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001168",
+     "scores": {
+      "clarity": 3,
+      "realism": 2,
+      "value": 4
+     },
+     "issues": [
+      "The Networking PhD qualifying list is irrelevant to a Software Engineering thesis MS student's core choice. Asking whether both versions appear there adds a second, unrelated sub-question and a key point that goes beyond what the decision needs.",
+      "The answer's sentence about the Networking list and the 'in-person' detail in the question are distractors that do not affect the verdict.",
+      "The core choice itself is supported: 16:332:573 and 16:198:512 both appear on the SE core list (Appendix B.6) with credit for only one, and only the ECE course adds residency credits (Section 3.2), taking her from 12 to 15."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the Networking qualifying-list sub-question and the 'in-person' detail. Rewrite the question as a single decision: 'I'm advising a Software Engineering thesis MS student with 12 ECE residency credits and one MS core slot left. She has taken neither 16:332:573 nor 16:198:512 (each is 3 credits). Which should she take to fill the core slot and meet the thesis residency minimum?' Change the answer to: 'Take 16:332:573. It fills the Software Engineering core slot and raises her ECE residency credits from 12 to 15, the thesis minimum. 16:198:512 is an equivalent course for core purposes, but it is not an ECE course and adds no residency credits.' Keep key points limited to: (1) 332:573 fills the SE core slot; (2) it raises residency from 12 to 15; (3) 198:512 adds no ECE residency credits. Change difficulty to medium.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the irrelevant Networking PhD qualifying-list sub-question and the 'in-person' distractor, so the item is now a single decision: core slot plus thesis residency. The answer drops the Networking sentence. Key points are reduced to three. The Appendix C.2 evidence and section are dropped. Difficulty is lowered to medium.",
+   "at": "2026-12-13T23:44:25"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:46:46",
+   "version": {
+    "id": "q001168",
+    "question": "I'm advising a Software Engineering thesis MS student with 12 ECE residency credits and one MS core slot left. She has taken neither 16:332:573 nor 16:198:512 (each is 3 credits). Which should she take to fill the core slot and meet the thesis residency minimum?",
+    "answer": "Take 16:332:573. It fills the Software Engineering core slot and raises her ECE residency credits from 12 to 15, the thesis minimum. 16:198:512 is equivalent for core purposes, but it is not an ECE course and adds no residency credits.",
+    "key_points": [
+     "16:332:573 fills the Software Engineering MS core slot.",
+     "16:332:573 raises ECE residency from 12 to the 15-credit thesis minimum.",
+     "16:198:512 contributes no ECE residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Thesis Option: Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "• 332:573 Data Structures and Algorithms\n• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)\nRESTRICTED ELECTIVE COURSES: LIST A",
+      "found_pages": [
+       41
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.6"
+    ],
+    "topic": "Data structures course choice",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001168",
+     "answer": "She should take 16:332:573. The 16:198:512 course is equivalent to 332:573 and carries a 198 code, which is not an ECE residency course. Taking 332:573 fills the core slot and adds 3 residency credits, bringing her to 15, which is the thesis minimum. The 198:512 would fill the core slot but leave her at 12 residency credits.",
+     "pages": [
+      12,
+      41
+     ],
+     "confidence": "high",
+     "notes": "Residency credits must be 16:332:5xx or 6xx courses. Credit is given for only one of the two courses."
+    },
+    "fact_checker": {
+     "id": "q001168",
+     "my_answer": "She should take 16:332:573: it is a Software Engineering core course and a 16:332:5xx residency course, bringing her to the 15-credit thesis minimum, whereas the equivalent 198:512 fills the core slot but adds no residency credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001168",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Verified: 332:573 is on the Software Engineering core list and is a 5xx ECE course that counts toward residency; 198:512 is equivalent for core purposes but is not an ECE course; the thesis minimum is 15 residency credits."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:46:46"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001168",
+   "answer": "She should take 16:332:573. The 16:198:512 course is equivalent to 332:573 and carries a 198 code, which is not an ECE residency course. Taking 332:573 fills the core slot and adds 3 residency credits, bringing her to 15, which is the thesis minimum. The 198:512 would fill the core slot but leave her at 12 residency credits.",
+   "pages": [
+    12,
+    41
+   ],
+   "confidence": "high",
+   "notes": "Residency credits must be 16:332:5xx or 6xx courses. Credit is given for only one of the two courses."
+  },
+  "fact_checker": {
+   "id": "q001168",
+   "my_answer": "She should take 16:332:573: it is a Software Engineering core course and a 16:332:5xx residency course, bringing her to the 15-credit thesis minimum, whereas the equivalent 198:512 fills the core slot but adds no residency credits.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001168",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Verified: 332:573 is on the Software Engineering core list and is a 5xx ECE course that counts toward residency; 198:512 is equivalent for core purposes but is not an ECE course; the thesis minimum is 15 residency credits."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS Software Engineering core and thesis residency credits",
+  "theme": "Choosing between two equivalent core courses based on ECE residency credit requirements for the thesis option.",
+  "tests": "Thesis option requires at least 15 ECE residency credits from 16:332:5xx/6xx courses; 332:573 and 198:512 are equivalent for the SE core (credit for only one); 198:512 is not an ECE course so gives no residency credit.",
+  "skill": "combine two rules, count credits",
+  "text": "MS Software Engineering core and thesis residency credits. Choosing between two equivalent core courses based on ECE residency credit requirements for the thesis option. Tests: Thesis option requires at least 15 ECE residency credits from 16:332:5xx/6xx courses; 332:573 and 198:512 are equivalent for the SE core (credit for only one); 198:512 is not an ECE course so gives no residency credit. Skill: combine two rules, count credits."
+ },
+ "audit": {
+  "id": "q001168",
+  "my_answer": "She should take 16:332:573. It is a Software Engineering MS core course (p.41). Because it is a 16:332:5xx course, it adds 3 ECE residency credits, bringing her from 12 to the 15-credit thesis minimum (p.12). 16:198:512 is listed as equivalent to 332:573 for the core (credit is given for only one), but it is not an ECE course and adds no residency credits.",
+  "pages": [
+   12,
+   41
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

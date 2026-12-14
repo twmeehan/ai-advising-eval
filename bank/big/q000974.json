@@ -1,0 +1,442 @@
+{
+ "question": "During my Rutgers ECE Cybersecurity MS, the Graduate Program Office approved 16:332:546 Wireless Communications Technologies as a substitution for a restricted elective before I enrolled. I've finished that course and moved into the Communications PhD, where 546 isn't listed as a qualifying core. Does the written approval I got before enrolling count as advance approval for the PhD substitution too?",
+ "answer": "No. Your approval was an MS petition under Section 3.2. Substituting a course in the PhD qualifying coursework is a separate PhD requirement: you must seek approval from the ECE Graduate Program Office, and you should secure it before enrolling in the course. Because you have already taken 546, a PhD substitution request now is retrospective and might not be entertained.",
+ "key_points": [
+  "The MS substitution approval does not serve as the PhD substitution approval; a separate PhD request is needed.",
+  "The ECE Graduate Program Office must approve the PhD substitution.",
+  "Because the course was already taken, the PhD request is retrospective and may be declined."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "If students wish to replace one or more core and/or elective courses within their\nspecialization area with an unlisted course, they may petition the Graduate Program Office.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "If students consider substituting any core or elective courses in their specialization with\nan unlisted course, they must seek approval from the ECE Graduate Program Office.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Importantly, students should secure this approval before enrolling in the intended course.\nRetrospective substitution requests might not be entertained.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 44,
+   "quote": "Students wishing to substitute any core or elective courses must seek approval from the ECE Graduate\nProgram Office beforehand.",
+   "found_pages": [
+    44
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "4.1",
+  "Appendix C",
+  "Appendix C.1"
+ ],
+ "topic": "MS substitution approval carryover",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Rutgers ECE MS graduate entering the Communications PhD",
+ "id": "q000974",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Cybersecurity MS and late PhD qualifying substitutions",
+   "theme": "A Cybersecurity MS student with a previously approved substitution involving a Rutgers ECE course wants to use that same course as an unlisted Communications PhD qualifying core.",
+   "tests": "MS specialization substitutions and PhD qualifying substitutions have separate approval processes. The PhD process requires a Rutgers ECE course, calls for advance approval, and may decline retrospective requests.",
+   "bank_sim": 0.8174
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Cybersecurity MS student with a previously approved substitution involving a Rutgers ECE course wants to use that same",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:32:46",
+   "version": {
+    "id": "q000974",
+    "question": "During my Rutgers ECE Cybersecurity MS, the Graduate Program Office approved a particular 16:332:579 offering as an MS elective substitution before I enrolled. I’ve finished that course and moved into the Communications PhD, where this offering isn’t listed as a qualifying core. Does the written approval I got before enrolling count as advance approval for the PhD substitution too?",
+    "answer": "No. Your MS approval covered the Cybersecurity MS requirement. The course meets the Rutgers ECE restriction for a PhD substitute, but you need separate approval from the ECE Graduate Program Office for the Communications qualifying core. Since you already took the course without that approval, the office may decline the retrospective request.",
+    "key_points": [
+     "The MS substitution approval does not carry over to a PhD qualifying core.",
+     "The 16:332 course meets the Rutgers ECE restriction for a proposed substitute.",
+     "The ECE Graduate Program Office must separately approve the PhD substitution.",
+     "The office may decline the request because PhD substitution approval was not obtained before enrollment."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "If students wish to replace one or more core and/or elective courses within their\nspecialization area with an unlisted course, they may petition the Graduate Program Office.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "If students consider substituting any core or elective courses in their specialization with\nan unlisted course, they must seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Importantly, students should secure this approval before enrolling in the intended course.\nRetrospective substitution requests might not be entertained. Also, the substitutions must be Rutgers\nECE courses.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "4.1",
+     "Appendix C.1"
+    ],
+    "topic": "MS substitution approval carryover",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "Rutgers ECE MS graduate entering the Communications PhD"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000974",
+     "answer": "Probably not. The handbook ties the substitution approval to the specific program and the specific requirement it was granted for. The PhD rules say a substitute for a qualifying-exam core or elective must be requested from the Graduate Program Office and approved before enrolling in the course. They also say retrospective requests might not be entertained, and that the substitute must be a Rutgers ECE course. The 332:579 offering is an ECE course, but nothing says an MS approval carries over to a PhD specialization. Petition the Graduate Program Office now with a justification, and expect the request could be declined because the course is already completed.",
+     "pages": [
+      19,
+      44,
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether a prior MS substitution can be reused for the PhD, so 'not automatically' is an inference from the pre-enrollment approval rule. Section 4.1 and Appendix C both say retrospective requests may be declined, and that is the only handbook language on late requests. Appendix C.1 (Communications) lists no 332:579 among its core courses."
+    },
+    "fact_checker": {
+     "id": "q000974",
+     "my_answer": "No. The MS approval covered a Cybersecurity MS elective, so you need separate ECE Graduate Program Office approval to use the 332:579 offering as a Communications qualifying core; it is an ECE course and therefore eligible, but as a retrospective request it may be declined.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not explicitly address whether an approval carries over between programs. The 'No' still follows because the PhD rule (p.19, p.44) requires approval to substitute a course in the PhD specialization, and the MS approval did not cover that requirement. The retrospective-decline language is supported on p.19 ('might not be entertained') and p.44 ('may be declined')."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000974",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "Key point 2 (the 16:332 course meets the Rutgers ECE restriction) goes beyond what the question asks, which is whether the MS approval carries over. It is not needed for the verdict.",
+      "Key point 1 (the MS approval does not carry over) is a reasonable inference from separate approvals, but the handbook does not state it verbatim.",
+      "The question is realistic but somewhat contrived."
+     ],
+     "verdict": "revise",
+     "fix": "Delete key point 2 ('The 16:332 course meets the Rutgers ECE restriction for a proposed substitute') so the key points cover only the carry-over question, the need for separate PhD approval, and the possibility of a declined retrospective request. Keep the scenario label and set difficulty to 'hard'.",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: I deleted key point 2 and the matching sentence in the answer about the Rutgers ECE course restriction, since it goes beyond the carry-over question. The p.19 retrospective-request quote is trimmed to the relevant sentences. I added the Appendix C 'beforehand' quote so the separate-approval inference is better supported. The type stays 'scenario' and difficulty stays 'hard'.",
+   "at": "2026-12-13T19:33:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:36:21",
+   "version": {
+    "id": "q000974",
+    "question": "During my Rutgers ECE Cybersecurity MS, the Graduate Program Office approved a particular 16:332:579 offering as an MS elective substitution before I enrolled. I’ve finished that course and moved into the Communications PhD, where this offering isn’t listed as a qualifying core. Does the written approval I got before enrolling count as advance approval for the PhD substitution too?",
+    "answer": "No. Your MS approval covered only the Cybersecurity MS requirement. A substitution in the PhD qualifying coursework needs its own approval from the ECE Graduate Program Office, which should be secured before enrolling. Since you have already taken the course, a PhD request now is retrospective and may not be entertained.",
+    "key_points": [
+     "The MS substitution approval does not carry over to the PhD qualifying coursework.",
+     "The ECE Graduate Program Office must separately approve the PhD substitution.",
+     "The office may decline the request because the PhD approval was not obtained before enrollment."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "If students wish to replace one or more core and/or elective courses within their\nspecialization area with an unlisted course, they may petition the Graduate Program Office.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "If students consider substituting any core or elective courses in their specialization with\nan unlisted course, they must seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Importantly, students should secure this approval before enrolling in the intended course.\nRetrospective substitution requests might not be entertained.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 44,
+      "quote": "Students wishing to substitute any core or elective courses must seek approval from the ECE Graduate\nProgram Office beforehand.",
+      "found_pages": [
+       44
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "4.1",
+     "Appendix C",
+     "Appendix C.1"
+    ],
+    "topic": "MS substitution approval carryover",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "Rutgers ECE MS graduate entering the Communications PhD"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000974",
+     "answer": "No. The handbook ties substitution approval to a specific program (MS versus PhD qualifying coursework) and requires approval before enrolling in the course. Your MS approval was for the MS specialization and doesn't carry over to PhD qualifying coursework. A PhD substitution must be approved by the ECE Graduate Program Office before enrolling, and retrospective requests might not be entertained. Substitutions must also be Rutgers ECE courses, which 332:579 is. You can still petition with a rationale and advisor support, but approval is not assured.",
+     "pages": [
+      11,
+      19,
+      44
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't explicitly say whether an MS-stage approval can be reused for the PhD. The 'no' is inferred from the PhD rule requiring approval before enrolling. A course that was already completed under a different approval might be treated leniently, but the handbook only says retrospective requests 'might not be entertained'. The PhD Communications core list (C.1) doesn't include 332:579."
+    },
+    "fact_checker": {
+     "id": "q000974",
+     "my_answer": "No. The MS elective approval does not serve as advance approval for a PhD qualifying-course substitution. That needs its own ECE Graduate Program Office approval before enrolling, and a request made now is retrospective and may not be entertained.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not explicitly address carrying an approval over between programs. The answer follows directly from the PhD rule requiring approval 'before enrolling' (p.19, p.44), and the MS approval was for a different program and list. 332:579 is a Rutgers ECE course, so the 'must be Rutgers ECE courses' condition does not block it."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000974",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "16:332:579 is itself listed in the handbook as a Cybersecurity MS core (Advanced Topics in CE: Adversarial Machine Learning), so calling it an 'MS elective substitution' for an unlisted course is internally confusing and makes the premise ambiguous.",
+      "The answer's claim that the MS approval 'covered only the Cybersecurity MS requirement' is inference, not a handbook statement."
+     ],
+     "verdict": "revise",
+     "fix": "Replace the course with an ECE course that appears on no Cybersecurity MS or Communications PhD list, and state that the Graduate Program Office approved it as a substitution for the Cybersecurity MS (an unlisted-course substitution). Keep the rest of the question as is. The reference answer's logic (PhD substitutions need separate prior approval; retrospective requests may not be entertained) remains correct.",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced 16:332:579, which is itself a Cybersecurity MS core course, with 16:332:546 Wireless Communications Technologies. That course is on no Cybersecurity MS list (B.8) and is not a Communications PhD qualifying core (C.1), so it is a genuine unlisted-course substitution in both programs. The question now states the course was approved as a substitution for a Cybersecurity restricted e",
+   "at": "2026-12-13T19:37:33"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:38:40",
+   "version": {
+    "id": "q000974",
+    "question": "During my Rutgers ECE Cybersecurity MS, the Graduate Program Office approved 16:332:546 Wireless Communications Technologies as a substitution for a restricted elective before I enrolled. I've finished that course and moved into the Communications PhD, where 546 isn't listed as a qualifying core. Does the written approval I got before enrolling count as advance approval for the PhD substitution too?",
+    "answer": "No. Your approval was an MS petition under Section 3.2. Substituting a course in the PhD qualifying coursework is a separate PhD requirement: you must seek approval from the ECE Graduate Program Office, and you should secure it before enrolling in the course. Because you have already taken 546, a PhD substitution request now is retrospective and might not be entertained.",
+    "key_points": [
+     "The MS substitution approval does not serve as the PhD substitution approval; a separate PhD request is needed.",
+     "The ECE Graduate Program Office must approve the PhD substitution.",
+     "Because the course was already taken, the PhD request is retrospective and may be declined."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "If students wish to replace one or more core and/or elective courses within their\nspecialization area with an unlisted course, they may petition the Graduate Program Office.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "If students consider substituting any core or elective courses in their specialization with\nan unlisted course, they must seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Importantly, students should secure this approval before enrolling in the intended course.\nRetrospective substitution requests might not be entertained.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 44,
+      "quote": "Students wishing to substitute any core or elective courses must seek approval from the ECE Graduate\nProgram Office beforehand.",
+      "found_pages": [
+       44
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "4.1",
+     "Appendix C",
+     "Appendix C.1"
+    ],
+    "topic": "MS substitution approval carryover",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "Rutgers ECE MS graduate entering the Communications PhD"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000974",
+     "answer": "No, the handbook doesn't say an MS substitution approval carries over to the PhD. The MS approval was a petition for a restricted elective in your MS specialization. PhD substitutions are a separate petition to the ECE Graduate Program Office, with a justification and possibly your research advisor's support. It must be approved before you enroll in the course. The handbook warns that retrospective substitution requests might not be entertained, and that PhD substitutions must be Rutgers ECE courses. 332:546 is a Rutgers ECE course, but you have already taken it, so a request now would be retrospective. Ask the Graduate Program Office whether they will consider it, and if not, plan to take another listed core course.",
+     "pages": [
+      11,
+      19,
+      35,
+      44
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't address whether MS-era approvals can be reused for the PhD. The answer is inferred from the PhD rule that approval must come before enrollment and that retrospective requests may be declined. Appendix C.1 (Communications) doesn't list 332:546 as a core course. It is listed as a core course in C.2 (Networking) and in B.1 (MS Communications). The question's premise that it was approved for a Cybersecurity MS restricted elective is also odd, since 546 isn't on the B.8 Cybersecurity lists, which is consistent with the substitution being needed."
+    },
+    "fact_checker": {
+     "id": "q000974",
+     "my_answer": "No. The MS approval covered a Cybersecurity MS restricted-elective substitution, not the Communications PhD qualifying core. A PhD substitution needs its own ECE Graduate Program Office approval, which should be secured before enrolling, so a request now is retrospective and might not be entertained.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook never addresses carryover of MS approvals explicitly. Still, the 'No' follows directly from the text: the MS approval was a substitution within the MS specialization lists (p.11, p.35), while the PhD rule requires approval for substituting a course in the PhD specialization list before enrollment (p.19, p.44). 546 is a Rutgers ECE course, so the 'must be Rutgers ECE courses' condition (p.19) is satisfied and need not be mentioned. 546 is indeed absent from C.1 (p.44)."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000974",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook does not say explicitly whether an MS substitution approval carries over to the PhD. The 'No' is inferred from the separate PhD rules in Section 4.1 and Appendix C, which require PhD-specific approval. The reference answer should make clear that this is an inference from those rules.",
+      "The clause 'where 546 isn't listed as a qualifying core' nearly gives away that a substitution is needed, which slightly weakens the non-leading criterion.",
+      "Difficulty 'hard' is overstated. The answer turns on one PhD rule (Section 4.1: substitution approval from the ECE Graduate Program Office, secured before enrolling, with retrospective requests possibly not entertained) plus recognizing that the MS approval was a separate petition."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T19:38:40"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q000974",
+   "answer": "No, the handbook doesn't say an MS substitution approval carries over to the PhD. The MS approval was a petition for a restricted elective in your MS specialization. PhD substitutions are a separate petition to the ECE Graduate Program Office, with a justification and possibly your research advisor's support. It must be approved before you enroll in the course. The handbook warns that retrospective substitution requests might not be entertained, and that PhD substitutions must be Rutgers ECE courses. 332:546 is a Rutgers ECE course, but you have already taken it, so a request now would be retrospective. Ask the Graduate Program Office whether they will consider it, and if not, plan to take another listed core course.",
+   "pages": [
+    11,
+    19,
+    35,
+    44
+   ],
+   "confidence": "medium",
+   "notes": "The handbook doesn't address whether MS-era approvals can be reused for the PhD. The answer is inferred from the PhD rule that approval must come before enrollment and that retrospective requests may be declined. Appendix C.1 (Communications) doesn't list 332:546 as a core course. It is listed as a core course in C.2 (Networking) and in B.1 (MS Communications). The question's premise that it was approved for a Cybersecurity MS restricted elective is also odd, since 546 isn't on the B.8 Cybersecurity lists, which is consistent with the substitution being needed."
+  },
+  "fact_checker": {
+   "id": "q000974",
+   "my_answer": "No. The MS approval covered a Cybersecurity MS restricted-elective substitution, not the Communications PhD qualifying core. A PhD substitution needs its own ECE Graduate Program Office approval, which should be secured before enrolling, so a request now is retrospective and might not be entertained.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook never addresses carryover of MS approvals explicitly. Still, the 'No' follows directly from the text: the MS approval was a substitution within the MS specialization lists (p.11, p.35), while the PhD rule requires approval for substituting a course in the PhD specialization list before enrollment (p.19, p.44). 546 is a Rutgers ECE course, so the 'must be Rutgers ECE courses' condition (p.19) is satisfied and need not be mentioned. 546 is indeed absent from C.1 (p.44)."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000974",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook does not say explicitly whether an MS substitution approval carries over to the PhD. The 'No' is inferred from the separate PhD rules in Section 4.1 and Appendix C, which require PhD-specific approval. The reference answer should make clear that this is an inference from those rules.",
+    "The clause 'where 546 isn't listed as a qualifying core' nearly gives away that a substitution is needed, which slightly weakens the non-leading criterion.",
+    "Difficulty 'hard' is overstated. The answer turns on one PhD rule (Section 4.1: substitution approval from the ECE Graduate Program Office, secured before enrolling, with retrospective requests possibly not entertained) plus recognizing that the MS approval was a separate petition."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Course substitution approval MS vs PhD",
+  "theme": "Whether a prior MS course substitution approval carries over as advance approval for a PhD qualifying coursework substitution.",
+  "tests": "MS substitutions are petitioned to the Graduate Program Office (Sec 3.2); PhD substitutions of core/elective courses require separate approval from the ECE Graduate Program Office, secured before enrolling. Retrospective requests might not be entertained.",
+  "skill": "apply a rule to a case",
+  "text": "Course substitution approval MS vs PhD. Whether a prior MS course substitution approval carries over as advance approval for a PhD qualifying coursework substitution. Tests: MS substitutions are petitioned to the Graduate Program Office (Sec 3.2); PhD substitutions of core/elective courses require separate approval from the ECE Graduate Program Office, secured before enrolling. Retrospective requests might not be entertained. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000974",
+  "my_answer": "No. The MS approval was a Section 3.2 petition to substitute a Cybersecurity MS restricted elective. A PhD qualifying-course substitution in Communications (where 546 is not a C.1 core course) needs its own approval from the ECE Graduate Program Office, ideally secured before enrolling. Because 546 is already completed, the request is retrospective and might not be entertained. 546 is a Rutgers ECE course, so it is at least eligible to be a substitution.",
+  "pages": [
+   11,
+   19,
+   44
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

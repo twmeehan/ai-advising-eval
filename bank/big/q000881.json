@@ -1,0 +1,306 @@
+{
+ "question": "I've finished two full-time years in the ECE PhD program and nine Rutgers graduate credits with A's. A consortium university offers a lecture my advisor wants me to take through an approved doctoral exchange. Before joining Rutgers, I separately earned three standalone graduate lab credits with an A at that same university (not through any exchange) and want to transfer them. Which credits could I apply to my Rutgers PhD?",
+ "answer": "Only the exchange lecture. Credits from a course taken through the approved doctoral consortium exchange can be applied toward your degree, and you're eligible after a full year of full-time PhD study. The previously earned lab credits are non-transferable, because lab credits are excluded from credit transfer.",
+ "key_points": [
+  "Credits earned through the approved exchange can be applied toward the degree.",
+  "Previously earned standalone lab credits are excluded from transfer."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Credits obtained from these\ncourses can be applied towards their degrees.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Additionally, research credits, lab\ncredits, independent study credits, and other such by-arrangement credits are non-transferable.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "6",
+  "7"
+ ],
+ "topic": "Exchange versus lab transfer",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "ECE PhD student",
+ "id": "q000881",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Exchange coursework and transfer exclusions",
+   "theme": "A doctoral student compares taking a needed course through an approved exchange now with asking Rutgers to transfer lab credits previously earned at the same university.",
+   "tests": "Credits from inter-university exchange courses can be applied toward the degree. Prior lab credits fall under the exclusions in the separate transfer-credit policy.",
+   "bank_sim": 0.7989
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A doctoral student compares taking a needed course through an approved exchange now with asking Rutgers to transfer lab ",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:30:07",
+   "version": {
+    "id": "q000881",
+    "question": "I’ve finished two full-time years in the ECE PhD program and nine Rutgers graduate credits with A’s. I have room for one more graduate course. A consortium university offers a lecture my advisor wants me to take through an approved doctoral exchange. I also earned three standalone graduate lab credits with an A at that same university last year. Which credits could I apply to my Rutgers PhD?",
+    "answer": "Credits from the lecture taken through the approved exchange can be applied toward the PhD. The previously earned lab credits are ineligible for transfer.",
+    "key_points": [
+     "Credits earned through the approved exchange can be applied toward the degree.",
+     "Previously earned standalone lab credits are excluded from transfer."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Credits obtained from these\ncourses can be applied towards their degrees.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Additionally, research credits, lab\ncredits, independent study credits, and other such by-arrangement credits are non-transferable.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "6",
+     "7"
+    ],
+    "topic": "Exchange versus lab transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "ECE PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000881",
+     "answer": "You could apply the consortium lecture course, and the standalone lab credits would not count. You have completed a full year of full-time PhD study, so you are eligible for the Inter-University Doctoral Consortium Exchange, and credits earned that way can be applied to your degree. The lab credits cannot be transferred, because lab, research, independent-study and other by-arrangement credits are non-transferable. Your nine Rutgers graduate credits with B or higher meet the general threshold for transfer, but transfer is limited to relevant graduate courses with B or higher, no more than six years old, and PhD students can transfer up to 24 credits.",
+     "pages": [
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether credits from the consortium course go through the Transfer of Credit process or are applied directly. It says only that exchange credits can be applied to the degree and points to the SGS website. It also does not say whether the lab credits at the same university are standalone transfer credits or exchange credits. Either way the lab credits are excluded as lab credits. The course is also required to be unavailable at Rutgers only for the Rutgers–Princeton exchange, not the consortium."
+    },
+    "fact_checker": {
+     "id": "q000881",
+     "my_answer": "The consortium lecture taken through the exchange can be applied to the degree (p.26). The lab credits cannot be transferred if they were earned outside the exchange, because lab credits are non-transferable (p.26).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The question is ambiguous about the lab credits. They were earned 'last year' at a consortium university while the student was already a Rutgers PhD student past year one, so they may have been taken through the consortium exchange. Section 6 says exchange credits 'can be applied towards their degrees'. The lab-credit exclusion appears only under Section 7 Transfer of Credits (credits from other institutions), so the handbook does not clearly exclude lab credits earned via the exchange. The blind solver also flagged this.",
+      "'I have room for one more graduate course' is irrelevant noise."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Make clear in the question that the lab credits were not taken through the exchange. For example: 'Before joining Rutgers, I separately earned three graduate lab credits with an A at that same university (not through any exchange) and want to transfer them.' Remove 'I have room for one more graduate course.' Keep the answer: the exchange lecture credits can be applied; the lab credits are non-transferable."
+    },
+    "quality": {
+     "id": "q000881",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Eligibility conditions are all satisfied in the scenario: nine Rutgers graduate credits at B or above, and more than one full year of full-time PhD study before the consortium exchange.",
+      "Lab credits fall under the non-transferable 'lab credits' category; the reference answer is consistent with the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The question now states that the lab credits were earned before joining Rutgers and not through any exchange. That makes them a Section 7 transfer, which unambiguously excludes lab credits. Removed the irrelevant 'room for one more graduate course' detail. The answer is unchanged in substance.",
+   "at": "2026-12-13T19:30:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:33:33",
+   "version": {
+    "id": "q000881",
+    "question": "I've finished two full-time years in the ECE PhD program and nine Rutgers graduate credits with A's. A consortium university offers a lecture my advisor wants me to take through an approved doctoral exchange. Before joining Rutgers, I separately earned three standalone graduate lab credits with an A at that same university (not through any exchange) and want to transfer them. Which credits could I apply to my Rutgers PhD?",
+    "answer": "Only the exchange lecture. Credits from a course taken through the approved doctoral consortium exchange can be applied toward your degree, and you're eligible after a full year of full-time PhD study. The previously earned lab credits are non-transferable, because lab credits are excluded from credit transfer.",
+    "key_points": [
+     "Credits earned through the approved exchange can be applied toward the degree.",
+     "Previously earned standalone lab credits are excluded from transfer."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Credits obtained from these\ncourses can be applied towards their degrees.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Additionally, research credits, lab\ncredits, independent study credits, and other such by-arrangement credits are non-transferable.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "6",
+     "7"
+    ],
+    "topic": "Exchange versus lab transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "ECE PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000881",
+     "answer": "The credits from the consortium lecture could apply to your PhD. The Inter-University Doctoral Consortium Exchange is for doctoral students who have completed at least a full year of full-time PhD study, which you have, and credits earned this way can be applied to your degree. The three standalone graduate lab credits could not be transferred, because lab credits are non-transferable. You meet the general transfer prerequisite of 9 Rutgers graduate credits at B or higher, but that doesn't change the lab exclusion. Other transferable courses would still be capped at 24 graduate credits for a PhD.",
+     "pages": [
+      26,
+      27
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't give the consortium's detailed rules (course caps, approval steps) and points to the SGS inter-university exchange website. It doesn't say explicitly whether an exchange course is limited by the transfer cap, so check with the Graduate Program Office. Transfer also requires a grade of B or above, relevance to the ECE program, and a course taken no more than six years before the request. The lab credits would be excluded regardless of grade."
+    },
+    "fact_checker": {
+     "id": "q000881",
+     "my_answer": "Only the consortium exchange lecture can count: the doctoral consortium exchange opens after at least a full year of full-time PhD study, and its credits can be applied toward the degree, while the earlier lab credits are non-transferable.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000881",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "Labeled scenario, but it requires combining Section 6 (doctoral consortium exchange, one-year eligibility, credits can be applied) with Section 7 (lab credits are non-transferable). That fits multi_hop better.",
+      "Rules check out: the student has 9 Rutgers graduate credits with B or higher and has completed a full year of full-time PhD study. The standalone lab credits are excluded, and the exchange lecture is eligible once taken.",
+      "Minor: the lecture has not been taken yet, so the answer could say \"once taken,\" but this does not change the verdict."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:33:33"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000881",
+   "answer": "The credits from the consortium lecture could apply to your PhD. The Inter-University Doctoral Consortium Exchange is for doctoral students who have completed at least a full year of full-time PhD study, which you have, and credits earned this way can be applied to your degree. The three standalone graduate lab credits could not be transferred, because lab credits are non-transferable. You meet the general transfer prerequisite of 9 Rutgers graduate credits at B or higher, but that doesn't change the lab exclusion. Other transferable courses would still be capped at 24 graduate credits for a PhD.",
+   "pages": [
+    26,
+    27
+   ],
+   "confidence": "high",
+   "notes": "The handbook doesn't give the consortium's detailed rules (course caps, approval steps) and points to the SGS inter-university exchange website. It doesn't say explicitly whether an exchange course is limited by the transfer cap, so check with the Graduate Program Office. Transfer also requires a grade of B or above, relevance to the ECE program, and a course taken no more than six years before the request. The lab credits would be excluded regardless of grade."
+  },
+  "fact_checker": {
+   "id": "q000881",
+   "my_answer": "Only the consortium exchange lecture can count: the doctoral consortium exchange opens after at least a full year of full-time PhD study, and its credits can be applied toward the degree, while the earlier lab credits are non-transferable.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000881",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "Labeled scenario, but it requires combining Section 6 (doctoral consortium exchange, one-year eligibility, credits can be applied) with Section 7 (lab credits are non-transferable). That fits multi_hop better.",
+    "Rules check out: the student has 9 Rutgers graduate credits with B or higher and has completed a full year of full-time PhD study. The standalone lab credits are excluded, and the exchange lecture is eligible once taken.",
+    "Minor: the lecture has not been taken yet, so the answer could say \"once taken,\" but this does not change the verdict."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Credit transfer and doctoral consortium exchange",
+  "theme": "Which credits can count toward the PhD: exchange-course credits versus previously earned standalone lab credits.",
+  "tests": "Credits from approved doctoral consortium exchange courses can be applied toward the degree, available after one full year of full-time PhD study. Research, lab, independent study and other by-arrangement credits are non-transferable.",
+  "skill": "combine two rules",
+  "text": "Credit transfer and doctoral consortium exchange. Which credits can count toward the PhD: exchange-course credits versus previously earned standalone lab credits. Tests: Credits from approved doctoral consortium exchange courses can be applied toward the degree, available after one full year of full-time PhD study. Research, lab, independent study and other by-arrangement credits are non-transferable. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000881",
+  "my_answer": "Only the exchange lecture. The Inter-University Doctoral Consortium is open after at least one full year of full-time PhD study, and the asker has two years (p26). Credits from exchange courses can be applied toward the degree (p26). The earlier standalone lab credits can't be transferred, because lab credits are non-transferable (p26). This holds even though the 9-credit and B-or-higher preconditions are met.",
+  "pages": [
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,414 @@
+{
+ "question": "My circuits instructor helped me turn a class project into a prototype, and I want to develop it into an MS thesis. A classmate said the instructor is automatically my advisor because the person who taught the course has to be the primary reader. Do I have to choose that instructor, and who helps form my thesis committee?",
+ "answer": "No. The instructor is not automatically your thesis advisor; you choose your advisor yourself. Your committee (at least three members, with your advisor as chair) is formed in consultation with the ECE Graduate Director. The primary-reader rule your classmate cited applies to course-project MS technical papers, not theses.",
+ "key_points": [
+  "The course instructor is not automatically the thesis advisor; the student chooses the advisor.",
+  "The thesis committee is formed in consultation with the ECE Graduate Director.",
+  "The course-instructor primary-reader rule concerns course-project MS technical papers, not theses."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "The thesis advisor is not appointed by the department but\nrather chosen by the student in alignment with their research interests and needs.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "In consultation with the\nECE Graduate Director, a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 55,
+   "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+   "found_pages": [
+    55
+   ]
+  }
+ ],
+ "sections": [
+  "3.3",
+  "Appendix E.2"
+ ],
+ "topic": "Thesis advisor selection",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "thesis MS student",
+ "id": "q001239",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:44:06",
+ "source": {
+  "idea": {
+   "category": "Project reuse and thesis approval",
+   "theme": "An MS student developing a course project into a thesis wants to know whether the course instructor automatically becomes the thesis advisor under the technical paper readership rules.",
+   "tests": "A thesis student selects a thesis advisor and forms a committee in consultation with the Graduate Director. The mandatory course-instructor role applies to the primary readership of a course-project technical paper.",
+   "bank_sim": 0.8292
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student developing a course project into a thesis wants to know whether the course instructor automatically become",
+   "at": "2026-12-13T23:44:06"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:46:56",
+   "version": {
+    "id": "q001239",
+    "question": "My circuits instructor helped me turn a class project into a prototype, and I want to develop it into an MS thesis. A classmate said the instructor is automatically my advisor because the person who taught the course has to be the primary reader. Do I have to choose that instructor, and who helps form my thesis committee?",
+    "answer": "You choose your thesis advisor, and the thesis committee is formed in consultation with the ECE Graduate Director. The course instructor’s mandatory primary-reader role applies to a technical paper based on a course project.",
+    "key_points": [
+     "The thesis student chooses the thesis advisor.",
+     "The thesis committee is formed in consultation with the ECE Graduate Director.",
+     "The course instructor must be the primary reader for a course-project technical paper."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "The thesis advisor is not appointed by the department but\nrather chosen by the student in alignment with their research interests and needs.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "In consultation with the\nECE Graduate Director, a thesis committee will be formed",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "Appendix E.2"
+    ],
+    "topic": "Thesis advisor selection",
+    "question_type": "multi_hop",
+    "difficulty": "easy",
+    "persona": "thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001239",
+     "answer": "No, you are not required to choose that instructor. The 'primary reader' idea applies only to the non-thesis MS technical paper, not to a thesis. For a thesis, you choose your own advisor based on your research interests, and the department does not appoint one. The instructor can be your advisor if you pick them and they are an eligible graduate faculty member (Full or Associate members can advise MS theses). The thesis committee is formed in consultation with the ECE Graduate Director. It must have at least three members, with your advisor as chair. All members must be graduate faculty members or associate members, and one non-program member is allowed with the Director's approval.",
+     "pages": [
+      12,
+      13,
+      34,
+      55
+     ],
+     "confidence": "high",
+     "notes": "Committee membership wording ('members or associate members') and the advisor tiers (Affiliates co-advise only) are slightly different framings, but they do not change the answer."
+    },
+    "fact_checker": {
+     "id": "q001239",
+     "my_answer": "No, you don't have to pick that instructor: the student chooses their own thesis advisor, the committee is formed in consultation with the ECE Graduate Director, and the instructor-as-primary-reader rule applies only to a technical paper built from a course project.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001239",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The classmate's claim concerns the technical-paper primary-reader rule, so the question mixes a thesis-advisor question with a technical-paper rule. This is acceptable but should be clearly separated.",
+      "The answer calls the primary-reader role 'mandatory' (per Appendix E.2 'must'), but Section 3.4 says the instructor is 'typically' the primary reader. This tension in the handbook is not flagged.",
+      "The answer does not explicitly say the instructor is not automatically the thesis advisor, which is the core of the classmate's claim."
+     ],
+     "verdict": "revise",
+     "fix": "Revise the answer to say directly that the instructor is not automatically the thesis advisor; the student chooses the advisor. Committee formation (at least three members, advisor as chair, formed with the ECE Graduate Director) is correct. For the primary-reader point, say that Appendix E.2 says the course instructor must serve as primary reader for a course-project technical paper, while Section 3.4 says 'typically', and that this rule applies to technical papers rather than thesis committees. Update key point 3 to match.",
+     "question_type": "multi_hop",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The answer now states directly that the instructor is not automatically the thesis advisor. Added the committee composition (at least three members, advisor as chair). Clarified that the primary-reader rule applies to course-project technical papers, not theses, and flagged the tension between 'must' in Appendix E.2 and 'typically' in Section 3.4. Updated key points, added Section 3.4 and",
+   "at": "2026-12-13T23:47:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:49:17",
+   "version": {
+    "id": "q001239",
+    "question": "My circuits instructor helped me turn a class project into a prototype, and I want to develop it into an MS thesis. A classmate said the instructor is automatically my advisor because the person who taught the course has to be the primary reader. Do I have to choose that instructor, and who helps form my thesis committee?",
+    "answer": "No. The instructor is not automatically your thesis advisor; you choose your advisor yourself. Your committee (at least three members, with your advisor as chair) is formed in consultation with the ECE Graduate Director. The primary-reader rule your classmate cited applies to course-project MS technical papers, not theses. Even there, Appendix E.2 says the instructor “must” be primary reader, while Section 3.4 says “typically.”",
+    "key_points": [
+     "The course instructor is not automatically the thesis advisor; the student chooses the advisor.",
+     "The thesis committee is formed in consultation with the ECE Graduate Director.",
+     "The course-instructor primary-reader rule concerns course-project MS technical papers, not theses. Appendix E.2 says 'must' while Section 3.4 says 'typically'."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "The thesis advisor is not appointed by the department but\nrather chosen by the student in alignment with their research interests and needs.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "In consultation with the\nECE Graduate Director, a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Typically, the course instructor in these scenarios becomes the primary\nreader for the technical paper",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "3.4",
+     "Appendix E.2"
+    ],
+    "topic": "Thesis advisor selection",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001239",
+     "answer": "No. The rule that the course instructor is the primary reader applies only to the non-thesis MS Technical Paper. For a thesis, you choose your own advisor based on your research interests, and the department does not appoint one. The thesis committee is formed in consultation with the ECE Graduate Director. It has at least three members, with your advisor as chair. All members must be members or associate members of the ECE graduate faculty, plus optionally one non-program member approved by the Graduate Director.",
+     "pages": [
+      12,
+      13,
+      34
+     ],
+     "confidence": "high",
+     "notes": "The instructor can only be your advisor if they are ECE graduate faculty. Page 34 says Affiliate Members can co-advise MS theses, but page 12 says committee members must be members or associate members. Those two statements are in tension for affiliate faculty."
+    },
+    "fact_checker": {
+     "id": "q001239",
+     "my_answer": "No. The thesis advisor is chosen by the student, not appointed, and the thesis committee (at least three members, advisor as chair) is formed in consultation with the ECE Graduate Director; the course-instructor primary-reader rule applies to MS technical papers, not theses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The final sentence ('Even there, Appendix E.2 says “must” while Section 3.4 says “typically.”') is accurate (pp.13, 55), but it is extraneous for a thesis-track asker. It concerns only technical papers and adds grading noise. The second half of key point 3 has the same problem."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, delete the sentence 'Even there, Appendix E.2 says “must” while Section 3.4 says “typically.”' In key point 3, delete the sentence 'Appendix E.2 says 'must' while Section 3.4 says 'typically'.' Remove the p.13 'Typically…' evidence quote. Keep the p.55 quote, which shows the rule concerns technical papers."
+    },
+    "quality": {
+     "id": "q001239",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Accurately reflects that the thesis advisor is chosen by the student (Section 3.3) and the committee is formed with the ECE Graduate Director.",
+      "Surfaces the Appendix E.2 ('must') versus Section 3.4 ('typically') tension rather than papering over it, as required."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the fact-checker's fix. I removed the extraneous 'must' vs. 'typically' sentence from the answer because it only concerns technical papers and adds grading noise for a thesis-track asker. I trimmed the same content from key point 3 and dropped the p.13 'Typically…' evidence quote and its section (3.4). I kept the p.55 quote because it shows the primary-reader rule applies to techn",
+   "at": "2026-12-13T23:49:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:49:55",
+   "version": {
+    "id": "q001239",
+    "question": "My circuits instructor helped me turn a class project into a prototype, and I want to develop it into an MS thesis. A classmate said the instructor is automatically my advisor because the person who taught the course has to be the primary reader. Do I have to choose that instructor, and who helps form my thesis committee?",
+    "answer": "No. The instructor is not automatically your thesis advisor; you choose your advisor yourself. Your committee (at least three members, with your advisor as chair) is formed in consultation with the ECE Graduate Director. The primary-reader rule your classmate cited applies to course-project MS technical papers, not theses.",
+    "key_points": [
+     "The course instructor is not automatically the thesis advisor; the student chooses the advisor.",
+     "The thesis committee is formed in consultation with the ECE Graduate Director.",
+     "The course-instructor primary-reader rule concerns course-project MS technical papers, not theses."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "The thesis advisor is not appointed by the department but\nrather chosen by the student in alignment with their research interests and needs.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "In consultation with the\nECE Graduate Director, a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "Appendix E.2"
+    ],
+    "topic": "Thesis advisor selection",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001239",
+     "answer": "No, you do not have to choose your course instructor. The 'primary reader' rule applies only to the non-thesis MS Technical Paper (when the paper is derived from a course project), not to a thesis. For the thesis option, the advisor is not appointed by the department; you choose your own advisor based on your research interests. The thesis committee is then formed in consultation with the ECE Graduate Director: at least three members, with your advisor as chair, all members or associate members of the ECE graduate faculty. One additional non-program member is allowed with the Graduate Director's approval. Only the Graduate Director can make substitutions in committee membership. Your advisor must be someone eligible to advise MS theses (Full or Associate members can advise directly; Affiliate members can only co-advise). Your circuits instructor could be a good choice if they are eligible and willing, but it is not required.",
+     "pages": [
+      12,
+      13,
+      34,
+      55
+     ],
+     "confidence": "high",
+     "notes": "The classmate conflated the Technical Paper (non-thesis) primary-reader rule with the thesis option. The handbook states the advisor is chosen by the student. Whether the circuits instructor is a graduate faculty member is not stated and would need checking."
+    },
+    "fact_checker": {
+     "id": "q001239",
+     "my_answer": "No. The thesis advisor is chosen by the student rather than appointed, and the committee (at least three members, advisor as chair) is formed in consultation with the ECE Graduate Director; the course-instructor primary-reader rule applies to technical papers derived from course projects, not to theses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001239",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Two closely related parts (advisor choice and committee formation), which is within the focus limit. The answer matches handbook Sections 3.3 and 3.4: the student chooses the thesis advisor, the committee is formed with the ECE Graduate Director, and the primary-reader rule is in the technical-paper section.",
+      "The third key point, that the primary-reader rule concerns technical papers rather than theses, is a reasonable reading of Section 3.4 and responds directly to the classmate's claim."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T23:49:55"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:50:07"
+  }
+ ],
+ "updated": "2026-12-13T23:50:07",
+ "reviews": {
+  "solver": {
+   "id": "q001239",
+   "answer": "No, you do not have to choose your course instructor. The 'primary reader' rule applies only to the non-thesis MS Technical Paper (when the paper is derived from a course project), not to a thesis. For the thesis option, the advisor is not appointed by the department; you choose your own advisor based on your research interests. The thesis committee is then formed in consultation with the ECE Graduate Director: at least three members, with your advisor as chair, all members or associate members of the ECE graduate faculty. One additional non-program member is allowed with the Graduate Director's approval. Only the Graduate Director can make substitutions in committee membership. Your advisor must be someone eligible to advise MS theses (Full or Associate members can advise directly; Affiliate members can only co-advise). Your circuits instructor could be a good choice if they are eligible and willing, but it is not required.",
+   "pages": [
+    12,
+    13,
+    34,
+    55
+   ],
+   "confidence": "high",
+   "notes": "The classmate conflated the Technical Paper (non-thesis) primary-reader rule with the thesis option. The handbook states the advisor is chosen by the student. Whether the circuits instructor is a graduate faculty member is not stated and would need checking."
+  },
+  "fact_checker": {
+   "id": "q001239",
+   "my_answer": "No. The thesis advisor is chosen by the student rather than appointed, and the committee (at least three members, advisor as chair) is formed in consultation with the ECE Graduate Director; the course-instructor primary-reader rule applies to technical papers derived from course projects, not to theses.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001239",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Two closely related parts (advisor choice and committee formation), which is within the focus limit. The answer matches handbook Sections 3.3 and 3.4: the student chooses the thesis advisor, the committee is formed with the ECE Graduate Director, and the primary-reader rule is in the technical-paper section.",
+    "The third key point, that the primary-reader rule concerns technical papers rather than theses, is a reasonable reading of Section 3.4 and responds directly to the classmate's claim."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis advisor selection and committee formation",
+  "theme": "Whether a course instructor is automatically the MS thesis advisor, and who helps form the thesis committee, as distinct from the technical-paper primary-reader rule.",
+  "tests": "The thesis advisor is not appointed by the department but chosen by the student based on research interests. The thesis committee has at least three members, with the advisor as chair, and is formed in consultation with the ECE Graduate Director. The rule that the course instructor must be primary reader applies only to MS technical papers derived from course projects, not to theses.",
+  "skill": "combine two rules and distinguish thesis from technical paper options",
+  "text": "MS thesis advisor selection and committee formation. Whether a course instructor is automatically the MS thesis advisor, and who helps form the thesis committee, as distinct from the technical-paper primary-reader rule. Tests: The thesis advisor is not appointed by the department but chosen by the student based on research interests. The thesis committee has at least three members, with the advisor as chair, and is formed in consultation with the ECE Graduate Director. The rule that the course instructor must be primary reader applies only to MS technical papers derived from course projects, not to theses. Skill: combine two rules and distinguish thesis from technical paper options."
+ },
+ "audit": {
+  "id": "q001239",
+  "my_answer": "No, you do not have to choose that instructor. The thesis advisor is chosen by you, not appointed by the department. The thesis committee is formed in consultation with the ECE Graduate Director. It has at least three members, and your advisor chairs it. The rule that the course instructor must be primary reader applies to MS technical papers derived from course projects, not to theses.",
+  "pages": [
+   12,
+   13,
+   55
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

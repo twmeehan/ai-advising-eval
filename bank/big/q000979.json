@@ -1,0 +1,292 @@
+{
+ "question": "I failed my first thesis defense, and my committee recommended switching to the non-thesis MS. I've made the switch. My degree plan still counts four three-credit online Rutgers ECE courses from my thesis coursework. There's an online ECE elective that fits my work schedule. Can I keep all four and count this fifth one toward the extra coursework?",
+ "answer": "No. The handbook allows up to four online Rutgers ECE courses, up to 12 credits, toward the MS degree course requirements. That limit covers your MS degree as a whole, so it still applies after you switch to non-thesis. Your four retained online courses already use it, so a fifth cannot count while you keep them.",
+ "key_points": [
+  "The MS limit is four online Rutgers ECE courses, up to 12 credits, toward the MS degree course requirements.",
+  "The limit applies to the MS degree as a whole after the switch, so a fifth online course cannot count while the four are retained."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Up to four online courses offered by Rutgers University’s\nECE department may be counted, comprising up to 12 credits towards the MS degree course requirements.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "If a student fails their final thesis defense examination, they will be allowed one more opportunity to\nrewrite and defend the thesis.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "3.3"
+ ],
+ "topic": "Online Coursework After Switching",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student switching degree options",
+ "id": "q000979",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "ECE online coursework after a thesis-to-non-thesis switch",
+   "theme": "An MS student who has already used four online ECE courses wants to fill the extra coursework needed after switching from thesis to non-thesis with another online ECE course.",
+   "tests": "A switch to non-thesis changes the coursework total and written requirement. The MS online-course cap applies to the degree coursework.",
+   "bank_sim": 0.8197
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student who has already used four online ECE courses wants to fill the extra coursework needed after switching fro",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:33:09",
+   "version": {
+    "id": "q000979",
+    "question": "My thesis committee recommended that I switch to the non-thesis MS after my defense, and I've made the switch. My degree plan still counts four three-credit online Rutgers ECE courses from my thesis coursework. There's an online ECE elective that fits my work schedule. Can I keep all four and count this fifth one toward the extra coursework?",
+    "answer": "No. The MS coursework cap is four online Rutgers ECE courses totaling up to 12 credits. The four courses you are keeping already use that allowance, and switching to non-thesis does not reset it.",
+    "key_points": [
+     "The MS limit is four online Rutgers ECE courses totaling up to 12 credits.",
+     "The same cap applies after the switch, so a fifth course cannot count while the first four are retained."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Up to four online courses offered by Rutgers University’s\nECE department may be counted, comprising up to 12 credits towards the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.3"
+    ],
+    "topic": "Online Coursework After Switching",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student switching degree options"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000979",
+     "answer": "No. The handbook caps online credit at four online Rutgers ECE courses, up to 12 credits, toward the MS course requirements. You can keep your four, but a fifth online ECE course cannot count. Pick an in-person or otherwise eligible course for the extra coursework. Online courses outside ECE and short courses never count.",
+     "pages": [
+      12
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't say anything specific about how the online cap applies after a thesis-to-non-thesis switch, so the general MS cap applies. If one of the four was taken outside ECE, it would not count at all."
+    },
+    "fact_checker": {
+     "id": "q000979",
+     "my_answer": "No. The MS degree counts at most four online Rutgers ECE courses, up to 12 credits, and your four retained three-credit online courses already use that allowance, so a fifth cannot count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000979",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The premise 'after my defense' is inconsistent with Section 3.3, which allows a switch to the non-thesis option only after a failed thesis defense at the committee's recommendation. A student who passed would not normally switch.",
+      "The reference's 'switching does not reset it' is an inference from the per-degree cap rather than an explicit handbook statement, though it is a reasonable reading."
+     ],
+     "verdict": "revise",
+     "fix": "Change the opening to: 'I failed my first thesis defense, and my committee recommended switching to the non-thesis MS. I've made the switch.' Keep the rest of the question as is. Keep the reference answer, but state the cap as a per-degree limit that applies after the switch.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed the premise to a failed first defense followed by the committee-recommended switch, so it matches Section 3.3. Reworded the answer and key point 2 to treat the cap as a limit on the MS degree that still applies after the switch, instead of saying the switch 'does not reset' it. Added the p.13 failed-defense sentence as evidence.",
+   "at": "2026-12-13T19:34:37"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:37:13",
+   "version": {
+    "id": "q000979",
+    "question": "I failed my first thesis defense, and my committee recommended switching to the non-thesis MS. I've made the switch. My degree plan still counts four three-credit online Rutgers ECE courses from my thesis coursework. There's an online ECE elective that fits my work schedule. Can I keep all four and count this fifth one toward the extra coursework?",
+    "answer": "No. The handbook allows up to four online Rutgers ECE courses, up to 12 credits, toward the MS degree course requirements. That limit covers your MS degree as a whole, so it still applies after you switch to non-thesis. Your four retained online courses already use it, so a fifth cannot count while you keep them.",
+    "key_points": [
+     "The MS limit is four online Rutgers ECE courses, up to 12 credits, toward the MS degree course requirements.",
+     "The limit applies to the MS degree as a whole after the switch, so a fifth online course cannot count while the four are retained."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Up to four online courses offered by Rutgers University’s\nECE department may be counted, comprising up to 12 credits towards the MS degree course requirements.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "If a student fails their final thesis defense examination, they will be allowed one more opportunity to\nrewrite and defend the thesis.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.3"
+    ],
+    "topic": "Online Coursework After Switching",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student switching degree options"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000979",
+     "answer": "No. The handbook caps online courses at four Rutgers ECE online courses, up to 12 credits, toward the MS course requirements. You already count four, so a fifth online course cannot count toward the extra coursework. Choose an in-person ECE elective instead. Online courses outside ECE and short courses never count.",
+     "pages": [
+      12,
+      13
+     ],
+     "confidence": "high",
+     "notes": "The handbook states the cap for the MS degree generally and does not say whether it is reset or recounted when a student switches from thesis to non-thesis. I read it as one cap on the whole degree."
+    },
+    "fact_checker": {
+     "id": "q000979",
+     "my_answer": "No. Up to four online Rutgers ECE courses (12 credits) may count toward MS course requirements, so a fifth cannot count while all four are retained.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000979",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer's point that the cap still binds after the switch to non-thesis is a reasonable reading of 'toward the MS degree course requirements' but is an inference. The handbook does not explicitly address degree-option switches."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:37:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:39:34"
+  }
+ ],
+ "updated": "2026-12-13T19:39:34",
+ "reviews": {
+  "solver": {
+   "id": "q000979",
+   "answer": "No. The handbook caps online courses at four Rutgers ECE online courses, up to 12 credits, toward the MS course requirements. You already count four, so a fifth online course cannot count toward the extra coursework. Choose an in-person ECE elective instead. Online courses outside ECE and short courses never count.",
+   "pages": [
+    12,
+    13
+   ],
+   "confidence": "high",
+   "notes": "The handbook states the cap for the MS degree generally and does not say whether it is reset or recounted when a student switches from thesis to non-thesis. I read it as one cap on the whole degree."
+  },
+  "fact_checker": {
+   "id": "q000979",
+   "my_answer": "No. Up to four online Rutgers ECE courses (12 credits) may count toward MS course requirements, so a fifth cannot count while all four are retained.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000979",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer's point that the cap still binds after the switch to non-thesis is a reasonable reading of 'toward the MS degree course requirements' but is an inference. The handbook does not explicitly address degree-option switches."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS online course limit",
+  "theme": "Whether a fifth online Rutgers ECE course can count after switching from thesis to non-thesis MS.",
+  "tests": "At most four online Rutgers ECE courses (up to 12 credits) count toward MS course requirements. The limit applies to the MS degree as a whole, including after switching from thesis to non-thesis after a failed defense.",
+  "skill": "apply a rule to a case",
+  "text": "MS online course limit. Whether a fifth online Rutgers ECE course can count after switching from thesis to non-thesis MS. Tests: At most four online Rutgers ECE courses (up to 12 credits) count toward MS course requirements. The limit applies to the MS degree as a whole, including after switching from thesis to non-thesis after a failed defense. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000979",
+  "my_answer": "No. At most four online Rutgers ECE courses, totaling up to 12 credits, may count toward the MS degree course requirements (p12). The student switched to non-thesis after a failed defense and must now reach 30 credits of coursework (p13). That limit applies to the whole MS degree, and the four retained 3-credit online courses already use all of it, so a fifth online course cannot count.",
+  "pages": [
+   12,
+   13
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

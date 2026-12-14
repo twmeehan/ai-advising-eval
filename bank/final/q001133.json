@@ -1,0 +1,51 @@
+{
+ "id": "q001133",
+ "question": "My Software Engineering MS advisee has scheduled her thesis defense for December. By then she’ll have all her degree credits and enough ECE residency credits. Her undergraduate transcript shows Programming Methodology I but no Programming Methodology II, and she plans to take II in the spring. Can she keep the December defense since the missing course is remedial?",
+ "answer": "No. Software Engineering requires her to complete 332:351 Programming Methodology II because it is missing from her undergraduate transcript. Its exclusion from ECE residency does not waive the requirement, and she must have completed it or be taking it in the semester of her defense.",
+ "key_points": [
+  "332:351 is required because the undergraduate transcript lacks it.",
+  "The remedial course's exclusion from ECE residency does not waive the requirement.",
+  "Taking 332:351 in spring cannot support a defense in the preceding fall."
+ ],
+ "evidence": [
+  {
+   "page": 40,
+   "quote": "if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II"
+  },
+  {
+   "page": 40,
+   "quote": "these remedial courses\ndo not contribute to the ECE residency requirement."
+  },
+  {
+   "page": 12,
+   "quote": "Before\ncompleting the thesis defense, the student must have completed or are completing in the same semester all\nthe credit and coursework requirements listed in Section 3.1 and Section 3.2."
+  },
+  {
+   "page": 11,
+   "quote": "For details on core and elective courses for each specialization area, students should\nrefer to Appendix B — MS Core/Elective Courses by Specialization Area"
+  }
+ ],
+ "sections": [
+  "3.2",
+  "3.3",
+  "Appendix B.6"
+ ],
+ "topic": "Remediation and Thesis Defense",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS thesis advisor",
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS Software Engineering remedial courses and thesis defense timing",
+  "theme": "Whether a missing remedial prerequisite course can be taken after the thesis defense semester.",
+  "tests": "Software Engineering MS students whose undergraduate transcripts lack 332:252 or 332:351 must complete them. Remedial courses do not count toward ECE residency but are still required. Before the thesis defense, the student must have completed or be completing in the same semester all credit and coursework requirements.",
+  "skill": "combine two rules",
+  "text": "MS Software Engineering remedial courses and thesis defense timing. Whether a missing remedial prerequisite course can be taken after the thesis defense semester. Tests: Software Engineering MS students whose undergraduate transcripts lack 332:252 or 332:351 must complete them. Remedial courses do not count toward ECE residency but are still required. Before the thesis defense, the student must have completed or be completing in the same semester all credit and coursework requirements. Skill: combine two rules."
+ },
+ "approved_by": "final_auditor",
+ "added": "2026-12-13T23:46:01"
+}

@@ -1,0 +1,327 @@
+{
+ "question": "I'm advising two PhD students in the same lab. One is preparing for the qualifying exam and the other for the dissertation proposal defense. They want to use a single template with the same written deliverable and the same time budget for the talk. What written document and presentation length should I put on each student's checklist?",
+ "answer": "They can't share one template. For the qualifying exam, assign a written report on the student's independent research and a 45-minute oral presentation. For the proposal defense, assign a written PhD proposal following the SGS dissertation style guidelines and a 50-minute oral presentation.",
+ "key_points": [
+  "The qualifying exam requires a written report on independent research.",
+  "The qualifying exam presentation is 45 minutes.",
+  "The proposal defense requires a written proposal in SGS dissertation style.",
+  "The proposal defense presentation is 50 minutes."
+ ],
+ "evidence": [
+  {
+   "page": 20,
+   "quote": "Students appearing for the qualifying exam are required to prepare a written report and deliver a 45-\nminute oral presentation on their independent research to the PhD Qualifying Examination Committee.",
+   "found_pages": [
+    20
+   ]
+  },
+  {
+   "page": 22,
+   "quote": "should conform to the style guidelines of the Rutgers School of Graduate Studies for PhD\ndissertations",
+   "found_pages": [
+    22
+   ]
+  },
+  {
+   "page": 22,
+   "quote": "The formal defense of the proposal requires a 50-minute oral presentation",
+   "found_pages": [
+    22
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "4.3"
+ ],
+ "topic": "PhD milestone deliverables",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "PhD research advisor",
+ "id": "q000934",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:21",
+ "source": {
+  "idea": {
+   "category": "Competing proposal and qualifying presentation requirements",
+   "theme": "A research advisor preparing two students for oral milestones wants to assign the same presentation template and treat the qualifying report and dissertation proposal as interchangeable documents.",
+   "tests": "The qualifying exam uses a research report and a presentation focused on evaluating research potential. The proposal uses a document in SGS dissertation style with completed work, unresolved questions, and a plan for the remaining research.",
+   "bank_sim": 0.7618
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A research advisor preparing two students for oral milestones wants to assign the same presentation template and treat t",
+   "at": "2026-12-13T19:30:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:32:16",
+   "version": {
+    "id": "q000934",
+    "question": "I'm advising two PhD students in the same lab. One is preparing for the qualifying exam and the other for the dissertation proposal defense. They want to use a single template with the same written deliverable and the same time budget for the talk. What written document and presentation length should I put on each student's checklist?",
+    "answer": "For the qualifying exam, assign a written report on independent research and a 45-minute presentation. For the proposal defense, assign a proposal in SGS dissertation style that covers background and motivation, findings or activities to date, unresolved questions and their significance, the plan for the remaining research, and expected dissertation contributions and findings. The proposal presentation is 50 minutes.",
+    "key_points": [
+     "The qualifying exam requires a written report on independent research.",
+     "The qualifying exam presentation is 45 minutes.",
+     "The proposal requires an SGS dissertation-style document covering background, work to date, unresolved questions, the remaining research plan, and expected contributions and findings.",
+     "The proposal defense presentation is 50 minutes."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "Students appearing for the qualifying exam are required to prepare a written report and deliver a 45-\nminute oral presentation on their independent research to the PhD Qualifying Examination Committee.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "should conform to the style guidelines of the Rutgers School of Graduate Studies for PhD\ndissertations",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "1. Background and motivation\n2. Key findings or activities to date\n3. Essential unresolved questions and their significance\n4. Strategy for the remaining research\n5. Expected primary contributions and findings of the dissertation",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "The formal defense of the proposal requires a 50-minute oral presentation",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "PhD milestone deliverables",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000934",
+     "answer": "The two checklists cannot share one template. The qualifying exam student needs a written report (a research paper, thesis or report) and a 45-minute oral presentation, followed by open Q&A. The proposal defense student needs a written PhD proposal in SGS dissertation style (background, key findings to date, unresolved questions, plan, expected contributions) and a 50-minute oral presentation, followed by open Q&A. The proposal must go to the committee and the Graduate Program Office at least two weeks before the defense, and the scheduling form is due three weeks before.",
+     "pages": [
+      20,
+      21,
+      22,
+      23
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q000934",
+     "my_answer": "The qualifying exam requires a written report and a 45-minute oral presentation on independent research. The proposal defense requires an SGS dissertation-style proposal covering the five listed elements and a 50-minute oral presentation.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000934",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "Key point 3 lists the five proposal content elements, which goes beyond what the question asks (which document and which presentation length).",
+      "The reference answer is about 85 words and includes the content list, exceeding the roughly 80-word limit.",
+      "The two-student, two-deliverable framing with a false 'same template' premise is a useful trap, and the 45-minute and 50-minute figures are correctly supported by Sections 4.2.1 and 4.3."
+     ],
+     "verdict": "revise",
+     "fix": "Trim the reference answer to: 'For the qualifying exam, assign a written report on independent research and a 45-minute oral presentation. For the proposal defense, assign a written proposal in SGS dissertation style and a 50-minute presentation.' Delete key point 3's list of content elements and replace it with 'The proposal is a written document in SGS dissertation style.' Change difficulty to medium.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The question asks only which document and which talk length, so I removed the five-element proposal content list from the answer, key points and evidence. This brings the answer under 80 words. I merged the deliverable and length facts into minimal key points and lowered difficulty to medium, as the reviewer requested.",
+   "at": "2026-12-13T19:33:42"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:17",
+   "version": {
+    "id": "q000934",
+    "question": "I'm advising two PhD students in the same lab. One is preparing for the qualifying exam and the other for the dissertation proposal defense. They want to use a single template with the same written deliverable and the same time budget for the talk. What written document and presentation length should I put on each student's checklist?",
+    "answer": "They can't share one template. For the qualifying exam, assign a written report on the student's independent research and a 45-minute oral presentation. For the proposal defense, assign a written PhD proposal following the SGS dissertation style guidelines and a 50-minute oral presentation.",
+    "key_points": [
+     "The qualifying exam requires a written report on independent research.",
+     "The qualifying exam presentation is 45 minutes.",
+     "The proposal defense requires a written proposal in SGS dissertation style.",
+     "The proposal defense presentation is 50 minutes."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "Students appearing for the qualifying exam are required to prepare a written report and deliver a 45-\nminute oral presentation on their independent research to the PhD Qualifying Examination Committee.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "should conform to the style guidelines of the Rutgers School of Graduate Studies for PhD\ndissertations",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "The formal defense of the proposal requires a 50-minute oral presentation",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "PhD milestone deliverables",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000934",
+     "answer": "The checklists should differ. Qualifying exam student: a written report (or paper or thesis) plus a 45-minute oral presentation on independent research, followed by open-ended Q&A. Proposal defense student: a written PhD proposal formatted to SGS dissertation style guidelines plus a 50-minute oral presentation, followed by open-ended Q&A. The proposal must be distributed to the committee and the Graduate Program Office at least two weeks before the defense.",
+     "pages": [
+      20,
+      21,
+      22,
+      23
+     ],
+     "confidence": "high",
+     "notes": "The handbook stresses that the qualifying exam and the proposal defense are distinct, so a single template does not fit. A conference presentation alone is not acceptable for the qualifying exam. The dissertation defense talk is also 50 minutes, which could cause confusion."
+    },
+    "fact_checker": {
+     "id": "q000934",
+     "my_answer": "Use different checklists: the qualifying-exam student prepares a written report and a 45-minute oral presentation on independent research, and the proposal student prepares a written PhD proposal in SGS dissertation style and a 50-minute oral presentation.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor, not blocking: p.21 says the qualifying-exam application is accompanied by the student's 'research paper, thesis, or report'. This fits with the 'written report' wording on p.20, so the reference is not wrong."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000934",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The two-student framing is slightly contrived, but it is a reasonable advisor question and the two deliverables are clearly separated."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:17"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000934",
+   "answer": "The checklists should differ. Qualifying exam student: a written report (or paper or thesis) plus a 45-minute oral presentation on independent research, followed by open-ended Q&A. Proposal defense student: a written PhD proposal formatted to SGS dissertation style guidelines plus a 50-minute oral presentation, followed by open-ended Q&A. The proposal must be distributed to the committee and the Graduate Program Office at least two weeks before the defense.",
+   "pages": [
+    20,
+    21,
+    22,
+    23
+   ],
+   "confidence": "high",
+   "notes": "The handbook stresses that the qualifying exam and the proposal defense are distinct, so a single template does not fit. A conference presentation alone is not acceptable for the qualifying exam. The dissertation defense talk is also 50 minutes, which could cause confusion."
+  },
+  "fact_checker": {
+   "id": "q000934",
+   "my_answer": "Use different checklists: the qualifying-exam student prepares a written report and a 45-minute oral presentation on independent research, and the proposal student prepares a written PhD proposal in SGS dissertation style and a 50-minute oral presentation.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor, not blocking: p.21 says the qualifying-exam application is accompanied by the student's 'research paper, thesis, or report'. This fits with the 'written report' wording on p.20, so the reference is not wrong."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000934",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "The two-student framing is slightly contrived, but it is a reasonable advisor question and the two deliverables are clearly separated."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam vs proposal defense format",
+  "theme": "Contrasting written deliverable and presentation length for the PhD qualifying exam and the dissertation proposal defense.",
+  "tests": "Qualifying exam: written report on independent research and 45-minute oral presentation. Proposal defense: written proposal conforming to SGS PhD dissertation style guidelines and 50-minute oral presentation.",
+  "skill": "combine two rules",
+  "text": "PhD qualifying exam vs proposal defense format. Contrasting written deliverable and presentation length for the PhD qualifying exam and the dissertation proposal defense. Tests: Qualifying exam: written report on independent research and 45-minute oral presentation. Proposal defense: written proposal conforming to SGS PhD dissertation style guidelines and 50-minute oral presentation. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000934",
+  "my_answer": "The two students cannot share one template. Qualifying exam: a written report and a 45-minute oral presentation on the student's independent research (p.20). Proposal defense: a formal written PhD proposal that follows the SGS style guidelines for PhD dissertations, and a 50-minute oral presentation (p.22).",
+  "pages": [
+   20,
+   21,
+   22
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

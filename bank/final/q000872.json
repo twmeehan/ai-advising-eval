@@ -1,0 +1,80 @@
+{
+ "id": "q000872",
+ "question": "I'm helping an incoming MS student who is deciding between Electronic Devices, Circuits and Systems and Cybersecurity. She wants one set of courses that would meet the standard core and restricted-elective minimums for whichever she ultimately declares. Ignoring the rest of the degree requirements and assuming no substitutions, what's the smallest number of distinct courses, and which courses have to do double duty to reach it?",
+ "answer": "Eight distinct courses. Each checklist requires six courses, and only four courses overlap: 332:574 is an Electronic Devices core and a Cybersecurity restricted elective, while 332:557, 332:558, and 332:565 are Electronic Devices restricted electives and Cybersecurity cores. Use all four and add two Electronic Devices cores and two Cybersecurity restricted electives.",
+ "key_points": [
+  "The minimum is eight distinct courses.",
+  "332:574 counts as an Electronic Devices core and a Cybersecurity restricted elective.",
+  "332:557, 332:558, and 332:565 each count as an Electronic Devices restricted elective and a Cybersecurity core.",
+  "These four courses are the only overlap between the two checklists."
+ ],
+ "evidence": [
+  {
+   "page": 41,
+   "quote": "Students pursuing the MS degree with a specialization in Electronic Devices, Circuits and Systems are\nrequired to take at least 3 Core courses and 3 Restricted Elective courses from the subsequent lists."
+  },
+  {
+   "page": 42,
+   "quote": "CORE COURSES\n• 332:574 Computer Aided Digital VLSI Design\n• 332:578 Deep Submicron VLSI Design\n• 332:580 Electric Waves and Radiation\n• 332:581 Introduction to Solid State Electronics\n• 332:583 Semiconductor Devices I\n• 332:586 Biosensing and Bioelectronics"
+  },
+  {
+   "page": 42,
+   "quote": "• 332:587 Transistor Circuit Design\n• 332:588 Integrated Transistor Circuit Design\n• 332:599 Advanced Topics in Solid State Electronics: Semiconductors for AI\n• 332:599 Advanced Topics in Solid State Electronics: Microelectronic Processing"
+  },
+  {
+   "page": 42,
+   "quote": "RESTRICTED ELECTIVE COURSES\n• 332:557 Quantum Computing and Communication Algorithms\n• 332:558 Quantum Computing and Information Systems\n• 332:565 Hardware and Systems Security\n• 332:575 VLSI Array Processors\n• 332:589 RF Integrated Circuit Design\n• 332:591 Opto-Electronics I\n• 332:594 Solar Cells"
+  },
+  {
+   "page": 42,
+   "quote": "• 332:598 Biomedical Technologies: Design and Development\n• 332:599 Advanced Topics in Solid-State Electronics\n• 635:503 Theory of Solid-State Materials\n• 642:527 Methods of Applied Mathematics I\n• 642:528 Methods of Applied Mathematics II\n• 750:501 Quantum Mechanics I\n• 750:601 Solid State Physics I"
+  },
+  {
+   "page": 42,
+   "quote": "Students pursuing the MS degree with a specialization in Cybersecurity are required to take at least 3 Core\ncourses and 3 Restricted Elective courses from the subsequent lists."
+  },
+  {
+   "page": 42,
+   "quote": "CORE COURSES\n• 332:507 Security Engineering\n• 332:542 Information Theory and Coding\n• 332:548 Error Control Coding\n• 332:549 Detection and Estimation Theory\n• 332:557 Quantum Computing and Communications Algorithms\n• 332:558 Quantum Computing and Information Systems\n• 332:565 Hardware and System Security"
+  },
+  {
+   "page": 43,
+   "quote": "• 332:579 Advanced Topics in CE: Adversarial Machine Learning\n• 198:544 Computer Security\n• 198:546 Computer System Security"
+  },
+  {
+   "page": 43,
+   "quote": "RESTRICTED ELECTIVE COURSES\n• 332:501 System Analysis\n• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers\n• 332:516 Cloud Computing and Big Data\n• 332:518 Mobile Embedded Systems and On-Device AI\n• 332:530 Introduction to Deep Learning"
+  },
+  {
+   "page": 43,
+   "quote": "• 332:541 Stochastic Signal and Systems\n• 332:543 Communication Networks I\n• 322:561 Machine Vision\n• 332:563 Computer Architecture I\n• 332:566 Introduction to Parallel and Distributed Computing\n• 332:567 Software Engineering I\n• 332:569 Database System Engineering\n• 332:574 Computer Aided Digital VLSI Design"
+  },
+  {
+   "page": 43,
+   "quote": "• 198:515 Programming Languages and Compilers I\n• 198:518 Operating Systems Design\n• 198:530 Principles of Artificial Intelligence\n• 198:547 The Security and Dependability of Distributed Systems"
+  }
+ ],
+ "sections": [
+  "Appendix B.7",
+  "Appendix B.8"
+ ],
+ "topic": "Overlapping MS course plans",
+ "question_type": "numeric",
+ "difficulty": "hard",
+ "persona": "faculty advisor",
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Specialization course lists: Electronic Devices vs Cybersecurity",
+  "theme": "Finding the minimum distinct courses satisfying core and restricted elective minimums for both specializations via overlapping courses.",
+  "tests": "Each specialization requires 3 core and 3 restricted electives. Overlap: 332:574 (ED core, Cybersecurity restricted elective); 332:557, 332:558, 332:565 (ED restricted elective, Cybersecurity core). Four overlap courses, so 12-4 = 8 distinct courses.",
+  "skill": "count credits",
+  "text": "Specialization course lists: Electronic Devices vs Cybersecurity. Finding the minimum distinct courses satisfying core and restricted elective minimums for both specializations via overlapping courses. Tests: Each specialization requires 3 core and 3 restricted electives. Overlap: 332:574 (ED core, Cybersecurity restricted elective); 332:557, 332:558, 332:565 (ED restricted elective, Cybersecurity core). Four overlap courses, so 12-4 = 8 distinct courses. Skill: count credits."
+ },
+ "approved_by": "final_auditor",
+ "added": "2026-12-13T19:31:31"
+}

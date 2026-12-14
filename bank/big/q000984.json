@@ -1,0 +1,215 @@
+{
+ "question": "I'm auditing a non-thesis MS student's degree plan. They already have 3 approved credits of Rutgers Special Problems applied to the degree. They have room for two more general electives and want to use a second, approved 3-credit Rutgers Special Problems course with an A and a 3-credit independent study with an A from their previous university. They meet the Rutgers transfer threshold, and the external course is recent and relevant. How many degree credits can these two courses add?",
+ "answer": "They can add 3 degree credits. The second Rutgers Special Problems course is letter-graded and brings the student to the 6-credit MS cap for Special Problems. The external independent study contributes zero because independent study credits are excluded from transfer regardless of the A.",
+ "key_points": [
+  "The second Rutgers Special Problems course can add 3 degree credits.",
+  "The MS cap for Special Problems is 6 credits.",
+  "The external independent study contributes zero transfer credits."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Additionally, research credits, lab\ncredits, independent study credits, and other such by-arrangement credits are non-transferable.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Upon course completion, students will be\nassigned a standard letter grade.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "A maximum of 6 credits from Special Problems can be applied to the Master’s degree",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "7",
+  "12.4"
+ ],
+ "topic": "Special Problems credit audit",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q000984",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Special Problems letter grades and transfer eligibility",
+   "theme": "An MS student with an A in an independent study at another university and an A in a Rutgers Special Problems course wants to distinguish what each course can contribute to the degree.",
+   "tests": "External independent study is excluded from transfer, while Rutgers Special Problems is letter-graded and its credits may be applied subject to the degree cap.",
+   "bank_sim": 0.821
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student with an A in an independent study at another university and an A in a Rutgers Special Problems course want",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:33:09",
+   "version": {
+    "id": "q000984",
+    "question": "I'm auditing a non-thesis MS student's degree plan. They already have 3 approved credits of Rutgers Special Problems applied to the degree. They have room for two more general electives and want to use a second, approved 3-credit Rutgers Special Problems course with an A and a 3-credit independent study with an A from their previous university. They meet the Rutgers transfer threshold, and the external course is recent and relevant. How many degree credits can these two courses add?",
+    "answer": "They can add 3 degree credits. The second Rutgers Special Problems course is letter-graded and brings the student to the 6-credit MS cap for Special Problems. The external independent study contributes zero because independent study credits are excluded from transfer regardless of the A.",
+    "key_points": [
+     "The second Rutgers Special Problems course can add 3 degree credits.",
+     "The MS cap for Special Problems is 6 credits.",
+     "The external independent study contributes zero transfer credits."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Additionally, research credits, lab\ncredits, independent study credits, and other such by-arrangement credits are non-transferable.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Upon course completion, students will be\nassigned a standard letter grade.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "A maximum of 6 credits from Special Problems can be applied to the Master’s degree",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "12.4"
+    ],
+    "topic": "Special Problems credit audit",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000984",
+     "answer": "3 credits. A Master's student can apply at most 6 credits of Special Problems, and this student already has 3, so the second approved 3-credit Special Problems course fits and brings the total to 6. The external independent study adds 0 credits, because independent-study and other by-arrangement credits are non-transferable. So the two courses together add 3 degree credits.",
+     "pages": [
+      32,
+      26
+     ],
+     "confidence": "high",
+     "notes": "Assumes the 3 existing credits and the new course are all Special Problems (601/602) with the same 6-credit cap. If internship credits taken under 601/602 also exist, the handbook doesn't clearly say how they interact with the cap."
+    },
+    "fact_checker": {
+     "id": "q000984",
+     "my_answer": "3 credits. The second Rutgers Special Problems course brings the student to the 6-credit MS Special Problems cap (p.32), and the external independent study is non-transferable (p.26).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000984",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The task is a credit count bounded by the 6-credit Special Problems cap and the external independent study exclusion, so it is mainly a numeric/arithmetic item rather than a multi-source lookup. Labeling it multi_hop understates the counting task."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:33:09"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000984",
+   "answer": "3 credits. A Master's student can apply at most 6 credits of Special Problems, and this student already has 3, so the second approved 3-credit Special Problems course fits and brings the total to 6. The external independent study adds 0 credits, because independent-study and other by-arrangement credits are non-transferable. So the two courses together add 3 degree credits.",
+   "pages": [
+    32,
+    26
+   ],
+   "confidence": "high",
+   "notes": "Assumes the 3 existing credits and the new course are all Special Problems (601/602) with the same 6-credit cap. If internship credits taken under 601/602 also exist, the handbook doesn't clearly say how they interact with the cap."
+  },
+  "fact_checker": {
+   "id": "q000984",
+   "my_answer": "3 credits. The second Rutgers Special Problems course brings the student to the 6-credit MS Special Problems cap (p.32), and the external independent study is non-transferable (p.26).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000984",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The task is a credit count bounded by the 6-credit Special Problems cap and the external independent study exclusion, so it is mainly a numeric/arithmetic item rather than a multi-source lookup. Labeling it multi_hop understates the counting task."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Special Problems credits and transfer credit exclusions (non-thesis MS)",
+  "theme": "Computing how many degree credits can be added from a second Special Problems course and an external independent study.",
+  "tests": "Maximum of 6 Special Problems credits can apply to the Master's degree; Special Problems are letter-graded; independent study, research, lab and by-arrangement credits are non-transferable; so 3 credits are added.",
+  "skill": "count credits, combine two rules",
+  "text": "Special Problems credits and transfer credit exclusions (non-thesis MS). Computing how many degree credits can be added from a second Special Problems course and an external independent study. Tests: Maximum of 6 Special Problems credits can apply to the Master's degree; Special Problems are letter-graded; independent study, research, lab and by-arrangement credits are non-transferable; so 3 credits are added. Skill: count credits, combine two rules."
+ },
+ "audit": {
+  "id": "q000984",
+  "my_answer": "3 credits. The second Rutgers Special Problems course brings the total to 6, which is the MS maximum for Special Problems, so all 3 credits count. The external independent study is non-transferable no matter the grade, recency or relevance, so it adds 0.",
+  "pages": [
+   26,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

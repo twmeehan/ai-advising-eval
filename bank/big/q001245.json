@@ -1,0 +1,334 @@
+{
+ "question": "I’m in the non-thesis ECE MS and am adapting my individual project from a graduate course into my technical paper. The professor who taught that course is based in Computer Science but is a full member of the ECE Graduate Faculty, and has agreed to advise me on the paper. Does being in the CS department keep them from serving as my primary reader?",
+ "answer": "No. When a technical paper is derived from a course project, that course's instructor must serve as the primary reader. All readers must be ECE graduate faculty members, and the ECE Graduate Faculty includes members from other departments. Your professor is a full member, so their CS appointment doesn't disqualify them.",
+ "key_points": [
+  "For a paper derived from a course project, the course instructor must serve as primary reader.",
+  "The paper must be approved by three ECE graduate faculty members.",
+  "The ECE Graduate Faculty can include members from other departments, so a CS-based full member qualifies."
+ ],
+ "evidence": [
+  {
+   "page": 55,
+   "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+   "found_pages": [
+    55
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 34,
+   "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+   "found_pages": [
+    34
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (MS without Thesis)",
+  "Appendix A.1",
+  "Appendix E.2"
+ ],
+ "topic": "Technical paper primary reader",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q001245",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:44:06",
+ "source": {
+  "idea": {
+   "category": "Technical paper and a graduate course outside ECE",
+   "theme": "A student whose ECE-related technical paper grows out of a Computer Science course project wants to use its instructor as primary reader because the instructor also holds an ECE Graduate Faculty appointment.",
+   "tests": "The ECE subject-matter requirement, the distinction between recommended project sources and reader eligibility, and the course instructor's role as primary reader.",
+   "bank_sim": 0.8368
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student whose ECE-related technical paper grows out of a Computer Science course project wants to use its instructor a",
+   "at": "2026-12-13T23:44:06"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:46:56",
+   "version": {
+    "id": "q001245",
+    "question": "I’m in the non-thesis ECE MS and want to adapt my individual project on embedded sensor networks from a graduate Computer Science course into my technical paper. The professor who supervised the project is based in CS, is a full member of the ECE Graduate Faculty, and has agreed to advise me on the paper. Does the CS course number disqualify the project or the professor as my primary reader?",
+    "answer": "No. The paper must address an ECE-related topic, and an ECE graduate course project is a recommended starting point. For a course-project paper, the instructor serves as primary reader, and your professor’s ECE Graduate Faculty membership meets the reader eligibility requirement.",
+    "key_points": [
+     "The paper topic must be related to ECE.",
+     "An ECE graduate course project is recommended, so the CS course number does not disqualify the project.",
+     "The project’s course instructor must serve as primary reader.",
+     "The instructor qualifies as a reader through ECE Graduate Faculty membership."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "The MS Technical Paper is a technical essay on a topic related to ECE, which is intended to evaluate the\nstudent’s technical communication skills.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "The Graduate Program strongly advises students to address this technical paper requirement through\na course project in an ECE graduate course.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (MS without Thesis)",
+     "Appendix A.1",
+     "Appendix E.1",
+     "Appendix E.2"
+    ],
+    "topic": "Outside-department paper projects",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001245",
+     "answer": "No, the course number does not disqualify the project, and the professor can be your primary reader. The technical paper can build on course term papers or projects, and the handbook does not require the course to be in ECE. Approval needs three ECE graduate faculty members including your advisor. Because your supervising professor is a full member of the ECE Graduate Faculty, they can serve as primary reader. You then recruit two more ECE graduate faculty readers once the primary reader approves. Consult the instructor on what must be added to adapt the project.",
+     "pages": [
+      13,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "Appendix E 'strongly advises' using a project from an ECE graduate course. That is a recommendation, not a prohibition, and it creates some tension with the CS course here. Section 3.4 does not limit the source to ECE courses."
+    },
+    "fact_checker": {
+     "id": "q001245",
+     "my_answer": "No: the paper only has to be on an ECE-related topic. Using an ECE graduate course project is strongly advised (Appendix E) but not required, and Section 3.4 allows course projects generally. The CS professor was the project's instructor and is a full ECE Graduate Faculty member, so they can serve as primary reader.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer and key point 2 ('An ECE graduate course project is recommended, so the CS course number does not disqualify the project') present the ECE-course recommendation as if it were the reason the CS project is acceptable. That is a non-sequitur. The handbook point is that Appendix E only 'strongly advises' an ECE graduate course (p.55), while Section 3.4 recommends building on 'course term papers, course projects' without limiting them to ECE courses (p.13)."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Appendix E's 'strongly advises... a course project in an ECE graduate course' (p.55) is in mild tension with this scenario. The answer should say explicitly that this is advice, not a requirement."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'No. The paper must be on an ECE-related topic. Appendix E strongly advises using an ECE graduate course project, but this is a recommendation, not a requirement; Section 3.4 allows building on course projects generally. For a course-project paper, the instructor must serve as primary reader, and your professor qualifies as a full ECE Graduate Faculty member.' Replace key point 2 with: 'Using an ECE graduate course project is strongly advised but not required, so the CS course number does not disqualify the project.' Add the p.13 evidence quote: 'One recommended strategy for producing a successful technical paper is to build upon work from course term papers, course projects, or research derived from Special Problems courses'."
+    },
+    "quality": {
+     "id": "q001245",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook says the technical paper should be on an ECE-related topic and strongly advises an ECE graduate course project. It does not say whether a CS course project is acceptable. The reference answer's 'No, the CS course number does not disqualify the project' is an inference the handbook does not state.",
+      "The primary-reader rule (the course instructor) and the reader-eligibility rule (ECE Graduate Faculty membership) are both correctly grounded in Sections 3.4 and Appendix E.",
+      "The item bundles two questions (project eligibility and reader eligibility), and the 'embedded sensor networks' topic's ECE relevance is not established."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the primary-reader question, which the handbook answers directly, and remove the claim that a CS course project is acceptable. Revised reference answer: the paper must address an ECE-related topic; the handbook strongly advises an ECE graduate course project and says nothing explicit about non-ECE course projects; when a paper comes from a course project, the course instructor is the primary reader; and two more readers must be ECE Graduate Faculty members. Key points should match this. Either delete the CS-course clause from the question or have the answer advise the student to confirm eligibility with the ECE Graduate Director."
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers objected to the claim that a CS-course project is acceptable. The handbook only 'strongly advises' an ECE graduate course project and never says whether a non-ECE course project qualifies. I narrowed the question to reader eligibility, which the handbook answers directly. I removed the project-eligibility clause, the related key points, and the p.55 'strongly advises' evide",
+   "at": "2026-12-13T23:47:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:49:17",
+   "version": {
+    "id": "q001245",
+    "question": "I’m in the non-thesis ECE MS and am adapting my individual project from a graduate course into my technical paper. The professor who taught that course is based in Computer Science but is a full member of the ECE Graduate Faculty, and has agreed to advise me on the paper. Does being in the CS department keep them from serving as my primary reader?",
+    "answer": "No. When a technical paper is derived from a course project, that course's instructor must serve as the primary reader. All readers must be ECE graduate faculty members, and the ECE Graduate Faculty includes members from other departments. Your professor is a full member, so their CS appointment doesn't disqualify them.",
+    "key_points": [
+     "For a paper derived from a course project, the course instructor must serve as primary reader.",
+     "The paper must be approved by three ECE graduate faculty members.",
+     "The ECE Graduate Faculty can include members from other departments, so a CS-based full member qualifies."
+    ],
+    "evidence": [
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (MS without Thesis)",
+     "Appendix A.1",
+     "Appendix E.2"
+    ],
+    "topic": "Technical paper primary reader",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001245",
+     "answer": "No. The handbook requires the technical paper to be approved by three ECE Graduate Faculty members, including the student's advisor, and it does not require a primary reader to have a primary appointment in ECE. A CS-based professor who is a full member of the ECE Graduate Faculty therefore qualifies. Since they taught the course the project came from, they would normally be the primary reader. You still need two more ECE graduate faculty readers, who review after the primary reader approves. All three must sign off before the MS graduation paperwork deadlines, and you get two attempts to pass the evaluation.",
+     "pages": [
+      11,
+      13,
+      34,
+      55
+     ],
+     "confidence": "high",
+     "notes": "The handbook never states that the primary reader must have an ECE primary appointment. The only requirement is membership in the ECE Graduate Faculty (Appendix A.1). Section 3.4 refers to the primary reader as 'the course instructor' and also mentions 'the student's advisor' as one of the three approvers. It does not explicitly say whether the advisor and the primary reader are the same person, but here the same professor fills both roles. The handbook does not say whether Associate or Affiliate members can serve as readers for the technical paper. This case is not affected because the professor is a full member. Also, section number 3.4 is used twice in the handbook (MS without Thesis, and BS/MS provisions). The relevant one is 'MS without Thesis'."
+    },
+    "fact_checker": {
+     "id": "q001245",
+     "my_answer": "No: the course instructor must be the primary reader, readers need only be ECE Graduate Faculty members, and that faculty includes members from other departments, so a CS-based full member qualifies.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001245",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Requires combining Appendix E.2 (course instructor must be primary reader) with Appendix A.1 (faculty from other departments can be ECE graduate faculty). This could also be labeled multi_hop, but scenario fits the concrete verdict-seeking framing.",
+      "The question frames the answer clearly and is not leading in a problematic way."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:49:17"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:49:55"
+  }
+ ],
+ "updated": "2026-12-13T23:49:55",
+ "reviews": {
+  "solver": {
+   "id": "q001245",
+   "answer": "No. The handbook requires the technical paper to be approved by three ECE Graduate Faculty members, including the student's advisor, and it does not require a primary reader to have a primary appointment in ECE. A CS-based professor who is a full member of the ECE Graduate Faculty therefore qualifies. Since they taught the course the project came from, they would normally be the primary reader. You still need two more ECE graduate faculty readers, who review after the primary reader approves. All three must sign off before the MS graduation paperwork deadlines, and you get two attempts to pass the evaluation.",
+   "pages": [
+    11,
+    13,
+    34,
+    55
+   ],
+   "confidence": "high",
+   "notes": "The handbook never states that the primary reader must have an ECE primary appointment. The only requirement is membership in the ECE Graduate Faculty (Appendix A.1). Section 3.4 refers to the primary reader as 'the course instructor' and also mentions 'the student's advisor' as one of the three approvers. It does not explicitly say whether the advisor and the primary reader are the same person, but here the same professor fills both roles. The handbook does not say whether Associate or Affiliate members can serve as readers for the technical paper. This case is not affected because the professor is a full member. Also, section number 3.4 is used twice in the handbook (MS without Thesis, and BS/MS provisions). The relevant one is 'MS without Thesis'."
+  },
+  "fact_checker": {
+   "id": "q001245",
+   "my_answer": "No: the course instructor must be the primary reader, readers need only be ECE Graduate Faculty members, and that faculty includes members from other departments, so a CS-based full member qualifies.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001245",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Requires combining Appendix E.2 (course instructor must be primary reader) with Appendix A.1 (faculty from other departments can be ECE graduate faculty). This could also be labeled multi_hop, but scenario fits the concrete verdict-seeking framing.",
+    "The question frames the answer clearly and is not leading in a problematic way."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "Non-thesis MS technical paper readers",
+  "theme": "Whether a CS-based ECE Graduate Faculty member can serve as primary reader for a technical paper derived from their course project.",
+  "tests": "A paper derived from a course project must have the course instructor as primary reader; paper requires approval by three ECE graduate faculty including the advisor; ECE Graduate Faculty includes members from other departments.",
+  "skill": "combine rules to a case",
+  "text": "Non-thesis MS technical paper readers. Whether a CS-based ECE Graduate Faculty member can serve as primary reader for a technical paper derived from their course project. Tests: A paper derived from a course project must have the course instructor as primary reader; paper requires approval by three ECE graduate faculty including the advisor; ECE Graduate Faculty includes members from other departments. Skill: combine rules to a case."
+ },
+ "audit": {
+  "id": "q001245",
+  "my_answer": "No. A technical paper derived from a course project must have that course's instructor as primary reader. The paper needs approval from three ECE graduate faculty members, including the advisor. ECE Graduate Faculty explicitly includes members from other departments. A CS-based full member of the ECE Graduate Faculty therefore qualifies. Unlike the PhD dissertation committee, the technical paper has no core-ECE-faculty requirement.",
+  "pages": [
+   11,
+   13,
+   34,
+   55
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

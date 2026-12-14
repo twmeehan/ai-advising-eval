@@ -1,0 +1,297 @@
+{
+ "question": "I passed my PhD qualifying exam and filed my candidacy paperwork, finished all my coursework, and defended my proposal before taking a semester away. I missed exactly one semester of registration. I'm coming back to finish my dissertation. Which application do I need to submit to return, and what is the minimum research registration I need each semester?",
+ "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval. This applies to students who missed one or two semesters of registration. As a post-qualifying PhD student, you are not eligible for Matriculation Continued status. You must register for at least one research credit each semester until you complete your degree.",
+ "key_points": [
+  "The student must submit an Application for Readmission to the ECE Graduate Program Office for approval.",
+  "Post-qualifying PhD students must register for at least one research credit each semester until degree completion."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.1",
+  "12.2"
+ ],
+ "topic": "Readmission and research registration",
+ "question_type": "procedural",
+ "difficulty": "medium",
+ "persona": "returning PhD candidate",
+ "id": "q000907",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Readmission and PhD milestone completion",
+   "theme": "A post-qualifying student misses one semester of registration after finishing coursework and wants to return at the dissertation-defense stage.",
+   "tests": "A one-semester registration lapse requires an approved Application for Readmission. Post-qualifying students must register for at least one research credit each semester until degree completion, and defense scheduling and dissertation submission have separate advance deadlines.",
+   "bank_sim": 0.8168
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A post-qualifying student misses one semester of registration after finishing coursework and wants to return at the diss",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:30:00",
+   "version": {
+    "id": "q000907",
+    "question": "I passed my PhD qualifying exam and filed my candidacy paperwork, finished all my coursework, and defended my proposal before taking a semester away. I missed exactly one semester of registration. I'm coming back to defend my dissertation. Which application do I need to return, what is the minimum research registration, and can I send the complete dissertation a week after I send the defense scheduling form if I file that form exactly three weeks before the defense?",
+    "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval and register for at least one research credit each semester until you complete the degree. Send the PhD Dissertation Defense Scheduling Application to the office and deliver the complete dissertation to both the committee and the office at least three weeks before the defense. Sending the dissertation a week after that filing would be too late.",
+    "key_points": [
+     "The Application for Readmission goes to the ECE Graduate Program Office for approval.",
+     "Post-qualifying students must register for at least one research credit each semester until degree completion.",
+     "The PhD Dissertation Defense Scheduling Application reaches the Graduate Program Office at least three weeks before the defense.",
+     "The complete dissertation reaches both the committee and the Graduate Program Office at least three weeks before the defense."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "must be submitted to both the\nPhD Dissertation Committee and the ECE Graduate Program Office at least three weeks in advance of the\ndefense date.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "“PhD Dissertation Defense\nScheduling Application” form available on the ECE Graduate Forms and Information page and send it to\nthe Graduate Program Office at least three weeks in advance of the dissertation defense date.",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "12.1",
+     "12.2",
+     "4.4.2"
+    ],
+    "topic": "Readmission before dissertation defense",
+    "question_type": "procedural",
+    "difficulty": "hard",
+    "persona": "returning PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000907",
+     "answer": "Return the Application for Readmission (you missed one or two semesters), submitted to the ECE Graduate Program Office for approval. Registration is a minimum of one research credit each semester until the degree is complete. Post-qualifying PhD students cannot use Matriculation Continued. No, you cannot send the dissertation a week after the scheduling form. The complete SGS-formatted dissertation must go to the committee and the ECE Graduate Program Office at least three weeks before the defense, the same lead time as the scheduling form. Sending it a week later would leave only two weeks and would not meet the requirement. The defense must also be publicly announced at least one week ahead.",
+     "pages": [
+      32,
+      24,
+      25
+     ],
+     "confidence": "high",
+     "notes": "The premise conflicts with the handbook: post-qualifying PhD students must register for at least one research credit every semester, so a skipped semester is itself irregular. The handbook does not say how that gap is handled. The two-week proposal-distribution rule is for the proposal defense, not the dissertation."
+    },
+    "fact_checker": {
+     "id": "q000907",
+     "my_answer": "Submit an Application for Readmission to the ECE Graduate Program Office, then register for at least one research credit every semester until you finish; the complete dissertation must reach the committee and the office at least three weeks before the defense, so sending it a week after a form filed exactly three weeks out (two weeks before the defense) is too late.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The premise (a post-qualifying student skipping a semester) conflicts with the p.32 rule that post-qualifying students must register every semester. However, the p.32 readmission rule covers any student who missed one or two semesters, and the question states the gap as fact. The answer is not misleading, and no change is needed."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000907",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Bundles three sub-questions (which application, minimum registration, and whether the dissertation can arrive a week after the scheduling form), which exceeds the two-part limit.",
+      "The dissertation-timing sub-question is a scenario check layered onto a procedural question, so the item tests more than one skill at once.",
+      "Substantive handbook content is correct: Application for Readmission for a one-to-two-semester gap (Sec. 12.2), one research credit per semester for post-qualifying PhD students (Sec. 12.1), and the three-week lead time for both the scheduling form and the dissertation (Sec. 4.4.2)."
+     ],
+     "verdict": "revise",
+     "fix": "Keep two closely related parts. Drop the dissertation-timing sub-question, or drop the registration sub-question, so that the question asks only about the readmission application and the minimum registration, or only about the scheduling form and dissertation deadline. Adjust the reference answer and key_points to match whichever parts remain.",
+     "question_type": "procedural",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the dissertation-timing sub-question, leaving two related parts: which application to return and the minimum research registration. Trimmed the answer, key points, evidence and sections (dropped 4.4.2) to match. Re-checked against Sec. 12.1 and 12.2.",
+   "at": "2026-12-13T19:30:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:33:37",
+   "version": {
+    "id": "q000907",
+    "question": "I passed my PhD qualifying exam and filed my candidacy paperwork, finished all my coursework, and defended my proposal before taking a semester away. I missed exactly one semester of registration. I'm coming back to finish my dissertation. Which application do I need to submit to return, and what is the minimum research registration I need each semester?",
+    "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval. This applies to students who missed one or two semesters of registration. As a post-qualifying PhD student, you are not eligible for Matriculation Continued status. You must register for at least one research credit each semester until you complete your degree.",
+    "key_points": [
+     "The student must submit an Application for Readmission to the ECE Graduate Program Office for approval.",
+     "Post-qualifying PhD students must register for at least one research credit each semester until degree completion."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.1",
+     "12.2"
+    ],
+    "topic": "Readmission and research registration",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "returning PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000907",
+     "answer": "Submit an Application for Readmission to the ECE Graduate Program Office. You missed only one semester, so you are still eligible to return this way (students who miss more than two semesters must instead file a new application through the Graduate Admissions Office). As a post-qualifying PhD student you must register for at least one research credit each semester until you finish the degree (research is 16:332:701/702). Matriculation Continued status is not available to post-qualifying students.",
+     "pages": [
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'one or two semesters' missed qualifies for readmission through the ECE office. It does not name the research course, but 701/702 are the research codes elsewhere (pp. 18, 28)."
+    },
+    "fact_checker": {
+     "id": "q000907",
+     "my_answer": "Submit an Application for Readmission to the ECE Graduate Program Office, which covers students who missed one or two semesters; as a post-qualifying PhD student you must then register for at least one research credit each semester until you finish the degree.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000907",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Combines two closely related asks (which application, and minimum research registration), which is acceptable. Reference answer adds a non-readmission point about Matriculation Continued that is not in key_points; harmless but not required."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:33:37"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000907",
+   "answer": "Submit an Application for Readmission to the ECE Graduate Program Office. You missed only one semester, so you are still eligible to return this way (students who miss more than two semesters must instead file a new application through the Graduate Admissions Office). As a post-qualifying PhD student you must register for at least one research credit each semester until you finish the degree (research is 16:332:701/702). Matriculation Continued status is not available to post-qualifying students.",
+   "pages": [
+    32
+   ],
+   "confidence": "high",
+   "notes": "The handbook says 'one or two semesters' missed qualifies for readmission through the ECE office. It does not name the research course, but 701/702 are the research codes elsewhere (pp. 18, 28)."
+  },
+  "fact_checker": {
+   "id": "q000907",
+   "my_answer": "Submit an Application for Readmission to the ECE Graduate Program Office, which covers students who missed one or two semesters; as a post-qualifying PhD student you must then register for at least one research credit each semester until you finish the degree.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000907",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Combines two closely related asks (which application, and minimum research registration), which is acceptable. Reference answer adds a non-readmission point about Matriculation Continued that is not in key_points; harmless but not required."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "procedural",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Readmission and continuous registration for PhD",
+  "theme": "Procedure for a post-qualifying PhD student returning after missing one semester and the minimum registration afterwards.",
+  "tests": "Students missing one or two semesters file an Application for Readmission with the ECE Graduate Program Office; post-qualifying PhD students are not eligible for Matriculation Continued and must register for at least one research credit each semester until completion.",
+  "skill": "combine two rules",
+  "text": "Readmission and continuous registration for PhD. Procedure for a post-qualifying PhD student returning after missing one semester and the minimum registration afterwards. Tests: Students missing one or two semesters file an Application for Readmission with the ECE Graduate Program Office; post-qualifying PhD students are not eligible for Matriculation Continued and must register for at least one research credit each semester until completion. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000907",
+  "my_answer": "You missed one semester of registration, so you complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval. As a post-qualifying PhD student you are not eligible for Matriculation Continued status. You must register for at least 1 research credit every semester until you finish the degree.",
+  "pages": [
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

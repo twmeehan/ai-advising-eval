@@ -1,0 +1,403 @@
+{
+ "question": "I'm a Communications MS student thinking about adding the Machine Learning certificate. Of its four required courses, how many must come from List A, and how many can come from List B?",
+ "answer": "At least two of the four courses must come from List A, and no more than two can come from List B.",
+ "key_points": [
+  "At least two courses must come from List A.",
+  "At most two courses may come from List B."
+ ],
+ "evidence": [
+  {
+   "page": 53,
+   "quote": "The coursework for the machine learning certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+   "found_pages": [
+    53
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "• Machine Learning: 12 credits (equivalent to 4 courses)",
+   "found_pages": [
+    25
+   ]
+  }
+ ],
+ "sections": [
+  "5",
+  "Appendix D.2"
+ ],
+ "topic": "ML certificate list rules",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "Communications MS student",
+ "id": "q001092",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Communications MS and Machine Learning certificate",
+   "theme": "The minimum number of courses outside the Communications core list needed to finish the Machine Learning certificate while keeping every usable Communications core.",
+   "tests": "Compare Communications MS cores with both Machine Learning certificate lists and apply the certificate's four-course total and List A minimum.",
+   "bank_sim": 0.8091
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: The minimum number of courses outside the Communications core list needed to finish the Machine Learning certificate whi",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:39:40",
+   "version": {
+    "id": "q001092",
+    "question": "I’m planning a Communications MS and putting together a four-course Machine Learning certificate shortlist. For this planning exercise, I’m just comparing the lists. If I include every Communications core that appears on either certificate list, what’s the fewest courses I need from outside the Communications core list, and does either of those additional courses have to be from certificate List A?",
+    "answer": "Two courses must come from outside the Communications core list. The shared courses are 332:549 from certificate List A and 332:509 from List B, so at least one of the two additional courses must come from List A.",
+    "key_points": [
+     "The minimum is two courses outside the Communications core list.",
+     "332:549 and 332:509 are the shared courses.",
+     "At least one additional course must come from certificate List A."
+    ],
+    "evidence": [
+     {
+      "page": 35,
+      "quote": "• 332:541 Stochastic Signals and Systems\n• 332:542 Information Theory and Coding\n• 332:543 Communication Networks I\n• 332:544 Communication Networks II\n• 332:545 Digital Communication Systems\n• 332:546 Wireless Communications Technologies\n• 332:548 Error Control Coding\n• 332:549 Detection & Estimation Theory: Inference & Machine Learning for Engrs",
+      "found_pages": [
+       35
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the machine learning certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "• 332:549 Detection & Estimation Theory: Inference & Machine Learning for Engineers\n• 332:561 Machine Vision\nLIST B\n• 332:509 Convex Optimization",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "• Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "Appendix B.1",
+     "Appendix D.2"
+    ],
+    "topic": "Communications certificate course overlap",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "Communications MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001092",
+     "answer": "The minimum is 3 courses from outside the Communications core. Only 332:549 appears on both the Communications core list and the Machine Learning certificate lists, and it is on certificate List A. Since the certificate needs four courses, one is 549 and the other three come from outside the Communications core. The certificate requires at least two List A courses, so at least one of the three outside courses must also be from List A (332:443, 515, 530 or 561). The question's premise of two additional courses is mistaken; it is three.",
+     "pages": [
+      35,
+      53,
+      25
+     ],
+     "confidence": "high",
+     "notes": "The question presupposes two additional courses, but the certificate is 4 courses and only one overlaps, so three are needed. Other Communications core courses (541, 542, 543, 544, 545, 546, 548) are not on the ML certificate lists. The certificate allows at most two List B courses."
+    },
+    "fact_checker": {
+     "id": "q001092",
+     "my_answer": "Only 332:549 is both a Communications MS core course and on an ML certificate list (List A), so three courses must come from outside the Communications core, and at least one of them must be from List A to reach the two-course List A minimum.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [
+      "The reference says 332:509 is a shared Communications core course. It is not: the B.1 Communications core list (p.35) is 541, 542, 543, 544, 545, 546, 548 and 549. 332:509 is a Communications Restricted Elective (p.35). It appears as a core course only in the PhD qualifying list C.1 (p.44).",
+      "'Two courses must come from outside the Communications core list' is wrong. The certificate needs 4 courses (p.25) and only 549 overlaps, so 3 must come from outside.",
+      "Key point 2 ('332:549 and 332:509 are the shared courses') is wrong.",
+      "The page-53 evidence quote includes '332:509 Convex Optimization' as if it were a shared course, which supports the incorrect claim."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The question's phrase 'does either of those additional courses' assumes there are two additional courses, which is false. The question must be reworded so it does not presuppose the count."
+     ],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "Question: change 'does either of those additional courses have to be from certificate List A?' to 'does any of those additional courses have to be from certificate List A?'. Answer: 'Three. Only 332:549 appears on both the Communications MS core list and an ML certificate list, and it is on List A. The certificate needs four courses including at least two from List A, so at least one of the three additional courses must come from List A.' Key points: (1) minimum is three courses outside the Communications core; (2) 332:549 is the only shared course and is on List A; (3) at least one additional course must be from List A. Evidence: replace the page-53 quote with one that does not feature 332:509 as shared. For example, quote List A including '332:549 Detection & Estimation Theory: Inference & Machine Learning for Engineers' and keep the page-53 rule quote of at least two from List A and at most two from List B."
+    },
+    "quality": {
+     "id": "q001092",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The answer is factually wrong. 332:509 is a Communications restricted elective (Appendix B.1), not a core course, so it is not a shared Communications core course. The only Communications core course on either ML certificate list is 332:549 (certificate List A).",
+      "Because the shortlist is four courses and only one is a Communications core, three courses must come from outside the Communications core list, not two.",
+      "Since certificate List A requires at least two courses, at least one of the three outside courses must also be from List A. The answer's last point is right, but its count and shared-course identification are wrong."
+     ],
+     "verdict": "revise",
+     "fix": "Correct the answer to: three courses must come from outside the Communications core list. The only shared Communications core course is 332:549 (certificate List A). Because List A needs at least two courses, at least one of the other three must also come from List A. Correct key_point 1 to 'The minimum is three courses outside the Communications core list.' Correct key_point 2 to 'The only shared Communications core course is 332:549 (List A); 332:509 is a restricted elective.' Keep key_point 3 ('At least one additional course must come from certificate List A').",
+     "question_type": "numeric",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Fixed a factual error: 332:509 is a Communications restricted elective, not a core course. 332:549 is the only Communications core course on either ML certificate list (List A). The answer is now three outside courses, not two. Reworded the question so it no longer presupposes two additional courses ('how many of the four' / 'any of those'). Corrected the key points. Replaced the p.53 evi",
+   "at": "2026-12-13T23:40:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:42:31",
+   "version": {
+    "id": "q001092",
+    "question": "I'm planning a Communications MS and putting together a four-course Machine Learning certificate shortlist. For this planning exercise, I'm just comparing the lists. If I include every Communications core that appears on either certificate list, how many of the four courses must come from outside the Communications core list, and does any of those additional courses have to be from certificate List A?",
+    "answer": "Three, and yes. 332:549 is the only Communications MS core course on either ML certificate list, and it is on List A. The certificate needs four courses with at least two from List A, so at least one of the three additional courses must come from List A.",
+    "key_points": [
+     "Three of the four courses must come from outside the Communications core list.",
+     "332:549 is the only Communications core course on either ML certificate list, and it is on List A.",
+     "At least one of the additional courses must come from certificate List A."
+    ],
+    "evidence": [
+     {
+      "page": 35,
+      "quote": "• 332:541 Stochastic Signals and Systems\n• 332:542 Information Theory and Coding\n• 332:543 Communication Networks I\n• 332:544 Communication Networks II\n• 332:545 Digital Communication Systems\n• 332:546 Wireless Communications Technologies\n• 332:548 Error Control Coding\n• 332:549 Detection & Estimation Theory: Inference & Machine Learning for Engrs",
+      "found_pages": [
+       35
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the machine learning certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "• 332:443 Machine Learning for Engineers (or its graduate-level equivalent course)\n• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep Learning\n• 332:549 Detection & Estimation Theory: Inference & Machine Learning for Engineers",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "• Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "Appendix B.1",
+     "Appendix D.2"
+    ],
+    "topic": "Communications certificate course overlap",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "Communications MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001092",
+     "answer": "Only one course, 332:549 Detection & Estimation Theory, appears on both the Communications MS core list and a Machine Learning certificate list, and it is on List A. Including it leaves 3 of the 4 courses coming from outside the Communications core. Yes, at least one of those three must be from List A. The certificate needs at least two List A courses and allows at most two List B courses. With 549 as one List A course, the other three include at most two from List B, so at least one must be List A.",
+     "pages": [
+      35,
+      53
+     ],
+     "confidence": "high",
+     "notes": "I took 'Communications core' to mean the MS Communications core (B.1), not the PhD Communications core in Appendix C. The PhD core would add 332:509 and 332:525 (List B), which would change the count.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q001092",
+     "my_answer": "Three: 332:549 is the only Communications MS core course on either ML certificate list (List A), and since at least two List A courses are required, at least one of the other three must come from List A.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001092",
+     "scores": {
+      "clarity": 3,
+      "realism": 2,
+      "value": 2
+     },
+     "issues": [
+      "The facts check out: 332:549 is the only Communications core course on either ML certificate list, it is on List A, and the certificate needs at least two List A courses. But the item is contrived ('I'm just comparing the lists', 'every Communications core'), the answer is trivial arithmetic (4 minus 1), and the question leads the reader through its own reasoning. The handbook also does not say that all four certificate courses must come from the two lists, which the question silently assumes."
+     ],
+     "verdict": "revise",
+     "fix": "Drop the 'planning exercise' framing and the bundling of every Communications core. Ask one realistic rule question that the handbook answers directly, e.g., 'How many of the Machine Learning certificate's four courses must come from List A, and how many may come from List B?' Reference answer: at least two from List A and at most two from List B. Relabel as direct and difficulty as easy, or keep numeric only if the count is kept as the arithmetic step.",
+     "question_type": "numeric",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the contrived list-overlap arithmetic with the direct certificate rule, as the quality reviewer suggested: the minimum from List A and the maximum from List B among the four courses. The new question does not assume all four courses come from the lists. Relabeled as direct and easy, and trimmed the evidence to the supporting quotes.",
+   "at": "2026-12-13T23:44:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:45:18",
+   "version": {
+    "id": "q001092",
+    "question": "I'm a Communications MS student thinking about adding the Machine Learning certificate. Of its four required courses, how many must come from List A, and how many can come from List B?",
+    "answer": "At least two of the four courses must come from List A, and no more than two can come from List B.",
+    "key_points": [
+     "At least two courses must come from List A.",
+     "At most two courses may come from List B."
+    ],
+    "evidence": [
+     {
+      "page": 53,
+      "quote": "The coursework for the machine learning certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "• Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "Appendix D.2"
+    ],
+    "topic": "ML certificate list rules",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "Communications MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001092",
+     "answer": "Of the four required courses (12 credits), at least 2 must come from List A and at most 2 can come from List B. So the split is 2 from A and 2 from B, or more from A (3 or 4 from A, with 1 or 0 from B).",
+     "pages": [
+      25,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "Appendix D.2 says 'a minimum of two courses from List A, and a maximum of two courses from List B' and Section 5 says 4 courses/12 credits and a 3.0 combined GPA. Being a Communications MS student does not change the certificate requirements; certificate and degree can be pursued together (p.25). Whether a course can double-count toward the MS degree and the certificate is not addressed in the handbook."
+    },
+    "fact_checker": {
+     "id": "q001092",
+     "my_answer": "At least two of the four Machine Learning certificate courses must come from List A, and at most two may come from List B.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001092",
+     "scores": {
+      "clarity": 5,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "This is a direct lookup of the certificate's List A/List B rule, which the handbook states directly (minimum two from List A, maximum two from List B). It is a reasonable but somewhat quiz-like question.",
+      "The Communications persona has no bearing on the answer, which is harmless but adds nothing to the item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T23:45:18"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:47:48"
+  }
+ ],
+ "updated": "2026-12-13T23:47:48",
+ "reviews": {
+  "solver": {
+   "id": "q001092",
+   "answer": "Of the four required courses (12 credits), at least 2 must come from List A and at most 2 can come from List B. So the split is 2 from A and 2 from B, or more from A (3 or 4 from A, with 1 or 0 from B).",
+   "pages": [
+    25,
+    53
+   ],
+   "confidence": "medium",
+   "notes": "Appendix D.2 says 'a minimum of two courses from List A, and a maximum of two courses from List B' and Section 5 says 4 courses/12 credits and a 3.0 combined GPA. Being a Communications MS student does not change the certificate requirements; certificate and degree can be pursued together (p.25). Whether a course can double-count toward the MS degree and the certificate is not addressed in the handbook."
+  },
+  "fact_checker": {
+   "id": "q001092",
+   "my_answer": "At least two of the four Machine Learning certificate courses must come from List A, and at most two may come from List B.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001092",
+   "scores": {
+    "clarity": 5,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "This is a direct lookup of the certificate's List A/List B rule, which the handbook states directly (minimum two from List A, maximum two from List B). It is a reasonable but somewhat quiz-like question.",
+    "The Communications persona has no bearing on the answer, which is harmless but adds nothing to the item."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Machine Learning certificate course requirements",
+  "theme": "List A/List B distribution for the four-course Machine Learning certificate.",
+  "tests": "Machine Learning certificate has 4 courses (12 credits): minimum two from List A, maximum two from List B.",
+  "skill": "single fact lookup",
+  "text": "Machine Learning certificate course requirements. List A/List B distribution for the four-course Machine Learning certificate. Tests: Machine Learning certificate has 4 courses (12 credits): minimum two from List A, maximum two from List B. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q001092",
+  "my_answer": "At least two of the four courses must come from List A, and at most two may come from List B.",
+  "pages": [
+   25,
+   53
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "question": "I'm an F-1 MS student in good academic standing. I got my only Incomplete this spring, and it would still be recorded as an IN whether I submitted my OPT request in summer or waited until fall. A job start date might move, so I'm considering both options. Looking only at the OPT-specific Incomplete allowance, which of those two submission terms fits?",
+ "answer": "Summer only. The OPT-specific allowance covers a single Incomplete from the immediately preceding semester. By fall, summer is the immediately preceding semester.",
+ "key_points": [
+  "The OPT-specific allowance permits at most one Incomplete from the immediately preceding semester.",
+  "The spring Incomplete fits the allowance for a summer submission only."
+ ],
+ "evidence": [
+  {
+   "page": 59,
+   "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+   "found_pages": [
+    59
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "offered during the fall, spring,\nand summer semesters.",
+   "found_pages": [
+    58
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix G.2.1",
+  "Appendix G.2.2"
+ ],
+ "topic": "OPT submission timing",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "F-1 MS student",
+ "id": "q001057",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:37:47",
+ "source": {
+  "idea": {
+   "category": "OPT and a delayed Incomplete resolution",
+   "theme": "Whether moving an OPT application to the next semester can change eligibility when a single unresolved Incomplete stays on the record throughout the delay.",
+   "tests": "The OPT provision permits at most one Incomplete and ties that allowance to an Incomplete from the immediately preceding semester.",
+   "bank_sim": 0.779
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether moving an OPT application to the next semester can change eligibility when a single unresolved Incomplete stays ",
+   "at": "2026-12-13T23:37:47"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T23:39:25",
+   "version": {
+    "id": "q001057",
+    "question": "I'm an F-1 MS student in good academic standing. I got my only Incomplete this spring, and it would still be recorded as an IN whether I submitted my OPT request in summer or waited until fall. A job start date might move, so I'm considering both options. Looking only at the OPT-specific Incomplete allowance, which of those two submission terms fits?",
+    "answer": "Summer only. The OPT-specific allowance covers a single Incomplete from the immediately preceding semester. By fall, summer is the immediately preceding semester.",
+    "key_points": [
+     "The OPT-specific allowance permits at most one Incomplete from the immediately preceding semester.",
+     "The spring Incomplete fits the allowance for a summer submission only."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "offered during the fall, spring,\nand summer semesters.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.1",
+     "Appendix G.2.2"
+    ],
+    "topic": "OPT submission timing",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001057",
+     "answer": "Submit in the summer. OPT eligibility allows no more than one Incomplete, and only if it is from the immediately preceding semester. A spring IN is from the immediately preceding term if you apply in summer. By fall, spring would no longer be the immediately preceding semester, so the allowance would likely not cover it.",
+     "pages": [
+      59,
+      28
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether summer counts as a 'semester' for 'immediately preceding'. If summer counts, a fall submission would not qualify. If summer is skipped, fall might. Section 8.2 also requires an IN to be resolved within one semester, and INs make students ineligible for practical training. The wording is ambiguous."
+    },
+    "fact_checker": {
+     "id": "q001057",
+     "my_answer": "This cannot be determined reliably. Whether a spring IN is from the 'immediately preceding semester' at a summer or a fall submission depends on whether summer counts as a semester, which the handbook does not settle for OPT. Section 8.2 also bars any student with an IN from practical training.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference treats summer as the 'immediately preceding semester' for a fall submission. That rests on the CPT passage (p.58), which says CPT is offered in fall, spring and summer. That passage does not define 'semester' for the OPT allowance on p.59.",
+      "The answer is also unclear for a summer submission itself. If summer counts as a semester and the request is made during summer, it is not obvious that spring is the 'immediately preceding' semester. The handbook does not specify."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8.2 (p.28) says students with IN grades 'will not be eligible for ... for-credit internships and practical training.' G.2.2 (p.59) allows one IN for OPT. The handbook contradicts itself on this point, and the question's 'looking only at the OPT-specific allowance' framing does not remove the inconsistency.",
+      "Section 8.2 also requires an IN to be resolved within one semester. The question's premise that the IN 'would still be recorded' in fall interacts with that rule, and it is unclear whether summer counts as that semester.",
+      "The blind solver itself flagged this ambiguity."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001057",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The answer depends on treating summer as a semester. Appendix G.2.1 does list summer among the semesters, so this is supported. The phrase 'Looking only at the OPT-specific Incomplete allowance' is somewhat unnatural for a student."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference treats summer as the 'immediately preceding semester' for a fall submission. That rests on the CPT passage (p.58), which says CPT is offered in fall, spring and summer. That passage does not define 'semester' for the OPT allowance on p.59.\", \"The answer is also unclear for a summer submission itself. If summer counts as a semester and the request is made during summer, it is not ob",
+   "at": "2026-12-13T23:39:25"
+  }
+ ],
+ "updated": "2026-12-13T23:39:25",
+ "reviews": {
+  "solver": {
+   "id": "q001057",
+   "answer": "Submit in the summer. OPT eligibility allows no more than one Incomplete, and only if it is from the immediately preceding semester. A spring IN is from the immediately preceding term if you apply in summer. By fall, spring would no longer be the immediately preceding semester, so the allowance would likely not cover it.",
+   "pages": [
+    59,
+    28
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether summer counts as a 'semester' for 'immediately preceding'. If summer counts, a fall submission would not qualify. If summer is skipped, fall might. Section 8.2 also requires an IN to be resolved within one semester, and INs make students ineligible for practical training. The wording is ambiguous."
+  },
+  "fact_checker": {
+   "id": "q001057",
+   "my_answer": "This cannot be determined reliably. Whether a spring IN is from the 'immediately preceding semester' at a summer or a fall submission depends on whether summer counts as a semester, which the handbook does not settle for OPT. Section 8.2 also bars any student with an IN from practical training.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference treats summer as the 'immediately preceding semester' for a fall submission. That rests on the CPT passage (p.58), which says CPT is offered in fall, spring and summer. That passage does not define 'semester' for the OPT allowance on p.59.",
+    "The answer is also unclear for a summer submission itself. If summer counts as a semester and the request is made during summer, it is not obvious that spring is the 'immediately preceding' semester. The handbook does not specify."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Section 8.2 (p.28) says students with IN grades 'will not be eligible for ... for-credit internships and practical training.' G.2.2 (p.59) allows one IN for OPT. The handbook contradicts itself on this point, and the question's 'looking only at the OPT-specific allowance' framing does not remove the inconsistency.",
+    "Section 8.2 also requires an IN to be resolved within one semester. The question's premise that the IN 'would still be recorded' in fall interacts with that rule, and it is unclear whether summer counts as that semester.",
+    "The blind solver itself flagged this ambiguity."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001057",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "The answer depends on treating summer as a semester. Appendix G.2.1 does list summer among the semesters, so this is supported. The phrase 'Looking only at the OPT-specific Incomplete allowance' is somewhat unnatural for a student."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

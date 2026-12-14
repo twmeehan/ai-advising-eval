@@ -1,0 +1,290 @@
+{
+ "question": "I’m an F-1 PhD candidate and have finished my formal coursework. I plan to request a Reduced Credit Load this fall while I work on my dissertation. I’ve successfully completed three semesters of 16:332:699. If my RCL is approved, how many more colloquium semesters do I need to put on my graduation plan?",
+ "answer": "One more semester. PhD students must complete four semesters of 16:332:699, and an approved RCL does not change that requirement. For the remaining semester you must formally enroll and attend the required number of talks.",
+ "key_points": [
+  "One colloquium semester remains; the four-semester requirement still applies with an approved RCL.",
+  "The remaining semester requires formal enrollment and meeting the attendance requirement."
+ ],
+ "evidence": [
+  {
+   "page": 19,
+   "quote": "PhD students must complete four (4) semesters of 16:332:699—Colloquium\nin Electrical and Computer Engineering.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "students\nmust be formally enrolled and attend the minimum number of ECE Colloquium and/or Guest Speaker\ntalks required on the Canvas site of the colloquium course.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1"
+ ],
+ "topic": "Reduced Load and Colloquium",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "F-1 PhD candidate",
+ "id": "q001022",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:32:58",
+ "source": {
+  "idea": {
+   "category": "RCL and doctoral degree requirements",
+   "theme": "A doctoral student has finished formal coursework and plans to obtain a Reduced Credit Load while leaving remaining colloquium enrollment off the graduation plan.",
+   "tests": "Completion of formal coursework is a basis for requesting an RCL, while the PhD degree independently requires four semesters of formal ECE Colloquium enrollment.",
+   "bank_sim": 0.8098
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A doctoral student has finished formal coursework and plans to obtain a Reduced Credit Load while leaving remaining coll",
+   "at": "2026-12-13T19:32:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:35:41",
+   "version": {
+    "id": "q001022",
+    "question": "I’m an F-1 PhD candidate and have finished my formal coursework. I plan to request a Reduced Credit Load this fall while I work on my dissertation. I’ve successfully completed three semesters of 16:332:699. If my RCL is approved, how many more colloquium semesters do I need to put on my graduation plan?",
+    "answer": "One more semester. Completing formal coursework is grounds to request an RCL, and approval leaves the four-semester colloquium requirement in effect. You must formally enroll and meet the attendance requirement for the remaining semester.",
+    "key_points": [
+     "One colloquium semester remains even if the RCL is approved.",
+     "Completing formal coursework is a basis for requesting an RCL.",
+     "The remaining semester requires formal enrollment and the required attendance."
+    ],
+    "evidence": [
+     {
+      "page": 60,
+      "quote": "Circumstances permitting a reduced credit load application encompass:\n• Course of study completion\n• Academic challenges\n• Graduate students having completed all formal coursework",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "PhD students must complete four (4) semesters of 16:332:699—Colloquium\nin Electrical and Computer Engineering.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "students\nmust be formally enrolled and attend the minimum number of ECE Colloquium and/or Guest Speaker\ntalks required on the Canvas site of the colloquium course.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix G.3"
+    ],
+    "topic": "Reduced Load and Colloquium",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "F-1 PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001022",
+     "answer": "One more semester. PhD students must complete four semesters of 16:332:699, and you have three. Nothing in the handbook reduces the colloquium requirement for students on a Reduced Credit Load, so RCL does not change the count. You must be formally enrolled in 699 and meet the attendance requirements on the Canvas site.",
+     "pages": [
+      19,
+      60,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether RCL or completed coursework changes the colloquium requirement; it only states the four-semester rule. The colloquium is 0 credits, so it does not affect the credit load, but you must still register for it. Post-qualifying PhD students also need at least 1 research credit per semester (p32). RCL is approved through the ECE form and Rutgers Global (p60)."
+    },
+    "fact_checker": {
+     "id": "q001022",
+     "my_answer": "One more semester: PhD students need four semesters of 16:332:699, and nothing about an RCL reduces that, so you must formally enroll and meet the attendance requirement once more.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The sentence 'Completing formal coursework is grounds to request an RCL' is correct (p.60) but answers something the student did not ask. Key point 2 repeats it and adds grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the answer to: 'One more semester. PhD students must complete four semesters of 16:332:699, and an approved RCL does not change that requirement. For the remaining semester you must formally enroll and attend the required number of talks.' Delete key point 2 and drop the p.60 RCL evidence quote."
+    },
+    "quality": {
+     "id": "q001022",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook lists 'graduate students having completed all formal coursework' as a basis for an RCL request, and four colloquium semesters are required for the PhD, so the answer of one remaining semester is correct.",
+      "The handbook does not say an RCL changes the colloquium requirement. The answer's statement that approval leaves the requirement in effect is a reasonable inference from the separate rules."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per the fact_checker, removed the unasked statement that completing coursework is grounds for an RCL. Deleted the matching key point and dropped the p.60 RCL evidence quote and the Appendix G.3 section. The answer now says only that the four-semester requirement is unchanged and one semester remains.",
+   "at": "2026-12-13T19:37:22"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:38:59",
+   "version": {
+    "id": "q001022",
+    "question": "I’m an F-1 PhD candidate and have finished my formal coursework. I plan to request a Reduced Credit Load this fall while I work on my dissertation. I’ve successfully completed three semesters of 16:332:699. If my RCL is approved, how many more colloquium semesters do I need to put on my graduation plan?",
+    "answer": "One more semester. PhD students must complete four semesters of 16:332:699, and an approved RCL does not change that requirement. For the remaining semester you must formally enroll and attend the required number of talks.",
+    "key_points": [
+     "One colloquium semester remains; the four-semester requirement still applies with an approved RCL.",
+     "The remaining semester requires formal enrollment and meeting the attendance requirement."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "PhD students must complete four (4) semesters of 16:332:699—Colloquium\nin Electrical and Computer Engineering.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "students\nmust be formally enrolled and attend the minimum number of ECE Colloquium and/or Guest Speaker\ntalks required on the Canvas site of the colloquium course.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1"
+    ],
+    "topic": "Reduced Load and Colloquium",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "F-1 PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001022",
+     "answer": "One more semester. PhD students need four semesters of 16:332:699, and you have three. An approved RCL only changes your credit load for immigration purposes. The handbook gives no colloquium exemption for RCL, post-qualifying status, or dissertation-only students, so you still need to formally enroll and meet the attendance requirement for the fourth semester.",
+     "pages": [
+      19,
+      59,
+      60
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether 0-credit colloquium registration is allowed alongside RCL. Post-qualifying PhD students must also register for at least one research credit each semester (p32). Confirm with Rutgers Global that RCL is appropriate for your situation."
+    },
+    "fact_checker": {
+     "id": "q001022",
+     "my_answer": "One more semester: PhD students must complete four semesters of 16:332:699, and the handbook gives no RCL or post-coursework exemption, so the fourth semester still requires formal enrollment and meeting the Canvas attendance minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001022",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Answer's claim that an approved RCL 'does not change' the four-semester requirement is an inference from the absence of any RCL exception. It is consistent with the handbook but not stated explicitly. The arithmetic (4 minus 3) is trivial, so the RCL detail is the real test."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:38:59"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q001022",
+   "answer": "One more semester. PhD students need four semesters of 16:332:699, and you have three. An approved RCL only changes your credit load for immigration purposes. The handbook gives no colloquium exemption for RCL, post-qualifying status, or dissertation-only students, so you still need to formally enroll and meet the attendance requirement for the fourth semester.",
+   "pages": [
+    19,
+    59,
+    60
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether 0-credit colloquium registration is allowed alongside RCL. Post-qualifying PhD students must also register for at least one research credit each semester (p32). Confirm with Rutgers Global that RCL is appropriate for your situation."
+  },
+  "fact_checker": {
+   "id": "q001022",
+   "my_answer": "One more semester: PhD students must complete four semesters of 16:332:699, and the handbook gives no RCL or post-coursework exemption, so the fourth semester still requires formal enrollment and meeting the Canvas attendance minimum.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001022",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Answer's claim that an approved RCL 'does not change' the four-semester requirement is an inference from the absence of any RCL exception. It is consistent with the handbook but not stated explicitly. The arithmetic (4 minus 3) is trivial, so the RCL detail is the real test."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD colloquium requirement and RCL",
+  "theme": "How many colloquium semesters remain for an F-1 PhD candidate with an approved Reduced Credit Load after three completed semesters.",
+  "tests": "PhD students must complete four semesters of 16:332:699. An approved RCL does not change this. Each semester requires formal enrollment and the minimum talk attendance.",
+  "skill": "count requirements",
+  "text": "PhD colloquium requirement and RCL. How many colloquium semesters remain for an F-1 PhD candidate with an approved Reduced Credit Load after three completed semesters. Tests: PhD students must complete four semesters of 16:332:699. An approved RCL does not change this. Each semester requires formal enrollment and the minimum talk attendance. Skill: count requirements."
+ },
+ "audit": {
+  "id": "q001022",
+  "my_answer": "One more semester. PhD students need four semesters of 16:332:699, and the student has completed three (p19). Nothing in the RCL provisions (p60) or the full-time status rules (p28-29) waives the colloquium requirement. The remaining semester requires formal enrollment and meeting the attendance minimum.",
+  "pages": [
+   19,
+   60
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

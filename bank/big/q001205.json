@@ -1,0 +1,293 @@
+{
+ "question": "My for-credit MS internship ended ten days ago. My manager wrote a 3,200-word technical summary of the team’s project. Can that document serve as my internship technical report, and when is the report due?",
+ "answer": "No. You must submit a technical report covering your own work experience, accomplishments, and academic and professional growth. Send it to the faculty member supervising your internship credits within two weeks of completing the internship.",
+ "key_points": [
+  "The manager’s team summary does not satisfy the student’s technical report requirement.",
+  "The report must cover the student’s experience, accomplishments, and academic and professional growth.",
+  "The student submits the report to the faculty member supervising the internship credits.",
+  "The report is due within two weeks of internship completion."
+ ],
+ "evidence": [
+  {
+   "page": 15,
+   "quote": "Upon completion of the internship, students must submit a technical report\ndetailing their work experience, accomplishments, and how the internship contributed to their academic\nand professional growth.",
+   "found_pages": [
+    15
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "The report must be at least 3,000 words in length and submitted within two weeks\nof completing the internship to the faculty supervising their internship credits.",
+   "found_pages": [
+    15
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "Internship report submission",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student completing an internship",
+ "id": "q001205",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:58",
+ "source": {
+  "idea": {
+   "category": "MS internship report and third-party editing",
+   "theme": "Distinguishing an employer’s polished placement summary from the student’s required technical report when the employer has already appraised the student’s performance.",
+   "tests": "The student must submit a technical report describing the work, accomplishments, and academic and professional growth. The employer appraisal and faculty assessment are separate submissions.",
+   "bank_sim": 0.8343
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Distinguishing an employer’s polished placement summary from the student’s required technical report when the employer h",
+   "at": "2026-12-13T23:40:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:43:54",
+   "version": {
+    "id": "q001205",
+    "question": "My for-credit MS internship ended ten days ago. HR already sent my performance appraisal, and my manager gave me a polished 3,200-word technical summary of the team’s work. It never discusses what I accomplished individually or how I grew during the placement. Can I forward that summary to satisfy my report requirement, and when is my report due?",
+    "answer": "No. You must submit a technical report covering your own work experience, accomplishments, and academic and professional growth. Send it to the faculty member supervising your internship credits within two weeks of completing the internship.",
+    "key_points": [
+     "The manager’s team summary does not satisfy the student’s technical report requirement.",
+     "The report must cover the student’s experience, accomplishments, and academic and professional growth.",
+     "The student submits the report to the faculty member supervising the internship credits.",
+     "The report is due within two weeks of internship completion."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "Upon completion of the internship, students must submit a technical report\ndetailing their work experience, accomplishments, and how the internship contributed to their academic\nand professional growth.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "The report must be at least 3,000 words in length and submitted within two weeks\nof completing the internship to the faculty supervising their internship credits.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship report submission",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student completing an internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001205",
+     "answer": "Probably not. The report must be a technical report on your own work experience, accomplishments, and how the internship contributed to your academic and professional growth, with an abstract, introduction, etc. and at least 3,000 words. A manager-written team summary doesn't meet that. You must write and submit it yourself to your supervising faculty within two weeks of completing the internship, so ten days in you have about four days left. The faculty assessment and employer appraisal are both due to the Graduate Program Office within four weeks of completion.",
+     "pages": [
+      15
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether the report can incorporate employer material, nor consequences of lateness. The 'two weeks' deadline is from completion of the internship; I assumed 'ended ten days ago' means completion."
+    },
+    "fact_checker": {
+     "id": "q001205",
+     "my_answer": "No; the report must be your own technical report covering your work experience, accomplishments and academic and professional growth, and it is due to your faculty internship supervisor within two weeks of completing the internship.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001205",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "Leading: the question states that the summary 'never discusses what I accomplished individually or how I grew,' which gives away the answer to 'can I forward that summary.'",
+      "The answer largely restates the question's own setup rather than testing the handbook rule in a non-obvious way.",
+      "The 'HR already sent my performance appraisal' detail is irrelevant noise that adds nothing to the verdict."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the sentence about HR's appraisal and the sentence describing what the summary omits. Rewrite the question as: 'My internship ended ten days ago. My manager wrote a 3,200-word technical summary of the team's project. Can that document serve as my internship technical report, and when is the report due?' Keep the answer as is.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the reviewer's rewrite. Removed the irrelevant HR-appraisal detail and the leading sentence saying the summary omits individual accomplishments and growth. Kept 'for-credit MS' in the question: without it, an internship ending would not trigger any report requirement and the question would be ambiguous. Answer, key points and evidence are unchanged.",
+   "at": "2026-12-13T23:44:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:47:23",
+   "version": {
+    "id": "q001205",
+    "question": "My for-credit MS internship ended ten days ago. My manager wrote a 3,200-word technical summary of the team’s project. Can that document serve as my internship technical report, and when is the report due?",
+    "answer": "No. You must submit a technical report covering your own work experience, accomplishments, and academic and professional growth. Send it to the faculty member supervising your internship credits within two weeks of completing the internship.",
+    "key_points": [
+     "The manager’s team summary does not satisfy the student’s technical report requirement.",
+     "The report must cover the student’s experience, accomplishments, and academic and professional growth.",
+     "The student submits the report to the faculty member supervising the internship credits.",
+     "The report is due within two weeks of internship completion."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "Upon completion of the internship, students must submit a technical report\ndetailing their work experience, accomplishments, and how the internship contributed to their academic\nand professional growth.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "The report must be at least 3,000 words in length and submitted within two weeks\nof completing the internship to the faculty supervising their internship credits.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship report submission",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student completing an internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001205",
+     "answer": "No. The internship report must be written by you as a technical report (abstract, introduction, cited bibliography, figures, equations) covering your own work, accomplishments and how the internship contributed to your growth, and be at least 3,000 words. A manager's project summary does not meet that. The report is due to your supervising faculty within two weeks of finishing the internship, so with the internship ended ten days ago you have about 4 days left.",
+     "pages": [
+      15
+     ],
+     "confidence": "high",
+     "notes": "The employer's appraisal is a separate item that the employer submits to the ECE Graduate Program Office. Both it and the faculty assessment are due within four weeks of completing the internship. A manager's document could perhaps serve as that appraisal, but the handbook does not say so. The 3,200 words are the manager's, not yours."
+    },
+    "fact_checker": {
+     "id": "q001205",
+     "my_answer": "No. A manager's summary of the team's project is not your report: the handbook requires you to submit a technical report on your own work experience, accomplishments and how the internship contributed to your academic and professional growth, and it is due to the faculty member supervising your internship credits within two weeks of finishing the internship (about four days from now).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "None material. The handbook does not literally say the student must write the report personally. However, p.15 requires that it detail the student's own work experience, accomplishments and growth, and a manager's team-project summary cannot do that, so the 'No' is well-grounded.",
+      "The separate four-week deadline for the faculty assessment and employer appraisal (p.15) concerns different documents. It does not conflict with the two-week report deadline."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001205",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question's wording ('my manager wrote... the team's project') signals the answer, so the item is fairly easy.",
+      "The 'No' verdict is a reasonable reading of the requirement that the student submit a report 'detailing their work experience, accomplishments, and how the internship contributed' to their growth. The handbook does not state the author explicitly, so the answer is an inference, but a sound one.",
+      "Two related parts (content acceptability and deadline) are within the limit. The deadline is two weeks from completion, so the student has about four days left, which the answer does not need to state."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:47:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001205",
+   "answer": "No. The internship report must be written by you as a technical report (abstract, introduction, cited bibliography, figures, equations) covering your own work, accomplishments and how the internship contributed to your growth, and be at least 3,000 words. A manager's project summary does not meet that. The report is due to your supervising faculty within two weeks of finishing the internship, so with the internship ended ten days ago you have about 4 days left.",
+   "pages": [
+    15
+   ],
+   "confidence": "high",
+   "notes": "The employer's appraisal is a separate item that the employer submits to the ECE Graduate Program Office. Both it and the faculty assessment are due within four weeks of completing the internship. A manager's document could perhaps serve as that appraisal, but the handbook does not say so. The 3,200 words are the manager's, not yours."
+  },
+  "fact_checker": {
+   "id": "q001205",
+   "my_answer": "No. A manager's summary of the team's project is not your report: the handbook requires you to submit a technical report on your own work experience, accomplishments and how the internship contributed to your academic and professional growth, and it is due to the faculty member supervising your internship credits within two weeks of finishing the internship (about four days from now).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "None material. The handbook does not literally say the student must write the report personally. However, p.15 requires that it detail the student's own work experience, accomplishments and growth, and a manager's team-project summary cannot do that, so the 'No' is well-grounded.",
+    "The separate four-week deadline for the faculty assessment and employer appraisal (p.15) concerns different documents. It does not conflict with the two-week report deadline."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001205",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question's wording ('my manager wrote... the team's project') signals the answer, so the item is fairly easy.",
+    "The 'No' verdict is a reasonable reading of the requirement that the student submit a report 'detailing their work experience, accomplishments, and how the internship contributed' to their growth. The handbook does not state the author explicitly, so the answer is an inference, but a sound one.",
+    "Two related parts (content acceptability and deadline) are within the limit. The deadline is two weeks from completion, so the student has about four days left, which the answer does not need to state."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "MS internship technical report",
+  "theme": "Whether a manager-written project summary satisfies the for-credit internship report requirement, and when the report is due.",
+  "tests": "For-credit internship students must submit their own technical report on their work experience, accomplishments, and academic and professional growth, of at least 3,000 words, to the faculty supervising their internship credits within two weeks of completing the internship.",
+  "skill": "apply a rule to a case",
+  "text": "MS internship technical report. Whether a manager-written project summary satisfies the for-credit internship report requirement, and when the report is due. Tests: For-credit internship students must submit their own technical report on their work experience, accomplishments, and academic and professional growth, of at least 3,000 words, to the faculty supervising their internship credits within two weeks of completing the internship. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001205",
+  "my_answer": "No. The required report must detail the student's own work experience, accomplishments, and how the internship contributed to their academic and professional growth. It must be written as a technical report with an abstract, introduction, cited bibliography, and so on. A manager's summary of the team's project does not meet that, even though it is over 3,000 words. The report goes to the faculty member supervising the internship credits within two weeks of completing the internship. The internship ended ten days ago, so about four days remain.",
+  "pages": [
+   15
+  ],
+  "problems": [
+   "Minor: the reference does not compute that about 4 days remain, but 'within two weeks of completion' answers the question correctly."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

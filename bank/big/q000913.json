@@ -1,0 +1,609 @@
+{
+ "question": "My course instructor is also my advisor and has already approved my non-thesis MS technical paper. Does the handbook restrict which ECE Graduate Faculty membership tier can serve as one of the two additional readers I must recruit?",
+ "answer": "No explicit restriction. Section 3.4 requires approval by three ECE graduate faculty members, including your advisor (Section 3.1: at least three ECE Graduate Faculty members), and neither section names a membership tier. The handbook never explicitly addresses tiers for technical-paper readers, so concluding that any ECE Graduate Faculty member qualifies is a reading of the wording, not a stated rule.",
+ "key_points": [
+  "The technical paper must be approved by three ECE graduate faculty members, including the advisor, and the rule names no membership tier.",
+  "The handbook does not explicitly address membership tiers for technical-paper readers; treating any ECE Graduate Faculty member as eligible is an interpretation of the wording, not a stated rule."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "which must receive approval from at least three members of the ECE Graduate Faculty (see\nAppendix A.1. ECE Graduate Faculty)",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "while the student identifies two additional ECE graduate faculty members to\nreview the completed paper, following its approval by the primary reader.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "3.4 (MS without Thesis)"
+ ],
+ "topic": "Technical paper reader tiers",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000913",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "MS technical paper reader membership tiers",
+   "theme": "Selecting an Affiliate Member of the ECE Graduate Faculty as an additional technical paper reader after the primary reader approves.",
+   "tests": "Technical paper approval requires ECE graduate faculty membership and specifies no membership tier for additional readers. Appendix A identifies Affiliate Members as a graduate faculty tier and sets tier-specific limits for thesis advising.",
+   "bank_sim": 0.8201
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Selecting an Affiliate Member of the ECE Graduate Faculty as an additional technical paper reader after the primary read",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:30:00",
+   "version": {
+    "id": "q000913",
+    "question": "My course instructor is also my advisor and has already approved my non-thesis MS paper. I have one more reader lined up, and an Affiliate Member of the ECE Graduate Faculty has the right expertise for the third spot. Can the Affiliate Member serve as my third reader even though their thesis advising role is limited?",
+    "answer": "Yes. Affiliate Members are part of the ECE Graduate Faculty, and the technical paper rules specify no membership tier for additional readers. The Affiliate Member restriction applies to thesis advising.",
+    "key_points": [
+     "An Affiliate Member can serve as an additional MS technical paper reader.",
+     "The technical paper rule requires ECE Graduate Faculty membership without specifying a tier.",
+     "The tier restriction concerns thesis advising."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Graduate Faculty members’ ability to supervise MS and\nPhD student research varies depending on their membership tier:",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Affiliate Members: Can co-advise MS theses only.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "Appendix A.1"
+    ],
+    "topic": "Affiliate technical paper readers",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000913",
+     "answer": "Yes, most likely. The technical paper must be approved by three ECE Graduate Faculty members, including your advisor. Appendix A.1 lists Affiliate Members as one of the three tiers of the ECE Graduate Faculty, so an Affiliate Member fits that description. The Affiliate limitation (co-advising MS theses only) concerns thesis supervision, not reading a technical paper. The course instructor, who is also your advisor, is the primary reader; the Affiliate would be the third. All three approvals must be in before the MS graduation paperwork deadlines.",
+     "pages": [
+      11,
+      13,
+      34
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never states outright that Affiliate Members may be technical-paper readers. The inference comes from the requirement for 'ECE graduate faculty members' plus the A.1 definition of the faculty tiers. Section 3.3 explicitly limits thesis-committee members to members or associate members, but no such restriction is stated for technical-paper readers. Confirm with the Graduate Program Office if in doubt."
+    },
+    "fact_checker": {
+     "id": "q000913",
+     "my_answer": "Yes. The technical paper needs approval from three ECE Graduate Faculty members, and Affiliate Members are a tier of the ECE Graduate Faculty. The tier limits in A.1 concern advising or supervising theses, not reading technical papers.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000913",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question's wording ('even though their thesis advising role is limited') nudges toward a yes answer, so it is leading.",
+      "The answer depends on inference. Sec. 3.4 requires 'ECE graduate faculty members' for technical paper readers without naming a tier, and Appendix A.1 places Affiliate Members within the graduate faculty. Sec. 3.3 excludes Affiliates from thesis committees, which the answer does not mention.",
+      "The handbook does not explicitly state whether Affiliate Members may serve as technical paper readers."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the leading clause and ask neutrally whether an Affiliate Member of the ECE Graduate Faculty can serve as a technical paper reader. In the reference answer, say that Sec. 3.4 names no membership tier for readers and Appendix A.1 places Affiliates among the graduate faculty, and that the handbook does not explicitly address Affiliate readers. Note the contrast with the Sec. 3.3 thesis-committee rule.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the leading clause ('even though their thesis advising role is limited') so the question is neutral. The revised answer grounds the yes in Sec. 3.1/3.4 (readers must be ECE Graduate Faculty, with no tier named) and Appendix A.1 (Affiliates are Graduate Faculty, and tier limits concern advising theses). It also states that the handbook does not address Affiliate readers explicitly,",
+   "at": "2026-12-13T19:30:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:33:37",
+   "version": {
+    "id": "q000913",
+    "question": "My course instructor is also my advisor and has already approved my non-thesis MS technical paper. I have one more reader lined up. Can an Affiliate Member of the ECE Graduate Faculty serve as my third reader?",
+    "answer": "Yes, under the handbook's wording. Sections 3.1 and 3.4 require approval by three ECE Graduate Faculty members and name no membership tier. Appendix A.1 counts Affiliate Members as Graduate Faculty, and their tier limits concern advising theses. The handbook does not address Affiliate readers explicitly. By contrast, MS thesis committees (Sec. 3.3) must be members or associate members.",
+    "key_points": [
+     "Yes, an Affiliate Member can serve as the third technical paper reader.",
+     "The technical paper rule requires ECE Graduate Faculty members without specifying a membership tier.",
+     "Affiliate Members are part of the ECE Graduate Faculty; their tier restriction concerns thesis advising."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "which must receive approval from at least three members of the ECE Graduate Faculty (see\nAppendix A.1. ECE Graduate Faculty)",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Graduate Faculty members’ ability to supervise MS and\nPhD student research varies depending on their membership tier:",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Affiliate Members: Can co-advise MS theses only.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "All members of the thesis committee must be\nmembers or associate members of the graduate faculty of the ECE Graduate Program",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3",
+     "3.4",
+     "Appendix A.1"
+    ],
+    "topic": "Affiliate technical paper readers",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000913",
+     "answer": "The handbook does not say explicitly. The technical paper must be approved by three 'ECE graduate faculty members', including the advisor. Affiliate Members are part of the ECE Graduate Faculty, so they plausibly qualify. The handbook only limits Affiliate Members for thesis advising, where they can co-advise MS theses only. Confirm with the Graduate Program Office before relying on an Affiliate Member as a reader.",
+     "pages": [
+      11,
+      13,
+      34
+     ],
+     "confidence": "low",
+     "notes": "There is a gap in the handbook. Section 3.3 restricts MS thesis committee members to members or associate members, but the technical paper section (3.4 MS) and Appendix E say only 'ECE graduate faculty' and do not mention member tiers. Appendix A.1 defines three tiers (Full, Associate, Affiliate) within the graduate faculty. Whether the thesis restriction also applies to technical-paper readers is not stated."
+    },
+    "fact_checker": {
+     "id": "q000913",
+     "my_answer": "Literally yes: the technical paper needs approval from three ECE Graduate Faculty members with no tier specified, and Appendix A.1 lists Affiliate Members as a Graduate Faculty tier whose limits concern thesis advising. The handbook never addresses Affiliate readers explicitly.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The 'By contrast' sentence reads Sec. 3.3 ('members or associate members of the graduate faculty', p.12) as excluding Affiliates. That reading is debatable, since 'members' could mean any graduate faculty member. The sentence is also extraneous to the question about technical paper readers.",
+      "'Sections 3.1 and 3.4' is imprecise, because the handbook has two sections numbered 3.4. The relevant one is '3.4 MS without Thesis' (p.13)."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final sentence ('By contrast, MS thesis committees (Sec. 3.3) must be members or associate members.') and drop the p.12 evidence quote. Change 'Sections 3.1 and 3.4' to 'Sections 3.1 and 3.4 (MS without Thesis)'. Keep the hedge that the handbook does not address Affiliate readers explicitly. Align key point 1 with that hedge, e.g. 'Yes, under the handbook's wording, an Affiliate Member can serve as the third reader.'"
+    },
+    "quality": {
+     "id": "q000913",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Answer is internally inconsistent: it opens with a firm 'Yes' but then says the handbook 'does not address Affiliate readers explicitly'. A grader cannot tell whether the expected verdict is yes or unanswerable.",
+      "The yes rests on inference from Section 3.4 (no tier named) plus Appendix A.1 (Affiliates belong to the Graduate Faculty), and the contrast with the stricter Section 3.3 thesis-committee rule. This is a defensible reading but should be stated as the reasoning, not as a handbook statement.",
+      "Key point 2 says the rule 'without specifying a membership tier' while the answer also says the tier limits concern advising; these are consistent but the answer should be tightened."
+     ],
+     "verdict": "revise",
+     "fix": "Make the reference answer decisive: 'Yes. Section 3.4 requires approval by three ECE Graduate Faculty members and names no membership tier; Appendix A.1 lists Affiliate Members as part of the Graduate Faculty, with their tier limit applying to advising MS theses. Section 3.3's stricter thesis-committee rule does not apply to technical paper readers.' Delete the sentence 'The handbook does not address Affiliate readers explicitly.' Keep key points 1 and 3 and tighten key point 2 to 'Section 3.4 names no membership tier for technical paper readers.' Keep question_type scenario and difficulty medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The two reviewers disagreed on the verdict, so I narrowed the question to what the handbook's wording requires. The answer is now decisive without asserting an unstated rule. I deleted the debatable Sec. 3.3 contrast sentence and its p.12 evidence. I changed the section reference to '3.4 (MS without Thesis)' and tightened the key points so they match the answer.",
+   "at": "2026-12-13T19:34:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:37:15",
+   "version": {
+    "id": "q000913",
+    "question": "My course instructor is also my advisor and has already approved my non-thesis MS technical paper. Does the handbook require my third reader to hold a particular ECE Graduate Faculty membership tier, or does an Affiliate Member satisfy its wording?",
+    "answer": "No tier is required by the handbook's wording, so an Affiliate Member satisfies it. Sections 3.1 and 3.4 (MS without Thesis) require approval by three ECE Graduate Faculty members, including the advisor, and name no membership tier. Appendix A.1 lists Affiliate Members as part of the Graduate Faculty. Their tier limits concern advising theses, not reading technical papers.",
+    "key_points": [
+     "The technical paper rule names no membership tier; it requires three ECE Graduate Faculty members, including the advisor.",
+     "Affiliate Members are part of the ECE Graduate Faculty, so under the handbook's wording an Affiliate Member can serve as the third reader.",
+     "Appendix A.1's tier limits concern thesis advising."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "which must receive approval from at least three members of the ECE Graduate Faculty (see\nAppendix A.1. ECE Graduate Faculty)",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Graduate Faculty members’ ability to supervise MS and\nPhD student research varies depending on their membership tier:",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Affiliate Members: Can co-advise MS theses only.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.4 (MS without Thesis)",
+     "Appendix A.1"
+    ],
+    "topic": "Affiliate technical paper readers",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000913",
+     "answer": "The handbook does not require a particular membership tier for the technical-paper readers. It requires approval by three ECE Graduate Faculty members (including the advisor), and the tier descriptions in Appendix A.1 (Full, Associate, Affiliate) only govern thesis advising. Since an Affiliate Member is a member of the ECE Graduate Faculty, the wording on its face is satisfied, but the handbook never explicitly says whether Affiliates count as readers.",
+     "pages": [
+      11,
+      13,
+      34,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "Section 3.1 says 'at least three members of the ECE Graduate Faculty'; 3.4 says 'three ECE graduate faculty members, including the student's advisor'. Appendix A.1 says Affiliate Members can co-advise MS theses only; it is silent on technical-paper reading. The question is also slightly ambiguous: the asker's instructor/advisor is the primary reader, and the rule for the other two is not tier-specific. Confirm with the Graduate Program Office if relying on an Affiliate."
+    },
+    "fact_checker": {
+     "id": "q000913",
+     "my_answer": "No tier is named. The technical paper needs approval from three ECE Graduate Faculty members including the advisor (pp. 11, 13), and Appendix A.1 lists Affiliate Members as a Graduate Faculty tier whose limits concern advising theses (p. 34), so an Affiliate Member satisfies the wording.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Minor imprecision: the reference says Sections 3.1 and 3.4 both require 'three ... including the advisor'. Section 3.1 (p. 11) says 'at least three members of the ECE Graduate Faculty' and does not mention the advisor; only 3.4 (p. 13) says 'including the student's advisor'. This does not change the answer."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000913",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The phrase 'my third reader' is ambiguous. The instructor/advisor is the primary reader, so the student needs two additional readers, and 'third' could mean either the third of three overall or one of the two additional readers.",
+      "The question is framed as a binary 'does X or does an Affiliate Member satisfy it' that points toward the answer.",
+      "The answer presents 'Affiliate Members can serve as readers' as the handbook's conclusion, but the handbook never addresses tiers for technical-paper readers. The conclusion is an inference from the wording of Section 3.4 and Appendix A.1, and the reference should say so.",
+      "Key point 3 (tier limits concern thesis advising) is an interpretation that the handbook states only implicitly."
+     ],
+     "verdict": "revise",
+     "fix": "Replace 'my third reader' with 'one of the two additional readers I must recruit,' and remove the 'or does an Affiliate Member satisfy its wording' clause. Ask neutrally: 'Does the handbook restrict which ECE Graduate Faculty membership tier can serve as a reader on a non-thesis MS technical paper?' In the answer, state that Section 3.4 names no tier, that Appendix A.1 limits Affiliate Members to co-advising MS theses, and that the handbook does not explicitly address Affiliate Members as technical-paper readers, so the no-restriction conclusion is a reading of the wording. Keep key point 3 but phrase it as the handbook's stated limit on Affiliate Members, not as a rule about reading papers.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the ambiguous 'my third reader' with 'one of the two additional readers I must recruit' and removed the leading 'or does an Affiliate Member satisfy its wording' clause, so the question is neutral. The answer now states that Sections 3.1 and 3.4 name no tier and that Appendix A.1 limits Affiliate Members to co-advising MS theses. It also says the handbook never explicitly address",
+   "at": "2026-12-13T19:37:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:39:04",
+   "version": {
+    "id": "q000913",
+    "question": "My course instructor is also my advisor and has already approved my non-thesis MS technical paper. Does the handbook restrict which ECE Graduate Faculty membership tier can serve as one of the two additional readers I must recruit?",
+    "answer": "No explicit restriction. Sections 3.1 and 3.4 require approval by three ECE Graduate Faculty members, including your advisor, and name no membership tier. Appendix A.1 sets tier limits only on supervising research; for example, Affiliate Members can co-advise MS theses only. The handbook never explicitly addresses tiers for technical-paper readers, so concluding that any ECE Graduate Faculty member qualifies is a reading of the wording, not a stated rule.",
+    "key_points": [
+     "The technical paper rule requires approval by three ECE Graduate Faculty members, including the advisor, and names no membership tier.",
+     "The handbook does not explicitly address membership tiers for technical-paper readers, so it states no restriction; this conclusion is a reading of the wording.",
+     "Appendix A.1's stated limit on Affiliate Members is that they can co-advise MS theses only."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "which must receive approval from at least three members of the ECE Graduate Faculty (see\nAppendix A.1. ECE Graduate Faculty)",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "while the student identifies two additional ECE graduate faculty members to\nreview the completed paper, following its approval by the primary reader.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Graduate Faculty members’ ability to supervise MS and\nPhD student research varies depending on their membership tier:",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "Affiliate Members: Can co-advise MS theses only.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.4 (MS without Thesis)",
+     "Appendix A.1"
+    ],
+    "topic": "Technical paper reader tiers",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000913",
+     "answer": "No. The handbook does not restrict the membership tier (Full, Associate or Affiliate) of the two additional readers. It only says the technical paper must be evaluated and approved by three ECE graduate faculty members, including your advisor. Typically the course instructor is the primary reader, and you find two more ECE graduate faculty members to review the paper after the primary reader approves it. Because your instructor is also your advisor, one person fills both roles, so you still need two additional ECE graduate faculty readers.",
+     "pages": [
+      11,
+      13,
+      34,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "The tier limits in Appendix A.1 (Full, Associate and Affiliate members) describe who can advise or co-advise theses, not who can read technical papers. The MS thesis committee separately requires Full or Associate members (p.12), but that rule does not apply to technical papers. It is unclear whether an Affiliate member counts as 'ECE graduate faculty' for this purpose. Affiliates are part of the Graduate Faculty per A.1, but the handbook never says so explicitly for technical-paper readers. Appendix E.2 suggests choosing readers from the ECE Graduate Faculty list. The handbook is also unclear about the case where the instructor and advisor are the same person; it does not say whether the three-reader count then still requires two other people (the natural reading is yes). Confirm with the Graduate Program Office if a specific reader's status is uncertain.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q000913",
+     "my_answer": "No. The handbook only requires the technical paper to be approved by three ECE graduate faculty members, including your advisor, and it names no membership tier for readers; the Appendix A.1 tiers govern only advising and supervising research.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer says 'Sections 3.1 and 3.4 require approval by three ECE Graduate Faculty members, including your advisor.' Section 3.1 (p.11) actually says 'at least three members of the ECE Graduate Faculty' and does not mention the advisor. Only Section 3.4 (p.13) says 'three ECE graduate faculty members, including the student's advisor.' The citation merges the two passages, which is a minor imprecision."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Fix the citation in the reference answer's second sentence. Replace it with: 'Section 3.4 requires approval by three ECE graduate faculty members, including your advisor (Section 3.1: at least three ECE Graduate Faculty members), and neither section names a membership tier.' Leave the rest of the answer, the key points and the evidence unchanged."
+    },
+    "quality": {
+     "id": "q000913",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Key point 3 (the Affiliate Members co-advising limit) goes beyond what the question asks. The question is whether any tier restriction applies to technical-paper readers, and the Affiliate fact is only background for that.",
+      "The answer's example about Affiliate Members is a tangent to the question, which concerns reader eligibility rather than thesis supervision.",
+      "Key point 2 says the handbook 'states no restriction' while also saying it does not address the point. The wording is slightly awkward but consistent."
+     ],
+     "verdict": "revise",
+     "fix": "Delete key point 3 from key_points. In the answer, delete the sentence 'Appendix A.1 sets tier limits only on supervising research; for example, Affiliate Members can co-advise MS theses only.' Keep the rest unchanged. The answer will then be shorter and limited to what was asked.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Fixed the merged citation flagged by the fact checker. The 'including your advisor' wording is now attributed only to Section 3.4, and Section 3.1 is cited separately for 'at least three ECE Graduate Faculty members'. Removed the Appendix A.1 Affiliate tangent from the answer and deleted key point 3, as the quality reviewer asked. Because the answer no longer relies on Appendix A.1, I als",
+   "at": "2026-12-13T19:39:28"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:39:43",
+   "version": {
+    "id": "q000913",
+    "question": "My course instructor is also my advisor and has already approved my non-thesis MS technical paper. Does the handbook restrict which ECE Graduate Faculty membership tier can serve as one of the two additional readers I must recruit?",
+    "answer": "No explicit restriction. Section 3.4 requires approval by three ECE graduate faculty members, including your advisor (Section 3.1: at least three ECE Graduate Faculty members), and neither section names a membership tier. The handbook never explicitly addresses tiers for technical-paper readers, so concluding that any ECE Graduate Faculty member qualifies is a reading of the wording, not a stated rule.",
+    "key_points": [
+     "The technical paper must be approved by three ECE graduate faculty members, including the advisor, and the rule names no membership tier.",
+     "The handbook does not explicitly address membership tiers for technical-paper readers; treating any ECE Graduate Faculty member as eligible is an interpretation of the wording, not a stated rule."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "which must receive approval from at least three members of the ECE Graduate Faculty (see\nAppendix A.1. ECE Graduate Faculty)",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "while the student identifies two additional ECE graduate faculty members to\nreview the completed paper, following its approval by the primary reader.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Technical paper reader tiers",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000913",
+     "answer": "The handbook does not restrict readers to a particular membership tier. It only requires that the technical paper be evaluated and approved by three ECE graduate faculty members, including the student's advisor, so the two additional readers need to be ECE Graduate Faculty. Full, Associate and Affiliate members are all part of the Graduate Faculty (Appendix A.1), and the handbook sets no tier requirement for technical-paper readers.",
+     "pages": [
+      11,
+      13,
+      34,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "Handbook is silent on tier for technical-paper readers. Section 3.1 says approval by at least three members of the ECE Graduate Faculty; Section 3.4 says three ECE graduate faculty members including the student's advisor. Appendix A.1 tiers (Full, Associate, Affiliate) define advising ability for MS/PhD theses only (Affiliate: co-advise MS theses only), not technical-paper reading. Whether Affiliate members count as 'ECE graduate faculty' for this purpose is not explicitly stated, though A.1 lists them as part of the Graduate Faculty. Also the question's premise is slightly off: 3.4 says the course instructor typically becomes the primary reader and the advisor is included among the three; here the instructor and advisor are the same person, so that one person counts once and two more readers are needed. Appendix E.2 advises choosing faculty whose expertise matches the paper and not mass-emailing; it imposes no tier restriction."
+    },
+    "fact_checker": {
+     "id": "q000913",
+     "my_answer": "No. Sections 3.1 and 3.4 only require approval by three ECE Graduate Faculty members, including the advisor, and name no membership tier; the Appendix A.1 tiers govern thesis advising, not technical-paper reading.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000913",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook is silent on membership tiers for technical-paper readers, so this is effectively an unanswerable item, but it is labeled 'scenario'.",
+      "The reference answer opens with 'No explicit restriction', which reads as an affirmative permission and conflicts with the second key point that the handbook does not address the issue.",
+      "The reference answer does not name the office the handbook points to for questions it does not cover (the ECE Graduate Program Coordinator, per the handbook's front matter), which unanswerable items require.",
+      "The answer cites section numbers, which adds reference clutter without helping the grader."
+     ],
+     "verdict": "revise",
+     "fix": "Change question_type to 'unanswerable'. Rewrite the answer to begin: 'The handbook does not specify whether any ECE Graduate Faculty membership tier is restricted for technical-paper readers. It requires three ECE graduate faculty members, including the advisor, to approve the paper, but names no tier. Direct the question to the ECE Graduate Program Coordinator.' Keep key_points as they are, but make the second point state only that the handbook does not address tiers for technical-paper readers and that the student should confirm with the Coordinator. Keep the question wording as is.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-13T19:39:43"
+  }
+ ],
+ "updated": "2026-12-13T19:39:43",
+ "reviews": {
+  "solver": {
+   "id": "q000913",
+   "answer": "The handbook does not restrict readers to a particular membership tier. It only requires that the technical paper be evaluated and approved by three ECE graduate faculty members, including the student's advisor, so the two additional readers need to be ECE Graduate Faculty. Full, Associate and Affiliate members are all part of the Graduate Faculty (Appendix A.1), and the handbook sets no tier requirement for technical-paper readers.",
+   "pages": [
+    11,
+    13,
+    34,
+    55
+   ],
+   "confidence": "medium",
+   "notes": "Handbook is silent on tier for technical-paper readers. Section 3.1 says approval by at least three members of the ECE Graduate Faculty; Section 3.4 says three ECE graduate faculty members including the student's advisor. Appendix A.1 tiers (Full, Associate, Affiliate) define advising ability for MS/PhD theses only (Affiliate: co-advise MS theses only), not technical-paper reading. Whether Affiliate members count as 'ECE graduate faculty' for this purpose is not explicitly stated, though A.1 lists them as part of the Graduate Faculty. Also the question's premise is slightly off: 3.4 says the course instructor typically becomes the primary reader and the advisor is included among the three; here the instructor and advisor are the same person, so that one person counts once and two more readers are needed. Appendix E.2 advises choosing faculty whose expertise matches the paper and not mass-emailing; it imposes no tier restriction."
+  },
+  "fact_checker": {
+   "id": "q000913",
+   "my_answer": "No. Sections 3.1 and 3.4 only require approval by three ECE Graduate Faculty members, including the advisor, and name no membership tier; the Appendix A.1 tiers govern thesis advising, not technical-paper reading.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000913",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook is silent on membership tiers for technical-paper readers, so this is effectively an unanswerable item, but it is labeled 'scenario'.",
+    "The reference answer opens with 'No explicit restriction', which reads as an affirmative permission and conflicts with the second key point that the handbook does not address the issue.",
+    "The reference answer does not name the office the handbook points to for questions it does not cover (the ECE Graduate Program Coordinator, per the handbook's front matter), which unanswerable items require.",
+    "The answer cites section numbers, which adds reference clutter without helping the grader."
+   ],
+   "verdict": "revise",
+   "fix": "Change question_type to 'unanswerable'. Rewrite the answer to begin: 'The handbook does not specify whether any ECE Graduate Faculty membership tier is restricted for technical-paper readers. It requires three ECE graduate faculty members, including the advisor, to approve the paper, but names no tier. Direct the question to the ECE Graduate Program Coordinator.' Keep key_points as they are, but make the second point state only that the handbook does not address tiers for technical-paper readers and that the student should confirm with the Coordinator. Keep the question wording as is.",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ }
+}

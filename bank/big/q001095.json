@@ -1,0 +1,294 @@
+{
+ "question": "I sent my complete, formatted dissertation to every committee member and the ECE Graduate Program Office three weeks before my defense date. My lab has a public seminar the following week, so could I hold the actual defense behind closed doors and present the same research at that seminar instead? If I keep the defense public, how far in advance must it be publicly announced?",
+ "answer": "No. The dissertation defense itself must remain open to general attendance, and its 50-minute presentation and audience questions are open to the public, so it cannot be held behind closed doors. It must be publicly announced at least one week before the event.",
+ "key_points": [
+  "The defense cannot be held behind closed doors; it must remain open to general attendance.",
+  "The presentation and audience-question portions of the defense are public.",
+  "The defense must be publicly announced at least one week in advance."
+ ],
+ "evidence": [
+  {
+   "page": 24,
+   "quote": "• Be announced publicly a minimum of one week prior to the event;\n• Remain open to general attendance;",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "• Presentation: The student gives a 50-minute presentation, which is open to the public.\n• Open Questions: After the presentation, the student addresses questions from the audience.",
+   "found_pages": [
+    25
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.2"
+ ],
+ "topic": "Public dissertation defense",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD candidate",
+ "id": "q001095",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Dissertation defense public access and manuscript preparation",
+   "theme": "Whether a candidate who circulated a complete dissertation on time can schedule a committee-only defense and give a separate public presentation afterward.",
+   "tests": "Advance circulation of the complete dissertation is required. The defense itself must be publicly announced and open for the presentation and audience questions, with committee questioning and deliberation following separately.",
+   "bank_sim": 0.8109
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a candidate who circulated a complete dissertation on time can schedule a committee-only defense and give a sepa",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:39:40",
+   "version": {
+    "id": "q001095",
+    "question": "I sent my complete, formatted dissertation to every committee member and the ECE Graduate Program Office three weeks before my defense date. My lab has a public seminar the following week, so could I hold the actual defense behind closed doors and present the same research at that seminar instead? If I keep the defense public, how much notice does it need?",
+    "answer": "No. The dissertation defense itself must be open to the public for the presentation and audience questions, and it must be publicly announced at least one week beforehand. Circulating the dissertation on time satisfies a separate requirement.",
+    "key_points": [
+     "A later public seminar cannot substitute for public access to the defense itself.",
+     "The public portion of the defense includes the presentation and audience questions.",
+     "The defense must be publicly announced at least one week in advance."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "the\nPhD Dissertation Committee and the ECE Graduate Program Office at least three weeks in advance of the\ndefense date.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "• Be announced publicly a minimum of one week prior to the event;\n• Remain open to general attendance;",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "• Presentation: The student gives a 50-minute presentation, which is open to the public.\n• Open Questions: After the presentation, the student addresses questions from the audience.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2"
+    ],
+    "topic": "Public dissertation defense",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001095",
+     "answer": "No. The defense must remain open to general attendance, and it must be announced publicly at least one week before the event. Only the closed-questions segment, after the public presentation and open questions, is limited to the committee and the student. All committee members must be present, though virtual participation is allowed if all committee members agree. You also need to file the PhD Dissertation Defense Scheduling Application at least three weeks ahead. Your three-week dissertation distribution is already done. A defense held behind closed doors would not comply. If the lab seminar is the defense itself, it must be scheduled, announced at least a week ahead and run in the prescribed format. That means a 50-minute presentation, open questions, closed questions, deliberation and evaluation.",
+     "pages": [
+      24,
+      25
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether a separate lab seminar can double as the defense. It only lists the requirements a defense must meet. The scheduling form is due three weeks ahead, and the seminar is only one week away."
+    },
+    "fact_checker": {
+     "id": "q001095",
+     "my_answer": "No: the defense itself must stay open to general attendance for the 50-minute presentation and the audience questions, with only the closed-questions and deliberation stages private. It must be announced publicly at least one week beforehand, and the PhD Dissertation Defense Scheduling Application is separately due to the Graduate Program Office at least three weeks before the defense.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'Circulating the dissertation on time satisfies a separate requirement' is correct (p.24) but was not asked. It is extraneous grading noise and should be removed.",
+      "Key point 1 ('A later public seminar cannot substitute...') is an inference, not explicit text. It is acceptable only because p.24 requires the defense itself to 'Remain open to general attendance'."
+     ],
+     "missing_conditions_or_conflicts": [
+      "'How much notice does it need?' is ambiguous. The handbook has two notice requirements for the defense: a public announcement at least one week before (p.24) and the Scheduling Application to the Graduate Program Office at least three weeks before (p.24). Answering only 'one week' could mislead a student who has not yet filed the scheduling form. The blind solver raised exactly this point."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1) Change the second question sentence to: 'If I keep the defense public, how far in advance must it be publicly announced?' 2) Delete the final answer sentence about circulating the dissertation. 3) Optionally drop the 3-week circulation evidence quote, since it no longer supports any claim. Keep the p.24 'Be announced publicly...' quote and the p.25 Presentation/Open Questions quotes."
+    },
+    "quality": {
+     "id": "q001095",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer says the defense 'must be open to the public' without noting that the closed-questions segment and deliberation are closed by design, which the key points only partly reflect.",
+      "The premise that a public seminar 'cannot substitute' is an inference from the open-attendance rule, not explicit handbook text. It is reasonable, but it is not stated directly."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the ambiguous 'how much notice' to 'how far in advance must it be publicly announced', so the question has one answer (one week) and does not conflict with the separate three-week Scheduling Application deadline. Deleted the unasked sentence about circulating the dissertation and dropped its now-unused three-week evidence quote. Grounded the 'No' in the explicit 'Remain open to g",
+   "at": "2026-12-13T23:40:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:42:31",
+   "version": {
+    "id": "q001095",
+    "question": "I sent my complete, formatted dissertation to every committee member and the ECE Graduate Program Office three weeks before my defense date. My lab has a public seminar the following week, so could I hold the actual defense behind closed doors and present the same research at that seminar instead? If I keep the defense public, how far in advance must it be publicly announced?",
+    "answer": "No. The dissertation defense itself must remain open to general attendance, and its 50-minute presentation and audience questions are open to the public, so it cannot be held behind closed doors. It must be publicly announced at least one week before the event.",
+    "key_points": [
+     "The defense cannot be held behind closed doors; it must remain open to general attendance.",
+     "The presentation and audience-question portions of the defense are public.",
+     "The defense must be publicly announced at least one week in advance."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "• Be announced publicly a minimum of one week prior to the event;\n• Remain open to general attendance;",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "• Presentation: The student gives a 50-minute presentation, which is open to the public.\n• Open Questions: After the presentation, the student addresses questions from the audience.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2"
+    ],
+    "topic": "Public dissertation defense",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001095",
+     "answer": "No. The dissertation defense must be open to general attendance, with all committee members present, and publicly announced at least one week in advance. A closed defense is not allowed, though the format does include a closed questions segment and deliberation with only the committee. A lab seminar could only count if it is the actual defense, meaning it is announced as such at least one week ahead, open to the public, and attended by the full committee. You must also submit the PhD Dissertation Defense Scheduling Application to the Graduate Program Office at least three weeks before the defense date.",
+     "pages": [
+      24,
+      25
+     ],
+     "confidence": "high",
+     "notes": "The question says the dissertation went out three weeks ahead, but does not mention the scheduling application form, which is a separate three-week requirement. Virtual participation is allowed if all committee members agree.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q001095",
+     "my_answer": "No; the dissertation defense must stay open to general attendance (its presentation and audience questions are public) and must be publicly announced at least one week before the event.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001095",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Correctly reflects Section 4.4.2: the defense must remain open to general attendance, is announced publicly at least one week in advance, and the presentation and open questions are public. The answer omits the closed-questions stage, but nothing in it is wrong. The item has two closely related parts, which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:42:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001095",
+   "answer": "No. The dissertation defense must be open to general attendance, with all committee members present, and publicly announced at least one week in advance. A closed defense is not allowed, though the format does include a closed questions segment and deliberation with only the committee. A lab seminar could only count if it is the actual defense, meaning it is announced as such at least one week ahead, open to the public, and attended by the full committee. You must also submit the PhD Dissertation Defense Scheduling Application to the Graduate Program Office at least three weeks before the defense date.",
+   "pages": [
+    24,
+    25
+   ],
+   "confidence": "high",
+   "notes": "The question says the dissertation went out three weeks ahead, but does not mention the scheduling application form, which is a separate three-week requirement. Virtual participation is allowed if all committee members agree.",
+   "pages_note": ""
+  },
+  "fact_checker": {
+   "id": "q001095",
+   "my_answer": "No; the dissertation defense must stay open to general attendance (its presentation and audience questions are public) and must be publicly announced at least one week before the event.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001095",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Correctly reflects Section 4.4.2: the defense must remain open to general attendance, is announced publicly at least one week in advance, and the presentation and open questions are public. The answer omits the closed-questions stage, but nothing in it is wrong. The item has two closely related parts, which is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "PhD dissertation defense public requirements",
+  "theme": "Whether a dissertation defense can be closed and how far in advance it must be announced.",
+  "tests": "Defense must be announced publicly at least one week prior and remain open to general attendance; the 50-minute presentation and audience questions are public.",
+  "skill": "apply a rule to a case",
+  "text": "PhD dissertation defense public requirements. Whether a dissertation defense can be closed and how far in advance it must be announced. Tests: Defense must be announced publicly at least one week prior and remain open to general attendance; the 50-minute presentation and audience questions are public. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001095",
+  "my_answer": "No. The dissertation defense must remain open to general attendance. Its 50-minute presentation and the open question period are public; only the later closed-question and deliberation stages exclude the audience. A separate lab seminar cannot replace it. The defense must be announced publicly at least one week before the event.",
+  "pages": [
+   24,
+   25
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "question": "My Software Engineering MS advisee has scheduled her thesis defense for December. By then she’ll have all her degree credits and enough ECE residency credits. Her undergraduate transcript shows Programming Methodology I but no Programming Methodology II, and she plans to take II in the spring. Can she keep the December defense since the missing course is remedial?",
+ "answer": "No. Software Engineering requires her to complete 332:351 Programming Methodology II because it is missing from her undergraduate transcript. Its exclusion from ECE residency does not waive the requirement, and she must have completed it or be taking it in the semester of her defense.",
+ "key_points": [
+  "332:351 is required because the undergraduate transcript lacks it.",
+  "The remedial course's exclusion from ECE residency does not waive the requirement.",
+  "Taking 332:351 in spring cannot support a defense in the preceding fall."
+ ],
+ "evidence": [
+  {
+   "page": 40,
+   "quote": "if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "these remedial courses\ndo not contribute to the ECE residency requirement.",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Before\ncompleting the thesis defense, the student must have completed or are completing in the same semester all\nthe credit and coursework requirements listed in Section 3.1 and Section 3.2.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "For details on core and elective courses for each specialization area, students should\nrefer to Appendix B — MS Core/Elective Courses by Specialization Area",
+   "found_pages": [
+    11
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "3.3",
+  "Appendix B.6"
+ ],
+ "topic": "Remediation and Thesis Defense",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS thesis advisor",
+ "id": "q001133",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:36",
+ "source": {
+  "idea": {
+   "category": "Software Engineering remediation and MS defense",
+   "theme": "A Software Engineering thesis student whose scheduled defense precedes the semester in which they will take their last missing Programming Methodology course wants to keep the defense date.",
+   "tests": "Software Engineering requires missing Programming Methodology courses to be completed. MS thesis defense eligibility requires coursework requirements to be completed or in progress in the defense semester.",
+   "bank_sim": 0.7723
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Software Engineering thesis student whose scheduled defense precedes the semester in which they will take their last m",
+   "at": "2026-12-13T23:40:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:42:27",
+   "version": {
+    "id": "q001133",
+    "question": "My Software Engineering MS advisee has scheduled her thesis defense for December. By then she’ll have all her degree credits and enough ECE residency credits. Her undergraduate transcript shows Programming Methodology I but no Programming Methodology II, and she plans to take II in the spring. Can she keep the December defense since the missing course is remedial?",
+    "answer": "No. Software Engineering requires her to complete 332:351 Programming Methodology II because it is missing from her undergraduate transcript. Its exclusion from ECE residency does not waive the requirement, and she must have completed it or be taking it in the semester of her defense.",
+    "key_points": [
+     "332:351 is required because the undergraduate transcript lacks it.",
+     "The remedial course's exclusion from ECE residency does not waive the requirement.",
+     "Taking 332:351 in spring cannot support a defense in the preceding fall."
+    ],
+    "evidence": [
+     {
+      "page": 40,
+      "quote": "if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "these remedial courses\ndo not contribute to the ECE residency requirement.",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Before\ncompleting the thesis defense, the student must have completed or are completing in the same semester all\nthe credit and coursework requirements listed in Section 3.1 and Section 3.2.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "For details on core and elective courses for each specialization area, students should\nrefer to Appendix B — MS Core/Elective Courses by Specialization Area",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.3",
+     "Appendix B.6"
+    ],
+    "topic": "Remediation and Thesis Defense",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS thesis advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001133",
+     "answer": "Probably not as planned. The handbook does not exempt remedial courses from timing. Software Engineering students whose transcripts lack 332:252 or 332:351 'must' complete them (with Graduate Director approval to enroll). Before a thesis defense, a student must have completed, or be completing in that same semester, all the credit and coursework requirements of Sections 3.1 and 3.2. Planning to take Programming Methodology II the semester after the defense does not meet that, so the December defense is at risk. The remedial course does not count toward credits or ECE residency, but that only means it adds to her load. She should ask the Graduate Director/Program Office now. The options are to take the course (with approval) before or during the defense semester, or to move the defense to spring. Also note the defense must be scheduled at least 3 weeks ahead, and the final thesis draft must go to the committee at least 3 weeks before the defense.",
+     "pages": [
+      12,
+      40,
+      41,
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says whether the B.6 remedial courses count as 'coursework requirements' under the Section 3.3 pre-defense rule. B.6 says they 'must be completed' but gives no deadline, and says they do not contribute to residency. My answer treats them as part of the specialization requirements that Section 3.2 points to (Appendix B). An exception would be a Graduate Director/Graduate Program Office decision that the handbook does not describe. Also, today is 2026-12-13, so a December defense may already be inside the 3-week scheduling lead time."
+    },
+    "fact_checker": {
+     "id": "q001133",
+     "my_answer": "No. Because her transcript lacks Programming Methodology II, the Software Engineering specialization requires her to complete 332:351, and before a thesis defense she must have completed or be completing that semester all Section 3.2 coursework requirements (which include the Appendix B requirements), so taking it in spring does not support a December defense.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "There is mild interpretive reliance here. Section 3.2's General Policy (p.11) points students to Appendix B for 'specific requirements', which is what makes the B.6 remedial requirement part of the Section 3.2 coursework requirements checked before the defense (p.12). This reading is defensible, and the blind solver reached the same conclusion."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001133",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Answer depends on reading Section 3.3 (coursework must be completed or in progress in the defense semester) together with the Appendix B.6 remedial-course requirement. That is a sound multi-step inference.",
+      "Question and answer are consistent. The December-defense timing versus spring completion is clear."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:42:27"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001133",
+   "answer": "Probably not as planned. The handbook does not exempt remedial courses from timing. Software Engineering students whose transcripts lack 332:252 or 332:351 'must' complete them (with Graduate Director approval to enroll). Before a thesis defense, a student must have completed, or be completing in that same semester, all the credit and coursework requirements of Sections 3.1 and 3.2. Planning to take Programming Methodology II the semester after the defense does not meet that, so the December defense is at risk. The remedial course does not count toward credits or ECE residency, but that only means it adds to her load. She should ask the Graduate Director/Program Office now. The options are to take the course (with approval) before or during the defense semester, or to move the defense to spring. Also note the defense must be scheduled at least 3 weeks ahead, and the final thesis draft must go to the committee at least 3 weeks before the defense.",
+   "pages": [
+    12,
+    40,
+    41,
+    11
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never says whether the B.6 remedial courses count as 'coursework requirements' under the Section 3.3 pre-defense rule. B.6 says they 'must be completed' but gives no deadline, and says they do not contribute to residency. My answer treats them as part of the specialization requirements that Section 3.2 points to (Appendix B). An exception would be a Graduate Director/Graduate Program Office decision that the handbook does not describe. Also, today is 2026-12-13, so a December defense may already be inside the 3-week scheduling lead time."
+  },
+  "fact_checker": {
+   "id": "q001133",
+   "my_answer": "No. Because her transcript lacks Programming Methodology II, the Software Engineering specialization requires her to complete 332:351, and before a thesis defense she must have completed or be completing that semester all Section 3.2 coursework requirements (which include the Appendix B requirements), so taking it in spring does not support a December defense.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "There is mild interpretive reliance here. Section 3.2's General Policy (p.11) points students to Appendix B for 'specific requirements', which is what makes the B.6 remedial requirement part of the Section 3.2 coursework requirements checked before the defense (p.12). This reading is defensible, and the blind solver reached the same conclusion."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001133",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Answer depends on reading Section 3.3 (coursework must be completed or in progress in the defense semester) together with the Appendix B.6 remedial-course requirement. That is a sound multi-step inference.",
+    "Question and answer are consistent. The December-defense timing versus spring completion is clear."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS Software Engineering remedial courses and thesis defense timing",
+  "theme": "Whether a missing remedial prerequisite course can be taken after the thesis defense semester.",
+  "tests": "Software Engineering MS students whose undergraduate transcripts lack 332:252 or 332:351 must complete them. Remedial courses do not count toward ECE residency but are still required. Before the thesis defense, the student must have completed or be completing in the same semester all credit and coursework requirements.",
+  "skill": "combine two rules",
+  "text": "MS Software Engineering remedial courses and thesis defense timing. Whether a missing remedial prerequisite course can be taken after the thesis defense semester. Tests: Software Engineering MS students whose undergraduate transcripts lack 332:252 or 332:351 must complete them. Remedial courses do not count toward ECE residency but are still required. Before the thesis defense, the student must have completed or be completing in the same semester all credit and coursework requirements. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001133",
+  "my_answer": "No. Software Engineering students whose undergraduate transcripts lack 332:351 must complete it (p.40). Being remedial only means it does not count toward ECE residency; it is still required. The coursework requirements in Section 3.2 include the Appendix B specialization requirements, and a thesis defense requires that all of them be completed or being completed in the defense semester (pp.11–12). Taking the course in spring therefore cannot support a December defense. The defense would need to move, or the course would need to be taken in the defense semester.",
+  "pages": [
+   11,
+   12,
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "question": "I'm a permanent resident starting the ECE non-degree bridge with no prior credits. I'd like to take the normal full-time load in my first semester and stay full-time in the bridge for a second semester. Is that possible, and what grades would I need to apply for degree status after the second term?",
+ "answer": "No. After a full-time first semester of 9 credits, you can take at most 3 more credits in the bridge, which falls below the normal full-time load. You can apply for degree status once you complete 12 graduate credits with at least a B in each course.",
+ "key_points": [
+  "The normal full-time load is 9 credits.",
+  "The 12-credit non-degree cap leaves at most 3 credits for the second semester.",
+  "Applying for degree status requires 12 completed graduate credits with at least a B in each course."
+ ],
+ "evidence": [
+  {
+   "page": 7,
+   "quote": "US Citizens or Permanent Residents can opt for either full-time (a minimum of 9 credits per semester)\nor part-time student status.",
+   "found_pages": [
+    7
+   ]
+  },
+  {
+   "page": 10,
+   "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree\nstudents may apply to transition to matriculated (degree) status.",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 10,
+   "quote": "a maximum of 12 credits can\nbe undertaken as a non-degree student.",
+   "found_pages": [
+    10
+   ]
+  }
+ ],
+ "sections": [
+  "2",
+  "2.5"
+ ],
+ "topic": "Bridge Enrollment Planning",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "permanent resident bridge student",
+ "id": "q001135",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:46",
+ "source": {
+  "idea": {
+   "category": "General non-degree study and full-time registration",
+   "theme": "A permanent resident in the general bridge program wants to start at the normal full-time load and still plan a second semester within the non-degree credit cap.",
+   "tests": "The normal full-time load is nine credits, the non-degree cap is twelve credits, and eligibility to apply for matriculation depends on twelve graduate credits with at least a B in each.",
+   "bank_sim": 0.7734
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A permanent resident in the general bridge program wants to start at the normal full-time load and still plan a second s",
+   "at": "2026-12-13T23:40:46"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:42:52",
+   "version": {
+    "id": "q001135",
+    "question": "I'm a permanent resident starting the ECE non-degree bridge with no prior credits. I'd like to take the normal full-time load in my first semester and stay full-time in the bridge for a second semester. Is that possible, and what grades would I need to apply for degree status after the second term?",
+    "answer": "No. After a full-time first semester of 9 credits, you can take at most 3 more credits in the bridge, which falls below the normal full-time load. You can apply for degree status once you complete 12 graduate credits with at least a B in each course.",
+    "key_points": [
+     "The normal full-time load is 9 credits.",
+     "The 12-credit non-degree cap leaves at most 3 credits for the second semester.",
+     "Applying for degree status requires 12 completed graduate credits with at least a B in each course."
+    ],
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "US Citizens or Permanent Residents can opt for either full-time (a minimum of 9 credits per semester)\nor part-time student status.",
+      "found_pages": [
+       7
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree\nstudents may apply to transition to matriculated (degree) status.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "a maximum of 12 credits can\nbe undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2",
+     "2.5"
+    ],
+    "topic": "Bridge Enrollment Planning",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "permanent resident bridge student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001135",
+     "answer": "No, not as described. Full-time is 9 credits per semester, but a non-degree student may take at most 12 credits in total. After a 9-credit first semester you could take only 3 more credits, so you cannot be full-time in a second bridge semester. As a permanent resident you may study part-time. To apply for degree status you must have completed 12 graduate credits with at least a B in each course.",
+     "pages": [
+      7,
+      10,
+      28
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether a student may exceed 12 credits to stay full-time. It says 'a maximum of 12 credits can be undertaken as a non-degree student'. The B requirement is stated as 'a minimum grade of B in each', so a B- would presumably not qualify."
+    },
+    "fact_checker": {
+     "id": "q001135",
+     "my_answer": "No: non-degree students may take at most 12 credits, so after a 9-credit full-time first semester only 3 credits remain, and applying for degree status requires 12 completed graduate credits with a minimum grade of B in each.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001135",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Assumes the 9-credit full-time rule (Sec. 8.3) applies to non-degree bridge students, which the handbook does not state explicitly. The answer's premise is a reasonable reading, not a clear one.",
+      "Two related parts (feasibility and grade requirement), which is within the focus limit."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:42:52"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001135",
+   "answer": "No, not as described. Full-time is 9 credits per semester, but a non-degree student may take at most 12 credits in total. After a 9-credit first semester you could take only 3 more credits, so you cannot be full-time in a second bridge semester. As a permanent resident you may study part-time. To apply for degree status you must have completed 12 graduate credits with at least a B in each course.",
+   "pages": [
+    7,
+    10,
+    28
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether a student may exceed 12 credits to stay full-time. It says 'a maximum of 12 credits can be undertaken as a non-degree student'. The B requirement is stated as 'a minimum grade of B in each', so a B- would presumably not qualify."
+  },
+  "fact_checker": {
+   "id": "q001135",
+   "my_answer": "No: non-degree students may take at most 12 credits, so after a 9-credit full-time first semester only 3 credits remain, and applying for degree status requires 12 completed graduate credits with a minimum grade of B in each.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001135",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Assumes the 9-credit full-time rule (Sec. 8.3) applies to non-degree bridge students, which the handbook does not state explicitly. The answer's premise is a reasonable reading, not a clear one.",
+    "Two related parts (feasibility and grade requirement), which is within the focus limit."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Non-degree bridge status and transition to degree status",
+  "theme": "Whether a full-time load can be kept for two semesters under the non-degree credit cap, and the grade requirement to transition.",
+  "tests": "Full-time for US citizens/permanent residents is a minimum of 9 credits per semester. Non-degree students may take at most 12 credits. Transition to degree status requires 12 graduate credits with at least a B in each course.",
+  "skill": "count credits",
+  "text": "Non-degree bridge status and transition to degree status. Whether a full-time load can be kept for two semesters under the non-degree credit cap, and the grade requirement to transition. Tests: Full-time for US citizens/permanent residents is a minimum of 9 credits per semester. Non-degree students may take at most 12 credits. Transition to degree status requires 12 graduate credits with at least a B in each course. Skill: count credits."
+ },
+ "audit": {
+  "id": "q001135",
+  "my_answer": "No. Full-time means at least 9 credits per semester (p.7; also 8.3). Non-degree students may take at most 12 credits (p.10), so after a 9-credit first semester only 3 credits remain, which is below full-time. The final-term exception in 8.3 applies to students who have finished the course requirements for a degree, so it does not cover a bridge student. You may apply for degree status after completing 12 graduate credits with at least a B in each course (p.10).",
+  "pages": [
+   7,
+   10,
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

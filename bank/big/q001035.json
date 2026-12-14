@@ -1,0 +1,187 @@
+{
+ "question": "My non-thesis MS technical paper is still based on the prototype I built for an ECE course. I later tested that prototype during my for-credit internship, and those results will make up most of the revision. My internship faculty supervisor offered to take over as primary reader. Can I make that switch if I keep the course project as the basis of the paper?",
+ "answer": "No. The course instructor must serve as primary reader because the paper is still derived from the course project. A non-thesis student may develop an internship report into a technical paper, but adding internship results to this course-project paper leaves the primary-reader requirement in place.",
+ "key_points": [
+  "The course instructor remains the required primary reader for the course-project paper.",
+  "The option to develop an internship report into a technical paper does not change the primary reader for this course-project paper."
+ ],
+ "evidence": [
+  {
+   "page": 55,
+   "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+   "found_pages": [
+    55
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "For MS\nstudents pursuing the non-thesis option, the report can also be turned into the MS Technical\nPaper needed for final graduation.",
+   "found_pages": [
+    15
+   ]
+  }
+ ],
+ "sections": [
+  "3.5",
+  "Appendix E.2"
+ ],
+ "topic": "Technical paper primary reader",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q001035",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:33:02",
+ "source": {
+  "idea": {
+   "category": "Internship preparation and technical paper readership",
+   "theme": "A non-thesis MS student intends to expand a course-project paper using later internship results and wants to replace the original course instructor as primary reader with the internship supervisor.",
+   "tests": "An internship report may be developed into a technical paper. For a technical paper derived from a course project, the project course instructor must serve as primary reader.",
+   "bank_sim": 0.8201
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A non-thesis MS student intends to expand a course-project paper using later internship results and wants to replace the",
+   "at": "2026-12-13T19:33:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T19:36:05",
+   "version": {
+    "id": "q001035",
+    "question": "My non-thesis MS technical paper is still based on the prototype I built for an ECE course. I later tested that prototype during my for-credit internship, and those results will make up most of the revision. My internship faculty supervisor offered to take over as primary reader. Can I make that switch if I keep the course project as the basis of the paper?",
+    "answer": "No. The course instructor must serve as primary reader because the paper is still derived from the course project. A non-thesis student may develop an internship report into a technical paper, but adding internship results to this course-project paper leaves the primary-reader requirement in place.",
+    "key_points": [
+     "The course instructor remains the required primary reader for the course-project paper.",
+     "The option to develop an internship report into a technical paper does not change the primary reader for this course-project paper."
+    ],
+    "evidence": [
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "For MS\nstudents pursuing the non-thesis option, the report can also be turned into the MS Technical\nPaper needed for final graduation.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "Appendix E.2"
+    ],
+    "topic": "Technical paper primary reader",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001035",
+     "answer": "Not as primary reader while the paper is built on the course project. When a technical paper derives from a course project, the course instructor 'must' serve as primary reader. The internship supervisor could still serve as one of the two additional readers, who must be ECE graduate faculty. Alternatively, if you rebase the paper on the internship report, the internship supervisor assesses that report. Section 3.5 says the internship report can be turned into the MS Technical Paper. You would need to confirm with the Graduate Program Office whether the paper then counts as internship-based.",
+     "pages": [
+      13,
+      15,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "Section 3.4 says the course instructor 'typically' becomes primary reader, while Appendix E.2 says 'must'. That is a mild tension. The case is also a hybrid: a course-project basis with mostly internship content. The handbook does not address hybrids."
+    },
+    "fact_checker": {
+     "id": "q001035",
+     "my_answer": "The handbook does not settle this cleanly. Appendix E.2 says the course instructor must be primary reader for a paper derived from a course project. Section 3.4 says that in these scenarios the instructor 'typically' becomes the primary reader.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The flat 'No' presents the course-instructor requirement as settled. Only Appendix E.2 (p.55) uses 'must'. Section 3.4 (p.13), describing the same scenario of a paper built on course work, says 'Typically, the course instructor in these scenarios becomes the primary reader', which is not mandatory."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 3.4 (p.13, 'typically') and Appendix E.2 (p.55, 'must') conflict on exactly the point the question asks: whether someone other than the course instructor may be primary reader.",
+      "The answer turns on that inconsistency. The hybrid case (course-project basis, mostly internship content) adds further uncertainty that the handbook does not address. The blind solver flagged both issues."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001035",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Handbook tension not acknowledged: Section 3.4 says the course instructor 'typically' becomes the primary reader, while Appendix E.2 says the instructor 'must serve as the primary reader' when the paper derives from a course project. The reference answer states 'must' and does not mention the conflict. The instructions require that such tensions not be papered over.",
+      "The second sentence of the answer (adding internship results 'leaves the primary-reader requirement in place') is an inference that the handbook does not state.",
+      "The answer's 'No' is stronger than the handbook supports given the 'typically' wording in Section 3.4."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the reference answer to: 'Probably not. Appendix E.2 says that when a technical paper derives from a course project, the course instructor must serve as primary reader, while Section 3.4 says the instructor typically does. The handbook does not address switching primary readers after internship results are added, so confirm with the ECE Graduate Program Office.' Delete the claim about internship results leaving the requirement in place. Key points: (1) the course instructor is the primary reader for a paper derived from a course project (E.2); (2) Section 3.4 uses 'typically' while E.2 uses 'must', and the handbook does not address the internship-results case.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The flat 'No' presents the course-instructor requirement as settled. Only Appendix E.2 (p.55) uses 'must'. Section 3.4 (p.13), describing the same scenario of a paper built on course work, says 'Typically, the course instructor in these scenarios becomes the primary reader', which is not mandatory.\"]",
+   "at": "2026-12-13T19:36:05"
+  }
+ ],
+ "updated": "2026-12-13T19:36:05",
+ "reviews": {
+  "solver": {
+   "id": "q001035",
+   "answer": "Not as primary reader while the paper is built on the course project. When a technical paper derives from a course project, the course instructor 'must' serve as primary reader. The internship supervisor could still serve as one of the two additional readers, who must be ECE graduate faculty. Alternatively, if you rebase the paper on the internship report, the internship supervisor assesses that report. Section 3.5 says the internship report can be turned into the MS Technical Paper. You would need to confirm with the Graduate Program Office whether the paper then counts as internship-based.",
+   "pages": [
+    13,
+    15,
+    55
+   ],
+   "confidence": "medium",
+   "notes": "Section 3.4 says the course instructor 'typically' becomes primary reader, while Appendix E.2 says 'must'. That is a mild tension. The case is also a hybrid: a course-project basis with mostly internship content. The handbook does not address hybrids."
+  },
+  "fact_checker": {
+   "id": "q001035",
+   "my_answer": "The handbook does not settle this cleanly. Appendix E.2 says the course instructor must be primary reader for a paper derived from a course project. Section 3.4 says that in these scenarios the instructor 'typically' becomes the primary reader.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The flat 'No' presents the course-instructor requirement as settled. Only Appendix E.2 (p.55) uses 'must'. Section 3.4 (p.13), describing the same scenario of a paper built on course work, says 'Typically, the course instructor in these scenarios becomes the primary reader', which is not mandatory."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Section 3.4 (p.13, 'typically') and Appendix E.2 (p.55, 'must') conflict on exactly the point the question asks: whether someone other than the course instructor may be primary reader.",
+    "The answer turns on that inconsistency. The hybrid case (course-project basis, mostly internship content) adds further uncertainty that the handbook does not address. The blind solver flagged both issues."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001035",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Handbook tension not acknowledged: Section 3.4 says the course instructor 'typically' becomes the primary reader, while Appendix E.2 says the instructor 'must serve as the primary reader' when the paper derives from a course project. The reference answer states 'must' and does not mention the conflict. The instructions require that such tensions not be papered over.",
+    "The second sentence of the answer (adding internship results 'leaves the primary-reader requirement in place') is an inference that the handbook does not state.",
+    "The answer's 'No' is stronger than the handbook supports given the 'typically' wording in Section 3.4."
+   ],
+   "verdict": "revise",
+   "fix": "Rewrite the reference answer to: 'Probably not. Appendix E.2 says that when a technical paper derives from a course project, the course instructor must serve as primary reader, while Section 3.4 says the instructor typically does. The handbook does not address switching primary readers after internship results are added, so confirm with the ECE Graduate Program Office.' Delete the claim about internship results leaving the requirement in place. Key points: (1) the course instructor is the primary reader for a paper derived from a course project (E.2); (2) Section 3.4 uses 'typically' while E.2 uses 'must', and the handbook does not address the internship-results case.",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

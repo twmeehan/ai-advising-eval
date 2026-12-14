@@ -1,0 +1,385 @@
+{
+ "question": "I’m an F-1 ECE PhD student. I’ve successfully completed two semesters in the department and finished all my coursework, but my cumulative GPA dropped to 3.42 and I’m on academic probation. My advisor and a company have arranged a dissertation project for the fall. If I register for one research credit under the coursework-completion rule, does that rule also waive CPT's satisfactory-academic-progress requirement?",
+ "answer": "The handbook gives no indication that it does. It presents the 1-credit rule only as a registration requirement for PhD students who have finished coursework. Satisfactory academic progress is listed as a separate CPT eligibility criterion. The handbook does not define satisfactory academic progress or say whether probation fails it, so confirm your eligibility with the ECE Graduate Director before applying.",
+ "key_points": [
+  "The 1-credit rule is presented only as a CPT registration requirement for PhD students who have finished coursework.",
+  "Satisfactory academic progress is a separate CPT eligibility criterion, and the handbook does not say the 1-credit rule waives it.",
+  "The handbook does not define satisfactory academic progress or say whether probation disqualifies a student from CPT, so eligibility should be confirmed with the ECE Graduate Director."
+ ],
+ "evidence": [
+  {
+   "page": 59,
+   "quote": "However, for MS (Thesis option) and PhD students who have finished all coursework requirements, a\n1-credit registration is needed for both fall and spring semesters.",
+   "found_pages": [
+    59
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "Students should have successfully completed two semesters in the department and\nmaintained satisfactory academic progress.",
+   "found_pages": [
+    58
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix G.2.1"
+ ],
+ "topic": "CPT on GPA probation",
+ "question_type": "unanswerable",
+ "difficulty": "medium",
+ "persona": "F-1 PhD student",
+ "id": "q000999",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "CPT coursework completion and academic standing",
+   "theme": "An F-1 doctoral student on GPA probation has completed two departmental semesters and all formal coursework and plans to use the one-credit fall CPT registration provision.",
+   "tests": "The one-credit provision addresses fall or spring registration after coursework completion. CPT eligibility also requires successful completion of two departmental semesters and satisfactory academic progress.",
+   "bank_sim": 0.8326
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An F-1 doctoral student on GPA probation has completed two departmental semesters and all formal coursework and plans to",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:33:27",
+   "version": {
+    "id": "q000999",
+    "question": "I’m an F-1 ECE PhD student. I’ve successfully completed two semesters in the department and finished all my coursework, but my cumulative GPA dropped to 3.42 and I’m on academic probation. My advisor and a company have arranged a dissertation project for the fall. If I register for one research credit, does the coursework-completion provision let me qualify for CPT while I’m on probation?",
+    "answer": "No. One credit meets the fall CPT registration provision for a PhD student who has finished all coursework. CPT separately requires satisfactory academic progress, and your GPA probation prevents you from meeting that requirement.",
+    "key_points": [
+     "One credit meets the fall CPT registration provision after PhD coursework is complete.",
+     "CPT separately requires satisfactory academic progress.",
+     "The student’s GPA probation leaves them ineligible for CPT."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "However, for MS (Thesis option) and PhD students who have finished all coursework requirements, a\n1-credit registration is needed for both fall and spring semesters.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Students should have successfully completed two semesters in the department and\nmaintained satisfactory academic progress.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT on GPA probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000999",
+     "answer": "Registering for one research credit satisfies only the registration requirement. Handbook text: MS thesis and PhD students who have finished all coursework need 1 credit (e.g., 16:332:701/702) in fall and spring. It does not waive the separate eligibility criteria: two completed semesters (met) and 'satisfactory academic progress.' With a 3.42 GPA you are below the PhD 3.5 minimum and on automatic probation. The handbook does not define 'satisfactory academic progress' or say explicitly whether probation bars CPT. The approval risk is real, so ask the Graduate Director before filing. Separately, you would likely also need an approved Reduced Credit Load through Rutgers Global because you would be under 9 credits.",
+     "pages": [
+      27,
+      29,
+      58,
+      59,
+      60
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is silent on whether probation disqualifies CPT. The outcome depends on how 'satisfactory academic progress' is interpreted. The question mentions a fall project, but the current date is December, so the term may need confirming."
+    },
+    "fact_checker": {
+     "id": "q000999",
+     "my_answer": "No. The coursework-completion provision only lets you meet CPT registration with 1 credit in fall/spring; it does not waive the separate requirement to have 'maintained satisfactory academic progress.' The handbook never defines that phrase or says whether GPA probation fails it, so you should confirm with the ECE Graduate Director.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says 'your GPA probation prevents you from meeting that requirement' and key point 3 says probation 'leaves them ineligible for CPT.' The handbook does not say this. p.58 requires 'maintained satisfactory academic progress' but never defines it or links it to probation. p.29 only establishes that a GPA below 3.5 automatically triggers probation. Equating probation with failing satisfactory academic progress is a reasonable inference, not stated text."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is silent on whether academic probation equals lack of 'satisfactory academic progress' (pp.27-29, 58). The blind solver correctly flagged this."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'No. The 1-credit provision only satisfies the fall CPT registration requirement for PhD students who have finished coursework. It does not waive the separate eligibility criterion of having maintained satisfactory academic progress. Your 3.42 GPA is below the PhD 3.5 minimum and puts you on probation. The handbook does not define satisfactory academic progress or say whether probation bars CPT, so confirm with the ECE Graduate Director before applying.' Replace key point 3 with: 'The handbook does not define satisfactory academic progress or state whether probation disqualifies CPT; GPA below 3.5 triggers probation.' Keep the existing evidence."
+    },
+    "quality": {
+     "id": "q000999",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer and key point 3 assert that GPA probation makes the student ineligible for CPT. The handbook says only that CPT requires 'satisfactory academic progress' and does not define that term or link it to probation. The reference answer states an inference as if it were a handbook rule.",
+      "The question is a two-part scenario (registration provision plus CPT eligibility), which is acceptable, but the second part depends on the undefined term."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the answer so it says: One credit meets the fall CPT registration provision for a PhD student who has finished all coursework. CPT also requires satisfactory academic progress, which the handbook does not define. Probation under Section 8.4 is a strong signal of unsatisfactory progress, so confirm eligibility with the ECE Graduate Program Office. Change key point 3 to: 'Probation makes satisfactory academic progress doubtful, so eligibility must be confirmed.'",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers objected that the handbook never says whether probation counts as failing 'satisfactory academic progress'. I narrowed the question so it asks only whether the 1-credit coursework-completion provision waives that separate requirement. The handbook answers this clearly: No. The answer and key point 3 now state that the handbook does not define the term or link it to probatio",
+   "at": "2026-12-13T19:34:45"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:37:31",
+   "version": {
+    "id": "q000999",
+    "question": "I’m an F-1 ECE PhD student. I’ve successfully completed two semesters in the department and finished all my coursework, but my cumulative GPA dropped to 3.42 and I’m on academic probation. My advisor and a company have arranged a dissertation project for the fall. If I register for one research credit under the coursework-completion provision, does that provision also excuse me from CPT's satisfactory-academic-progress requirement?",
+    "answer": "No. The 1-credit provision covers only the fall/spring CPT registration requirement for PhD students who have finished coursework. Having maintained satisfactory academic progress is a separate eligibility criterion that the provision does not waive. The handbook does not define satisfactory academic progress or say whether probation fails it, so confirm your eligibility with the ECE Graduate Director before applying.",
+    "key_points": [
+     "No, the 1-credit provision satisfies only the CPT registration requirement for PhD students who have finished coursework.",
+     "Satisfactory academic progress is a separate CPT eligibility criterion that the provision does not waive.",
+     "The handbook does not define satisfactory academic progress or say whether probation disqualifies a student from CPT, so eligibility should be confirmed with the ECE Graduate Director."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "However, for MS (Thesis option) and PhD students who have finished all coursework requirements, a\n1-credit registration is needed for both fall and spring semesters.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Students should have successfully completed two semesters in the department and\nmaintained satisfactory academic progress.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT on GPA probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000999",
+     "answer": "No. The 1-credit registration provision only sets the credit load for CPT: MS thesis and PhD students who have finished coursework register for 1 credit in fall and spring. It does not waive the separate CPT eligibility criteria, which include having completed two semesters and maintaining satisfactory academic progress. Your GPA of 3.42 is below the PhD minimum of 3.5 and has put you on probation, so your progress is likely to be questioned. You meet the two-semester criterion, but the handbook does not say whether probation alone defeats CPT. The ECE Graduate Director reviews the CPT request form first, so ask the Director before applying through Rutgers Global.",
+     "pages": [
+      58,
+      59,
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never defines 'satisfactory academic progress' for CPT, and it never says explicitly that probation disqualifies a student from CPT. The answer is therefore an inference that the registration provision does not waive the progress requirement. A PhD student could register for 1 to 9 credits of 701/702, 1 to 3 credits of 601/602, or 0-credit 844, so 'one research credit' is consistent with the rules."
+    },
+    "fact_checker": {
+     "id": "q000999",
+     "my_answer": "No: the 1-credit provision only sets the fall/spring registration load for PhD students who have finished coursework, and satisfactory academic progress remains a separate CPT criterion; the handbook does not say whether probation fails it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000999",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer's flat 'No' goes slightly beyond the text. The handbook describes the 1-credit requirement only as a registration rule and lists satisfactory academic progress as a separate CPT criterion, but it never states that the 1-credit rule does not waive SAP. The answer should say the handbook does not indicate a waiver rather than assert one.",
+      "The question's framing of a 'coursework-completion provision' that might 'excuse' SAP presupposes an exemption that the handbook does not describe."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the answer's first sentence to: 'The handbook presents the 1-credit rule only as a registration requirement for PhD students who have finished coursework, and it does not say that this rule waives satisfactory academic progress, which is a separate CPT criterion.' Keep the statement that the handbook does not define SAP or say whether probation disqualifies a student, and that eligibility should be confirmed with the ECE Graduate Director. Optionally reword the question to 'does that rule also waive...' instead of 'excuse me from.'",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the question from 'excuse me from' to 'waive' so it no longer presupposes an exemption. Replaced the flat 'No' with what the handbook actually supports: it presents the 1-credit rule only as a registration requirement and gives no indication that the rule waives satisfactory academic progress. Updated key points 1 and 2 to match. Kept the statement that SAP and probation are unde",
+   "at": "2026-12-13T19:38:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:39:19",
+   "version": {
+    "id": "q000999",
+    "question": "I’m an F-1 ECE PhD student. I’ve successfully completed two semesters in the department and finished all my coursework, but my cumulative GPA dropped to 3.42 and I’m on academic probation. My advisor and a company have arranged a dissertation project for the fall. If I register for one research credit under the coursework-completion rule, does that rule also waive CPT's satisfactory-academic-progress requirement?",
+    "answer": "The handbook gives no indication that it does. It presents the 1-credit rule only as a registration requirement for PhD students who have finished coursework. Satisfactory academic progress is listed as a separate CPT eligibility criterion. The handbook does not define satisfactory academic progress or say whether probation fails it, so confirm your eligibility with the ECE Graduate Director before applying.",
+    "key_points": [
+     "The 1-credit rule is presented only as a CPT registration requirement for PhD students who have finished coursework.",
+     "Satisfactory academic progress is a separate CPT eligibility criterion, and the handbook does not say the 1-credit rule waives it.",
+     "The handbook does not define satisfactory academic progress or say whether probation disqualifies a student from CPT, so eligibility should be confirmed with the ECE Graduate Director."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "However, for MS (Thesis option) and PhD students who have finished all coursework requirements, a\n1-credit registration is needed for both fall and spring semesters.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Students should have successfully completed two semesters in the department and\nmaintained satisfactory academic progress.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT on GPA probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000999",
+     "answer": "No. The 1-credit registration is only the registration requirement for MS-thesis/PhD students who have finished coursework. It does not waive the separate CPT requirement of having completed two semesters and maintaining satisfactory academic progress. With a 3.42 GPA you are below the 3.5 PhD minimum and are on probation, so your eligibility is at risk. Talk to the ECE Graduate Director before submitting the ECE CPT Request Form. The project must also be integral to your dissertation, with advisor and company letters.",
+     "pages": [
+      27,
+      29,
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define 'satisfactory academic progress' for CPT, so it does not explicitly say whether probation or a GPA below 3.5 disqualifies a student. That determination would rest with the Graduate Director. Rutgers Global makes the final CPT approval. Note also that the handbook says full-time means 9 credits, while CPT lets coursework-complete PhD students register for 1 credit in fall/spring."
+    },
+    "fact_checker": {
+     "id": "q000999",
+     "my_answer": "Nothing in the handbook says the 1-credit registration rule waives the separate CPT requirement of satisfactory academic progress. The handbook also does not define that term or say whether probation fails it, so the student should confirm eligibility with the ECE Graduate Director.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000999",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The core answer is that the handbook does not specify whether the 1-credit rule affects satisfactory academic progress, so the item is closer to unanswerable than to a scenario that applies rules to reach a verdict.",
+      "Key points 1 and 2 overlap, and key point 3 adds a recommendation to confirm with the ECE Graduate Director that goes slightly beyond what was asked."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T19:39:19"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q000999",
+   "answer": "No. The 1-credit registration is only the registration requirement for MS-thesis/PhD students who have finished coursework. It does not waive the separate CPT requirement of having completed two semesters and maintaining satisfactory academic progress. With a 3.42 GPA you are below the 3.5 PhD minimum and are on probation, so your eligibility is at risk. Talk to the ECE Graduate Director before submitting the ECE CPT Request Form. The project must also be integral to your dissertation, with advisor and company letters.",
+   "pages": [
+    27,
+    29,
+    58,
+    59
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not define 'satisfactory academic progress' for CPT, so it does not explicitly say whether probation or a GPA below 3.5 disqualifies a student. That determination would rest with the Graduate Director. Rutgers Global makes the final CPT approval. Note also that the handbook says full-time means 9 credits, while CPT lets coursework-complete PhD students register for 1 credit in fall/spring."
+  },
+  "fact_checker": {
+   "id": "q000999",
+   "my_answer": "Nothing in the handbook says the 1-credit registration rule waives the separate CPT requirement of satisfactory academic progress. The handbook also does not define that term or say whether probation fails it, so the student should confirm eligibility with the ECE Graduate Director.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000999",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The core answer is that the handbook does not specify whether the 1-credit rule affects satisfactory academic progress, so the item is closer to unanswerable than to a scenario that applies rules to reach a verdict.",
+    "Key points 1 and 2 overlap, and key point 3 adds a recommendation to confirm with the ECE Graduate Director that goes slightly beyond what was asked."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "CPT eligibility and PhD 1-credit registration",
+  "theme": "Whether the 1-credit registration rule for PhD students who finished coursework waives CPT's satisfactory academic progress requirement.",
+  "tests": "The 1-credit registration rule for PhD/MS thesis students who finished coursework is only a registration requirement. Satisfactory academic progress is a separate CPT criterion. The handbook does not define satisfactory progress or say whether probation fails it. Confirm with the ECE Graduate Director.",
+  "skill": "recognise the document is silent",
+  "text": "CPT eligibility and PhD 1-credit registration. Whether the 1-credit registration rule for PhD students who finished coursework waives CPT's satisfactory academic progress requirement. Tests: The 1-credit registration rule for PhD/MS thesis students who finished coursework is only a registration requirement. Satisfactory academic progress is a separate CPT criterion. The handbook does not define satisfactory progress or say whether probation fails it. Confirm with the ECE Graduate Director. Skill: recognise the document is silent."
+ },
+ "audit": {
+  "id": "q000999",
+  "my_answer": "Nothing in the handbook says so. The 1-credit rule (p.59) appears only under CPT registration requirements, for MS-thesis and PhD students who have finished coursework. 'Maintained satisfactory academic progress' is a separate eligibility criterion under Academic Tenure (p.58). The handbook does not define satisfactory academic progress for CPT and does not say whether probation (triggered here by GPA below 3.5, p.29) fails it. The student should confirm eligibility with the ECE Graduate Director, who reviews the CPT request form.",
+  "pages": [
+   29,
+   58,
+   59
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

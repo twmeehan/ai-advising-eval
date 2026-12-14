@@ -1,0 +1,269 @@
+{
+ "question": "I'm submitting my Transfer of Credit Application to the ECE Graduate Program Office now for an otherwise eligible course from my previous university. I already have 9 Rutgers graduate credits with grades of B or higher. The course will be five years and eleven months old on the day I submit, but it will be over six years old by the time SGS decides. Would that make the course too old?",
+ "answer": "No. The six-year cutoff is measured against the transfer request. A course that is five years and eleven months old when you submit is within the age limit, even if SGS's final approval comes after the six-year mark.",
+ "key_points": [
+  "The six-year age cutoff is measured at the transfer request date.",
+  "A course within the age limit at submission remains eligible on age grounds even if the decision comes after the six-year mark."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 27,
+   "quote": "Once filled out, it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+   "found_pages": [
+    27
+   ]
+  }
+ ],
+ "sections": [
+  "7"
+ ],
+ "topic": "Transfer request timing",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student transferring credits",
+ "id": "q001028",
+ "status": "rejected",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:32:58",
+ "source": {
+  "idea": {
+   "category": "Leave planning and transfer credit age",
+   "theme": "An MS student planning an approved enrollment break wants to time a transfer request for an otherwise eligible external course that reaches the six-year boundary during the break.",
+   "tests": "Transfer eligibility is measured against the date of the transfer request. Matriculation Continued preserves enrollment during an approved break.",
+   "bank_sim": 0.8179
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student planning an approved enrollment break wants to time a transfer request for an otherwise eligible external ",
+   "at": "2026-12-13T19:32:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:35:07",
+   "version": {
+    "id": "q001028",
+    "question": "I’m taking an approved spring break from my MS under Matriculation Continued. I have a complete transfer application for an otherwise eligible course from my previous university, and I’ve already earned 9 Rutgers graduate credits with grades of B or higher. The old course will be five years and eleven months old when I submit before the break, but it’ll be over six years old when SGS is expected to make its decision. Would that timing make the course too old?",
+    "answer": "No. The six-year cutoff is measured on the transfer request date, so a course that is five years and eleven months old when you submit remains within the age limit even if final approval comes after the six-year mark.",
+    "key_points": [
+     "The six-year age cutoff is measured at the transfer request date.",
+     "A course within the age limit at submission remains eligible on age grounds if the decision comes after the six-year mark."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Once filled out, it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "Transfer request timing",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student planning an enrollment break"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001028",
+     "answer": "No, the timing does not make it too old. The rule is that a course taken more than six years prior to the transfer request will not be considered, so age is measured against the request date. Your request is submitted at 5 years 11 months, so it passes the age test. The handbook does not tie age to the date of SGS's decision. You also meet the other stated conditions: 9 Rutgers graduate credits at B or higher, and a B or better in the course (B- is not accepted). Procedurally, the application goes to the ECE Graduate Program Office for initial approval and then to SGS for final approval, and you must include transcripts and syllabi. Submit well ahead of the break and the three-week lead time.",
+     "pages": [
+      26,
+      27,
+      6
+     ],
+     "confidence": "medium",
+     "notes": "'Transfer request' is not defined. It is most naturally the submission date, but the handbook does not say whether it means submission to ECE, ECE's approval, or SGS's decision. The answer relies on the plain reading. Matriculation Continued status does not affect transfer eligibility per the handbook, which is silent on any interaction. The MS cap is 12 external graduate credits."
+    },
+    "fact_checker": {
+     "id": "q001028",
+     "my_answer": "No. The cutoff excludes courses taken 'more than six years prior to the transfer request', so a course 5 years 11 months old at submission is within the limit, even if SGS decides later.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer itself is fine.",
+      "The question's phrase 'approved spring break from my MS under Matriculation Continued' is confusing. In the handbook, 'spring break' refers to short courses (p.12, p.26), while Matriculation Continued is a term-long status (p.31). The phrase could mislead graders or solvers."
+     ],
+     "missing_conditions_or_conflicts": [
+      "'Transfer request' is not defined (p.26). However, the request is the application the student submits (p.27), so measuring the cutoff from the submission date is the natural reading."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace 'approved spring break from my MS under Matriculation Continued' with 'an approved semester away under Matriculation Continued status'. Alternatively, drop the Matriculation Continued detail, since it is irrelevant to the question. Optionally write 'when I submit it to the ECE Graduate Program Office before the break'. No change to the answer or key points."
+    },
+    "quality": {
+     "id": "q001028",
+     "scores": {
+      "clarity": 3,
+      "realism": 2,
+      "value": 3
+     },
+     "issues": [
+      "The Matriculation Continued premise does not fit a spring break. Section 12.1 describes it as a status for a brief hiatus or extraordinary circumstances, and the handbook treats spring break only as a short-course context. The premise is distracting and unrealistic.",
+      "The answer's reading that the 'transfer request' date is the date of submission is a reasonable inference from Section 7 (the application goes to the ECE office first, then SGS), but the question's wording leaves that point open."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the sentence about the approved spring break under Matriculation Continued. Replace the opening with a plain statement such as: 'I'm submitting my Transfer of Credit Application now for an otherwise eligible course from my previous university. I already have 9 Rutgers graduate credits with grades of B or higher. The course will be five years and eleven months old on the day I submit, but it will be over six years old by the time SGS decides. Would that make the course too old?' Keep the rest of the question and the reference answer unchanged.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the confusing premise about a spring break under Matriculation Continued status, which was irrelevant and implausible. The question now says plainly that the age is measured on the day the student submits the Transfer of Credit Application. The answer and key points are unchanged in substance. Updated the persona.",
+   "at": "2026-12-13T19:36:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T19:38:02",
+   "version": {
+    "id": "q001028",
+    "question": "I'm submitting my Transfer of Credit Application to the ECE Graduate Program Office now for an otherwise eligible course from my previous university. I already have 9 Rutgers graduate credits with grades of B or higher. The course will be five years and eleven months old on the day I submit, but it will be over six years old by the time SGS decides. Would that make the course too old?",
+    "answer": "No. The six-year cutoff is measured against the transfer request. A course that is five years and eleven months old when you submit is within the age limit, even if SGS's final approval comes after the six-year mark.",
+    "key_points": [
+     "The six-year age cutoff is measured at the transfer request date.",
+     "A course within the age limit at submission remains eligible on age grounds even if the decision comes after the six-year mark."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Any course taken\nmore than six years prior to the transfer request will not be considered.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Once filled out, it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "Transfer request timing",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student transferring credits"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001028",
+     "answer": "No. On the handbook's wording, the course is not too old. The rule is that a course taken more than six years prior to the transfer request will not be considered. Your request is submitted now, when the course is five years eleven months old, so it falls within the limit. Your other conditions (9 Rutgers graduate credits at B or higher, an eligible course with a grade of B or above) also appear to be met. The course must also be relevant to the ECE program, must not be a research, lab, independent-study or short course, and must not be an online course. For MS students, at most 12 credits can be transferred.",
+     "pages": [
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define which date counts as 'the transfer request': submission to the ECE Program Office or SGS's final decision. It also does not say whether the course's age is measured from the semester start or end. Its wording ('prior to the transfer request') and process (ECE office first, then SGS) suggest the submission date, but this is an inference. Confirm with the Graduate Program Office, ideally in writing, since processing takes time."
+    },
+    "fact_checker": {
+     "id": "q001028",
+     "my_answer": "The handbook says only that courses taken 'more than six years prior to the transfer request' are not considered (p.26). It does not say whether the request date is the submission to the ECE office or the SGS decision, or from what point in the course the age is counted, so this edge case cannot be settled definitively.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference flatly says 'The six-year cutoff is measured against the transfer request' and treats that as your submission date. The handbook (p.26) never defines the 'transfer request' date. The process runs through two approvals: ECE gives initial approval and SGS gives final approval (p.27). Treating the submission date as decisive is an inference, not stated text.",
+      "The reference says the course stays eligible even after SGS approval comes past six years. The handbook does not address this; SGS gives final approval under its own policies (pp.6, 27)."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not say from what point a course's age is counted (course start, course end, or semester). For a course five years eleven months old, that choice decides the answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001028",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question supplies the 9-credit Rutgers prerequisite, so the transfer eligibility gate is not a confound. The age measurement rule is clearly tested.",
+      "The rule is narrow and somewhat close to trivial, so its advising value is moderate.",
+      "Key point 2 is a reasonable reading of 'taken more than six years prior to the transfer request' and is consistent with the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference flatly says 'The six-year cutoff is measured against the transfer request' and treats that as your submission date. The handbook (p.26) never defines the 'transfer request' date. The process runs through two approvals: ECE gives initial approval and SGS gives final approval (p.27). Treating the submission date as decisive is an inference, not stated text.\", \"The reference says the ",
+   "at": "2026-12-13T19:38:02"
+  }
+ ],
+ "updated": "2026-12-13T19:38:02",
+ "reviews": {
+  "solver": {
+   "id": "q001028",
+   "answer": "No. On the handbook's wording, the course is not too old. The rule is that a course taken more than six years prior to the transfer request will not be considered. Your request is submitted now, when the course is five years eleven months old, so it falls within the limit. Your other conditions (9 Rutgers graduate credits at B or higher, an eligible course with a grade of B or above) also appear to be met. The course must also be relevant to the ECE program, must not be a research, lab, independent-study or short course, and must not be an online course. For MS students, at most 12 credits can be transferred.",
+   "pages": [
+    26,
+    27
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not define which date counts as 'the transfer request': submission to the ECE Program Office or SGS's final decision. It also does not say whether the course's age is measured from the semester start or end. Its wording ('prior to the transfer request') and process (ECE office first, then SGS) suggest the submission date, but this is an inference. Confirm with the Graduate Program Office, ideally in writing, since processing takes time."
+  },
+  "fact_checker": {
+   "id": "q001028",
+   "my_answer": "The handbook says only that courses taken 'more than six years prior to the transfer request' are not considered (p.26). It does not say whether the request date is the submission to the ECE office or the SGS decision, or from what point in the course the age is counted, so this edge case cannot be settled definitively.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference flatly says 'The six-year cutoff is measured against the transfer request' and treats that as your submission date. The handbook (p.26) never defines the 'transfer request' date. The process runs through two approvals: ECE gives initial approval and SGS gives final approval (p.27). Treating the submission date as decisive is an inference, not stated text.",
+    "The reference says the course stays eligible even after SGS approval comes past six years. The handbook does not address this; SGS gives final approval under its own policies (pp.6, 27)."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The handbook does not say from what point a course's age is counted (course start, course end, or semester). For a course five years eleven months old, that choice decides the answer."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001028",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question supplies the 9-credit Rutgers prerequisite, so the transfer eligibility gate is not a confound. The age measurement rule is clearly tested.",
+    "The rule is narrow and somewhat close to trivial, so its advising value is moderate.",
+    "Key point 2 is a reasonable reading of 'taken more than six years prior to the transfer request' and is consistent with the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

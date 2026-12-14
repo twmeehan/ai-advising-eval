@@ -1,0 +1,314 @@
+{
+ "question": "I’m an F-1 non-thesis MS student in good academic standing, with my technical paper approved and one Incomplete from last semester as my only unfinished course item. I’m trying to keep my work plans separate from my graduation plans. Does this grade fit the allowance in the OPT-specific Incomplete criterion, and can I still receive my degree in May if the grade is still recorded as an Incomplete then?",
+ "answer": "Yes on the OPT criterion: a single Incomplete from the immediately preceding semester is within its allowance. However, the general Incomplete policy separately says students with IN grades are not eligible for practical training, so the two provisions are in tension on overall OPT eligibility. No on graduation: SGS will not permit students with IN grades to graduate, so you cannot receive the May degree while the Incomplete remains on your record.",
+ "key_points": [
+  "The OPT-specific criterion permits one IN from the immediately preceding semester.",
+  "The general IN policy bars practical training and is in tension with the OPT-specific criterion.",
+  "SGS will not permit graduation while the IN grade is on the record."
+ ],
+ "evidence": [
+  {
+   "page": 59,
+   "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+   "found_pages": [
+    59
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "the School of Graduate Studies will not permit students with IN grades to graduate.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "Appendix G.2.2"
+ ],
+ "topic": "OPT and unresolved Incompletes",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "F-1 non-thesis MS student",
+ "id": "q001000",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Post-completion OPT and MS graduation eligibility",
+   "theme": "An F-1 MS student who has otherwise finished coursework but received an Incomplete last semester wants to distinguish the handbook's OPT grade criterion from eligibility for the next degree date.",
+   "tests": "The OPT passage specifies an immediately preceding semester exception to its Incomplete limit, and the graduation rule separately bars degree conferral with an unresolved IN.",
+   "bank_sim": 0.8331
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An F-1 MS student who has otherwise finished coursework but received an Incomplete last semester wants to distinguish th",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:33:27",
+   "version": {
+    "id": "q001000",
+    "question": "I’m an F-1 non-thesis MS student in good academic standing, with my technical paper approved and one Incomplete from last semester as my only unfinished course item. I’m trying to keep my work plans separate from my graduation plans. Does this grade fit the exception in the OPT-specific Incomplete criterion, and can I still receive my degree in May if the grade stays unresolved?",
+    "answer": "Yes, your single Incomplete from the immediately preceding semester fits the OPT-specific grade criterion. The general Incomplete policy separately bars students with an IN from practical training, so the two provisions are in tension on overall OPT eligibility. SGS will bar May graduation if the IN remains unresolved.",
+    "key_points": [
+     "The OPT-specific criterion permits one IN from the immediately preceding semester.",
+     "The general IN policy bars practical training and is in tension with the OPT-specific criterion.",
+     "SGS will bar graduation while the IN remains unresolved."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "the School of Graduate Studies will not permit students with IN grades to graduate.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2.2"
+    ],
+    "topic": "OPT and unresolved Incompletes",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "F-1 non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001000",
+     "answer": "On the OPT criterion, yes. OPT eligibility requires good standing and no more than one Incomplete, provided it is from the immediately preceding semester. One Incomplete from last semester fits. On graduation, no: the School of Graduate Studies will not let students with IN grades graduate. You would need to resolve the Incomplete first. It must be cleared within one semester after the original term, or you must request conversion to a Permanent Incomplete (PIN) through the ECE office. If it remains unresolved, you should not expect a May degree.",
+     "pages": [
+      28,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "Inconsistency: page 28 says students with IN grades are not eligible for practical training, while page 59 explicitly allows OPT with one Incomplete from the immediately preceding semester. The handbook also doesn't say whether a PIN lets SGS confer a degree; it says only that ECE won't endorse applications with more than two PINs."
+    },
+    "fact_checker": {
+     "id": "q001000",
+     "my_answer": "Yes. One Incomplete from the immediately preceding semester fits the OPT criterion on p.59, although p.28 separately bars students with IN grades from practical training. You cannot graduate in May while the IN remains unresolved, because SGS does not permit students with IN grades to graduate.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The p.28 vs p.59 conflict is real, and the reference correctly discloses it rather than hiding it. The question is scoped to the OPT-specific criterion, so the answer is clear."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001000",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer says SGS will bar May graduation 'if the IN remains unresolved'. The handbook says an IN not resolved within one semester must be converted to a PIN, and the ECE office refuses degree endorsement only above two PINs. So a single unresolved IN that becomes a PIN does not automatically bar graduation. The answer is incomplete on this point.",
+      "The question calls the OPT-specific criterion an 'exception'. The handbook frames it as a permissive condition, not an exception. This is minor."
+     ],
+     "verdict": "revise",
+     "fix": "Replace the third key point and the final sentence of the answer with: 'While an IN is on record, SGS will not permit graduation. An IN not resolved within one semester must be converted to a PIN, and ECE will not endorse degree applications only with more than two PINs.' Keep the other two key points as written.",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the graduation sub-question to cover only the case where the grade is still recorded as an Incomplete at May. The handbook's SGS bar then gives one crisp answer. I did not adopt the suggested PIN wording, for two reasons. First, the handbook never says that a PIN escapes the SGS 'IN grades' bar. Second, the 'more than two PINs' rule only limits ECE endorsement and does not grant ",
+   "at": "2026-12-13T19:34:45"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:37:31",
+   "version": {
+    "id": "q001000",
+    "question": "I’m an F-1 non-thesis MS student in good academic standing, with my technical paper approved and one Incomplete from last semester as my only unfinished course item. I’m trying to keep my work plans separate from my graduation plans. Does this grade fit the allowance in the OPT-specific Incomplete criterion, and can I still receive my degree in May if the grade is still recorded as an Incomplete then?",
+    "answer": "Yes on the OPT criterion: a single Incomplete from the immediately preceding semester is within its allowance. However, the general Incomplete policy separately says students with IN grades are not eligible for practical training, so the two provisions are in tension on overall OPT eligibility. No on graduation: SGS will not permit students with IN grades to graduate, so you cannot receive the May degree while the Incomplete remains on your record.",
+    "key_points": [
+     "The OPT-specific criterion permits one IN from the immediately preceding semester.",
+     "The general IN policy bars practical training and is in tension with the OPT-specific criterion.",
+     "SGS will not permit graduation while the IN grade is on the record."
+    ],
+    "evidence": [
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "the School of Graduate Studies will not permit students with IN grades to graduate.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2.2"
+    ],
+    "topic": "OPT and unresolved Incompletes",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "F-1 non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001000",
+     "answer": "The OPT-specific criterion allows no more than one Incomplete, and only if it is from the immediately preceding semester. One Incomplete from last semester therefore fits that criterion, assuming your standing is good. On the degree, though, no: the School of Graduate Studies will not allow students with IN grades to graduate, so the Incomplete must be resolved before May. An Incomplete is meant to be resolved within one semester of the original semester; after that it must be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+     "pages": [
+      59,
+      28
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is inconsistent on practical training. Section 8.2 says students with IN grades are not eligible for 'for-credit internships and practical training', which would include OPT. Appendix G.2.2 tolerates one IN from the immediately preceding semester. Confirm with the Graduate Director and Rutgers Global. The Appendix G.2.2 reading is the more specific one for OPT. The degree rule is clear and unaffected by the technical paper being approved."
+    },
+    "fact_checker": {
+     "id": "q001000",
+     "my_answer": "Yes, one Incomplete from the immediately preceding semester fits the OPT-specific allowance (p.59), though Section 8.2 (p.28) conflicts on practical training generally; and no, SGS will not let you graduate while an IN grade remains.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook's conflict between Section 8.2 and G.2.2 is correctly flagged. The question is narrowly scoped to the OPT-specific criterion, so the answer is still determinable."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001000",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 5
+     },
+     "issues": [
+      "The phrase 'I'm trying to keep my work plans separate from my graduation plans' is unnatural and adds nothing. The 'technical paper approved' detail is irrelevant to the answer.",
+      "The reference answer correctly identifies the OPT-versus-general-IN tension, which is the point of the item, and the graduation rule is stated directly in Section 8.2."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:37:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:39:34"
+  }
+ ],
+ "updated": "2026-12-13T19:39:34",
+ "reviews": {
+  "solver": {
+   "id": "q001000",
+   "answer": "The OPT-specific criterion allows no more than one Incomplete, and only if it is from the immediately preceding semester. One Incomplete from last semester therefore fits that criterion, assuming your standing is good. On the degree, though, no: the School of Graduate Studies will not allow students with IN grades to graduate, so the Incomplete must be resolved before May. An Incomplete is meant to be resolved within one semester of the original semester; after that it must be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+   "pages": [
+    59,
+    28
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is inconsistent on practical training. Section 8.2 says students with IN grades are not eligible for 'for-credit internships and practical training', which would include OPT. Appendix G.2.2 tolerates one IN from the immediately preceding semester. Confirm with the Graduate Director and Rutgers Global. The Appendix G.2.2 reading is the more specific one for OPT. The degree rule is clear and unaffected by the technical paper being approved."
+  },
+  "fact_checker": {
+   "id": "q001000",
+   "my_answer": "Yes, one Incomplete from the immediately preceding semester fits the OPT-specific allowance (p.59), though Section 8.2 (p.28) conflicts on practical training generally; and no, SGS will not let you graduate while an IN grade remains.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook's conflict between Section 8.2 and G.2.2 is correctly flagged. The question is narrowly scoped to the OPT-specific criterion, so the answer is still determinable."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001000",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 5
+   },
+   "issues": [
+    "The phrase 'I'm trying to keep my work plans separate from my graduation plans' is unnatural and adds nothing. The 'technical paper approved' detail is irrelevant to the answer.",
+    "The reference answer correctly identifies the OPT-versus-general-IN tension, which is the point of the item, and the graduation rule is stated directly in Section 8.2."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "Incomplete grades: OPT eligibility and graduation",
+  "theme": "How one Incomplete affects OPT eligibility under two provisions and May graduation.",
+  "tests": "OPT criterion allows no more than one IN, from the immediately preceding semester. General IN policy says IN students are ineligible for practical training, creating tension. SGS will not permit students with IN grades to graduate.",
+  "skill": "combine two rules and notice conflict",
+  "text": "Incomplete grades: OPT eligibility and graduation. How one Incomplete affects OPT eligibility under two provisions and May graduation. Tests: OPT criterion allows no more than one IN, from the immediately preceding semester. General IN policy says IN students are ineligible for practical training, creating tension. SGS will not permit students with IN grades to graduate. Skill: combine two rules and notice conflict."
+ },
+ "audit": {
+  "id": "q001000",
+  "my_answer": "On the OPT-specific criterion: yes. It allows no more than one Incomplete, provided it is from the immediately preceding semester (p.59). However, p.28 separately says students with IN grades are not eligible for practical training, which is in tension with the OPT criterion on overall eligibility. On graduation: no. SGS will not permit students with IN grades to graduate (p.28), so you cannot receive the May degree while the IN is still recorded.",
+  "pages": [
+   28,
+   59
+  ],
+  "problems": [
+   "Minor: the question is explicitly scoped to the OPT-specific criterion, so requiring the p.28 tension (key point 2) goes slightly beyond the literal question. It is still a condition a careful advisor would flag for this asker, and the scoped answers themselves do not depend on the inconsistent text."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

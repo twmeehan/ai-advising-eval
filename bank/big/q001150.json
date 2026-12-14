@@ -1,0 +1,260 @@
+{
+ "question": "I manage a Rutgers ECE master's intern who's doing the placement for credit. She gave her technical report to her faculty supervisor a week before her placement ended. HR scheduled our employer appraisal to go to the Graduate Program Office four weeks after she handed in the report, which is three weeks after her last day. Is that on time?",
+ "answer": "Yes. The employer appraisal is due within four weeks of completing the internship, so three weeks after her last day is on time. The deadline runs from the internship end, not from the report submission.",
+ "key_points": [
+  "The employer appraisal is due within four weeks of completing the internship.",
+  "The deadline runs from the internship end, not the report submission, so submitting three weeks after her last day is on time."
+ ],
+ "evidence": [
+  {
+   "page": 15,
+   "quote": "Both the faculty assessment and the employer\nappraisal must be submitted within four weeks of completing the internship.",
+   "found_pages": [
+    15
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "Early Report and Appraisal",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "internship employer",
+ "id": "q001150",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:51",
+ "source": {
+  "idea": {
+   "category": "Internship assessment and an early report",
+   "theme": "An employer wants to calculate the deadline for its appraisal from the day the student delivers the technical report, which arrived a week before the placement ended.",
+   "tests": "The event that starts the internship report deadline and the event that starts the faculty assessment and employer appraisal deadlines.",
+   "bank_sim": 0.7967
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An employer wants to calculate the deadline for its appraisal from the day the student delivers the technical report, wh",
+   "at": "2026-12-13T23:40:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:43:32",
+   "version": {
+    "id": "q001150",
+    "question": "I manage a Rutgers ECE master's intern who's doing the placement for credit. She gave her technical report to her faculty supervisor a week before her placement ended. HR scheduled our employer appraisal to go to the Graduate Program Office five weeks after she handed in the report, exactly four weeks after her last day. Is that on time?",
+    "answer": "Yes. The employer appraisal is due within four weeks of internship completion. The early report submission does not move the deadline.",
+    "key_points": [
+     "The appraisal deadline is four weeks after the internship ends.",
+     "The early report submission does not start the appraisal clock, so the planned submission is on time."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "Both the faculty assessment and the employer\nappraisal must be submitted within four weeks of completing the internship.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Early Report and Appraisal",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "internship employer"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001150",
+     "answer": "Yes, it is on time, but only just. The faculty assessment and the employer appraisal must both reach the Graduate Program Office within four weeks of completing the internship. An appraisal sent exactly four weeks after her last day meets that limit. Her report was also on time, because it is due within two weeks of completing the internship and she gave it in before the placement ended.",
+     "pages": [
+      15
+     ],
+     "confidence": "medium",
+     "notes": "The 'five weeks after the report' framing is a distractor, because the deadline runs from the internship end date. The handbook does not say whether 'within four weeks' includes day 28, so this answer treats it as inclusive. The employer appraisal is also not a handbook-stated student responsibility to control."
+    },
+    "fact_checker": {
+     "id": "q001150",
+     "my_answer": "The appraisal is due within four weeks of completing the internship (p.15), so a submission exactly four weeks after her last day sits on the boundary and is most likely on time; the handbook does not say whether the deadline is inclusive.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer 'Yes' rests on reading 'within four weeks of completing the internship' (p.15) as including the final day. The handbook does not settle this boundary case. The blind solver explicitly flagged it as an assumption."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The scenario lands exactly on the deadline boundary, so the correct answer is debatable.",
+      "question_type should be 'scenario', not 'direct'."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the boundary case. Rewrite the HR sentence as: 'HR scheduled our employer appraisal to go to the Graduate Program Office four weeks after she handed in the report, which is three weeks after her last day. Is that on time?' Change the reference answer to: 'Yes. The employer appraisal is due within four weeks of completing the internship, so three weeks after her last day is on time. The deadline runs from the internship end, not from the report submission.' Keep the key points but drop 'so the planned submission is on time' from key point 2, or adjust it to the new timing. Set question_type to 'scenario'."
+    },
+    "quality": {
+     "id": "q001150",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "question_type is wrong. The item applies the four-week appraisal rule to a concrete situation, so it is a scenario, not a direct lookup.",
+      "'Exactly four weeks' sits on the boundary of 'within four weeks', so the verdict depends on an inclusive reading that the reference does not state."
+     ],
+     "verdict": "revise",
+     "fix": "Change the date so the case is not on the boundary. Replace 'five weeks after she handed in the report, exactly four weeks after her last day' with 'more than five weeks after she handed in the report, which is four weeks and two days after her last day'. Change the reference answer to: 'No. The employer appraisal is due within four weeks of internship completion, and this is two days late. The early report submission does not change the deadline.' Relabel question_type as scenario.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Moved the appraisal date off the 'within four weeks' boundary. Used the fact-checker's internally consistent timing: report handed in one week before the end, appraisal sent four weeks after the report, which is three weeks after the last day. The verdict ('Yes') therefore no longer depends on an inclusive reading. Updated the answer and key point 2 to match. Relabeled question_type as sc",
+   "at": "2026-12-13T23:44:11"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:45:57",
+   "version": {
+    "id": "q001150",
+    "question": "I manage a Rutgers ECE master's intern who's doing the placement for credit. She gave her technical report to her faculty supervisor a week before her placement ended. HR scheduled our employer appraisal to go to the Graduate Program Office four weeks after she handed in the report, which is three weeks after her last day. Is that on time?",
+    "answer": "Yes. The employer appraisal is due within four weeks of completing the internship, so three weeks after her last day is on time. The deadline runs from the internship end, not from the report submission.",
+    "key_points": [
+     "The employer appraisal is due within four weeks of completing the internship.",
+     "The deadline runs from the internship end, not the report submission, so submitting three weeks after her last day is on time."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "Both the faculty assessment and the employer\nappraisal must be submitted within four weeks of completing the internship.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Early Report and Appraisal",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "internship employer"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001150",
+     "answer": "Yes, it is on time. The faculty assessment and the employer appraisal must both reach the Graduate Program Office within four weeks of completing the internship. Three weeks after her last day is inside that window. The deadline runs from the internship's end, not from when the report was submitted. Her report was also on time, since it is due within two weeks of completion and she handed it in before the placement ended.",
+     "pages": [
+      15
+     ],
+     "confidence": "high",
+     "notes": "The arithmetic is consistent: four weeks after the report (one week before the end) equals three weeks after the end. The four-week clock runs from internship completion. The faculty supervisor's assessment is subject to the same four-week deadline."
+    },
+    "fact_checker": {
+     "id": "q001150",
+     "my_answer": "Yes: the employer appraisal is due within four weeks of completing the internship, and three weeks after her last day is inside that window, whenever the report was submitted.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001150",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The scenario is somewhat convoluted: the report timing is included as a distractor, and the reader must work out that four weeks after the report equals three weeks after the last day. The arithmetic is stated in the question, so the item mostly tests whether the reader compares the stated interval to the four-week rule.",
+      "Key point 2 explains that the deadline runs from the internship end, not the report submission. This is a useful clarification of the trap, but it is not strictly a separate fact the question asks for.",
+      "The asker is an employer's manager, which is plausible, though questions about the employer appraisal are less common than student-facing questions."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:45:57"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:47:48"
+  }
+ ],
+ "updated": "2026-12-13T23:47:48",
+ "reviews": {
+  "solver": {
+   "id": "q001150",
+   "answer": "Yes, it is on time. The faculty assessment and the employer appraisal must both reach the Graduate Program Office within four weeks of completing the internship. Three weeks after her last day is inside that window. The deadline runs from the internship's end, not from when the report was submitted. Her report was also on time, since it is due within two weeks of completion and she handed it in before the placement ended.",
+   "pages": [
+    15
+   ],
+   "confidence": "high",
+   "notes": "The arithmetic is consistent: four weeks after the report (one week before the end) equals three weeks after the end. The four-week clock runs from internship completion. The faculty supervisor's assessment is subject to the same four-week deadline."
+  },
+  "fact_checker": {
+   "id": "q001150",
+   "my_answer": "Yes: the employer appraisal is due within four weeks of completing the internship, and three weeks after her last day is inside that window, whenever the report was submitted.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001150",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "The scenario is somewhat convoluted: the report timing is included as a distractor, and the reader must work out that four weeks after the report equals three weeks after the last day. The arithmetic is stated in the question, so the item mostly tests whether the reader compares the stated interval to the four-week rule.",
+    "Key point 2 explains that the deadline runs from the internship end, not the report submission. This is a useful clarification of the trap, but it is not strictly a separate fact the question asks for.",
+    "The asker is an employer's manager, which is plausible, though questions about the employer appraisal are less common than student-facing questions."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Internship assessment deadlines",
+  "theme": "Whether an employer appraisal submitted three weeks after internship end is on time.",
+  "tests": "Faculty assessment and employer appraisal are due within four weeks of completing the internship, measured from internship end, not report submission.",
+  "skill": "apply a rule to a case",
+  "text": "Internship assessment deadlines. Whether an employer appraisal submitted three weeks after internship end is on time. Tests: Faculty assessment and employer appraisal are due within four weeks of completing the internship, measured from internship end, not report submission. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001150",
+  "my_answer": "Yes, it is on time. The employer appraisal must be submitted within four weeks of completing the internship. The report was handed in one week before the last day, so four weeks after the report is three weeks after the last day, which is inside the window.",
+  "pages": [
+   15
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

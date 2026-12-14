@@ -1,0 +1,221 @@
+{
+ "question": "I’ve moved from my Rutgers BS into the Software Engineering MS through BS/MS. My BS transcript is missing both Programming Methodology courses, so I’m planning to take those six undergraduate credits with the Graduate Director’s approval, plus one three-credit graduate course. Can all nine credits satisfy the post-transition minimum? If not, how many more graduate course credits do I need?",
+ "answer": "No. You still need six more graduate course credits after the transition. Programming Methodology I and II are required remediation in your case, and their undergraduate credits do not count toward the nine-credit graduate course minimum.",
+ "key_points": [
+  "BS/MS students must complete nine graduate course credits after transitioning to the MS program.",
+  "The two undergraduate remedial courses do not count toward that minimum.",
+  "The student needs six more graduate course credits after the transition."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "Additionally, students must complete at least nine (9) graduate course credits after\ntransitioning to the MS program.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "Enrollment in these courses requires the graduate director’s approval. Please note, these remedial courses\ndo not contribute to the ECE residency requirement.",
+   "found_pages": [
+    40
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (Special Provisions for BS/MS Combined Program)",
+  "Appendix B.6"
+ ],
+ "topic": "Post-transition graduate credits",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "BS/MS Software Engineering student",
+ "id": "q001195",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "Software Engineering remediation after BS/MS transition",
+   "theme": "A BS/MS student plans to use three graduate course credits and six undergraduate Programming Methodology credits to satisfy the post-transition enrollment requirement.",
+   "tests": "The combined program requires at least nine graduate course credits after transition to MS status. Programming Methodology I and II are undergraduate remedial courses required for Software Engineering students who lack them.",
+   "bank_sim": 0.8276
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A BS/MS student plans to use three graduate course credits and six undergraduate Programming Methodology credits to sati",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:43:54",
+   "version": {
+    "id": "q001195",
+    "question": "I’ve moved from my Rutgers BS into the Software Engineering MS through BS/MS. My BS transcript is missing both Programming Methodology courses, so I’m planning to take those six undergraduate credits with the Graduate Director’s approval, plus one three-credit graduate course. Can all nine credits satisfy the post-transition minimum? If not, how many more graduate course credits do I need?",
+    "answer": "No. You still need six more graduate course credits after the transition. Programming Methodology I and II are required remediation in your case, and their undergraduate credits do not count toward the nine-credit graduate course minimum.",
+    "key_points": [
+     "BS/MS students must complete nine graduate course credits after transitioning to the MS program.",
+     "The two undergraduate remedial courses do not count toward that minimum.",
+     "The student needs six more graduate course credits after the transition."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "Additionally, students must complete at least nine (9) graduate course credits after\ntransitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "Enrollment in these courses requires the graduate director’s approval. Please note, these remedial courses\ndo not contribute to the ECE residency requirement.",
+      "found_pages": [
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (Special Provisions for BS/MS Combined Program)",
+     "Appendix B.6"
+    ],
+    "topic": "Post-transition graduate credits",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "BS/MS Software Engineering student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001195",
+     "answer": "No. Only the three-credit graduate course counts toward the nine-credit post-transition minimum. The two Programming Methodology courses (332:252 and 332:351) are undergraduate remedial courses, so they are not graduate course credits, and the handbook says they don't count toward ECE residency. You would need at least 6 more graduate course credits after transitioning.",
+     "pages": [
+      13,
+      40,
+      14
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says students must complete 'at least nine (9) graduate course credits after transitioning to the MS program.' It never states outright that remedial undergraduate courses are excluded. That follows from the word 'graduate' and from the Appendix B.6 note that these courses do not count toward residency. Section 8.3 lets undergraduate remedial courses count toward full-time load, which is a different question. Section 3.4 permits up to 12 unused undergraduate credits toward the 30 MS credits, but only for undergraduate credits taken before the BS was conferred. Appendix F also limits transfer to 400-level courses."
+    },
+    "fact_checker": {
+     "id": "q001195",
+     "my_answer": "No. Only the 3-credit graduate course counts toward the post-transition minimum of nine graduate course credits, because 332:252 and 332:351 are undergraduate remedial courses, so at least 6 more graduate course credits are needed.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor: the residency quote from p.40 does not bear on the nine-credit minimum. The conclusion rests on the p.13 wording 'nine (9) graduate course credits', which the evidence already quotes, and is consistent with p.32 §12.5. Nothing needs changing."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001195",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook never says outright that undergraduate remedial credits fail to count toward the nine-credit graduate minimum. This follows from the rule's wording ('graduate course credits'), so the answer is defensible but is an inference."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:43:54"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001195",
+   "answer": "No. Only the three-credit graduate course counts toward the nine-credit post-transition minimum. The two Programming Methodology courses (332:252 and 332:351) are undergraduate remedial courses, so they are not graduate course credits, and the handbook says they don't count toward ECE residency. You would need at least 6 more graduate course credits after transitioning.",
+   "pages": [
+    13,
+    40,
+    14
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says students must complete 'at least nine (9) graduate course credits after transitioning to the MS program.' It never states outright that remedial undergraduate courses are excluded. That follows from the word 'graduate' and from the Appendix B.6 note that these courses do not count toward residency. Section 8.3 lets undergraduate remedial courses count toward full-time load, which is a different question. Section 3.4 permits up to 12 unused undergraduate credits toward the 30 MS credits, but only for undergraduate credits taken before the BS was conferred. Appendix F also limits transfer to 400-level courses."
+  },
+  "fact_checker": {
+   "id": "q001195",
+   "my_answer": "No. Only the 3-credit graduate course counts toward the post-transition minimum of nine graduate course credits, because 332:252 and 332:351 are undergraduate remedial courses, so at least 6 more graduate course credits are needed.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor: the residency quote from p.40 does not bear on the nine-credit minimum. The conclusion rests on the p.13 wording 'nine (9) graduate course credits', which the evidence already quotes, and is consistent with p.32 §12.5. Nothing needs changing."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001195",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook never says outright that undergraduate remedial credits fail to count toward the nine-credit graduate minimum. This follows from the rule's wording ('graduate course credits'), so the answer is defensible but is an inference."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS combined program credit requirements",
+  "theme": "Whether undergraduate remedial courses count toward the nine graduate credits required after BS/MS transition.",
+  "tests": "BS/MS students must complete at least 9 graduate course credits after transitioning to MS. Software Engineering MS requires 332:252 and 332:351 if missing from transcript; these remedial courses need graduate director approval and do not count toward ECE residency/graduate credits.",
+  "skill": "combine two rules, count credits",
+  "text": "BS/MS combined program credit requirements. Whether undergraduate remedial courses count toward the nine graduate credits required after BS/MS transition. Tests: BS/MS students must complete at least 9 graduate course credits after transitioning to MS. Software Engineering MS requires 332:252 and 332:351 if missing from transcript; these remedial courses need graduate director approval and do not count toward ECE residency/graduate credits. Skill: combine two rules, count credits."
+ },
+ "audit": {
+  "id": "q001195",
+  "my_answer": "No. BS/MS students must complete at least 9 graduate course credits after transitioning to the MS (p. 13). 332:252 and 332:351 are undergraduate remedial courses required for Software Engineering students whose transcripts lack them (p. 40). They are not graduate courses. Only the 3-credit graduate course counts toward the minimum, so the student needs 6 more graduate course credits.",
+  "pages": [
+   13,
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

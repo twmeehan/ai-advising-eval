@@ -1,0 +1,559 @@
+{
+ "question": "I'm starting my MS next spring, and my proposed cross-disciplinary Machine Learning and Systems and Controls coursework plan is still awaiting Graduate Program Office approval. Do I need that approval before I can register for 16:332:699 Colloquium in my first semester?",
+ "answer": "No. Graduate Program Office approval is required only before registering for the proposed cross-disciplinary specialization coursework. Colloquium (16:332:699) is a separate MS requirement, so the pending approval does not block registering for it.",
+ "key_points": [
+  "No, the pending approval does not block registering for 16:332:699.",
+  "The formal approval applies to registering for the proposed cross-disciplinary specialization coursework, and Colloquium is a separate MS requirement."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "The course requirements for MS students in the ECE program encompass a chosen specialization area,\nmandatory colloquium attendance, a structured selection of coursework including core and elective courses,",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "Colloquium (0 credit): MS students must complete two (2) semesters of 16:332:699—Colloquium in\nElectrical and Computer Engineering.",
+   "found_pages": [
+    11
+   ]
+  }
+ ],
+ "sections": [
+  "3.2"
+ ],
+ "topic": "Colloquium while approval pends",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "incoming MS student",
+ "id": "q001091",
+ "status": "final",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "MS cross-cutting plans and colloquium timing",
+   "theme": "Whether an MS student waiting for approval of a cross-cutting coursework plan can begin satisfying the colloquium requirement in the meantime.",
+   "tests": "Advance approval applies to coursework proposed for the cross-cutting specialization, while colloquium has its own formal enrollment and seminar attendance requirements.",
+   "bank_sim": 0.8079
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an MS student waiting for approval of a cross-cutting coursework plan can begin satisfying the colloquium requir",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:39:40",
+   "version": {
+    "id": "q001091",
+    "question": "I’m starting my MS this fall, and my proposed Machine Learning and Systems and Controls coursework plan is still awaiting approval. I left colloquium off the proposed course list because it’s a separate requirement. Can this fall count as my first colloquium semester while the plan is pending?",
+    "answer": "Yes, if you formally enroll in 16:332:699 and meet the seminar attendance requirements on its Canvas site. Advance approval applies to the coursework proposed for the cross-cutting specialization.",
+    "key_points": [
+     "The pending coursework plan does not prevent the fall colloquium semester from counting.",
+     "The student must formally enroll in 16:332:699.",
+     "The student must meet the colloquium attendance requirements on Canvas."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "students must\nbe formally enrolled and attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Colloquium while approval pends",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "first-semester MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001091",
+     "answer": "Only if you formally enroll in 16:332:699 this fall and attend the required number of seminars. A semester counts only with formal enrollment plus attendance. Leaving colloquium off your proposed course list doesn't prevent that, but without registration the semester won't count. The pending plan approval applies to the cross-cutting coursework, not obviously to a 0-credit colloquium. Confirm with the Graduate Program Office that you can register for 699 now.",
+     "pages": [
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says formal approval is needed before registering for cross-disciplinary specialization coursework. It does not say whether the 0-credit colloquium counts as that coursework. Two semesters of 699 are required for MS."
+    },
+    "fact_checker": {
+     "id": "q001091",
+     "my_answer": "Yes. The fall can count as your first of two colloquium semesters if you formally enroll in 16:332:699 and attend the minimum seminars set on the Colloquium Canvas site; the required advance approval covers only the proposed cross-disciplinary specialization coursework.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001091",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The clause 'because it's a separate requirement' hints at the answer, which breaks the not-leading criterion.",
+      "The question is a scenario (a specific situation requiring rule application), not a direct lookup, so the label is wrong.",
+      "The answer's 'Yes' depends on reading the Section 3.2 approval requirement as applying only to specialization coursework, not colloquium. The handbook does not state this explicitly, and the answer does not flag it as an inference."
+     ],
+     "verdict": "revise",
+     "fix": "Remove 'because it's a separate requirement' from the question. Change question_type to scenario. In the answer, state the basis: formal approval is required before registering for the proposed cross-disciplinary specialization coursework, and colloquium credit requires formal enrollment in 16:332:699 plus attendance per the Canvas requirements. Note that the handbook does not explicitly address colloquium under a pending plan.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the leading clause 'because it's a separate requirement' and stated plainly that colloquium was left off the proposed list. Changed question_type from direct to scenario. The answer now states its basis: approval is required before registering for the proposed cross-disciplinary specialization coursework, and colloquium credit requires formal enrollment in 16:332:699 plus Canvas a",
+   "at": "2026-12-13T23:40:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:42:31",
+   "version": {
+    "id": "q001091",
+    "question": "I'm starting my MS this fall, and my proposed Machine Learning and Systems and Controls coursework plan is still awaiting approval. I didn't include colloquium on the proposed course list. Can this fall count as my first colloquium semester while the plan is pending?",
+    "answer": "Yes, provided you formally enroll in 16:332:699 and attend the minimum number of seminars required on the Colloquium Canvas site. Formal approval is required before registering for the proposed cross-disciplinary specialization coursework. The handbook does not explicitly address colloquium under a pending plan. However, it lists colloquium attendance as a requirement separate from that coursework.",
+    "key_points": [
+     "The pending coursework approval does not prevent this fall from counting as a colloquium semester (inferred: approval applies to the proposed specialization coursework).",
+     "The student must formally enroll in 16:332:699.",
+     "The student must meet the minimum seminar attendance requirements on the Colloquium Canvas site."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "The course requirements for MS students in the ECE program encompass a chosen specialization area,\nmandatory colloquium attendance, a structured selection of coursework including core and elective courses,",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "students must\nbe formally enrolled and attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Colloquium while approval pends",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "first-semester MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001091",
+     "answer": "No. Colloquium credit for 16:332:699 requires being formally enrolled and attending the minimum number of seminars set on the Colloquium Canvas site. Leaving it off your proposed course list does not stop you from enrolling, because approval for a cross-cutting specialization is only needed before registering for the cross-disciplinary coursework. Enroll in 332:699 this fall so the semester counts. MS students need two semesters of it.",
+     "pages": [
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say directly whether the pending plan affects colloquium, so this relies on the stated enrollment-plus-attendance rule. Also, 'Machine Learning and Systems and Controls' is a cross-cutting plan that needs Graduate Program Office approval before registering for its coursework.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q001091",
+     "my_answer": "Yes, if the student is formally enrolled in 16:332:699 and attends the minimum seminars set on the Colloquium Canvas site; the pre-registration approval requirement covers only the proposed cross-disciplinary specialization coursework, and colloquium is a separate requirement (p.11). The handbook does not explicitly address this case.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference answer states 'Formal approval is required before registering for the proposed cross-disciplinary specialization coursework' without saying how this applies to colloquium. Read alone, it could suggest colloquium registration is also blocked. The answer should state plainly that this approval requirement covers the specialization coursework, not 16:332:699."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The question does not say whether the student is registered for 16:332:699. 'I didn't include colloquium on the proposed course list' can be read as 'not enrolled'. This led the blind solver to a top-line 'No' (counts only if enrolled) even though its substance matched the reference. The question needs to state the enrollment status to remove this ambiguity."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Revise the question to: 'I'm starting my MS this fall and am registered for 16:332:699. My proposed cross-cutting Machine Learning and Systems and Controls coursework plan is still awaiting Graduate Program Office approval, and I didn't list colloquium on it. Can this fall count as one of my two colloquium semesters while the plan is pending?' Revise the answer to: 'Yes, if you attend the minimum number of seminars required on the Colloquium Canvas site. The handbook doesn't directly address a pending plan, but it lists colloquium as a requirement separate from specialization coursework, and the pre-registration approval applies only to the proposed cross-disciplinary specialization coursework.' Revise the key points to: (1) The pending approval does not stop this fall from counting (inferred: approval covers only the specialization coursework). (2) The student must meet the Canvas-site minimum seminar attendance. Drop the enrollment key point, since the question now states it, or keep it only as 'remain formally enrolled in 16:332:699'."
+    },
+    "quality": {
+     "id": "q001091",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer opens with 'Yes' but then says the handbook 'does not explicitly address' colloquium under a pending plan. The first key point is labeled 'inferred', so key points go beyond the handbook. The question also bundles the colloquium rule with the cross-disciplinary approval rule, and the 'easy' label understates the reasoning needed."
+     ],
+     "verdict": "revise",
+     "fix": "Ask one clear rule question, e.g., 'My cross-disciplinary ML and Systems and Controls coursework plan is still pending approval. Do I need that approval before I can register for 16:332:699 Colloquium this fall?' Reference answer: No. Formal approval is required only before registering for the proposed cross-disciplinary specialization coursework. Colloquium credit requires formal enrollment in 16:332:699 and meeting the seminar attendance minimum on the Colloquium Canvas site. Remove the 'inferred' key point and the hedged 'Yes'. Set difficulty to medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to one rule, as the quality reviewer suggested: does the pending cross-disciplinary approval block registering for 16:332:699? This removes the enrollment ambiguity the fact-checker flagged. The answer now says plainly that the approval covers only the specialization coursework and that colloquium is a separate requirement. Removed the hedged 'Yes' and the 'inferred'",
+   "at": "2026-12-13T23:44:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:45:18",
+   "version": {
+    "id": "q001091",
+    "question": "I'm starting my MS this fall, and my proposed cross-disciplinary Machine Learning and Systems and Controls coursework plan is still awaiting Graduate Program Office approval. Do I need that approval before I can register for 16:332:699 Colloquium this fall?",
+    "answer": "No. The required formal approval applies to registering for the proposed cross-disciplinary specialization coursework. Colloquium is listed as a separate MS requirement. To get credit, you must be formally enrolled in 16:332:699 and attend the minimum number of seminars required on the Colloquium Canvas site.",
+    "key_points": [
+     "No, the pending approval does not block registering for 16:332:699.",
+     "Formal approval is required before registering for the proposed cross-disciplinary specialization coursework, and colloquium is a separate requirement.",
+     "Colloquium credit requires formal enrollment in 16:332:699 and meeting the minimum seminar attendance on the Colloquium Canvas site."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "The course requirements for MS students in the ECE program encompass a chosen specialization area,\nmandatory colloquium attendance, a structured selection of coursework including core and elective courses,",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "students must\nbe formally enrolled and attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Colloquium while approval pends",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "first-semester MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001091",
+     "answer": "The handbook does not tie Colloquium registration to approval of a cross-disciplinary plan. The approval requirement applies to registering for the proposed cross-disciplinary specialization coursework (core/elective courses), not to 16:332:699. Colloquium is a 0-credit requirement for all MS students (two semesters), and you must be formally enrolled to earn credit. So you can register for it this fall without waiting, but do not register for the cross-disciplinary specialization courses until the Graduate Program Office approves the plan.",
+     "pages": [
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never states explicitly that Colloquium is exempt from the approval requirement; this is inferred because approval is specified only for the cross-disciplinary specialization coursework. Colloquium is a separate requirement listed independently of the coursework categories. Also, the handbook says MS students must declare one of the Appendix B specializations, and Appendix B does not cover cross-cutting plans, so confirm with the Graduate Director."
+    },
+    "fact_checker": {
+     "id": "q001091",
+     "my_answer": "No. The handbook requires Graduate Program Office approval only before registering for the proposed cross-disciplinary specialization coursework, and 16:332:699 Colloquium is a separate MS requirement (two semesters, 0 credit), so the pending approval does not block registering for it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The third sentence ('To get credit, you must be formally enrolled in 16:332:699 and attend the minimum number of seminars required on the Colloquium Canvas site') and key point 3 are correct (p.11), but they go beyond the question. The asker only asked whether approval is needed before registering, not how credit is earned. Under the scope rule this is extraneous grading noise."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook never explicitly exempts Colloquium from the cross-disciplinary approval. The 'No' rests on the approval being scoped to 'the proposed cross-disciplinary specialization coursework' (p.11), while Colloquium is listed as a separate component of the MS course requirements (p.11). This is a sound, direct reading, and the blind solver reached the same conclusion, so it is not disqualifying."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the third sentence of the reference answer and delete key point 3. Revised answer: 'No. The required formal Graduate Program Office approval applies to registering for the proposed cross-disciplinary specialization coursework. Colloquium (16:332:699) is listed as a separate MS requirement, so the pending approval does not block registering for it.' Keep evidence quotes 1 and 2. Quote 3 can be dropped, or kept only to show that Colloquium is a distinct requirement."
+    },
+    "quality": {
+     "id": "q001091",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Answerable by reasoning from two separate handbook rules (cross-cutting approval in Section 3.2 vs. colloquium requirements), which fits the scenario type.",
+      "The key points are slightly compound (key point 2 bundles the approval rule with the statement that colloquium is separate), but they remain consistent with the answer and the question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the fact-checker's fix. I removed the third answer sentence and key point 3 about how Colloquium credit is earned, because the question asks only whether approval is needed before registering. I dropped evidence quote 3 and replaced it with a verbatim p.11 quote showing Colloquium is a separate MS requirement. Question, persona and tested concept are unchanged.",
+   "at": "2026-12-13T23:46:28"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:47:40",
+   "version": {
+    "id": "q001091",
+    "question": "I'm starting my MS this fall, and my proposed cross-disciplinary Machine Learning and Systems and Controls coursework plan is still awaiting Graduate Program Office approval. Do I need that approval before I can register for 16:332:699 Colloquium this fall?",
+    "answer": "No. Formal Graduate Program Office approval is required before registering for the proposed cross-disciplinary specialization coursework. Colloquium (16:332:699) is listed as a separate MS requirement, so the pending approval does not block registering for it.",
+    "key_points": [
+     "No, the pending approval does not block registering for 16:332:699.",
+     "The formal approval applies to registering for the proposed cross-disciplinary specialization coursework, and Colloquium is a separate MS requirement."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "The course requirements for MS students in the ECE program encompass a chosen specialization area,\nmandatory colloquium attendance, a structured selection of coursework including core and elective courses,",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "Colloquium (0 credit): MS students must complete two (2) semesters of 16:332:699—Colloquium in\nElectrical and Computer Engineering.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Colloquium while approval pends",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "first-semester MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001091",
+     "answer": "The handbook does not say that approval is needed to register for 16:332:699 Colloquium. The approval requirement applies to registering for the proposed cross-disciplinary specialization coursework (core/restricted/elective courses), not to the 0-credit colloquium. Colloquium is a separate requirement for all MS students (two semesters); to get credit you must be formally enrolled and attend the required number of ECE Colloquium and Guest Speaker seminars per the Colloquium Canvas site. So you can register for it this fall without waiting for the approval, but do not register for the cross-disciplinary courses until approval is granted.",
+     "pages": [
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never explicitly states whether colloquium registration depends on specialization approval; this is inferred from the text, which says approval is needed 'before registering for the proposed cross-disciplinary specialization coursework' and describes colloquium as a separate requirement. Also, the question says 'this fall' while today's date is Dec 2026, so the intended term is ambiguous (the handbook is dated Aug 31, 2026). Also, 'Machine Learning and Systems and Controls' is a cross-cutting plan; Appendix B does not cover cross-cutting plans, and the student should consult the Graduate Director. Handbook says MS students must declare a specialization, but it does not say when colloquium enrollment is allowed relative to this declaration."
+    },
+    "fact_checker": {
+     "id": "q001091",
+     "my_answer": "No: the handbook requires Graduate Program Office approval only before registering for the proposed cross-disciplinary specialization coursework, and 16:332:699 Colloquium is a separate MS requirement that every MS student must complete (two semesters, p.11).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001091",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "Temporal inconsistency: today is 2026-12-13, so 'starting my MS this fall' refers to a term that has already passed. A student starting in the next term would say 'next spring' or 'next fall'.",
+      "Low value: the answer rests on reading one sentence that scopes the approval requirement to cross-disciplinary specialization coursework. It tests a narrow distinction rather than a meaningful advising judgment.",
+      "The answer's first sentence restates the approval rule, which goes slightly beyond the yes/no question. The reference answer is otherwise concise and correct per the handbook."
+     ],
+     "verdict": "revise",
+     "fix": "Change 'I'm starting my MS this fall' to 'I'm starting my MS next spring' (or another future term) so the timing is consistent with today's date. Keep the rest of the question. In the answer, trim the first sentence to the direct answer plus the reason: 'No. Graduate Program Office approval is required only before registering for the proposed cross-disciplinary specialization coursework; Colloquium (16:332:699) is a separate MS requirement, so the pending approval does not block it.' Keep the two key points as they are.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Changed the start term from 'this fall' to 'next spring', and the colloquium timing to 'in my first semester', because today is 2026-12-13 and fall has already passed. Trimmed the answer to the direct answer plus the reason, as the reviewer asked. Kept the key points and evidence; I re-checked each quote against page 11.",
+   "at": "2026-12-13T23:47:55"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:48:36",
+   "version": {
+    "id": "q001091",
+    "question": "I'm starting my MS next spring, and my proposed cross-disciplinary Machine Learning and Systems and Controls coursework plan is still awaiting Graduate Program Office approval. Do I need that approval before I can register for 16:332:699 Colloquium in my first semester?",
+    "answer": "No. Graduate Program Office approval is required only before registering for the proposed cross-disciplinary specialization coursework. Colloquium (16:332:699) is a separate MS requirement, so the pending approval does not block registering for it.",
+    "key_points": [
+     "No, the pending approval does not block registering for 16:332:699.",
+     "The formal approval applies to registering for the proposed cross-disciplinary specialization coursework, and Colloquium is a separate MS requirement."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "The course requirements for MS students in the ECE program encompass a chosen specialization area,\nmandatory colloquium attendance, a structured selection of coursework including core and elective courses,",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "Colloquium (0 credit): MS students must complete two (2) semesters of 16:332:699—Colloquium in\nElectrical and Computer Engineering.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Colloquium while approval pends",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "incoming MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001091",
+     "answer": "No, the handbook does not make approval of the cross-disciplinary plan a condition for registering for 16:332:699 Colloquium. Colloquium is a separate 0-credit requirement (two semesters for MS students) that applies regardless of specialization, and you earn credit by being formally enrolled and attending the required number of seminars. The approval requirement applies to registering for the proposed cross-disciplinary specialization coursework (the core/elective courses), not to the colloquium. So you can register for the colloquium while the plan is pending, but do not register for the cross-disciplinary courses until the Graduate Program Office approves the plan.",
+     "pages": [
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never explicitly says whether Colloquium registration depends on specialization approval; this answer is inferred from the wording of Section 3.2, which ties approval to 'registering for the proposed cross-disciplinary specialization coursework' and lists colloquium as a separate requirement. Also, 'Machine Learning and Systems and Controls' is a cross-cutting plan, so Appendix B does not cover it. The handbook says to consult the thesis advisor (if applicable) and the Graduate Director. Practical note: the handbook does not describe a prerequisite or registration process for the colloquium beyond being formally enrolled and following the Colloquium Canvas site. Confirm with the Graduate Program Office if unsure. Separately, the user says they start 'next spring' and the date is Dec 2026, so timing is tight for approval before the semester begins; the handbook asks for requests at least three weeks before deadlines (p. 6)."
+    },
+    "fact_checker": {
+     "id": "q001091",
+     "my_answer": "No. Section 3.2 requires Graduate Program Office approval only before registering for the proposed cross-disciplinary specialization coursework, and it lists colloquium attendance (16:332:699, two semesters for MS students) as a separate requirement from the core/elective coursework, so the pending approval does not gate Colloquium registration.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001091",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer depends on reading the scope of the approval requirement. The handbook does not explicitly say Colloquium is exempt, so the 'No' is an inference from the requirement's wording. That inference is reasonable, but the reference answer should not present it as stated policy.",
+      "The question's framing ('still awaiting approval') is mildly suggestive, but it does not reveal the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 4 revision(s)",
+   "at": "2026-12-13T23:48:36"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:49:25"
+  }
+ ],
+ "updated": "2026-12-13T23:49:25",
+ "reviews": {
+  "solver": {
+   "id": "q001091",
+   "answer": "No, the handbook does not make approval of the cross-disciplinary plan a condition for registering for 16:332:699 Colloquium. Colloquium is a separate 0-credit requirement (two semesters for MS students) that applies regardless of specialization, and you earn credit by being formally enrolled and attending the required number of seminars. The approval requirement applies to registering for the proposed cross-disciplinary specialization coursework (the core/elective courses), not to the colloquium. So you can register for the colloquium while the plan is pending, but do not register for the cross-disciplinary courses until the Graduate Program Office approves the plan.",
+   "pages": [
+    11
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never explicitly says whether Colloquium registration depends on specialization approval; this answer is inferred from the wording of Section 3.2, which ties approval to 'registering for the proposed cross-disciplinary specialization coursework' and lists colloquium as a separate requirement. Also, 'Machine Learning and Systems and Controls' is a cross-cutting plan, so Appendix B does not cover it. The handbook says to consult the thesis advisor (if applicable) and the Graduate Director. Practical note: the handbook does not describe a prerequisite or registration process for the colloquium beyond being formally enrolled and following the Colloquium Canvas site. Confirm with the Graduate Program Office if unsure. Separately, the user says they start 'next spring' and the date is Dec 2026, so timing is tight for approval before the semester begins; the handbook asks for requests at least three weeks before deadlines (p. 6)."
+  },
+  "fact_checker": {
+   "id": "q001091",
+   "my_answer": "No. Section 3.2 requires Graduate Program Office approval only before registering for the proposed cross-disciplinary specialization coursework, and it lists colloquium attendance (16:332:699, two semesters for MS students) as a separate requirement from the core/elective coursework, so the pending approval does not gate Colloquium registration.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001091",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer depends on reading the scope of the approval requirement. The handbook does not explicitly say Colloquium is exempt, so the 'No' is an inference from the requirement's wording. That inference is reasonable, but the reference answer should not present it as stated policy.",
+    "The question's framing ('still awaiting approval') is mildly suggestive, but it does not reveal the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS cross-disciplinary specialization and colloquium",
+  "theme": "Whether pending approval of a cross-disciplinary coursework plan blocks registering for the separate Colloquium requirement.",
+  "tests": "Graduate Program Office formal approval is required only before registering for the proposed cross-disciplinary specialization coursework. Colloquium 16:332:699 (0 credit, two semesters) is a separate MS requirement not gated by that approval.",
+  "skill": "apply a rule to a case (scope of an approval requirement)",
+  "text": "MS cross-disciplinary specialization and colloquium. Whether pending approval of a cross-disciplinary coursework plan blocks registering for the separate Colloquium requirement. Tests: Graduate Program Office formal approval is required only before registering for the proposed cross-disciplinary specialization coursework. Colloquium 16:332:699 (0 credit, two semesters) is a separate MS requirement not gated by that approval. Skill: apply a rule to a case (scope of an approval requirement)."
+ },
+ "audit": {
+  "id": "q001091",
+  "my_answer": "No. Graduate Program Office approval is required only before registering for the proposed cross-disciplinary specialization coursework (p.11). Colloquium 16:332:699 is a separate 0-credit MS requirement (two semesters), listed apart from the core, restricted elective and general elective coursework. The pending approval therefore does not block registering for it.",
+  "pages": [
+   11
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

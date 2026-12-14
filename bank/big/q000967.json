@@ -1,0 +1,394 @@
+{
+ "question": "My Rutgers ECE PhD audit shows 72 credits, including 21 credits of 16:332:701/702. The other 51 are coursework, including an approved 3-credit transfer from my prior MS that covered the exact method I use in my dissertation. Can I move that course into the research category to clear the audit? If I leave it where it is, how many more research credits do I need?",
+ "answer": "No. The handbook defines dissertation research by course codes 16:332:701 and 16:332:702, so the transferred 3-credit course remains graduate coursework and cannot count as research. The PhD requires at least 24 credits of 701/702, so with 21 you need 3 more credits of 16:332:701 or 16:332:702.",
+ "key_points": [
+  "The transferred course cannot be moved into the dissertation research category; it stays as graduate coursework.",
+  "The dissertation research minimum is 24 credits in 16:332:701/702.",
+  "The student needs 3 additional 16:332:701/702 credits."
+ ],
+ "evidence": [
+  {
+   "page": 18,
+   "quote": "24 should be attributed to dissertation\nresearch (course codes 16:332:701 and 16:332:702).",
+   "found_pages": [
+    18
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4",
+  "4.1"
+ ],
+ "topic": "Dissertation research credit",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "PhD student reviewing a degree audit",
+ "id": "q000967",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Graduate transfer credit applied to dissertation research",
+   "theme": "A PhD student brings transferable graduate lecture credits from a prior MS and wants to allocate some of them to the dissertation research minimum because the courses supported the same research topic.",
+   "tests": "The transfer allowance covers eligible graduate course credits, while the dissertation research minimum is assigned to 16:332:701 and 16:332:702.",
+   "bank_sim": 0.8138
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student brings transferable graduate lecture credits from a prior MS and wants to allocate some of them to the dis",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:32:46",
+   "version": {
+    "id": "q000967",
+    "question": "My Rutgers ECE PhD audit shows 72 credits, including 21 credits of 16:332:701/702. The other 51 are coursework, including an approved 3-credit transfer from my prior MS that covered the exact method I use in my dissertation. Can I move that course into the research category to clear the audit? If I leave it where it is, how many more research credits do I need?",
+    "answer": "You need 3 more dissertation research credits in 16:332:701 or 16:332:702. The transferred lecture course counts as graduate coursework, and the PhD requires at least 24 credits of dissertation research in those course codes.",
+    "key_points": [
+     "The transferred lecture credits cannot be allocated to dissertation research.",
+     "The dissertation research minimum is 24 credits in 16:332:701/702.",
+     "The student needs 3 additional dissertation research credits."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "PhD students can transfer up to 24 graduate course credits from another\ninstitution, usually stemming from the student’s MS degree.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "7"
+    ],
+    "topic": "Dissertation research credit",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD student reviewing a degree audit"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000967",
+     "answer": "No. You can't move the transfer course into the research category. Research credits are the 16:332:701/702 credits you register for, and the handbook says research credits are non-transferable. A transferred course is graduate coursework. If you leave it where it is, you need 3 more research credits, because the PhD requires at least 24 credits of 701/702 and you have 21. Your 51 coursework credits already exceed the 36 minimum. Your total would then be 75, above the 72 minimum.",
+     "pages": [
+      18,
+      19,
+      26,
+      27
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't explicitly address reclassifying a transferred course as research. The answer follows from the rule that research and by-arrangement credits are non-transferable and from the 36/24/12 split. The extra 3 coursework credits beyond the minimum fill the flexible 12, so the student ends up with 75 credits."
+    },
+    "fact_checker": {
+     "id": "q000967",
+     "my_answer": "No; the research category means 16:332:701/702 credits, so the transferred lecture course stays as coursework and you need 3 more 701/702 credits (21 → 24).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference never answers 'Can I move that course into the research category?' with an explicit 'No'. The refusal is only implied by its second sentence."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Start the answer with 'No.' Suggested text: 'No. The transferred lecture course counts as graduate coursework; the PhD requires at least 24 credits of dissertation research identified by course codes 16:332:701/702, so you need 3 more 701/702 credits.' In the evidence, replace the p.27 transfer-cap quote with the p.18 quote '24 should be attributed to dissertation research (course codes 16:332:701 and 16:332:702)'. The transfer cap is not relevant to the question."
+    },
+    "quality": {
+     "id": "q000967",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question asks 'Can I move that course into the research category?' but the reference answer never says 'no' directly. Key point 1 (transferred credits cannot be allocated to research) is only implied by 'counts as graduate coursework'.",
+      "The claim that the transferred course cannot be reclassified is an inference from the handbook's coursework/research categories, so the answer should state it plainly."
+     ],
+     "verdict": "revise",
+     "fix": "Revise the answer to open with a direct 'No.' Suggested text: 'No. The transferred 3-credit lecture course remains graduate coursework and cannot be reclassified as dissertation research. You need 3 more credits in 16:332:701 or 16:332:702, since the PhD requires at least 24 dissertation research credits.' Keep the three key points and the numeric label.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The answer now opens with an explicit 'No.' and says plainly that the transferred course cannot be reclassified, as both reviewers asked. I replaced the irrelevant p.27 transfer-cap evidence with the p.18 quote defining the 24 research credits by course code, and added the p.26 quote that research credits are non-transferable. Sections are updated to match.",
+   "at": "2026-12-13T19:33:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:36:21",
+   "version": {
+    "id": "q000967",
+    "question": "My Rutgers ECE PhD audit shows 72 credits, including 21 credits of 16:332:701/702. The other 51 are coursework, including an approved 3-credit transfer from my prior MS that covered the exact method I use in my dissertation. Can I move that course into the research category to clear the audit? If I leave it where it is, how many more research credits do I need?",
+    "answer": "No. The transferred 3-credit lecture course remains graduate coursework and cannot be reclassified as dissertation research, which the handbook defines by course codes 16:332:701/702. The PhD requires at least 24 such credits, so with 21 you need 3 more credits of 16:332:701 or 16:332:702.",
+    "key_points": [
+     "The transferred course cannot be moved into the dissertation research category; it stays as graduate coursework.",
+     "The dissertation research minimum is 24 credits in 16:332:701/702.",
+     "The student needs 3 additional 16:332:701/702 credits."
+    ],
+    "evidence": [
+     {
+      "page": 18,
+      "quote": "24 should be attributed to dissertation\nresearch (course codes 16:332:701 and 16:332:702).",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Additionally, research credits, lab\ncredits, independent study credits, and other such by-arrangement credits are non-transferable.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "4",
+     "4.1",
+     "7"
+    ],
+    "topic": "Dissertation research credit",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD student reviewing a degree audit"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000967",
+     "answer": "No. The handbook gives no way to move a course between categories. A transferred course is graduate coursework, and research credits (701/702) can't be transferred or created from coursework. If you leave it where it is, you still need at least 24 credits of 16:332:701/702, so you need 3 more research credits (24 minus 21). That brings your total to 75, which is fine because 72 is only a minimum. The 36-credit coursework minimum is already met with your 51.",
+     "pages": [
+      18,
+      19,
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says students have 'considerable latitude' to take 36 to 48 coursework credits, and 72 total minus 24 research equals 48. Your 51 coursework credits exceed that stated range. The handbook never says what happens in that case; it only says the remaining 12 credits may be coursework or research. The handbook doesn't address reclassifying credits at all, so the 'no' is inferred from the category definitions and the transfer rules. Worth confirming with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000967",
+     "my_answer": "No. Dissertation research is defined by course codes 16:332:701/702, so a transferred course stays coursework, and with 21 of the required 24 research credits you need 3 more 701/702 credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference calls the transfer a '3-credit lecture course'. The question never says it was a lecture course, and the handbook (p.26) only says research, lab, independent study and by-arrangement credits are non-transferable. 'Lecture' is an unstated assumption."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook never addresses reclassifying credits explicitly. The 'No' is inferred from the code-based definition of research credits on pp.18-19, which is acceptable. Section 4.1 (p.19) describes coursework as 'ranging between 36 to 48 credits', and this student has 51. That framing is latitude, not a stated cap, and it does not change the answer of 3 more research credits."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change 'The transferred 3-credit lecture course remains graduate coursework' to 'The transferred 3-credit course remains graduate coursework'. Optionally replace the p.26 non-transferability quote, which is tangential, or keep it as supporting context."
+    },
+    "quality": {
+     "id": "q000967",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two related parts (whether the transferred course can be reclassified, and how many more research credits are needed), which is at the limit for focus.",
+      "The 'exact method I use' detail is extraneous. The answer's reclassification ruling is an inference from the handbook's definition of dissertation research by course code, not an explicit rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unstated 'lecture' assumption from the answer, as the fact checker asked. Dropped the tangential p.26 non-transferability quote and Section 7, so the 'No' rests only on the code-based definition of research credits on pp.18-19. The question, numbers and key points are unchanged. The 51 coursework credits exceed the 36-48 'latitude' range, but the handbook sets no cap there, so",
+   "at": "2026-12-13T19:37:33"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:38:40",
+   "version": {
+    "id": "q000967",
+    "question": "My Rutgers ECE PhD audit shows 72 credits, including 21 credits of 16:332:701/702. The other 51 are coursework, including an approved 3-credit transfer from my prior MS that covered the exact method I use in my dissertation. Can I move that course into the research category to clear the audit? If I leave it where it is, how many more research credits do I need?",
+    "answer": "No. The handbook defines dissertation research by course codes 16:332:701 and 16:332:702, so the transferred 3-credit course remains graduate coursework and cannot count as research. The PhD requires at least 24 credits of 701/702, so with 21 you need 3 more credits of 16:332:701 or 16:332:702.",
+    "key_points": [
+     "The transferred course cannot be moved into the dissertation research category; it stays as graduate coursework.",
+     "The dissertation research minimum is 24 credits in 16:332:701/702.",
+     "The student needs 3 additional 16:332:701/702 credits."
+    ],
+    "evidence": [
+     {
+      "page": 18,
+      "quote": "24 should be attributed to dissertation\nresearch (course codes 16:332:701 and 16:332:702).",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4",
+     "4.1"
+    ],
+    "topic": "Dissertation research credit",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD student reviewing a degree audit"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000967",
+     "answer": "No, the handbook gives no way to move it. The 72-credit PhD total requires at least 36 credits of graduate coursework and at least 24 credits of dissertation research (16:332:701/702). The remaining 12 credits can be either. Your approved transfer course is graduate coursework, and the transfer policy says research credits are non-transferable, so a transferred course can't be treated as research. If you leave it as coursework, you need 3 more research credits to reach 24 (24 minus 21). Your total would then be 75, because the 72 is a minimum and your 51 coursework credits already exceed the 36 required.",
+     "pages": [
+      18,
+      19,
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never explicitly says a transferred course can't be reclassified as research. That conclusion is inferred from the rule that research credits are non-transferable and from the coursework/research split. The 24-credit research minimum is stated as a floor, so the 3 extra credits assume the 72-credit total is also a minimum. Check with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000967",
+     "my_answer": "No. Research credits are defined by course codes 16:332:701/702, so the transferred course stays as coursework, and you need 3 more 701/702 credits to reach the 24-credit research minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Not a defect: the arithmetic is right (24 − 21 = 3). Adding the credits brings the total to 75, but 72 is a minimum (p.18-19), so the answer is not misleading. The p.26 rule that research credits are non-transferable also supports the 'No', though it is not needed as evidence."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000967",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two related parts (can the course be reclassified; how many more research credits are needed), which is acceptable. The reclassification answer rests on inference from the handbook's definition of dissertation research by course code (Section 4.1), not an explicit prohibition, but the inference is sound.",
+      "The 'approved 3-credit transfer' detail is a little extra, but it is needed to frame the question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T19:38:40"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q000967",
+   "answer": "No, the handbook gives no way to move it. The 72-credit PhD total requires at least 36 credits of graduate coursework and at least 24 credits of dissertation research (16:332:701/702). The remaining 12 credits can be either. Your approved transfer course is graduate coursework, and the transfer policy says research credits are non-transferable, so a transferred course can't be treated as research. If you leave it as coursework, you need 3 more research credits to reach 24 (24 minus 21). Your total would then be 75, because the 72 is a minimum and your 51 coursework credits already exceed the 36 required.",
+   "pages": [
+    18,
+    19,
+    26,
+    27
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never explicitly says a transferred course can't be reclassified as research. That conclusion is inferred from the rule that research credits are non-transferable and from the coursework/research split. The 24-credit research minimum is stated as a floor, so the 3 extra credits assume the 72-credit total is also a minimum. Check with the Graduate Program Office."
+  },
+  "fact_checker": {
+   "id": "q000967",
+   "my_answer": "No. Research credits are defined by course codes 16:332:701/702, so the transferred course stays as coursework, and you need 3 more 701/702 credits to reach the 24-credit research minimum.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Not a defect: the arithmetic is right (24 − 21 = 3). Adding the credits brings the total to 75, but 72 is a minimum (p.18-19), so the answer is not misleading. The p.26 rule that research credits are non-transferable also supports the 'No', though it is not needed as evidence."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000967",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Two related parts (can the course be reclassified; how many more research credits are needed), which is acceptable. The reclassification answer rests on inference from the handbook's definition of dissertation research by course code (Section 4.1), not an explicit prohibition, but the inference is sound.",
+    "The 'approved 3-credit transfer' detail is a little extra, but it is needed to frame the question."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD credit requirements: dissertation research",
+  "theme": "Whether a transferred course can be recategorized as dissertation research and how many research credits remain.",
+  "tests": "PhD requires 72 credits total: at least 36 coursework and at least 24 dissertation research credits, defined by course codes 16:332:701 and 16:332:702. Transfer coursework stays coursework. 24 minus 21 leaves 3.",
+  "skill": "count credits and apply a rule",
+  "text": "PhD credit requirements: dissertation research. Whether a transferred course can be recategorized as dissertation research and how many research credits remain. Tests: PhD requires 72 credits total: at least 36 coursework and at least 24 dissertation research credits, defined by course codes 16:332:701 and 16:332:702. Transfer coursework stays coursework. 24 minus 21 leaves 3. Skill: count credits and apply a rule."
+ },
+ "audit": {
+  "id": "q000967",
+  "my_answer": "No. Dissertation research is identified by course codes 16:332:701/702 (pp.18–19), and research credits are non-transferable anyway (p.26). The degree needs at least 24 research credits, so you need 3 more credits of 701/702. The 51 coursework credits exceed the 36–48 coursework range, but only the research shortfall matters. With 3 more research credits, 48 coursework + 24 research = 72.",
+  "pages": [
+   18,
+   19,
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

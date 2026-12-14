@@ -1,0 +1,271 @@
+{
+ "question": "I switched from the thesis option to the non-thesis option on my committee’s recommendation. The Graduate Director had approved an industry scientist as an extra member of my thesis committee. My advisor and one other ECE graduate faculty member are willing to read my Technical Paper. Can the scientist, who has no ECE Graduate Faculty membership, give me the third required approval?",
+ "answer": "No. The Technical Paper must be approved by three ECE graduate faculty members, including your advisor. The scientist is not ECE graduate faculty, so you need one more eligible reader.",
+ "key_points": [
+  "No, the scientist cannot provide the third approval.",
+  "All three required Technical Paper approvers must be ECE graduate faculty members.",
+  "The student’s advisor must be one of the three approvers."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.4"
+ ],
+ "topic": "Technical Paper readers",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student who switched to non-thesis",
+ "id": "q001201",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:58",
+ "source": {
+  "idea": {
+   "category": "Technical paper readership and thesis committee experience",
+   "theme": "A student switching to the non-thesis option wants to reuse an approved outside member of the former thesis committee as a reader on the new Technical Paper.",
+   "tests": "The thesis rules permit one approved additional non-program member. The Technical Paper requires approval by three ECE graduate faculty members, including the student’s advisor.",
+   "bank_sim": 0.8315
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student switching to the non-thesis option wants to reuse an approved outside member of the former thesis committee as",
+   "at": "2026-12-13T23:40:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:43:54",
+   "version": {
+    "id": "q001201",
+    "question": "I switched from the thesis option to the non-thesis option on my committee’s recommendation. The Graduate Director had approved an industry scientist as an extra member of my thesis committee. My advisor and one other ECE graduate faculty member are willing to read my Technical Paper. Can the scientist, who has no ECE Graduate Faculty membership, give me the third required approval?",
+    "answer": "No. The thesis committee approval allowed the scientist to serve as an additional outside member of that committee. The Technical Paper requires approval from three ECE graduate faculty members, including your advisor, so you need one more eligible reader.",
+    "key_points": [
+     "An approved additional non-program member may serve on the thesis committee.",
+     "All three required Technical Paper approvers must be ECE graduate faculty members.",
+     "The student’s advisor must be one of the three approvers."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "One additional non-program member is permitted if appropriate but must be\napproved by the ECE Graduate Director.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "3.4"
+    ],
+    "topic": "Technical Paper readers",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student who switched to non-thesis"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001201",
+     "answer": "No. The Technical Paper must be evaluated and approved by three ECE graduate faculty members, including the student's advisor. The industry scientist is not ECE Graduate Faculty, so cannot count as the third approver. The extra non-program member allowed on a thesis committee does not carry over to the technical paper. You need a third ECE graduate faculty reader.",
+     "pages": [
+      11,
+      13,
+      12
+     ],
+     "confidence": "high",
+     "notes": "The handbook allows one non-program member only on MS thesis committees (p.12). The technical paper rule (p.11, p.13) requires three ECE graduate faculty. Also, 'ECE graduate faculty' vs. Full/Associate/Affiliate tiers: it is unclear whether Affiliate members qualify as readers; the handbook does not say."
+    },
+    "fact_checker": {
+     "id": "q001201",
+     "my_answer": "No. The Technical Paper needs approval from three ECE graduate faculty members including your advisor, and the thesis-committee allowance for a non-program member does not carry over, so you need a third ECE graduate faculty reader.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001201",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The first sentence of the answer and key point 1 concern thesis-committee rules, which the question does not ask about. They are extra content and not needed for the verdict."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the first sentence of the answer ('The thesis committee approval allowed the scientist to serve as an additional outside member of that committee.') and delete key point 1 ('An approved additional non-program member may serve on the thesis committee.').",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the answer sentence and key point about thesis-committee rules, which the question does not ask about. Removed the matching page-12 evidence and section 3.3, since the answer now relies only on Section 3.4.",
+   "at": "2026-12-13T23:44:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:47:23",
+   "version": {
+    "id": "q001201",
+    "question": "I switched from the thesis option to the non-thesis option on my committee’s recommendation. The Graduate Director had approved an industry scientist as an extra member of my thesis committee. My advisor and one other ECE graduate faculty member are willing to read my Technical Paper. Can the scientist, who has no ECE Graduate Faculty membership, give me the third required approval?",
+    "answer": "No. The Technical Paper must be approved by three ECE graduate faculty members, including your advisor. The scientist is not ECE graduate faculty, so you need one more eligible reader.",
+    "key_points": [
+     "No, the scientist cannot provide the third approval.",
+     "All three required Technical Paper approvers must be ECE graduate faculty members.",
+     "The student’s advisor must be one of the three approvers."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4"
+    ],
+    "topic": "Technical Paper readers",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student who switched to non-thesis"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001201",
+     "answer": "No. The Technical Paper must be approved by three ECE graduate faculty members, including the student's advisor. A scientist with no ECE Graduate Faculty membership cannot supply the third approval, so you need another ECE graduate faculty member as your third reader.",
+     "pages": [
+      11,
+      13,
+      12
+     ],
+     "confidence": "high",
+     "notes": "The Graduate Director's approval of the scientist was for the thesis committee, where one non-program member was permitted (p12). That permission does not carry over to the technical-paper readers. Appendix E.2 says to ask the primary reader for suggestions of additional reviewers."
+    },
+    "fact_checker": {
+     "id": "q001201",
+     "my_answer": "No; the Technical Paper needs approval from three ECE graduate faculty members including the advisor (p13; p11), so a non-member scientist cannot be the third approver.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001201",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Tests the distinction between thesis-committee eligibility (one non-program member allowed with GD approval) and Technical Paper approval (three ECE graduate faculty, including the advisor). This is a useful trap.",
+      "The question stipulates the advisor and one other ECE faculty reader, which makes the answer fairly guessable. Acceptable for an easy item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:47:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001201",
+   "answer": "No. The Technical Paper must be approved by three ECE graduate faculty members, including the student's advisor. A scientist with no ECE Graduate Faculty membership cannot supply the third approval, so you need another ECE graduate faculty member as your third reader.",
+   "pages": [
+    11,
+    13,
+    12
+   ],
+   "confidence": "high",
+   "notes": "The Graduate Director's approval of the scientist was for the thesis committee, where one non-program member was permitted (p12). That permission does not carry over to the technical-paper readers. Appendix E.2 says to ask the primary reader for suggestions of additional reviewers."
+  },
+  "fact_checker": {
+   "id": "q001201",
+   "my_answer": "No; the Technical Paper needs approval from three ECE graduate faculty members including the advisor (p13; p11), so a non-member scientist cannot be the third approver.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001201",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Tests the distinction between thesis-committee eligibility (one non-program member allowed with GD approval) and Technical Paper approval (three ECE graduate faculty, including the advisor). This is a useful trap.",
+    "The question stipulates the advisor and one other ECE faculty reader, which makes the answer fairly guessable. Acceptable for an easy item."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "MS non-thesis Technical Paper approval",
+  "theme": "Whether a non-ECE-faculty industry scientist can be the third approver of a Technical Paper.",
+  "tests": "The Technical Paper must be evaluated and approved by three ECE graduate faculty members, including the student's advisor.",
+  "skill": "apply a rule to a case",
+  "text": "MS non-thesis Technical Paper approval. Whether a non-ECE-faculty industry scientist can be the third approver of a Technical Paper. Tests: The Technical Paper must be evaluated and approved by three ECE graduate faculty members, including the student's advisor. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001201",
+  "my_answer": "No. The Technical Paper must be approved by three ECE graduate faculty members, including the student's advisor (p13; also p11). The scientist has no ECE Graduate Faculty membership, so a third eligible faculty reader is needed. The Director's earlier approval of the scientist for the thesis committee applies only to the thesis option.",
+  "pages": [
+   11,
+   13
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

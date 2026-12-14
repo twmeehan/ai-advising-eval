@@ -1,0 +1,230 @@
+{
+ "question": "I was an ECE MS student in Communications, then missed three semesters of registration while working full-time. I want to return in Cybersecurity. Can I file for readmission, or do I need a new application? If I apply again, can I put Cybersecurity in the portal and leave Communications as my only specialization in my old statement and résumé?",
+ "answer": "File a new Application for Admission through the Graduate Admissions Office. After three missed semesters, ECE readmission is unavailable. Specify Cybersecurity in the online application, personal statement, and résumé to apply for that specialization.",
+ "key_points": [
+  "Three semesters without registration require a new Application for Admission through the Graduate Admissions Office.",
+  "The intended specialization must appear in the online application.",
+  "The intended specialization must also appear in the personal statement and résumé."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "Students who have missed\nmore than two semesters without registration are not eligible for reinstatement through the ECE\nGraduate Program Office.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Instead, they must file a new Application for Admission through the Graduate\nAdmissions Office.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 7,
+   "quote": "Prospective candidates for both the MS and PhD\ndegrees must specify at least one specialization area of graduate study, as outlined in Section 1.\nIntroduction, in both their online application and accompanying materials (personal statement and resume).",
+   "found_pages": [
+    7
+   ]
+  }
+ ],
+ "sections": [
+  "2",
+  "12.2"
+ ],
+ "topic": "Reapplying After Registration Lapse",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "former MS student",
+ "id": "q000858",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:35",
+ "source": {
+  "idea": {
+   "category": "Fresh application after a registration lapse",
+   "theme": "A former MS student who missed three semesters wants to return in a different specialization and assumes the original application materials will suffice.",
+   "tests": "A lapse of more than two semesters requires a new admissions application. MS applications must specify at least one specialization in the online application and accompanying materials.",
+   "bank_sim": 0.763
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A former MS student who missed three semesters wants to return in a different specialization and assumes the original ap",
+   "at": "2026-12-13T19:27:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:29:07",
+   "version": {
+    "id": "q000858",
+    "question": "I was an ECE MS student in Communications, then missed three semesters of registration while working full-time. I want to return in Cybersecurity. Can I file for readmission, or do I need a new application? If I apply again, can I put Cybersecurity in the portal and leave Communications as my only specialization in my old statement and résumé?",
+    "answer": "File a new Application for Admission through the Graduate Admissions Office. After three missed semesters, ECE readmission is unavailable. Specify Cybersecurity in the online application, personal statement, and résumé to apply for that specialization.",
+    "key_points": [
+     "Three semesters without registration require a new Application for Admission through the Graduate Admissions Office.",
+     "The intended specialization must appear in the online application.",
+     "The intended specialization must also appear in the personal statement and résumé."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Students who have missed\nmore than two semesters without registration are not eligible for reinstatement through the ECE\nGraduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Instead, they must file a new Application for Admission through the Graduate\nAdmissions Office.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 7,
+      "quote": "Prospective candidates for both the MS and PhD\ndegrees must specify at least one specialization area of graduate study, as outlined in Section 1.\nIntroduction, in both their online application and accompanying materials (personal statement and resume).",
+      "found_pages": [
+       7
+      ]
+     }
+    ],
+    "sections": [
+     "2",
+     "12.2"
+    ],
+    "topic": "Reapplying After Registration Lapse",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "former MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000858",
+     "answer": "You need a new application, not a readmission form. Readmission through the ECE Graduate Program Office covers only students who missed one or two semesters. Students who missed more than two semesters, as you did with three, are not eligible for reinstatement through that office and must file a new Application for Admission through the Graduate Admissions Office. Admission to MS programs requires specifying at least one specialization area in both the online application and the accompanying materials (personal statement and resume). So putting Cybersecurity in the portal while your statement and résumé show only Communications would not meet that requirement. Update those materials to reflect Cybersecurity.",
+     "pages": [
+      32,
+      7
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say what happens if the portal and the materials list different specializations. The answer is inferred from the requirement that the specialization appear in both. It also does not say whether earlier Rutgers coursework carries over after a new admission."
+    },
+    "fact_checker": {
+     "id": "q000858",
+     "my_answer": "Three missed semesters is more than two, so you cannot use ECE readmission and must file a new Application for Admission through the Graduate Admissions Office; you must specify your specialization (Cybersecurity) in both the online application and the accompanying personal statement and résumé.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000858",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The correct answer depends on two separate passages: the readmission rules in Section 12.2 and the specialization-declaration rules in Section 2, so the item is multi_hop rather than scenario.",
+      "The answer is accurate. Three missed semesters means a new Application for Admission, and the specialization must appear in the application, personal statement, and résumé."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:29:07"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Decide whether the p.7 sentence ('must specify at least one specialization area ... in both their online application and accompanying materials') clearly requires the same area across all documents. I lean toward pass, since requiring the applied-for area everywhere is the evident intent. If you want strictly explicit text, soften key point 3 to 'the handbook requires the spe",
+   "at": "2026-12-13T19:31:31"
+  },
+  {
+   "event": "final",
+   "why": "human review",
+   "at": "2026-12-13T19:32:29"
+  }
+ ],
+ "updated": "2026-12-13T19:32:29",
+ "reviews": {
+  "solver": {
+   "id": "q000858",
+   "answer": "You need a new application, not a readmission form. Readmission through the ECE Graduate Program Office covers only students who missed one or two semesters. Students who missed more than two semesters, as you did with three, are not eligible for reinstatement through that office and must file a new Application for Admission through the Graduate Admissions Office. Admission to MS programs requires specifying at least one specialization area in both the online application and the accompanying materials (personal statement and resume). So putting Cybersecurity in the portal while your statement and résumé show only Communications would not meet that requirement. Update those materials to reflect Cybersecurity.",
+   "pages": [
+    32,
+    7
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say what happens if the portal and the materials list different specializations. The answer is inferred from the requirement that the specialization appear in both. It also does not say whether earlier Rutgers coursework carries over after a new admission."
+  },
+  "fact_checker": {
+   "id": "q000858",
+   "my_answer": "Three missed semesters is more than two, so you cannot use ECE readmission and must file a new Application for Admission through the Graduate Admissions Office; you must specify your specialization (Cybersecurity) in both the online application and the accompanying personal statement and résumé.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000858",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The correct answer depends on two separate passages: the readmission rules in Section 12.2 and the specialization-declaration rules in Section 2, so the item is multi_hop rather than scenario.",
+    "The answer is accurate. Three missed semesters means a new Application for Admission, and the specialization must appear in the application, personal statement, and résumé."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Readmission and reinstatement; application specialization",
+  "theme": "After missing more than two semesters, a returning ECE MS student must reapply rather than seek readmission, and must declare the new specialization in the application materials.",
+  "tests": "Students who missed more than two semesters of registration are not eligible for reinstatement through the ECE Graduate Program Office; they must file a new Application for Admission through the Graduate Admissions Office. Applicants must specify a specialization area in the online application and in the personal statement and résumé.",
+  "skill": "combine two rules",
+  "text": "Readmission and reinstatement; application specialization. After missing more than two semesters, a returning ECE MS student must reapply rather than seek readmission, and must declare the new specialization in the application materials. Tests: Students who missed more than two semesters of registration are not eligible for reinstatement through the ECE Graduate Program Office; they must file a new Application for Admission through the Graduate Admissions Office. Applicants must specify a specialization area in the online application and in the personal statement and résumé. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000858",
+  "my_answer": "You need a new application. Missing three semesters is more than two, so you cannot be reinstated through the ECE Graduate Program Office. You must file a new Application for Admission through the Graduate Admissions Office (p.32). Cybersecurity is an MS specialization (Appendix B.8, p.42). Applicants must specify at least one specialization in both the online application and the accompanying personal statement and résumé (p.7). So Cybersecurity should appear in all three, not only in the portal.",
+  "pages": [
+   7,
+   32,
+   42
+  ],
+  "problems": [
+   "Key point 3 says the intended specialization 'must' appear in the statement and résumé. Read literally, p.7 only requires that 'at least one specialization area' be specified in both the application and the materials. It never says the two must name the same area. A strict reader could argue that leaving Communications in the statement technically meets the 'at least one' wording. The reference's reading is the natural one, but it is an inference rather than explicit text."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Decide whether the p.7 sentence ('must specify at least one specialization area ... in both their online application and accompanying materials') clearly requires the same area across all documents. I lean toward pass, since requiring the applied-for area everywhere is the evident intent. If you want strictly explicit text, soften key point 3 to 'the handbook requires the specialization to be specified in the statement and résumé as well as the application'."
+ },
+ "human": {
+  "decision": "approve",
+  "note": "",
+  "at": "2026-12-13T19:32:29"
+ }
+}

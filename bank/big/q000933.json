@@ -1,0 +1,308 @@
+{
+ "question": "My graduate GPA is 2.97 and I'm on MS academic probation. I'm thinking of taking a tough elective with the N prefix so I can focus on the material. If I take it that way, will I get a letter grade and credit that could help pull me back to the required GPA?",
+ "answer": "No. A course taken with the N prefix is taken on a 'not for credit' basis and graded only S (satisfactory) or U (unsatisfactory), not with a letter grade. The MS program requires a GPA of 3.0 or above.",
+ "key_points": [
+  "An N-prefix course is taken not for credit.",
+  "An N-prefix course is graded S or U, not with a letter grade.",
+  "The MS minimum GPA is 3.0."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 33,
+   "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+   "found_pages": [
+    33
+   ]
+  },
+  {
+   "page": 27,
+   "quote": "Master’s students are required to maintain a grade point\naverage (GPA) of 3.0 or above",
+   "found_pages": [
+    27
+   ]
+  }
+ ],
+ "sections": [
+  "8",
+  "12.6"
+ ],
+ "topic": "N-prefix probation recovery",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student on GPA probation",
+ "id": "q000933",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:21",
+ "source": {
+  "idea": {
+   "category": "Not-for-credit enrollment and probation recovery",
+   "theme": "An MS student on GPA probation plans to take a challenging elective with the N prefix and expects an S to raise the GPA used in the next academic standing review.",
+   "tests": "N-prefix enrollment is not for credit and is graded S or U, while recovery from GPA probation depends on the student's graduate GPA.",
+   "bank_sim": 0.7576
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student on GPA probation plans to take a challenging elective with the N prefix and expects an S to raise the GPA ",
+   "at": "2026-12-13T19:30:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:32:16",
+   "version": {
+    "id": "q000933",
+    "question": "My graduate GPA is 2.97 and I'm on MS academic probation. I'm thinking of taking a tough elective with the N prefix so I can focus on the material. If I earn an S, will that grade itself raise my GPA at the next academic standing review?",
+    "answer": "No. An S in an N-prefix course is a satisfactory mark for enrollment without credit and does not raise your graduate GPA. The MS program requires a GPA of at least 3.0.",
+    "key_points": [
+     "An N-prefix S does not raise the graduate GPA.",
+     "The MS academic standing GPA minimum is 3.0."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Master’s students are required to maintain a grade point\naverage (GPA) of 3.0 or above",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "12.6"
+    ],
+    "topic": "N-prefix probation recovery",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student on GPA probation"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000933",
+     "answer": "No. The handbook does not say an N-prefix course can raise your GPA. A 'not for credit' (N prefix) course is graded S or U, not with a letter grade, and it earns no credit toward the degree. To get your GPA from 2.97 back to 3.0 or above, you need letter grades in courses taken for credit. Under the standing policy, if the GPA is not raised above the required level within the following two semesters, you may face a dismissal recommendation. Pass/Fail is not allowed, and N-prefix students must still complete all assignments except the final exam.",
+     "pages": [
+      32,
+      33,
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says explicitly how S/U grades are treated in GPA computation. The answer is an inference from the S/U grading and 'not for credit' status. Confirm with the Graduate Program Office or SGS if needed."
+    },
+    "fact_checker": {
+     "id": "q000933",
+     "my_answer": "The handbook says N-prefix courses are taken 'not for credit' and graded S or U rather than with a letter grade, and it gives no basis for an S raising the GPA; the MS minimum GPA is 3.0.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'Does not raise your graduate GPA' is stated as handbook fact. The handbook (pp.32-33) never says how S/U grades are treated in GPA calculation. It only says the course is 'not for credit' and graded S or U. The conclusion is an inference that relies on general GPA mechanics from outside the handbook."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the answer and key point 1 so they rest on handbook text. For example: 'No. An N-prefix course is taken \"not for credit\" and graded S or U, not with a letter grade. The handbook provides no way for an S to count toward your GPA, so improving your 2.97 to the required 3.0 depends on letter grades in credit-bearing courses.' Change key point 1 to: 'An N-prefix course is not-for-credit and graded S/U, not with a letter grade, so the handbook gives no basis for it to raise the GPA.'"
+    },
+    "quality": {
+     "id": "q000933",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Section 12.6 says N-prefix courses are not for credit and are graded S or U, so the answer that an S does not raise the GPA is a reasonable reading, though the handbook does not state the GPA effect explicitly.",
+      "Section 8.4 and Section 8.1 support the MS 3.0 threshold."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The handbook never says how S/U grades enter GPA calculations, so the original 'does not raise your GPA' claim was an inference. I narrowed the question to ask whether an N-prefix course yields a letter grade or counts for credit. The handbook states both directly. The answer and key points now rest only on that text. I added a key point on 'not for credit' and trimmed the evidence quote.",
+   "at": "2026-12-13T19:33:42"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:17",
+   "version": {
+    "id": "q000933",
+    "question": "My graduate GPA is 2.97 and I'm on MS academic probation. I'm thinking of taking a tough elective with the N prefix so I can focus on the material. If I take it that way, will I get a letter grade and credit that could help pull me back to the required GPA?",
+    "answer": "No. A course taken with the N prefix is taken on a 'not for credit' basis and graded only S (satisfactory) or U (unsatisfactory), not with a letter grade. The MS program requires a GPA of 3.0 or above.",
+    "key_points": [
+     "An N-prefix course is taken not for credit.",
+     "An N-prefix course is graded S or U, not with a letter grade.",
+     "The MS minimum GPA is 3.0."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Master’s students are required to maintain a grade point\naverage (GPA) of 3.0 or above",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "12.6"
+    ],
+    "topic": "N-prefix probation recovery",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student on GPA probation"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000933",
+     "answer": "No. A course taken with the N prefix is a not-for-credit course. You complete all assignments except the final exam and receive an S or U, not a letter grade. It earns no credit and will not change your GPA. Pass/Fail is not allowed either. To raise your GPA you need to take the course for a regular letter grade.",
+     "pages": [
+      32,
+      33
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q000933",
+     "my_answer": "No. An N-prefix course is taken not for credit and graded only S or U, so it gives no letter grade or credit that could raise your GPA.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000933",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Easy and somewhat direct, but it correctly tests the N-prefix rule against the GPA requirement."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:17"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000933",
+   "answer": "No. A course taken with the N prefix is a not-for-credit course. You complete all assignments except the final exam and receive an S or U, not a letter grade. It earns no credit and will not change your GPA. Pass/Fail is not allowed either. To raise your GPA you need to take the course for a regular letter grade.",
+   "pages": [
+    32,
+    33
+   ],
+   "confidence": "high",
+   "notes": ""
+  },
+  "fact_checker": {
+   "id": "q000933",
+   "my_answer": "No. An N-prefix course is taken not for credit and graded only S or U, so it gives no letter grade or credit that could raise your GPA.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000933",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Easy and somewhat direct, but it correctly tests the N-prefix rule against the GPA requirement."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Grading options and MS GPA requirement",
+  "theme": "Whether taking a course with the N prefix gives a letter grade and credit to help raise GPA.",
+  "tests": "N prefix means taking a course not for credit. Such courses are graded S or U only, not a letter grade. MS students must maintain a GPA of 3.0 or above.",
+  "skill": "apply a rule to a case",
+  "text": "Grading options and MS GPA requirement. Whether taking a course with the N prefix gives a letter grade and credit to help raise GPA. Tests: N prefix means taking a course not for credit. Such courses are graded S or U only, not a letter grade. MS students must maintain a GPA of 3.0 or above. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000933",
+  "my_answer": "No. Registering with the N prefix means taking the course on a 'not for credit' basis, graded only S or U. It earns no letter grade and no credit, so it cannot raise the GPA toward the 3.0 MS minimum.",
+  "pages": [
+   27,
+   32,
+   33
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

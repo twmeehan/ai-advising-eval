@@ -1,0 +1,217 @@
+{
+ "question": "I finished my PhD coursework and used Matriculation Continued while preparing for quals. I passed in March and have all the signatures on my candidacy form, but I haven’t sent it to SGS. Does holding the form until after fall registration let me use the same pre-exam enrollment provision for another semester?",
+ "answer": "No. The pre-exam Matriculation Continued provision ends when you take the qualifying exam. Submitting the signed PhD Candidacy Form to SGS is a separate step required to formalize candidacy, so holding the form does not extend that provision.",
+ "key_points": [
+  "The pre-exam Matriculation Continued provision ends at the qualifying examination.",
+  "Formal candidacy requires submission of the signed PhD Candidacy Form to SGS."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "Pre-qualifying PhD students, having finished their course requirements, can use the Matriculation\nContinued status until they undergo their qualifying examination.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 18,
+   "quote": "Upon passing this exam and submitting the PhD\nCandidacy Form to the Rutgers School of Graduate Studies, a student gains the formal designation of\na PhD Candidate",
+   "found_pages": [
+    18
+   ]
+  },
+  {
+   "page": 22,
+   "quote": "Once all signatures are obtained, students should submit the form to SGS following the\ninstructions provided on the form.",
+   "found_pages": [
+    22
+   ]
+  }
+ ],
+ "sections": [
+  "4",
+  "4.2.1",
+  "12.1"
+ ],
+ "topic": "Enrollment after qualifying exam",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "PhD student awaiting formal candidacy",
+ "id": "q001068",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Qualifying exam and post-exam registration",
+   "theme": "A student who has passed the qualifying exam but has not sent the signed candidacy form to SGS wants to keep using the pre-exam Matriculation Continued provision.",
+   "tests": "The pre-qualifying Matriculation Continued provision runs until the examination, while formal candidacy requires submitting the signed form to SGS.",
+   "bank_sim": 0.7931
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student who has passed the qualifying exam but has not sent the signed candidacy form to SGS wants to keep using the p",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:40:43",
+   "version": {
+    "id": "q001068",
+    "question": "I finished my PhD coursework and used Matriculation Continued while preparing for quals. I passed in March and have all the signatures on my candidacy form, but I haven’t sent it to SGS. Does holding the form until after fall registration let me use the same pre-exam enrollment provision for another semester?",
+    "answer": "No. The pre-exam Matriculation Continued provision ends when you take the qualifying exam. Submitting the signed PhD Candidacy Form to SGS is a separate step required to formalize candidacy, so holding the form does not extend that provision.",
+    "key_points": [
+     "The pre-exam Matriculation Continued provision ends at the qualifying examination.",
+     "Formal candidacy requires submission of the signed PhD Candidacy Form to SGS."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Pre-qualifying PhD students, having finished their course requirements, can use the Matriculation\nContinued status until they undergo their qualifying examination.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 18,
+      "quote": "Upon passing this exam and submitting the PhD\nCandidacy Form to the Rutgers School of Graduate Studies, a student gains the formal designation of\na PhD Candidate",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "Once all signatures are obtained, students should submit the form to SGS following the\ninstructions provided on the form.",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4",
+     "4.2.1",
+     "12.1"
+    ],
+    "topic": "Enrollment after qualifying exam",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "PhD student awaiting formal candidacy"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001068",
+     "answer": "No. Matriculation Continued is available to pre-qualifying PhD students only until they undergo the qualifying exam; you have already taken and passed it in March. Post-qualifying students are not eligible and must register for at least one research credit (e.g., 16:332:701/702) each semester. Holding the SGS candidacy form doesn't extend the provision; you should submit it promptly so your status is updated.",
+     "pages": [
+      20,
+      22,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "Slight ambiguity: the handbook says status formally changes upon passing and submitting the candidacy form, but the Matriculation Continued rule ends at the exam ('until they undergo their qualifying examination'), which favors 'no'. The handbook does not explicitly address the gap between passing and submitting the form."
+    },
+    "fact_checker": {
+     "id": "q001068",
+     "my_answer": "No. Pre-qualifying students may use Matriculation Continued only 'until they undergo their qualifying examination' (p.32). The exam was taken in March, and submitting the Candidacy Form to SGS is a separate step that does not extend that window.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001068",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Answer is clear. Supporting logic combines Section 12.1 (Matriculation Continued ends at quals; post-qualifying students are ineligible) with Section 4.2.1 (candidacy status update). The reference could mention that post-qualifying students must register for at least one research credit each semester, but this is not required for the 'No' verdict."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:40:43"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:43:57"
+  }
+ ],
+ "updated": "2026-12-13T23:43:57",
+ "reviews": {
+  "solver": {
+   "id": "q001068",
+   "answer": "No. Matriculation Continued is available to pre-qualifying PhD students only until they undergo the qualifying exam; you have already taken and passed it in March. Post-qualifying students are not eligible and must register for at least one research credit (e.g., 16:332:701/702) each semester. Holding the SGS candidacy form doesn't extend the provision; you should submit it promptly so your status is updated.",
+   "pages": [
+    20,
+    22,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "Slight ambiguity: the handbook says status formally changes upon passing and submitting the candidacy form, but the Matriculation Continued rule ends at the exam ('until they undergo their qualifying examination'), which favors 'no'. The handbook does not explicitly address the gap between passing and submitting the form."
+  },
+  "fact_checker": {
+   "id": "q001068",
+   "my_answer": "No. Pre-qualifying students may use Matriculation Continued only 'until they undergo their qualifying examination' (p.32). The exam was taken in March, and submitting the Candidacy Form to SGS is a separate step that does not extend that window.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001068",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Answer is clear. Supporting logic combines Section 12.1 (Matriculation Continued ends at quals; post-qualifying students are ineligible) with Section 4.2.1 (candidacy status update). The reference could mention that post-qualifying students must register for at least one research credit each semester, but this is not required for the 'No' verdict."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD candidacy and Matriculation Continued status",
+  "theme": "Whether delaying submission of the candidacy form extends pre-qualifying Matriculation Continued eligibility.",
+  "tests": "Pre-qualifying PhD students who have finished coursework may use Matriculation Continued until they take the qualifying exam. Formal PhD Candidate status requires passing and submitting the signed Candidacy Form to SGS.",
+  "skill": "combine two rules",
+  "text": "PhD candidacy and Matriculation Continued status. Whether delaying submission of the candidacy form extends pre-qualifying Matriculation Continued eligibility. Tests: Pre-qualifying PhD students who have finished coursework may use Matriculation Continued until they take the qualifying exam. Formal PhD Candidate status requires passing and submitting the signed Candidacy Form to SGS. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001068",
+  "my_answer": "No. Pre-qualifying PhD students who have finished their coursework can use Matriculation Continued only until they undergo the qualifying exam. That limit is set by the exam, not by when the form is filed, so it ended in March. Submitting the signed Candidacy Form to SGS is a separate required step for formal candidacy. Post-qualifying students must register for at least one research credit each semester.",
+  "pages": [
+   18,
+   22,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

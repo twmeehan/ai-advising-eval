@@ -1,0 +1,267 @@
+{
+ "question": "I defended my Rutgers ECE MS thesis successfully and have been approved to continue into the PhD program. I filed my transition paperwork before the defense and had already met the qualifying coursework requirements. My thesis committee knew about the plan beforehand, but the committee declined to agree to sign the PhD Qualifying Exam form. Can the successful defense still satisfy my qualifying exam requirement?",
+ "answer": "No. An MS thesis can satisfy the PhD qualifying exam requirement only if the thesis committee knew of the arrangement before the defense and agrees to sign the PhD Qualifying Exam form afterward. Your committee declined to agree to sign, so that condition is not met. Passing the thesis defense alone does not satisfy the requirement.",
+ "key_points": [
+  "The defense cannot satisfy the qualifying exam requirement in this case.",
+  "The MS thesis committee must agree to sign the PhD Qualifying Exam form after the defense."
+ ],
+ "evidence": [
+  {
+   "page": 17,
+   "quote": "The student’s MS thesis committee should be made aware of the arrangement before the MS thesis\ndefense and agree to sign the PhD Qualifying Exam form after the MS thesis defense.",
+   "found_pages": [
+    17
+   ]
+  }
+ ],
+ "sections": [
+  "3.8"
+ ],
+ "topic": "Thesis committee agreement",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS-to-PhD student",
+ "id": "q001191",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "MS thesis as qualifying exam and committee agreement",
+   "theme": "A transitioning MS student informed the thesis committee in advance, filed the paperwork, and completed qualifying coursework, but a committee member agreed only to evaluate the MS thesis.",
+   "tests": "The distinction between thesis approval and the advance agreement to sign the PhD Qualifying Exam form under the MS thesis route.",
+   "bank_sim": 0.8266
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A transitioning MS student informed the thesis committee in advance, filed the paperwork, and completed qualifying cours",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:43:50",
+   "version": {
+    "id": "q001191",
+    "question": "I defended my Rutgers ECE MS thesis successfully and have been approved to continue into the PhD program. I filed my transition paperwork before the defense and had already met the qualifying coursework requirements. Everyone on my thesis committee knew about the plan beforehand, but one member said they would evaluate the thesis only and would not agree to sign the PhD Qualifying Exam form. Can the successful defense still satisfy my qualifying exam requirement?",
+    "answer": "No. Using the thesis to satisfy the PhD qualifying exam requirement requires the committee to know about the arrangement before the defense and agree to sign the PhD Qualifying Exam form afterward. The member’s approval of the MS thesis does not supply that agreement.",
+    "key_points": [
+     "The defense cannot satisfy the qualifying exam requirement in this case.",
+     "The thesis committee must know about the arrangement before the defense.",
+     "The committee must agree to sign the PhD Qualifying Exam form after the defense."
+    ],
+    "evidence": [
+     {
+      "page": 17,
+      "quote": "The student’s MS thesis committee should be made aware of the arrangement before the MS thesis\ndefense and agree to sign the PhD Qualifying Exam form after the MS thesis defense.",
+      "found_pages": [
+       17
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "The thesis must be approved by the thesis advisor and the other members of\nthe student’s thesis committee.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "3.8"
+    ],
+    "topic": "Thesis committee agreement",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS-to-PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001191",
+     "answer": "Not under the handbook's stated conditions. The MS thesis can fulfill the qualifying exam only if the committee agrees beforehand and agrees to sign the PhD Qualifying Exam form after the defense. A member who will evaluate the thesis only and not sign the form means the third condition is not met, so the defense alone does not satisfy the requirement.",
+     "pages": [
+      17
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say whether all members must sign or whether the committee can be reconstituted; it says the 'MS thesis committee' should agree to sign. It also does not say what alternatives exist; the Graduate Director could be consulted."
+    },
+    "fact_checker": {
+     "id": "q001191",
+     "my_answer": "Probably not: the thesis can stand in for the qualifying exam only if the MS thesis committee knew in advance and agreed to sign the PhD Qualifying Exam form afterward, and here one member refused; but the handbook never says whether every member must agree.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The firm 'No' assumes every committee member must agree to sign. Page 17 says only that 'the student's MS thesis committee should... agree to sign the PhD Qualifying Exam form'. It does not say whether that agreement must be unanimous or can be a majority. The blind solver flagged the same gap."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not say how a committee 'agrees' when one member dissents. The outcome therefore hinges on unclear text."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the scenario to remove the unanimity question. For example: 'the committee knew about the plan beforehand but declined to agree to sign the PhD Qualifying Exam form.' Then revise the answer to: 'No. The thesis satisfies the qualifying exam only if the MS thesis committee was told of the arrangement before the defense and agrees to sign the PhD Qualifying Exam form afterward (p.17). Approving the thesis does not meet that condition.' Drop the p.12 evidence quote, which is not needed."
+    },
+    "quality": {
+     "id": "q001191",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The committee member's refusal to sign is stated in the question, so the 'No' verdict is largely given away by the scenario. This is acceptable for a scenario item but is somewhat leading."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The fact checker noted the handbook is silent on whether the committee must agree unanimously, so a single dissenting member made the answer uncertain. I changed the scenario so the committee as a whole declines to agree to sign the form. I also trimmed the answer and key points to the unmet condition and dropped the unneeded p.12 evidence and section 3.3.",
+   "at": "2026-12-13T23:44:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:47:07",
+   "version": {
+    "id": "q001191",
+    "question": "I defended my Rutgers ECE MS thesis successfully and have been approved to continue into the PhD program. I filed my transition paperwork before the defense and had already met the qualifying coursework requirements. My thesis committee knew about the plan beforehand, but the committee declined to agree to sign the PhD Qualifying Exam form. Can the successful defense still satisfy my qualifying exam requirement?",
+    "answer": "No. An MS thesis can satisfy the PhD qualifying exam requirement only if the thesis committee knew of the arrangement before the defense and agrees to sign the PhD Qualifying Exam form afterward. Your committee declined to agree to sign, so that condition is not met. Passing the thesis defense alone does not satisfy the requirement.",
+    "key_points": [
+     "The defense cannot satisfy the qualifying exam requirement in this case.",
+     "The MS thesis committee must agree to sign the PhD Qualifying Exam form after the defense."
+    ],
+    "evidence": [
+     {
+      "page": 17,
+      "quote": "The student’s MS thesis committee should be made aware of the arrangement before the MS thesis\ndefense and agree to sign the PhD Qualifying Exam form after the MS thesis defense.",
+      "found_pages": [
+       17
+      ]
+     }
+    ],
+    "sections": [
+     "3.8"
+    ],
+    "topic": "Thesis committee agreement",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS-to-PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001191",
+     "answer": "No, not through the thesis route. Using the MS thesis as the qualifying exam requires all three conditions. The committee must agree beforehand to sign the PhD Qualifying Exam form after the defense. Since they declined, that condition is not met. You would have to take the standard PhD qualifying exam (written report plus 45-minute oral presentation).",
+     "pages": [
+      17,
+      20,
+      21
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not describe what happens if the committee declines. The answer that the regular exam applies follows from Section 4.2."
+    },
+    "fact_checker": {
+     "id": "q001191",
+     "my_answer": "No. Using the MS thesis in place of the qualifying exam requires the thesis committee to agree to sign the PhD Qualifying Exam form after the defense, and this committee declined.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001191",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Correctly applies the MS-to-PhD condition that the committee must agree to sign the PhD Qualifying Exam form after the defense (Section 3.8). The 'No' verdict follows from the conditions stated in the question. Key point 2 is the operative rule, and key point 1 restates the verdict, which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:47:07"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001191",
+   "answer": "No, not through the thesis route. Using the MS thesis as the qualifying exam requires all three conditions. The committee must agree beforehand to sign the PhD Qualifying Exam form after the defense. Since they declined, that condition is not met. You would have to take the standard PhD qualifying exam (written report plus 45-minute oral presentation).",
+   "pages": [
+    17,
+    20,
+    21
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not describe what happens if the committee declines. The answer that the regular exam applies follows from Section 4.2."
+  },
+  "fact_checker": {
+   "id": "q001191",
+   "my_answer": "No. Using the MS thesis in place of the qualifying exam requires the thesis committee to agree to sign the PhD Qualifying Exam form after the defense, and this committee declined.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001191",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Correctly applies the MS-to-PhD condition that the committee must agree to sign the PhD Qualifying Exam form after the defense (Section 3.8). The 'No' verdict follows from the conditions stated in the question. Key point 2 is the operative rule, and key point 1 restates the verdict, which is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS to PhD transition and qualifying exam",
+  "theme": "Whether a successful MS thesis defense can satisfy the PhD qualifying exam requirement when the committee refuses to sign the form.",
+  "tests": "An MS thesis can satisfy the PhD qualifying exam only if the thesis committee knew of the arrangement before the defense and agrees to sign the PhD Qualifying Exam form after the defense.",
+  "skill": "apply a rule to a case",
+  "text": "MS to PhD transition and qualifying exam. Whether a successful MS thesis defense can satisfy the PhD qualifying exam requirement when the committee refuses to sign the form. Tests: An MS thesis can satisfy the PhD qualifying exam only if the thesis committee knew of the arrangement before the defense and agrees to sign the PhD Qualifying Exam form after the defense. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001191",
+  "my_answer": "No. Using the MS thesis for the qualifying exam requires all three conditions on p.17. One of them is that the thesis committee agrees to sign the PhD Qualifying Exam form after the defense. The committee declined, so the arrangement fails and she must take the qualifying exam in the normal way.",
+  "pages": [
+   17
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,305 @@
+{
+ "question": "My Software Engineering MS thesis grew out of a project in the in-person 137:541 Enterprise Software Architecture course, which counted as a restricted elective. I already have three eligible ECE graduate faculty members on my thesis committee, including my advisor. I'd like to add the course instructor, who has no ECE graduate faculty appointment. Can they join my committee, and under what condition?",
+ "answer": "Yes, but only as the one additional non-program member the handbook permits. That member must be appropriate and must be approved by the ECE Graduate Director. Your three ECE graduate faculty members, including your advisor as chair, already meet the minimum committee requirement.",
+ "key_points": [
+  "The instructor can join only as the one additional non-program member.",
+  "The ECE Graduate Director must approve the non-program member."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "All members of the thesis committee must be\nmembers or associate members of the graduate faculty of the ECE Graduate Program",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "One additional non-program member is permitted if appropriate but must be\napproved by the ECE Graduate Director.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.3"
+ ],
+ "topic": "Outside thesis committee member",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "Software Engineering MS thesis student",
+ "id": "q000931",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:21",
+ "source": {
+  "idea": {
+   "category": "Software Engineering thesis and outside evaluators",
+   "theme": "A Software Engineering thesis student who took an approved outside-department restricted elective wants that course instructor to serve on the thesis committee and checks what faculty status the instructor would need.",
+   "tests": "Listing an outside-department course as a restricted elective establishes its coursework role, while thesis committee eligibility depends on graduate faculty membership and the separate approval rule for one additional non-program member.",
+   "bank_sim": 0.7525
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Software Engineering thesis student who took an approved outside-department restricted elective wants that course inst",
+   "at": "2026-12-13T19:30:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:32:16",
+   "version": {
+    "id": "q000931",
+    "question": "My Software Engineering MS thesis grew out of a project in the in-person 137:541 Enterprise Software Architecture course, which counted as a restricted elective. I already have three eligible ECE graduate faculty members on my thesis committee, including my advisor. I'd like to add the course instructor. What ECE graduate faculty status would qualify them, and could they join if they have no ECE graduate faculty appointment?",
+    "answer": "Full or Associate membership in the ECE Graduate Faculty qualifies the instructor under the regular committee rule. If they have no ECE Graduate Faculty appointment, they may join as the one additional non-program member if appropriate and approved by the ECE Graduate Director. Teaching a listed restricted elective does not establish committee eligibility.",
+    "key_points": [
+     "Full or Associate ECE Graduate Faculty membership qualifies under the standard rule.",
+     "An appropriate non-program instructor can serve only as the one additional non-program member.",
+     "The ECE Graduate Director must approve the non-program appointment.",
+     "Teaching a listed restricted elective does not establish committee eligibility."
+    ],
+    "evidence": [
+     {
+      "page": 41,
+      "quote": "RESTRICTED ELECTIVE COURSES: LIST B\n• 137:541 Enterprise Software Architecture (in-person section only)",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "All members of the thesis committee must be\nmembers or associate members of the graduate faculty of the ECE Graduate Program",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "One additional non-program member is permitted if appropriate but must be\napproved by the ECE Graduate Director.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "Appendix B.6"
+    ],
+    "topic": "Outside thesis committee member",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Software Engineering MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000931",
+     "answer": "A Full or Associate member of the ECE Graduate Faculty would qualify. Section 3.3 requires every thesis committee member to be a 'member or associate member' of the ECE graduate faculty. If the instructor has no ECE graduate faculty appointment, they could still join as the one additional non-program member the handbook permits, if appropriate and approved by the ECE Graduate Director. Since your three required members are already ECE graduate faculty, that slot is available. Committee changes are made through the Graduate Director.",
+     "pages": [
+      12,
+      34
+     ],
+     "confidence": "medium",
+     "notes": "Ambiguity: Section 3.3 says 'members or associate members', while Appendix A.1 names Full, Associate and Affiliate tiers. Affiliates can co-advise MS theses, so it is unclear whether an Affiliate counts as eligible program faculty or would fall under the non-program slot. Confirm with the Graduate Director. The 137 course is outside ECE, so the instructor may well lack an ECE appointment."
+    },
+    "fact_checker": {
+     "id": "q000931",
+     "my_answer": "Section 3.3 requires thesis committee members to be 'members or associate members' of the ECE graduate faculty, and an instructor with no ECE graduate faculty appointment could join only as the one additional non-program member, if appropriate and approved by the ECE Graduate Director.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference states that 'Full or Associate membership' qualifies, but Section 3.3 (p.12) actually says 'members or associate members of the graduate faculty'. Appendix A.1 (p.34) defines three tiers: Full, Associate and Affiliate. Affiliate members 'can co-advise MS theses', so it is unclear whether an Affiliate member counts as a program member or falls under the non-program slot. Equating 'members' with 'Full' is an unstated interpretation.",
+      "Key point 4 ('Teaching a listed restricted elective does not establish committee eligibility') is not stated in the handbook. It is an inference, and it goes beyond what was asked."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 3.3 ('members or associate members') and the A.1 tiers (Full, Associate, Affiliate) leave the status of Affiliate members on an MS thesis committee unclear. The blind solver flagged this ambiguity."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the 'What ECE graduate faculty status would qualify them' sub-question, or ask only whether a Full or Associate member qualifies. Otherwise the Affiliate case is ambiguous. Restate the answer in the handbook's wording: committee members must be 'members or associate members' of the ECE graduate faculty, and an instructor with no ECE graduate faculty appointment may join only as the one additional non-program member, if appropriate and approved by the ECE Graduate Director. Drop the sentence and key point about teaching a restricted elective."
+    },
+    "quality": {
+     "id": "q000931",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Section 3.3 says committee members must be 'members or associate members' of the graduate faculty; the answer reads this as Full or Associate, which is a reasonable reading, though Appendix A.1 defines Affiliate members separately.",
+      "The one-additional-non-program-member rule with GD approval is correctly supported by Section 3.3.",
+      "The 'in-person' and 'restricted elective' details are consistent with Appendix B.6 but are not needed for the answer; they are harmless context."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: I removed the 'what ECE graduate faculty status would qualify them' sub-question. Section 3.3 says 'members or associate members', while Appendix A.1 names Full, Associate and Affiliate tiers, which leaves the Affiliate case ambiguous. The question now states that the instructor has no ECE graduate faculty appointment and asks only whether and how they can join. The answer uses the handbo",
+   "at": "2026-12-13T19:33:42"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:17",
+   "version": {
+    "id": "q000931",
+    "question": "My Software Engineering MS thesis grew out of a project in the in-person 137:541 Enterprise Software Architecture course, which counted as a restricted elective. I already have three eligible ECE graduate faculty members on my thesis committee, including my advisor. I'd like to add the course instructor, who has no ECE graduate faculty appointment. Can they join my committee, and under what condition?",
+    "answer": "Yes, but only as the one additional non-program member the handbook permits. That member must be appropriate and must be approved by the ECE Graduate Director. Your three ECE graduate faculty members, including your advisor as chair, already meet the minimum committee requirement.",
+    "key_points": [
+     "The instructor can join only as the one additional non-program member.",
+     "The ECE Graduate Director must approve the non-program member."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "All members of the thesis committee must be\nmembers or associate members of the graduate faculty of the ECE Graduate Program",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "One additional non-program member is permitted if appropriate but must be\napproved by the ECE Graduate Director.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "Outside thesis committee member",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "Software Engineering MS thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000931",
+     "answer": "Yes, under one condition. Thesis committee members must be members or associate members of the ECE graduate faculty. The instructor lacks that appointment, so they could join only as the one permitted additional non-program member. The ECE Graduate Director must approve this. Your committee already meets the three-member minimum, so the addition is optional.",
+     "pages": [
+      12
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'if appropriate' without defining the standard. The instructor's 137:541 course being outside the department does not affect committee eligibility. Committee changes beyond this are handled by the Graduate Director."
+    },
+    "fact_checker": {
+     "id": "q000931",
+     "my_answer": "Yes. The instructor can join as the one additional non-program member the handbook permits, if appropriate, with approval from the ECE Graduate Director.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000931",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "'Eligible' committee member is vague; the handbook requires full or associate ECE graduate faculty membership.",
+      "The 137:541 course detail is a distractor that does not change the committee rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:17"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000931",
+   "answer": "Yes, under one condition. Thesis committee members must be members or associate members of the ECE graduate faculty. The instructor lacks that appointment, so they could join only as the one permitted additional non-program member. The ECE Graduate Director must approve this. Your committee already meets the three-member minimum, so the addition is optional.",
+   "pages": [
+    12
+   ],
+   "confidence": "high",
+   "notes": "The handbook says 'if appropriate' without defining the standard. The instructor's 137:541 course being outside the department does not affect committee eligibility. Committee changes beyond this are handled by the Graduate Director."
+  },
+  "fact_checker": {
+   "id": "q000931",
+   "my_answer": "Yes. The instructor can join as the one additional non-program member the handbook permits, if appropriate, with approval from the ECE Graduate Director.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000931",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "'Eligible' committee member is vague; the handbook requires full or associate ECE graduate faculty membership.",
+    "The 137:541 course detail is a distractor that does not change the committee rule."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis committee composition",
+  "theme": "Whether a non-ECE-faculty course instructor can be added to a thesis committee already meeting the minimum.",
+  "tests": "Thesis committee has at least three members including the advisor as chair, all ECE graduate faculty members or associate members. One additional non-program member is permitted if appropriate and approved by the ECE Graduate Director.",
+  "skill": "apply a rule to a case",
+  "text": "MS thesis committee composition. Whether a non-ECE-faculty course instructor can be added to a thesis committee already meeting the minimum. Tests: Thesis committee has at least three members including the advisor as chair, all ECE graduate faculty members or associate members. One additional non-program member is permitted if appropriate and approved by the ECE Graduate Director. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000931",
+  "my_answer": "Yes, with conditions. All thesis committee members must be members or associate members of the ECE graduate faculty. However, one additional non-program member is permitted if appropriate, and that member must be approved by the ECE Graduate Director. The three existing ECE graduate faculty members, with the advisor as chair, already meet the three-member minimum.",
+  "pages": [
+   12
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

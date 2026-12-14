@@ -1,0 +1,286 @@
+{
+ "question": "I passed my PhD qualifying exam on a wireless sensing pilot last year. My advisor and I have since moved to a different project, and I'll defend my proposal on that new work. A labmate says the proposal still has to include a chapter on the pilot as my work to date because it was the project I qualified on. Does the handbook require that?",
+ "answer": "No. The handbook says qualifying-exam material does not necessarily pave the way for a PhD thesis proposal. Its list of required proposal contents (background and motivation, key findings or activities to date, etc.) does not require a chapter on the qualifying-exam project.",
+ "key_points": [
+  "Qualifying-exam material does not necessarily lead to the PhD thesis proposal.",
+  "The handbook's list of proposal contents (including key findings or activities to date) does not require coverage of the qualifying-exam project."
+ ],
+ "evidence": [
+  {
+   "page": 21,
+   "quote": "The qualifying exam takes place during the research’s early stages, and the presented\nmaterial does not necessarily pave the way for a PhD thesis proposal.",
+   "found_pages": [
+    21
+   ]
+  },
+  {
+   "page": 22,
+   "quote": "1. Background and motivation\n2. Key findings or activities to date\n3. Essential unresolved questions and their significance\n4. Strategy for the remaining research\n5. Expected primary contributions and findings of the dissertation",
+   "found_pages": [
+    22
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "4.3"
+ ],
+ "topic": "Proposal Research Direction",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD candidate",
+ "id": "q001115",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Qualifying exam preparation and proposal research direction",
+   "theme": "Whether passing the qualifying exam on one research project obliges the student to use that project as the basis of the later dissertation proposal.",
+   "tests": "The qualifying exam evaluates research aptitude during early research, and its subject does not have to lead to the dissertation proposal.",
+   "bank_sim": 0.8255
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether passing the qualifying exam on one research project obliges the student to use that project as the basis of the ",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:40:10",
+   "version": {
+    "id": "q001115",
+    "question": "I passed my PhD qualifying exam on a wireless sensing pilot last year. My advisor and I have since moved to a different project, and I'll defend my proposal on that new work. A labmate says the proposal still has to include a chapter on the pilot as my work to date because it was the project I qualified on. Does it?",
+    "answer": "No. The qualifying-exam project does not have to lead to the dissertation proposal. For the proposal's work to date, describe the key findings or activities relevant to the proposed research.",
+    "key_points": [
+     "The qualifying-exam project does not have to form the basis of the proposal.",
+     "The proposal should cover key findings or activities to date for the proposed research."
+    ],
+    "evidence": [
+     {
+      "page": 21,
+      "quote": "The qualifying exam takes place during the research’s early stages, and the presented\nmaterial does not necessarily pave the way for a PhD thesis proposal.",
+      "found_pages": [
+       21
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "1. Background and motivation\n2. Key findings or activities to date\n3. Essential unresolved questions and their significance\n4. Strategy for the remaining research\n5. Expected primary contributions and findings of the dissertation",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "Proposal Research Direction",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001115",
+     "answer": "No. The handbook does not require the proposal to include a chapter on your qualifying-exam project. The proposal must cover background and motivation, key findings or activities to date, unresolved questions, the strategy for remaining research, and expected contributions, all in terms of your dissertation research. The qualifying exam is distinct from the proposal, and its material does not necessarily lead to the thesis proposal. If the pilot feeds into your dissertation work, include it where relevant.",
+     "pages": [
+      22,
+      21
+     ],
+     "confidence": "medium",
+     "notes": "'Key findings or activities to date' is not defined precisely. Confirm with your advisor and committee what they expect to see in the proposal."
+    },
+    "fact_checker": {
+     "id": "q001115",
+     "my_answer": "No: the handbook lists 'key findings or activities to date' among the proposal's contents but never requires a chapter on the qualifying-exam project, and it says exam material does not necessarily pave the way for the proposal (pp.21-22).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference says to 'describe the key findings or activities relevant to the proposed research.' The handbook lists only 'Key findings or activities to date' (p.22) and adds no 'relevant to the proposed research' qualifier. That qualifier is an interpretation, not handbook text. Key point 2 repeats it."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the reference answer to: 'No. The handbook says qualifying-exam material does not necessarily pave the way for a PhD thesis proposal. The required proposal contents (background and motivation, key findings or activities to date, etc.) include no requirement for a chapter on the qualifying-exam project.' Change key point 2 to: 'The handbook's list of proposal contents does not require coverage of the qualifying-exam project.' Keep the evidence as it is."
+    },
+    "quality": {
+     "id": "q001115",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Core answer is supported: the handbook says the qualifying-exam material \"does not necessarily pave the way for a PhD thesis proposal\".",
+      "The answer adds \"relevant to the proposed research\", which the handbook does not say. The proposal item reads only \"key findings or activities to date\", so the reference goes beyond the source.",
+      "Key point 2 repeats the unsupported qualifier."
+     ],
+     "verdict": "revise",
+     "fix": "Change the answer's second sentence to: \"The proposal's work-to-date section covers the key findings or activities to date.\" Change key point 2 to: \"The proposal should include key findings or activities to date.\" Remove \"for the proposed research\" from both.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers flagged 'relevant to the proposed research' as unsupported, so I removed it from the answer and key point 2. The answer now relies only on handbook text: exam material 'does not necessarily pave the way' for the proposal, and the listed proposal contents (including 'key findings or activities to date') do not require a chapter on the qualifying-exam project. I also narrowed",
+   "at": "2026-12-13T23:40:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:43:35",
+   "version": {
+    "id": "q001115",
+    "question": "I passed my PhD qualifying exam on a wireless sensing pilot last year. My advisor and I have since moved to a different project, and I'll defend my proposal on that new work. A labmate says the proposal still has to include a chapter on the pilot as my work to date because it was the project I qualified on. Does the handbook require that?",
+    "answer": "No. The handbook says qualifying-exam material does not necessarily pave the way for a PhD thesis proposal. Its list of required proposal contents (background and motivation, key findings or activities to date, etc.) does not require a chapter on the qualifying-exam project.",
+    "key_points": [
+     "Qualifying-exam material does not necessarily lead to the PhD thesis proposal.",
+     "The handbook's list of proposal contents (including key findings or activities to date) does not require coverage of the qualifying-exam project."
+    ],
+    "evidence": [
+     {
+      "page": 21,
+      "quote": "The qualifying exam takes place during the research’s early stages, and the presented\nmaterial does not necessarily pave the way for a PhD thesis proposal.",
+      "found_pages": [
+       21
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "1. Background and motivation\n2. Key findings or activities to date\n3. Essential unresolved questions and their significance\n4. Strategy for the remaining research\n5. Expected primary contributions and findings of the dissertation",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "Proposal Research Direction",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001115",
+     "answer": "No. The handbook does not require the proposal to include the qualifying-exam project. The proposal must cover background and motivation, key findings or activities to date, unresolved questions, the plan for remaining research, and expected contributions. The qualifying exam is described as taking place at an early stage, and its material 'does not necessarily pave the way for a PhD thesis proposal'. Your proposal should therefore reflect your dissertation research, which is your new project.",
+     "pages": [
+      21,
+      22
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not explicitly address a change of project after qualifying. 'Key findings or activities to date' is not defined as including qualifying work. Your advisor and committee decide what is relevant to include."
+    },
+    "fact_checker": {
+     "id": "q001115",
+     "my_answer": "No. The handbook says qualifying-exam material does not necessarily pave the way for the thesis proposal, and its list of proposal contents does not require a chapter on the qualifying-exam project.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001115",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question is a concrete situation with a verdict, which fits the scenario type better than direct.",
+      "The answer rests partly on inference: the handbook says qualifying-exam material does not necessarily lead to the proposal, and its list of proposal contents does not require coverage of that project. The phrase 'key findings or activities to date' could arguably include the pilot, so the reference answer should be read as the handbook's silence plus the 'distinct' statement.",
+      "Easy is too low for a scenario that requires reasoning about how the qualifying exam and the proposal differ, so medium is more accurate."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:43:35"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001115",
+   "answer": "No. The handbook does not require the proposal to include the qualifying-exam project. The proposal must cover background and motivation, key findings or activities to date, unresolved questions, the plan for remaining research, and expected contributions. The qualifying exam is described as taking place at an early stage, and its material 'does not necessarily pave the way for a PhD thesis proposal'. Your proposal should therefore reflect your dissertation research, which is your new project.",
+   "pages": [
+    21,
+    22
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not explicitly address a change of project after qualifying. 'Key findings or activities to date' is not defined as including qualifying work. Your advisor and committee decide what is relevant to include."
+  },
+  "fact_checker": {
+   "id": "q001115",
+   "my_answer": "No. The handbook says qualifying-exam material does not necessarily pave the way for the thesis proposal, and its list of proposal contents does not require a chapter on the qualifying-exam project.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001115",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question is a concrete situation with a verdict, which fits the scenario type better than direct.",
+    "The answer rests partly on inference: the handbook says qualifying-exam material does not necessarily lead to the proposal, and its list of proposal contents does not require coverage of that project. The phrase 'key findings or activities to date' could arguably include the pilot, so the reference answer should be read as the handbook's silence plus the 'distinct' statement.",
+    "Easy is too low for a scenario that requires reasoning about how the qualifying exam and the proposal differ, so medium is more accurate."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD thesis proposal content vs qualifying exam",
+  "theme": "Whether a proposal must cover the qualifying exam project.",
+  "tests": "Qualifying exam material does not necessarily pave the way for the PhD proposal; proposal contents list (background and motivation, key findings or activities to date, unresolved questions, strategy, expected contributions) has no requirement for the qualifying project.",
+  "skill": "apply a rule to a case",
+  "text": "PhD thesis proposal content vs qualifying exam. Whether a proposal must cover the qualifying exam project. Tests: Qualifying exam material does not necessarily pave the way for the PhD proposal; proposal contents list (background and motivation, key findings or activities to date, unresolved questions, strategy, expected contributions) has no requirement for the qualifying project. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001115",
+  "my_answer": "No. The handbook says qualifying-exam material does not necessarily pave the way for a PhD thesis proposal (p.21). The required proposal contents are generic: background and motivation, key findings or activities to date, open questions, strategy, and expected contributions (p.22). None of them requires a chapter on the qualifying-exam project.",
+  "pages": [
+   21,
+   22
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

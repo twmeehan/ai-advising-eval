@@ -1,0 +1,225 @@
+{
+ "question": "I'm advising an MS student who's already spent two consecutive semesters on academic probation after failing an extra graduate course. The F is still on the transcript, but we've left the course out of the degree plan, and both the cumulative GPA and the GPA for the remaining degree courses are above 3.0. It's the student's only F. Can we skip the possible-dismissal review on those grounds?",
+ "answer": "No. Two continuous semesters on probation require an Academic Standing Committee review for possible dismissal. The F in any course triggers automatic probation even if the course is left out of the degree plan and the GPA is above 3.0.",
+ "key_points": [
+  "One F in any course triggers automatic probation even when the course is excluded from the degree plan and the GPA is above 3.0.",
+  "Two continuous semesters on probation require an Academic Standing Committee review for possible dismissal."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Earning 1 F in any course.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Being on academic probation continuously for two semesters.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4"
+ ],
+ "topic": "Probation Review Trigger",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS faculty advisor",
+ "id": "q001117",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Academic probation and degree credit for an F",
+   "theme": "Whether an MS student can avoid the automatic probation trigger by excluding a failed extra course from the degree plan and meeting the degree GPA with the remaining courses.",
+   "tests": "The automatic probation rule applies to one F in any course, independently of the degree GPA threshold.",
+   "bank_sim": 0.8265
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an MS student can avoid the automatic probation trigger by excluding a failed extra course from the degree plan ",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:40:17",
+   "version": {
+    "id": "q001117",
+    "question": "I'm advising an MS student who's already spent two consecutive semesters on academic probation after failing an extra graduate course. The F is still on the transcript, but we've left the course out of the degree plan, and both the cumulative GPA and the GPA for the remaining degree courses are above 3.0. It's the student's only F. Can we skip the possible-dismissal review on those grounds?",
+    "answer": "No. Two continuous semesters on probation require an Academic Standing Committee review for possible dismissal. The F in any course triggers automatic probation even if the course is left out of the degree plan and the GPA is above 3.0.",
+    "key_points": [
+     "One F in any course triggers automatic probation even when the course is excluded from the degree plan and the GPA is above 3.0.",
+     "Two continuous semesters on probation require an Academic Standing Committee review for possible dismissal."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Earning 1 F in any course.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Being on academic probation continuously for two semesters.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4"
+    ],
+    "topic": "Probation Review Trigger",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001117",
+     "answer": "No. Being on academic probation continuously for two semesters is its own trigger for review by the Academic Standing Committee for possible dismissal. The handbook gives no exception for an F course left out of the degree plan, for GPAs above 3.0, or for the F being the student's only one. The 2-F trigger is a separate trigger. The student remains subject to the committee review, which can then decide on continuation. The student can appeal any dismissal recommendation in writing to the committee.",
+     "pages": [
+      27,
+      29,
+      30
+     ],
+     "confidence": "high",
+     "notes": "The handbook says that a GPA below 3.0 triggers probation, which may be raised within two semesters. It does not say whether recovering the GPA ends the probation or cancels the review once the two-semester trigger has occurred."
+    },
+    "fact_checker": {
+     "id": "q001117",
+     "my_answer": "No; being on academic probation continuously for two semesters independently requires an Academic Standing Committee review for possible dismissal, and an F in any course triggers probation regardless of degree plan or GPA (p.29).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001117",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 1 is a supporting rule rather than the direct answer, but it is consistent with the handbook's automatic F-trigger and the 'two continuous semesters' review rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:40:17"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:41:19"
+  }
+ ],
+ "updated": "2026-12-13T23:41:19",
+ "reviews": {
+  "solver": {
+   "id": "q001117",
+   "answer": "No. Being on academic probation continuously for two semesters is its own trigger for review by the Academic Standing Committee for possible dismissal. The handbook gives no exception for an F course left out of the degree plan, for GPAs above 3.0, or for the F being the student's only one. The 2-F trigger is a separate trigger. The student remains subject to the committee review, which can then decide on continuation. The student can appeal any dismissal recommendation in writing to the committee.",
+   "pages": [
+    27,
+    29,
+    30
+   ],
+   "confidence": "high",
+   "notes": "The handbook says that a GPA below 3.0 triggers probation, which may be raised within two semesters. It does not say whether recovering the GPA ends the probation or cancels the review once the two-semester trigger has occurred."
+  },
+  "fact_checker": {
+   "id": "q001117",
+   "my_answer": "No; being on academic probation continuously for two semesters independently requires an Academic Standing Committee review for possible dismissal, and an F in any course triggers probation regardless of degree plan or GPA (p.29).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001117",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Key point 1 is a supporting rule rather than the direct answer, but it is consistent with the handbook's automatic F-trigger and the 'two continuous semesters' review rule."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Academic standing, probation and dismissal review",
+  "theme": "Whether an F excluded from the degree plan and a GPA above 3.0 avoids probation consequences and the dismissal review after two probation semesters.",
+  "tests": "One F in any course triggers academic probation regardless of degree plan inclusion or GPA; being on probation continuously for two semesters requires Academic Standing Committee review for possible dismissal.",
+  "skill": "apply a rule to a case",
+  "text": "Academic standing, probation and dismissal review. Whether an F excluded from the degree plan and a GPA above 3.0 avoids probation consequences and the dismissal review after two probation semesters. Tests: One F in any course triggers academic probation regardless of degree plan inclusion or GPA; being on probation continuously for two semesters requires Academic Standing Committee review for possible dismissal. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001117",
+  "my_answer": "No. 'Being on academic probation continuously for two semesters' by itself requires the Academic Standing Committee to convene. Leaving the failed course out of the degree plan and having a GPA above 3.0 do not remove that trigger. An F in any course triggers automatic probation (p.29).",
+  "pages": [
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

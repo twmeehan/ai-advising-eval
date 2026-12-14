@@ -1,0 +1,183 @@
+{
+ "question": "I’m checking a transfer slot for a BS/MS advisee. Her unused 400-level engineering course is relevant to ECE, she earned an A, and it met as a lecture three times a week. The syllabus explicitly describes it as design-centric because the semester revolves around a single design project. Does the lecture format make it eligible for transfer?",
+ "answer": "No. Lecture-based instruction is required, and design-centric courses are separately excluded from undergraduate transfer in the BS/MS program.",
+ "key_points": [
+  "The course is ineligible because it is explicitly design-centric.",
+  "Lecture-based instruction is necessary but does not override the design-centric exclusion."
+ ],
+ "evidence": [
+  {
+   "page": 57,
+   "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars,\ndesign-centric courses (like capstone design), independent studies, internships, and similar formats are\nnot considered.",
+   "found_pages": [
+    57
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix F.1"
+ ],
+ "topic": "Design-centric lecture transfer",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "BS/MS faculty advisor",
+ "id": "q001094",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "BS/MS transfer of undergraduate design courses",
+   "theme": "Whether an unused, lecture-based 400-level engineering course is transferable when its central activity is a semester-long design project and the course is explicitly design-centric.",
+   "tests": "Appendix F requires relevant coursework at the appropriate level and separately excludes design-centric courses from transfer.",
+   "bank_sim": 0.8109
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an unused, lecture-based 400-level engineering course is transferable when its central activity is a semester-lo",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:39:40",
+   "version": {
+    "id": "q001094",
+    "question": "I’m checking a transfer slot for a BS/MS advisee. Her unused 400-level engineering course is relevant to ECE, she earned an A, and it met as a lecture three times a week. The syllabus explicitly describes it as design-centric because the semester revolves around a single design project. Does the lecture format make it eligible for transfer?",
+    "answer": "No. Lecture-based instruction is required, and design-centric courses are separately excluded from undergraduate transfer in the BS/MS program.",
+    "key_points": [
+     "The course is ineligible because it is explicitly design-centric.",
+     "Lecture-based instruction is necessary but does not override the design-centric exclusion."
+    ],
+    "evidence": [
+     {
+      "page": 57,
+      "quote": "Only lecture-based courses are eligible for transfer. Credits from labs, seminars,\ndesign-centric courses (like capstone design), independent studies, internships, and similar formats are\nnot considered.",
+      "found_pages": [
+       57
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix F.1"
+    ],
+    "topic": "Design-centric lecture transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001094",
+     "answer": "No. Lecture format alone is not enough. Appendix F says only lecture-based courses are eligible, and it also excludes design-centric courses such as capstone design. A course whose syllabus describes it as design-centric, with the semester built around a single design project, falls into the excluded category even though it meets as a lecture. The 400-level, relevance and A-grade criteria are met, but the design-centric exclusion still applies. The advisee should confirm with the ECE Graduate Director before planning around it.",
+     "pages": [
+      57,
+      14,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The handbook gives 'capstone design' as an example of a design-centric course but does not define the term. A lecture-format course with one large design project is a borderline case. The advisee should get the Graduate Director's ruling in advance, which Appendix F encourages."
+    },
+    "fact_checker": {
+     "id": "q001094",
+     "my_answer": "No. Appendix F requires lecture-based courses and separately excludes design-centric courses, so an explicitly design-centric course is ineligible even though it meets as a lecture.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001094",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question states the design-centric fact directly, which makes the exclusion the obvious trigger. This is acceptable for a scenario that tests rule application, but it is somewhat close to giving the answer away."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:39:40"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:41:19"
+  }
+ ],
+ "updated": "2026-12-13T23:41:19",
+ "reviews": {
+  "solver": {
+   "id": "q001094",
+   "answer": "No. Lecture format alone is not enough. Appendix F says only lecture-based courses are eligible, and it also excludes design-centric courses such as capstone design. A course whose syllabus describes it as design-centric, with the semester built around a single design project, falls into the excluded category even though it meets as a lecture. The 400-level, relevance and A-grade criteria are met, but the design-centric exclusion still applies. The advisee should confirm with the ECE Graduate Director before planning around it.",
+   "pages": [
+    57,
+    14,
+    26
+   ],
+   "confidence": "medium",
+   "notes": "The handbook gives 'capstone design' as an example of a design-centric course but does not define the term. A lecture-format course with one large design project is a borderline case. The advisee should get the Graduate Director's ruling in advance, which Appendix F encourages."
+  },
+  "fact_checker": {
+   "id": "q001094",
+   "my_answer": "No. Appendix F requires lecture-based courses and separately excludes design-centric courses, so an explicitly design-centric course is ineligible even though it meets as a lecture.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001094",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question states the design-centric fact directly, which makes the exclusion the obvious trigger. This is acceptable for a scenario that tests rule application, but it is somewhat close to giving the answer away."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS undergraduate course transfer eligibility",
+  "theme": "Whether a lecture-format course is transferable when it is design-centric.",
+  "tests": "Only lecture-based courses are eligible for transfer to the BS/MS; labs, seminars, design-centric courses (like capstone design), independent studies, internships and similar are excluded. Lecture format is necessary but not sufficient.",
+  "skill": "apply a rule to a case",
+  "text": "BS/MS undergraduate course transfer eligibility. Whether a lecture-format course is transferable when it is design-centric. Tests: Only lecture-based courses are eligible for transfer to the BS/MS; labs, seminars, design-centric courses (like capstone design), independent studies, internships and similar are excluded. Lecture format is necessary but not sufficient. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001094",
+  "my_answer": "No. Page 57 (F.1) requires lecture-based courses and separately excludes design-centric courses such as capstone design. The lecture format does not override the design-centric exclusion.",
+  "pages": [
+   57
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

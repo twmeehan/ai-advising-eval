@@ -1,0 +1,177 @@
+{
+ "question": "My MS thesis is based on a conference submission. I sent the full manuscript, including all figures and references, to every committee member and the graduate office three weeks before my defense. It’s still in the conference template. Can I wait until after the defense to put it in SGS format?",
+ "answer": "No. The final thesis draft due to all committee members and the ECE Graduate Program Office at least three weeks before the defense must follow SGS style specifications.",
+ "key_points": [
+  "The thesis draft circulated before the defense must meet SGS style specifications.",
+  "The final draft is due to every committee member and the ECE Graduate Program Office at least three weeks before the defense."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "The thesis must adhere to the Rutgers School of\nGraduate Studies (SGS) style specifications",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.3"
+ ],
+ "topic": "Thesis draft formatting",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "thesis MS student",
+ "id": "q001025",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:32:58",
+ "source": {
+  "idea": {
+   "category": "MS thesis formatting and defense readiness",
+   "theme": "A thesis student circulates a complete manuscript in conference-paper format three weeks ahead and plans to convert it to SGS format only after the defense.",
+   "tests": "The final thesis draft must be circulated at least three weeks before the defense, and the thesis must follow SGS style specifications.",
+   "bank_sim": 0.8118
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis student circulates a complete manuscript in conference-paper format three weeks ahead and plans to convert it t",
+   "at": "2026-12-13T19:32:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T19:35:41",
+   "version": {
+    "id": "q001025",
+    "question": "My MS thesis is based on a conference submission. I sent the full manuscript, including all figures and references, to every committee member and the graduate office three weeks before my defense. It’s still in the conference template. Can I wait until after the defense to put it in SGS format?",
+    "answer": "No. The final thesis draft due to all committee members and the ECE Graduate Program Office at least three weeks before the defense must follow SGS style specifications.",
+    "key_points": [
+     "The thesis draft circulated before the defense must meet SGS style specifications.",
+     "The final draft is due to every committee member and the ECE Graduate Program Office at least three weeks before the defense."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "A final draft of the thesis,\nwith all figures and references, must be provided to all committee members and the ECE Graduate Program\nOffice at least three weeks before the thesis defense date.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "The thesis must adhere to the Rutgers School of\nGraduate Studies (SGS) style specifications",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "Thesis draft formatting",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001025",
+     "answer": "The handbook does not clearly permit that. It says the thesis must adhere to SGS style specifications. It requires a final draft with all figures and references three weeks before the defense, but it does not say when the SGS formatting must be done. The safest advice is to reformat to SGS style before the defense, or ask the Graduate Program Office whether post-defense formatting is acceptable. The thesis must in any case meet SGS style for graduation.",
+     "pages": [
+      12
+     ],
+     "confidence": "low",
+     "notes": "The handbook is ambiguous about whether the 'final draft' due three weeks before the defense must already be in SGS format. By contrast, PhD dissertations are explicitly required to be SGS-formatted when submitted for the defense (p24). Treat this as unresolved and confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q001025",
+     "my_answer": "Unclear. The MS section requires a final draft with all figures and references three weeks before the defense, and separately says the thesis must adhere to SGS style. It never explicitly says the pre-defense draft must already be SGS-formatted, unlike the PhD rule on p24.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [
+      "The reference answer reads 'The thesis must adhere to SGS style specifications' (p12) as applying to the draft due three weeks before the defense. The handbook does not state this. The sentence may refer only to the final thesis. Only the PhD section (p24) explicitly requires the defense version to be 'formatted as per SGS guidelines'."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The answer hinges on ambiguous text, and the blind solver's reading is equally defensible."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001025",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The yes/no framing ('Can I wait...?') is a little leading, but the scenario still requires applying the draft-timing and SGS-style rules rather than giving away the answer.",
+      "Easy and narrow, but it tests a real pre-defense requirement."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference answer reads 'The thesis must adhere to SGS style specifications' (p12) as applying to the draft due three weeks before the defense. The handbook does not state this. The sentence may refer only to the final thesis. Only the PhD section (p24) explicitly requires the defense version to be 'formatted as per SGS guidelines'.\"]",
+   "at": "2026-12-13T19:35:41"
+  }
+ ],
+ "updated": "2026-12-13T19:35:41",
+ "reviews": {
+  "solver": {
+   "id": "q001025",
+   "answer": "The handbook does not clearly permit that. It says the thesis must adhere to SGS style specifications. It requires a final draft with all figures and references three weeks before the defense, but it does not say when the SGS formatting must be done. The safest advice is to reformat to SGS style before the defense, or ask the Graduate Program Office whether post-defense formatting is acceptable. The thesis must in any case meet SGS style for graduation.",
+   "pages": [
+    12
+   ],
+   "confidence": "low",
+   "notes": "The handbook is ambiguous about whether the 'final draft' due three weeks before the defense must already be in SGS format. By contrast, PhD dissertations are explicitly required to be SGS-formatted when submitted for the defense (p24). Treat this as unresolved and confirm with the Graduate Program Office."
+  },
+  "fact_checker": {
+   "id": "q001025",
+   "my_answer": "Unclear. The MS section requires a final draft with all figures and references three weeks before the defense, and separately says the thesis must adhere to SGS style. It never explicitly says the pre-defense draft must already be SGS-formatted, unlike the PhD rule on p24.",
+   "solver_agreement": "disagree",
+   "unsupported_or_wrong": [
+    "The reference answer reads 'The thesis must adhere to SGS style specifications' (p12) as applying to the draft due three weeks before the defense. The handbook does not state this. The sentence may refer only to the final thesis. Only the PhD section (p24) explicitly requires the defense version to be 'formatted as per SGS guidelines'."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The answer hinges on ambiguous text, and the blind solver's reading is equally defensible."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001025",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The yes/no framing ('Can I wait...?') is a little leading, but the scenario still requires applying the draft-timing and SGS-style rules rather than giving away the answer.",
+    "Easy and narrow, but it tests a real pre-defense requirement."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ }
+}

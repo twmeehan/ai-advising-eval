@@ -1,0 +1,275 @@
+{
+ "question": "I'm advising a PhD student who disputes a course grade from this term. They already raised the grade with the instructor, who declined to change it. What are the next two steps for the grade dispute within ECE?",
+ "answer": "First, the student appeals to the ECE Graduate Director, who will try to resolve the dispute informally. If that does not work, the student may appeal in writing to the Graduate Academic Standing Committee.",
+ "key_points": [
+  "After the instructor, the course grade dispute goes to the ECE Graduate Director for informal resolution.",
+  "If informal resolution fails, the student appeals in writing to the Graduate Academic Standing Committee."
+ ],
+ "evidence": [
+  {
+   "page": 30,
+   "quote": "Student grievances concerning course grades should be addressed to the instructor of the course. If the\nmatter is not resolved satisfactorily, the student may appeal to the ECE Graduate Director",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "the student may appeal to the ECE Graduate Director, who will attempt\nto resolve the dispute informally. If this attempt is unsuccessful, the student may appeal in writing to the\nGraduate Academic Standing Committee.",
+   "found_pages": [
+    30
+   ]
+  }
+ ],
+ "sections": [
+  "9"
+ ],
+ "topic": "Course grade appeals",
+ "question_type": "procedural",
+ "difficulty": "easy",
+ "persona": "PhD faculty advisor",
+ "id": "q000908",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Dissertation defense appeals versus course grade grievances",
+   "theme": "Helping a PhD student route an unsatisfactory dissertation decision and a disputed course grade arising in the same term.",
+   "tests": "The dissertation defense section directs dissertation appeals to the SGS Dean. Course grade grievances begin with the instructor and can escalate to the Graduate Director and then in writing to the Graduate Academic Standing Committee.",
+   "bank_sim": 0.8173
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Helping a PhD student route an unsatisfactory dissertation decision and a disputed course grade arising in the same term",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:30:00",
+   "version": {
+    "id": "q000908",
+    "question": "I'm advising a PhD student whose dissertation was deemed unsatisfactory after efforts to resolve two committee members' objections failed. The same student separately disputes a course grade from this term. They already raised the grade with the instructor, who declined to change it. Where should the student send the dissertation appeal, and what are the next two steps for the grade dispute within ECE?",
+    "answer": "Send the dissertation appeal to the Dean of the School of Graduate Studies. For the grade dispute, appeal next to the ECE Graduate Director for informal resolution. If that fails, file a written appeal with the Graduate Academic Standing Committee.",
+    "key_points": [
+     "The dissertation appeal goes to the Dean of the School of Graduate Studies.",
+     "After the instructor, the course grade dispute goes to the ECE Graduate Director for informal resolution.",
+     "If informal resolution fails, the course grade appeal goes in writing to the Graduate Academic Standing Committee."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "If these differences remain unresolved, the\ndissertation will be deemed unsatisfactory. Students can forward any appeals to the Dean of the School of\nGraduate Studies.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "the student may appeal to the ECE Graduate Director, who will attempt\nto resolve the dispute informally. If this attempt is unsuccessful, the student may appeal in writing to the\nGraduate Academic Standing Committee.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2",
+     "9"
+    ],
+    "topic": "Dissertation and grade appeals",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000908",
+     "answer": "Send the dissertation appeal to the Dean of the School of Graduate Studies. The handbook says that when differences among committee members remain unresolved the dissertation is deemed unsatisfactory, and students can forward appeals to the Dean. For the grade dispute, you have already done step one (instructor). Next, appeal to the ECE Graduate Director, who tries to resolve it informally. If that fails, the student appeals in writing to the Graduate Academic Standing Committee.",
+     "pages": [
+      25,
+      30
+     ],
+     "confidence": "high",
+     "notes": "Section 9 also lets students appeal decisions of the Graduate Director, Standing Committee or graduate faculty to the SGS Dean when the process was unfair. The dissertation-specific routing (Dean) is on p.25. Section 9's committee-first route applies to dismissal recommendations, which is not this case."
+    },
+    "fact_checker": {
+     "id": "q000908",
+     "my_answer": "The dissertation appeal goes to the Dean of the School of Graduate Studies (p.25); the grade dispute goes next to the ECE Graduate Director for informal resolution and, if that fails, in writing to the Graduate Academic Standing Committee (p.30).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000908",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Bundles two unrelated sub-questions (a dissertation appeal after a committee dispute and a course-grade dispute). The criteria prohibit unrelated sub-questions.",
+      "The grade-dispute path (instructor, then ECE Graduate Director, then Graduate Academic Standing Committee in writing) and the dissertation appeal to the Dean are each correctly sourced from Sec. 9 and Sec. 4.4.2."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the dissertation-appeal part and keep only the course-grade dispute: ask where the student goes after the instructor declined to change the grade and what the next two steps are. Reduce the reference answer and key_points to the two grade-dispute steps, and drop the Dean-of-SGS key point.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unrelated dissertation-appeal part so only the course-grade dispute remains. Dropped the Dean-of-SGS key point, its evidence, and Sec. 4.4.2. Added the Sec. 9 instructor-step quote for context. Changed the type to procedural.",
+   "at": "2026-12-13T19:30:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:33:37",
+   "version": {
+    "id": "q000908",
+    "question": "I'm advising a PhD student who disputes a course grade from this term. They already raised the grade with the instructor, who declined to change it. What are the next two steps for the grade dispute within ECE?",
+    "answer": "First, the student appeals to the ECE Graduate Director, who will try to resolve the dispute informally. If that does not work, the student may appeal in writing to the Graduate Academic Standing Committee.",
+    "key_points": [
+     "After the instructor, the course grade dispute goes to the ECE Graduate Director for informal resolution.",
+     "If informal resolution fails, the student appeals in writing to the Graduate Academic Standing Committee."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Student grievances concerning course grades should be addressed to the instructor of the course. If the\nmatter is not resolved satisfactorily, the student may appeal to the ECE Graduate Director",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "the student may appeal to the ECE Graduate Director, who will attempt\nto resolve the dispute informally. If this attempt is unsuccessful, the student may appeal in writing to the\nGraduate Academic Standing Committee.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "9"
+    ],
+    "topic": "Course grade appeals",
+    "question_type": "procedural",
+    "difficulty": "easy",
+    "persona": "PhD faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000908",
+     "answer": "Step 1: appeal to the ECE Graduate Director, who will try to resolve the dispute informally. Step 2: if that fails, the student appeals in writing to the Graduate Academic Standing Committee. The student has already taken the first step, which is to raise it with the instructor. If the student believes the process was unfair, they may later appeal in writing to the Dean of the School of Graduate Studies.",
+     "pages": [
+      30
+     ],
+     "confidence": "high",
+     "notes": "The grade-grievance process does not distinguish PhD from MS students."
+    },
+    "fact_checker": {
+     "id": "q000908",
+     "my_answer": "The student next appeals to the ECE Graduate Director for informal resolution; if that fails, they appeal in writing to the Graduate Academic Standing Committee.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000908",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Mostly a lookup of the grade-appeal sequence in Section 9; the asker's premise supplies the first step, so the item tests recall of the next steps more than reasoning."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:33:37"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000908",
+   "answer": "Step 1: appeal to the ECE Graduate Director, who will try to resolve the dispute informally. Step 2: if that fails, the student appeals in writing to the Graduate Academic Standing Committee. The student has already taken the first step, which is to raise it with the instructor. If the student believes the process was unfair, they may later appeal in writing to the Dean of the School of Graduate Studies.",
+   "pages": [
+    30
+   ],
+   "confidence": "high",
+   "notes": "The grade-grievance process does not distinguish PhD from MS students."
+  },
+  "fact_checker": {
+   "id": "q000908",
+   "my_answer": "The student next appeals to the ECE Graduate Director for informal resolution; if that fails, they appeal in writing to the Graduate Academic Standing Committee.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000908",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Mostly a lookup of the grade-appeal sequence in Section 9; the asker's premise supplies the first step, so the item tests recall of the next steps more than reasoning."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "procedural",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Grade grievance procedure",
+  "theme": "Escalation path for a disputed course grade after the instructor declines to change it.",
+  "tests": "Appeal to ECE Graduate Director for informal resolution; then written appeal to the Graduate Academic Standing Committee.",
+  "skill": "single procedure lookup",
+  "text": "Grade grievance procedure. Escalation path for a disputed course grade after the instructor declines to change it. Tests: Appeal to ECE Graduate Director for informal resolution; then written appeal to the Graduate Academic Standing Committee. Skill: single procedure lookup."
+ },
+ "audit": {
+  "id": "q000908",
+  "my_answer": "The next step is to appeal to the ECE Graduate Director, who will try to resolve the dispute informally. If that does not work, the student may appeal in writing to the Graduate Academic Standing Committee. An appeal to the SGS Dean, based on an unfair process, falls outside ECE.",
+  "pages": [
+   30
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

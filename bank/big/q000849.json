@@ -1,0 +1,232 @@
+{
+ "question": "I’m an MS student applying to renew my TA appointment. Both the instructor I TA for and my students rated me excellent, but a grade in a course I took dropped my cumulative GPA to 2.98. Can I count on those ratings alone for renewal, and who should I contact first to dispute the grade?",
+ "answer": "No. A 2.98 MS GPA automatically triggers academic probation, and TA reappointment requires satisfactory academic progress as well as excellent ratings from both the instructor and the students. Raise the grade dispute first with the instructor of the course in which you received the grade.",
+ "key_points": [
+  "A 2.98 MS GPA automatically triggers academic probation.",
+  "TA reappointment also requires satisfactory academic progress.",
+  "The grade dispute starts with the instructor of the course that issued the grade."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Graduate students will be placed on academic\nprobation under the following circumstances:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "Teaching Assistants should be making satisfactory academic progress in the graduate program and must\nbe rated as excellent by both the course instructor and the students they teach.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "Student grievances concerning course grades should be addressed to the instructor of the course.",
+   "found_pages": [
+    30
+   ]
+  }
+ ],
+ "sections": [
+  "8.4",
+  "9",
+  "11"
+ ],
+ "topic": "TA renewal grade dispute",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS teaching assistant",
+ "id": "q000849",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:35",
+ "source": {
+  "idea": {
+   "category": "Assistantship renewal and disputed grades",
+   "theme": "A TA with excellent ratings from both the instructor and students falls below the MS GPA threshold and wants to rely on those ratings for renewal while challenging the decisive grade.",
+   "tests": "A GPA below 3.0 triggers MS probation. TA renewal requires satisfactory academic progress as well as excellent ratings from both groups. The grade-dispute process begins with the course instructor.",
+   "bank_sim": 0.7432
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A TA with excellent ratings from both the instructor and students falls below the MS GPA threshold and wants to rely on ",
+   "at": "2026-12-13T19:27:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:28:55",
+   "version": {
+    "id": "q000849",
+    "question": "I’m an MS student applying to renew my TA appointment. Both the instructor I TA for and my students rated me excellent, but a grade in a course I took dropped my cumulative GPA to 2.98. Can I count on those ratings alone for renewal, and who should I contact first to dispute the grade?",
+    "answer": "No. A 2.98 MS GPA automatically triggers academic probation, and TA reappointment requires satisfactory academic progress as well as excellent ratings from both the instructor and the students. Raise the grade dispute first with the instructor of the course in which you received the grade.",
+    "key_points": [
+     "A 2.98 MS GPA automatically triggers academic probation.",
+     "TA reappointment also requires satisfactory academic progress.",
+     "The grade dispute starts with the instructor of the course that issued the grade."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Teaching Assistants should be making satisfactory academic progress in the graduate program and must\nbe rated as excellent by both the course instructor and the students they teach.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "Student grievances concerning course grades should be addressed to the instructor of the course.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "9",
+     "11"
+    ],
+    "topic": "TA renewal grade dispute",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS teaching assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000849",
+     "answer": "No, you cannot count on the ratings alone. Reappointment as a TA requires both excellent ratings and satisfactory academic progress in the graduate program. An MS cumulative GPA below 3.0 automatically triggers academic probation, and 2.98 is below that line. For the grade dispute, go first to the instructor of that course. If that fails, appeal to the ECE Graduate Director, and then in writing to the Graduate Academic Standing Committee.",
+     "pages": [
+      31,
+      27,
+      29,
+      30
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define 'satisfactory academic progress'. It does not say explicitly that probation blocks TA reappointment. It does say a GPA under 3.0 means probation, and that a GPA not raised within two semesters may lead to a dismissal recommendation. Whether renewal is denied is therefore a judgment call for the department. The question does not say which semester this was or whether the GPA is the final one."
+    },
+    "fact_checker": {
+     "id": "q000849",
+     "my_answer": "No. TA reappointment also requires satisfactory academic progress, and a 2.98 MS GPA automatically triggers probation. A grade dispute goes first to the course instructor.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000849",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:28:55"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:30:13"
+  }
+ ],
+ "updated": "2026-12-13T19:30:13",
+ "reviews": {
+  "solver": {
+   "id": "q000849",
+   "answer": "No, you cannot count on the ratings alone. Reappointment as a TA requires both excellent ratings and satisfactory academic progress in the graduate program. An MS cumulative GPA below 3.0 automatically triggers academic probation, and 2.98 is below that line. For the grade dispute, go first to the instructor of that course. If that fails, appeal to the ECE Graduate Director, and then in writing to the Graduate Academic Standing Committee.",
+   "pages": [
+    31,
+    27,
+    29,
+    30
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not define 'satisfactory academic progress'. It does not say explicitly that probation blocks TA reappointment. It does say a GPA under 3.0 means probation, and that a GPA not raised within two semesters may lead to a dismissal recommendation. Whether renewal is denied is therefore a judgment call for the department. The question does not say which semester this was or whether the GPA is the final one."
+  },
+  "fact_checker": {
+   "id": "q000849",
+   "my_answer": "No. TA reappointment also requires satisfactory academic progress, and a 2.98 MS GPA automatically triggers probation. A grade dispute goes first to the course instructor.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000849",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "TA reappointment, probation and grade grievances",
+  "theme": "Excellent TA ratings alone do not secure reappointment when an MS GPA below 3.0 triggers probation; grade disputes start with the course instructor.",
+  "tests": "MS GPA below 3.0 (PhD below 3.5) places student on academic probation; TA reappointment requires satisfactory academic progress plus excellent ratings from instructor and students; grade grievances go first to the course instructor.",
+  "skill": "combine rules and apply to a case",
+  "text": "TA reappointment, probation and grade grievances. Excellent TA ratings alone do not secure reappointment when an MS GPA below 3.0 triggers probation; grade disputes start with the course instructor. Tests: MS GPA below 3.0 (PhD below 3.5) places student on academic probation; TA reappointment requires satisfactory academic progress plus excellent ratings from instructor and students; grade grievances go first to the course instructor. Skill: combine rules and apply to a case."
+ },
+ "audit": {
+  "id": "q000849",
+  "my_answer": "No. TA reappointment requires satisfactory academic progress in addition to excellent ratings from both the instructor and the students. An MS GPA below 3.0, such as 2.98, automatically triggers academic probation. To dispute the grade, go first to the instructor of the course that issued it. If that doesn't resolve it, appeal to the ECE Graduate Director, then in writing to the Graduate Academic Standing Committee.",
+  "pages": [
+   29,
+   30,
+   31
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

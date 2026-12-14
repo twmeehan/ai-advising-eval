@@ -1,0 +1,239 @@
+{
+ "question": "I'm in the combined BS/MS program specializing in Machine Learning. I earned a B- in a 14:332:494 Topics lecture cross-listed with 332:532. It shows as unused in Degree Navigator, and I've already earned nine Rutgers graduate credits with grades of B or better. Does the B- mean I lose both the transfer credits and recognition of the restricted elective?",
+ "answer": "The Topics credits are ineligible for transfer because the minimum transfer grade is B. The course still fulfills one Machine Learning restricted elective requirement because it was cross-listed with 332:532, and the Topics recognition rule applies even when the credits are never transferred.",
+ "key_points": [
+  "A B- is below the minimum B grade for transfer credit.",
+  "The Topics course still fulfills one Machine Learning restricted elective requirement through its cross-listing with 332:532."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Only courses that are relevant to the ECE Graduate Program and\nhave grades of B or above will be considered for transfer; grades of B- are not accepted.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 57,
+   "quote": "If a Topics course aligns with a graduate course listed as a Core or Restricted Elective for a student’s\nspecialization, it will be deemed that the student has met that course requirement.",
+   "found_pages": [
+    57
+   ]
+  },
+  {
+   "page": 57,
+   "quote": "This holds true even if\nthe course was not transferred to the MS degree.",
+   "found_pages": [
+    57
+   ]
+  },
+  {
+   "page": 37,
+   "quote": "• 332:531 Probabilistic Methods for Large Scale Signal Processing and Learning\n• 332:532 Multimodal Machine Learning for Sensing Systems\n• 332:533 Machine Learning for Inverse Problems",
+   "found_pages": [
+    37,
+    45,
+    47,
+    53
+   ]
+  }
+ ],
+ "sections": [
+  "7",
+  "Appendix B.3",
+  "Appendix F.2"
+ ],
+ "topic": "Topics recognition with B-minus",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "Machine Learning BS/MS student",
+ "id": "q001221",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:43:36",
+ "source": {
+  "idea": {
+   "category": "BS/MS Topics recognition and transfer grades",
+   "theme": "A BS/MS student with a B-minus in an unused cross-listed undergraduate Topics lecture wants to preserve the corresponding specialization requirement without counting the credits toward the degree.",
+   "tests": "The minimum grade for credit transfer and the separate recognition rule for cross-listed Topics courses that were never transferred.",
+   "bank_sim": 0.801
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A BS/MS student with a B-minus in an unused cross-listed undergraduate Topics lecture wants to preserve the correspondin",
+   "at": "2026-12-13T23:43:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:45:13",
+   "version": {
+    "id": "q001221",
+    "question": "I'm in the combined BS/MS program specializing in Machine Learning. I earned a B- in a 14:332:494 Topics lecture cross-listed with 332:532. It shows as unused in Degree Navigator, and I've already earned nine Rutgers graduate credits with grades of B or better. Does the B- mean I lose both the transfer credits and recognition of the restricted elective?",
+    "answer": "The Topics credits are ineligible for transfer because the minimum transfer grade is B. The course still fulfills one Machine Learning restricted elective requirement because it was cross-listed with 332:532, and the Topics recognition rule applies even when the credits are never transferred.",
+    "key_points": [
+     "A B- is below the minimum B grade for transfer credit.",
+     "The Topics course still fulfills one Machine Learning restricted elective requirement through its cross-listing with 332:532."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Only courses that are relevant to the ECE Graduate Program and\nhave grades of B or above will be considered for transfer; grades of B- are not accepted.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 57,
+      "quote": "If a Topics course aligns with a graduate course listed as a Core or Restricted Elective for a student’s\nspecialization, it will be deemed that the student has met that course requirement.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 57,
+      "quote": "This holds true even if\nthe course was not transferred to the MS degree.",
+      "found_pages": [
+       57
+      ]
+     },
+     {
+      "page": 37,
+      "quote": "• 332:531 Probabilistic Methods for Large Scale Signal Processing and Learning\n• 332:532 Multimodal Machine Learning for Sensing Systems\n• 332:533 Machine Learning for Inverse Problems",
+      "found_pages": [
+       37,
+       45,
+       47,
+       53
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "Appendix B.3",
+     "Appendix F.2"
+    ],
+    "topic": "Topics recognition with B-minus",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "Machine Learning BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001221",
+     "answer": "No. The B- does not cost you the restricted elective requirement. Under Appendix F.2, a Topics course (14:332:493/494) that aligns with a listed core or restricted elective course is deemed to satisfy that requirement, even if it was not transferred. Here 332:532 is a Machine Learning restricted elective. However, the B- makes the course ineligible for credit transfer, since transfer needs a B or higher (B- not accepted). So you lose the transfer credits (the credits toward the 30), not the elective recognition.",
+     "pages": [
+      26,
+      57,
+      37,
+      14
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether the F.2 recognition requires a minimum grade; the answer takes it literally that none is stated. The 'transfer' grade rule in Section 7 is written for general policy and the BS/MS policy does not restate a grade threshold, so applying it to unused undergraduate credits is an interpretation. Also, the BS/MS student may not re-take the graduate version of the cross-listed course. Unused undergraduate credits must be lecture-based and 400-level, which this course is."
+    },
+    "fact_checker": {
+     "id": "q001221",
+     "my_answer": "No: the B- bars transfer of the credits (transfer needs a B or better), but under Appendix F.2 the cross-listed Topics course still counts as one Machine Learning restricted elective (332:532) even though it is not transferred.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001221",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The question is dense and bundles two related parts (transfer credits and restricted-elective recognition), which is at the limit of the focus criterion. The 'nine graduate credits' detail is extraneous to the answer. The answer correctly combines Sec. 7 (B minimum), App. F (Topics course counted as meeting a restricted elective even if not transferred), and App. B.3 (332:532 is a ML restricted elective). The handbook gives no grade condition for the F.2 recognition, so the answer's claim is a defensible reading. The item combines several passages from different sections, which fits multi_hop better than scenario."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:45:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:47:48"
+  }
+ ],
+ "updated": "2026-12-13T23:47:48",
+ "reviews": {
+  "solver": {
+   "id": "q001221",
+   "answer": "No. The B- does not cost you the restricted elective requirement. Under Appendix F.2, a Topics course (14:332:493/494) that aligns with a listed core or restricted elective course is deemed to satisfy that requirement, even if it was not transferred. Here 332:532 is a Machine Learning restricted elective. However, the B- makes the course ineligible for credit transfer, since transfer needs a B or higher (B- not accepted). So you lose the transfer credits (the credits toward the 30), not the elective recognition.",
+   "pages": [
+    26,
+    57,
+    37,
+    14
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether the F.2 recognition requires a minimum grade; the answer takes it literally that none is stated. The 'transfer' grade rule in Section 7 is written for general policy and the BS/MS policy does not restate a grade threshold, so applying it to unused undergraduate credits is an interpretation. Also, the BS/MS student may not re-take the graduate version of the cross-listed course. Unused undergraduate credits must be lecture-based and 400-level, which this course is."
+  },
+  "fact_checker": {
+   "id": "q001221",
+   "my_answer": "No: the B- bars transfer of the credits (transfer needs a B or better), but under Appendix F.2 the cross-listed Topics course still counts as one Machine Learning restricted elective (332:532) even though it is not transferred.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001221",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "The question is dense and bundles two related parts (transfer credits and restricted-elective recognition), which is at the limit of the focus criterion. The 'nine graduate credits' detail is extraneous to the answer. The answer correctly combines Sec. 7 (B minimum), App. F (Topics course counted as meeting a restricted elective even if not transferred), and App. B.3 (332:532 is a ML restricted elective). The handbook gives no grade condition for the F.2 recognition, so the answer's claim is a defensible reading. The item combines several passages from different sections, which fits multi_hop better than scenario."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Topics course transfer grade minimum and restricted elective recognition (BS/MS ML)",
+  "theme": "Effect of a B- in a cross-listed Topics course on transfer eligibility versus restricted elective recognition.",
+  "tests": "Transfer requires a grade of B or above and B- is not accepted. A Topics course aligned with a restricted elective satisfies that requirement even if not transferred. 332:532 is a Machine Learning restricted elective.",
+  "skill": "combine two rules",
+  "text": "Topics course transfer grade minimum and restricted elective recognition (BS/MS ML). Effect of a B- in a cross-listed Topics course on transfer eligibility versus restricted elective recognition. Tests: Transfer requires a grade of B or above and B- is not accepted. A Topics course aligned with a restricted elective satisfies that requirement even if not transferred. 332:532 is a Machine Learning restricted elective. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001221",
+  "my_answer": "No, you don't lose both. The B- makes the credits ineligible for transfer, because only grades of B or above are considered and B- is explicitly excluded. Under Appendix F.2, a Topics course that aligns with a Core or Restricted Elective course in your specialization still counts as meeting that course requirement, even if it was never transferred. 332:532 is a Machine Learning restricted elective, so the requirement is still met. F.2 states no minimum grade for this recognition.",
+  "pages": [
+   26,
+   57,
+   37
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

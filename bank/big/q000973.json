@@ -1,0 +1,240 @@
+{
+ "question": "Two of my doctoral students are defending on April 22. One is defending her proposal and the other is defending his dissertation. Our lab calendar has March 31 for both scheduling applications and April 8 for sending both full manuscripts to the respective committees and the ECE Graduate Program Office. Which calendar entry needs to change, and what’s the latest date I can use if I want one shared manuscript deadline?",
+ "answer": "Move the shared manuscript deadline to April 1, three weeks before the defenses. April 8 meets the proposal’s two-week minimum, but the full dissertation must reach its committee and the ECE Graduate Program Office at least three weeks ahead. The March 31 application date works for both.",
+ "key_points": [
+  "The March 31 scheduling date meets the three-week minimum for both applications.",
+  "April 8 meets the proposal manuscript’s two-week deadline.",
+  "The full dissertation must go to the committee and the ECE Graduate Program Office at least three weeks ahead.",
+  "April 1 is the latest shared manuscript date."
+ ],
+ "evidence": [
+  {
+   "page": 23,
+   "quote": "send it to the Graduate Program Office at least three weeks in advance of the\nproposal defense date.",
+   "found_pages": [
+    23
+   ]
+  },
+  {
+   "page": 23,
+   "quote": "the student must distribute the proposal to both the committee members and the ECE Graduate\nProgram Office no less than two weeks before the proposal defense.",
+   "found_pages": [
+    23
+   ]
+  },
+  {
+   "page": 24,
+   "quote": "must be submitted to both the\nPhD Dissertation Committee and the ECE Graduate Program Office at least three weeks in advance of the\ndefense date.",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 24,
+   "quote": "send it to\nthe Graduate Program Office at least three weeks in advance of the dissertation defense date.",
+   "found_pages": [
+    24
+   ]
+  }
+ ],
+ "sections": [
+  "4.3",
+  "4.4.2"
+ ],
+ "topic": "Shared defense submission deadlines",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Faculty advisor coordinating two defenses",
+ "id": "q000973",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Proposal and dissertation advance submissions",
+   "theme": "An advisor preparing two students for defenses on the same day wants to know whether the proposal student and the dissertation student can use one shared deadline for circulating their full manuscripts.",
+   "tests": "Both scheduling applications are due at least three weeks ahead, while the full proposal and full dissertation have different advance distribution deadlines.",
+   "bank_sim": 0.817
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An advisor preparing two students for defenses on the same day wants to know whether the proposal student and the disser",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:32:46",
+   "version": {
+    "id": "q000973",
+    "question": "Two of my doctoral students are defending on April 22. One is defending her proposal and the other is defending his dissertation. Our lab calendar has March 31 for both scheduling applications and April 8 for sending both full manuscripts to the respective committees and the ECE Graduate Program Office. Which calendar entry needs to change, and what’s the latest date I can use if I want one shared manuscript deadline?",
+    "answer": "Move the shared manuscript deadline to April 1, three weeks before the defenses. April 8 meets the proposal’s two-week minimum, but the full dissertation must reach its committee and the ECE Graduate Program Office at least three weeks ahead. The March 31 application date works for both.",
+    "key_points": [
+     "The March 31 scheduling date meets the three-week minimum for both applications.",
+     "April 8 meets the proposal manuscript’s two-week deadline.",
+     "The full dissertation must go to the committee and the ECE Graduate Program Office at least three weeks ahead.",
+     "April 1 is the latest shared manuscript date."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "send it to the Graduate Program Office at least three weeks in advance of the\nproposal defense date.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "the student must distribute the proposal to both the committee members and the ECE Graduate\nProgram Office no less than two weeks before the proposal defense.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "must be submitted to both the\nPhD Dissertation Committee and the ECE Graduate Program Office at least three weeks in advance of the\ndefense date.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "send it to\nthe Graduate Program Office at least three weeks in advance of the dissertation defense date.",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "4.3",
+     "4.4.2"
+    ],
+    "topic": "Shared defense submission deadlines",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Faculty advisor coordinating two defenses"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000973",
+     "answer": "Change the dissertation manuscript deadline; the April 8 manuscript date is fine for the proposal but too late for the dissertation. The scheduling applications are fine: both forms are due at least three weeks before the defense, which is April 1, so March 31 works. A proposal must reach the committee and the Graduate Program Office no less than two weeks ahead (April 8 is exactly two weeks). A full dissertation must reach the committee and the Graduate Program Office at least three weeks ahead, which is April 1. For one shared manuscript deadline, the latest usable date is April 1 (a day later than the March 31 scheduling date).",
+     "pages": [
+      23,
+      24
+     ],
+     "confidence": "high",
+     "notes": "Counting is April 22 minus 21 days = April 1 and minus 14 days = April 8. The handbook says 'at least three weeks' for scheduling and the dissertation, and 'no less than two weeks' for the proposal. The general 3-week lead-time advice (p. 6) is consistent with this."
+    },
+    "fact_checker": {
+     "id": "q000973",
+     "my_answer": "Change the April 8 manuscript entry. The dissertation must reach the committee and Graduate Program Office by April 1 (21 days before April 22). That is the latest shared date. March 31 works for both scheduling applications, and April 8 would have met the proposal's two-week minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Arithmetic checks out: April 22 minus 21 days is April 1, and minus 14 days is April 8. The general three-week lead-time advice on p.6 does not conflict with these deadlines."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000973",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Date arithmetic checks out: April 1 is exactly three weeks before April 22, and April 8 is exactly two weeks before. The March 31 scheduling date is early enough for both.",
+      "The question has two closely related parts (which entry changes and the latest shared date), which is within the focus limit."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:32:46"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000973",
+   "answer": "Change the dissertation manuscript deadline; the April 8 manuscript date is fine for the proposal but too late for the dissertation. The scheduling applications are fine: both forms are due at least three weeks before the defense, which is April 1, so March 31 works. A proposal must reach the committee and the Graduate Program Office no less than two weeks ahead (April 8 is exactly two weeks). A full dissertation must reach the committee and the Graduate Program Office at least three weeks ahead, which is April 1. For one shared manuscript deadline, the latest usable date is April 1 (a day later than the March 31 scheduling date).",
+   "pages": [
+    23,
+    24
+   ],
+   "confidence": "high",
+   "notes": "Counting is April 22 minus 21 days = April 1 and minus 14 days = April 8. The handbook says 'at least three weeks' for scheduling and the dissertation, and 'no less than two weeks' for the proposal. The general 3-week lead-time advice (p. 6) is consistent with this."
+  },
+  "fact_checker": {
+   "id": "q000973",
+   "my_answer": "Change the April 8 manuscript entry. The dissertation must reach the committee and Graduate Program Office by April 1 (21 days before April 22). That is the latest shared date. March 31 works for both scheduling applications, and April 8 would have met the proposal's two-week minimum.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Arithmetic checks out: April 22 minus 21 days is April 1, and minus 14 days is April 8. The general three-week lead-time advice on p.6 does not conflict with these deadlines."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000973",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Date arithmetic checks out: April 1 is exactly three weeks before April 22, and April 8 is exactly two weeks before. The March 31 scheduling date is early enough for both.",
+    "The question has two closely related parts (which entry changes and the latest shared date), which is within the focus limit."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD proposal and dissertation defense deadlines",
+  "theme": "Reconciling scheduling and manuscript deadlines for a proposal defense and a dissertation defense on the same date.",
+  "tests": "Scheduling application to Graduate Program Office at least three weeks before proposal and dissertation defenses; proposal distributed to committee and Graduate Program Office at least two weeks before; dissertation submitted at least three weeks before; so a shared manuscript date is three weeks prior (April 1).",
+  "skill": "combine two rules",
+  "text": "PhD proposal and dissertation defense deadlines. Reconciling scheduling and manuscript deadlines for a proposal defense and a dissertation defense on the same date. Tests: Scheduling application to Graduate Program Office at least three weeks before proposal and dissertation defenses; proposal distributed to committee and Graduate Program Office at least two weeks before; dissertation submitted at least three weeks before; so a shared manuscript date is three weeks prior (April 1). Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000973",
+  "my_answer": "Change the April 8 manuscript entry. April 1 is exactly three weeks before April 22. March 31 is more than three weeks out, so it satisfies both scheduling applications. April 8 meets the proposal's two-week distribution minimum. It is too late for the dissertation, which must reach the committee and the ECE Graduate Program Office at least three weeks before the defense. The latest single shared manuscript date is therefore April 1.",
+  "pages": [
+   23,
+   24
+  ],
+  "problems": [
+   "Minor second reading: page 6 asks students to submit requests at least three weeks before any deadline. I read the form-specific three-week rules as already reflecting that lead time, not as an additional three weeks on top. The reference matches the common reading. Arithmetic checks out."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

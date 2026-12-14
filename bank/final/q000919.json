@@ -1,0 +1,53 @@
+{
+ "id": "q000919",
+ "question": "I’m in the Computer Engineering MS program and deciding between 642:550 and 198:521 for my remaining List B core. If I take the course in person at Rutgers and earn a B+, which one is on the Computer Engineering PhD qualifying math list, and would either add ECE residency credits to my MS?",
+ "answer": "Both courses are on the MS Core List B, and neither adds ECE residency credits. With a B+, 642:550 meets the listed PhD qualifying math subject, level, and grade criteria. The qualifying math list does not include subject 198.",
+ "key_points": [
+  "Both courses are on Computer Engineering MS Core List B.",
+  "Neither course earns ECE residency credit.",
+  "642:550 with a B+ meets the Computer Engineering qualifying math list and grade criteria.",
+  "198:521 is outside the allowed qualifying math subjects."
+ ],
+ "evidence": [
+  {
+   "page": 39,
+   "quote": "CORE COURSES: LIST B\n• 332:501 System Analysis\n• 332:509 Convex Optimization for Engineering Applications\n• 198:510 Numerical Analysis\n• 198:521 Linear Programming\n• 198:522 Network and Combinatorial Optimization Algorithms\n• 198:524 Nonlinear Programming Algorithms\n• 642:550 Linear Algebra and Applications"
+  },
+  {
+   "page": 12,
+   "quote": "graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx)"
+  },
+  {
+   "page": 49,
+   "quote": "Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course."
+  },
+  {
+   "page": 50,
+   "quote": "RESTRICTED MATHEMATICS ELECTIVE COURSES\n• 640:5xx Any course in Mathematics (640) at the 500 level or above\n• 642:5xx Any course in Applied Mathematics (642) at the 500 level or above\n• 960:5xx Any course in Statistics (960) at the 500 level or above"
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.5",
+  "Appendix C.7"
+ ],
+ "topic": "Residency and qualifying math",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "Computer Engineering MS student",
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Computer Engineering MS core list and PhD math list",
+  "theme": "Which of two List B core courses is on the PhD qualifying math list and whether either gives ECE residency credit.",
+  "tests": "642:550 and 198:521 are both MS Core List B; ECE residency credit requires Rutgers ECE 16:332:5xx/6xx courses, so neither counts; PhD math list covers subjects 640, 642, 960 at 500+ with B+ or higher; 198 is not included.",
+  "skill": "combine two rules",
+  "text": "Computer Engineering MS core list and PhD math list. Which of two List B core courses is on the PhD qualifying math list and whether either gives ECE residency credit. Tests: 642:550 and 198:521 are both MS Core List B; ECE residency credit requires Rutgers ECE 16:332:5xx/6xx courses, so neither counts; PhD math list covers subjects 640, 642, 960 at 500+ with B+ or higher; 198 is not included. Skill: combine two rules."
+ },
+ "approved_by": "final_auditor",
+ "added": "2026-12-13T19:31:31"
+}

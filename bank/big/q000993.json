@@ -1,0 +1,215 @@
+{
+ "question": "I chair an MS thesis committee with three ECE graduate faculty members, including me, and a fourth member from outside the program whom the Graduate Director approved. The outside member moved away, but everyone on the committee agrees they can defend their vote over Zoom. If the three ECE members approve the thesis and the outside member withholds approval, can the student proceed with graduation paperwork on the strength of those three approvals?",
+ "answer": "No. All four current committee members must approve the thesis, including the approved outside member participating by Zoom.",
+ "key_points": [
+  "The thesis requires approval from the advisor and every other current committee member.",
+  "The approved outside member's approval is required even when they participate virtually."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "One additional non-program member is permitted if appropriate but must be\napproved by the ECE Graduate Director.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Virtual participation,\nsuch as via Zoom, is permitted upon the agreement among all the committee members.",
+   "found_pages": [
+    12,
+    24
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "The thesis must be approved by the thesis advisor and the other members of\nthe student’s thesis committee.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.3"
+ ],
+ "topic": "MS thesis committee approval",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS thesis committee chair",
+ "id": "q000993",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "MS thesis committee continuity and graduation approval",
+   "theme": "An approved additional non-program member moves away before the thesis defense, and the student wants to know how remote attendance or a formal substitution affects the approvals needed.",
+   "tests": "Virtual participation requires agreement of the committee. The Graduate Director controls substitutions, and thesis approval is required from the advisor and the other committee members.",
+   "bank_sim": 0.8276
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An approved additional non-program member moves away before the thesis defense, and the student wants to know how remote",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:33:27",
+   "version": {
+    "id": "q000993",
+    "question": "I chair an MS thesis committee with three ECE graduate faculty members, including me, and a fourth member from outside the program whom the Graduate Director approved. The outside member moved away, but everyone on the committee agrees they can defend their vote over Zoom. If the three ECE members approve the thesis and the outside member withholds approval, can the student proceed with graduation paperwork on the strength of those three approvals?",
+    "answer": "No. All four current committee members must approve the thesis, including the approved outside member participating by Zoom.",
+    "key_points": [
+     "The thesis requires approval from the advisor and every other current committee member.",
+     "The approved outside member's approval is required even when they participate virtually."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "One additional non-program member is permitted if appropriate but must be\napproved by the ECE Graduate Director.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Virtual participation,\nsuch as via Zoom, is permitted upon the agreement among all the committee members.",
+      "found_pages": [
+       12,
+       24
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "The thesis must be approved by the thesis advisor and the other members of\nthe student’s thesis committee.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3"
+    ],
+    "topic": "MS thesis committee approval",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS thesis committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000993",
+     "answer": "Not on the handbook's text. The thesis must be approved by the thesis advisor and the other members of the student's thesis committee, and the handbook sets no majority or one-dissent rule for the MS thesis (unlike the PhD dissertation). With the outside member on the committee and withholding approval, the student does not have the required approval. The handbook's remedy is that only the ECE Graduate Director can substitute a committee member, when a member is unable to serve or the thesis topic changes. Zoom participation is allowed if all committee members agree.",
+     "pages": [
+      12,
+      13
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is silent on a voting threshold for MS thesis defenses and on whether an approved non-program member's approval is required. 'Other members of the committee' reads as all members. Whether a member who has moved away is 'unable to serve' is for the Graduate Director to decide. The PhD rule allowing one dissent (page 25) is not stated for the MS."
+    },
+    "fact_checker": {
+     "id": "q000993",
+     "my_answer": "No: the thesis must be approved by the advisor and the other members of the committee (p. 12), which includes the approved outside member participating by Zoom, so three approvals are not enough.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Unlike the PhD dissertation (p. 25), the MS thesis has no one-dissent allowance. The answer correctly relies on p. 12."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000993",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook's Zoom rule applies to defense attendance, not to approval votes. The answer's wording about Zoom participation is slightly broader than the text. The answer could still have noted the Graduate Director's substitution authority as the route for a departed member, though the question does not ask for it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:33:27"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000993",
+   "answer": "Not on the handbook's text. The thesis must be approved by the thesis advisor and the other members of the student's thesis committee, and the handbook sets no majority or one-dissent rule for the MS thesis (unlike the PhD dissertation). With the outside member on the committee and withholding approval, the student does not have the required approval. The handbook's remedy is that only the ECE Graduate Director can substitute a committee member, when a member is unable to serve or the thesis topic changes. Zoom participation is allowed if all committee members agree.",
+   "pages": [
+    12,
+    13
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is silent on a voting threshold for MS thesis defenses and on whether an approved non-program member's approval is required. 'Other members of the committee' reads as all members. Whether a member who has moved away is 'unable to serve' is for the Graduate Director to decide. The PhD rule allowing one dissent (page 25) is not stated for the MS."
+  },
+  "fact_checker": {
+   "id": "q000993",
+   "my_answer": "No: the thesis must be approved by the advisor and the other members of the committee (p. 12), which includes the approved outside member participating by Zoom, so three approvals are not enough.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Unlike the PhD dissertation (p. 25), the MS thesis has no one-dissent allowance. The answer correctly relies on p. 12."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000993",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook's Zoom rule applies to defense attendance, not to approval votes. The answer's wording about Zoom participation is slightly broader than the text. The answer could still have noted the Graduate Director's substitution authority as the route for a departed member, though the question does not ask for it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis committee approval",
+  "theme": "Whether a thesis can be approved when the approved outside committee member, participating virtually, withholds approval.",
+  "tests": "The thesis must be approved by the advisor and all other members of the thesis committee. One approved non-program member is permitted. Virtual participation (Zoom) is allowed if all committee members agree, and the outside member's approval still counts as required.",
+  "skill": "apply a rule to a case",
+  "text": "MS thesis committee approval. Whether a thesis can be approved when the approved outside committee member, participating virtually, withholds approval. Tests: The thesis must be approved by the advisor and all other members of the thesis committee. One approved non-program member is permitted. Virtual participation (Zoom) is allowed if all committee members agree, and the outside member's approval still counts as required. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000993",
+  "my_answer": "No. The thesis must be approved by the advisor and the other members of the thesis committee. The Graduate Director approved the outside member, so that member is part of the committee. All members agreed to Zoom participation, which makes it permitted. The MS rules have no 'all but one' provision like the PhD defense rule. The outside member is still able to serve, so the substitution clause does not apply. Without that member's approval, the student cannot proceed on three approvals.",
+  "pages": [
+   12
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

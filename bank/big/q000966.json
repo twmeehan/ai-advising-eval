@@ -1,0 +1,201 @@
+{
+ "question": "I'm an F-1 MS thesis student with an unresolved Incomplete from spring. My advisor and the company have agreed on a summer project that would become part of my thesis. I heard the Incomplete makes me ineligible for internship credit. Can I do the placement through zero-credit summer CPT while the grade is still unresolved?",
+ "answer": "No. An unresolved Incomplete makes you ineligible for practical training, including CPT. The zero-credit option under 16:332:844 is a registration route and does not remove that eligibility restriction.",
+ "key_points": [
+  "An unresolved Incomplete bars practical training, including CPT.",
+  "The zero-credit CPT registration option does not override the Incomplete restriction."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "For those taking a 0-\ncredit CPT, registration should be under 16:332:844 (Internship in ECE).",
+   "found_pages": [
+    59
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "Appendix G.2",
+  "Appendix G.2.1"
+ ],
+ "topic": "Incomplete and summer CPT",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "F-1 thesis MS student",
+ "id": "q000966",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "CPT and an unresolved Incomplete",
+   "theme": "An F-1 thesis student with a current Incomplete proposes zero-credit summer CPT after learning that the grade bars a for-credit internship.",
+   "tests": "The Incomplete restriction expressly covers practical training as well as for-credit internships. The zero-credit CPT registration route addresses registration.",
+   "bank_sim": 0.8135
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An F-1 thesis student with a current Incomplete proposes zero-credit summer CPT after learning that the grade bars a for",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T19:32:47",
+   "version": {
+    "id": "q000966",
+    "question": "I'm an F-1 MS thesis student with an unresolved Incomplete from spring. My advisor and the company have agreed on a summer project that would become part of my thesis. I heard the Incomplete makes me ineligible for internship credit. Can I do the placement through zero-credit summer CPT while the grade is still unresolved?",
+    "answer": "No. An unresolved Incomplete makes you ineligible for practical training, including CPT. The zero-credit option under 16:332:844 is a registration route and does not remove that eligibility restriction.",
+    "key_points": [
+     "An unresolved Incomplete bars practical training, including CPT.",
+     "The zero-credit CPT registration option does not override the Incomplete restriction."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "For those taking a 0-\ncredit CPT, registration should be under 16:332:844 (Internship in ECE).",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.1"
+    ],
+    "topic": "Incomplete and summer CPT",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "F-1 thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000966",
+     "answer": "Not as the handbook is written. Section 8.2 makes students with Incomplete grades ineligible for for-credit internships and practical training, and CPT is practical training. The zero-credit registration does not change that. Resolve the Incomplete first (you have one semester from the original semester, or request a Permanent Incomplete). Then submit the ECE CPT Request Form to the Graduate Director before applying through Rutgers Global.",
+     "pages": [
+      28,
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "There is tension within the handbook. The OPT eligibility text (p. 59) allows no more than one Incomplete if it is from the immediately preceding semester, but the CPT section lists no Incomplete rule. Section 8.2's blanket \"practical training\" exclusion appears to cover CPT, and I read it that way. The handbook does not say how the two interact for CPT. Confirm with the Graduate Director. Rutgers Global makes the final CPT approval."
+    },
+    "fact_checker": {
+     "id": "q000966",
+     "my_answer": "Section 8.2 (p. 28) bars students with IN grades from practical training, which by its wording includes CPT. But the OPT eligibility text (p. 59) allows one Incomplete if it is from the immediately preceding semester, which is exactly this situation (spring IN, summer training). The handbook is internally inconsistent on whether one recent Incomplete blocks practical training.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference's unqualified \"No\" papers over the handbook's tension. Section 8.2 (p. 28) is a blanket bar on practical training for students with IN grades. G.2.2 (p. 59) gives practical training (OPT) eligibility with one Incomplete from the immediately preceding semester."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Conflict between p. 28 (an IN bars practical training) and p. 59 (OPT is allowed with one IN from the preceding semester). The CPT section (pp. 58-59) is silent on Incompletes, so it is debatable whether the stricter or the looser rule applies to summer CPT after a spring IN.",
+      "The question does not establish the other CPT eligibility conditions, e.g. two completed semesters and satisfactory academic progress (p. 58)."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000966",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Handbook tension not acknowledged: Section 8.2 says students with IN grades are not eligible for practical training, but Appendix G.2.2 (OPT) allows one IN if it is from the immediately preceding semester. The item asks about CPT, which has no stated IN exception, so the answer relies on the general Section 8.2 bar. The reference answer should show that basis and not present the rule as unqualified.",
+      "The 'still unresolved' timing is not checked against the one-semester resolution window in Section 8.2, and the answer does not address it."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the scenario but have the answer cite Section 8.2 as the basis for the CPT bar. Add a note that the OPT-only allowance for one IN from the immediately preceding semester (Appendix G.2.2) is not stated for CPT, and that the handbook does not resolve this tension, so the student should confirm with the Graduate Program Office or Rutgers Global. Keep the key point on the 0-credit 16:332:844 option not overriding the restriction.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference's unqualified \\\"No\\\" papers over the handbook's tension. Section 8.2 (p. 28) is a blanket bar on practical training for students with IN grades. G.2.2 (p. 59) gives practical training (OPT) eligibility with one Incomplete from the immediately preceding semester.\"]",
+   "at": "2026-12-13T19:32:47"
+  }
+ ],
+ "updated": "2026-12-13T19:32:47",
+ "reviews": {
+  "solver": {
+   "id": "q000966",
+   "answer": "Not as the handbook is written. Section 8.2 makes students with Incomplete grades ineligible for for-credit internships and practical training, and CPT is practical training. The zero-credit registration does not change that. Resolve the Incomplete first (you have one semester from the original semester, or request a Permanent Incomplete). Then submit the ECE CPT Request Form to the Graduate Director before applying through Rutgers Global.",
+   "pages": [
+    28,
+    58,
+    59
+   ],
+   "confidence": "medium",
+   "notes": "There is tension within the handbook. The OPT eligibility text (p. 59) allows no more than one Incomplete if it is from the immediately preceding semester, but the CPT section lists no Incomplete rule. Section 8.2's blanket \"practical training\" exclusion appears to cover CPT, and I read it that way. The handbook does not say how the two interact for CPT. Confirm with the Graduate Director. Rutgers Global makes the final CPT approval."
+  },
+  "fact_checker": {
+   "id": "q000966",
+   "my_answer": "Section 8.2 (p. 28) bars students with IN grades from practical training, which by its wording includes CPT. But the OPT eligibility text (p. 59) allows one Incomplete if it is from the immediately preceding semester, which is exactly this situation (spring IN, summer training). The handbook is internally inconsistent on whether one recent Incomplete blocks practical training.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference's unqualified \"No\" papers over the handbook's tension. Section 8.2 (p. 28) is a blanket bar on practical training for students with IN grades. G.2.2 (p. 59) gives practical training (OPT) eligibility with one Incomplete from the immediately preceding semester."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Conflict between p. 28 (an IN bars practical training) and p. 59 (OPT is allowed with one IN from the preceding semester). The CPT section (pp. 58-59) is silent on Incompletes, so it is debatable whether the stricter or the looser rule applies to summer CPT after a spring IN.",
+    "The question does not establish the other CPT eligibility conditions, e.g. two completed semesters and satisfactory academic progress (p. 58)."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000966",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "Handbook tension not acknowledged: Section 8.2 says students with IN grades are not eligible for practical training, but Appendix G.2.2 (OPT) allows one IN if it is from the immediately preceding semester. The item asks about CPT, which has no stated IN exception, so the answer relies on the general Section 8.2 bar. The reference answer should show that basis and not present the rule as unqualified.",
+    "The 'still unresolved' timing is not checked against the one-semester resolution window in Section 8.2, and the answer does not address it."
+   ],
+   "verdict": "revise",
+   "fix": "Keep the scenario but have the answer cite Section 8.2 as the basis for the CPT bar. Add a note that the OPT-only allowance for one IN from the immediately preceding semester (Appendix G.2.2) is not stated for CPT, and that the handbook does not resolve this tension, so the student should confirm with the Graduate Program Office or Rutgers Global. Keep the key point on the 0-credit 16:332:844 option not overriding the restriction.",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ }
+}

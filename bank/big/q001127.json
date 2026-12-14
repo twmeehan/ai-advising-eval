@@ -1,0 +1,369 @@
+{
+ "question": "I’m doing the Signal and Information Processing MS with a thesis. I’ve taken four courses from my core list and two from my restricted elective list. I have no substitutions or cross-cutting plan approved. How many more restricted electives do I need?",
+ "answer": "One more. Signal and Information Processing MS students must take at least three restricted elective courses, and you have taken two.",
+ "key_points": [
+  "One more restricted elective is required."
+ ],
+ "evidence": [
+  {
+   "page": 36,
+   "quote": "Students pursuing the MS degree with a specialization in Signal and Information Processing are required\nto take at least 3 Core courses and 3 Restricted Elective courses from the subsequent lists.",
+   "found_pages": [
+    36
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "Restricted Elective Courses: A minimum of 3 courses from the list of restricted elective courses\nmust be chosen for the respective specialization.",
+   "found_pages": [
+    11
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.2"
+ ],
+ "topic": "SIP Thesis Elective Shortfall",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "SIP thesis MS student",
+ "id": "q001127",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:36",
+ "source": {
+  "idea": {
+   "category": "Signal and Information Processing thesis planning",
+   "theme": "A thesis student with four Signal and Information Processing cores and only two restricted electives wants to use the extra core to free up time for research.",
+   "tests": "Signal and Information Processing requires at least three courses in each of the core and restricted categories. Thesis research is a separate requirement from coursework, and an unlisted replacement for a restricted slot requires a petition.",
+   "bank_sim": 0.7513
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis student with four Signal and Information Processing cores and only two restricted electives wants to use the ex",
+   "at": "2026-12-13T23:40:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:42:27",
+   "version": {
+    "id": "q001127",
+    "question": "I’m doing the Signal and Information Processing MS with a thesis. I’ve taken four courses from my core list and two from my restricted elective list. I have no substitutions or cross-cutting plan approved. I’d like to use my last registration slot for thesis research. How many more restricted electives do I need if I keep my current plan?",
+    "answer": "You need one more restricted elective. Signal and Information Processing requires at least three core courses and three restricted electives, so your fourth core does not fill the remaining restricted slot. Thesis research is separate from the 24 credits of coursework.",
+    "key_points": [
+     "One more restricted elective is required.",
+     "The fourth core does not satisfy the separate restricted-elective minimum.",
+     "Thesis research does not replace coursework."
+    ],
+    "evidence": [
+     {
+      "page": 36,
+      "quote": "Students pursuing the MS degree with a specialization in Signal and Information Processing are required\nto take at least 3 Core courses and 3 Restricted Elective courses from the subsequent lists.",
+      "found_pages": [
+       36
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Under this option, candidates are required to complete 24 credits of coursework,\nmaintaining a minimum grade point average (GPA) of 3.0. Additionally, they must undertake 6\ncredits of research culminating in a master’s thesis",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "Appendix B.2"
+    ],
+    "topic": "SIP Thesis Elective Shortfall",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "SIP thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001127",
+     "answer": "You need 1 more restricted elective. The thesis option needs at least 3 core and 3 restricted electives, and you have 2 restricted electives. Your 4th core course does not count as a restricted elective. The plan has a capacity problem, though. The thesis option is 24 credits of coursework plus 6 research credits. Your 6 courses give 18 credits, so you still need about 2 more courses (6 credits), not just 1. If your last slot goes to research, you cannot also take the restricted elective. Check with the Graduate Director how many registration slots you really have.",
+     "pages": [
+      10,
+      11,
+      12,
+      36
+     ],
+     "confidence": "medium",
+     "notes": "'Last registration slot' is undefined. The handbook sets no cap on slots, only on credits and semesters. The core-vs-restricted-elective count is clear: the extra core course does not substitute for a restricted elective. The thesis credit total (24 coursework plus 6 research) implies the student needs more coursework than the one restricted elective."
+    },
+    "fact_checker": {
+     "id": "q001127",
+     "my_answer": "One more restricted elective: SIP requires at least 3 core and 3 restricted electives, your 4th core does not count as a restricted elective, and thesis research (701/702) cannot fill that slot.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The premise 'use my last registration slot for thesis research' clashes with the requirements. Six courses give only 18 of the 24 required coursework credits (p.10), so at least two more courses are needed. If the last slot goes to research, the student cannot take the required restricted elective at all.",
+      "The reference answers '1' but never addresses this. The solver flags it, so the question is ambiguous or misleading as written."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the 'last registration slot' framing. Suggested question: 'I'm doing the Signal and Information Processing MS with a thesis. I've taken four courses from my core list and two from my restricted elective list, with no substitutions or cross-cutting plan approved. How many more restricted electives do I need, and can a thesis research registration count toward one?' Keep the answer and key points as they are. Optionally replace 'your fourth core does not fill the remaining restricted slot' with 'your fourth core course is not on the restricted elective list, so it cannot count toward that minimum.'"
+    },
+    "quality": {
+     "id": "q001127",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer's third key point and the sentence that thesis research is separate from the 24 coursework credits go beyond the question, which asks only how many more restricted electives are needed.",
+      "'Use my last registration slot for thesis research' is slightly confusing and adds nothing to the counting question."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the 'thesis research is separate' sentence from the reference answer and delete key point 3. Optionally drop the 'last registration slot' clause from the question. The reference answer should state only that one more restricted elective is needed, because the fourth core cannot fill the restricted minimum.",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the confusing 'last registration slot for thesis research' clause. It created a credit-capacity contradiction: 6 courses give 18 of the 24 coursework credits, so at least two more courses are needed. With the clause gone, the question asks only for the restricted-elective count. Removed the thesis-research sentence and key point 3, since the question no longer raises them. Clarifi",
+   "at": "2026-12-13T23:44:09"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:46:08",
+   "version": {
+    "id": "q001127",
+    "question": "I’m doing the Signal and Information Processing MS with a thesis. I’ve taken four courses from my core list and two from my restricted elective list. I have no substitutions or cross-cutting plan approved. How many more restricted electives do I need?",
+    "answer": "One more. Signal and Information Processing requires at least three core courses and three restricted electives. Your fourth core course is not on the restricted elective list, so it cannot count toward that minimum.",
+    "key_points": [
+     "One more restricted elective is required.",
+     "The fourth core course does not count toward the three-restricted-elective minimum."
+    ],
+    "evidence": [
+     {
+      "page": 36,
+      "quote": "Students pursuing the MS degree with a specialization in Signal and Information Processing are required\nto take at least 3 Core courses and 3 Restricted Elective courses from the subsequent lists.",
+      "found_pages": [
+       36
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "Restricted Elective Courses: A minimum of 3 courses from the list of restricted elective courses\nmust be chosen for the respective specialization.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.2"
+    ],
+    "topic": "SIP Thesis Elective Shortfall",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "SIP thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001127",
+     "answer": "You need at least 1 more restricted elective. The MS requires at least 3 core and 3 restricted electives for Signal and Information Processing; you have 2 restricted electives, so 1 more is needed. Your 4 core courses already exceed the 3 required. Handbook does not say an extra core course counts as a restricted elective, so don't assume it does (it could be used as a general elective). Thesis option also needs 24 coursework credits plus 6 research credits.",
+     "pages": [
+      11,
+      36,
+      10
+     ],
+     "confidence": "high",
+     "notes": "Core list and restricted list overlap in other specializations but here the lists are distinct. The question does not say whether the 4th core course could substitute; handbook is silent, so answer assumes it does not. Also 3 core is a minimum ('at least')."
+    },
+    "fact_checker": {
+     "id": "q001127",
+     "my_answer": "One more: SIP requires at least 3 core and 3 restricted electives, the SIP core and restricted lists share no courses, so the fourth core course cannot fill a restricted-elective slot.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001127",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "The second key point and the sentence about the fourth core course go beyond the question, which asks only how many more restricted electives are needed.",
+      "The answer assumes the user's fourth core course is not on the restricted list, but the question does not say which courses were taken.",
+      "Difficulty is very low (a single minimum-count subtraction), so the item tests little beyond the 3-restricted minimum."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the second key point and the sentence about the fourth core course from the answer, so the reference reads: 'One more. SIP requires at least three restricted electives, and you have two.' Keep the key point that one more restricted elective is required.",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the answer sentence and the key point about the fourth core course; the question only asks how many more restricted electives are needed. This also removes the unsupported assumption about which core course was taken. The question is unchanged. Difficulty stays 'easy' because that label accurately describes a single minimum-count subtraction, and the extra core course still works ",
+   "at": "2026-12-13T23:47:05"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:47:53",
+   "version": {
+    "id": "q001127",
+    "question": "I’m doing the Signal and Information Processing MS with a thesis. I’ve taken four courses from my core list and two from my restricted elective list. I have no substitutions or cross-cutting plan approved. How many more restricted electives do I need?",
+    "answer": "One more. Signal and Information Processing MS students must take at least three restricted elective courses, and you have taken two.",
+    "key_points": [
+     "One more restricted elective is required."
+    ],
+    "evidence": [
+     {
+      "page": 36,
+      "quote": "Students pursuing the MS degree with a specialization in Signal and Information Processing are required\nto take at least 3 Core courses and 3 Restricted Elective courses from the subsequent lists.",
+      "found_pages": [
+       36
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "Restricted Elective Courses: A minimum of 3 courses from the list of restricted elective courses\nmust be chosen for the respective specialization.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.2"
+    ],
+    "topic": "SIP Thesis Elective Shortfall",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "SIP thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001127",
+     "answer": "You need 1 more restricted elective. The SIP MS requires at least 3 core and 3 restricted elective courses, and you have 2 restricted electives, so one more satisfies the restricted-elective requirement. Your fourth core course does not replace a restricted elective, since core and restricted electives are separate categories.",
+     "pages": [
+      11,
+      36
+     ],
+     "confidence": "medium",
+     "notes": "Assumes the 4 'core' courses and 2 'restricted electives' are actually on the Appendix B.2 lists. Some courses appear on both lists? Not in B.2, but a core course cannot be counted as a restricted elective. The thesis option also requires 24 coursework credits (about 8 courses), so with 6 courses you would still need more coursework credits overall (e.g., general electives), plus 6 research credits, 15 ECE residency credits, and 2 semesters of colloquium. The question asks only about restricted electives. The handbook does not say whether an extra core course can count toward general electives, though the general elective text suggests any relevant graduate course may count."
+    },
+    "fact_checker": {
+     "id": "q001127",
+     "my_answer": "One more restricted elective: Appendix B.2 requires at least 3 Restricted Elective courses for Signal and Information Processing MS students, and the thesis option does not change this, so with two taken you need one more.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001127",
+     "scores": {
+      "clarity": 5,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "The question states the exact counts (four core, two restricted elective), so the answer is a single subtraction once the minimum of three restricted electives is known. It tests little beyond recalling that minimum.",
+      "The clause about having no substitutions or cross-cutting plan is not needed for the answer and reads as added scaffolding.",
+      "The question is realistic and the reference answer is correct: Section 3.2 and Appendix B.2 require at least 3 restricted electives for SIP, and the answer is concise and matches its single key point."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T23:47:53"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:49:25"
+  }
+ ],
+ "updated": "2026-12-13T23:49:25",
+ "reviews": {
+  "solver": {
+   "id": "q001127",
+   "answer": "You need 1 more restricted elective. The SIP MS requires at least 3 core and 3 restricted elective courses, and you have 2 restricted electives, so one more satisfies the restricted-elective requirement. Your fourth core course does not replace a restricted elective, since core and restricted electives are separate categories.",
+   "pages": [
+    11,
+    36
+   ],
+   "confidence": "medium",
+   "notes": "Assumes the 4 'core' courses and 2 'restricted electives' are actually on the Appendix B.2 lists. Some courses appear on both lists? Not in B.2, but a core course cannot be counted as a restricted elective. The thesis option also requires 24 coursework credits (about 8 courses), so with 6 courses you would still need more coursework credits overall (e.g., general electives), plus 6 research credits, 15 ECE residency credits, and 2 semesters of colloquium. The question asks only about restricted electives. The handbook does not say whether an extra core course can count toward general electives, though the general elective text suggests any relevant graduate course may count."
+  },
+  "fact_checker": {
+   "id": "q001127",
+   "my_answer": "One more restricted elective: Appendix B.2 requires at least 3 Restricted Elective courses for Signal and Information Processing MS students, and the thesis option does not change this, so with two taken you need one more.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001127",
+   "scores": {
+    "clarity": 5,
+    "realism": 3,
+    "value": 2
+   },
+   "issues": [
+    "The question states the exact counts (four core, two restricted elective), so the answer is a single subtraction once the minimum of three restricted electives is known. It tests little beyond recalling that minimum.",
+    "The clause about having no substitutions or cross-cutting plan is not needed for the answer and reads as added scaffolding.",
+    "The question is realistic and the reference answer is correct: Section 3.2 and Appendix B.2 require at least 3 restricted electives for SIP, and the answer is concise and matches its single key point."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "MS Signal and Information Processing course requirements",
+  "theme": "Counting remaining restricted electives needed for the specialization.",
+  "tests": "MS Signal and Information Processing requires at least 3 core courses and at least 3 restricted electives; with 2 restricted electives taken, 1 more is needed.",
+  "skill": "count courses against a requirement",
+  "text": "MS Signal and Information Processing course requirements. Counting remaining restricted electives needed for the specialization. Tests: MS Signal and Information Processing requires at least 3 core courses and at least 3 restricted electives; with 2 restricted electives taken, 1 more is needed. Skill: count courses against a requirement."
+ },
+ "audit": {
+  "id": "q001127",
+  "my_answer": "One more. SIP MS students need at least 3 restricted electives, and the thesis/non-thesis option makes no difference for SIP (p.36; general rule p.11). The SIP core and restricted elective lists do not overlap, so the fourth core course cannot count as a restricted elective. 3 - 2 = 1.",
+  "pages": [
+   11,
+   36
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

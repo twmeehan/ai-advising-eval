@@ -1,0 +1,368 @@
+{
+ "question": "I’m studying part-time on the non-thesis track and might switch from Computer Engineering to Communications. My four Computer Engineering restricted electives would be 332:514 Data-Driven Systems and Controls, 332:515 Reinforcement Learning for Engineers, 332:539 Advanced Topics in Digital Signal Processing, and 332:543 Communication Networks I. Assume the specific 332:539 topic qualifies under both lists and I’m using the standard requirements without substitutions. How many of these four could fill Communications restricted-elective slots, and would that cover its minimum?",
+ "answer": "Three would count: 332:514, 332:515, and 332:539. Three meets the Communications minimum of 3 restricted electives.",
+ "key_points": [
+  "Three of the proposed courses qualify as Communications restricted electives.",
+  "The qualifying courses are 332:514, 332:515, and 332:539.",
+  "Three meets the Communications restricted-elective minimum."
+ ],
+ "evidence": [
+  {
+   "page": 35,
+   "quote": "Students pursuing the MS degree with a specialization in Communications are required to take at least 3\nCore courses and 3 Restricted Elective courses from the subsequent lists.",
+   "found_pages": [
+    35
+   ]
+  },
+  {
+   "page": 35,
+   "quote": "• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers",
+   "found_pages": [
+    35,
+    36,
+    40,
+    43,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "page": 35,
+   "quote": "• 332:539 Advanced Topics in Digital Signal Processing",
+   "found_pages": [
+    35,
+    36,
+    37,
+    39,
+    40
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.1"
+ ],
+ "topic": "Restricted elective overlap",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "part-time non-thesis MS student",
+ "id": "q001197",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "Computer Engineering and Communications restricted elective planning",
+   "theme": "A part-time student wants to keep both non-thesis specializations open by finding out how many of the four Computer Engineering restricted electives can also fill Communications restricted slots.",
+   "tests": "Non-thesis Computer Engineering requires four restricted electives from its list. Communications requires three from its own list. The standard plans use each specialization's designated courses.",
+   "bank_sim": 0.8303
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A part-time student wants to keep both non-thesis specializations open by finding out how many of the four Computer Engi",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:43:54",
+   "version": {
+    "id": "q001197",
+    "question": "I’m studying part-time on the non-thesis track and might switch from Computer Engineering to Communications. My four Computer Engineering restricted electives would be 332:514 Data-Driven Systems and Controls, 332:515 Reinforcement Learning for Engineers, 332:539 Advanced Topics in Digital Signal Processing, and 332:543 Communication Networks I. Assume the specific 332:539 topic qualifies under both lists and I’m using the standard requirements without substitutions. How many of these four could fill Communications restricted-elective slots, and would that cover its minimum?",
+    "answer": "Three would count, which meets the Communications restricted-elective minimum. They are 332:514, 332:515, and 332:539. Communication Networks I (332:543) is a Communications core course.",
+    "key_points": [
+     "Three of the proposed courses qualify as Communications restricted electives.",
+     "The qualifying courses are 332:514, 332:515, and 332:539.",
+     "Three meets the Communications restricted-elective minimum.",
+     "332:543 is a Communications core course."
+    ],
+    "evidence": [
+     {
+      "page": 35,
+      "quote": "Students pursuing the MS degree with a specialization in Communications are required to take at least 3\nCore courses and 3 Restricted Elective courses from the subsequent lists.",
+      "found_pages": [
+       35
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "• 332:542 Information Theory and Coding\n• 332:543 Communication Networks I\n• 332:544 Communication Networks II",
+      "found_pages": [
+       35
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers",
+      "found_pages": [
+       35,
+       36,
+       40,
+       43,
+       46,
+       47,
+       48
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "• 332:539 Advanced Topics in Digital Signal Processing",
+      "found_pages": [
+       35,
+       36,
+       37,
+       39,
+       40
+      ]
+     },
+     {
+      "page": 39,
+      "quote": "On the other hand, students pursuing the non-thesis option are required to take at least 4\nRestricted Elective courses.",
+      "found_pages": [
+       38,
+       39
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep Learning\n• 332:534 Distributed Deep Learning\n• 332:539 Advanced Topics in Digital Signal Processing\n• 332:543 Communication Networks I",
+      "found_pages": [
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.1",
+     "Appendix B.5"
+    ],
+    "topic": "Restricted elective overlap",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "part-time non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001197",
+     "answer": "Three of the four could fill Communications restricted-elective slots: 332:514, 332:515 and 332:539. 332:543 Communication Networks I is a Communications core course, not a restricted elective. Communications requires at least 3 restricted electives with no thesis/non-thesis difference, so those three exactly meet the minimum. 332:543 could still count toward the 3 core courses.",
+     "pages": [
+      35,
+      36,
+      11
+     ],
+     "confidence": "high",
+     "notes": "Part-time status does not change the course requirements. The Communications minimums are 3 core and 3 restricted electives. This assumes 332:539 qualifies under both lists as you stated."
+    },
+    "fact_checker": {
+     "id": "q001197",
+     "my_answer": "Three of the four (332:514, 332:515 and 332:539) are Communications restricted electives, which meets the Communications minimum of 3. 332:543 is a Communications core course.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001197",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The answer and key point 4 add a fact the question did not ask about (that 332:543 is a Communications core course). This goes beyond what the question asks.",
+      "The 'Assume the specific 332:539 topic qualifies under both lists' clause is redundant, because the Communications restricted list already names 332:539 explicitly.",
+      "Difficulty 'hard' is overstated. The task is a two-list lookup and a count of three."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the sentence 'Communication Networks I (332:543) is a Communications core course.' from the answer and delete key point 4 ('332:543 is a Communications core course.'). Change difficulty to 'medium'. The assumption clause may stay or be removed.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unrequested sentence and key point about 332:543 being a Communications core course. Changed difficulty to medium. Kept the 332:539 assumption because Appendix B says Advanced Topics courses qualify only if the Graduate Director confirms the topic fits, so the clause still removes ambiguity. Removed evidence quotes the trimmed answer no longer uses (Communications core list, C",
+   "at": "2026-12-13T23:44:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:47:23",
+   "version": {
+    "id": "q001197",
+    "question": "I’m studying part-time on the non-thesis track and might switch from Computer Engineering to Communications. My four Computer Engineering restricted electives would be 332:514 Data-Driven Systems and Controls, 332:515 Reinforcement Learning for Engineers, 332:539 Advanced Topics in Digital Signal Processing, and 332:543 Communication Networks I. Assume the specific 332:539 topic qualifies under both lists and I’m using the standard requirements without substitutions. How many of these four could fill Communications restricted-elective slots, and would that cover its minimum?",
+    "answer": "Three would count: 332:514, 332:515, and 332:539. Three meets the Communications minimum of 3 restricted electives.",
+    "key_points": [
+     "Three of the proposed courses qualify as Communications restricted electives.",
+     "The qualifying courses are 332:514, 332:515, and 332:539.",
+     "Three meets the Communications restricted-elective minimum."
+    ],
+    "evidence": [
+     {
+      "page": 35,
+      "quote": "Students pursuing the MS degree with a specialization in Communications are required to take at least 3\nCore courses and 3 Restricted Elective courses from the subsequent lists.",
+      "found_pages": [
+       35
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers",
+      "found_pages": [
+       35,
+       36,
+       40,
+       43,
+       46,
+       47,
+       48
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "• 332:539 Advanced Topics in Digital Signal Processing",
+      "found_pages": [
+       35,
+       36,
+       37,
+       39,
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.1"
+    ],
+    "topic": "Restricted elective overlap",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "part-time non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001197",
+     "answer": "Three of the four could fill Communications restricted-elective slots, and that would exactly meet the minimum of 3. 332:514, 332:515 and 332:539 are all on the Communications restricted list. 332:543 Communication Networks I is a Communications core course, not a restricted elective, so it would count toward the core requirement (at least 3 core) instead.",
+     "pages": [
+      11,
+      35,
+      36,
+      40
+     ],
+     "confidence": "high",
+     "notes": "The restricted-elective minimum is 3 for Communications, and Appendix B.1 sets no thesis/non-thesis difference. Part-time status does not change course requirements (p7). 332:543 could still help if the student is short on Communications core courses. Whether 332:539 qualifies depends on the topic, which the question assumes."
+    },
+    "fact_checker": {
+     "id": "q001197",
+     "my_answer": "Three of the four (332:514, 332:515 and 332:539) are on the Communications restricted-elective list, which exactly meets its minimum of 3; 332:543 is a Communications core course, not a restricted elective.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001197",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Counting is straightforward: 332:514, 332:515, and 332:539 are on the Communications restricted list, and 332:543 is a Communications core course, not a restricted elective. The question is restricted to restricted-elective slots, so this is handled, but the answer could note that 332:543 would count toward core instead.",
+      "The 332:539 qualification is stipulated, so the answer depends only on list membership and the minimum of 3."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:47:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001197",
+   "answer": "Three of the four could fill Communications restricted-elective slots, and that would exactly meet the minimum of 3. 332:514, 332:515 and 332:539 are all on the Communications restricted list. 332:543 Communication Networks I is a Communications core course, not a restricted elective, so it would count toward the core requirement (at least 3 core) instead.",
+   "pages": [
+    11,
+    35,
+    36,
+    40
+   ],
+   "confidence": "high",
+   "notes": "The restricted-elective minimum is 3 for Communications, and Appendix B.1 sets no thesis/non-thesis difference. Part-time status does not change course requirements (p7). 332:543 could still help if the student is short on Communications core courses. Whether 332:539 qualifies depends on the topic, which the question assumes."
+  },
+  "fact_checker": {
+   "id": "q001197",
+   "my_answer": "Three of the four (332:514, 332:515 and 332:539) are on the Communications restricted-elective list, which exactly meets its minimum of 3; 332:543 is a Communications core course, not a restricted elective.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001197",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Counting is straightforward: 332:514, 332:515, and 332:539 are on the Communications restricted list, and 332:543 is a Communications core course, not a restricted elective. The question is restricted to restricted-elective slots, so this is handled, but the answer could note that 332:543 would count toward core instead.",
+    "The 332:539 qualification is stipulated, so the answer depends only on list membership and the minimum of 3."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS specialization restricted electives (Communications)",
+  "theme": "Counting how many proposed Computer Engineering restricted electives also qualify as Communications restricted electives and whether that meets the minimum.",
+  "tests": "The Communications specialization requires at least 3 core and 3 restricted elective courses. 332:514, 332:515 and 332:539 appear on the Communications restricted elective list; 332:543 does not.",
+  "skill": "count courses against lists",
+  "text": "MS specialization restricted electives (Communications). Counting how many proposed Computer Engineering restricted electives also qualify as Communications restricted electives and whether that meets the minimum. Tests: The Communications specialization requires at least 3 core and 3 restricted elective courses. 332:514, 332:515 and 332:539 appear on the Communications restricted elective list; 332:543 does not. Skill: count courses against lists."
+ },
+ "audit": {
+  "id": "q001197",
+  "my_answer": "Three of the four count. The Communications restricted-elective list (pp35-36) includes 332:514, 332:515 and 332:539 (topic assumed to qualify). 332:543 is a Communications core course, not a restricted elective. Communications requires at least 3 restricted electives for both thesis and non-thesis students, and part-time status does not change this (p7). So three covers the minimum.",
+  "pages": [
+   7,
+   35,
+   36,
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

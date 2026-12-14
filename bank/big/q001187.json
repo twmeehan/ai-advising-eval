@@ -1,0 +1,232 @@
+{
+ "question": "I'm a Machine Learning PhD student. After a rough start, I've raised my cumulative GPA to 3.61. My four qualifying cores average 3.72, and my A in the approved math elective brings the average across all five courses to 3.78. Can I use the five-course average to schedule my qualifying exam?",
+ "answer": "No. Your 3.61 clears the overall PhD GPA threshold of 3.5, but the four qualifying cores must average at least 3.75 on their own. Your 3.72 falls short, and the A fulfills the separate mathematics grade requirement.",
+ "key_points": [
+  "The 3.61 cumulative GPA clears the overall PhD threshold of 3.5.",
+  "The four qualifying cores alone must average at least 3.75, so 3.72 falls short.",
+  "The mathematics A meets the separate B+ minimum and cannot raise the qualifying core GPA."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "• Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 47,
+   "quote": "students are required to complete 4\nCore courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+   ]
+  },
+  {
+   "page": 20,
+   "quote": "After fulfilling the mandatory coursework and achieving\nthe required minimum GPA for their specialization, PhD students are eligible for the PhD Qualifying Exam.",
+   "found_pages": [
+    20
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "8.4",
+  "Appendix C.5"
+ ],
+ "topic": "Qualifying GPA after recovery",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Machine Learning PhD student",
+ "id": "q001187",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "GPA recovery and qualifying coursework grades",
+   "theme": "A doctoral student raises the overall GPA above the probation threshold but still has a qualifying core GPA below the required level and wants to schedule the exam.",
+   "tests": "Overall doctoral academic standing uses a 3.5 GPA threshold, while qualifying exam eligibility separately requires the prescribed four-course GPA and mathematics grade.",
+   "bank_sim": 0.8245
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A doctoral student raises the overall GPA above the probation threshold but still has a qualifying core GPA below the re",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:43:50",
+   "version": {
+    "id": "q001187",
+    "question": "I'm a Machine Learning PhD student. After a rough start, I've raised my cumulative GPA to 3.61. My four qualifying cores average 3.72, and my A in the approved math elective brings the average across all five courses to 3.78. Can I use the five-course average to schedule my qualifying exam?",
+    "answer": "No. Your 3.61 clears the overall PhD GPA threshold of 3.5, but the four qualifying cores must average at least 3.75 on their own. Your 3.72 falls short, and the A fulfills the separate mathematics grade requirement.",
+    "key_points": [
+     "The 3.61 cumulative GPA clears the overall PhD threshold of 3.5.",
+     "The four qualifying cores alone must average at least 3.75, so 3.72 falls short.",
+     "The mathematics A meets the separate B+ minimum and cannot raise the qualifying core GPA."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "• Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 47,
+      "quote": "students are required to complete 4\nCore courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     },
+     {
+      "page": 20,
+      "quote": "After fulfilling the mandatory coursework and achieving\nthe required minimum GPA for their specialization, PhD students are eligible for the PhD Qualifying Exam.",
+      "found_pages": [
+       20
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "8.4",
+     "Appendix C.5"
+    ],
+    "topic": "Qualifying GPA after recovery",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Machine Learning PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001187",
+     "answer": "No. The requirement is a combined GPA of at least 3.75 across the four core/restricted-elective courses, and the math elective is assessed separately (B+ or higher). Your four-course average of 3.72 falls short, so you are not yet eligible for the exam, even though the math grade is fine and your 3.61 cumulative GPA clears the 3.5 PhD minimum. The five-course average cannot be substituted.",
+     "pages": [
+      19,
+      47,
+      48
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether an additional course or a retake can raise the four-course average. Ask the Graduate Program Office; any substitution needs prior approval."
+    },
+    "fact_checker": {
+     "id": "q001187",
+     "my_answer": "No. For Machine Learning, the four core courses must average at least 3.75 on their own (C.5, p.47; §4.1, p.19), and the math elective is judged separately (B+ or higher). A 3.72 core average falls short, even though the 3.61 cumulative GPA clears the 3.5 PhD minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001187",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Strong trap: the five-course average (3.78) exceeds 3.75, but Section 4.1 requires the four core/restricted courses to meet 3.75 on their own. The arithmetic checks out: (4×3.72 + 4.0)/5 ≈ 3.78."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:43:50"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001187",
+   "answer": "No. The requirement is a combined GPA of at least 3.75 across the four core/restricted-elective courses, and the math elective is assessed separately (B+ or higher). Your four-course average of 3.72 falls short, so you are not yet eligible for the exam, even though the math grade is fine and your 3.61 cumulative GPA clears the 3.5 PhD minimum. The five-course average cannot be substituted.",
+   "pages": [
+    19,
+    47,
+    48
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether an additional course or a retake can raise the four-course average. Ask the Graduate Program Office; any substitution needs prior approval."
+  },
+  "fact_checker": {
+   "id": "q001187",
+   "my_answer": "No. For Machine Learning, the four core courses must average at least 3.75 on their own (C.5, p.47; §4.1, p.19), and the math elective is judged separately (B+ or higher). A 3.72 core average falls short, even though the 3.61 cumulative GPA clears the 3.5 PhD minimum.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001187",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "Strong trap: the five-course average (3.78) exceeds 3.75, but Section 4.1 requires the four core/restricted courses to meet 3.75 on their own. The arithmetic checks out: (4×3.72 + 4.0)/5 ≈ 3.78."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam eligibility GPA",
+  "theme": "Distinguishing overall PhD GPA, qualifying core GPA, and the math elective grade requirement.",
+  "tests": "PhD students must keep GPA at least 3.5; qualifying requires 4 core courses with collective GPA at least 3.75 and one math elective with B+ or higher; the math grade cannot be averaged into core GPA. Eligibility for the exam requires meeting the specialization GPA.",
+  "skill": "apply a rule to a case",
+  "text": "PhD qualifying exam eligibility GPA. Distinguishing overall PhD GPA, qualifying core GPA, and the math elective grade requirement. Tests: PhD students must keep GPA at least 3.5; qualifying requires 4 core courses with collective GPA at least 3.75 and one math elective with B+ or higher; the math grade cannot be averaged into core GPA. Eligibility for the exam requires meeting the specialization GPA. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001187",
+  "my_answer": "No. Her cumulative 3.61 meets the general PhD 3.5 requirement. For Machine Learning, however, the four qualifying cores must have a collective GPA of at least 3.75 on their own, and her 3.72 falls short. The math elective is a separate requirement (B+ or higher). Her A satisfies it but cannot be averaged in with the cores. The arithmetic is consistent: (14.88+4)/5 ≈ 3.78.",
+  "pages": [
+   18,
+   19,
+   20,
+   47,
+   48
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

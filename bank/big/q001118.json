@@ -1,0 +1,496 @@
+{
+ "question": "I'm a PhD student. The ECE Graduate Program Office just approved my Transfer of Credit Application for some courses from my previous master's program. Is that approval final, or does someone else still have to sign off?",
+ "answer": "It is not final. The ECE Graduate Program Office gives only initial approval. The application then goes to the School of Graduate Studies, which gives final approval.",
+ "key_points": [
+  "ECE Graduate Program Office approval is only initial, not final.",
+  "The School of Graduate Studies gives the final approval."
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+   "found_pages": [
+    27
+   ]
+  }
+ ],
+ "sections": [
+  "7"
+ ],
+ "topic": "Transfer Credit Approval",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "PhD student",
+ "id": "q001118",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "International transfer students and reduced-load timing",
+   "theme": "Whether pending external transfer credits can be treated as completed formal coursework when an international student seeks a reduced fall course load on that basis.",
+   "tests": "Transfer requires final School of Graduate Studies approval, and the completed-formal-coursework basis for an RCL is separate from the required Rutgers Global approval.",
+   "bank_sim": 0.8269
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether pending external transfer credits can be treated as completed formal coursework when an international student se",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:40:17",
+   "version": {
+    "id": "q001118",
+    "question": "I'm an F-1 PhD student planning to register for six research credits this fall. ECE gave initial approval to transfer the external courses that would finish my formal coursework, but the School of Graduate Studies hasn't approved them yet. Can I count those courses as completed for the reduced-load request now, and would final transfer approval let me register for six credits by itself?",
+    "answer": "No. The transfer requires final School of Graduate Studies approval before those credits can establish that you completed formal coursework. Once the transfer is approved, completed formal coursework is a basis to request a Reduced Credit Load, and you still need Rutgers Global approval for the six-credit fall load.",
+    "key_points": [
+     "Initial ECE approval leaves the transfer pending until the School of Graduate Studies grants final approval.",
+     "Completed formal coursework is a listed basis for requesting a Reduced Credit Load.",
+     "A six-credit fall load still requires Rutgers Global Reduced Credit Load approval."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "F-1 and J-1 students must enroll in a full course load—equivalent to a minimum of 9 credits—every fall\nand spring semester.",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "they must obtain approval for\na reduced credit load.",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "even if they meet the ECE\nstatus, it is imperative to register for a reduced credit load with Rutgers Global",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "• Graduate students having completed all formal coursework",
+      "found_pages": [
+       60
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "Appendix G.3"
+    ],
+    "topic": "Pending Transfer and RCL",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001118",
+     "answer": "No on both counts. ECE approval of the transfer is only initial; credits are not transferred until the School of Graduate Studies gives final approval, so you cannot yet treat those courses as completed. Even after final approval, that alone does not let you register for six credits. Full-time status is 9 credits, and the ECE exceptions for fewer than 9 are the final term with all course requirements met and the qualifying-exam preparation allowance of 6 credits. An F-1 student under 9 credits must have an approved Reduced Credit Load. 'Completed all formal coursework' is a listed RCL circumstance, but you must submit the ECE RCL form to the Graduate Director and then apply through Rutgers Global. Rutgers Global makes the immigration decision, and the ECE Graduate Program cannot give immigration counsel.",
+     "pages": [
+      27,
+      28,
+      29,
+      60
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether a pending transfer can support an RCL request. Whether six research credits is acceptable for ECE status outside the qualifying-exam exception is also unclear. The handbook says students outside the exceptions are subject to review. Post-qualifying PhD students must register for at least one research credit each semester."
+    },
+    "fact_checker": {
+     "id": "q001118",
+     "my_answer": "No to both: the transfer is not final until SGS approves it (p.27), and even then a sub-9-credit fall load for an F-1 student needs an approved RCL, obtained by sending the ECE RCL Request Form to the Graduate Director and then applying through Rutgers Global (p.60).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'you still need Rutgers Global approval' understates the process. G.3 (p.60) requires Step 1, the ECE RCL Request Form emailed to the ECE Graduate Director for review, before Step 2, the Rutgers Global application. Naming only Rutgers Global misstates who must approve."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8.3 (pp.28-29) lists only two ECE exceptions to the 9-credit full-time rule: final term with course requirements met, and qualifying-exam preparation. Completed formal coursework is not one of them. G.3 notes that the RCL must be obtained even if the student meets ECE status. The answer should not imply that RCL approval alone settles ECE full-time status.",
+      "The handbook does not explicitly say that a pending transfer cannot be counted. The 'No' for part 1 is an inference from the two-stage approval procedure. It is acceptable, but the wording should stay hedged."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the answer to: 'No. The transfer is final only after School of Graduate Studies approval, so the courses aren't yet completed coursework. Even after final approval, completed formal coursework is only a listed basis for requesting a Reduced Credit Load; you must email the ECE RCL Request Form to the ECE Graduate Director and, after confirmation, apply for RCL through Rutgers Global.' Revise key point 3 to name both steps. Add the p.60 'Step 1: Complete the \"ECE RCL Request Form\" ... email it to the ECE Graduate Director' quote as evidence."
+    },
+    "quality": {
+     "id": "q001118",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer asserts that the transfer must be finally approved 'before those credits can establish that you completed formal coursework.' The handbook requires final SGS approval for transfers but does not say that pending credits fail to count toward the 'completed all formal coursework' RCL basis. This is an inference presented as a rule.",
+      "The question has two parts (whether pending credits count now, and whether final approval alone allows six credits); the answer's account of the RCL route omits that the ECE RCL form and Director review come before Rutgers Global.",
+      "The key point 'Initial ECE approval leaves the transfer pending' is supported; the 'completed formal coursework' link is not stated."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the answer so it states only what the handbook supports: 'The handbook does not say whether pending transfer credits count as completed coursework; ECE gives initial approval, and the transfer is final only after School of Graduate Studies approval. Completing all formal coursework is a listed basis for a Reduced Credit Load, and a six-credit fall load (below the 9-credit minimum) still needs RCL approval: submit the ECE RCL Request Form to the ECE Graduate Director, then apply through Rutgers Global.' Change key point 1 to 'Transfer approval is not final until the School of Graduate Studies grants it' and remove the claim that pending credits fail to establish completion. Add a key point for the ECE-form-then-Rutgers-Global sequence.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers objected that the old answer presented an inference as a rule (that pending transfer credits cannot count as completed coursework). I narrowed the question to two things the handbook does state: (1) whether the transfer is final, and (2) the approval steps for a six-credit load. The answer and key points now name both RCL steps: the ECE RCL Request Form goes to the Graduate",
+   "at": "2026-12-13T23:41:01"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:44:08",
+   "version": {
+    "id": "q001118",
+    "question": "I'm an F-1 PhD student. ECE gave initial approval to transfer the external courses that would finish my formal coursework, but the School of Graduate Studies hasn't acted yet. Is that transfer final now, and what approval steps must I follow to register for only six credits this fall?",
+    "answer": "Not yet. ECE's approval is only initial; the School of Graduate Studies gives final approval. As an F-1 student registering below the 9-credit minimum, you need a Reduced Credit Load. First, email the completed ECE RCL Request Form to the ECE Graduate Director for review. After the Director confirms, apply for RCL through Rutgers Global. Having completed all formal coursework is one of the listed RCL circumstances.",
+    "key_points": [
+     "The transfer is not final until the School of Graduate Studies grants final approval; ECE approval is only initial.",
+     "An F-1 student taking fewer than 9 credits in fall needs an approved Reduced Credit Load.",
+     "RCL process: email the ECE RCL Request Form to the ECE Graduate Director, then after confirmation apply through Rutgers Global."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "F-1 and J-1 students must enroll in a full course load—equivalent to a minimum of 9 credits—every fall\nand spring semester.",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "• Graduate students having completed all formal coursework",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "Step 1: Complete the “ECE RCL Request Form” (available on the ECE Graduate Forms and Information\npage) with all required signatures and email it to the ECE Graduate Director for review.",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "Step 2: After receiving a confirmation from the ECE Graduate Director for Step 1, apply for RCL through\nRutgers Global",
+      "found_pages": [
+       60
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "Appendix G.3"
+    ],
+    "topic": "Pending Transfer and RCL",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001118",
+     "answer": "No, the transfer is not final. ECE approval is only the initial step, and the School of Graduate Studies (SGS) gives final approval, so wait for SGS before treating the credits as transferred. To register for six credits as an F-1 student you need two approvals. First, the ECE Graduate Program must accept that six credits is allowed. The handbook's exceptions are the final term with all course requirements met, or the semester of or before the PhD qualifying exam (6 credits). Second, you need an approved Reduced Credit Load (RCL) through Rutgers Global, even if you meet the ECE exception. For the RCL, complete the 'ECE RCL Request Form' with all required signatures and email it to the ECE Graduate Director. After the Director confirms, apply for RCL through Rutgers Global. 'Having completed all formal coursework' is a listed RCL ground, but it depends on the pending transfer being final. Submit at least three weeks before any deadline.",
+     "pages": [
+      26,
+      27,
+      29,
+      60,
+      6
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether the RCL 'completed all formal coursework' ground can rest on a transfer that SGS has not yet approved. The 6-credit exceptions in Section 8.3 are limited to the final term or qualifying-exam preparation. Your situation may or may not fit one of them. Rutgers Global makes the immigration decision, and the handbook says ECE cannot give immigration advice."
+    },
+    "fact_checker": {
+     "id": "q001118",
+     "my_answer": "The transfer is not final until the School of Graduate Studies approves it. To register for six credits as an F-1 student, you email the ECE RCL Request Form to the ECE Graduate Director and, after the Director confirms, apply for RCL through Rutgers Global. Whether the 'completed all formal coursework' ground applies depends on SGS finalizing the transfer.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The final sentence ('Having completed all formal coursework is one of the listed RCL circumstances') is misleading here. The asker has said the transfer is not final, so their formal coursework is not yet complete. The answer offers this ground as if it applies now, but the handbook gives no basis for using it while SGS approval is pending (p.27, p.60)."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8.3 (p.29) is separate from Rutgers Global's RCL grounds and lists only two ECE exceptions to the 9-credit rule: the final term with all course requirements met, or 6 credits in the qualifying-exam semester or the semester before it. Outside these, the student is subject to review by the ECE Academic Standing Committee. G.3 (p.60) says RCL with Rutgers Global is still required even if ECE status is met. The reference implies the coursework ground settles the matter, which glosses over this."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the last sentence of the answer with: 'Completing all formal coursework is a listed RCL circumstance, but your coursework is not complete until SGS finalizes the transfer.' Optionally add a key point stating that the coursework-completion ground depends on SGS final approval of the transfer."
+    },
+    "quality": {
+     "id": "q001118",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Combines two topics (transfer finality under Section 7 and the RCL process under Appendix G.3 and Section 8.3). They are linked by the coursework-completion scenario, so this is within the two-part limit, but it is a little bundled.",
+      "Answer matches the handbook: Section 7 gives ECE initial approval followed by SGS final approval, and Appendix G.3 gives the two-step RCL process."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the second sub-question from the open-ended 'what approval steps must I follow to register for only six credits' to the specific steps for requesting a Reduced Credit Load. The open version pulled in the separate Section 8.3 ECE full-time exceptions, and it is unclear from the scenario whether they apply. Removed the misleading claim that the 'completed all formal coursework' RCL",
+   "at": "2026-12-13T23:45:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:47:17",
+   "version": {
+    "id": "q001118",
+    "question": "I'm an F-1 PhD student planning to take only six credits this fall. ECE gave initial approval to transfer the external courses that would finish my formal coursework, but the School of Graduate Studies hasn't acted yet. Is that transfer final now, and what steps does the handbook give for requesting a Reduced Credit Load?",
+    "answer": "No. ECE's approval is only initial, and the School of Graduate Studies gives final approval. To request a Reduced Credit Load, first complete the ECE RCL Request Form with all required signatures and email it to the ECE Graduate Director for review. After the Director confirms, apply for RCL through Rutgers Global.",
+    "key_points": [
+     "The transfer is not final; ECE approval is only initial and the School of Graduate Studies grants final approval.",
+     "RCL Step 1: complete the ECE RCL Request Form with required signatures and email it to the ECE Graduate Director for review.",
+     "RCL Step 2: after the Graduate Director confirms, apply for RCL through Rutgers Global."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "Step 1: Complete the “ECE RCL Request Form” (available on the ECE Graduate Forms and Information\npage) with all required signatures and email it to the ECE Graduate Director for review.",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "Step 2: After receiving a confirmation from the ECE Graduate Director for Step 1, apply for RCL through\nRutgers Global",
+      "found_pages": [
+       60
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "Appendix G.3"
+    ],
+    "topic": "Pending Transfer and RCL",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001118",
+     "answer": "No. ECE's approval is only the first step: the Transfer of Credit Application goes to the ECE Graduate Program Office for initial approval and then to the School of Graduate Studies for final approval, so the transfer is not final until SGS acts. For a Reduced Credit Load as an F-1 student: (Step 1) complete the 'ECE RCL Request Form' (on the ECE Graduate Forms and Information page) with all required signatures and email it to the ECE Graduate Director for review; (Step 2) after the Director confirms, apply for RCL through Rutgers Global. Even if the 6 credits satisfies ECE's own rules, you must still register the RCL with Rutgers Global to protect immigration status. Having completed all formal coursework is a listed RCL circumstance, but whether you qualify depends on the transfer actually being completed. Separately, the PhD exception allowing 6 credits applies only to qualifying-exam preparation, and final-term students who have met all course requirements may take fewer than 9. Allow lead time (the office asks for requests at least three weeks before deadlines). The ECE program cannot give immigration advice; consult a Rutgers Global advisor.",
+     "pages": [
+      26,
+      27,
+      29,
+      60
+     ],
+     "confidence": "medium",
+     "notes": "Handbook does not explicitly say 'ECE approval is not final', but the procedure states ECE is initial and SGS final. Unclear whether the 6 credits fits an ECE full-time exception (only exam-prep or final term) versus requiring RCL; also whether a pending transfer counts as 'completed all formal coursework' for RCL is not addressed. Also, transfer limits (e.g., 9 Rutgers credits first, up to 24 for PhD) not verifiable from the question."
+    },
+    "fact_checker": {
+     "id": "q001118",
+     "my_answer": "No, the transfer is not final: ECE gives only initial approval and the School of Graduate Studies gives final approval (p.27). For an RCL, first complete the ECE RCL Request Form with all required signatures and email it to the ECE Graduate Director for review. After the Director confirms, apply for RCL through Rutgers Global (p.60).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001118",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Bundles two unrelated sub-questions: whether the external-course transfer is final (Section 7) and the RCL request steps (Appendix G.3). The focus criterion allows at most two closely related parts, and these are not closely related.",
+      "The question's own framing ('hasn't acted yet') makes the answer 'No' easy to infer, which weakens the non-leading criterion for the transfer part.",
+      "The answer is accurate: Section 7 gives ECE initial approval and School of Graduate Studies final approval, and Appendix G.3 gives the two RCL steps."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the RCL-steps question and the RCL key points, and ask only the transfer-finality question. Suggested question: 'ECE's graduate program office has given initial approval to transfer the external courses I need to finish my coursework, but the School of Graduate Studies hasn't acted yet. Is that transfer final now?' Reference answer: 'No. ECE approval is only initial; the School of Graduate Studies gives final approval after ECE submits the transfer application.' Keep only key point 1 ('The transfer is not final; ECE approval is only initial and the School of Graduate Studies grants final approval.'). Relabel difficulty as 'easy' because the trimmed item is a single-passage lookup. The question_type stays 'scenario'.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Dropped the unrelated RCL sub-question and its two key points, evidence quotes and Appendix G.3 section, as the reviewer requested. The reviewer's suggested wording still said SGS 'hasn't acted yet', which gives away the answer. The question now simply says ECE approved the transfer and asks whether that is final or someone else must sign off. Removed the 'F-1' detail, which only mattered",
+   "at": "2026-12-13T23:47:44"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:48:07",
+   "version": {
+    "id": "q001118",
+    "question": "I'm a PhD student. The ECE Graduate Program Office just approved my Transfer of Credit Application for some courses from my previous master's program. Is that approval final, or does someone else still have to sign off?",
+    "answer": "It is not final. The ECE Graduate Program Office gives only initial approval. The application then goes to the School of Graduate Studies, which gives final approval.",
+    "key_points": [
+     "ECE Graduate Program Office approval is only initial, not final.",
+     "The School of Graduate Studies gives the final approval."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "Transfer Credit Approval",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001118",
+     "answer": "No, it is not final. The ECE Graduate Program Office's approval is only the initial approval; the Transfer of Credit Application is then sent to the Rutgers School of Graduate Studies (SGS), which gives the final approval. As a PhD student you can transfer up to 24 graduate credits from another institution (usually from your MS degree). Conditions: you must have completed 9 graduate credits at Rutgers with grades of B or higher, the transferred courses must be relevant to ECE with grades of B or above (B- not accepted), taken no more than six years before the request, and not be research, lab, independent study, or online courses, or short courses. The application must include official transcripts from both institutions and course syllabi (or instructor support letters if syllabi are unavailable).",
+     "pages": [
+      26,
+      27
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not state a timeline for SGS's decision. Separately, for PhD qualifying-exam prerequisites in some specializations (Computer Engineering, Electronic Devices), transferred credits cannot count toward the qualifying exam course requirement (pp. 49, 51), which may matter for the student."
+    },
+    "fact_checker": {
+     "id": "q001118",
+     "my_answer": "The approval is not final: the ECE Graduate Program Office gives only initial approval, and the application then goes to the School of Graduate Studies for final approval.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001118",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Labeled 'scenario', but it is a single-rule lookup (who gives initial vs. final approval for a transfer credit application). The personal framing adds no conditions that change the rule, so 'direct' fits better.",
+      "Value is modest: it checks one step in the transfer process and does not test any transfer limit, eligibility rule, or timing issue."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T23:48:07"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:49:25"
+  }
+ ],
+ "updated": "2026-12-13T23:49:25",
+ "reviews": {
+  "solver": {
+   "id": "q001118",
+   "answer": "No, it is not final. The ECE Graduate Program Office's approval is only the initial approval; the Transfer of Credit Application is then sent to the Rutgers School of Graduate Studies (SGS), which gives the final approval. As a PhD student you can transfer up to 24 graduate credits from another institution (usually from your MS degree). Conditions: you must have completed 9 graduate credits at Rutgers with grades of B or higher, the transferred courses must be relevant to ECE with grades of B or above (B- not accepted), taken no more than six years before the request, and not be research, lab, independent study, or online courses, or short courses. The application must include official transcripts from both institutions and course syllabi (or instructor support letters if syllabi are unavailable).",
+   "pages": [
+    26,
+    27
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not state a timeline for SGS's decision. Separately, for PhD qualifying-exam prerequisites in some specializations (Computer Engineering, Electronic Devices), transferred credits cannot count toward the qualifying exam course requirement (pp. 49, 51), which may matter for the student."
+  },
+  "fact_checker": {
+   "id": "q001118",
+   "my_answer": "The approval is not final: the ECE Graduate Program Office gives only initial approval, and the application then goes to the School of Graduate Studies for final approval.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001118",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Labeled 'scenario', but it is a single-rule lookup (who gives initial vs. final approval for a transfer credit application). The personal framing adds no conditions that change the rule, so 'direct' fits better.",
+    "Value is modest: it checks one step in the transfer process and does not test any transfer limit, eligibility rule, or timing issue."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Transfer of credit approval process",
+  "theme": "Who gives final approval of a PhD student's transfer of credit application.",
+  "tests": "The ECE Graduate Program Office gives only initial approval of a Transfer of Credit Application; the School of Graduate Studies gives final approval.",
+  "skill": "single fact lookup",
+  "text": "Transfer of credit approval process. Who gives final approval of a PhD student's transfer of credit application. Tests: The ECE Graduate Program Office gives only initial approval of a Transfer of Credit Application; the School of Graduate Studies gives final approval. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q001118",
+  "my_answer": "It is not final. The ECE Graduate Program Office gives initial approval, and the application then goes to the School of Graduate Studies for final approval (p.27).",
+  "pages": [
+   27
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

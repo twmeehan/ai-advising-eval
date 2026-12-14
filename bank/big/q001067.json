@@ -1,0 +1,467 @@
+{
+ "question": "I’m helping a non-thesis Software Engineering MS student plan the Socially Cognizant Robotics certificate. Their three approved core courses and five approved restricted electives, three of those from List B, total 24 credits. They want to keep all eight courses and finish with exactly 30 coursework credits, counting the robotics courses (3 credits each) as MS general electives. How many of the certificate's credits can't fit within the 30, and is any robotics course on the Software Engineering restricted elective lists?",
+ "answer": "Three credits. The 24-credit block leaves six credits of general electives. Those six credits hold two of the three required robotics courses (332:640, 332:590 and 332:595, 9 credits in total), so one 3-credit course falls outside the 30. None of the three robotics courses appears on Software Engineering restricted elective List A or List B.",
+ "key_points": [
+  "The fixed 24 credits leave six credits for general electives.",
+  "The robotics certificate requires all three courses, 9 credits in total.",
+  "Three certificate credits fall outside the 30-credit MS plan.",
+  "None of 332:640, 332:590 or 332:595 is on the Software Engineering restricted elective lists."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "• Non-thesis Option: For this program, candidates need to complete 30 credits of coursework",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "students\nmay choose general elective courses from any Rutgers graduate course, including those offered by\nother departments, provided they are relevant to electrical and computer engineering.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "those selecting the non-thesis option need to enroll in a minimum\nof 5 Restricted Elective courses, with a maximum of three (3) from List B of Restricted Elective courses.",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 41,
+   "quote": "RESTRICTED ELECTIVE COURSES: LIST A\n• 332:503 Programming Finance\n• 332:507 Security Engineering\n• 332:516 Cloud Computing and Big Data\n• 332:518 Mobile Embedded Systems and On-Device AI\n• 332:530 Introduction to Deep Learning\n• 332:534 Distributed Deep Learning",
+   "found_pages": [
+    41
+   ]
+  },
+  {
+   "page": 41,
+   "quote": "• 332:543 Communication Networks I\n• 332:544 Communication Networks II\n• 332:560 Computer Graphics\n• 322:561 Machine Vision\n• 332:565 Hardware and Systems Security\n• 332:571 Virtual Reality Technology\n• 332:579 Advanced Topics in Computer Engineering",
+   "found_pages": [
+    41
+   ]
+  },
+  {
+   "page": 41,
+   "quote": "RESTRICTED ELECTIVE COURSES: LIST B\n• 137:541 Enterprise Software Architecture (in-person section only)\n• 137:560 Fundamentals of Systems Engg. for Engg. Management (in-person section only)\n• 198:508 Formal Languages and Automata\n• 198:515 Programming Languages and Compilers I\n• 198:518 Operating Systems Design",
+   "found_pages": [
+    41
+   ]
+  },
+  {
+   "page": 41,
+   "quote": "• 198:519 Operating System Theory\n• 198:530 Principles of Artificial Intelligence\n• 198:543 Massive Data Storage and Retrieval\n• 198:544 Computer Security\n• 198:546 Computer System Security\n• 198:553 Design of Internet Services",
+   "found_pages": [
+    41
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "• Socially Cognizant Robotics: 9 credits (equivalent to 3 courses)",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 54,
+   "quote": "The coursework for the socially cognizant robotics certificate program is comprised of the following three-\ncourse sequence:\n• 332:640 Robotics and Society\n• 332:590 Socially Cognizant Robotics\n• 332:595 Design Methods in Socially Cognizant Robotics",
+   "found_pages": [
+    54
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "3.2",
+  "5",
+  "Appendix B.6",
+  "Appendix D.3"
+ ],
+ "topic": "Robotics certificate credit fit",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "academic advisor",
+ "id": "q001067",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Robotics certificate and Software Engineering MS planning",
+   "theme": "Checking whether a Software Engineering MS student can fit the full robotics sequence into general electives while keeping the specialization's restricted elective plan intact.",
+   "tests": "The robotics certificate requires the three prescribed courses. Software Engineering has track-specific restricted elective requirements, and the general MS policy allows relevant Rutgers graduate courses as general electives.",
+   "bank_sim": 0.7921
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Checking whether a Software Engineering MS student can fit the full robotics sequence into general electives while keepi",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:40:43",
+   "version": {
+    "id": "q001067",
+    "question": "I’m helping a non-thesis Software Engineering MS student plan the Socially Cognizant Robotics certificate. Their three approved core courses and five approved restricted electives, three of those from List B, total 24 credits. They want to keep all eight courses and finish the degree with exactly 30 coursework credits. Each robotics course is three credits. How many certificate credits would have to sit outside those 30, and could moving a robotics course into the restricted elective block make the full sequence fit without a substitution?",
+    "answer": "Three certificate credits would have to sit outside the 30-credit MS plan. The fixed 24-credit block leaves six credits for relevant Rutgers graduate courses as general electives, while the certificate requires all nine credits of its prescribed sequence. None of the three robotics courses appears on the Software Engineering restricted elective lists, so moving one into that block without a substitution cannot make the sequence fit.",
+    "key_points": [
+     "The fixed specialization courses leave six credits for general electives.",
+     "The robotics certificate requires all nine credits of its prescribed sequence.",
+     "Three certificate credits fall outside the 30-credit MS plan.",
+     "None of the three robotics courses is a listed Software Engineering restricted elective."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "• Non-thesis Option: For this program, candidates need to complete 30 credits of coursework",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "students\nmay choose general elective courses from any Rutgers graduate course, including those offered by\nother departments, provided they are relevant to electrical and computer engineering.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "those selecting the non-thesis option need to enroll in a minimum\nof 5 Restricted Elective courses, with a maximum of three (3) from List B of Restricted Elective courses.",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "RESTRICTED ELECTIVE COURSES: LIST A\n• 332:503 Programming Finance\n• 332:507 Security Engineering\n• 332:516 Cloud Computing and Big Data\n• 332:518 Mobile Embedded Systems and On-Device AI\n• 332:530 Introduction to Deep Learning\n• 332:534 Distributed Deep Learning",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "• 332:543 Communication Networks I\n• 332:544 Communication Networks II\n• 332:560 Computer Graphics\n• 322:561 Machine Vision\n• 332:565 Hardware and Systems Security\n• 332:571 Virtual Reality Technology\n• 332:579 Advanced Topics in Computer Engineering",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "RESTRICTED ELECTIVE COURSES: LIST B\n• 137:541 Enterprise Software Architecture (in-person section only)\n• 137:560 Fundamentals of Systems Engg. for Engg. Management (in-person section only)\n• 198:508 Formal Languages and Automata\n• 198:515 Programming Languages and Compilers I\n• 198:518 Operating Systems Design",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "• 198:519 Operating System Theory\n• 198:530 Principles of Artificial Intelligence\n• 198:543 Massive Data Storage and Retrieval\n• 198:544 Computer Security\n• 198:546 Computer System Security\n• 198:553 Design of Internet Services",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "• Socially Cognizant Robotics: 9 credits (equivalent to 3 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 54,
+      "quote": "The coursework for the socially cognizant robotics certificate program is comprised of the following three-\ncourse sequence:\n• 332:640 Robotics and Society\n• 332:590 Socially Cognizant Robotics\n• 332:595 Design Methods in Socially Cognizant Robotics",
+      "found_pages": [
+       54
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.2",
+     "5",
+     "Appendix B.6",
+     "Appendix D.3"
+    ],
+    "topic": "Robotics certificate credit fit",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "academic advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001067",
+     "answer": "One course, i.e. 3 credits, would have to sit outside the 30. The certificate needs all three robotics courses (332:640, 332:590, 332:595 = 9 credits). Your 8 courses use 24 credits, leaving only 6 credits (2 general electives) inside the 30, which can hold two robotics courses as general electives; the third (3 credits) falls outside, giving 33 total. Moving a robotics course into the restricted-elective block would not fix it: those courses are not on the Software Engineering restricted lists, so it would need a substitution petition to the Graduate Program Office, and it would displace one of the five approved restricted courses you want to keep, so the total would still exceed 30 unless you drop a course.",
+     "pages": [
+      10,
+      11,
+      25,
+      40,
+      41,
+      54
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't explicitly say whether certificate courses may double-count toward the MS (it says certificates can be pursued alongside degrees). It's assumed the robotics courses count as general electives (any relevant Rutgers graduate course). Assumes the 8 courses are 24 credits and the remaining 6 credits are general electives. Certificate eligibility: open to current Rutgers grad students."
+    },
+    "fact_checker": {
+     "id": "q001067",
+     "my_answer": "If all three robotics courses are used as MS general electives, only two fit in the six general-elective credits left after the 24-credit block, so three certificate credits fall outside the 30. None of 332:590, 332:595 or 332:640 is on the Software Engineering restricted elective lists A or B, so without a substitution none can go in that block.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer treats it as settled that certificate courses can also count toward the MS. The handbook only says students 'can pursue these certificates alongside their degree programs' (p.25). It never says certificate credits may count toward MS coursework. If they cannot, all nine certificate credits sit outside the 30, not three. The blind solver flagged the same gap."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not address double-counting of certificate courses toward the MS, so the number '3' depends on an assumption the handbook does not state.",
+      "Even with an approved substitution, moving a robotics course into the restricted block would not make the sequence fit while all eight current courses are kept: 8 + 3 = 11 courses, which is more than the 10 that 30 credits allow. Saying 'without a substitution' is the reason it fails is slightly misleading."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the question so double-counting is an explicit premise rather than an unstated assumption. For example: 'If the robotics courses are taken as MS general electives (any relevant Rutgers graduate course), how many of the certificate's credits cannot fit within the 30, and is any robotics course on the Software Engineering restricted elective lists?' Change the answer to: 'Three credits. The 24-credit block leaves six general-elective credits, which hold two of the three required robotics courses (9 credits total). None of 332:590, 332:595 or 332:640 appears on the Software Engineering restricted elective lists, so none can count in that block without an approved substitution.' Drop the claim that a substitution is what blocks the fit. Keep the key points but reword key point 4 accordingly."
+    },
+    "quality": {
+     "id": "q001067",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "Two linked questions (credits outside the 30, and whether moving a robotics course fits) are closely related, so this is within the limit. Reference answer is concise.",
+      "Assumes the robotics courses can count as general electives within the 6 leftover credits. This is consistent with Section 3.2 but is not stated in the item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The question now states as an explicit premise that the robotics courses count as MS general electives, so the answer no longer relies on an unstated double-counting assumption. The second sub-question now asks only whether any robotics course is on the Software Engineering restricted lists. Removed the misleading claim that the lack of a substitution is what blocks the fit. Reworded key ",
+   "at": "2026-12-13T23:41:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:44:33",
+   "version": {
+    "id": "q001067",
+    "question": "I’m helping a non-thesis Software Engineering MS student plan the Socially Cognizant Robotics certificate. Their three approved core courses and five approved restricted electives, three of those from List B, total 24 credits. They want to keep all eight courses and finish with exactly 30 coursework credits, counting the robotics courses (3 credits each) as MS general electives. How many of the certificate's credits can't fit within the 30, and is any robotics course on the Software Engineering restricted elective lists?",
+    "answer": "Three credits. The 24-credit block leaves six credits of general electives. Those six credits hold two of the three required robotics courses (332:640, 332:590 and 332:595, 9 credits in total), so one 3-credit course falls outside the 30. None of the three robotics courses appears on Software Engineering restricted elective List A or List B.",
+    "key_points": [
+     "The fixed 24 credits leave six credits for general electives.",
+     "The robotics certificate requires all three courses, 9 credits in total.",
+     "Three certificate credits fall outside the 30-credit MS plan.",
+     "None of 332:640, 332:590 or 332:595 is on the Software Engineering restricted elective lists."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "• Non-thesis Option: For this program, candidates need to complete 30 credits of coursework",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "students\nmay choose general elective courses from any Rutgers graduate course, including those offered by\nother departments, provided they are relevant to electrical and computer engineering.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "those selecting the non-thesis option need to enroll in a minimum\nof 5 Restricted Elective courses, with a maximum of three (3) from List B of Restricted Elective courses.",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "RESTRICTED ELECTIVE COURSES: LIST A\n• 332:503 Programming Finance\n• 332:507 Security Engineering\n• 332:516 Cloud Computing and Big Data\n• 332:518 Mobile Embedded Systems and On-Device AI\n• 332:530 Introduction to Deep Learning\n• 332:534 Distributed Deep Learning",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "• 332:543 Communication Networks I\n• 332:544 Communication Networks II\n• 332:560 Computer Graphics\n• 322:561 Machine Vision\n• 332:565 Hardware and Systems Security\n• 332:571 Virtual Reality Technology\n• 332:579 Advanced Topics in Computer Engineering",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "RESTRICTED ELECTIVE COURSES: LIST B\n• 137:541 Enterprise Software Architecture (in-person section only)\n• 137:560 Fundamentals of Systems Engg. for Engg. Management (in-person section only)\n• 198:508 Formal Languages and Automata\n• 198:515 Programming Languages and Compilers I\n• 198:518 Operating Systems Design",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 41,
+      "quote": "• 198:519 Operating System Theory\n• 198:530 Principles of Artificial Intelligence\n• 198:543 Massive Data Storage and Retrieval\n• 198:544 Computer Security\n• 198:546 Computer System Security\n• 198:553 Design of Internet Services",
+      "found_pages": [
+       41
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "• Socially Cognizant Robotics: 9 credits (equivalent to 3 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 54,
+      "quote": "The coursework for the socially cognizant robotics certificate program is comprised of the following three-\ncourse sequence:\n• 332:640 Robotics and Society\n• 332:590 Socially Cognizant Robotics\n• 332:595 Design Methods in Socially Cognizant Robotics",
+      "found_pages": [
+       54
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.2",
+     "5",
+     "Appendix B.6",
+     "Appendix D.3"
+    ],
+    "topic": "Robotics certificate credit fit",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "academic advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001067",
+     "answer": "3 credits (one course) cannot fit. The certificate needs 9 credits (3 courses), but only 6 credits remain in the 30 after the 24 credits of core and restricted-elective courses (3 core and 5 restricted electives, with no more than 3 from List B, as required for non-thesis Software Engineering). If two robotics courses count as general electives, the third adds 3 credits beyond 30. No robotics course (332:590, 332:595, 332:640) appears on the Software Engineering core or restricted elective lists (Lists A and B). They appear as restricted electives for Machine Learning, so they can only count as general electives here.",
+     "pages": [
+      10,
+      11,
+      25,
+      40,
+      41,
+      54
+     ],
+     "confidence": "high",
+     "notes": "This assumes the 30-credit total is exactly coursework with no additional credits. The handbook says certificates can be pursued alongside a degree but does not explicitly say whether certificate courses may exceed the 30 degree credits. Course title wording differs between pages (\"for\" vs \"in\" Socially Cognizant Robotics), and this does not affect the answer."
+    },
+    "fact_checker": {
+     "id": "q001067",
+     "my_answer": "Three credits (one robotics course) cannot fit: 24 credits of core and restricted electives leave 6 credits of general electives within the 30, and the certificate needs 9 credits. None of 332:640, 332:590 or 332:595 is on Software Engineering restricted elective List A or List B.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001067",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The question packs two parts (the credit overflow and the list-membership check). Both are closely related and within the limit, but the setup is somewhat contrived for a real student.",
+      "The answer relies on the non-thesis rule of 30 coursework credits (Sections 3.1/3.2) and the List B cap (Appendix B.6). These are correctly applied, and the arithmetic (24 + 6 = 30; 9 - 6 = 3) checks out.",
+      "The 'hard' label is generous. The computation is simple once the handbook rules are identified."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:44:33"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:47:48"
+  }
+ ],
+ "updated": "2026-12-13T23:47:48",
+ "reviews": {
+  "solver": {
+   "id": "q001067",
+   "answer": "3 credits (one course) cannot fit. The certificate needs 9 credits (3 courses), but only 6 credits remain in the 30 after the 24 credits of core and restricted-elective courses (3 core and 5 restricted electives, with no more than 3 from List B, as required for non-thesis Software Engineering). If two robotics courses count as general electives, the third adds 3 credits beyond 30. No robotics course (332:590, 332:595, 332:640) appears on the Software Engineering core or restricted elective lists (Lists A and B). They appear as restricted electives for Machine Learning, so they can only count as general electives here.",
+   "pages": [
+    10,
+    11,
+    25,
+    40,
+    41,
+    54
+   ],
+   "confidence": "high",
+   "notes": "This assumes the 30-credit total is exactly coursework with no additional credits. The handbook says certificates can be pursued alongside a degree but does not explicitly say whether certificate courses may exceed the 30 degree credits. Course title wording differs between pages (\"for\" vs \"in\" Socially Cognizant Robotics), and this does not affect the answer."
+  },
+  "fact_checker": {
+   "id": "q001067",
+   "my_answer": "Three credits (one robotics course) cannot fit: 24 credits of core and restricted electives leave 6 credits of general electives within the 30, and the certificate needs 9 credits. None of 332:640, 332:590 or 332:595 is on Software Engineering restricted elective List A or List B.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001067",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "The question packs two parts (the credit overflow and the list-membership check). Both are closely related and within the limit, but the setup is somewhat contrived for a real student.",
+    "The answer relies on the non-thesis rule of 30 coursework credits (Sections 3.1/3.2) and the List B cap (Appendix B.6). These are correctly applied, and the arithmetic (24 + 6 = 30; 9 - 6 = 3) checks out.",
+    "The 'hard' label is generous. The computation is simple once the handbook rules are identified."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Certificate credits vs MS plan; Software Engineering electives",
+  "theme": "Computing how many Socially Cognizant Robotics certificate credits exceed a 30-credit non-thesis SE MS plan and whether robotics courses are SE restricted electives.",
+  "tests": "Non-thesis MS requires 30 credits; SE plan has 3 core and 5 restricted electives (max 3 from List B) totaling 24 credits, leaving 6 general elective credits; Socially Cognizant Robotics certificate requires 9 credits (332:640, 332:590, 332:595, all required); general electives can be any relevant graduate course; none of the robotics courses is on SE restricted elective List A or B.",
+  "skill": "count credits and combine rules",
+  "text": "Certificate credits vs MS plan; Software Engineering electives. Computing how many Socially Cognizant Robotics certificate credits exceed a 30-credit non-thesis SE MS plan and whether robotics courses are SE restricted electives. Tests: Non-thesis MS requires 30 credits; SE plan has 3 core and 5 restricted electives (max 3 from List B) totaling 24 credits, leaving 6 general elective credits; Socially Cognizant Robotics certificate requires 9 credits (332:640, 332:590, 332:595, all required); general electives can be any relevant graduate course; none of the robotics courses is on SE restricted elective List A or B. Skill: count credits and combine rules."
+ },
+ "audit": {
+  "id": "q001067",
+  "my_answer": "3 credits. Three core courses plus five restricted electives make 8 courses and 24 credits. That leaves 6 credits, or two 3-credit general electives, inside the 30-credit non-thesis total. The Socially Cognizant Robotics certificate requires all three of 332:640, 332:590 and 332:595, which is 9 credits. Two of them fit as general electives and one 3-credit course falls outside the 30. None of the three robotics courses appears on Software Engineering restricted elective List A or List B. They appear only on the Machine Learning MS restricted list.",
+  "pages": [
+   11,
+   25,
+   40,
+   41,
+   54
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

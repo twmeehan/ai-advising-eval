@@ -1,0 +1,187 @@
+{
+ "question": "I passed my PhD qualifying exam this spring and finally secured a dissertation advisor a month before the end of my third year. We haven't started pursuing a unique dissertation topic, and I have no tangible research advances to show. Can the Academic Standing Committee still review me for possible dismissal at the end of the year, even though I now have an advisor?",
+ "answer": "Yes. Reaching the end of year three without substantial research progress triggers a review for possible dismissal. The progress standard requires an advisor, active pursuit of a unique dissertation topic, and tangible research advances, so the late appointment alone leaves you short of that standard.",
+ "key_points": [
+  "Lack of substantial research progress at the end of year three triggers committee review for possible dismissal.",
+  "Securing an advisor meets the advisor component of the progress standard.",
+  "The student also needs to actively pursue a unique dissertation topic.",
+  "The student also needs to show tangible research advances."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Situations Requiring a Committee Review for Possible Dismissal",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "• PhD students reaching the end of their third year without demonstrating substantial research progress.\nTo be deemed as making progress, students should have a research advisor, be actively pursuing a\nunique dissertation topic, and show tangible advancements in their research.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4"
+ ],
+ "topic": "Third-year dismissal review",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "third-year PhD student",
+ "id": "q000900",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Academic standing after a late advisor appointment",
+   "theme": "A PhD student secures an advisor shortly before the end of year three but has yet to develop a unique dissertation topic or show tangible research progress.",
+   "tests": "Substantial research progress at the end of year three is a separate basis for possible dismissal review. The progress criteria include an advisor, active pursuit of a unique topic, and tangible research advances.",
+   "bank_sim": 0.8144
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student secures an advisor shortly before the end of year three but has yet to develop a unique dissertation topic",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T19:29:25",
+   "version": {
+    "id": "q000900",
+    "question": "I passed my PhD qualifying exam this spring and finally secured a dissertation advisor a month before the end of my third year. We haven't started pursuing a unique dissertation topic, and I have no tangible research advances to show. Can the Academic Standing Committee still review me for possible dismissal at the end of the year, even though I now have an advisor?",
+    "answer": "Yes. Reaching the end of year three without substantial research progress triggers a review for possible dismissal. The progress standard requires an advisor, active pursuit of a unique dissertation topic, and tangible research advances, so the late appointment alone leaves you short of that standard.",
+    "key_points": [
+     "Lack of substantial research progress at the end of year three triggers committee review for possible dismissal.",
+     "Securing an advisor meets the advisor component of the progress standard.",
+     "The student also needs to actively pursue a unique dissertation topic.",
+     "The student also needs to show tangible research advances."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Situations Requiring a Committee Review for Possible Dismissal",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• PhD students reaching the end of their third year without demonstrating substantial research progress.\nTo be deemed as making progress, students should have a research advisor, be actively pursuing a\nunique dissertation topic, and show tangible advancements in their research.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4"
+    ],
+    "topic": "Third-year dismissal review",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "third-year PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000900",
+     "answer": "Yes, it can. The handbook lists 'PhD students reaching the end of their third year without demonstrating substantial research progress' as a situation requiring committee review for possible dismissal. Progress is defined as having a research advisor, actively pursuing a unique dissertation topic, and showing tangible research advances. Having an advisor satisfies only one of the three criteria. Review is not automatic dismissal. The committee decides, and you can appeal in writing.",
+     "pages": [
+      29,
+      27,
+      28,
+      30
+     ],
+     "confidence": "medium",
+     "notes": "Tension: the Academic Standing section (p.27-28) describes the third-year progress evaluation as applying to students without dissertation advisors. It says that once students have passed the qualifier and identified an advisor, progress is monitored by the advisor and committees. Section 8.4 (p.29) states the broader three-part definition that includes having an advisor. The 8.4 definition supports a review here. The question also says 'passed this spring,' so some of the third-year situation is unusual, but no rule addresses that."
+    },
+    "fact_checker": {
+     "id": "q000900",
+     "my_answer": "The handbook is inconsistent on this. Section 8.4 (p.29) defines progress as advisor plus active unique topic plus tangible advances, which supports a review. Section 8 (pp.27-28) applies the third-year evaluation to students without advisors, allows dismissal only if they 'neither' progress 'nor' find an advisor, and says that once a student has passed the qualifier and has an advisor, progress is monitored by the advisor and committees.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The unqualified 'Yes' and the claim that the late appointment 'leaves you short of that standard' ignore p.27-28. That passage limits the third-year progress evaluation to 'students without dissertation advisors'. It allows dismissal only if they 'neither demonstrate satisfactory research progress ... nor find a dissertation advisor'. It also states that once students have passed the qualifier and identified an advisor, their progress is monitored by the advisor and the Proposal/Dissertation Committees. This student has passed and found an advisor."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook directly conflicts between Section 8 (pp.27-28) and Section 8.4 (p.29) on whether a post-qualifying student who found an advisor late is subject to the third-year progress review. The question turns entirely on this conflict."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000900",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "'Even though I now have an advisor' hints at the answer, but the question is still a genuine yes/no.",
+      "The reference correctly reflects the Section 8.4 progress standard and its three components."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The unqualified 'Yes' and the claim that the late appointment 'leaves you short of that standard' ignore p.27-28. That passage limits the third-year progress evaluation to 'students without dissertation advisors'. It allows dismissal only if they 'neither demonstrate satisfactory research progress ... nor find a dissertation advisor'. It also states that once students have passed the qualifier a",
+   "at": "2026-12-13T19:29:25"
+  }
+ ],
+ "updated": "2026-12-13T19:29:25",
+ "reviews": {
+  "solver": {
+   "id": "q000900",
+   "answer": "Yes, it can. The handbook lists 'PhD students reaching the end of their third year without demonstrating substantial research progress' as a situation requiring committee review for possible dismissal. Progress is defined as having a research advisor, actively pursuing a unique dissertation topic, and showing tangible research advances. Having an advisor satisfies only one of the three criteria. Review is not automatic dismissal. The committee decides, and you can appeal in writing.",
+   "pages": [
+    29,
+    27,
+    28,
+    30
+   ],
+   "confidence": "medium",
+   "notes": "Tension: the Academic Standing section (p.27-28) describes the third-year progress evaluation as applying to students without dissertation advisors. It says that once students have passed the qualifier and identified an advisor, progress is monitored by the advisor and committees. Section 8.4 (p.29) states the broader three-part definition that includes having an advisor. The 8.4 definition supports a review here. The question also says 'passed this spring,' so some of the third-year situation is unusual, but no rule addresses that."
+  },
+  "fact_checker": {
+   "id": "q000900",
+   "my_answer": "The handbook is inconsistent on this. Section 8.4 (p.29) defines progress as advisor plus active unique topic plus tangible advances, which supports a review. Section 8 (pp.27-28) applies the third-year evaluation to students without advisors, allows dismissal only if they 'neither' progress 'nor' find an advisor, and says that once a student has passed the qualifier and has an advisor, progress is monitored by the advisor and committees.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The unqualified 'Yes' and the claim that the late appointment 'leaves you short of that standard' ignore p.27-28. That passage limits the third-year progress evaluation to 'students without dissertation advisors'. It allows dismissal only if they 'neither demonstrate satisfactory research progress ... nor find a dissertation advisor'. It also states that once students have passed the qualifier and identified an advisor, their progress is monitored by the advisor and the Proposal/Dissertation Committees. This student has passed and found an advisor."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The handbook directly conflicts between Section 8 (pp.27-28) and Section 8.4 (p.29) on whether a post-qualifying student who found an advisor late is subject to the third-year progress review. The question turns entirely on this conflict."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000900",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "'Even though I now have an advisor' hints at the answer, but the question is still a genuine yes/no.",
+    "The reference correctly reflects the Section 8.4 progress standard and its three components."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

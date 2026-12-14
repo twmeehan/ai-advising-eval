@@ -1,0 +1,212 @@
+{
+ "question": "I'm a first-year thesis-track MS student on a nine-month TA appointment. My first-semester review went well: my grades were satisfactory, and I'd already secured a research advisor. A labmate said passing that review unlocks health insurance for the rest of my current appointment. Is that true?",
+ "answer": "No. Your academic progress and securing an advisor satisfy the stated first-semester expectations for a thesis-track TA. Health insurance eligibility depends on the appointment lasting at least 10 months, so the favorable review does not make your nine-month appointment eligible.",
+ "key_points": [
+  "A satisfactory first-semester review does not confer health insurance eligibility.",
+  "TA health insurance benefits require an appointment of at least 10 months."
+ ],
+ "evidence": [
+  {
+   "page": 31,
+   "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester. They are\nexpected to demonstrate satisfactory academic progress.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "Furthermore, if they are pursuing the MS with a\nthesis option or a PhD, they should have secured a research advisor by the end of their first semester.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "TAs receive a monthly stipend,\ntuition remission, fee remission, and for those on appointments of 10 months or more, health insurance\nbenefits.",
+   "found_pages": [
+    30
+   ]
+  }
+ ],
+ "sections": [
+  "10",
+  "11"
+ ],
+ "topic": "TA review and insurance",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "thesis-track MS teaching assistant",
+ "id": "q000983",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "TA review and health insurance eligibility",
+   "theme": "A new TA on a nine-month appointment assumes that a satisfactory first-semester review makes the current appointment eligible for the health insurance benefit.",
+   "tests": "The first-semester review evaluates satisfactory academic progress and, where applicable, securing a research advisor. TA health insurance eligibility applies to appointments lasting at least ten months.",
+   "bank_sim": 0.8209
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A new TA on a nine-month appointment assumes that a satisfactory first-semester review makes the current appointment eli",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:33:09",
+   "version": {
+    "id": "q000983",
+    "question": "I'm a first-year thesis-track MS student on a nine-month TA appointment. My first-semester review went well: my grades were satisfactory, and I'd already secured a research advisor. A labmate said passing that review unlocks health insurance for the rest of my current appointment. Is that true?",
+    "answer": "No. Your academic progress and securing an advisor satisfy the stated first-semester expectations for a thesis-track TA. Health insurance eligibility depends on the appointment lasting at least 10 months, so the favorable review does not make your nine-month appointment eligible.",
+    "key_points": [
+     "A satisfactory first-semester review does not confer health insurance eligibility.",
+     "TA health insurance benefits require an appointment of at least 10 months."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester. They are\nexpected to demonstrate satisfactory academic progress.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Furthermore, if they are pursuing the MS with a\nthesis option or a PhD, they should have secured a research advisor by the end of their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "TAs receive a monthly stipend,\ntuition remission, fee remission, and for those on appointments of 10 months or more, health insurance\nbenefits.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "11"
+    ],
+    "topic": "TA review and insurance",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "thesis-track MS teaching assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000983",
+     "answer": "No. The handbook gives health insurance only to TAs and GAs on appointments of 10 months or more. Your nine-month appointment doesn't qualify, and passing the first-semester review does not change that. The review only bears on reappointment and on satisfactory progress. For details on benefits, contact the Department Administrator.",
+     "pages": [
+      30,
+      31
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't mention the review unlocking any benefits. It only says reappointment depends on performance criteria."
+    },
+    "fact_checker": {
+     "id": "q000983",
+     "my_answer": "No. TA health insurance applies only to appointments of 10 months or more (p.30), and the first-semester review (p.31) doesn't change that, so a nine-month appointment stays ineligible.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000983",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer is correct and tests a useful misconception. Value is moderate because the rule is a single threshold check."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:33:09"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000983",
+   "answer": "No. The handbook gives health insurance only to TAs and GAs on appointments of 10 months or more. Your nine-month appointment doesn't qualify, and passing the first-semester review does not change that. The review only bears on reappointment and on satisfactory progress. For details on benefits, contact the Department Administrator.",
+   "pages": [
+    30,
+    31
+   ],
+   "confidence": "high",
+   "notes": "The handbook doesn't mention the review unlocking any benefits. It only says reappointment depends on performance criteria."
+  },
+  "fact_checker": {
+   "id": "q000983",
+   "my_answer": "No. TA health insurance applies only to appointments of 10 months or more (p.30), and the first-semester review (p.31) doesn't change that, so a nine-month appointment stays ineligible.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000983",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer is correct and tests a useful misconception. Value is moderate because the rule is a single threshold check."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "TA/Fellow first-semester review and health insurance",
+  "theme": "Whether passing the first-semester TA review confers health insurance, versus the appointment length requirement.",
+  "tests": "First-semester review expects satisfactory academic progress and, for thesis MS/PhD, a research advisor by end of first semester; TA health insurance requires appointments of 10 months or more; nine-month appointment is ineligible.",
+  "skill": "apply a rule to a case, reject a false premise",
+  "text": "TA/Fellow first-semester review and health insurance. Whether passing the first-semester TA review confers health insurance, versus the appointment length requirement. Tests: First-semester review expects satisfactory academic progress and, for thesis MS/PhD, a research advisor by end of first semester; TA health insurance requires appointments of 10 months or more; nine-month appointment is ineligible. Skill: apply a rule to a case, reject a false premise."
+ },
+ "audit": {
+  "id": "q000983",
+  "my_answer": "No. Satisfactory grades and securing an advisor meet the first-semester review expectations for a thesis-track TA. However, TA health insurance applies only to appointments of 10 months or more, so a nine-month appointment does not qualify, whatever the review outcome.",
+  "pages": [
+   30,
+   31
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

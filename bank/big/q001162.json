@@ -1,0 +1,294 @@
+{
+ "question": "I have a 3.9 PhD GPA, I’m not on academic probation, and I just failed my second and final qualifying exam attempt. My labmate thinks the program can only recommend dismissal if I’m already on academic probation. Can the two failures alone lead to a dismissal recommendation, and whom should I contact first if I think the exam result was wrong?",
+ "answer": "Yes. Failing both qualifying exam attempts may lead to a dismissal recommendation. The handbook sets no probation precondition, so your 3.9 GPA and lack of probation do not prevent it. To contest the result, first approach the ECE Graduate Director.",
+ "key_points": [
+  "Two qualifying exam failures can lead to a dismissal recommendation.",
+  "A strong GPA or the absence of prior probation does not prevent that recommendation.",
+  "The first contact for disputing the exam result is the ECE Graduate Director."
+ ],
+ "evidence": [
+  {
+   "page": 20,
+   "quote": "Students have a maximum of two attempts for\nthis exam. If a second try becomes essential, it needs to be within a year of the first. Failing both attempts\nmay lead to a recommendation for the student’s dismissal from the PhD program.",
+   "found_pages": [
+    20
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "Students who have concerns regarding the final decision of the PhD Qualifying Examination should\nfirst approach the ECE Graduate Director.",
+   "found_pages": [
+    30
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "9"
+ ],
+ "topic": "Qualifying failure and dismissal",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "pre-qualifying PhD student",
+ "id": "q001162",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "Academic standing and a second PhD qualifying failure",
+   "theme": "A PhD student with a strong GPA who fails the qualifying exam on the second attempt wants to distinguish the academic outcome from the procedure for challenging the exam decision.",
+   "tests": "The attempt cap, possible dismissal recommendation after two failures, and the initial route for contesting a qualifying exam decision.",
+   "bank_sim": 0.8057
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student with a strong GPA who fails the qualifying exam on the second attempt wants to distinguish the academic ou",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:42:58",
+   "version": {
+    "id": "q001162",
+    "question": "I have a 3.9 PhD GPA and just got a fail on my second qualifying exam. My labmate thinks the program can only recommend dismissal if I’m already on academic probation. Can the two failures alone lead to a dismissal recommendation, and whom should I contact first if I think the exam result was wrong?",
+    "answer": "Yes. Two failures may lead to a dismissal recommendation even with a 3.9 GPA and no prior probation. To contest the exam result, first approach the ECE Graduate Director. If the issue remains unresolved, you may appeal in writing to the Graduate Academic Standing Committee.",
+    "key_points": [
+     "Two qualifying exam failures can lead to a dismissal recommendation.",
+     "A strong GPA or the absence of prior probation does not prevent that recommendation.",
+     "The first contact for disputing the exam result is the ECE Graduate Director.",
+     "An unresolved exam dispute may be appealed in writing to the Graduate Academic Standing Committee."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "Students have a maximum of two attempts for\nthis exam. If a second try becomes essential, it needs to be within a year of the first. Failing both attempts\nmay lead to a recommendation for the student’s dismissal from the PhD program.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "Students who have concerns regarding the final decision of the PhD Qualifying Examination should\nfirst approach the ECE Graduate Director. If a resolution is not reached, they have the option to submit a\nwritten appeal to the Graduate Academic Standing Committee for a comprehensive review.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "8.4",
+     "9"
+    ],
+    "topic": "Qualifying failure and GPA",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001162",
+     "answer": "Yes, the two failures alone can lead to a recommendation for dismissal. Students get a maximum of two attempts at the qualifying exam, and failing both may lead to a recommendation for dismissal from the PhD program, regardless of GPA or probation status. If you think the result was wrong, first approach the ECE Graduate Director. If unresolved, submit a written appeal to the Graduate Academic Standing Committee. A dismissal recommendation can itself be appealed in writing to that committee, and process-fairness appeals go to the SGS Dean.",
+     "pages": [
+      20,
+      30
+     ],
+     "confidence": "high",
+     "notes": "Section 8.4 lists committee review triggers that do not include two failed qualifying exams, but Section 4.2.1 says failing both attempts may lead to a dismissal recommendation. Not strictly inconsistent, but the labmate's probation-first reading has no support."
+    },
+    "fact_checker": {
+     "id": "q001162",
+     "my_answer": "Yes. Failing both qualifying exam attempts may lead to a dismissal recommendation regardless of GPA or probation status. To contest the result, first approach the ECE Graduate Director, then appeal in writing to the Graduate Academic Standing Committee if unresolved.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 8.4 (p.29) does not list two failed qualifying exams among its committee-review triggers. Section 4.2.1 (p.20) independently provides for the dismissal recommendation, so this is an omission rather than a contradiction. The p.29 GPA quote is only marginally relevant evidence."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001162",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question never says the student is not on academic probation, but the reference answer relies on 'no prior probation' as a premise and makes it a key point.",
+      "The question does not say the failed exam was the second attempt, so the two-failure premise is implied rather than stated."
+     ],
+     "verdict": "revise",
+     "fix": "Add to the question that this was the second (final) attempt and that the student is not currently on academic probation, then keep the reference answer as written. Remove 'or the absence of prior probation' from key point 2 if the premise is not added.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added the missing premises to the question: this was the second (final) attempt, and the student is not on academic probation. Trimmed the answer and key points to what is asked, which is whom to contact first, so the written-appeal key point was removed. Removed the irrelevant GPA-probation evidence quote.",
+   "at": "2026-12-13T23:44:25"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:46:46",
+   "version": {
+    "id": "q001162",
+    "question": "I have a 3.9 PhD GPA, I’m not on academic probation, and I just failed my second and final qualifying exam attempt. My labmate thinks the program can only recommend dismissal if I’m already on academic probation. Can the two failures alone lead to a dismissal recommendation, and whom should I contact first if I think the exam result was wrong?",
+    "answer": "Yes. Failing both qualifying exam attempts may lead to a dismissal recommendation. The handbook sets no probation precondition, so your 3.9 GPA and lack of probation do not prevent it. To contest the result, first approach the ECE Graduate Director.",
+    "key_points": [
+     "Two qualifying exam failures can lead to a dismissal recommendation.",
+     "A strong GPA or the absence of prior probation does not prevent that recommendation.",
+     "The first contact for disputing the exam result is the ECE Graduate Director."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "Students have a maximum of two attempts for\nthis exam. If a second try becomes essential, it needs to be within a year of the first. Failing both attempts\nmay lead to a recommendation for the student’s dismissal from the PhD program.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "Students who have concerns regarding the final decision of the PhD Qualifying Examination should\nfirst approach the ECE Graduate Director.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "9"
+    ],
+    "topic": "Qualifying failure and dismissal",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001162",
+     "answer": "Yes, the two failures alone can lead to a dismissal recommendation. Failing both qualifying attempts may lead to a recommendation for dismissal from the PhD program, and this does not depend on probation status or GPA. If you think the result was wrong, approach the ECE Graduate Director first. If that does not resolve it, submit a written appeal to the Graduate Academic Standing Committee. Decisions of the committee can be further appealed to the SGS Dean if the process was unfair. An appeal of a dismissal recommendation itself is made in writing to the Graduate Academic Standing Committee.",
+     "pages": [
+      20,
+      30
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'may lead to', so dismissal is discretionary, not automatic."
+    },
+    "fact_checker": {
+     "id": "q001162",
+     "my_answer": "Yes; failing both qualifying exam attempts may lead to a dismissal recommendation (p.20) with no probation precondition, and concerns about the exam decision go first to the ECE Graduate Director (p.30).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001162",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The 3.9 GPA and no-probation details are distractors, which is appropriate. The question has two closely related parts, which is within the limit."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:46:46"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001162",
+   "answer": "Yes, the two failures alone can lead to a dismissal recommendation. Failing both qualifying attempts may lead to a recommendation for dismissal from the PhD program, and this does not depend on probation status or GPA. If you think the result was wrong, approach the ECE Graduate Director first. If that does not resolve it, submit a written appeal to the Graduate Academic Standing Committee. Decisions of the committee can be further appealed to the SGS Dean if the process was unfair. An appeal of a dismissal recommendation itself is made in writing to the Graduate Academic Standing Committee.",
+   "pages": [
+    20,
+    30
+   ],
+   "confidence": "high",
+   "notes": "The handbook says 'may lead to', so dismissal is discretionary, not automatic."
+  },
+  "fact_checker": {
+   "id": "q001162",
+   "my_answer": "Yes; failing both qualifying exam attempts may lead to a dismissal recommendation (p.20) with no probation precondition, and concerns about the exam decision go first to the ECE Graduate Director (p.30).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001162",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The 3.9 GPA and no-probation details are distractors, which is appropriate. The question has two closely related parts, which is within the limit."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam outcomes and appeals",
+  "theme": "Whether two failed PhD qualifying exam attempts alone can lead to a dismissal recommendation, and who to contact first to contest the result.",
+  "tests": "Maximum of two qualifying exam attempts; failing both may lead to a recommendation for dismissal from the PhD program, with no academic probation or GPA precondition; concerns about the final qualifying exam decision go first to the ECE Graduate Director.",
+  "skill": "apply a rule to a case, combine two rules",
+  "text": "PhD qualifying exam outcomes and appeals. Whether two failed PhD qualifying exam attempts alone can lead to a dismissal recommendation, and who to contact first to contest the result. Tests: Maximum of two qualifying exam attempts; failing both may lead to a recommendation for dismissal from the PhD program, with no academic probation or GPA precondition; concerns about the final qualifying exam decision go first to the ECE Graduate Director. Skill: apply a rule to a case, combine two rules."
+ },
+ "audit": {
+  "id": "q001162",
+  "my_answer": "Yes. The handbook says failing both qualifying-exam attempts 'may lead to a recommendation for the student's dismissal from the PhD program' (p.20). It sets no condition that the student must already be on probation, so a 3.9 GPA and no probation history do not rule it out. To dispute the exam result, first approach the ECE Graduate Director. If that does not resolve it, the next step is a written appeal to the Graduate Academic Standing Committee (p.30).",
+  "pages": [
+   20,
+   30
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

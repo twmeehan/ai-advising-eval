@@ -1,0 +1,221 @@
+{
+ "question": "I returned to the Software Engineering MS this year. I've completed two 3-credit Rutgers graduate cores with a B and a B+, plus 3 undergraduate credits of 332:351 with an A because my transcript was missing Programming Methodology II. The director approved my enrollment in 332:351 solely for remediation. How many more Rutgers graduate credits at B or better do I need before my external transfer request can be considered?",
+ "answer": "You need 3 more Rutgers graduate credits with grades of B or higher. Your two graduate cores supply 6 of the 9 required credits, and approval to enroll in undergraduate 332:351 for remediation leaves it outside that graduate-credit total.",
+ "key_points": [
+  "The student needs 3 more Rutgers graduate credits with grades of B or higher.",
+  "Undergraduate 332:351 taken with remediation-only enrollment approval does not count toward the transfer threshold."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II\nEnrollment in these courses requires the graduate director’s approval.",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Typically, graduate credit is not awarded for undergraduate courses unless the student is part of the BS/MS\nProgram or has obtained explicit prior approval from the ECE Graduate Program Office.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "7",
+  "12.5",
+  "Appendix B.6"
+ ],
+ "topic": "Remedial credits and transfers",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "returning Software Engineering MS student",
+ "id": "q000948",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:23",
+ "source": {
+  "idea": {
+   "category": "Software Engineering remediation and transfer processing",
+   "theme": "A returning Software Engineering MS student wants to use two graduate cores and an approved programming remedial course to unlock a transfer request.",
+   "tests": "Transfer requests require nine completed Rutgers graduate credits with grades of B or higher. The programming remediation courses and their enrollment approval are governed separately.",
+   "bank_sim": 0.7837
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A returning Software Engineering MS student wants to use two graduate cores and an approved programming remedial course ",
+   "at": "2026-12-13T19:30:23"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:32:28",
+   "version": {
+    "id": "q000948",
+    "question": "I returned to the Software Engineering MS this year. I've completed two 3-credit Rutgers graduate cores with a B and a B+, plus 3 undergraduate credits of 332:351 with an A because my transcript was missing Programming Methodology II. The director approved my enrollment in 332:351 solely for remediation. How many more Rutgers graduate credits at B or better do I need before my external transfer request can be considered?",
+    "answer": "You need 3 more Rutgers graduate credits with grades of B or higher. Your two graduate cores supply 6 of the 9 required credits, and approval to enroll in undergraduate 332:351 for remediation leaves it outside that graduate-credit total.",
+    "key_points": [
+     "The student needs 3 more Rutgers graduate credits with grades of B or higher.",
+     "Undergraduate 332:351 taken with remediation-only enrollment approval does not count toward the transfer threshold."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II\nEnrollment in these courses requires the graduate director’s approval.",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Typically, graduate credit is not awarded for undergraduate courses unless the student is part of the BS/MS\nProgram or has obtained explicit prior approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "12.5",
+     "Appendix B.6"
+    ],
+    "topic": "Remedial credits and transfers",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "returning Software Engineering MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000948",
+     "answer": "You need 3 more Rutgers graduate credits at B or better, which is one more graduate course. Transfer is eligible only after 9 graduate credits at Rutgers with grades of B or higher. You have 6 graduate credits (B and B+). The 3 undergraduate credits of 332:351 are remedial, are not graduate credits, and do not count toward that 9. Even then, the transfer is subject to the other rules: relevant courses with grades of B or higher, no more than six years old, no online, short, research or by-arrangement courses, and a cap of 12 external graduate credits for MS students.",
+     "pages": [
+      26,
+      27,
+      40
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say outright that remedial undergraduate credits are excluded from the 9-credit threshold, but the threshold is stated as 'graduate credits' and the remedial courses are described as not contributing to residency. Being a returning student does not change the rule."
+    },
+    "fact_checker": {
+     "id": "q000948",
+     "my_answer": "You need 3 more Rutgers graduate credits at B or better. Your B and B+ cores give 6 of the 9 required (p.26), and remedial undergraduate 332:351 is not a graduate credit (pp.32, 40).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000948",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Key point 2 is an inference: the handbook excludes undergraduate credit from the graduate-credit threshold by definition, and it does not say explicitly that remediation approval is irrelevant to that count. This is acceptable as a reasoning item.",
+      "The 'solely for remediation' detail is a deliberate trap, which is fine."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:32:28"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000948",
+   "answer": "You need 3 more Rutgers graduate credits at B or better, which is one more graduate course. Transfer is eligible only after 9 graduate credits at Rutgers with grades of B or higher. You have 6 graduate credits (B and B+). The 3 undergraduate credits of 332:351 are remedial, are not graduate credits, and do not count toward that 9. Even then, the transfer is subject to the other rules: relevant courses with grades of B or higher, no more than six years old, no online, short, research or by-arrangement courses, and a cap of 12 external graduate credits for MS students.",
+   "pages": [
+    26,
+    27,
+    40
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say outright that remedial undergraduate credits are excluded from the 9-credit threshold, but the threshold is stated as 'graduate credits' and the remedial courses are described as not contributing to residency. Being a returning student does not change the rule."
+  },
+  "fact_checker": {
+   "id": "q000948",
+   "my_answer": "You need 3 more Rutgers graduate credits at B or better. Your B and B+ cores give 6 of the 9 required (p.26), and remedial undergraduate 332:351 is not a graduate credit (pp.32, 40).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000948",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Key point 2 is an inference: the handbook excludes undergraduate credit from the graduate-credit threshold by definition, and it does not say explicitly that remediation approval is irrelevant to that count. This is acceptable as a reasoning item.",
+    "The 'solely for remediation' detail is a deliberate trap, which is fine."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Transfer credit eligibility threshold",
+  "theme": "Counting how many more Rutgers graduate credits at B or better are needed before transfer credit can be considered, excluding remedial undergraduate credits.",
+  "tests": "Transfer credit is eligible only after 9 Rutgers graduate credits with grades of B or higher. Undergraduate courses such as 332:351, taken with director approval for remediation, do not earn graduate credit. Two 3-credit graduate cores with B and B+ give 6 credits, so 3 more are needed.",
+  "skill": "count credits",
+  "text": "Transfer credit eligibility threshold. Counting how many more Rutgers graduate credits at B or better are needed before transfer credit can be considered, excluding remedial undergraduate credits. Tests: Transfer credit is eligible only after 9 Rutgers graduate credits with grades of B or higher. Undergraduate courses such as 332:351, taken with director approval for remediation, do not earn graduate credit. Two 3-credit graduate cores with B and B+ give 6 credits, so 3 more are needed. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000948",
+  "my_answer": "3 more credits. Transfer is considered only after 9 Rutgers graduate credits with grades of B or higher. The two cores (B and B+) give 6 credits. 332:351 is an undergraduate remedial course. Its enrollment was approved for remediation only, not for graduate credit (Sec 12.5), so it does not count toward the 9.",
+  "pages": [
+   26,
+   32,
+   40
+  ],
+  "problems": [
+   "The word 'returned' is minor noise, but it does not change the answer as the question is stated."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

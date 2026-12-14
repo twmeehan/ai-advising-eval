@@ -1,0 +1,317 @@
+{
+ "question": "I've been admitted to the ECE BS/MS program. My BS will be awarded in May and I plan to start the MS in fall. I also want to pursue the graduate Machine Learning certificate during the MS, finishing it the following spring. Is fall a valid MS start term, and can I do the certificate alongside the MS?",
+ "answer": "Yes to both. Fall is a valid start term because your BS requirements will be completed and the BS obtained before the MS begins. Once you are an MS student, you can pursue the Machine Learning certificate alongside your degree, since it is open to current Rutgers MS students.",
+ "key_points": [
+  "Fall is a valid MS start term because the BS will be obtained before the MS program starts.",
+  "The Machine Learning certificate can be pursued alongside the MS degree (it is open to current Rutgers MS students)."
+ ],
+ "evidence": [
+  {
+   "page": 8,
+   "quote": "o Term: Choose the term when you plan to begin your MS program, ensuring all BS requirements\nare completed, and the BS degree is obtained before the start of the MS program.",
+   "found_pages": [
+    8
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "Students can pursue these certificates alongside their degree programs.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 10,
+   "quote": "Both the Cybersecurity and Machine Learning certificates are open to a wide range of applicants,\nincluding current Rutgers graduate students, whether they are non-degree students, MS, or PhD candidates.",
+   "found_pages": [
+    10
+   ]
+  }
+ ],
+ "sections": [
+  "2.2",
+  "2.4",
+  "5"
+ ],
+ "topic": "BS/MS start and certificate",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "admitted BS/MS student",
+ "id": "q001156",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:51",
+ "source": {
+  "idea": {
+   "category": "BS/MS applicants completing another credential",
+   "theme": "A Rutgers–New Brunswick senior expects the BS to be awarded before the selected MS term but plans to finish a separate graduate certificate afterward.",
+   "tests": "The BS/MS start-term instruction requires completion of all BS requirements and award of the BS before the MS starts. The program permits certificates alongside degree study.",
+   "bank_sim": 0.799
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Rutgers–New Brunswick senior expects the BS to be awarded before the selected MS term but plans to finish a separate g",
+   "at": "2026-12-13T23:40:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:42:27",
+   "version": {
+    "id": "q001156",
+    "question": "I’m a Rutgers–New Brunswick senior applying to the ECE BS/MS. All my BS requirements will be done and my BS will be awarded in May. I also want to pursue the graduate Machine Learning certificate, and I expect to finish it the following spring. Does that certificate timeline mean I have to pick a later MS start term than fall?",
+    "answer": "No. You can select fall because you will complete all BS requirements and receive the BS before the MS starts. You can pursue the graduate certificate alongside the MS.",
+    "key_points": [
+     "Fall is an eligible start term because all BS requirements will be completed and the BS awarded before it starts.",
+     "The graduate certificate can be pursued alongside the MS."
+    ],
+    "evidence": [
+     {
+      "page": 8,
+      "quote": "o Term: Choose the term when you plan to begin your MS program, ensuring all BS requirements\nare completed, and the BS degree is obtained before the start of the MS program.",
+      "found_pages": [
+       8
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Students can pursue these certificates alongside their degree programs.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "2.2",
+     "5"
+    ],
+    "topic": "BS/MS and certificate timing",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "BS/MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001156",
+     "answer": "No. The handbook does not tie the MS start term to a certificate timeline. You choose the term when you plan to begin the MS, and the requirement is that all BS requirements are complete and the BS degree is obtained before the MS starts. With a BS awarded in May, fall start is permitted. Certificates can be pursued alongside degree programs, and the ML certificate (12 credits, 4 courses, min 3.0 GPA) is open to current Rutgers graduate students, so finishing it the following spring does not force a later start.",
+     "pages": [
+      8,
+      13,
+      25,
+      10
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not address whether a BS/MS applicant can take certificate courses before being matriculated as a graduate student. Also, note that the BS/MS timeline lists applications opening mid-November of senior year. Certificate eligibility as a not-yet-matriculated student is unclear, but it does not affect the start term."
+    },
+    "fact_checker": {
+     "id": "q001156",
+     "my_answer": "No; fall is a valid start term because the BS will be awarded before the MS starts, and certificates can be pursued alongside the degree.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001156",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "The second key point assumes a current undergraduate BS/MS applicant can pursue the graduate ML certificate before the MS starts. Section 2.4 lists eligible groups (current graduate students, non-degree, MS, PhD, and non-enrolled applicants) and does not clearly cover a current Rutgers undergraduate, so the answer overreaches.",
+      "The question's premise (certificate timing constraining the MS start term) is not something the handbook links, so the answer is mostly a fall-eligibility check with an unsupported certificate claim attached.",
+      "Two loosely related parts are bundled (start term and certificate), and the certificate part is not supported for this persona."
+     ],
+     "verdict": "revise",
+     "fix": "Reframe the persona so the student is already admitted to the MS. For example: 'I've been admitted to the BS/MS program. My BS will be awarded in May and I'll start the MS in fall. I also want to pursue the graduate Machine Learning certificate during the MS, finishing the following spring. Is fall a valid start term, and can I do the certificate alongside the MS?' Keep the reference answer that fall is eligible because the BS is obtained before the MS starts, and that the certificate can be pursued alongside the MS (Section 5 and Section 2.4). Remove any claim that a pre-MS BS student can take the certificate.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reframed the persona as already admitted to the BS/MS and planning the ML certificate during the MS, as the reviewer suggested. This removes the unsupported implication that a current undergraduate can pursue the graduate certificate. The question now asks two direct, supported things instead of the unlinked premise that certificate timing constrains the start term. The certificate key po",
+   "at": "2026-12-13T23:43:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:45:11",
+   "version": {
+    "id": "q001156",
+    "question": "I've been admitted to the ECE BS/MS program. My BS will be awarded in May and I plan to start the MS in fall. I also want to pursue the graduate Machine Learning certificate during the MS, finishing it the following spring. Is fall a valid MS start term, and can I do the certificate alongside the MS?",
+    "answer": "Yes to both. Fall is a valid start term because your BS requirements will be completed and the BS obtained before the MS begins. Once you are an MS student, you can pursue the Machine Learning certificate alongside your degree, since it is open to current Rutgers MS students.",
+    "key_points": [
+     "Fall is a valid MS start term because the BS will be obtained before the MS program starts.",
+     "The Machine Learning certificate can be pursued alongside the MS degree (it is open to current Rutgers MS students)."
+    ],
+    "evidence": [
+     {
+      "page": 8,
+      "quote": "o Term: Choose the term when you plan to begin your MS program, ensuring all BS requirements\nare completed, and the BS degree is obtained before the start of the MS program.",
+      "found_pages": [
+       8
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Students can pursue these certificates alongside their degree programs.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Both the Cybersecurity and Machine Learning certificates are open to a wide range of applicants,\nincluding current Rutgers graduate students, whether they are non-degree students, MS, or PhD candidates.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.2",
+     "2.4",
+     "5"
+    ],
+    "topic": "BS/MS start and certificate",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "admitted BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001156",
+     "answer": "Yes on both counts. Fall is a valid MS start term: the BS/MS application lets you choose the term you plan to begin the MS, provided all BS requirements are done and the BS degree is conferred before the MS begins (a May BS satisfies this). The program accepts students for fall and spring. The ML certificate can be pursued alongside the degree, since students can pursue certificates alongside their degree programs and the ML certificate is open to current Rutgers graduate students including MS students. It requires 12 credits (4 courses) with a combined GPA of at least 3.0, including at least 2 courses from List A and at most 2 from List B (Appendix D.2). When done, file the Certificate Program Application on the SGS forms page. Note that you can start graduate courses before the BS is conferred only with Graduate Program Office permission, and you must complete at least 9 graduate credits after becoming an MS student.",
+     "pages": [
+      8,
+      10,
+      13,
+      25,
+      26,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether certificate courses can double-count toward MS requirements; students should confirm with the Graduate Program Office. Many ML certificate courses overlap with the MS Machine Learning core and restricted elective lists, but double-counting is not explicitly stated. The handbook also does not explicitly state when certificate enrollment may begin relative to MS matriculation, or whether finishing the following spring is feasible, which depends on course offerings (only a subset is offered each semester, p.34). The BS/MS section says admitted students must have their BS completed before being formally recognized as MS students. The question does not say whether the user has already applied for the certificate separately. The handbook points to the certificate website (ece.rutgers.edu/graduate-certificate-programs) for admission details, and there are two URL variants (p.10 vs p.26), which is a minor inconsistency. The two-section 3.4 numbering typo does not affect this answer."
+    },
+    "fact_checker": {
+     "id": "q001156",
+     "my_answer": "Yes to both: fall is a valid start term because the BS will be obtained in May, before the MS begins (p.8), and the ML certificate is open to current Rutgers MS students and can be pursued alongside the degree (pp.10, 25).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The introduction (p.6) describes certificates under 'non-degree enrollment', which is in mild tension with the rest of the handbook. Sections 2.4 (p.10) and 5 (p.25) explicitly say MS students can pursue certificates alongside their degree, so the answer is not affected.",
+      "The question mentions finishing the certificate the following spring but does not ask whether that is feasible. The handbook does not address it, so the reference answer rightly stays silent."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001156",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Two parts (start term and certificate eligibility), but they are closely related as one BS/MS timing scenario, so this is within the limit.",
+      "The fall start check is a fairly simple rule (BS must be obtained before MS start), so the item is light on reasoning. The certificate part is a direct eligibility lookup.",
+      "The question does not ask about the certificate's own requirements (12 credits, GPA), so the spring finish date is not tested and is unused detail."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:45:11"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:47:48"
+  }
+ ],
+ "updated": "2026-12-13T23:47:48",
+ "reviews": {
+  "solver": {
+   "id": "q001156",
+   "answer": "Yes on both counts. Fall is a valid MS start term: the BS/MS application lets you choose the term you plan to begin the MS, provided all BS requirements are done and the BS degree is conferred before the MS begins (a May BS satisfies this). The program accepts students for fall and spring. The ML certificate can be pursued alongside the degree, since students can pursue certificates alongside their degree programs and the ML certificate is open to current Rutgers graduate students including MS students. It requires 12 credits (4 courses) with a combined GPA of at least 3.0, including at least 2 courses from List A and at most 2 from List B (Appendix D.2). When done, file the Certificate Program Application on the SGS forms page. Note that you can start graduate courses before the BS is conferred only with Graduate Program Office permission, and you must complete at least 9 graduate credits after becoming an MS student.",
+   "pages": [
+    8,
+    10,
+    13,
+    25,
+    26,
+    53
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether certificate courses can double-count toward MS requirements; students should confirm with the Graduate Program Office. Many ML certificate courses overlap with the MS Machine Learning core and restricted elective lists, but double-counting is not explicitly stated. The handbook also does not explicitly state when certificate enrollment may begin relative to MS matriculation, or whether finishing the following spring is feasible, which depends on course offerings (only a subset is offered each semester, p.34). The BS/MS section says admitted students must have their BS completed before being formally recognized as MS students. The question does not say whether the user has already applied for the certificate separately. The handbook points to the certificate website (ece.rutgers.edu/graduate-certificate-programs) for admission details, and there are two URL variants (p.10 vs p.26), which is a minor inconsistency. The two-section 3.4 numbering typo does not affect this answer."
+  },
+  "fact_checker": {
+   "id": "q001156",
+   "my_answer": "Yes to both: fall is a valid start term because the BS will be obtained in May, before the MS begins (p.8), and the ML certificate is open to current Rutgers MS students and can be pursued alongside the degree (pp.10, 25).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The introduction (p.6) describes certificates under 'non-degree enrollment', which is in mild tension with the rest of the handbook. Sections 2.4 (p.10) and 5 (p.25) explicitly say MS students can pursue certificates alongside their degree, so the answer is not affected.",
+    "The question mentions finishing the certificate the following spring but does not ask whether that is feasible. The handbook does not address it, so the reference answer rightly stays silent."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001156",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Two parts (start term and certificate eligibility), but they are closely related as one BS/MS timing scenario, so this is within the limit.",
+    "The fall start check is a fairly simple rule (BS must be obtained before MS start), so the item is light on reasoning. The certificate part is a direct eligibility lookup.",
+    "The question does not ask about the certificate's own requirements (12 credits, GPA), so the spring finish date is not tested and is unused detail."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS start term and certificate concurrency",
+  "theme": "Whether a BS/MS student can start the MS in fall after a May BS and pursue the Machine Learning certificate alongside the MS.",
+  "tests": "MS start term must be chosen so all BS requirements are complete and the BS degree is obtained before the MS begins. Graduate certificates (including Machine Learning) can be pursued alongside degree programs and are open to current Rutgers MS students.",
+  "skill": "combine two rules",
+  "text": "BS/MS start term and certificate concurrency. Whether a BS/MS student can start the MS in fall after a May BS and pursue the Machine Learning certificate alongside the MS. Tests: MS start term must be chosen so all BS requirements are complete and the BS degree is obtained before the MS begins. Graduate certificates (including Machine Learning) can be pursued alongside degree programs and are open to current Rutgers MS students. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001156",
+  "my_answer": "Yes to both. Fall is a valid MS start term because the BS (awarded in May) will be obtained before the MS starts. The Machine Learning certificate is open to current Rutgers MS students and can be pursued alongside the degree.",
+  "pages": [
+   8,
+   10,
+   25
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

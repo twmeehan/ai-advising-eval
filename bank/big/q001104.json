@@ -1,0 +1,239 @@
+{
+ "question": "My Computer Engineering PhD advisee has finished her three qualifying cores and one restricted elective with the required GPA. She's taking 332:640 Robotics and Society for the robotics certificate and thinks the 640 makes it a mathematics elective. For the standard qualifying plan, can that course fill her last slot, and which subject codes and course levels should she search if it can't?",
+ "answer": "No. Robotics and Society is a certificate course with subject code 332. The Computer Engineering qualifying math slot requires a course at the 500 level or above in Mathematics (640), Applied Mathematics (642), or Statistics (960), with a grade of B+ or higher.",
+ "key_points": [
+  "332:640 Robotics and Society does not fill the standard qualifying math slot.",
+  "Eligible math electives have subject code 640, 642, or 960 and are at the 500 level or above.",
+  "The math elective requires B+ or higher."
+ ],
+ "evidence": [
+  {
+   "page": 54,
+   "quote": "• 332:640 Robotics and Society",
+   "found_pages": [
+    37,
+    54
+   ]
+  },
+  {
+   "page": 49,
+   "quote": "Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+   "found_pages": [
+    49,
+    51
+   ]
+  },
+  {
+   "page": 50,
+   "quote": "• 640:5xx Any course in Mathematics (640) at the 500 level or above\n• 642:5xx Any course in Applied Mathematics (642) at the 500 level or above\n• 960:5xx Any course in Statistics (960) at the 500 level or above",
+   "found_pages": [
+    50,
+    51,
+    52
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix C.7",
+  "Appendix D.3"
+ ],
+ "topic": "Qualifying mathematics elective",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q001104",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Computer Engineering qualifying and robotics coursework",
+   "theme": "Planning a Computer Engineering qualifying slate around the Robotics and Society course a student is already taking for the robotics certificate.",
+   "tests": "The robotics certificate prescribes three specific courses. Computer Engineering has separate qualifying core, restricted elective, and subject-coded mathematics lists, and unlisted qualifying substitutions require advance approval.",
+   "bank_sim": 0.7992
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Planning a Computer Engineering qualifying slate around the Robotics and Society course a student is already taking for ",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:40:10",
+   "version": {
+    "id": "q001104",
+    "question": "My Computer Engineering PhD advisee has finished her three qualifying cores and one restricted elective with the required GPA. She's taking 332:640 Robotics and Society for the robotics certificate and thinks the 640 makes it a mathematics elective. For the standard qualifying plan, can that course fill her last slot, and which subject codes and course levels should she search if it can't?",
+    "answer": "No. Robotics and Society is a certificate course with subject code 332. The Computer Engineering qualifying math slot requires a course at the 500 level or above in Mathematics (640), Applied Mathematics (642), or Statistics (960), with a grade of B+ or higher.",
+    "key_points": [
+     "332:640 Robotics and Society does not fill the standard qualifying math slot.",
+     "Eligible math electives have subject code 640, 642, or 960 and are at the 500 level or above.",
+     "The math elective requires B+ or higher."
+    ],
+    "evidence": [
+     {
+      "page": 54,
+      "quote": "• 332:640 Robotics and Society",
+      "found_pages": [
+       37,
+       54
+      ]
+     },
+     {
+      "page": 49,
+      "quote": "Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 50,
+      "quote": "• 640:5xx Any course in Mathematics (640) at the 500 level or above\n• 642:5xx Any course in Applied Mathematics (642) at the 500 level or above\n• 960:5xx Any course in Statistics (960) at the 500 level or above",
+      "found_pages": [
+       50,
+       51,
+       52
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.7",
+     "Appendix D.3"
+    ],
+    "topic": "Qualifying mathematics elective",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001104",
+     "answer": "No. 332:640 Robotics and Society is an ECE course: its subject code is 332 and 640 is only the course number. It cannot fill the Restricted Mathematics Elective slot, which is her last slot under the Computer Engineering standard plan of 3 core, 1 restricted elective and 1 restricted math elective. The 332:640 course is not on the CE core or restricted elective lists either. She should search 640:5xx (Mathematics, 500 level or above), 642:5xx (Applied Mathematics, 500 level or above) and 960:5xx (Statistics, 500 level or above). She must earn a B+ or higher in that course.",
+     "pages": [
+      49,
+      50,
+      19
+     ],
+     "confidence": "high",
+     "notes": "The CE math list in C.7/C.8 only gives the 5xx wildcards, not 640:411/412 or other specific courses, unlike other specializations. The 332:640 course appears elsewhere only as an MS Machine Learning restricted elective and in the robotics certificate. A substitution would require advance approval and must be a Rutgers ECE course (p.19), which is not the same as a math elective."
+    },
+    "fact_checker": {
+     "id": "q001104",
+     "my_answer": "No: 332:640 is an ECE (subject code 332) course, so it cannot fill the Computer Engineering restricted mathematics elective slot; she should search 640, 642 or 960 courses at the 500 level or above and needs a grade of B+ or higher.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001104",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Asks two closely related things (whether 332:640 fills the slot, and where to search instead), which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:40:10"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Substance is correct. Decide whether key point 3 (B+) should be required. I would drop it or make it optional; the item can then pass.",
+   "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "rejected",
+   "why": "human review",
+   "at": "2026-12-13T23:44:30"
+  }
+ ],
+ "updated": "2026-12-13T23:44:30",
+ "reviews": {
+  "solver": {
+   "id": "q001104",
+   "answer": "No. 332:640 Robotics and Society is an ECE course: its subject code is 332 and 640 is only the course number. It cannot fill the Restricted Mathematics Elective slot, which is her last slot under the Computer Engineering standard plan of 3 core, 1 restricted elective and 1 restricted math elective. The 332:640 course is not on the CE core or restricted elective lists either. She should search 640:5xx (Mathematics, 500 level or above), 642:5xx (Applied Mathematics, 500 level or above) and 960:5xx (Statistics, 500 level or above). She must earn a B+ or higher in that course.",
+   "pages": [
+    49,
+    50,
+    19
+   ],
+   "confidence": "high",
+   "notes": "The CE math list in C.7/C.8 only gives the 5xx wildcards, not 640:411/412 or other specific courses, unlike other specializations. The 332:640 course appears elsewhere only as an MS Machine Learning restricted elective and in the robotics certificate. A substitution would require advance approval and must be a Rutgers ECE course (p.19), which is not the same as a math elective."
+  },
+  "fact_checker": {
+   "id": "q001104",
+   "my_answer": "No: 332:640 is an ECE (subject code 332) course, so it cannot fill the Computer Engineering restricted mathematics elective slot; she should search 640, 642 or 960 courses at the 500 level or above and needs a grade of B+ or higher.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001104",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Asks two closely related things (whether 332:640 fills the slot, and where to search instead), which is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Computer Engineering PhD qualifying math elective requirements",
+  "theme": "Whether a certificate course numbered 640 under subject 332 can satisfy the restricted mathematics elective, and which codes qualify.",
+  "tests": "The restricted math elective must be a 500+ level course in Mathematics (640), Applied Mathematics (642), or Statistics (960), with grade B+ or higher. 332:640 Robotics and Society is a certificate course, not a math (640) course, because the subject code is 332.",
+  "skill": "apply a rule to a case (list membership)",
+  "text": "Computer Engineering PhD qualifying math elective requirements. Whether a certificate course numbered 640 under subject 332 can satisfy the restricted mathematics elective, and which codes qualify. Tests: The restricted math elective must be a 500+ level course in Mathematics (640), Applied Mathematics (642), or Statistics (960), with grade B+ or higher. 332:640 Robotics and Society is a certificate course, not a math (640) course, because the subject code is 332. Skill: apply a rule to a case (list membership)."
+ },
+ "audit": {
+  "id": "q001104",
+  "my_answer": "No. 332:640 is an ECE (subject code 332) course numbered 640; it is not a Mathematics (640) course. For Computer Engineering, the Restricted Mathematics Elective must be any 500-level-or-above course in Mathematics (640:5xx), Applied Mathematics (642:5xx), or Statistics (960:5xx). She must earn a B+ or higher in it.",
+  "pages": [
+   37,
+   49,
+   50,
+   54
+  ],
+  "problems": [
+   "Key point 3 (B+ or higher) is correct, but the question asks only whether the course fits and which subject codes and levels to search. Requiring the grade threshold goes beyond the question's scope and could penalize a complete answer to what was asked."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Substance is correct. Decide whether key point 3 (B+) should be required. I would drop it or make it optional; the item can then pass."
+ },
+ "human": {
+  "decision": "reject",
+  "note": "",
+  "at": "2026-12-13T23:44:30"
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "question": "I'm a Systems and Controls PhD student filling out my qualifying exam application. Before I enrolled, the Graduate Program Office approved an ECE course to replace one of my four cores. My other three cores average 3.90, but the average drops to 3.70 with the approved replacement. I earned a B+ in my listed math elective. Can I report the 3.90 average from my three original cores as my qualifying GPA and leave the replacement out of that calculation?",
+ "answer": "No. The approved replacement fills the fourth core slot, so its grade is included in the qualifying GPA. The four-course GPA of 3.70 falls below 3.75, even though the B+ meets the separate math requirement.",
+ "key_points": [
+  "The approved replacement is included in the four-course qualifying GPA.",
+  "The resulting 3.70 is below the 3.75 threshold.",
+  "The B+ satisfies the separate math requirement."
+ ],
+ "evidence": [
+  {
+   "page": 19,
+   "quote": "Out of these, four courses must be from the core and restricted elective lists, ensuring a combined minimum GPA of 3.75.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "If students consider substituting any core or elective courses in their specialization with an unlisted course, they must seek approval from the ECE Graduate Program Office.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 48,
+   "quote": "students are required to complete 4 Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+ or higher from the provided lists.",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "Appendix C.6"
+ ],
+ "topic": "Approved Substitution GPA",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Systems and Controls PhD student",
+ "id": "q000975",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "PhD qualifying GPA after a course substitution",
+   "theme": "A PhD student with four qualifying core or restricted courses, including an approved replacement, wants to report the GPA of just the three courses printed on the specialization list.",
+   "tests": "An approved substitution fills a qualifying coursework slot. The qualifying GPA applies to all four courses used for the core and restricted elective component.",
+   "bank_sim": 0.8176
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student with four qualifying core or restricted courses, including an approved replacement, wants to report the GP",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:32:46",
+   "version": {
+    "id": "q000975",
+    "question": "I'm a Systems and Controls PhD student filling out my qualifying exam application. Before I enrolled, the Graduate Program Office approved an ECE course to replace one of my four cores. My other three cores average 3.90, but the average drops to 3.70 with the approved replacement. I earned a B+ in my listed math elective. Can I use the 3.90 on the application and count the replacement only toward the course total?",
+    "answer": "No. The approved replacement fills the fourth core slot, so its grade is included in the qualifying GPA. The four-course GPA of 3.70 falls below 3.75, even though the B+ meets the separate math requirement.",
+    "key_points": [
+     "The approved replacement is included in the four-course qualifying GPA.",
+     "The resulting 3.70 is below the 3.75 threshold.",
+     "The B+ satisfies the separate math requirement."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Out of these, four courses must be from the core and restricted elective lists, ensuring a combined\nminimum GPA of 3.75.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "If students consider substituting any core or elective courses in their specialization with\nan unlisted course, they must seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 48,
+      "quote": "students are required to complete 4\nCore courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.6"
+    ],
+    "topic": "Approved Substitution GPA",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Systems and Controls PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000975",
+     "answer": "No. The handbook requires the four core/restricted-elective courses to have a combined GPA of at least 3.75. An approved substitute takes the place of a core, so it counts in that average. With the replacement included, your average is 3.70, which is below 3.75, so you would not meet the GPA prerequisite. The B+ in the math elective does meet that separate requirement, but it cannot offset the shortfall. You cannot leave the replacement out of the GPA and count it only toward the course total.",
+     "pages": [
+      19,
+      48
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say outright how an approved substitute is treated in the GPA calculation. Answering no follows from the substitute standing in for a core course and from the 'combined GPA of the four courses' wording. Appendix C's special rules about transfer credit do not apply here."
+    },
+    "fact_checker": {
+     "id": "q000975",
+     "my_answer": "No. The approved substitute occupies one of the four Systems and Controls core slots, so its grade counts in the four-course combined GPA (3.70), which is below the 3.75 minimum; the B+ math elective meets its separate B+ requirement but does not fix the shortfall.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not say explicitly how a substitute's grade is treated. However, p.19 ('four courses ... ensuring a combined minimum GPA of 3.75') and C.6 p.48 ('4 Core courses with a collective GPA of at least 3.75') leave no sensible reading in which a course filling a core slot is left out of the GPA.",
+      "Minor note: with equal credit weights, the stated averages imply a replacement grade of 3.10, which is an unusual grade-point value. The handbook defines no grade scale, though, and the numbers do not change the answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000975",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The final sentence ('count the replacement only toward the course total') is garbled and does not clearly state what the student wants to report.",
+      "The question is somewhat contrived, but the handbook rule it tests (four-course qualifying GPA of at least 3.75, with substitutions approved beforehand) is real and useful."
+     ],
+     "verdict": "revise",
+     "fix": "Replace the last sentence with: 'Can I report the 3.90 average from my three original cores as my qualifying GPA and leave the replacement out of that calculation?' Leave the rest unchanged.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the unclear final sentence with the reviewer's wording, so the question now asks whether the student may report the three-core 3.90 average and leave the replacement out. Re-checked against Section 4.1 and Appendix C.6. The substitution is an approved ECE course taken after approval, so it occupies a core slot and its grade counts in the four-course GPA. Answer, key points and ev",
+   "at": "2026-12-13T19:33:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:21",
+   "version": {
+    "id": "q000975",
+    "question": "I'm a Systems and Controls PhD student filling out my qualifying exam application. Before I enrolled, the Graduate Program Office approved an ECE course to replace one of my four cores. My other three cores average 3.90, but the average drops to 3.70 with the approved replacement. I earned a B+ in my listed math elective. Can I report the 3.90 average from my three original cores as my qualifying GPA and leave the replacement out of that calculation?",
+    "answer": "No. The approved replacement fills the fourth core slot, so its grade is included in the qualifying GPA. The four-course GPA of 3.70 falls below 3.75, even though the B+ meets the separate math requirement.",
+    "key_points": [
+     "The approved replacement is included in the four-course qualifying GPA.",
+     "The resulting 3.70 is below the 3.75 threshold.",
+     "The B+ satisfies the separate math requirement."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Out of these, four courses must be from the core and restricted elective lists, ensuring a combined minimum GPA of 3.75.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "If students consider substituting any core or elective courses in their specialization with an unlisted course, they must seek approval from the ECE Graduate Program Office.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 48,
+      "quote": "students are required to complete 4 Core courses with a collective GPA of at least 3.75 and 1 Mathematics Elective course with a grade of B+ or higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.6"
+    ],
+    "topic": "Approved Substitution GPA",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Systems and Controls PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000975",
+     "answer": "No. The requirement is a combined GPA of at least 3.75 across 4 core courses, and your approved replacement stands in for one of those four cores. Dropping it would leave only three courses, so it can't be left out of the calculation. With the replacement included your average is 3.70, below 3.75, so you don't yet meet the eligibility requirement. Your B+ in the math elective does satisfy its separate B+ minimum.",
+     "pages": [
+      19,
+      44,
+      48
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say whether taking an additional core course (to replace or add to the four) is allowed to raise the average. It also doesn't say whether the GPA is credit-weighted, or whether a retake can replace a grade. Ask the Graduate Program Office about those options. The 'four courses' framing is clear."
+    },
+    "fact_checker": {
+     "id": "q000975",
+     "my_answer": "No. The approved replacement counts as one of the four required cores, so the qualifying GPA is the four-course 3.70, which is below 3.75. The B+ math elective separately meets its requirement.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000975",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The numbers are consistent: the implied replacement grade is about 3.10, so the 3.70 four-course average is correct. The answer correctly applies the four-core 3.75 rule and separates the math B+ requirement."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:21"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000975",
+   "answer": "No. The requirement is a combined GPA of at least 3.75 across 4 core courses, and your approved replacement stands in for one of those four cores. Dropping it would leave only three courses, so it can't be left out of the calculation. With the replacement included your average is 3.70, below 3.75, so you don't yet meet the eligibility requirement. Your B+ in the math elective does satisfy its separate B+ minimum.",
+   "pages": [
+    19,
+    44,
+    48
+   ],
+   "confidence": "medium",
+   "notes": "The handbook doesn't say whether taking an additional core course (to replace or add to the four) is allowed to raise the average. It also doesn't say whether the GPA is credit-weighted, or whether a retake can replace a grade. Ask the Graduate Program Office about those options. The 'four courses' framing is clear."
+  },
+  "fact_checker": {
+   "id": "q000975",
+   "my_answer": "No. The approved replacement counts as one of the four required cores, so the qualifying GPA is the four-course 3.70, which is below 3.75. The B+ math elective separately meets its requirement.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000975",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "The numbers are consistent: the implied replacement grade is about 3.10, so the 3.70 four-course average is correct. The answer correctly applies the four-core 3.75 rule and separates the math B+ requirement."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD qualifying exam GPA requirement (Systems and Controls)",
+  "theme": "Whether an approved substitute core course must be counted in the four-course qualifying GPA rather than being left out to raise the average.",
+  "tests": "Qualifying requirement is four core/restricted elective courses with combined GPA of at least 3.75; an approved substitution for an unlisted course takes the place of a core slot and its grade counts; separate math elective needs B+ or higher, which is distinct from the GPA threshold.",
+  "skill": "apply a rule to a case",
+  "text": "PhD qualifying exam GPA requirement (Systems and Controls). Whether an approved substitute core course must be counted in the four-course qualifying GPA rather than being left out to raise the average. Tests: Qualifying requirement is four core/restricted elective courses with combined GPA of at least 3.75; an approved substitution for an unlisted course takes the place of a core slot and its grade counts; separate math elective needs B+ or higher, which is distinct from the GPA threshold. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000975",
+  "my_answer": "No. The C.6 Systems and Controls requirement is 4 core courses with a collective GPA of at least 3.75, plus 1 math elective with a B+ or higher. You have only three original cores. The pre-approved ECE substitute fills the fourth core slot, so its grade must be included. The four-course GPA is 3.70, which is below 3.75. The B+ in the listed math elective meets the separate math requirement.",
+  "pages": [
+   19,
+   48
+  ],
+  "problems": [
+   "Minor: under Rutgers' grade scale, three equal-weight cores cannot average exactly 3.90. The implied replacement grade (3.1) is also not a standard grade point. Neither affects the answer, since 3.70 < 3.75 is given."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

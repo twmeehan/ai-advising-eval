@@ -1,0 +1,221 @@
+{
+ "question": "I’m advising a Communications MS student on the standard track. Last year the Graduate Director confirmed that a 332:519 section fit the restricted elective list. Next term’s 332:519 has a different topic. Can I mark the student’s last restricted elective slot as covered based on last year’s decision, or who should check this section?",
+ "answer": "Check the new section’s topic with the Graduate Director before treating the slot as covered. Communications lists 332:519 as a restricted elective, but Advanced Topics content can change by semester and the guidance calls for checking whether the particular topic fits the specialization.",
+ "key_points": [
+  "Communications lists 332:519 as a restricted elective.",
+  "Last year’s decision alone does not establish that the new topic counts.",
+  "Consult the Graduate Director about the new topic’s fit."
+ ],
+ "evidence": [
+  {
+   "page": 34,
+   "quote": "Introduced by our graduate\nfaculty, the content and titles of these courses may vary with each semester to reflect the evolving\nnature of the field.",
+   "found_pages": [
+    34
+   ]
+  },
+  {
+   "page": 35,
+   "quote": "Students should liaise with the Graduate Director (GD) to\ndetermine if a particular course topic aligns with the intended concentration.",
+   "found_pages": [
+    35
+   ]
+  },
+  {
+   "page": 35,
+   "quote": "• 332:515 Reinforcement Learning for Engineers\n• 332:519 Advanced Topics in System Engineering\n• 332:521 Digital Signal Analytics",
+   "found_pages": [
+    35
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix A.2",
+  "Appendix B",
+  "Appendix B.1"
+ ],
+ "topic": "Advanced Topics Eligibility",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "faculty advisor",
+ "id": "q001123",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Advanced Topics course planning",
+   "theme": "Whether an advisor can reserve a specialization slot for a new 332:519 section based solely on a previously approved section with the same number.",
+   "tests": "Advanced Topics content and titles may vary by semester, and Appendix B directs students to consult the Graduate Director about the particular topic.",
+   "bank_sim": 0.8296
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether an advisor can reserve a specialization slot for a new 332:519 section based solely on a previously approved sec",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:40:17",
+   "version": {
+    "id": "q001123",
+    "question": "I’m advising a Communications MS student on the standard track. Last year the Graduate Director confirmed that a 332:519 section fit the restricted elective list. Next term’s 332:519 has a different topic. Can I mark the student’s last restricted elective slot as covered based on last year’s decision, or who should check this section?",
+    "answer": "Check the new section’s topic with the Graduate Director before treating the slot as covered. Communications lists 332:519 as a restricted elective, but Advanced Topics content can change by semester and the guidance calls for checking whether the particular topic fits the specialization.",
+    "key_points": [
+     "Communications lists 332:519 as a restricted elective.",
+     "Last year’s decision alone does not establish that the new topic counts.",
+     "Consult the Graduate Director about the new topic’s fit."
+    ],
+    "evidence": [
+     {
+      "page": 34,
+      "quote": "Introduced by our graduate\nfaculty, the content and titles of these courses may vary with each semester to reflect the evolving\nnature of the field.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "Students should liaise with the Graduate Director (GD) to\ndetermine if a particular course topic aligns with the intended concentration.",
+      "found_pages": [
+       35
+      ]
+     },
+     {
+      "page": 35,
+      "quote": "• 332:515 Reinforcement Learning for Engineers\n• 332:519 Advanced Topics in System Engineering\n• 332:521 Digital Signal Analytics",
+      "found_pages": [
+       35
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix A.2",
+     "Appendix B",
+     "Appendix B.1"
+    ],
+    "topic": "Advanced Topics Eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001123",
+     "answer": "No, don't mark it covered on last year's decision. Advanced Topics courses (332:519 and others) change content and title each semester. Appendix B says students should liaise with the Graduate Director to decide whether a particular topic aligns with the specialization. 332:519 'Advanced Topics in System Engineering' is on the Communications restricted elective list, but this term's section topic must be checked by the Graduate Director before it counts. If it does not fit, the student can petition the Graduate Program Office for a substitution with a rationale.",
+     "pages": [
+      34,
+      35,
+      11
+     ],
+     "confidence": "medium",
+     "notes": "Appendix B says some Advanced Topics courses are 'explicitly highlighted', but the bold formatting was lost in extraction, so it is unclear whether 519 is specifically flagged for Communications. The handbook does not say whether a past approval carries over. Applying the topic-varies rule, it does not."
+    },
+    "fact_checker": {
+     "id": "q001123",
+     "my_answer": "No. 332:519 is a Communications restricted elective, but Advanced Topics content changes by semester, so the new section's topic must be checked with the Graduate Director.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001123",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Appendix B's note on Advanced Topics and the Graduate Director check supports the answer; the 'explicitly highlighted' wording cannot be verified because bold formatting was lost, but the answer does not depend on that.",
+      "Question is short and realistic; the answer's inference that last year's approval does not carry over is reasonable given Appendix A's note that Advanced Topics content varies by semester."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:40:17"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:41:19"
+  }
+ ],
+ "updated": "2026-12-13T23:41:19",
+ "reviews": {
+  "solver": {
+   "id": "q001123",
+   "answer": "No, don't mark it covered on last year's decision. Advanced Topics courses (332:519 and others) change content and title each semester. Appendix B says students should liaise with the Graduate Director to decide whether a particular topic aligns with the specialization. 332:519 'Advanced Topics in System Engineering' is on the Communications restricted elective list, but this term's section topic must be checked by the Graduate Director before it counts. If it does not fit, the student can petition the Graduate Program Office for a substitution with a rationale.",
+   "pages": [
+    34,
+    35,
+    11
+   ],
+   "confidence": "medium",
+   "notes": "Appendix B says some Advanced Topics courses are 'explicitly highlighted', but the bold formatting was lost in extraction, so it is unclear whether 519 is specifically flagged for Communications. The handbook does not say whether a past approval carries over. Applying the topic-varies rule, it does not."
+  },
+  "fact_checker": {
+   "id": "q001123",
+   "my_answer": "No. 332:519 is a Communications restricted elective, but Advanced Topics content changes by semester, so the new section's topic must be checked with the Graduate Director.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001123",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Appendix B's note on Advanced Topics and the Graduate Director check supports the answer; the 'explicitly highlighted' wording cannot be verified because bold formatting was lost, but the answer does not depend on that.",
+    "Question is short and realistic; the answer's inference that last year's approval does not carry over is reasonable given Appendix A's note that Advanced Topics content varies by semester."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Advanced Topics course fit for Communications restricted electives",
+  "theme": "Whether a prior approval of a variable-topic 332:519 section carries over to a new topic, and who decides.",
+  "tests": "332:519 is on the Communications restricted elective list; Advanced Topics course content varies by semester; students should liaise with the Graduate Director to determine if a particular topic aligns with the concentration.",
+  "skill": "apply a rule to a case",
+  "text": "Advanced Topics course fit for Communications restricted electives. Whether a prior approval of a variable-topic 332:519 section carries over to a new topic, and who decides. Tests: 332:519 is on the Communications restricted elective list; Advanced Topics course content varies by semester; students should liaise with the Graduate Director to determine if a particular topic aligns with the concentration. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001123",
+  "my_answer": "No, last year's decision doesn't settle it. 332:519 is on the Communications restricted elective list. However, the content and titles of Advanced Topics courses can change each semester. The handbook says to check with the Graduate Director whether a particular course topic fits the intended concentration. Confirm the new section's topic with the Graduate Director before counting the slot as covered.",
+  "pages": [
+   34,
+   35
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

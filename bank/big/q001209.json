@@ -1,0 +1,266 @@
+{
+ "question": "I'm reviewing an ECE PhD Fellow for reappointment. Their academic progress is outstanding and their advisor confirms that research is advancing well. Their only service was unpaid mentoring run solely by the Rutgers Physics Department. Does that meet the fellowship service criterion?",
+ "answer": "No. Fellows need a record of service to the Electrical or Computer Engineering Department or the School of Graduate Studies.",
+ "key_points": [
+  "Service solely to the Physics Department does not meet the service criterion.",
+  "Qualifying service is to the Electrical or Computer Engineering Department or the School of Graduate Studies."
+ ],
+ "evidence": [
+  {
+   "page": 31,
+   "quote": "Additionally, Fellows are required to have a record of service to either the\nElectrical or Computer Engineering Department or the School of Graduate Studies.",
+   "found_pages": [
+    31
+   ]
+  }
+ ],
+ "sections": [
+  "11"
+ ],
+ "topic": "Fellowship service eligibility",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "faculty fellowship reviewer",
+ "id": "q001209",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:43:36",
+ "source": {
+  "idea": {
+   "category": "Funded student service and outside employment",
+   "theme": "A Fellow with a strong research record proposes using unpaid service to a Rutgers department outside ECE and SGS to satisfy the service component of fellowship reappointment.",
+   "tests": "The specified institutional destinations for fellowship service and the separate expectations for academic and research progress.",
+   "bank_sim": 0.7643
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Fellow with a strong research record proposes using unpaid service to a Rutgers department outside ECE and SGS to sati",
+   "at": "2026-12-13T23:43:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:45:44",
+   "version": {
+    "id": "q001209",
+    "question": "I'm reviewing an ECE PhD Fellow for reappointment. Their academic progress is outstanding and their advisor confirms that research is advancing well. Their only service was unpaid mentoring run solely by the Rutgers Physics Department. Does that meet the fellowship service criterion?",
+    "answer": "No. Fellows need a record of service to the Electrical or Computer Engineering Department or the School of Graduate Studies. The Fellow's academic and research progress satisfy separate criteria.",
+    "key_points": [
+     "Service solely to the Physics Department does not meet the service criterion.",
+     "Qualifying service is to the Electrical or Computer Engineering Department or the School of Graduate Studies.",
+     "Academic and research progress are separate reappointment criteria."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "Fellows must demonstrate outstanding academic progress in the graduate program.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "they should have a research advisor who confirms that their\nresearch is advancing well.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "Additionally, Fellows are required to have a record of service to either the\nElectrical or Computer Engineering Department or the School of Graduate Studies.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "11"
+    ],
+    "topic": "Fellowship service eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "faculty fellowship reviewer"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001209",
+     "answer": "No. Fellows must have a record of service to the Electrical or Computer Engineering Department or to the School of Graduate Studies. Mentoring run solely by the Rutgers Physics Department qualifies as neither, so the service criterion is not met. Outstanding academic progress and the advisor's confirmation are satisfied but do not make up for it.",
+     "pages": [
+      31
+     ],
+     "confidence": "high",
+     "notes": ""
+    },
+    "fact_checker": {
+     "id": "q001209",
+     "my_answer": "No; Fellows must have a record of service to the Electrical or Computer Engineering Department or the School of Graduate Studies, and service solely to the Physics Department meets neither.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001209",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Key point 3 ('Academic and research progress are separate reappointment criteria') and the matching final answer sentence go beyond what the question asks; the question only asks whether the service criterion is met.",
+      "The item is a single-hop check, so 'easy' is appropriate."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the third key_point and delete the final sentence of the answer ('The Fellow's academic and research progress satisfy separate criteria.'). Keep the answer as 'No. Fellows need a record of service to the Electrical or Computer Engineering Department or the School of Graduate Studies.'",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the third key point and the final answer sentence about academic and research progress, because the question asks only about the service criterion. Trimmed the evidence to the service-criterion quote.",
+   "at": "2026-12-13T23:46:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:48:06",
+   "version": {
+    "id": "q001209",
+    "question": "I'm reviewing an ECE PhD Fellow for reappointment. Their academic progress is outstanding and their advisor confirms that research is advancing well. Their only service was unpaid mentoring run solely by the Rutgers Physics Department. Does that meet the fellowship service criterion?",
+    "answer": "No. Fellows need a record of service to the Electrical or Computer Engineering Department or the School of Graduate Studies.",
+    "key_points": [
+     "Service solely to the Physics Department does not meet the service criterion.",
+     "Qualifying service is to the Electrical or Computer Engineering Department or the School of Graduate Studies."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "Additionally, Fellows are required to have a record of service to either the\nElectrical or Computer Engineering Department or the School of Graduate Studies.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "11"
+    ],
+    "topic": "Fellowship service eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "faculty fellowship reviewer"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001209",
+     "answer": "No. For reappointment, a Fellow must have a record of service to either the Electrical or Computer Engineering Department or the School of Graduate Studies. Unpaid mentoring run solely by the Physics Department is service to neither, so the service criterion is not met even though the academic progress and advisor confirmation are satisfied.",
+     "pages": [
+      31
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether service to another unit can count through an exception. It names only the ECE Department and SGS. If the mentoring had any ECE or SGS involvement, the answer could differ."
+    },
+    "fact_checker": {
+     "id": "q001209",
+     "my_answer": "No; for reappointment a Fellow needs a record of service to the Electrical or Computer Engineering Department or the School of Graduate Studies, and service run solely by Physics is neither.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001209",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question is answerable from one sentence of Section 11 and the answer is fairly guessable, so it is low in discriminating value. The 'outstanding progress' and 'advisor confirms' details are distractors that do not affect the verdict."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:48:06"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:49:25"
+  }
+ ],
+ "updated": "2026-12-13T23:49:25",
+ "reviews": {
+  "solver": {
+   "id": "q001209",
+   "answer": "No. For reappointment, a Fellow must have a record of service to either the Electrical or Computer Engineering Department or the School of Graduate Studies. Unpaid mentoring run solely by the Physics Department is service to neither, so the service criterion is not met even though the academic progress and advisor confirmation are satisfied.",
+   "pages": [
+    31
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether service to another unit can count through an exception. It names only the ECE Department and SGS. If the mentoring had any ECE or SGS involvement, the answer could differ."
+  },
+  "fact_checker": {
+   "id": "q001209",
+   "my_answer": "No; for reappointment a Fellow needs a record of service to the Electrical or Computer Engineering Department or the School of Graduate Studies, and service run solely by Physics is neither.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001209",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question is answerable from one sentence of Section 11 and the answer is fairly guessable, so it is low in discriminating value. The 'outstanding progress' and 'advisor confirms' details are distractors that do not affect the verdict."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD fellowship reappointment criteria",
+  "theme": "Whether service to a different department satisfies the fellowship service requirement.",
+  "tests": "Fellows must have a record of service to either the Electrical or Computer Engineering Department or the School of Graduate Studies; service solely to another department (e.g., Physics) does not qualify.",
+  "skill": "apply a rule to a case",
+  "text": "PhD fellowship reappointment criteria. Whether service to a different department satisfies the fellowship service requirement. Tests: Fellows must have a record of service to either the Electrical or Computer Engineering Department or the School of Graduate Studies; service solely to another department (e.g., Physics) does not qualify. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001209",
+  "my_answer": "No. Fellows must have a record of service to the Electrical or Computer Engineering Department or the School of Graduate Studies. Service run solely by the Physics Department is neither, so it does not meet the criterion.",
+  "pages": [
+   31
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

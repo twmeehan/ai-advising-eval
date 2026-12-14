@@ -1,0 +1,369 @@
+{
+ "question": "I'm a Rutgers–New Brunswick senior applying through the five-year BS/MS route and want to study Machine Learning. Since BS/MS applicants don't need a personal statement, do I still have to name my specialization in my application?",
+ "answer": "Yes. Name at least one specialization area, such as Machine Learning, in your online application. The BS/MS route waives the personal statement, but it does not waive the requirement that every prospective MS candidate specify at least one specialization area in the online application.",
+ "key_points": [
+  "Yes: the BS/MS personal-statement waiver does not waive the specialization requirement.",
+  "The applicant must specify at least one specialization area in the online application."
+ ],
+ "evidence": [
+  {
+   "page": 7,
+   "quote": "Prospective candidates for both the MS and PhD\ndegrees must specify at least one specialization area of graduate study, as outlined in Section 1.\nIntroduction, in both their online application and accompanying materials (personal statement and resume).",
+   "found_pages": [
+    7
+   ]
+  },
+  {
+   "page": 8,
+   "quote": "These students benefit from waived admission application fees, no need for\na personal statement, and potential exemptions from obtaining recommendation letters based on their\nGPA.",
+   "found_pages": [
+    8
+   ]
+  }
+ ],
+ "sections": [
+  "2",
+  "2.2"
+ ],
+ "topic": "BS/MS specialization declaration",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "BS/MS applicant",
+ "id": "q000988",
+ "status": "rejected",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "BS/MS streamlined application and specialization declaration",
+   "theme": "A BS/MS applicant takes the personal statement waiver to mean that the streamlined application also waives the requirement to identify a specialization.",
+   "tests": "The general admissions rules require prospective MS candidates to identify at least one specialization. The combined-program application waives the personal statement.",
+   "bank_sim": 0.8242
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A BS/MS applicant takes the personal statement waiver to mean that the streamlined application also waives the requireme",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:33:09",
+   "version": {
+    "id": "q000988",
+    "question": "I'm a Rutgers–New Brunswick senior applying through the five-year BS/MS route. I want to study Machine Learning, but since I don't have to write a personal statement, I was going to leave my specialization out of the application and résumé and bring it up after admission. Is that okay?",
+    "answer": "No. Identify at least one specialization in your online application and résumé. The streamlined BS/MS route waives the personal statement, while the general MS admissions requirement to identify a specialization still applies.",
+    "key_points": [
+     "The BS/MS personal statement waiver does not waive specialization identification.",
+     "The applicant must specify at least one specialization in the online application.",
+     "The applicant must identify the specialization in the résumé."
+    ],
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Prospective candidates for both the MS and PhD\ndegrees must specify at least one specialization area of graduate study, as outlined in Section 1.\nIntroduction, in both their online application and accompanying materials (personal statement and resume).",
+      "found_pages": [
+       7
+      ]
+     },
+     {
+      "page": 8,
+      "quote": "These students benefit from waived admission application fees, no need for\na personal statement, and potential exemptions from obtaining recommendation letters based on their\nGPA.",
+      "found_pages": [
+       8
+      ]
+     }
+    ],
+    "sections": [
+     "2",
+     "2.2"
+    ],
+    "topic": "BS/MS specialization declaration",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000988",
+     "answer": "No, don't leave it out. The handbook says prospective MS and PhD candidates must specify at least one specialization area in both the online application and the accompanying materials (personal statement and resume). All MS students must also declare a specialization (Appendix B areas, including Machine Learning). The BS/MS route waives the personal statement, but nothing waives the specialization, so list Machine Learning in the application and on your resume.",
+     "pages": [
+      7,
+      11,
+      8
+     ],
+     "confidence": "medium",
+     "notes": "The specialization sentence on p.7 refers to MS and PhD candidates and mentions a personal statement and resume. The BS/MS section lists no personal statement and no specialization field, and does not say how to declare one. Whether it strictly applies to BS/MS applicants is not explicit. The BS/MS application steps show no specialization entry. Contact the Graduate Program Office if the portal has no field for it."
+    },
+    "fact_checker": {
+     "id": "q000988",
+     "my_answer": "No. Prospective MS candidates must specify at least one specialization in the online application and the accompanying materials, and the BS/MS personal-statement waiver does not lift this. All MS students must also declare a specialization.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The p.7 rule covers 'prospective candidates for ... the MS ... degrees'. It does not name BS/MS applicants, and the BS/MS application steps on p.8 list no specialization field and no résumé. The answer infers that the rule applies, which is defensible because BS/MS is an MS degree. That inference should be anchored with p.11: 'All MS students must declare their intent to specialize in one of the areas outlined in Appendix B'."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Add evidence from p.11: 'All MS students must declare their intent to specialize in one of the areas outlined in  Appendix B — MS Core/Elective Courses by Specialization Area.' Optionally reword the last sentence of the answer to: 'the requirement that MS applicants specify a specialization in the application and accompanying materials (e.g., résumé) still applies.' This avoids implying the handbook explicitly requires BS/MS applicants to submit a résumé."
+    },
+    "quality": {
+     "id": "q000988",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook's specialization-identification rule names the personal statement and résumé as the accompanying materials. The BS/MS section waives the personal statement but does not restate the specialization rule, so the reference answer's extension to the BS/MS route is a reasonable inference, not a quoted rule. This is acceptable but could be read as ambiguous."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added the p.11 evidence ('All MS students must declare their intent to specialize...') to anchor the inference that the specialization requirement applies to BS/MS students, and added Section 3.2. Reworded the answer and the résumé key point to say 'accompanying materials (e.g., résumé)', so they no longer imply the handbook explicitly requires BS/MS applicants to submit a résumé.",
+   "at": "2026-12-13T19:34:37"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:37:13",
+   "version": {
+    "id": "q000988",
+    "question": "I'm a Rutgers–New Brunswick senior applying through the five-year BS/MS route. I want to study Machine Learning, but since I don't have to write a personal statement, I was going to leave my specialization out of the application and résumé and bring it up after admission. Is that okay?",
+    "answer": "No. Specify at least one specialization, such as Machine Learning, in your online application. The BS/MS route waives the personal statement, but the requirement that MS applicants specify a specialization in the application and accompanying materials (e.g., résumé) still applies, and all MS students must declare a specialization.",
+    "key_points": [
+     "The BS/MS personal statement waiver does not waive specialization identification.",
+     "The applicant must specify at least one specialization in the online application.",
+     "The specialization should also appear in accompanying materials such as the résumé."
+    ],
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Prospective candidates for both the MS and PhD\ndegrees must specify at least one specialization area of graduate study, as outlined in Section 1.\nIntroduction, in both their online application and accompanying materials (personal statement and resume).",
+      "found_pages": [
+       7
+      ]
+     },
+     {
+      "page": 8,
+      "quote": "These students benefit from waived admission application fees, no need for\na personal statement, and potential exemptions from obtaining recommendation letters based on their\nGPA.",
+      "found_pages": [
+       8
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "All MS students must declare their intent to specialize in one of the areas outlined\nin  Appendix B — MS Core/Elective Courses by Specialization Area.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "2",
+     "2.2",
+     "3.2"
+    ],
+    "topic": "BS/MS specialization declaration",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000988",
+     "answer": "Not advisable. The handbook says prospective MS and PhD candidates must specify at least one specialization area in the online application and accompanying materials (personal statement and resume). The BS/MS route waives the personal statement and application fee, but nothing exempts BS/MS applicants from naming a specialization. Name Machine Learning in your application and your resume. MS students must also declare a specialization.",
+     "pages": [
+      7,
+      8,
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The requirement is stated for 'MS and PhD' applicants (p.7). The BS/MS section (pp.8-9) does not mention specialization or a resume, so whether it technically applies to BS/MS is ambiguous. Confirm with the ECE Graduate Program Coordinator."
+    },
+    "fact_checker": {
+     "id": "q000988",
+     "my_answer": "No. Page 7 requires prospective MS candidates to name at least one specialization in their online application and accompanying materials (such as the résumé). The BS/MS route waives only the fee, the personal statement and possibly the letters, not this requirement, so name Machine Learning in both.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor, not disqualifying: the BS/MS section (pp. 8-9) is silent on specialization and résumés. The p. 7 rule covers 'Prospective candidates for both the MS and PhD degrees', and p. 7 lists the combined BS/MS among the degree programs leading to an MS. So applying the rule to BS/MS applicants is a direct reading, not a stretch. The solver's caution stems from the same silence, but its substantive answer matches the reference."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000988",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Key point 3 and the answer claim the specialization must also appear in the résumé for BS/MS applicants. The handbook's requirement names 'personal statement and resume' as accompanying materials, but the BS/MS route waives the personal statement and its three-step application steps mention no résumé. So the résumé claim is not supported for this applicant. The BS/MS application steps also list no specialization field, so 'specify in the online application' is not directly verifiable for this route. The question is somewhat leading because it sets up the rationale for the answer."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the reference answer and key points to rely only on the rule that MS candidates must specify at least one specialization in the online application and accompanying materials (Section 2), and that the personal statement waiver does not remove the specialization requirement. Delete the résumé claim from the answer (the '(e.g., résumé)' parenthetical) and delete key point 3. Keep the 'No' verdict and key points 1 and 2. Optionally reword the question to remove the leading rationale, e.g., 'I'm a Rutgers–New Brunswick senior applying through the five-year BS/MS route and want to study Machine Learning. Do I need to name my specialization in the application?'",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unsupported résumé claim from the answer and deleted key point 3. The BS/MS route waives the personal statement, and its application steps never mention a résumé. Reworded the question to remove the leading 'bring it up after admission' rationale while keeping the waiver-vs-specialization concept. This flips the verdict wording from 'No' to 'Yes', with the same substance. Drop",
+   "at": "2026-12-13T19:37:45"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T19:38:53",
+   "version": {
+    "id": "q000988",
+    "question": "I'm a Rutgers–New Brunswick senior applying through the five-year BS/MS route and want to study Machine Learning. Since BS/MS applicants don't need a personal statement, do I still have to name my specialization in my application?",
+    "answer": "Yes. Name at least one specialization area, such as Machine Learning, in your online application. The BS/MS route waives the personal statement, but it does not waive the requirement that every prospective MS candidate specify at least one specialization area in the online application.",
+    "key_points": [
+     "Yes: the BS/MS personal-statement waiver does not waive the specialization requirement.",
+     "The applicant must specify at least one specialization area in the online application."
+    ],
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Prospective candidates for both the MS and PhD\ndegrees must specify at least one specialization area of graduate study, as outlined in Section 1.\nIntroduction, in both their online application and accompanying materials (personal statement and resume).",
+      "found_pages": [
+       7
+      ]
+     },
+     {
+      "page": 8,
+      "quote": "These students benefit from waived admission application fees, no need for\na personal statement, and potential exemptions from obtaining recommendation letters based on their\nGPA.",
+      "found_pages": [
+       8
+      ]
+     }
+    ],
+    "sections": [
+     "2",
+     "2.2"
+    ],
+    "topic": "BS/MS specialization declaration",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000988",
+     "answer": "Yes, most likely. The handbook says prospective MS and PhD candidates must specify at least one specialization area in both the online application and the accompanying materials (personal statement and resume). BS/MS applicants are exempt from the personal statement, but the handbook does not exempt them from naming a specialization. The BS/MS application steps listed (applicant type, degree type, area of study, location, program, term) have no specialization field. So state Machine Learning in your application where you can, and confirm with the Graduate Program Office (ECEGradProgram@soe.rutgers.edu). Once you are an MS student you must declare a specialization anyway (Section 3.2), and Machine Learning is an MS specialization (Appendix B.3).",
+     "pages": [
+      7,
+      8,
+      11,
+      35
+     ],
+     "confidence": "low",
+     "notes": "The handbook does not directly say whether BS/MS applicants must name a specialization. The general rule on p.7 applies to 'MS and PhD' candidates and refers to the personal statement and resume, which BS/MS applicants may not submit. The BS/MS application steps on p.8 include no specialization field. The handbook is silent on this exact case, so the answer is an inference. Section 2 lists BS/MS as a degree program separate from the MS, which leaves it unclear whether the rule covers BS/MS applicants."
+    },
+    "fact_checker": {
+     "id": "q000988",
+     "my_answer": "The handbook does not settle this. Page 7 requires 'MS and PhD' applicants to name a specialization in the online application and personal statement/resume, but it lists BS/MS as a separate program. The BS/MS application steps on page 8 include no specialization field, so a definite 'yes' is an inference.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The definite 'Yes' is not directly supported. The p.7 rule applies to 'Prospective candidates for both the MS and PhD degrees'. Section 2 (p.7) lists 'MS, Rutgers combined BS/MS, and PhD degrees' as separate programs, so it is unclear whether the rule covers BS/MS applicants.",
+      "'Name at least one specialization area ... in your online application' presents an application action the handbook never describes for BS/MS applicants. The p.8 application steps (Applicant Type, Degree Type, Area of Study, Location, Program Selection, Term) contain no specialization field.",
+      "'it does not waive the requirement' assumes the p.7 requirement binds BS/MS applicants. The handbook never says so."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The p.7 rule requires the specialization 'in both their online application and accompanying materials (personal statement and resume)'. BS/MS applicants submit no personal statement (p.8), and the handbook never mentions a resume for them. This shows the rule was framed for regular applicants, and its application to BS/MS applicants is ambiguous.",
+      "The blind solver read the same text, rated it 'low' confidence, and flagged the gap. Both readings are defensible, so the item hinges on handbook silence or unclear scope."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000988",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Mildly leading: the 'Since ... don't need a personal statement, do I still have to...' framing signals that the answer is 'yes'.",
+      "The handbook's specialization rule names the online application and the accompanying materials (personal statement and resume). It does not say how BS/MS applicants, who have no personal statement, declare their specialization. The answer's reliance on the online application is a reasonable inference that the reference should flag as such.",
+      "The answer's example ('such as Machine Learning') echoes the question's own wording, which adds nothing to the gradeable content."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The definite 'Yes' is not directly supported. The p.7 rule applies to 'Prospective candidates for both the MS and PhD degrees'. Section 2 (p.7) lists 'MS, Rutgers combined BS/MS, and PhD degrees' as separate programs, so it is unclear whether the rule covers BS/MS applicants.\", \"'Name at least one specialization area ... in your online application' presents an application action the handbook nev",
+   "at": "2026-12-13T19:38:53"
+  }
+ ],
+ "updated": "2026-12-13T19:38:53",
+ "reviews": {
+  "solver": {
+   "id": "q000988",
+   "answer": "Yes, most likely. The handbook says prospective MS and PhD candidates must specify at least one specialization area in both the online application and the accompanying materials (personal statement and resume). BS/MS applicants are exempt from the personal statement, but the handbook does not exempt them from naming a specialization. The BS/MS application steps listed (applicant type, degree type, area of study, location, program, term) have no specialization field. So state Machine Learning in your application where you can, and confirm with the Graduate Program Office (ECEGradProgram@soe.rutgers.edu). Once you are an MS student you must declare a specialization anyway (Section 3.2), and Machine Learning is an MS specialization (Appendix B.3).",
+   "pages": [
+    7,
+    8,
+    11,
+    35
+   ],
+   "confidence": "low",
+   "notes": "The handbook does not directly say whether BS/MS applicants must name a specialization. The general rule on p.7 applies to 'MS and PhD' candidates and refers to the personal statement and resume, which BS/MS applicants may not submit. The BS/MS application steps on p.8 include no specialization field. The handbook is silent on this exact case, so the answer is an inference. Section 2 lists BS/MS as a degree program separate from the MS, which leaves it unclear whether the rule covers BS/MS applicants."
+  },
+  "fact_checker": {
+   "id": "q000988",
+   "my_answer": "The handbook does not settle this. Page 7 requires 'MS and PhD' applicants to name a specialization in the online application and personal statement/resume, but it lists BS/MS as a separate program. The BS/MS application steps on page 8 include no specialization field, so a definite 'yes' is an inference.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The definite 'Yes' is not directly supported. The p.7 rule applies to 'Prospective candidates for both the MS and PhD degrees'. Section 2 (p.7) lists 'MS, Rutgers combined BS/MS, and PhD degrees' as separate programs, so it is unclear whether the rule covers BS/MS applicants.",
+    "'Name at least one specialization area ... in your online application' presents an application action the handbook never describes for BS/MS applicants. The p.8 application steps (Applicant Type, Degree Type, Area of Study, Location, Program Selection, Term) contain no specialization field.",
+    "'it does not waive the requirement' assumes the p.7 requirement binds BS/MS applicants. The handbook never says so."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The p.7 rule requires the specialization 'in both their online application and accompanying materials (personal statement and resume)'. BS/MS applicants submit no personal statement (p.8), and the handbook never mentions a resume for them. This shows the rule was framed for regular applicants, and its application to BS/MS applicants is ambiguous.",
+    "The blind solver read the same text, rated it 'low' confidence, and flagged the gap. Both readings are defensible, so the item hinges on handbook silence or unclear scope."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000988",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Mildly leading: the 'Since ... don't need a personal statement, do I still have to...' framing signals that the answer is 'yes'.",
+    "The handbook's specialization rule names the online application and the accompanying materials (personal statement and resume). It does not say how BS/MS applicants, who have no personal statement, declare their specialization. The answer's reliance on the online application is a reasonable inference that the reference should flag as such.",
+    "The answer's example ('such as Machine Learning') echoes the question's own wording, which adds nothing to the gradeable content."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

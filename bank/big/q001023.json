@@ -1,0 +1,228 @@
+{
+ "question": "I entered the full-time ECE PhD after my MS. I’ll finish my paperwork just after the May deadline in year six, and my six-year mark falls in August. I was counting on a summer degree date. What’s the next scheduled conferral after May, and what happens if I’m still pursuing the degree past my six-year mark?",
+ "answer": "October is the next scheduled conferral after May. If you remain in the full-time PhD program beyond six years, your case is subject to Academic Standing Committee review, which can lead to probation or eventual dismissal.",
+ "key_points": [
+  "October is the next scheduled conferral after May.",
+  "Exceeding six years of full-time PhD study after an MS triggers Academic Standing Committee review.",
+  "Probation or eventual dismissal can follow the review."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "The Rutgers School of Graduate Studies (SGS) confers degrees at three distinct times throughout the\nacademic year, corresponding to January, May, and October degree dates.",
+   "found_pages": [
+    17,
+    25
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "For those pursuing the full-time PhD degree post their MS, the ECE Graduate Program\nstipulates a time limit of 6 years.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students exceeding these durations will be subject to review by the Academic Standing\nCommittee, leading to academic probation or eventual dismissal from the program.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "4.5",
+  "8.1"
+ ],
+ "topic": "Conferral and time limit",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "full-time PhD student admitted after an MS",
+ "id": "q001023",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:32:58",
+ "source": {
+  "idea": {
+   "category": "PhD time limit and conferral planning",
+   "theme": "A full-time PhD student admitted after an MS expects to finish just after the May paperwork deadline in year six and is counting on a summer degree date to stay within the program's time limit.",
+   "tests": "SGS confers degrees in January, May, and October. The program stipulates six years for full-time doctoral study after an MS and subjects students who exceed that duration to Academic Standing Committee review.",
+   "bank_sim": 0.8107
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A full-time PhD student admitted after an MS expects to finish just after the May paperwork deadline in year six and is ",
+   "at": "2026-12-13T19:32:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:35:41",
+   "version": {
+    "id": "q001023",
+    "question": "I entered the full-time ECE PhD after my MS. I’ll finish my paperwork just after the May deadline in year six, and my six-year mark falls in August. I was counting on a summer degree date. What’s the next scheduled conferral after May, and what happens if I’m still pursuing the degree past my six-year mark?",
+    "answer": "October is the next scheduled conferral after May. If you remain in the full-time PhD program beyond six years, your case is subject to Academic Standing Committee review, which can lead to probation or eventual dismissal.",
+    "key_points": [
+     "October is the next scheduled conferral after May.",
+     "Exceeding six years of full-time PhD study after an MS triggers Academic Standing Committee review.",
+     "Probation or eventual dismissal can follow the review."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "The Rutgers School of Graduate Studies (SGS) confers degrees at three distinct times throughout the\nacademic year, corresponding to January, May, and October degree dates.",
+      "found_pages": [
+       17,
+       25
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "For those pursuing the full-time PhD degree post their MS, the ECE Graduate Program\nstipulates a time limit of 6 years.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students exceeding these durations will be subject to review by the Academic Standing\nCommittee, leading to academic probation or eventual dismissal from the program.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "4.5",
+     "8.1"
+    ],
+    "topic": "Conferral and time limit",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "full-time PhD student admitted after an MS"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001023",
+     "answer": "SGS confers degrees in January, May and October, so after May the next conferral is October. Nothing is scheduled for the summer. If you pass your six-year limit (post-MS full-time PhD), you will be reviewed by the Academic Standing Committee. That review can lead to academic probation or eventual dismissal, and exceeding the sixth year is a potential trigger for probation.",
+     "pages": [
+      25,
+      28,
+      29
+     ],
+     "confidence": "high",
+     "notes": "The handbook says only that deadlines for each degree date are on the SGS website and that the student must track them. It does not give the exact dates. Probation for exceeding the time limit is described as a potential trigger, not automatic."
+    },
+    "fact_checker": {
+     "id": "q001023",
+     "my_answer": "SGS confers degrees in January, May and October, so October is the next conferral after May. Running past the 6-year post-MS full-time PhD limit leads to Academic Standing Committee review, which can result in academic probation or eventual dismissal.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "p28 says exceeding the limit means review 'leading to academic probation or eventual dismissal'. p29 lists it only as a 'potential trigger' for probation. The reference's 'can lead to' is consistent with both passages, so this is not a defect."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001023",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Asks two related parts (next conferral date and six-year consequence), which is within the focus limit.",
+      "The August six-year mark and the 'just after May' paperwork detail are needed to frame the question and are consistent with Sections 3.7/4.5 and 8.1."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:35:41"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q001023",
+   "answer": "SGS confers degrees in January, May and October, so after May the next conferral is October. Nothing is scheduled for the summer. If you pass your six-year limit (post-MS full-time PhD), you will be reviewed by the Academic Standing Committee. That review can lead to academic probation or eventual dismissal, and exceeding the sixth year is a potential trigger for probation.",
+   "pages": [
+    25,
+    28,
+    29
+   ],
+   "confidence": "high",
+   "notes": "The handbook says only that deadlines for each degree date are on the SGS website and that the student must track them. It does not give the exact dates. Probation for exceeding the time limit is described as a potential trigger, not automatic."
+  },
+  "fact_checker": {
+   "id": "q001023",
+   "my_answer": "SGS confers degrees in January, May and October, so October is the next conferral after May. Running past the 6-year post-MS full-time PhD limit leads to Academic Standing Committee review, which can result in academic probation or eventual dismissal.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "p28 says exceeding the limit means review 'leading to academic probation or eventual dismissal'. p29 lists it only as a 'potential trigger' for probation. The reference's 'can lead to' is consistent with both passages, so this is not a defect."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001023",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Asks two related parts (next conferral date and six-year consequence), which is within the focus limit.",
+    "The August six-year mark and the 'just after May' paperwork detail are needed to frame the question and are consistent with Sections 3.7/4.5 and 8.1."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Degree conferral dates and PhD time limit",
+  "theme": "The next degree conferral date after May and the consequence of exceeding the six-year full-time PhD limit after an MS.",
+  "tests": "SGS confers degrees in January, May, and October, so October follows May; the full-time PhD after MS has a 6-year time limit; exceeding it leads to Academic Standing Committee review, probation or eventual dismissal.",
+  "skill": "combine two rules",
+  "text": "Degree conferral dates and PhD time limit. The next degree conferral date after May and the consequence of exceeding the six-year full-time PhD limit after an MS. Tests: SGS confers degrees in January, May, and October, so October follows May; the full-time PhD after MS has a 6-year time limit; exceeding it leads to Academic Standing Committee review, probation or eventual dismissal. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001023",
+  "my_answer": "SGS confers degrees only in January, May and October, so there is no summer date; the next conferral after May is October (pp.17, 25). Full-time PhD students who entered after an MS have a 6-year limit. Exceeding it subjects you to Academic Standing Committee review, which can lead to academic probation or eventual dismissal (pp.28-29; §8.4 lists this as a potential, not automatic, probation trigger).",
+  "pages": [
+   25,
+   28,
+   29
+  ],
+  "problems": [
+   "Minor wording difference: §8.1 says the review leads to probation or dismissal, while §8.4 says it may. The reference's 'can lead' is consistent with both."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

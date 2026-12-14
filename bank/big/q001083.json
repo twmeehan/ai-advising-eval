@@ -1,0 +1,397 @@
+{
+ "question": "I completed two full-time semesters of the regular MS, then missed one semester of registration. The ECE office just approved my readmission for fall. A company in my specialization wants me to start a 12-week full-time placement in July. My GPA is 3.4, and I have no Incompletes. Can I start the placement in July and arrange the internship credit after I re-enroll in the fall?",
+ "answer": "No. A for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts, so you cannot arrange the credit after you begin in July. Your fall readmission does not change this.",
+ "key_points": [
+  "The for-credit internship must be pre-approved by the ECE Graduate Program Office before the internship starts.",
+  "Credit therefore cannot be arranged after the July start, including after re-enrolling in the fall."
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "It must be pre-approved by the ECE Graduate Program Office before\nthe start of the internship",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "The for-credit internship must be pre-approved by the ECE Graduate Program Office\nbefore the start of the internship.",
+   "found_pages": [
+    58
+   ]
+  }
+ ],
+ "sections": [
+  "3.5",
+  "Appendix G.1"
+ ],
+ "topic": "Internship credit pre-approval",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "returning MS student",
+ "id": "q001083",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Internship eligibility and registration lapse",
+   "theme": "An MS student returns after a one-semester registration lapse and has a full-time internship offer that starts before regular enrollment resumes.",
+   "tests": "A one-semester lapse requires an approved readmission application, and the for-credit internship policy separately requires full-time MS enrollment and approval before the placement begins.",
+   "bank_sim": 0.8056
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student returns after a one-semester registration lapse and has a full-time internship offer that starts before re",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T23:39:56",
+   "version": {
+    "id": "q001083",
+    "question": "I completed two full-time semesters of the regular MS, then missed one semester of registration. The ECE office just approved my readmission for fall, when I'll resume full-time enrollment. A company in my specialization wants me to start a 12-week full-time placement in July. My GPA is 3.4, and I have no Incompletes. Can my approved fall readmission let me start in July and arrange internship credit once I enroll?",
+    "answer": "No. Fall readmission does not put you in full-time MS enrollment for the July placement. The for-credit internship requires full-time MS enrollment and ECE Graduate Program Office approval before the internship starts.",
+    "key_points": [
+     "Approved readmission for fall does not establish full-time MS enrollment for the July placement.",
+     "For-credit internship participation requires full-time MS enrollment.",
+     "The ECE Graduate Program Office must approve the internship before it starts."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 14,
+      "quote": "Students must be enrolled full-time in the MS program,",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "The for-credit internship must be pre-approved by the ECE Graduate Program Office\nbefore the start of the internship.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "12.2",
+     "Appendix G.1"
+    ],
+    "topic": "Internship Before Enrollment Resumes",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "returning MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001083",
+     "answer": "Not safely. The for-credit internship requires you to be enrolled full-time in the MS program, to have completed at least two semesters (you have), to have a GPA of 3.0 or higher (you do), and to have ECE Graduate Program Office approval before the internship starts. The approval process takes about 3 weeks. Your readmission covers fall, not a July start. The handbook does not say that a fall readmission or a later fall registration can cover a summer internship, so you should not assume it can. Submit the For-Credit Internship Application and get written approval before July, and confirm with the Graduate Program Office how you would be enrolled and registered for 601/602 in summer. The 12-week length and your GPA are fine.",
+     "pages": [
+      14,
+      15,
+      32,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "The handbook requires full-time enrollment but does not say how that applies in a summer term, and it does not address registering in a later term for an earlier internship. So the answer is a cautious no, not an explicit prohibition."
+    },
+    "fact_checker": {
+     "id": "q001083",
+     "my_answer": "No. A for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts (allow about 3 weeks), so you cannot start in July and arrange the credit afterwards; the handbook does not say whether a fall readmission gives you full-time MS enrollment for a summer placement.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer's lead claim, 'Fall readmission does not put you in full-time MS enrollment for the July placement', has no handbook support. Section 12.2 (p.32) covers only the readmission application. Neither Section 3.5 (p.14) nor Appendix G.1 (p.58) says how full-time enrollment applies to a summer internship. The only summer full-time rule (p.59, 0 credits in summer) is specific to CPT. Key point 1 repeats the same unsupported claim."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not say how 'enrolled full-time in the MS program' (p.14) applies in summer or to a student readmitted for the following fall. The enrollment-based reasoning therefore rests on unclear text. The decisive and clearly supported reason is the pre-approval rule (pp.14, 58): credit cannot be arranged after the internship has started."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer to rest only on the pre-approval rule, for example: 'No. A for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts (the approval process takes about 3 weeks), so credit cannot be arranged after you begin in July. Readmission for fall does not change this.' Delete key point 1 and the 'requires full-time MS enrollment' key point, or reword it to say the handbook does not address how full-time enrollment applies to summer. Keep the p.58 pre-approval quote. Optionally add the p.58 quote 'Please also account for a period of 3 weeks for the process to be completed'. The p.32 readmission quote can stay or be dropped."
+    },
+    "quality": {
+     "id": "q001083",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer depends on reading that a student with approved fall readmission is not yet enrolled full-time in July. The handbook does not state this directly, so it is an inference from the full-time enrollment rule and the readmission rule.",
+      "The question's second clause ('arrange internship credit once I enroll') is only addressed implicitly by the answer's pre-approval point."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unsupported claim that fall readmission does not give full-time MS enrollment for a July placement. The handbook does not say how full-time enrollment applies in summer. Narrowed the question to arranging credit after the internship starts, which has one crisp answer. The answer now rests only on the pre-approval rule (pp.14, 58) and adds the 3-week processing note. Dropped th",
+   "at": "2026-12-13T23:40:31"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:41:27",
+   "version": {
+    "id": "q001083",
+    "question": "I completed two full-time semesters of the regular MS, then missed one semester of registration. The ECE office just approved my readmission for fall. A company in my specialization wants me to start a 12-week full-time placement in July. My GPA is 3.4, and I have no Incompletes. Can I start the placement in July and arrange the internship credit after I re-enroll in the fall?",
+    "answer": "No. A for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts, so you cannot arrange the credit after you begin in July. Your fall readmission does not change this. To get credit, submit the For-Credit Internship Application and obtain approval before the start date, allowing about 3 weeks for processing.",
+    "key_points": [
+     "The for-credit internship must be pre-approved by the ECE Graduate Program Office before the internship starts.",
+     "Credit therefore cannot be arranged after the July start, including after re-enrolling in the fall."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "It must be pre-approved by the ECE Graduate Program Office before\nthe start of the internship",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "The for-credit internship must be pre-approved by the ECE Graduate Program Office\nbefore the start of the internship.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Please also account for a period of 3 weeks for the process to be completed",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "Appendix G.1"
+    ],
+    "topic": "Internship credit pre-approval",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "returning MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001083",
+     "answer": "No, not as a for-credit internship. The internship must be pre-approved by the ECE Graduate Program Office before it starts (allow about 3 weeks for processing), so credit cannot be arranged after the fact. You also must be enrolled full-time in the MS program, and your re-enrollment only begins in fall, after the July start. You meet the other criteria: you have completed two semesters, your GPA of 3.4 is above the 3.0 minimum, the placement is full-time and at least 10 weeks, and you have no Incompletes. A for-credit route would need the application approved before July, a faculty supervisor, and 1-3 credits of 332:601/602, with a maximum of 6 internship credits. Otherwise you could do the placement as a not-for-credit internship.",
+     "pages": [
+      14,
+      15,
+      32,
+      58,
+      8
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say whether a readmitted student can be registered for the summer term before the fall, or whether readmission makes you 'enrolled' for the July start. I assumed enrollment begins with the fall term. If you are an international student, work authorization such as CPT also applies, and that was not stated."
+    },
+    "fact_checker": {
+     "id": "q001083",
+     "my_answer": "No: a for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts (pp.14, 58), so credit can't be arranged after a July start.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The final sentence ('To get credit, submit the For-Credit Internship Application and obtain approval before the start date...') implies this student has a workable pre-approval route for July. The handbook doesn't support that. Eligibility item 2 (p.14) also requires that 'Students must be enrolled full-time in the MS program'. This student's readmission takes effect in fall, and the handbook never says whether a readmitted student counts as enrolled for a July start. The handbook doesn't settle the point, so the sentence overstates what the student can do."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The full-time MS enrollment requirement (p.14, item 2) may separately bar a July internship before fall re-enrollment. The handbook doesn't say how this applies to a readmitted student, so the answer shouldn't suggest that pre-approval alone makes credit available."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the last sentence ('To get credit, submit the For-Credit Internship Application and obtain approval before the start date, allowing about 3 weeks for processing.') so the answer only says No: pre-approval by the ECE Graduate Program Office is required before the internship starts, so credit can't be arranged after a July start, and fall readmission doesn't change this. Do not add any claim that a pre-approved July internship would qualify. Keep the key points as they are. Keep the p.14 and the first p.58 evidence quotes, and drop the '3 weeks' quote if the sentence is removed."
+    },
+    "quality": {
+     "id": "q001083",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The reference answer goes beyond the question by adding a procedural sentence (submit the For-Credit Internship Application, about 3 weeks of processing). The question asks only whether the July start and later credit arrangement are allowed.",
+      "The student's other facts (two semesters completed, GPA 3.4, 12 weeks, full-time) are all satisfied, so the answer correctly turns on pre-approval. The item is useful for that reason, but it does not address whether a student who is not registered in summer can still take summer internship credit. The answer does not need to address this, but the question's framing invites it."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the answer ('To get credit, submit the For-Credit Internship Application... about 3 weeks for processing.'). Keep the verdict and the reason tied to pre-approval before the start date. The key_points already match the trimmed answer. Labels stay as they are."
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers flagged the final procedural sentence. It implied that a July pre-approval route would work for this student, but the handbook does not settle whether a student readmitted for fall meets the 'enrolled full-time in the MS program' requirement for a July start. It also went beyond what the question asked. I deleted that sentence and dropped the '3 weeks' evidence quote it rel",
+   "at": "2026-12-13T23:42:08"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:44:22",
+   "version": {
+    "id": "q001083",
+    "question": "I completed two full-time semesters of the regular MS, then missed one semester of registration. The ECE office just approved my readmission for fall. A company in my specialization wants me to start a 12-week full-time placement in July. My GPA is 3.4, and I have no Incompletes. Can I start the placement in July and arrange the internship credit after I re-enroll in the fall?",
+    "answer": "No. A for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts, so you cannot arrange the credit after you begin in July. Your fall readmission does not change this.",
+    "key_points": [
+     "The for-credit internship must be pre-approved by the ECE Graduate Program Office before the internship starts.",
+     "Credit therefore cannot be arranged after the July start, including after re-enrolling in the fall."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "It must be pre-approved by the ECE Graduate Program Office before\nthe start of the internship",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "The for-credit internship must be pre-approved by the ECE Graduate Program Office\nbefore the start of the internship.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "Appendix G.1"
+    ],
+    "topic": "Internship credit pre-approval",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "returning MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001083",
+     "answer": "No. The internship must be pre-approved by the ECE Graduate Program Office before it starts (p.14, p.58), and credit is obtained by registering for 1-3 credits of 16:332:601/602 under a supervising faculty member (p.14). You cannot start in July and arrange credit after re-enrolling in the fall. Your GPA (3.4 vs 3.0 minimum), full-time 12-week length (at least 10 weeks), and absence of Incompletes are fine, and two completed semesters meets the coursework requirement. The practical obstacle is the approval timing: apply early, allowing about 3 weeks for processing (p.58), and the handbook asks for requests at least three weeks before any deadline (p.6). You are readmitted for fall, so you may not be registered in July, and the handbook does not address registering for summer internship credit while in a gap. Verify with the Graduate Program Office whether you can register for summer credit (or be in an eligible status) before July. Internship credit also counts toward general electives and totals at most 6 credits (p.14-15). Also check Special Problems limits (6 credits for MS, p.32). An unapproved, non-credit internship is not prohibited, but it would not earn credit. Note that international students would also need CPT approval (p.58-59), though this was not stated.",
+     "pages": [
+      14,
+      15,
+      58,
+      32,
+      6
+     ],
+     "confidence": "medium",
+     "notes": "Ambiguities: (1) The handbook requires pre-approval before the internship start, so credit cannot be arranged retroactively; this is clear. (2) Unclear whether a student with a missed semester who is readmitted for fall is considered 'enrolled full-time in the MS program' in July (p.14 eligibility requires full-time enrollment); the handbook does not say how readmission timing interacts with summer registration. (3) Section 3.5 lists internship credits under 601/602, but the register-before-internship timing for credit is not explicitly stated, only approval before the start. (4) The question does not say whether the asker is an international student (CPT would apply)."
+    },
+    "fact_checker": {
+     "id": "q001083",
+     "my_answer": "No: a for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts (pp. 14, 58), so credit cannot be arranged after a July start, even once you re-enroll in the fall.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001083",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer depends on one rule (pre-approval before the internship starts). The other details (GPA 3.4, two semesters, no Incompletes, the readmission) are distractors that the student already meets, so the item tests mainly one fact. Its value is moderate, not high.",
+      "The question does not address whether the student is enrolled full-time during the July gap before readmission takes effect, which the handbook's internship eligibility rule (full-time enrollment) could raise. The answer is still correct because the pre-approval rule decides it, so this does not block grading.",
+      "The reference answer's claim that fall readmission does not change the pre-approval requirement is a reasonable inference, since the handbook says nothing that would make readmission relevant to pre-approval. It is not stated explicitly."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T23:44:22"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:47:48"
+  }
+ ],
+ "updated": "2026-12-13T23:47:48",
+ "reviews": {
+  "solver": {
+   "id": "q001083",
+   "answer": "No. The internship must be pre-approved by the ECE Graduate Program Office before it starts (p.14, p.58), and credit is obtained by registering for 1-3 credits of 16:332:601/602 under a supervising faculty member (p.14). You cannot start in July and arrange credit after re-enrolling in the fall. Your GPA (3.4 vs 3.0 minimum), full-time 12-week length (at least 10 weeks), and absence of Incompletes are fine, and two completed semesters meets the coursework requirement. The practical obstacle is the approval timing: apply early, allowing about 3 weeks for processing (p.58), and the handbook asks for requests at least three weeks before any deadline (p.6). You are readmitted for fall, so you may not be registered in July, and the handbook does not address registering for summer internship credit while in a gap. Verify with the Graduate Program Office whether you can register for summer credit (or be in an eligible status) before July. Internship credit also counts toward general electives and totals at most 6 credits (p.14-15). Also check Special Problems limits (6 credits for MS, p.32). An unapproved, non-credit internship is not prohibited, but it would not earn credit. Note that international students would also need CPT approval (p.58-59), though this was not stated.",
+   "pages": [
+    14,
+    15,
+    58,
+    32,
+    6
+   ],
+   "confidence": "medium",
+   "notes": "Ambiguities: (1) The handbook requires pre-approval before the internship start, so credit cannot be arranged retroactively; this is clear. (2) Unclear whether a student with a missed semester who is readmitted for fall is considered 'enrolled full-time in the MS program' in July (p.14 eligibility requires full-time enrollment); the handbook does not say how readmission timing interacts with summer registration. (3) Section 3.5 lists internship credits under 601/602, but the register-before-internship timing for credit is not explicitly stated, only approval before the start. (4) The question does not say whether the asker is an international student (CPT would apply)."
+  },
+  "fact_checker": {
+   "id": "q001083",
+   "my_answer": "No: a for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts (pp. 14, 58), so credit cannot be arranged after a July start, even once you re-enroll in the fall.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001083",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer depends on one rule (pre-approval before the internship starts). The other details (GPA 3.4, two semesters, no Incompletes, the readmission) are distractors that the student already meets, so the item tests mainly one fact. Its value is moderate, not high.",
+    "The question does not address whether the student is enrolled full-time during the July gap before readmission takes effect, which the handbook's internship eligibility rule (full-time enrollment) could raise. The answer is still correct because the pre-approval rule decides it, so this does not block grading.",
+    "The reference answer's claim that fall readmission does not change the pre-approval requirement is a reasonable inference, since the handbook says nothing that would make readmission relevant to pre-approval. It is not stated explicitly."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "For-credit internship approval",
+  "theme": "Whether credit for an internship can be arranged after it begins, given readmission.",
+  "tests": "A for-credit internship must be pre-approved by the ECE Graduate Program Office before the internship starts; readmission status does not change this.",
+  "skill": "apply a rule to a case",
+  "text": "For-credit internship approval. Whether credit for an internship can be arranged after it begins, given readmission. Tests: A for-credit internship must be pre-approved by the ECE Graduate Program Office before the internship starts; readmission status does not change this. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001083",
+  "my_answer": "No. A for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts. Credit cannot be arranged after a July start, so re-enrolling in the fall does not help. The 12-week, full-time, in-field placement, the 3.4 GPA and having no Incompletes would otherwise satisfy those criteria, but they do not override the pre-approval rule.",
+  "pages": [
+   14,
+   58
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

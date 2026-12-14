@@ -1,0 +1,185 @@
+{
+ "question": "I'm turning my Machine Vision term project into my non-thesis MS technical paper. Professor Rao taught Machine Vision and supervised the original project. This semester Professor Lin supervised my Special Problems course, where I ran more experiments and revised the manuscript, which is still based on that original project. Professor Lin has seen the newest draft. Can she take over as primary reader on that basis?",
+ "answer": "No. Professor Rao must serve as primary reader because the paper is derived from the course project she supervised. Developing the manuscript further during Special Problems leaves that requirement in place.",
+ "key_points": [
+  "Professor Rao is the required primary reader.",
+  "The primary-reader requirement follows the source course project even when the student develops the manuscript further in Special Problems."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "build upon work from course term papers, course projects, or research derived from Special\nProblems courses",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 55,
+   "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+   "found_pages": [
+    55
+   ]
+  }
+ ],
+ "sections": [
+  "3.4",
+  "Appendix E.2"
+ ],
+ "topic": "Primary Reader After Revisions",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q001145",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:51",
+ "source": {
+  "idea": {
+   "category": "Technical paper development across two courses",
+   "theme": "Identifying the required primary reader when a student adapts a project from one course but develops the paper further during Special Problems with another professor.",
+   "tests": "Appendix E assigns the primary-reader role to the instructor under whom the source course project was undertaken. Special Problems can also provide material for a Technical Paper.",
+   "bank_sim": 0.7925
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Identifying the required primary reader when a student adapts a project from one course but develops the paper further d",
+   "at": "2026-12-13T23:40:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T23:43:32",
+   "version": {
+    "id": "q001145",
+    "question": "I'm turning my Machine Vision term project into my non-thesis MS technical paper. Professor Rao taught Machine Vision and supervised the original project. This semester Professor Lin supervised my Special Problems course, where I ran more experiments and revised the manuscript, which is still based on that original project. Professor Lin has seen the newest draft. Can she take over as primary reader on that basis?",
+    "answer": "No. Professor Rao must serve as primary reader because the paper is derived from the course project she supervised. Developing the manuscript further during Special Problems leaves that requirement in place.",
+    "key_points": [
+     "Professor Rao is the required primary reader.",
+     "The primary-reader requirement follows the source course project even when the student develops the manuscript further in Special Problems."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "build upon work from course term papers, course projects, or research derived from Special\nProblems courses",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     }
+    ],
+    "sections": [
+     "3.4",
+     "Appendix E.2"
+    ],
+    "topic": "Primary Reader After Revisions",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001145",
+     "answer": "No, not on that basis. When a technical paper is derived from a course project, the instructor who supervised that project (Professor Rao) must serve as primary reader. Your paper is still based on the Machine Vision project, so Rao stays primary. Professor Lin can serve as one of the two additional readers if she is ECE graduate faculty. The paper needs approval from three ECE graduate faculty members, including your advisor.",
+     "pages": [
+      13,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "Section 3.4 says the course instructor 'typically' becomes the primary reader, while Appendix E.2 says the instructor 'must' serve. The handbook gives no procedure for changing the primary reader. Section 3.4 also mentions work from Special Problems courses, which could suggest Lin as primary reader if the paper were derived from that research, but here the paper is stated to still derive from the Machine Vision project. Confirm with the Graduate Director."
+    },
+    "fact_checker": {
+     "id": "q001145",
+     "my_answer": "Appendix E.2 says the instructor of the source course project (Rao) 'must' be primary reader, but Section 3.4 says this only 'typically' happens and also lists Special Problems research as a valid basis, so the handbook does not settle whether a paper partly developed under Lin could have her as primary reader.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference answer refers to Professor Rao as 'she'. The question never gives Rao's gender; only Lin is referred to as 'she'. The pronoun is unsupported and may confuse which professor is meant."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 3.4 (p.13) says the course instructor 'Typically' becomes the primary reader, while Appendix E.2 (p.55) says the instructor 'must serve as the primary reader'. The definitive 'No' rests on choosing E.2 over 3.4.",
+      "Section 3.4 (p.13) names 'research derived from Special Problems courses' as a valid basis for the paper. In this scenario the paper was further developed in Special Problems under Lin, so it is arguably derived from both sources. The handbook does not say which supervisor becomes primary reader for a hybrid paper.",
+      "Section 3.4 (p.13) also requires the three approvers to include 'the student's advisor'. Lin's role here is not addressed, which adds further ambiguity."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001145",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Section 3.4 says the course instructor 'typically' becomes primary reader, while Appendix E.2 says the instructor 'must' serve as primary reader for a paper derived from a course project. The answer silently uses the stronger wording.",
+      "The handbook says nothing about whether a Special Problems extension changes the primary-reader rule. The second key point is an extrapolation, not a handbook statement, so the answer is not fully gradeable from the text."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the Special Problems twist. Ask: 'My non-thesis technical paper is derived from the Machine Vision term project that Professor Rao taught and supervised. Can Professor Lin, a different ECE graduate faculty member, serve as primary reader?' Reference answer: No. The course instructor under whom the project was undertaken must serve as primary reader (Appendix E.2). Use only that key point, and optionally note that Section 3.4 says 'typically'.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference answer refers to Professor Rao as 'she'. The question never gives Rao's gender; only Lin is referred to as 'she'. The pronoun is unsupported and may confuse which professor is meant.\"]",
+   "at": "2026-12-13T23:43:32"
+  }
+ ],
+ "updated": "2026-12-13T23:43:32",
+ "reviews": {
+  "solver": {
+   "id": "q001145",
+   "answer": "No, not on that basis. When a technical paper is derived from a course project, the instructor who supervised that project (Professor Rao) must serve as primary reader. Your paper is still based on the Machine Vision project, so Rao stays primary. Professor Lin can serve as one of the two additional readers if she is ECE graduate faculty. The paper needs approval from three ECE graduate faculty members, including your advisor.",
+   "pages": [
+    13,
+    55
+   ],
+   "confidence": "medium",
+   "notes": "Section 3.4 says the course instructor 'typically' becomes the primary reader, while Appendix E.2 says the instructor 'must' serve. The handbook gives no procedure for changing the primary reader. Section 3.4 also mentions work from Special Problems courses, which could suggest Lin as primary reader if the paper were derived from that research, but here the paper is stated to still derive from the Machine Vision project. Confirm with the Graduate Director."
+  },
+  "fact_checker": {
+   "id": "q001145",
+   "my_answer": "Appendix E.2 says the instructor of the source course project (Rao) 'must' be primary reader, but Section 3.4 says this only 'typically' happens and also lists Special Problems research as a valid basis, so the handbook does not settle whether a paper partly developed under Lin could have her as primary reader.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference answer refers to Professor Rao as 'she'. The question never gives Rao's gender; only Lin is referred to as 'she'. The pronoun is unsupported and may confuse which professor is meant."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Section 3.4 (p.13) says the course instructor 'Typically' becomes the primary reader, while Appendix E.2 (p.55) says the instructor 'must serve as the primary reader'. The definitive 'No' rests on choosing E.2 over 3.4.",
+    "Section 3.4 (p.13) names 'research derived from Special Problems courses' as a valid basis for the paper. In this scenario the paper was further developed in Special Problems under Lin, so it is arguably derived from both sources. The handbook does not say which supervisor becomes primary reader for a hybrid paper.",
+    "Section 3.4 (p.13) also requires the three approvers to include 'the student's advisor'. Lin's role here is not addressed, which adds further ambiguity."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001145",
+   "scores": {
+    "clarity": 2,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Section 3.4 says the course instructor 'typically' becomes primary reader, while Appendix E.2 says the instructor 'must' serve as primary reader for a paper derived from a course project. The answer silently uses the stronger wording.",
+    "The handbook says nothing about whether a Special Problems extension changes the primary-reader rule. The second key point is an extrapolation, not a handbook statement, so the answer is not fully gradeable from the text."
+   ],
+   "verdict": "revise",
+   "fix": "Remove the Special Problems twist. Ask: 'My non-thesis technical paper is derived from the Machine Vision term project that Professor Rao taught and supervised. Can Professor Lin, a different ECE graduate faculty member, serve as primary reader?' Reference answer: No. The course instructor under whom the project was undertaken must serve as primary reader (Appendix E.2). Use only that key point, and optionally note that Section 3.4 says 'typically'.",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

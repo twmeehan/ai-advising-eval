@@ -1,0 +1,307 @@
+{
+ "question": "My PhD student passed her dissertation defense in September, but she still needs to complete the final dissertation submission in the fall and will miss October conferral. She thinks the successful defense ended her research registration obligation. What is the minimum research registration for her fall semester, and which conferral can she target next if she completes the final dissertation submission by the paperwork deadline for the January degree date?",
+ "answer": "She must register for at least one research credit in the fall. Post-qualifying PhD students must register for a minimum of one research credit each semester until degree completion, and passing the defense does not complete the degree. January is the next degree date after October, provided she meets the January paperwork deadlines.",
+ "key_points": [
+  "She must register for at least one research credit in the fall because her degree is not yet complete.",
+  "January is the next conferral date after October, contingent on meeting the January paperwork deadlines."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "January, May, and October degree dates. Students can find the deadlines\nfor each of these degree dates on the SGS website at https://grad.rutgers.edu/academics/graduation.",
+   "found_pages": [
+    17,
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "To graduate with an ECE PhD degree, students are required to complete the paperwork following the steps\nand deadlines described in the “ECE Graduate Program Paperwork” document.",
+   "found_pages": [
+    25
+   ]
+  }
+ ],
+ "sections": [
+  "4.5",
+  "12.1"
+ ],
+ "topic": "Enrollment after dissertation defense",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "PhD faculty advisor",
+ "id": "q001181",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "Post-qualifying enrollment and graduation delays",
+   "theme": "A PhD candidate has passed the dissertation defense, but is still finishing degree requirements and expects to miss the intended conferral date.",
+   "tests": "Post-qualifying students must register for at least one research credit each semester until degree completion, and conferral follows the SGS degree dates and graduation paperwork deadlines.",
+   "bank_sim": 0.8219
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD candidate has passed the dissertation defense, but is still finishing degree requirements and expects to miss the ",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T23:44:18",
+   "version": {
+    "id": "q001181",
+    "question": "My PhD student passed her dissertation defense in September, but she still has a degree requirement to finish in the fall and will miss October conferral. She thinks the successful defense ended her research registration obligation. What is the minimum research registration for her fall semester, and which conferral can she target next if she finishes and submits everything on time?",
+    "answer": "She must register for at least one research credit in the fall because the post-qualifying registration requirement continues each semester until degree completion. January is the next listed conferral after October if she completes the remaining requirement and meets the applicable graduation paperwork deadlines.",
+    "key_points": [
+     "The student must register for at least one research credit in the fall because the degree is still incomplete after the defense.",
+     "January is the next scheduled conferral after October, contingent on completing the requirements and meeting the graduation paperwork deadlines."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "January, May, and October degree dates. Students can find the deadlines\nfor each of these degree dates on the SGS website at https://grad.rutgers.edu/academics/graduation.",
+      "found_pages": [
+       17,
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "To graduate with an ECE PhD degree, students are required to complete the paperwork following the steps\nand deadlines described in the “ECE Graduate Program Paperwork” document.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.5",
+     "12.1"
+    ],
+    "topic": "Enrollment after dissertation defense",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001181",
+     "answer": "The minimum is 1 research credit for the fall semester. Post-qualifying PhD students cannot use Matriculation Continued status and must register for at least one research credit each semester until the degree is complete, so the defense does not end the obligation. If she finishes and submits everything by the deadlines, the next conferral after October is January. SGS confers in January, May and October, and she must check the exact January deadlines on the SGS graduation page and in the ECE paperwork document.",
+     "pages": [
+      32,
+      25,
+      29
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not state the January deadline dates. 'Degree requirement to finish' is unspecified (for example, dissertation submission or paperwork), so the exact deadline depends on SGS."
+    },
+    "fact_checker": {
+     "id": "q001181",
+     "my_answer": "She must register for at least one research credit in the fall, and if she meets the deadlines her next conferral is January.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001181",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "'A degree requirement to finish' is vague. The asker should name it (e.g., final dissertation submission) or the answer should not depend on it. As written, 'finishes and submits everything on time' has no defined deadline.",
+      "The answer leans on the post-qualifying registration rule (Section 12.1) and the conferral schedule (Sections 3.7/4.5). These sit in different sections, so the item is closer to multi_hop than a single-case scenario."
+     ],
+     "verdict": "revise",
+     "fix": "Replace 'a degree requirement to finish' with a specific requirement, such as 'the final dissertation submission', and replace 'on time' with 'by the paperwork deadline for the January degree date' or similar. Keep the two-part question. Set question_type to multi_hop and keep difficulty as medium.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per quality review: replaced the vague 'a degree requirement to finish' with 'the final dissertation submission'. Replaced 'finishes and submits everything on time' with 'by the paperwork deadline for the January degree date', so the condition is defined. Kept the two-part question and lightly tightened the answer to match. Changed question_type to multi_hop because the answer combines Se",
+   "at": "2026-12-13T23:45:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:47:32",
+   "version": {
+    "id": "q001181",
+    "question": "My PhD student passed her dissertation defense in September, but she still needs to complete the final dissertation submission in the fall and will miss October conferral. She thinks the successful defense ended her research registration obligation. What is the minimum research registration for her fall semester, and which conferral can she target next if she completes the final dissertation submission by the paperwork deadline for the January degree date?",
+    "answer": "She must register for at least one research credit in the fall. Post-qualifying PhD students must register for a minimum of one research credit each semester until degree completion, and passing the defense does not complete the degree. January is the next degree date after October, provided she meets the January paperwork deadlines.",
+    "key_points": [
+     "She must register for at least one research credit in the fall because her degree is not yet complete.",
+     "January is the next conferral date after October, contingent on meeting the January paperwork deadlines."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "January, May, and October degree dates. Students can find the deadlines\nfor each of these degree dates on the SGS website at https://grad.rutgers.edu/academics/graduation.",
+      "found_pages": [
+       17,
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "To graduate with an ECE PhD degree, students are required to complete the paperwork following the steps\nand deadlines described in the “ECE Graduate Program Paperwork” document.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.5",
+     "12.1"
+    ],
+    "topic": "Enrollment after dissertation defense",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "PhD faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001181",
+     "answer": "She must still register for at least 1 research credit (16:332:701/702) in the fall. Post-qualifying PhD students must register for a minimum of one research credit every semester until degree completion, and Matriculation Continued status is not available to them. Passing the defense does not end that obligation. The next conferral to target is the January degree date, as SGS confers in January, May and October. She must meet the SGS January paperwork deadline for that date.",
+     "pages": [
+      25,
+      32,
+      17
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say explicitly that a passed defense leaves the registration requirement in place. It says 'until their degree completion'. The actual January deadline is on the SGS website and in the ECE Graduate Program Paperwork document, not in the handbook. Other credit-load rules, such as the 9-credit full-time status and the final-term exception, may apply but are separate from the research-credit minimum."
+    },
+    "fact_checker": {
+     "id": "q001181",
+     "my_answer": "As a post-qualifying PhD student whose degree is not yet complete, she must register for at least one research credit in the fall, and the next conferral is the January degree date.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001181",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two parts (minimum fall registration and next conferral date) are closely related and both about degree completion, so this is acceptable. The January date is inferred from the three degree dates listed in Section 4.5 rather than stated as an explicit 'next' rule, which is a reasonable reading."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:47:32"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001181",
+   "answer": "She must still register for at least 1 research credit (16:332:701/702) in the fall. Post-qualifying PhD students must register for a minimum of one research credit every semester until degree completion, and Matriculation Continued status is not available to them. Passing the defense does not end that obligation. The next conferral to target is the January degree date, as SGS confers in January, May and October. She must meet the SGS January paperwork deadline for that date.",
+   "pages": [
+    25,
+    32,
+    17
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say explicitly that a passed defense leaves the registration requirement in place. It says 'until their degree completion'. The actual January deadline is on the SGS website and in the ECE Graduate Program Paperwork document, not in the handbook. Other credit-load rules, such as the 9-credit full-time status and the final-term exception, may apply but are separate from the research-credit minimum."
+  },
+  "fact_checker": {
+   "id": "q001181",
+   "my_answer": "As a post-qualifying PhD student whose degree is not yet complete, she must register for at least one research credit in the fall, and the next conferral is the January degree date.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001181",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Two parts (minimum fall registration and next conferral date) are closely related and both about degree completion, so this is acceptable. The January date is inferred from the three degree dates listed in Section 4.5 rather than stated as an explicit 'next' rule, which is a reasonable reading."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD continuous research registration and conferral dates",
+  "theme": "Whether a post-qualifying PhD student must keep registering after a successful defense but before degree completion, and which degree date follows October.",
+  "tests": "Post-qualifying PhD students must register for a minimum of one research credit each semester until degree completion; passing the defense does not complete the degree. Degree dates are January, May and October; the next after October is January if the paperwork deadlines are met.",
+  "skill": "combine two rules",
+  "text": "PhD continuous research registration and conferral dates. Whether a post-qualifying PhD student must keep registering after a successful defense but before degree completion, and which degree date follows October. Tests: Post-qualifying PhD students must register for a minimum of one research credit each semester until degree completion; passing the defense does not complete the degree. Degree dates are January, May and October; the next after October is January if the paperwork deadlines are met. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001181",
+  "my_answer": "She must register for at least one research credit in the fall. Post-qualifying PhD students cannot use Matriculation Continued status and must register for at least one research credit each semester until the degree is complete (p.32). Passing the defense does not complete the degree. SGS confers degrees in January, May and October (p.25), so January is the next conferral after October, provided she meets the January deadlines in the SGS and ECE paperwork.",
+  "pages": [
+   32,
+   25,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

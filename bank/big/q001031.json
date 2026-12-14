@@ -1,0 +1,300 @@
+{
+ "question": "I'm the advisor and chair of a five-member dissertation committee (counting me). At the defense, I and three other members approve, and one member dissents. Does the defense pass, and what letter must the dissenting member send, and to whom?",
+ "answer": "Yes, it passes. Success requires approval from the research advisor and all but one of the committee members, and only one member dissents. Because approval is not unanimous, the dissenter must draft a letter outlining the reasons for disapproval. The letter goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and the student.",
+ "key_points": [
+  "The defense passes because the advisor approves and all but one member approve.",
+  "The dissenter must write a letter outlining the reasons for disapproval, sent to the Dean of the School of Graduate Studies.",
+  "Copies go to the ECE Graduate Director, the other committee members, and the student."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "In the event the approval is not unanimous, the dissenting members are\nrequired to draft a letter outlining their reasons for disapproval.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "This letter should be sent to the Dean of the\nSchool of Graduate Studies, with copies provided to the ECE Graduate Director, the other committee\nmembers, and the student.",
+   "found_pages": [
+    25
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.2"
+ ],
+ "topic": "Dissertation vote with dissent",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "dissertation committee chair",
+ "id": "q001031",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:33:02",
+ "source": {
+  "idea": {
+   "category": "Dissertation defense voting after written revisions",
+   "theme": "A candidate with two initial dissenting votes receives written revision requests and wants to identify what happens if those revisions resolve one objection while the advisor continues to approve.",
+   "tests": "Two or more dissenting votes call for efforts to reconcile objections, and requested changes must be stated in writing. The final approval threshold requires the advisor's approval and permits at most one dissent.",
+   "bank_sim": 0.8188
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A candidate with two initial dissenting votes receives written revision requests and wants to identify what happens if t",
+   "at": "2026-12-13T19:33:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:36:05",
+   "version": {
+    "id": "q001031",
+    "question": "I chair a five-person dissertation committee. Two members initially dissented and requested revisions in writing. After reviewing the revised dissertation, one changed her vote to approve and the other still dissents. The candidate's advisor and the other two members still approve. Can we record the defense as successful, and what does the remaining dissenter need to submit?",
+    "answer": "Yes. The advisor approves and only one member still dissents, so the defense meets the approval threshold. The remaining dissenter must send a letter explaining the reasons for disapproval to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and the student.",
+    "key_points": [
+     "The revised vote meets the approval threshold because the advisor approves and only one member dissents.",
+     "The remaining dissenter must send a letter explaining the reasons for disapproval to the Dean of the School of Graduate Studies.",
+     "The dissenter must copy the ECE Graduate Director, the other committee members, and the student."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "In the event the approval is not unanimous, the dissenting members are\nrequired to draft a letter outlining their reasons for disapproval.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "This letter should be sent to the Dean of the\nSchool of Graduate Studies, with copies provided to the ECE Graduate Director, the other committee\nmembers, and the student.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2"
+    ],
+    "topic": "Revised dissertation vote",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "dissertation committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001031",
+     "answer": "Yes, the defense can be recorded as successful. A successful defense needs approval from the research advisor and all but one of the committee members. Here the advisor and four of the five members (three if the advisor is counted among the five) approve, and only one dissents. Because the dissent is not unanimous, the remaining dissenter must write a letter explaining her reasons for disapproval. The letter goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and the student.",
+     "pages": [
+      25
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'all committee members must sign' the final defense form and title page when the dissertation is approved. It also says dissenters write a letter when approval is not unanimous. It does not say whether the dissenter signs. The 'efforts should be made to reconcile' language applies to two or more dissenters, so it is no longer triggered. I assumed the five-person committee includes the advisor."
+    },
+    "fact_checker": {
+     "id": "q001031",
+     "my_answer": "Most likely yes: the advisor and all but one member approve, so the threshold on p.25 is met, and the remaining dissenter must write a letter of reasons to the SGS Dean, copied to the ECE Graduate Director, the other members and the student. But the handbook's 'differences remain unresolved' clause and its rule that all members sign leave this scenario open to dispute.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer states the defense is successful without qualification. The scenario passes through the two-or-more-dissent path on p.25, which ends: 'If these differences remain unresolved, the dissertation will be deemed unsatisfactory.' One dissenter's differences do remain unresolved. A strict reading could therefore make the dissertation unsatisfactory, even though the 'all but one' threshold is now met. The handbook does not say whether reducing dissent to one member counts as resolution."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The question asks what the dissenter must submit. Page 25 also says 'When the dissertation is approved, all committee members must sign the student's final defense form and the dissertation's title page.' Read literally, this includes the dissenter, but the answer omits it. The handbook does not reconcile a dissenter's signature with the disapproval letter, and the solver noted this tension."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the history of two initial dissenters so the 'remain unresolved → unsatisfactory' clause is not triggered. For example: 'I chair a five-person committee; the advisor and three members approve and one member dissents.' Then either narrow the question to 'What letter must the dissenter send, and to whom?' or add to the answer and key points that, on approval, all committee members sign the final defense form and the dissertation title page (p.25). Keep the answer under about 80 words."
+    },
+    "quality": {
+     "id": "q001031",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Minor: the question has two related asks (whether the defense passes, and what the dissenter must submit), which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the two-initial-dissenters history so the 'differences remain unresolved → unsatisfactory' clause no longer applies. Stated that the five-member committee includes the advisor/chair to remove counting ambiguity. Narrowed the second part to where the dissenter's letter goes, which avoids the unreconciled signature-vs-letter tension.",
+   "at": "2026-12-13T19:37:31"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:38:56",
+   "version": {
+    "id": "q001031",
+    "question": "I'm the advisor and chair of a five-member dissertation committee (counting me). At the defense, I and three other members approve, and one member dissents. Does the defense pass, and what letter must the dissenting member send, and to whom?",
+    "answer": "Yes, it passes. Success requires approval from the research advisor and all but one of the committee members, and only one member dissents. Because approval is not unanimous, the dissenter must draft a letter outlining the reasons for disapproval. The letter goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and the student.",
+    "key_points": [
+     "The defense passes because the advisor approves and all but one member approve.",
+     "The dissenter must write a letter outlining the reasons for disapproval, sent to the Dean of the School of Graduate Studies.",
+     "Copies go to the ECE Graduate Director, the other committee members, and the student."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "For a student to successfully defend the dissertation, approval is needed from the student’s research\nadvisor and all but one of the committee members.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "In the event the approval is not unanimous, the dissenting members are\nrequired to draft a letter outlining their reasons for disapproval.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "This letter should be sent to the Dean of the\nSchool of Graduate Studies, with copies provided to the ECE Graduate Director, the other committee\nmembers, and the student.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2"
+    ],
+    "topic": "Dissertation vote with dissent",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "dissertation committee chair"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001031",
+     "answer": "Yes, the defense passes. Success requires approval from the research advisor and all but one of the committee members. With a five-member committee, you and three others approving (4 of 5) with one dissent meets that standard. Because the approval is not unanimous, the dissenting member must draft a letter explaining the reasons for disapproval. It goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and the student. All committee members must still sign the final defense form and the dissertation title page.",
+     "pages": [
+      25
+     ],
+     "confidence": "high",
+     "notes": "The 'efforts to reconcile' language applies only when two or more members dissent, so it does not apply here. The handbook doesn't say whether the dissenter must still sign the title page; it says 'all committee members must sign' when the dissertation is approved."
+    },
+    "fact_checker": {
+     "id": "q001031",
+     "my_answer": "Yes, the defense passes: the advisor and all but one member approve. The dissenter must write a letter giving the reasons for disapproval, sent to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and the student.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001031",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Minor only: the scenario is fully specified, and the answer follows from the handbook's pass rule (advisor plus all but one member) and its dissent-letter rule. No defect found."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:38:56"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q001031",
+   "answer": "Yes, the defense passes. Success requires approval from the research advisor and all but one of the committee members. With a five-member committee, you and three others approving (4 of 5) with one dissent meets that standard. Because the approval is not unanimous, the dissenting member must draft a letter explaining the reasons for disapproval. It goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and the student. All committee members must still sign the final defense form and the dissertation title page.",
+   "pages": [
+    25
+   ],
+   "confidence": "high",
+   "notes": "The 'efforts to reconcile' language applies only when two or more members dissent, so it does not apply here. The handbook doesn't say whether the dissenter must still sign the title page; it says 'all committee members must sign' when the dissertation is approved."
+  },
+  "fact_checker": {
+   "id": "q001031",
+   "my_answer": "Yes, the defense passes: the advisor and all but one member approve. The dissenter must write a letter giving the reasons for disapproval, sent to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and the student.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001031",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Minor only: the scenario is fully specified, and the answer follows from the handbook's pass rule (advisor plus all but one member) and its dissent-letter rule. No defect found."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD dissertation defense approval and dissenting letter",
+  "theme": "Whether a defense passes with one dissenting committee member and what the dissenter must submit and to whom.",
+  "tests": "Passing requires approval from the research advisor and all but one committee member. If approval is not unanimous, dissenters must draft a letter explaining reasons for disapproval, sent to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, other committee members, and the student.",
+  "skill": "apply a rule to a case plus procedure lookup",
+  "text": "PhD dissertation defense approval and dissenting letter. Whether a defense passes with one dissenting committee member and what the dissenter must submit and to whom. Tests: Passing requires approval from the research advisor and all but one committee member. If approval is not unanimous, dissenters must draft a letter explaining reasons for disapproval, sent to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, other committee members, and the student. Skill: apply a rule to a case plus procedure lookup."
+ },
+ "audit": {
+  "id": "q001031",
+  "my_answer": "Yes, the defense passes. The research advisor approves and only one member dissents, which meets 'all but one' under either reading of how the committee is counted. Because approval is not unanimous, the dissenter must draft a letter outlining the reasons for disapproval. The letter goes to the Dean of the School of Graduate Studies, with copies to the ECE Graduate Director, the other committee members, and the student.",
+  "pages": [
+   25
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

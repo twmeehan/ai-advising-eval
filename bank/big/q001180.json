@@ -1,0 +1,223 @@
+{
+ "question": "I have all 24 coursework credits for my MS thesis, but I still need my last three thesis research credits. I missed the semester I was given to reduce my two Incompletes to one, and I now have a registration hold. If I resolve one Incomplete and work on my thesis with my advisor while the other is still open, can I defend this term while the last three research credits remain unregistered?",
+ "answer": "No. Once the registration hold applies, you must address all outstanding Incompletes to resume registration. To defend this term, you must complete the last three required research credits or be completing them this term, so working on the thesis while those credits remain unregistered is insufficient.",
+ "key_points": [
+  "After the hold takes effect, all outstanding Incompletes must be addressed before registration can resume.",
+  "The last three research credits must be completed or in progress for credit in the defense semester."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 10,
+   "quote": "Additionally, they must undertake 6\ncredits of research culminating in a master’s thesis",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Before\ncompleting the thesis defense, the student must have completed or are completing in the same semester all\nthe credit and coursework requirements listed in Section 3.1 and Section 3.2.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "3.3",
+  "8.2"
+ ],
+ "topic": "Defense registration hold",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "MS thesis student with a registration hold",
+ "id": "q001180",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "MS defense and registration hold",
+   "theme": "An MS thesis student with a registration hold from multiple Incompletes plans to complete the last research credits in the defense semester.",
+   "tests": "MS defense eligibility requires all credit and coursework requirements to be completed or in progress in the defense semester. A hold caused by unresolved Incompletes blocks further course registration until all IN grades are addressed.",
+   "bank_sim": 0.8179
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS thesis student with a registration hold from multiple Incompletes plans to complete the last research credits in t",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:44:18",
+   "version": {
+    "id": "q001180",
+    "question": "I have all 24 coursework credits for my MS thesis, but I still need my last three thesis research credits. I missed the semester I was given to reduce my two Incompletes to one, and I now have a registration hold. If I resolve one Incomplete and work on my thesis with my advisor while the other is still open, can I defend this term while the last three research credits remain unregistered?",
+    "answer": "No. Once the registration hold applies, you must address all outstanding Incompletes to resume registration. To defend this term, you must complete the last three required research credits or be completing them this term, so working on the thesis while those credits remain unregistered is insufficient.",
+    "key_points": [
+     "After the hold takes effect, all outstanding Incompletes must be addressed before registration can resume.",
+     "The last three research credits must be completed or in progress for credit in the defense semester."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Additionally, they must undertake 6\ncredits of research culminating in a master’s thesis",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Before\ncompleting the thesis defense, the student must have completed or are completing in the same semester all\nthe credit and coursework requirements listed in Section 3.1 and Section 3.2.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3",
+     "8.2"
+    ],
+    "topic": "Defense registration hold",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "MS thesis student with a registration hold"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001180",
+     "answer": "No, not with the research credits unregistered. Before the defense you must have completed, or be completing in that same semester, all the credit and coursework requirements. The last 3 thesis research credits therefore need to be registered this term and in progress. Resolving one Incomplete does bring you to the one-IN allowance, which should clear the registration block, so you can register. But an open IN still prevents graduation, because SGS will not let students with IN grades graduate. The open IN also makes you ineligible for TA/GA/fellowship support and for-credit internships. So fix the hold, register for the 3 research credits, and resolve the remaining IN before you apply to graduate.",
+     "pages": [
+      12,
+      28,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say explicitly that a defense is barred while an IN is open, only that graduation is barred. It also does not say how the hold is lifted once the count drops to one. The 'completing in the same semester' wording implies registration but does not state it outright."
+    },
+    "fact_checker": {
+     "id": "q001180",
+     "my_answer": "No: the hold lasts until all Incompletes are addressed, so resolving one still leaves you unable to register, and you can only defend if the last 3 research credits are completed or being completed in the defense semester.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver says resolving one Incomplete clears the hold. That is wrong: p.28 says students are 'prohibited from registering for further courses until all IN grades are addressed'. The reference answer is correct on this point."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001180",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The handbook does not use the phrase 'registration hold'. Section 8.2 says students 'will be prohibited from registering for further courses' when Incompletes are not reduced. The term is understandable, but the answer should map it to that rule.",
+      "The answer depends on reading the Section 3.3 requirement ('completed or are completing in the same semester') together with the Section 8.2 registration block. This is the intended multi-hop reasoning, and the key points cover it adequately."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:44:18"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:47:48"
+  }
+ ],
+ "updated": "2026-12-13T23:47:48",
+ "reviews": {
+  "solver": {
+   "id": "q001180",
+   "answer": "No, not with the research credits unregistered. Before the defense you must have completed, or be completing in that same semester, all the credit and coursework requirements. The last 3 thesis research credits therefore need to be registered this term and in progress. Resolving one Incomplete does bring you to the one-IN allowance, which should clear the registration block, so you can register. But an open IN still prevents graduation, because SGS will not let students with IN grades graduate. The open IN also makes you ineligible for TA/GA/fellowship support and for-credit internships. So fix the hold, register for the 3 research credits, and resolve the remaining IN before you apply to graduate.",
+   "pages": [
+    12,
+    28,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say explicitly that a defense is barred while an IN is open, only that graduation is barred. It also does not say how the hold is lifted once the count drops to one. The 'completing in the same semester' wording implies registration but does not state it outright."
+  },
+  "fact_checker": {
+   "id": "q001180",
+   "my_answer": "No: the hold lasts until all Incompletes are addressed, so resolving one still leaves you unable to register, and you can only defend if the last 3 research credits are completed or being completed in the defense semester.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver says resolving one Incomplete clears the hold. That is wrong: p.28 says students are 'prohibited from registering for further courses until all IN grades are addressed'. The reference answer is correct on this point."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001180",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "The handbook does not use the phrase 'registration hold'. Section 8.2 says students 'will be prohibited from registering for further courses' when Incompletes are not reduced. The term is understandable, but the answer should map it to that rule.",
+    "The answer depends on reading the Section 3.3 requirement ('completed or are completing in the same semester') together with the Section 8.2 registration block. This is the intended multi-hop reasoning, and the key points cover it adequately."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis defense eligibility and Incomplete grade hold",
+  "theme": "Whether a student with a registration hold due to Incompletes can defend before registering for the last thesis research credits.",
+  "tests": "Students with more than one IN must reduce to one or none within one semester or be barred from registering until all INs are addressed. MS thesis requires 6 research credits; before defense all credit and coursework requirements must be completed or be in progress in the same semester.",
+  "skill": "combine two rules",
+  "text": "MS thesis defense eligibility and Incomplete grade hold. Whether a student with a registration hold due to Incompletes can defend before registering for the last thesis research credits. Tests: Students with more than one IN must reduce to one or none within one semester or be barred from registering until all INs are addressed. MS thesis requires 6 research credits; before defense all credit and coursework requirements must be completed or be in progress in the same semester. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001180",
+  "my_answer": "No. Thesis-option students need 6 research credits (p.10). Before the defense, all credit requirements must be completed or being completed in the same semester (p.12). So the last 3 research credits must be registered this term. Once the hold applies, registration is barred until all Incomplete grades are addressed (p.28). Resolving only one Incomplete is not enough to register. Working with your advisor without registering does not satisfy the credit requirement.",
+  "pages": [
+   10,
+   12,
+   28
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

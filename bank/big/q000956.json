@@ -1,0 +1,523 @@
+{
+ "question": "I finished my Rutgers ECE MS with a 3.62 cumulative GPA. A Rutgers ECE faculty member has committed to advising me for the PhD. What does the handbook require for continuing internally to the ECE PhD, and have I met all of it?",
+ "answer": "Not yet. Section 3.8 requires a minimum 3.5 cumulative GPA, a commitment from a Rutgers ECE faculty member to serve as your PhD advisor, and a change of status form submitted to the ECE Graduate Program Office for approval. Your 3.62 GPA and your advisor's commitment meet the first two requirements, but you still need to submit the change of status form.",
+ "key_points": [
+  "Continuing to the PhD requires a minimum 3.5 cumulative GPA and a commitment from a Rutgers ECE faculty member to serve as PhD advisor, and the asker meets both.",
+  "The student must still submit a change of status form to the ECE Graduate Program Office for approval."
+ ],
+ "evidence": [
+  {
+   "page": 17,
+   "quote": "must have a minimum cumulative GPA of 3.5, a commitment from a Rutgers ECE faculty member to serve as their PhD advisor, and should submit a change of status form to the ECE Graduate Program Office (ECEGradProgram@soe.rutgers.edu) for approval.",
+   "found_pages": [
+    17
+   ]
+  }
+ ],
+ "sections": [
+  "3.8"
+ ],
+ "topic": "MS to PhD Continuation",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Rutgers ECE MS graduate",
+ "id": "q000956",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Grade limits and program progression",
+   "theme": "A Rutgers ECE MS graduate seeking internal PhD continuation has several C-range grades that were allowed on the MS and assumes the MS grade allowance will also apply to doctoral degree planning.",
+   "tests": "Internal continuation has its own cumulative GPA, advisor commitment, and approval requirements, and the handbook gives separate C/C+ counting limits for the two degrees.",
+   "bank_sim": 0.8009
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Rutgers ECE MS graduate seeking internal PhD continuation has several C-range grades that were allowed on the MS and a",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:32:47",
+   "version": {
+    "id": "q000956",
+    "question": "I finished my Rutgers ECE MS with a 3.62 cumulative GPA and two C+ grades that counted toward the degree. A Rutgers ECE faculty member has committed to advising me for the PhD. Do the two C+ grades by themselves bar me from applying to continue internally? If I'm approved, can I plan on using the same C+ allowance for the PhD degree?",
+    "answer": "No, the two C+ grades do not by themselves bar you from applying to continue. You meet the 3.5 cumulative GPA and advisor commitment requirements, and you must submit a change of status form to the ECE Graduate Program Office for approval. The PhD degree can count only one grade of C or C+, compared with up to three for the MS.",
+    "key_points": [
+     "Two MS grades of C+ do not by themselves bar an internal continuation application.",
+     "The 3.62 cumulative GPA and Rutgers ECE advisor commitment meet the continuation criteria.",
+     "The change of status form goes to the ECE Graduate Program Office for approval.",
+     "The PhD counts at most one C or C+ grade toward the degree."
+    ],
+    "evidence": [
+     {
+      "page": 17,
+      "quote": "must have a minimum cumulative GPA of 3.5, a commitment from a Rutgers ECE faculty\nmember to serve as their PhD advisor",
+      "found_pages": [
+       17
+      ]
+     },
+     {
+      "page": 17,
+      "quote": "should submit a change of status form to the ECE Graduate\nProgram Office (ECEGradProgram@soe.rutgers.edu) for approval.",
+      "found_pages": [
+       17
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "For Master’s students, no more than three grades of C or\nC+ may be counted towards their degree. Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "3.8",
+     "8"
+    ],
+    "topic": "Continuation and Grade Limits",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Rutgers ECE MS graduate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000956",
+     "answer": "No, the two C+ grades don't bar you from applying. The handbook's MS-to-PhD requirements are a cumulative GPA of at least 3.5 (you have 3.62), a Rutgers ECE faculty commitment to advise you, and a change of status form to the ECE Graduate Program Office. Two C/C+ grades are within the MS limit of three. You should not assume the same allowance carries over to the PhD. PhD students may count only one grade of C or C+ toward the degree, and 2 grades of C+ or below on a PhD record automatically triggers academic probation. The handbook does not say whether C+ grades earned during your MS count toward the PhD limit, so confirm this with the Graduate Program Office or Graduate Director before relying on it.",
+     "pages": [
+      17,
+      27,
+      29,
+      28
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether MS grades carry into the PhD C/C+ count or whether MS-earned credits are treated as transfer credits. PhD transfer credit requires a B or higher, so C+ courses couldn't transfer in any case. The probation wording for PhD students also differs slightly between sections: 'can count only one C/C+' versus probation at 2 grades of C+ or below. Approval of the change of status is not automatic, since the handbook only lists these as the required minimums."
+    },
+    "fact_checker": {
+     "id": "q000956",
+     "my_answer": "No, the C+ grades don't bar you: the stated criteria are a 3.5 GPA, an advisor commitment and a change of status form (p.17). You can't plan on the same allowance, because the PhD counts only one C or C+ grade versus three for the MS (p.27).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference never directly answers the second question ('can I plan on using the same allowance?') with a 'No'. It only states the PhD limit.",
+      "The change-of-status-form sentence and key point go beyond what was asked (whether the C+ grades by themselves bar the application). They are correct but extraneous."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not say whether C/C+ grades earned in the MS count against the PhD's one-grade limit. The answer must not imply either way. Currently it is neutral, which is acceptable, but any revision must stay neutral."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'No, the two C+ grades do not by themselves bar you; the continuation criteria are a 3.5 cumulative GPA (you have 3.62) and a Rutgers ECE advisor commitment. No, you cannot plan on the same allowance: the PhD counts only one grade of C or C+ toward the degree, versus up to three for the MS.' Remove the change-of-status-form sentence and its key point (and its evidence quote). Change key point 4 to: 'No — the PhD allows only one C or C+ toward the degree, not the MS's three.'"
+    },
+    "quality": {
+     "id": "q000956",
+     "scores": {
+      "clarity": 3,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The second question ('can I plan on using the same C+ allowance for the PhD?') is not fully answered by the handbook. The handbook sets a PhD limit of one C or C+ but does not say whether MS grades carry into the PhD count. The answer's 'compared with up to three for the MS' implies a carryover rule the handbook does not state.",
+      "The question bundles two related but distinct issues (continuation eligibility and grade carryover), which makes the reference answer harder to grade cleanly."
+     ],
+     "verdict": "revise",
+     "fix": "Either (a) delete the second sentence of the question and its key point 'The PhD counts at most one C or C+ grade toward the degree', so the item tests only continuation eligibility; or (b) keep it and change the answer to state the PhD limit of one C or C+ and add that the handbook does not say whether MS C+ grades count toward it, with the ECE Graduate Program Office as the contact. Keep the answer under 80 words.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the second question from 'can I plan on using the same C+ allowance' to whether the PhD allows the same number of C/C+ grades as the MS. The old wording implied MS grades might carry over to the PhD, and the handbook does not address that. The narrowed question has one crisp, neutral answer. The answer now gives an explicit 'No' to each question. Removed the change-of-status-form",
+   "at": "2026-12-13T19:34:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:36:06",
+   "version": {
+    "id": "q000956",
+    "question": "I finished my Rutgers ECE MS with a 3.62 cumulative GPA and two C+ grades that counted toward the degree. A Rutgers ECE faculty member has committed to advising me for the PhD. Do the two C+ grades by themselves bar me from applying to continue internally? And does the PhD allow the same number of C or C+ grades toward the degree as the MS did?",
+    "answer": "No to both. The two C+ grades do not by themselves bar you. The continuation criteria are a minimum 3.5 cumulative GPA (you have 3.62) and a commitment from a Rutgers ECE faculty member to advise you. The PhD does not allow the same number: it counts only one grade of C or C+ toward the degree, versus up to three for the MS.",
+    "key_points": [
+     "Two MS grades of C+ do not by themselves bar an internal continuation application.",
+     "The 3.62 cumulative GPA and Rutgers ECE advisor commitment meet the stated continuation criteria.",
+     "No — the PhD allows only one C or C+ toward the degree, not the MS's three."
+    ],
+    "evidence": [
+     {
+      "page": 17,
+      "quote": "must have a minimum cumulative GPA of 3.5, a commitment from a Rutgers ECE faculty\nmember to serve as their PhD advisor",
+      "found_pages": [
+       17
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "For Master’s students, no more than three grades of C or\nC+ may be counted towards their degree. Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "3.8",
+     "8"
+    ],
+    "topic": "Continuation and Grade Limits",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Rutgers ECE MS graduate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000956",
+     "answer": "No, the two C+ grades alone do not bar you. Continuing to the PhD requires a minimum cumulative GPA of 3.5 (you have 3.62), a Rutgers ECE faculty commitment to advise (you have it), and a change of status form submitted to the ECE Graduate Program Office for approval. The MS and PhD limits differ: MS students may count up to three grades of C or C+ toward the degree, while PhD students may count only one. Once in the PhD, you would need to keep the PhD GPA at 3.5 or above, and C+ grades could count against the PhD thresholds (probation triggers at 2 grades of C+ or below).",
+     "pages": [
+      17,
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether C+ grades earned in the MS carry over into the PhD count of C/C+ grades, so whether your two MS C+ grades would count against the PhD limit of one is not answered. Also, p.27 says 'no more than three grades of C or C+' while p.29 says MS probation is triggered by accumulating 3 grades of C+ or below. These are slightly in tension (3 allowed vs 3 triggers probation). Also, p.27 says exceeding limits is by receiving grades of C+ or below, while the limits are stated only for C or C+."
+    },
+    "fact_checker": {
+     "id": "q000956",
+     "my_answer": "No to both. The continuation requirements (p.17) are a cumulative GPA of at least 3.5, a Rutgers ECE faculty advisor commitment, and a change of status form submitted for approval, with no C-grade bar. The PhD counts only one C or C+ toward the degree, versus up to three for the MS (p.27).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference says 'The continuation criteria are a minimum 3.5 cumulative GPA ... and a commitment from a Rutgers ECE faculty member.' Key point 2 says these 'meet the stated continuation criteria.' Both present the list as exhaustive. Section 3.8 (p.17) also requires submitting a change of status form to the ECE Graduate Program Office for approval, so meeting the two criteria does not complete the stated requirements."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is in tension on MS C grades: p.27 allows three C/C+ grades to count, but p.29 places an MS student on probation at 3 grades of C+ or below. This does not affect this asker, who has two C+ grades, and the 'up to three' wording quotes p.27 directly, so no change is needed for this point."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the answer, replace the sentence on criteria with: 'The stated requirements are a minimum 3.5 cumulative GPA (you have 3.62) and a Rutgers ECE faculty advisor commitment, plus submitting a change of status form to the ECE Graduate Program Office for approval; C grades are not listed.' Change key point 2 to: 'The 3.62 GPA and advisor commitment meet the GPA and advisor requirements; a change of status form must still be submitted for approval.'"
+    },
+    "quality": {
+     "id": "q000956",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook lists GPA (3.5) and a faculty advisor commitment as the continuation criteria, and it does not say that C or C+ grades bar continuation. The reference answer's 'do not by themselves bar' is therefore an inference from silence, and key point 1 states it as a rule.",
+      "The handbook does not say whether C+ grades earned in the MS count against the PhD cap of one C or C+. The question and answer blur this, so the second part is not cleanly gradeable for a student who already has two C+ grades on their record.",
+      "Key point 3 treats the PhD cap as applying to the student's existing MS grades, which the handbook does not state."
+     ],
+     "verdict": "revise",
+     "fix": "Narrow the second part to PhD coursework. For example: 'Would a PhD student be allowed to count as many C or C+ grades toward a PhD degree as I did for my MS?' Either drop the question of whether the MS C+ grades carry over, or say explicitly in the reference answer that the handbook does not address carryover. In the reference answer, rewrite key point 1 to say the handbook's continuation criteria are a 3.5 GPA and a faculty advisor commitment, and that it does not list C grades as a bar.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed part 1 to ask whether the handbook lists C/C+ grades among the continuation requirements, and what else the student must do. This removes the 'do not by themselves bar' inference from silence. Added the required change of status form, so the criteria list is no longer presented as exhaustive. Narrowed part 2 to the general PhD-versus-MS cap so the item no longer implies MS grades",
+   "at": "2026-12-13T19:37:12"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:38:23",
+   "version": {
+    "id": "q000956",
+    "question": "I finished my Rutgers ECE MS with a 3.62 cumulative GPA and two C+ grades. A Rutgers ECE faculty member has committed to advising me for the PhD. Does the handbook list C or C+ grades among the requirements for continuing internally to the PhD, and is there anything else I need to do? Separately, how many C or C+ grades can a PhD student count toward the PhD degree, compared with the MS?",
+    "answer": "No, C or C+ grades are not among the listed continuation requirements. Section 3.8 requires:\n- a minimum 3.5 cumulative GPA (you have 3.62);\n- a commitment from a Rutgers ECE faculty member to serve as your PhD advisor (you have one);\n- a change of status form submitted to the ECE Graduate Program Office for approval (you still need to do this).\n\nA PhD student can count only one C or C+ grade toward the degree. An MS student can count up to three.",
+    "key_points": [
+     "C or C+ grades are not listed among the requirements for continuing from the MS to the PhD.",
+     "The listed requirements include a minimum 3.5 cumulative GPA and a Rutgers ECE faculty advisor commitment, and the asker meets both.",
+     "The student must still submit a change of status form to the ECE Graduate Program Office for approval.",
+     "PhD students can count only one C or C+ grade toward the degree, versus up to three for MS students."
+    ],
+    "evidence": [
+     {
+      "page": 17,
+      "quote": "must have a minimum cumulative GPA of 3.5, a commitment from a Rutgers ECE faculty member to serve as their PhD advisor, and should submit a change of status form to the ECE Graduate Program Office (ECEGradProgram@soe.rutgers.edu) for approval.",
+      "found_pages": [
+       17
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "For Master’s students, no more than three grades of C or C+ may be counted towards their degree. Conversely, PhD students can count only one grade of C or C+ towards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "3.8",
+     "8"
+    ],
+    "topic": "Continuation and Grade Limits",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Rutgers ECE MS graduate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000956",
+     "answer": "No. Section 3.8 lists three requirements for continuing from the Rutgers ECE MS to the PhD: a minimum cumulative GPA of 3.5, a commitment from a Rutgers ECE faculty member to serve as PhD advisor, and submission of a change of status form to the ECE Graduate Program Office (ECEGradProgram@soe.rutgers.edu) for approval. C or C+ grades are not mentioned there. Your 3.62 GPA exceeds 3.5 and you have an advisor commitment, so the remaining step is to submit the change of status form. Grade limits, however, are in Section 8: MS students may count no more than three grades of C or C+ toward the degree, whereas PhD students may count only one. Once you are in the PhD program, your two C+ grades would put you over the PhD limit of one if they count toward the PhD degree. Section 8.4 also lists accumulating 2 grades of C+ or below as an automatic academic probation trigger for PhD students, and 3 such grades as a committee review for possible dismissal. Check with the Graduate Program Office on how your two MS C+ grades will be treated after the change of status.",
+     "pages": [
+      17,
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether C/C+ grades earned during the MS carry over to the PhD counts, so applying the PhD limits (1 countable; probation at 2) to your MS grades is an inference. There is also an internal tension in Section 8: the text says students exceeding the limits by receiving C+ or below are placed on probation, while 8.4 says probation is triggered at 3 (MS) or 2 (PhD) grades of C+ or below. 8.4 also says dismissal review at 4 (MS) or 3 (PhD). The question asks about C or C+, but 8.4 refers to 'C+ or below'. Section 3.8 also does not mention approval by the Graduate Director explicitly, only the change of status form for approval. Also note 'completed the MS requirements' is a prerequisite, which the asker states they have done."
+    },
+    "fact_checker": {
+     "id": "q000956",
+     "my_answer": "No, Section 3.8 does not list C/C+ grades; it requires a 3.5+ cumulative GPA (met), a Rutgers ECE faculty advisor commitment (met), and a change of status form submitted to the ECE Graduate Program Office for approval (still to do); PhD students may count only one C or C+ toward the degree, versus up to three for MS students.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Not a defect, noted for transparency: the handbook does not say whether C/C+ grades earned in the MS count toward the PhD limit of one (p.27) or toward the Section 8.4 PhD probation trigger of 2 grades of C+ or below (p.29). The reference correctly avoids claiming either way. The question only asks whether C/C+ grades are listed among continuation requirements and what the numeric limits are, so this gap does not make the answer wrong or misleading.",
+      "Section 8.1 (p.28) says full-time MS students exceeding 3 years typically would not be considered for PhD admission. The question states no duration facts, so this is out of scope."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000956",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The second half asks how many C or C+ grades a PhD student can count, but the asker's two C+ grades come from the MS. The handbook does not say whether MS grades count toward the PhD limit, so the question invites an answer the handbook does not support, and the reference answer leaves this unaddressed.",
+      "The question bundles two separate sub-questions joined by 'Separately', which weakens focus. The continuation question alone is a clean scenario.",
+      "The first part's yes/no framing ('Does the handbook list C or C+ grades among the requirements...') is slightly leading toward the 'no' answer, though this is minor.",
+      "The reference answer is correct against Section 3.8 (3.5 GPA, faculty advisor commitment, change of status form) and Sections 8 and 3.2 on grade limits, and the key points are consistent with it."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the 'Separately, how many C or C+ grades...' sentence and the fourth key point, so the item asks only the continuation question. Keep the scenario (3.62 GPA, two C+ grades, committed Rutgers ECE PhD advisor). Optionally ask 'Are there any other steps I need to take?' The answer should then state the three Section 3.8 requirements and the change-of-status form, and drop the grade-limit sentences. If the grade-limit topic is kept, it must be a separate item that avoids the MS-to-PhD carry-over question.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the 'Separately, how many C or C+ grades...' sub-question, its fourth key point, the grade-limit evidence quote, and Section 8. This avoids the unsupported question of whether MS grades carry over to the PhD limit, and it un-bundles the item. Reworded the first part to drop the leading yes/no framing. The question now asks openly what is required and whether any step remains. The ",
+   "at": "2026-12-13T19:38:54"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:39:31",
+   "version": {
+    "id": "q000956",
+    "question": "I finished my Rutgers ECE MS with a 3.62 cumulative GPA and two C+ grades. A Rutgers ECE faculty member has committed to advising me for the PhD. What does the handbook require for continuing internally to the ECE PhD, and is there anything else I still need to do?",
+    "answer": "You meet the listed requirements, but you still need to submit a change of status form to the ECE Graduate Program Office for approval. Section 3.8 requires three things: a minimum 3.5 cumulative GPA (you have 3.62), a commitment from a Rutgers ECE faculty member to serve as PhD advisor (you have one), and that change of status form. C or C+ grades are not among the listed requirements.",
+    "key_points": [
+     "Continuing to the PhD requires a minimum 3.5 cumulative GPA and a commitment from a Rutgers ECE faculty member to serve as PhD advisor, and the asker meets both.",
+     "The student must still submit a change of status form to the ECE Graduate Program Office for approval.",
+     "C or C+ grades are not listed among the requirements for continuing from the MS to the PhD."
+    ],
+    "evidence": [
+     {
+      "page": 17,
+      "quote": "must have a minimum cumulative GPA of 3.5, a commitment from a Rutgers ECE faculty member to serve as their PhD advisor, and should submit a change of status form to the ECE Graduate Program Office (ECEGradProgram@soe.rutgers.edu) for approval.",
+      "found_pages": [
+       17
+      ]
+     }
+    ],
+    "sections": [
+     "3.8"
+    ],
+    "topic": "MS to PhD Continuation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Rutgers ECE MS graduate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000956",
+     "answer": "Yes, you meet the stated criteria. Section 3.8 requires a minimum cumulative GPA of 3.5 (you have 3.62), a commitment from a Rutgers ECE faculty member to serve as PhD advisor (you have this), and submission of a change of status form to the ECE Graduate Program Office (ECEGradProgram@soe.rutgers.edu) for approval. So the remaining step is to submit that change of status form and get it approved. Two C+ grades do not appear to bar the transition under 3.8. They are within the MS limit (no more than three C/C+ grades count toward an MS), but note that PhD students may count only one C or C+ toward the degree and a PhD student is placed on probation at 2 C+ or below (Sec. 8, 8.4). Ask the Graduate Program Office how MS grades carry over. Also plan ahead: your PhD GPA must stay at 3.5 or above, and the PhD qualifying exam coursework needs a 3.75 combined GPA in the four core/restricted courses (and B+ in the math elective). Also, allow at least three weeks of lead time for submitting requests (Sec. 1).",
+     "pages": [
+      17,
+      27,
+      29,
+      19,
+      6
+     ],
+     "confidence": "medium",
+     "notes": "Section 3.8 lists only three requirements (3.5 GPA, advisor commitment, change of status form), which the asker satisfies. The handbook does not say whether C+ grades earned in the MS count against the PhD limit of one C/C+ (Sec. 8) or the probation trigger of 2 C+ (Sec. 8.4); this is a possible tension and is not resolved by the text. It also does not say whether the Graduate Director's approval or admissions steps beyond the form are needed. The handbook does not state the form's name beyond 'change of status form' or give a deadline. The handbook is also silent on whether the MS degree must be formally conferred before filing."
+    },
+    "fact_checker": {
+     "id": "q000956",
+     "my_answer": "Section 3.8 requires a cumulative GPA of at least 3.5, a commitment from a Rutgers ECE faculty member to advise the PhD, and a change of status form submitted to the ECE Graduate Program Office for approval; the asker meets the first two, so submitting the form is what remains.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Section 8 (p. 27) says PhD students may count only one C or C+ toward the degree, and Section 8.4 (p. 29) places PhD students on probation at 2 grades of C+ or below. The handbook never says whether internally earned MS grades or credits carry into the PhD record. The reference's third sentence is accurate as written: C/C+ grades are not among the Section 3.8 requirements. It also does not claim the grades are irrelevant later, so this silence does not make the answer wrong.",
+      "Section 8.1 (p. 28) says full-time MS students who take more than 3 years typically would not be considered for PhD admission. The question gives no MS duration, so under the scope rule this does not need to be added."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000956",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The two C+ grades introduce a point the answer does not handle. Section 8 caps PhD students at one C or C+ toward degree completion, so the flat claim that C/C+ grades are 'not among the listed requirements' is incomplete and could mislead the asker. The distractor also adds nothing to the scenario's verdict.",
+      "Key point 3 is a negative claim about a detail the question raised only as a distractor, so it goes beyond what the question needs.",
+      "The phrase 'is there anything else I still need to do?' nudges the asker toward the change-of-status form, which partly gives away part of the answer.",
+      "The core content is sound: Section 3.8 requires a minimum 3.5 cumulative GPA, a Rutgers ECE faculty PhD advisor commitment, and a change of status form to the ECE Graduate Program Office. The 3.62 GPA and advisor facts match the requirements."
+     ],
+     "verdict": "revise",
+     "fix": "Remove 'and two C+ grades' from the question so the scenario reads: 'I finished my Rutgers ECE MS with a 3.62 cumulative GPA. A Rutgers ECE faculty member has committed to advising me for the PhD. What does the handbook require for continuing internally to the ECE PhD, and is there anything else I still need to do?' In the answer, delete the final sentence about C or C+ grades, and delete key point 3. Keep the remaining two key points and the form requirement.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the 'two C+ grades' distractor from the question. Section 8 limits PhD students to one C/C+ toward the degree, so the flat claim in the old answer was incomplete. Deleted the answer sentence and key point 3 about C/C+ grades. Replaced 'is there anything else I still need to do?' with 'have I met all of it?' so the question no longer hints at the change-of-status form. Rewrote the ",
+   "at": "2026-12-13T19:39:40"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:39:55",
+   "version": {
+    "id": "q000956",
+    "question": "I finished my Rutgers ECE MS with a 3.62 cumulative GPA. A Rutgers ECE faculty member has committed to advising me for the PhD. What does the handbook require for continuing internally to the ECE PhD, and have I met all of it?",
+    "answer": "Not yet. Section 3.8 requires a minimum 3.5 cumulative GPA, a commitment from a Rutgers ECE faculty member to serve as your PhD advisor, and a change of status form submitted to the ECE Graduate Program Office for approval. Your 3.62 GPA and your advisor's commitment meet the first two requirements, but you still need to submit the change of status form.",
+    "key_points": [
+     "Continuing to the PhD requires a minimum 3.5 cumulative GPA and a commitment from a Rutgers ECE faculty member to serve as PhD advisor, and the asker meets both.",
+     "The student must still submit a change of status form to the ECE Graduate Program Office for approval."
+    ],
+    "evidence": [
+     {
+      "page": 17,
+      "quote": "must have a minimum cumulative GPA of 3.5, a commitment from a Rutgers ECE faculty member to serve as their PhD advisor, and should submit a change of status form to the ECE Graduate Program Office (ECEGradProgram@soe.rutgers.edu) for approval.",
+      "found_pages": [
+       17
+      ]
+     }
+    ],
+    "sections": [
+     "3.8"
+    ],
+    "topic": "MS to PhD Continuation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Rutgers ECE MS graduate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000956",
+     "answer": "You have met the two substantive criteria. Section 3.8 requires (1) a minimum cumulative GPA of 3.5, (2) a commitment from a Rutgers ECE faculty member to serve as PhD advisor, and (3) submission of a change of status form to the ECE Graduate Program Office (ECEGradProgram@soe.rutgers.edu) for approval. Your 3.62 GPA exceeds 3.5 and you have a faculty commitment, so the only remaining step is to submit the change of status form and get it approved. The form is not filed until you submit it, and approval is not automatic. Also, you must have completed the ECE MS degree requirements at Rutgers, which the question says you have.",
+     "pages": [
+      17
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say where the change of status form is found or what the deadline is; it only says to submit it to the Graduate Program Office. Section 1 asks for requests at least three weeks before any deadline. Separately, once in the PhD program the GPA minimum is 3.5, so your 3.62 leaves a small margin. Section 3.8 also describes an optional route to use a defended MS thesis for the qualifying exam, but that applies only if you did a thesis, filed transition paperwork before the defense, and met the PhD coursework requirement; it is not a requirement for continuing. Section 8.1 also says full-time MS students who exceed 3 years typically would not be considered for PhD admission, which is not stated in 3.8 and may matter if your MS took longer than 3 years."
+    },
+    "fact_checker": {
+     "id": "q000956",
+     "my_answer": "Section 3.8 requires a cumulative GPA of at least 3.5, a commitment from a Rutgers ECE faculty member to be your PhD advisor, and a change of status form submitted to the ECE Graduate Program Office for approval; you meet the first two, so unless you have already filed the form, that step remains.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The opening 'Not yet' and 'you still need to submit the change of status form' assume the form has not been filed. The question never says whether the asker submitted it, so the definitive 'Not yet' goes beyond the stated facts."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8.1 (p.28) says full-time MS students who exceed the recommended 3 years 'typically would not be considered for admission into the PhD program.' This directly qualifies PhD continuation, and the question does not give how long the MS took. If it took more than 3 years full-time, 'you only need the form' would be misleading. The blind solver flagged this."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the question to remove both ambiguities, e.g.: 'I finished my Rutgers ECE MS full-time in two years with a 3.62 cumulative GPA. A Rutgers ECE faculty member has committed to advising me for the PhD, and I haven't submitted any paperwork yet. What does the handbook require for continuing internally to the ECE PhD, and have I met all of it?' Keep the reference answer as is, which stays within 80 words. Optionally add the Section 8.1 sentence (p.28) to the evidence as context for the duration condition."
+    },
+    "quality": {
+     "id": "q000956",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question never says whether the student has already submitted the change of status form, but the answer's verdict ('Not yet... you still need to submit') depends on that unstated fact. If the student had already submitted it, the answer would be wrong.",
+      "The answer's 'Not yet' verdict is therefore an assumption, not something the question establishes. The asker's situation is incomplete for the reference answer to be gradeable.",
+      "Key point 2 ('must still submit') inherits the same unstated assumption.",
+      "The handbook says the student 'should submit' the form, which is slightly softer than a hard requirement. The answer states it as mandatory, which is a minor overstatement but acceptable given the context."
+     ],
+     "verdict": "revise",
+     "fix": "Add one clause to the question stating the student's status on the form, for example: 'I haven't submitted the change of status form yet.' Then keep the answer as is, or make it conditional on that fact. Optionally, soften 'still need to submit' to match the handbook's 'should submit' wording. Leave the GPA and advisor details unchanged.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-13T19:39:55"
+  }
+ ],
+ "updated": "2026-12-13T19:39:55",
+ "reviews": {
+  "solver": {
+   "id": "q000956",
+   "answer": "You have met the two substantive criteria. Section 3.8 requires (1) a minimum cumulative GPA of 3.5, (2) a commitment from a Rutgers ECE faculty member to serve as PhD advisor, and (3) submission of a change of status form to the ECE Graduate Program Office (ECEGradProgram@soe.rutgers.edu) for approval. Your 3.62 GPA exceeds 3.5 and you have a faculty commitment, so the only remaining step is to submit the change of status form and get it approved. The form is not filed until you submit it, and approval is not automatic. Also, you must have completed the ECE MS degree requirements at Rutgers, which the question says you have.",
+   "pages": [
+    17
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say where the change of status form is found or what the deadline is; it only says to submit it to the Graduate Program Office. Section 1 asks for requests at least three weeks before any deadline. Separately, once in the PhD program the GPA minimum is 3.5, so your 3.62 leaves a small margin. Section 3.8 also describes an optional route to use a defended MS thesis for the qualifying exam, but that applies only if you did a thesis, filed transition paperwork before the defense, and met the PhD coursework requirement; it is not a requirement for continuing. Section 8.1 also says full-time MS students who exceed 3 years typically would not be considered for PhD admission, which is not stated in 3.8 and may matter if your MS took longer than 3 years."
+  },
+  "fact_checker": {
+   "id": "q000956",
+   "my_answer": "Section 3.8 requires a cumulative GPA of at least 3.5, a commitment from a Rutgers ECE faculty member to be your PhD advisor, and a change of status form submitted to the ECE Graduate Program Office for approval; you meet the first two, so unless you have already filed the form, that step remains.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [
+    "The opening 'Not yet' and 'you still need to submit the change of status form' assume the form has not been filed. The question never says whether the asker submitted it, so the definitive 'Not yet' goes beyond the stated facts."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Section 8.1 (p.28) says full-time MS students who exceed the recommended 3 years 'typically would not be considered for admission into the PhD program.' This directly qualifies PhD continuation, and the question does not give how long the MS took. If it took more than 3 years full-time, 'you only need the form' would be misleading. The blind solver flagged this."
+   ],
+   "evidence_ok": true,
+   "verdict": "revise",
+   "fix": "Change the question to remove both ambiguities, e.g.: 'I finished my Rutgers ECE MS full-time in two years with a 3.62 cumulative GPA. A Rutgers ECE faculty member has committed to advising me for the PhD, and I haven't submitted any paperwork yet. What does the handbook require for continuing internally to the ECE PhD, and have I met all of it?' Keep the reference answer as is, which stays within 80 words. Optionally add the Section 8.1 sentence (p.28) to the evidence as context for the duration condition."
+  },
+  "quality": {
+   "id": "q000956",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question never says whether the student has already submitted the change of status form, but the answer's verdict ('Not yet... you still need to submit') depends on that unstated fact. If the student had already submitted it, the answer would be wrong.",
+    "The answer's 'Not yet' verdict is therefore an assumption, not something the question establishes. The asker's situation is incomplete for the reference answer to be gradeable.",
+    "Key point 2 ('must still submit') inherits the same unstated assumption.",
+    "The handbook says the student 'should submit' the form, which is slightly softer than a hard requirement. The answer states it as mandatory, which is a minor overstatement but acceptable given the context."
+   ],
+   "verdict": "revise",
+   "fix": "Add one clause to the question stating the student's status on the form, for example: 'I haven't submitted the change of status form yet.' Then keep the answer as is, or make it conditional on that fact. Optionally, soften 'still need to submit' to match the handbook's 'should submit' wording. Leave the GPA and advisor details unchanged.",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "question": "I’m doing a final graduation check for a non-thesis MS student. Their technical paper is approved, they’ve met all degree requirements using other courses, and their transcript shows exactly two Permanent Incompletes and zero active Incompletes. Do those two entries alone block ECE endorsement or SGS graduation?",
+ "answer": "No. ECE withholds endorsement for more than two Permanent Incompletes, and SGS bars graduation with an active Incomplete. This student has exactly two Permanent Incompletes and zero active Incompletes.",
+ "key_points": [
+  "Exactly two PINs are below the threshold for withholding ECE endorsement.",
+  "The SGS graduation bar for active IN grades does not apply."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "the School of Graduate Studies will not permit students with IN grades to graduate.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "the ECE Graduate Program will not endorse degree applications for students with over two PINs on their\nrecords.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2"
+ ],
+ "topic": "Permanent Incompletes at Graduation",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "faculty advisor",
+ "id": "q001016",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:32:58",
+ "source": {
+  "idea": {
+   "category": "MS graduation with Permanent Incompletes",
+   "theme": "An MS student has completed every degree requirement with other courses, has exactly two Permanent Incompletes on the transcript, and has no active Incomplete grades.",
+   "tests": "SGS bars graduation with an active Incomplete, and ECE withholds endorsement for records with more than two Permanent Incompletes.",
+   "bank_sim": 0.7887
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student has completed every degree requirement with other courses, has exactly two Permanent Incompletes on the tr",
+   "at": "2026-12-13T19:32:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:35:41",
+   "version": {
+    "id": "q001016",
+    "question": "I’m doing a final graduation check for a non-thesis MS student. Their technical paper is approved, they’ve met all degree requirements using other courses, and their transcript shows exactly two Permanent Incompletes and zero active Incompletes. Do those two entries alone block ECE endorsement or SGS graduation?",
+    "answer": "No. ECE withholds endorsement for more than two Permanent Incompletes, and SGS bars graduation with an active Incomplete. This student has exactly two Permanent Incompletes and zero active Incompletes.",
+    "key_points": [
+     "Exactly two PINs are below the threshold for withholding ECE endorsement.",
+     "The SGS graduation bar for active IN grades does not apply."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "the School of Graduate Studies will not permit students with IN grades to graduate.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "the ECE Graduate Program will not endorse degree applications for students with over two PINs on their\nrecords.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Permanent Incompletes at Graduation",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001016",
+     "answer": "No. Exactly two PINs do not block endorsement or graduation. The ECE Graduate Program will not endorse degree applications for students with over two PINs (i.e., three or more), and SGS blocks graduation only for students with outstanding IN grades; here there are zero active INs. Two PINs are within the limit.",
+     "pages": [
+      28
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say explicitly whether a PIN counts as an 'IN' for the SGS block; it says SGS will not let students with IN grades graduate, which here has zero active INs. Confirm with the Graduate Program Office/SGS if concerned."
+    },
+    "fact_checker": {
+     "id": "q001016",
+     "my_answer": "No. ECE refuses endorsement only for more than two PINs, and the SGS bar applies to students with IN grades, of which this student has none.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor point. The handbook does not say outright that a PIN is not an 'IN grade' for the SGS rule. However, p.28 treats IN and PIN as distinct codes, and the ECE 'over two PINs' threshold would be meaningless if any PIN blocked graduation. The answer's reading is therefore well supported."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001016",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook's rule is that ECE will not endorse degree applications with over two PINs, and the answer states this correctly. The check is a clean application of that rule plus the SGS active-IN bar.",
+      "The approved technical paper is a distractor, which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:35:41"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q001016",
+   "answer": "No. Exactly two PINs do not block endorsement or graduation. The ECE Graduate Program will not endorse degree applications for students with over two PINs (i.e., three or more), and SGS blocks graduation only for students with outstanding IN grades; here there are zero active INs. Two PINs are within the limit.",
+   "pages": [
+    28
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say explicitly whether a PIN counts as an 'IN' for the SGS block; it says SGS will not let students with IN grades graduate, which here has zero active INs. Confirm with the Graduate Program Office/SGS if concerned."
+  },
+  "fact_checker": {
+   "id": "q001016",
+   "my_answer": "No. ECE refuses endorsement only for more than two PINs, and the SGS bar applies to students with IN grades, of which this student has none.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor point. The handbook does not say outright that a PIN is not an 'IN grade' for the SGS rule. However, p.28 treats IN and PIN as distinct codes, and the ECE 'over two PINs' threshold would be meaningless if any PIN blocked graduation. The answer's reading is therefore well supported."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001016",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The handbook's rule is that ECE will not endorse degree applications with over two PINs, and the answer states this correctly. The check is a clean application of that rule plus the SGS active-IN bar.",
+    "The approved technical paper is a distractor, which is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Graduation clearance and incomplete grades",
+  "theme": "Whether exactly two Permanent Incompletes and no active Incompletes block ECE endorsement or SGS graduation.",
+  "tests": "ECE will not endorse degree applications for students with more than two PINs; SGS does not permit graduation with active IN grades; two PINs is at the limit, not over it.",
+  "skill": "apply a rule to a case (threshold check)",
+  "text": "Graduation clearance and incomplete grades. Whether exactly two Permanent Incompletes and no active Incompletes block ECE endorsement or SGS graduation. Tests: ECE will not endorse degree applications for students with more than two PINs; SGS does not permit graduation with active IN grades; two PINs is at the limit, not over it. Skill: apply a rule to a case (threshold check)."
+ },
+ "audit": {
+  "id": "q001016",
+  "my_answer": "No. The ECE Graduate Program withholds endorsement only for students with more than two PINs (p.28). Exactly two is within the limit. SGS bars graduation for students with IN grades (p.28), and this student has no active IN. The two PINs alone therefore block neither ECE endorsement nor SGS graduation.",
+  "pages": [
+   28
+  ],
+  "problems": [
+   "Minor: the handbook treats IN and PIN as distinct (an unresolved IN is converted to a PIN), so reading the SGS bar as applying only to active INs is well supported. This is not a defect."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

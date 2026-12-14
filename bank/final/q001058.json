@@ -1,0 +1,66 @@
+{
+ "id": "q001058",
+ "question": "I'm planning exactly three core courses for my Computer Engineering MS and might pursue a Machine Learning PhD afterward. A classmate suggested picking three from List A to maximize overlap with the PhD qualifying core. Using the standard course lists, what's the most overlap these three courses can have with the Machine Learning PhD qualifying core course list (not the mathematics electives) while still meeting my MS core requirements, and which course gives me that overlap?",
+ "answer": "One course, 332:509 Convex Optimization for Engineering Applications. Take two Computer Engineering List A courses and use 332:509 for the required List B slot. The Machine Learning qualifying core list contains no Computer Engineering List A courses.",
+ "key_points": [
+  "An exactly three-course MS core plan needs two List A courses and one List B course.",
+  "No Computer Engineering List A course appears on the Machine Learning qualifying core list.",
+  "332:509 is the sole overlap and fills the List B slot."
+ ],
+ "evidence": [
+  {
+   "page": 39,
+   "quote": "All students are required to take a minimum of 3 Core courses. Among these, at least\n2 courses should be selected from List A of Core courses, and at least 1 course must be chosen from List\nB of Core courses."
+  },
+  {
+   "page": 39,
+   "quote": "CORE COURSES: LIST A\n• 332:516 Cloud Computing and Big Data\n• 332:518 Mobile Embedded Systems and On-Device AI\n• 332:563 Computer Architecture I\n• 332:565 Hardware and Systems Security\n• 332:573 Data Structures and Algorithms"
+  },
+  {
+   "page": 39,
+   "quote": "• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)\n• 198:513 Design and Analysis of Data Structures and Algorithms"
+  },
+  {
+   "page": 39,
+   "quote": "CORE COURSES: LIST B\n• 332:501 System Analysis\n• 332:509 Convex Optimization for Engineering Applications\n• 198:510 Numerical Analysis\n• 198:521 Linear Programming\n• 198:522 Network and Combinatorial Optimization Algorithms\n• 198:524 Nonlinear Programming Algorithms"
+  },
+  {
+   "page": 39,
+   "quote": "• 642:550 Linear Algebra and Applications\n• 642:581 Graph Theory\n• 643:621 Mathematical Finance I\n• 643:622 Mathematical Finance II\n• 643:573 Numerical Analysis I"
+  },
+  {
+   "page": 47,
+   "quote": "CORE COURSES\n• 332:509 Convex Optimization for Engineering Applications\n• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep Learning"
+  },
+  {
+   "page": 47,
+   "quote": "• 332:531 Probabilistic Methods for Large Scale Signal Processing and Learning\n• 332:532 Multimodal Machine Learning for Sensing Systems\n• 332:533 Machine Learning for Inverse Problems\n• 332:534 Distributed Deep Learning\n• 332:541 Stochastic Signals and Systems"
+  },
+  {
+   "page": 48,
+   "quote": "• 332:549 Detection & Estimation Theory: Inference & Machine Learning for Engrs\n• 332:561 Machine Vision\nRESTRICTED MATHEMATICS ELECTIVE COURSES"
+  }
+ ],
+ "sections": [
+  "Appendix B.5",
+  "Appendix C.5"
+ ],
+ "topic": "MS and qualifying overlap",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "Computer Engineering MS student",
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS core course lists vs ML PhD qualifying core",
+  "theme": "Maximizing overlap between a three-course Computer Engineering MS core selection and the Machine Learning PhD qualifying core list.",
+  "tests": "MS core needs at least 2 List A and at least 1 List B course; with exactly three courses that is 2 List A + 1 List B. No Computer Engineering List A course is on the Machine Learning qualifying core list. 332:509 Convex Optimization (a List B course) is on both lists, so maximum overlap is one course.",
+  "skill": "combine two rules / compare lists",
+  "text": "MS core course lists vs ML PhD qualifying core. Maximizing overlap between a three-course Computer Engineering MS core selection and the Machine Learning PhD qualifying core list. Tests: MS core needs at least 2 List A and at least 1 List B course; with exactly three courses that is 2 List A + 1 List B. No Computer Engineering List A course is on the Machine Learning qualifying core list. 332:509 Convex Optimization (a List B course) is on both lists, so maximum overlap is one course. Skill: combine two rules / compare lists."
+ },
+ "approved_by": "final_auditor",
+ "added": "2026-12-13T23:46:01"
+}

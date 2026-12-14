@@ -1,0 +1,308 @@
+{
+ "question": "I'm putting together my MS thesis committee with my advisor and one other ECE Graduate Faculty member. The professor I want as the third member is an Associate Member of the ECE Graduate Faculty, but her primary appointment is in Mechanical Engineering. Can she fill the third required seat?",
+ "answer": "Yes. All MS thesis committee members must be members or associate members of the ECE Graduate Faculty. That faculty includes people from other departments. Her Associate membership qualifies her even though her primary appointment is in Mechanical Engineering.",
+ "key_points": [
+  "An ECE Graduate Faculty Associate Member can fill the third required MS thesis committee seat even though her primary appointment is in another department."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "All members of the thesis committee must be\nmembers or associate members of the graduate faculty of the ECE Graduate Program",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 34,
+   "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+   "found_pages": [
+    34
+   ]
+  }
+ ],
+ "sections": [
+  "3.3",
+  "Appendix A.1"
+ ],
+ "topic": "MS thesis committee membership",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "thesis MS student",
+ "id": "q001186",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:57",
+ "source": {
+  "idea": {
+   "category": "Graduate faculty membership and primary appointments",
+   "theme": "A thesis student proposes an ECE Graduate Faculty Associate Member whose primary appointment is in another department and wants to know whether the person occupies the optional outside seat.",
+   "tests": "MS thesis committee membership is based on ECE Graduate Faculty membership, which can include faculty with primary appointments in other departments. The optional additional non-program seat requires Graduate Director approval.",
+   "bank_sim": 0.8237
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis student proposes an ECE Graduate Faculty Associate Member whose primary appointment is in another department an",
+   "at": "2026-12-13T23:40:57"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:43:50",
+   "version": {
+    "id": "q001186",
+    "question": "I'm putting together my MS thesis committee with my advisor and one other ECE Graduate Faculty member. The professor I want as the third member is an Associate Member of the ECE Graduate Faculty, but her primary appointment is in Mechanical Engineering. Can she fill the third required seat?",
+    "answer": "Yes. Her ECE Graduate Faculty Associate membership qualifies her for the third required seat even though her primary appointment is in Mechanical Engineering. Her participation leaves the optional non-program seat available.",
+    "key_points": [
+     "An ECE Graduate Faculty Associate Member can fill the third required MS thesis committee seat despite having a primary appointment in another department.",
+     "The Associate Member does not occupy the optional non-program seat."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "All members of the thesis committee must be\nmembers or associate members of the graduate faculty of the ECE Graduate Program",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "One additional non-program member is permitted if appropriate but must be\napproved by the ECE Graduate Director.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "Appendix A.1"
+    ],
+    "topic": "MS thesis committee membership",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001186",
+     "answer": "Yes. An MS thesis committee needs at least three members including the advisor as chair, and all must be members or associate members of the ECE Graduate Faculty. An Associate Member qualifies, and the handbook sets no primary-appointment requirement for MS committees. The core-faculty rule (two members with primary ECE appointments) applies only to PhD dissertation committees. The committee is formed in consultation with the ECE Graduate Director.",
+     "pages": [
+      12,
+      24,
+      34
+     ],
+     "confidence": "high",
+     "notes": "Page 34 describes Affiliate Members as able to co-advise MS theses, while page 12 says committee members must be members or associate members. This is not relevant here, since she is an Associate Member."
+    },
+    "fact_checker": {
+     "id": "q001186",
+     "my_answer": "Yes; all MS thesis committee members must be members or associate members of the ECE Graduate Faculty (p.12), which includes faculty from other departments (p.34), so an Associate Member whose primary appointment is in Mechanical Engineering qualifies.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The sentence 'Her participation leaves the optional non-program seat available' and key point 2 are inferences the question does not ask about. They are correct but extraneous grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the reference answer ('Her participation leaves the optional non-program seat available.') and delete key point 2. Optionally rephrase the answer as: 'Yes. MS thesis committee members must be members or associate members of the ECE Graduate Faculty, which includes faculty from other departments, so her Associate membership qualifies her despite her Mechanical Engineering primary appointment.'"
+    },
+    "quality": {
+     "id": "q001186",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The core answer is correct: Section 3.3 allows members or associate members of the graduate faculty on MS thesis committees, and primary appointment is not a requirement for MS committees.",
+      "The second key point and the final sentence of the answer ('does not occupy the optional non-program seat' / 'leaves the optional non-program seat available') answer a question the user did not ask and go beyond what was asked."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the second key point ('The Associate Member does not occupy the optional non-program seat.') and delete the final sentence of the reference answer ('Her participation leaves the optional non-program seat available.'). Keep the single key point about Associate Member eligibility for the third required seat.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers flagged the final sentence and key point 2 about the optional non-program seat as out of scope. I removed both. The answer now explains why she qualifies: Associate members are allowed, and the graduate faculty includes members from other departments.",
+   "at": "2026-12-13T23:44:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:47:07",
+   "version": {
+    "id": "q001186",
+    "question": "I'm putting together my MS thesis committee with my advisor and one other ECE Graduate Faculty member. The professor I want as the third member is an Associate Member of the ECE Graduate Faculty, but her primary appointment is in Mechanical Engineering. Can she fill the third required seat?",
+    "answer": "Yes. All MS thesis committee members must be members or associate members of the ECE Graduate Faculty. That faculty includes people from other departments. Her Associate membership qualifies her even though her primary appointment is in Mechanical Engineering.",
+    "key_points": [
+     "An ECE Graduate Faculty Associate Member can fill the third required MS thesis committee seat even though her primary appointment is in another department."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "a thesis committee will be formed, consisting of at least three members,\nincluding the thesis advisor who will serve as the chair.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "All members of the thesis committee must be\nmembers or associate members of the graduate faculty of the ECE Graduate Program",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "Appendix A.1"
+    ],
+    "topic": "MS thesis committee membership",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001186",
+     "answer": "Yes. An MS thesis committee needs at least three members, with the advisor as chair. All members must be members or associate members of the ECE Graduate Faculty. An Associate Member qualifies, so she can fill the third seat.",
+     "pages": [
+      12,
+      34
+     ],
+     "confidence": "high",
+     "notes": "Her primary appointment in Mechanical Engineering does not matter for the MS thesis committee. The 'at least two core ECE-appointed faculty' rule applies only to PhD dissertation committees (p.24). The question says the advisor and 'one other ECE Graduate Faculty member', whose tier is not stated. Appendix A.1 says Affiliate Members only co-advise MS theses. The p.12 text lists members or associate members only. If the advisor is the chair, the advisor should be a Full or Associate Member. A non-program fourth member is allowed only with Graduate Director approval."
+    },
+    "fact_checker": {
+     "id": "q001186",
+     "my_answer": "Yes. MS thesis committee members only need to be members or associate members of the ECE Graduate Faculty, which includes faculty from other departments, so an Associate Member whose primary appointment is in Mechanical Engineering can fill the third seat.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001186",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Asks a concrete yes/no about applying a rule to specific facts, so it is a scenario rather than a direct lookup. The answer is correct: MS thesis committee members must be ECE Graduate Faculty members or associate members (Section 3.3, Appendix A.1), and the handbook does not require a primary ECE appointment for MS committees."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:47:07"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:48:58"
+  }
+ ],
+ "updated": "2026-12-13T23:48:58",
+ "reviews": {
+  "solver": {
+   "id": "q001186",
+   "answer": "Yes. An MS thesis committee needs at least three members, with the advisor as chair. All members must be members or associate members of the ECE Graduate Faculty. An Associate Member qualifies, so she can fill the third seat.",
+   "pages": [
+    12,
+    34
+   ],
+   "confidence": "high",
+   "notes": "Her primary appointment in Mechanical Engineering does not matter for the MS thesis committee. The 'at least two core ECE-appointed faculty' rule applies only to PhD dissertation committees (p.24). The question says the advisor and 'one other ECE Graduate Faculty member', whose tier is not stated. Appendix A.1 says Affiliate Members only co-advise MS theses. The p.12 text lists members or associate members only. If the advisor is the chair, the advisor should be a Full or Associate Member. A non-program fourth member is allowed only with Graduate Director approval."
+  },
+  "fact_checker": {
+   "id": "q001186",
+   "my_answer": "Yes. MS thesis committee members only need to be members or associate members of the ECE Graduate Faculty, which includes faculty from other departments, so an Associate Member whose primary appointment is in Mechanical Engineering can fill the third seat.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001186",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Asks a concrete yes/no about applying a rule to specific facts, so it is a scenario rather than a direct lookup. The answer is correct: MS thesis committee members must be ECE Graduate Faculty members or associate members (Section 3.3, Appendix A.1), and the handbook does not require a primary ECE appointment for MS committees."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis committee composition",
+  "theme": "Whether an Associate Member of the ECE Graduate Faculty with a primary appointment in another department can be the third MS thesis committee member.",
+  "tests": "A thesis committee has at least three members, with the advisor as chair. All members must be members or associate members of the ECE Graduate Faculty. That faculty includes people with primary appointments in other departments.",
+  "skill": "apply a rule to a case",
+  "text": "MS thesis committee composition. Whether an Associate Member of the ECE Graduate Faculty with a primary appointment in another department can be the third MS thesis committee member. Tests: A thesis committee has at least three members, with the advisor as chair. All members must be members or associate members of the ECE Graduate Faculty. That faculty includes people with primary appointments in other departments. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001186",
+  "my_answer": "Yes. Every MS thesis committee member must be a member or associate member of the ECE Graduate Faculty (p.12). That faculty includes people from other departments (p.34). The rule that at least two members have a primary ECE appointment applies only to PhD dissertation committees (p.24), not to MS thesis committees.",
+  "pages": [
+   12,
+   34,
+   24
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

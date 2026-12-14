@@ -1,0 +1,209 @@
+{
+ "question": "I'm a domestic thesis-track MS student entering my final semester. I've finished all my MS coursework and already took Robotics and Society and Socially Cognizant Robotics for the certificate. I'll still be doing thesis research on campus. Which certificate course is left, and can I take it as my only registration if I use the final-semester exception to the nine-credit rule?",
+ "answer": "Your remaining certificate course is 332:595, Design Methods in Socially Cognizant Robotics. The final-term exception lets you enroll in fewer than nine credits because you've completed your degree coursework, but you should also register for at least one research credit while doing thesis research on campus.",
+ "key_points": [
+  "332:595 is the remaining certificate course.",
+  "The final-term exception permits fewer than nine credits after degree coursework is complete.",
+  "The student should register for at least one research credit for ongoing on-campus thesis research."
+ ],
+ "evidence": [
+  {
+   "page": 54,
+   "quote": "The coursework for the socially cognizant robotics certificate program is comprised of the following three-\ncourse sequence:\n• 332:640 Robotics and Society\n• 332:590 Socially Cognizant Robotics\n• 332:595 Design Methods in Socially Cognizant Robotics",
+   "found_pages": [
+    54
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "The exception is if they are engaged in on-campus thesis\nresearch; in this case, they should register for at least one research credit.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8.3",
+  "12.1",
+  "Appendix D.3"
+ ],
+ "topic": "Certificate and thesis enrollment",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "domestic thesis MS student",
+ "id": "q001218",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:43:36",
+ "source": {
+  "idea": {
+   "category": "Robotics certificate and thesis enrollment",
+   "theme": "A domestic thesis student who has finished MS coursework wants to take the final robotics certificate course while continuing on-campus thesis research in the same term.",
+   "tests": "The robotics certificate course sequence, the final-term full-time exception tied to degree coursework, and the enrollment provision for ongoing on-campus thesis research.",
+   "bank_sim": 0.7913
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A domestic thesis student who has finished MS coursework wants to take the final robotics certificate course while conti",
+   "at": "2026-12-13T23:43:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T23:45:44",
+   "version": {
+    "id": "q001218",
+    "question": "I'm a domestic thesis-track MS student entering my final semester. I've finished all my MS coursework and already took Robotics and Society and Socially Cognizant Robotics for the certificate. I'll still be doing thesis research on campus. Which certificate course is left, and can I take it as my only registration if I use the final-semester exception to the nine-credit rule?",
+    "answer": "Your remaining certificate course is 332:595, Design Methods in Socially Cognizant Robotics. The final-term exception lets you enroll in fewer than nine credits because you've completed your degree coursework, but you should also register for at least one research credit while doing thesis research on campus.",
+    "key_points": [
+     "332:595 is the remaining certificate course.",
+     "The final-term exception permits fewer than nine credits after degree coursework is complete.",
+     "The student should register for at least one research credit for ongoing on-campus thesis research."
+    ],
+    "evidence": [
+     {
+      "page": 54,
+      "quote": "The coursework for the socially cognizant robotics certificate program is comprised of the following three-\ncourse sequence:\n• 332:640 Robotics and Society\n• 332:590 Socially Cognizant Robotics\n• 332:595 Design Methods in Socially Cognizant Robotics",
+      "found_pages": [
+       54
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "The exception is if they are engaged in on-campus thesis\nresearch; in this case, they should register for at least one research credit.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.1",
+     "Appendix D.3"
+    ],
+    "topic": "Certificate and thesis enrollment",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "domestic thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001218",
+     "answer": "The remaining course is 332:595 (Design Methods for/in Socially Cognizant Robotics). The final-term exception lets a student who has met all degree course requirements register for fewer than 9 credits. However, students doing on-campus thesis research must register for at least one research credit, so 332:595 alone is not enough. Plan to register for 332:595 plus at least one research credit (16:332:701 or 702).",
+     "pages": [
+      10,
+      25,
+      28,
+      29,
+      32,
+      54
+     ],
+     "confidence": "medium",
+     "notes": "The research-credit rule appears under Matriculation Continued (12.1), which applies to MS students who have completed all course requirements. The handbook does not state outright that it applies to the final-term exception. Also, the thesis option requires 6 research credits, and it is unclear whether the student has finished them. The handbook spells the course title two ways ('for' on p.37 and 'in' on p.54), and it does not say whether 595 counts toward the MS degree, since it is not listed in every specialization."
+    },
+    "fact_checker": {
+     "id": "q001218",
+     "my_answer": "The remaining course is 332:595, and Section 8.3 lets a final-term student who has met all course requirements register for fewer than 9 credits. The handbook does not clearly say whether on-campus thesis research also requires a research-credit registration in this situation.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says the student 'should also register for at least one research credit.' That rule comes from Section 12.1 (p.32), which covers MS students who register under Matriculation Continued status. This student is registering for a regular course under the 8.3 final-term exception, not under Matriculation Continued. Applying 12.1 here is an extrapolation the handbook does not state."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The thesis option requires 6 credits of 16:332:701/702 (p.10, p.12). The question says only that coursework is finished, so it is unclear whether the research credits are complete. It is also unclear whether 'all course requirements' in 8.3 includes them. Whether research registration is needed therefore depends on facts not given and on handbook text that is unclear.",
+      "The blind solver also flagged that 12.1 may not apply to the final-term exception. Both readings are defensible."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001218",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question does not say whether the student has already completed the 6 thesis research credits. The answer's requirement to register for at least one research credit comes from Section 12.1, which is written for the Matriculation Continued status. The handbook does not clearly apply that rule to a final-term thesis student using the Section 8.3 exception, so the answer goes beyond the text.",
+      "The question asks whether the student can take 332:595 as the only registration, but the answer does not give a direct yes or no. It instead adds a research-credit requirement that the question does not clearly set up."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the on-campus thesis-research element from the question and the answer, so the question asks only: \"Which certificate course is left, and can I take it as my only registration under the final-semester exception to the nine-credit rule, given that I've completed all my degree course requirements?\" Revise the answer to: \"Your remaining certificate course is 332:595, Design Methods in Socially Cognizant Robotics. Yes, because Section 8.3 allows a student in their final term who has met all degree course requirements to register for fewer than nine credits.\" Remove the research-credit key point and keep the other two.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference says the student 'should also register for at least one research credit.' That rule comes from Section 12.1 (p.32), which covers MS students who register under Matriculation Continued status. This student is registering for a regular course under the 8.3 final-term exception, not under Matriculation Continued. Applying 12.1 here is an extrapolation the handbook does not state.\"]",
+   "at": "2026-12-13T23:45:44"
+  }
+ ],
+ "updated": "2026-12-13T23:45:44",
+ "reviews": {
+  "solver": {
+   "id": "q001218",
+   "answer": "The remaining course is 332:595 (Design Methods for/in Socially Cognizant Robotics). The final-term exception lets a student who has met all degree course requirements register for fewer than 9 credits. However, students doing on-campus thesis research must register for at least one research credit, so 332:595 alone is not enough. Plan to register for 332:595 plus at least one research credit (16:332:701 or 702).",
+   "pages": [
+    10,
+    25,
+    28,
+    29,
+    32,
+    54
+   ],
+   "confidence": "medium",
+   "notes": "The research-credit rule appears under Matriculation Continued (12.1), which applies to MS students who have completed all course requirements. The handbook does not state outright that it applies to the final-term exception. Also, the thesis option requires 6 research credits, and it is unclear whether the student has finished them. The handbook spells the course title two ways ('for' on p.37 and 'in' on p.54), and it does not say whether 595 counts toward the MS degree, since it is not listed in every specialization."
+  },
+  "fact_checker": {
+   "id": "q001218",
+   "my_answer": "The remaining course is 332:595, and Section 8.3 lets a final-term student who has met all course requirements register for fewer than 9 credits. The handbook does not clearly say whether on-campus thesis research also requires a research-credit registration in this situation.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference says the student 'should also register for at least one research credit.' That rule comes from Section 12.1 (p.32), which covers MS students who register under Matriculation Continued status. This student is registering for a regular course under the 8.3 final-term exception, not under Matriculation Continued. Applying 12.1 here is an extrapolation the handbook does not state."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The thesis option requires 6 credits of 16:332:701/702 (p.10, p.12). The question says only that coursework is finished, so it is unclear whether the research credits are complete. It is also unclear whether 'all course requirements' in 8.3 includes them. Whether research registration is needed therefore depends on facts not given and on handbook text that is unclear.",
+    "The blind solver also flagged that 12.1 may not apply to the final-term exception. Both readings are defensible."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001218",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question does not say whether the student has already completed the 6 thesis research credits. The answer's requirement to register for at least one research credit comes from Section 12.1, which is written for the Matriculation Continued status. The handbook does not clearly apply that rule to a final-term thesis student using the Section 8.3 exception, so the answer goes beyond the text.",
+    "The question asks whether the student can take 332:595 as the only registration, but the answer does not give a direct yes or no. It instead adds a research-credit requirement that the question does not clearly set up."
+   ],
+   "verdict": "revise",
+   "fix": "Remove the on-campus thesis-research element from the question and the answer, so the question asks only: \"Which certificate course is left, and can I take it as my only registration under the final-semester exception to the nine-credit rule, given that I've completed all my degree course requirements?\" Revise the answer to: \"Your remaining certificate course is 332:595, Design Methods in Socially Cognizant Robotics. Yes, because Section 8.3 allows a student in their final term who has met all degree course requirements to register for fewer than nine credits.\" Remove the research-credit key point and keep the other two.",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "question": "I’m a full-time ECE master’s student deciding whether to apply for a teaching assistantship or pursue a graduate assistantship in my lab. Which of the two appointment descriptions explicitly asks for English proficiency, and what academic qualification does it pair with that?",
+ "answer": "The teaching assistantship description explicitly calls for a proficient command of English and outstanding grades.",
+ "key_points": [
+  "The TA description explicitly calls for English proficiency.",
+  "The TA description also calls for outstanding grades."
+ ],
+ "evidence": [
+  {
+   "page": 30,
+   "quote": "Teaching Assistantships (TAs): These positions are open to full-time graduate students with\noutstanding grades and a proficient command of the English language.",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 30,
+   "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students and\noffer a monthly stipend, tuition remission, fee remission, and health insurance benefits for appointments\nlasting 10 months or more.",
+   "found_pages": [
+    30
+   ]
+  }
+ ],
+ "sections": [
+  "10"
+ ],
+ "topic": "Assistantship English Proficiency",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "full-time ECE MS student",
+ "id": "q000863",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:35",
+ "source": {
+  "idea": {
+   "category": "TA and GA eligibility criteria",
+   "theme": "A full-time student weighing a funded research role against a teaching role wants to identify which appointment description explicitly ties eligibility to English proficiency.",
+   "tests": "The TA description specifies English proficiency and outstanding grades. The GA description specifies full-time graduate status and explains that individual faculty fund the positions through research grants.",
+   "bank_sim": 0.7787
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A full-time student weighing a funded research role against a teaching role wants to identify which appointment descript",
+   "at": "2026-12-13T19:27:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:29:07",
+   "version": {
+    "id": "q000863",
+    "question": "I’m a full-time ECE master’s student deciding whether to apply for a teaching assistantship or pursue a graduate assistantship in my lab. Which of the two appointment descriptions explicitly asks for English proficiency, and what academic qualification does it pair with that?",
+    "answer": "The teaching assistantship description explicitly calls for a proficient command of English and outstanding grades.",
+    "key_points": [
+     "The TA description explicitly calls for English proficiency.",
+     "The TA description also calls for outstanding grades."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Teaching Assistantships (TAs): These positions are open to full-time graduate students with\noutstanding grades and a proficient command of the English language.",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 30,
+      "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students and\noffer a monthly stipend, tuition remission, fee remission, and health insurance benefits for appointments\nlasting 10 months or more.",
+      "found_pages": [
+       30
+      ]
+     }
+    ],
+    "sections": [
+     "10"
+    ],
+    "topic": "Assistantship English Proficiency",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "full-time ECE MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000863",
+     "answer": "The Teaching Assistantship description. It is open to full-time graduate students with outstanding grades and a proficient command of the English language. The Graduate Assistantship description mentions only full-time status and does not mention English proficiency.",
+     "pages": [
+      30
+     ],
+     "confidence": "high",
+     "notes": "The GA description is funded by faculty research grants, and students contact faculty directly. The TA description also says TA hiring is competitive and decided by the Department Chair."
+    },
+    "fact_checker": {
+     "id": "q000863",
+     "my_answer": "The Teaching Assistantship description asks for a proficient command of English and pairs it with outstanding grades. The GA description mentions neither (p. 30).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000863",
+     "scores": {
+      "clarity": 5,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "Accurate: Section 10 says TA positions require outstanding grades and a proficient command of English, and says nothing about English for GAs.",
+      "The item is a single-passage lookup with limited advising value, though the TA/GA choice is a realistic question.",
+      "The phrasing 'which of the two' gives the binary structure, but it does not reveal the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:29:07"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:31:31"
+  }
+ ],
+ "updated": "2026-12-13T19:31:31",
+ "reviews": {
+  "solver": {
+   "id": "q000863",
+   "answer": "The Teaching Assistantship description. It is open to full-time graduate students with outstanding grades and a proficient command of the English language. The Graduate Assistantship description mentions only full-time status and does not mention English proficiency.",
+   "pages": [
+    30
+   ],
+   "confidence": "high",
+   "notes": "The GA description is funded by faculty research grants, and students contact faculty directly. The TA description also says TA hiring is competitive and decided by the Department Chair."
+  },
+  "fact_checker": {
+   "id": "q000863",
+   "my_answer": "The Teaching Assistantship description asks for a proficient command of English and pairs it with outstanding grades. The GA description mentions neither (p. 30).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000863",
+   "scores": {
+    "clarity": 5,
+    "realism": 3,
+    "value": 2
+   },
+   "issues": [
+    "Accurate: Section 10 says TA positions require outstanding grades and a proficient command of English, and says nothing about English for GAs.",
+    "The item is a single-passage lookup with limited advising value, though the TA/GA choice is a realistic question.",
+    "The phrasing 'which of the two' gives the binary structure, but it does not reveal the answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Financial support: TA and GA appointments",
+  "theme": "Identifying which assistantship description explicitly mentions English proficiency and the paired qualification.",
+  "tests": "Teaching assistantships are open to full-time graduate students with outstanding grades and a proficient command of English; the GA description does not state an English requirement.",
+  "skill": "single fact lookup",
+  "text": "Financial support: TA and GA appointments. Identifying which assistantship description explicitly mentions English proficiency and the paired qualification. Tests: Teaching assistantships are open to full-time graduate students with outstanding grades and a proficient command of English; the GA description does not state an English requirement. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000863",
+  "my_answer": "The teaching assistantship description is the one that explicitly requires a proficient command of English. It pairs this with outstanding grades. The GA description mentions neither (p.30).",
+  "pages": [
+   30
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

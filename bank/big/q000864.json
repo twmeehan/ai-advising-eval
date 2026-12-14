@@ -1,0 +1,300 @@
+{
+ "question": "My PhD student failed her first qualifying exam on October 22, 2026, in her second year. She’s booked a second attempt for March 18, 2027. If she passes that day, we plan to notify ECE of the same three initial members for her proposal and dissertation committees on February 1, 2028. Does each step meet its deadline?",
+ "answer": "Yes, both steps meet their deadlines. The March 18, 2027 retake falls within one year of her first attempt on October 22, 2026. If she passes on March 18, 2027, the February 1, 2028 notification of at least three committee members falls within one year of passing.",
+ "key_points": [
+  "The March 18, 2027 retake is within one year of the October 22, 2026 first attempt.",
+  "If she passes on March 18, 2027, the February 1, 2028 notification is within one year of passing."
+ ],
+ "evidence": [
+  {
+   "page": 20,
+   "quote": "If a second try becomes essential, it needs to be within a year of the first.",
+   "found_pages": [
+    20
+   ]
+  },
+  {
+   "page": 22,
+   "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+   "found_pages": [
+    22
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1"
+ ],
+ "topic": "Retake and Committee Deadlines",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "PhD research advisor",
+ "id": "q000864",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:35",
+ "source": {
+  "idea": {
+   "category": "Qualifying exam retake and shared committee planning",
+   "theme": "A PhD student planning a second qualifying exam attempt also needs to schedule selection of the first members of the proposal and dissertation committees.",
+   "tests": "The retake clock is measured from the first attempt, while the shared committee notification clock is measured from actually passing the exam.",
+   "bank_sim": 0.7831
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student planning a second qualifying exam attempt also needs to schedule selection of the first members of the pro",
+   "at": "2026-12-13T19:27:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:29:07",
+   "version": {
+    "id": "q000864",
+    "question": "My PhD student failed her first qualifying exam on October 22, 2026, in her second year. She’s booked a second attempt for March 18, 2027. If she passes that day, we plan to notify ECE of the same three initial members for her proposal and dissertation committees on February 1, 2028. Does each step meet its deadline?",
+    "answer": "Yes, both steps are timely if she passes on March 18. The retake is within one year of her first attempt on October 22, 2026. The February 1, 2028 notification is within one year of passing on March 18, 2027, and can identify the same three initial members for both committees.",
+    "key_points": [
+     "The March 18, 2027 retake is within one year of the October 22, 2026 first attempt.",
+     "If she passes on March 18, the February 1, 2028 notification is within one year of passing.",
+     "The initial three members serve on both committees."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "If a second try becomes essential, it needs to be within a year of the first.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "These\nmembers will join their PhD Proposal and Dissertation committees",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1"
+    ],
+    "topic": "Retake and Committee Deadlines",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000864",
+     "answer": "Yes, both steps meet their deadlines. A second qualifying-exam attempt must come within a year of the first, and March 18, 2027 is under 5 months after October 22, 2026. It is also well before the end-of-third-year limit, since she is in her second year. The initial committee members must be named within a year of passing the exam. A pass on March 18, 2027 makes the deadline March 18, 2028, so notifying ECE on February 1, 2028 is in time.",
+     "pages": [
+      20,
+      21,
+      22
+     ],
+     "confidence": "high",
+     "notes": "'Within a year' is not defined to the day, but both dates are comfortably inside any reading. Whether March 18 falls in the oral exam window is not fully determined: the handbook says the oral exam is offered once per semester during a two-week period, 'typically in the latter parts of October and March'. Her booking is taken as given. The question does not say who is on the committee. The handbook asks for at least three members, who may include the advisor."
+    },
+    "fact_checker": {
+     "id": "q000864",
+     "my_answer": "Yes to both. The March 18, 2027 retake is within a year of the October 22, 2026 first attempt (p. 20). Naming at least three initial members on February 1, 2028 is within a year of a March 18, 2027 pass, and those members join both the proposal and dissertation committees (pp. 22, 24).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The oral exam window is 'typically' late October/March (p. 21), so a March 18 date is not guaranteed to be offered. The question takes the booking as given, so this does not affect the answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000864",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The date arithmetic is correct. October 22, 2026 to March 18, 2027 is within one year (Section 4.2.1), and March 18, 2027 to February 1, 2028 is within one year of passing.",
+      "Key point 3 (the initial three members serve on both committees) is not needed to answer whether each deadline is met, so it violates the necessity requirement in criterion 7."
+     ],
+     "verdict": "revise",
+     "fix": "Delete key point 3 ('The initial three members serve on both committees.') and remove the final sentence of the answer about the members serving on both committees, so that the answer and key points cover only the two deadline checks.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Deleted key point 3 and the answer's clause about the members serving on both committees, so the answer and key points cover only the two deadline checks. Removed the evidence quote that supported only that clause.",
+   "at": "2026-12-13T19:30:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:30:47",
+   "version": {
+    "id": "q000864",
+    "question": "My PhD student failed her first qualifying exam on October 22, 2026, in her second year. She’s booked a second attempt for March 18, 2027. If she passes that day, we plan to notify ECE of the same three initial members for her proposal and dissertation committees on February 1, 2028. Does each step meet its deadline?",
+    "answer": "Yes, both steps meet their deadlines. The March 18, 2027 retake falls within one year of her first attempt on October 22, 2026. If she passes on March 18, 2027, the February 1, 2028 notification of at least three committee members falls within one year of passing.",
+    "key_points": [
+     "The March 18, 2027 retake is within one year of the October 22, 2026 first attempt.",
+     "If she passes on March 18, 2027, the February 1, 2028 notification is within one year of passing."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "If a second try becomes essential, it needs to be within a year of the first.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1"
+    ],
+    "topic": "Retake and Committee Deadlines",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000864",
+     "answer": "Yes, both steps meet their deadlines. A second qualifying exam attempt must be within a year of the first. Oct 22, 2026 to Mar 18, 2027 is about five months, and she is also well before the end-of-third-year limit. If she passes on Mar 18, 2027, she must identify and notify ECE of at least three initial committee members within a year of passing, so by Mar 18, 2028. Feb 1, 2028 is inside that window. The same three members serve on both the proposal and dissertation committees.",
+     "pages": [
+      20,
+      21,
+      22,
+      23,
+      24
+     ],
+     "confidence": "high",
+     "notes": "Minor caveat: the oral exam is offered once per semester in a two-week window 'typically in the latter parts of October and March'. Mar 18 is plausibly in that window but the exact dates are not given, and she must submit the qualifying exam application. 'Within a year' is not precisely defined (e.g. exact anniversary date), but Feb 1, 2028 is safely inside either reading. A passed exam also still requires the SGS Candidacy Form, which is unrelated to these deadlines."
+    },
+    "fact_checker": {
+     "id": "q000864",
+     "my_answer": "Yes: the March 18, 2027 retake is within a year of the October 22, 2026 first attempt (p.20), and if she passes then, notifying ECE of at least three committee members on February 1, 2028 is within a year of passing (p.22).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Not material: the oral exam window is described as 'typically' the latter parts of October and March (p.21), but the question asks only about deadlines. The retake also falls well before the end-of-third-year limit."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000864",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Dates check out against the handbook: the retake is within one year of the first attempt, and the February 1, 2028 notification is within one year of a March 18, 2027 pass. The item is not leading and is self-contained.",
+      "Value is moderate because the item tests date arithmetic on a narrow rule, but it is a plausible advisor question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:30:47"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:34:16"
+  }
+ ],
+ "updated": "2026-12-13T19:34:16",
+ "reviews": {
+  "solver": {
+   "id": "q000864",
+   "answer": "Yes, both steps meet their deadlines. A second qualifying exam attempt must be within a year of the first. Oct 22, 2026 to Mar 18, 2027 is about five months, and she is also well before the end-of-third-year limit. If she passes on Mar 18, 2027, she must identify and notify ECE of at least three initial committee members within a year of passing, so by Mar 18, 2028. Feb 1, 2028 is inside that window. The same three members serve on both the proposal and dissertation committees.",
+   "pages": [
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "confidence": "high",
+   "notes": "Minor caveat: the oral exam is offered once per semester in a two-week window 'typically in the latter parts of October and March'. Mar 18 is plausibly in that window but the exact dates are not given, and she must submit the qualifying exam application. 'Within a year' is not precisely defined (e.g. exact anniversary date), but Feb 1, 2028 is safely inside either reading. A passed exam also still requires the SGS Candidacy Form, which is unrelated to these deadlines."
+  },
+  "fact_checker": {
+   "id": "q000864",
+   "my_answer": "Yes: the March 18, 2027 retake is within a year of the October 22, 2026 first attempt (p.20), and if she passes then, notifying ECE of at least three committee members on February 1, 2028 is within a year of passing (p.22).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Not material: the oral exam window is described as 'typically' the latter parts of October and March (p.21), but the question asks only about deadlines. The retake also falls well before the end-of-third-year limit."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000864",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Dates check out against the handbook: the retake is within one year of the first attempt, and the February 1, 2028 notification is within one year of a March 18, 2027 pass. The item is not leading and is self-contained.",
+    "Value is moderate because the item tests date arithmetic on a narrow rule, but it is a plausible advisor question."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam and committee deadlines",
+  "theme": "Checking two one-year deadlines: retaking the qualifying exam and notifying ECE of committee members.",
+  "tests": "A second qualifying exam attempt must occur within one year of the first. Within one year of passing, the student must notify the ECE Graduate Program of at least three committee members.",
+  "skill": "apply a rule to dates",
+  "text": "PhD qualifying exam and committee deadlines. Checking two one-year deadlines: retaking the qualifying exam and notifying ECE of committee members. Tests: A second qualifying exam attempt must occur within one year of the first. Within one year of passing, the student must notify the ECE Graduate Program of at least three committee members. Skill: apply a rule to dates."
+ },
+ "audit": {
+  "id": "q000864",
+  "my_answer": "Yes. The second attempt on March 18, 2027 is within one year of the October 22, 2026 first attempt (p.20). If she passes that day, notifying ECE of at least three committee members on February 1, 2028 is within one year of passing (pp.22-23). The third-year attempt deadline is also met by the second-year first attempt.",
+  "pages": [
+   20,
+   22,
+   23
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

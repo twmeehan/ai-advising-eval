@@ -1,0 +1,510 @@
+{
+ "question": "I got an Incomplete in the fall and didn't resolve it during the spring semester. What do I need to do about that grade now, and does letting it lapse automatically put me on academic probation?",
+ "answer": "You must request that the fall Incomplete be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office, because an IN has to be resolved within one semester after the original semester. Probation is not automatic. An Incomplete not addressed in the immediate next semester is a potential trigger that may lead to academic probation.",
+ "key_points": [
+  "The student must request conversion of the overdue Incomplete to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+  "Letting the Incomplete lapse is a potential (not automatic) trigger for academic probation: it may lead to probation."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Potential Triggers for Academic Probation: There are situations which may lead to a graduate\nstudent being placed on academic probation.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "• Retaining an Incomplete grade that is not addressed in the immediate next semester.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "8.4"
+ ],
+ "topic": "Overdue Incomplete grade",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student with an Incomplete",
+ "id": "q000889",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Incomplete grades with overlapping resolution windows",
+   "theme": "A student receives a new Incomplete in the semester when an older Incomplete is due to be resolved and expects the new grade to reset the older deadline.",
+   "tests": "Each Incomplete has a resolution window measured from the semester in which it was received. The separate rule for having more than one Incomplete governs the count and continued registration.",
+   "bank_sim": 0.8067
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student receives a new Incomplete in the semester when an older Incomplete is due to be resolved and expects the new g",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:30:14",
+   "version": {
+    "id": "q000889",
+    "question": "I got an Incomplete in the fall and just got a second one as spring grades closed. Those are the only two on my record. I can finish the spring course by next fall, but I missed the spring deadline for the older one. Does the new Incomplete give me until fall to finish both, and what should I do about the older grade now?",
+    "answer": "No. The fall Incomplete was due in spring, so request its conversion to a Permanent Incomplete through the ECE Graduate Program Office. The spring Incomplete is due the following fall, and the separate one-semester window to reduce your active Incompletes to one or zero leaves the older deadline in place.",
+    "key_points": [
+     "The fall Incomplete was due in spring.",
+     "The student must request a Permanent Incomplete conversion through the ECE Graduate Program Office for the overdue grade.",
+     "The spring Incomplete is due the following fall.",
+     "The separate one-semester rule to reduce the Incomplete count to one or zero does not extend either grade's deadline."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Overlapping Incomplete deadlines",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with Incompletes"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000889",
+     "answer": "No. The new Incomplete does not extend the older one. Each IN must be resolved within one semester after the semester it was earned. Your fall IN's window closed with the spring term, so you should ask the ECE Graduate Program Office now to convert it to a Permanent Incomplete (PIN). With two INs you also have one semester to get down to one or none, and finishing the spring course by next fall would do that. The handbook says you will not be eligible for TA/GA/Fellowship support, for-credit internships or practical training while you hold an IN. The School of Graduate Studies (SGS) will not let you graduate with an IN. The department will not endorse a degree application if you have more than two PINs. An unaddressed IN can also lead to academic probation.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether a PIN still counts toward the 'more than one IN' limit. It also does not say whether the late conversion request carries any penalty. 'Next fall' for the spring course is treated as within one semester because summer is not counted, and the handbook does not define a semester for this purpose. Confirm both points with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000889",
+     "my_answer": "No. The new IN does not extend the old one. The fall IN had to be resolved within one semester after fall, so you must now request its conversion to a PIN through the ECE Graduate Program Office. The spring IN must be resolved within one semester after spring.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer and key point say 'The spring Incomplete is due the following fall.' The handbook only says an IN must be resolved 'within one semester following the original semester' (p.28) and never says whether summer counts. The handbook itself calls summer a semester ('fall, spring, and summer semesters', p.58), so the spring IN's deadline could arguably be the end of summer. The fall deadline is therefore an unsupported assumption, and the student's plan to finish by next fall may not meet the deadline.",
+      "The claim that the separate one-semester window 'leaves the older deadline in place' is an inference. The handbook does not explicitly describe how the two rules interact."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is ambiguous on whether summer counts as the 'one semester following' for a spring IN (p.28 vs. p.58)."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the answer, replace 'The spring Incomplete is due the following fall' with: 'The spring Incomplete must be resolved within one semester after spring. The handbook does not say whether summer counts, so confirm the deadline with the Graduate Program Office before relying on finishing by fall.' Change the third key point to: 'The spring Incomplete must be resolved within one semester following spring (the handbook does not specify whether summer counts).' Rephrase the fourth key point as: 'Having a second IN does not extend the first IN's deadline.' Alternatively, remove 'by next fall' from the question so it no longer depends on this timing."
+    },
+    "quality": {
+     "id": "q000889",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer opens with 'No' to 'Does the new Incomplete give me until fall to finish both', but then says the spring Incomplete is due the following fall. The 'No' is ambiguous and reads as contradictory.",
+      "The answer omits the handbook's two-Incomplete rule consequence (one semester to reduce the count to one or none, otherwise registration is blocked). The key point about the 'separate one-semester rule' is worded vaguely."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the opening so it is unambiguous: 'Not for the fall grade. The spring Incomplete is due the following fall, but the fall Incomplete is overdue.' Keep the PIN-request step. Reword the last key point to state that the two-Incomplete count rule gives a one-semester window to reduce to one or none and does not extend either grade's deadline.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed 'by next fall' and the request for a deadline on the spring Incomplete. The handbook does not say whether summer counts as the 'one semester following', so the spring deadline cannot be stated reliably. The question now asks only whether the second Incomplete extends the first one's deadline and what to do about the older grade. Rewrote the answer and key points to match, so the o",
+   "at": "2026-12-13T19:31:00"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:34:07",
+   "version": {
+    "id": "q000889",
+    "question": "I got an Incomplete in the fall and just got a second one this spring. Those are the only two on my record, and I missed the deadline to resolve the fall one during spring. Does getting the second Incomplete extend the deadline for the older one, and what should I do about the older grade now?",
+    "answer": "No. Each Incomplete must be resolved within one semester following the semester it was earned, and a second Incomplete does not extend that window. Your fall Incomplete is now overdue, so you must request its conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+    "key_points": [
+     "Getting a second Incomplete does not extend the first Incomplete's deadline.",
+     "An Incomplete must be resolved within one semester following the original semester, so the fall Incomplete is overdue.",
+     "The student must request conversion of the overdue grade to a Permanent Incomplete through the ECE Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Overdue Incomplete grade",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with Incompletes"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000889",
+     "answer": "No. A second Incomplete does not extend the deadline for the first. An IN must be resolved within one semester after the original semester. If it isn't, you must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office, so do that now or resolve the fall IN immediately. With more than one IN you also have one semester to get down to one or none, or you are blocked from registering. INs also make you ineligible for TA/GA/Fellowship, for-credit internships and practical training, and graduation. The ECE program will not endorse degree applications with more than two PINs.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say whether a PIN still counts toward the 'more than one IN' limit, or whether the one-semester clock for multiple INs runs separately from the single-IN deadline. Not addressing the old IN in the following semester is a potential (not automatic) probation trigger (p. 29)."
+    },
+    "fact_checker": {
+     "id": "q000889",
+     "my_answer": "No. Each Incomplete must be resolved within one semester after the semester it was earned, so the overdue fall Incomplete must be converted to a PIN through the ECE Graduate Program Office. With two Incompletes, you also have one semester to reduce the count to one or none, or you will be barred from registering.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "p. 28: 'Students with more than one IN grade are given one semester to decrease the count to one or none. If this is not achieved, they will be prohibited from registering for further courses until all IN grades are addressed.' This applies directly to this asker, who now holds two INs. A reader could also mistake it for a grace period on the older IN, so the answer should address it.",
+      "p. 29: 'Retaining an Incomplete grade that is not addressed in the immediate next semester' is a potential (not automatic) trigger for academic probation. This is a direct consequence of the overdue fall grade the asker is asking about."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Append to the answer, staying within 80 words: 'Because you now hold two Incompletes, you have one semester to reduce the count to one or none, or you will be barred from registering. An Incomplete left unaddressed past the next semester may also lead to academic probation.' Add matching key points. Add evidence quotes from p. 28 ('Students with more than one IN grade are given one semester to decrease the count to one or none.') and p. 29 ('Retaining an Incomplete grade that is not addressed in the immediate next semester.'). Do not claim whether a PIN counts toward the IN count; the handbook does not say."
+    },
+    "quality": {
+     "id": "q000889",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook has a separate rule for students with more than one Incomplete: one semester to reduce the count to one or none. The reference answer omits it, even though the student currently has two INs.",
+      "The claim that 'a second Incomplete does not extend that window' is not stated in the handbook. It is an inference from the per-grade rule and should be presented as such or removed.",
+      "The answer does not note that after the fall IN converts to a PIN, the student is left with one IN, which bears on the multiple-IN rule."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the question. Revise the reference answer to: (1) state that the fall Incomplete is overdue and must be converted to a Permanent Incomplete (PIN) by request through the ECE Graduate Program Office; (2) state that a student with more than one IN has one semester to reduce the count to one or none, and that this applies here; (3) remove the unsupported assertion that the second IN 'does not extend' the window, or frame it as following from the one-semester-per-grade rule. Keep it under about 80 words.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question. I removed the 'does it extend the deadline' sub-question because the handbook never states whether the multiple-IN one-semester window runs separately from the per-grade deadline, so that part had no crisp answer (quality reviewer issue 2). The question now asks what to do about the fall grade and what the consequences are. Added the multiple-IN rule (one semester t",
+   "at": "2026-12-13T19:35:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:37:44",
+   "version": {
+    "id": "q000889",
+    "question": "I got an Incomplete in the fall and a second one this spring. Those are the only two on my record, and I didn't resolve the fall one during spring. What should I do about the fall grade now, and what are the consequences of letting it lapse and of now holding two Incompletes?",
+    "answer": "Request conversion of the fall Incomplete to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. An IN must be resolved within one semester after the original semester, and leaving it unaddressed past the next semester may lead to academic probation. Because you hold more than one IN, you have one semester to reduce the count to one or none. Otherwise you will be barred from registering until all IN grades are addressed.",
+    "key_points": [
+     "The student must request conversion of the overdue fall Incomplete to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+     "An Incomplete not addressed in the immediate next semester may (not automatically) lead to academic probation.",
+     "A student with more than one IN has one semester to reduce the count to one or none, or will be prohibited from registering until all IN grades are addressed."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Potential Triggers for Academic Probation: There are situations which may lead to a graduate\nstudent being placed on academic probation.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Retaining an Incomplete grade that is not addressed in the immediate next semester.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4"
+    ],
+    "topic": "Overdue Incomplete grade",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with Incompletes"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000889",
+     "answer": "Ask the ECE Graduate Program Office now to convert the fall Incomplete to a Permanent Incomplete (PIN). The handbook says an IN must be resolved within one semester of the original semester, and you missed that window. Because you now hold two INs, you have one semester to get down to one or none. If you don't, you will be barred from registering for further courses until all INs are addressed. While you hold any IN you are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and the School of Graduate Studies will not let you graduate. The program will also not endorse a degree application if you have more than two PINs. Letting the fall IN lapse is a potential (not automatic) trigger for academic probation. Automatic probation applies only at 3 INs in a single semester, which you don't have.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook doesn't say whether a PIN still counts toward the 'more than one IN' limit, so the one-semester clock for reducing to one or none is ambiguous after conversion. 'Resolve' is also not defined (finishing the work to get a grade versus converting to PIN). The question doesn't say whether the spring IN is the one already counted as the immediately preceding semester, nor what the student's visa or funding status is. Probation for a lapsed IN is described as 'may', so the outcome is discretionary.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q000889",
+     "my_answer": "Request conversion of the fall IN to a Permanent Incomplete through the ECE Graduate Program Office. Leaving an IN unaddressed past the next semester may (not automatically) lead to probation. With more than one IN you have one semester to get down to one or none, or you will be barred from registering for further courses. While you hold any IN you are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and SGS will not let you graduate.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The sentence 'Because you hold more than one IN, you have one semester to reduce the count…' assumes the fall grade still counts as an IN after the student requests PIN conversion, which is the action the answer itself recommends. The handbook (p.28) does not say whether a PIN counts toward the 'more than one IN' rule, so the answer should state the rule without asserting how the count stands after conversion."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The question asks for the consequences of holding Incompletes. p.28 says students with IN grades are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and that SGS will not permit students with IN grades to graduate. The reference omits all of these direct consequences, while the blind solver includes them.",
+      "The handbook is unclear on whether converting an IN to a PIN reduces the IN count, and on when the 'one semester' clock for multiple INs starts (p.28)."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1) Add this sentence to the answer and as a key point, citing the p.28 quote 'Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training… the School of Graduate Studies will not permit students with IN grades to graduate': 'While you hold any IN, you are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and SGS will not let you graduate.' 2) Reword the multiple-IN sentence as the handbook rule: 'Students with more than one IN have one semester to reduce the count to one or none; otherwise they are barred from registering for further courses until all INs are addressed.' Do not imply how the count stands after PIN conversion. 3) Trim the wording to stay within about 80 words."
+    },
+    "quality": {
+     "id": "q000889",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The question asks 'what should I do now' without fixing the current date or term, so the one-semester deadline for the spring Incomplete is not pinned down.",
+      "The reference answer's count logic is slightly muddled. Converting the fall IN to a PIN already leaves one IN, which satisfies the 'one or none' rule, but the answer frames the one-semester window as applying to the whole count."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to the overdue fall Incomplete only: what to do now and whether the lapse means probation. The second Incomplete is gone from the scenario. The multiple-IN rule is therefore no longer asked about, so the handbook's silence on whether a PIN counts toward the 'more than one IN' limit no longer matters. The question also no longer asks for 'consequences' in general, so ",
+   "at": "2026-12-13T19:38:42"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:39:28",
+   "version": {
+    "id": "q000889",
+    "question": "I got an Incomplete in the fall and didn't resolve it during the spring semester. What do I need to do about that grade now, and does letting it lapse automatically put me on academic probation?",
+    "answer": "You must request that the fall Incomplete be converted to a Permanent Incomplete (PIN) through the ECE Graduate Program Office, because an IN has to be resolved within one semester after the original semester. Probation is not automatic. An Incomplete not addressed in the immediate next semester is a potential trigger that may lead to academic probation.",
+    "key_points": [
+     "The student must request conversion of the overdue Incomplete to a Permanent Incomplete (PIN) through the ECE Graduate Program Office.",
+     "Letting the Incomplete lapse is a potential (not automatic) trigger for academic probation: it may lead to probation."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Potential Triggers for Academic Probation: There are situations which may lead to a graduate\nstudent being placed on academic probation.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Retaining an Incomplete grade that is not addressed in the immediate next semester.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "8.4"
+    ],
+    "topic": "Overdue Incomplete grade",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with an Incomplete"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000889",
+     "answer": "You must request conversion of the Incomplete (IN) to a Permanent Incomplete (PIN) through the ECE Graduate Program Office, because an IN has to be resolved within one semester after the original semester. Letting it lapse does not automatically put you on probation. The handbook lists \"retaining an Incomplete that is not addressed in the immediate next semester\" only as a potential trigger, which the Academic Standing Committee may act on. Automatic probation applies to 3 INs in a single semester. Other consequences: while you hold an IN you are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and SGS will not let you graduate with an IN. If you have more than one IN, you get one semester to reduce the count to one or none. Otherwise you are blocked from registering until they are addressed. The department will not endorse a degree application if you have more than two PINs.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether a PIN is a final grade or can later be replaced. The timing of the \"immediate next semester\" is slightly looser than \"one semester following the original semester\", but the two read the same for a fall IN left unresolved through spring."
+    },
+    "fact_checker": {
+     "id": "q000889",
+     "my_answer": "Ask the ECE Graduate Program Office to convert the overdue fall Incomplete to a Permanent Incomplete (PIN); leaving an IN unaddressed in the next semester is only a potential, not automatic, trigger for academic probation.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000889",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T19:39:28"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q000889",
+   "answer": "You must request conversion of the Incomplete (IN) to a Permanent Incomplete (PIN) through the ECE Graduate Program Office, because an IN has to be resolved within one semester after the original semester. Letting it lapse does not automatically put you on probation. The handbook lists \"retaining an Incomplete that is not addressed in the immediate next semester\" only as a potential trigger, which the Academic Standing Committee may act on. Automatic probation applies to 3 INs in a single semester. Other consequences: while you hold an IN you are ineligible for TA/GA/Fellowship support, for-credit internships and practical training, and SGS will not let you graduate with an IN. If you have more than one IN, you get one semester to reduce the count to one or none. Otherwise you are blocked from registering until they are addressed. The department will not endorse a degree application if you have more than two PINs.",
+   "pages": [
+    28,
+    29
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether a PIN is a final grade or can later be replaced. The timing of the \"immediate next semester\" is slightly looser than \"one semester following the original semester\", but the two read the same for a fall IN left unresolved through spring."
+  },
+  "fact_checker": {
+   "id": "q000889",
+   "my_answer": "Ask the ECE Graduate Program Office to convert the overdue fall Incomplete to a Permanent Incomplete (PIN); leaving an IN unaddressed in the next semester is only a potential, not automatic, trigger for academic probation.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000889",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Incomplete grades and academic probation",
+  "theme": "What a student must do about an overdue Incomplete and whether it automatically triggers probation.",
+  "tests": "An IN must be resolved within one semester following the original semester; if not, the student must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. An unaddressed Incomplete in the immediate next semester is a potential (not automatic) trigger for academic probation.",
+  "skill": "combine two rules",
+  "text": "Incomplete grades and academic probation. What a student must do about an overdue Incomplete and whether it automatically triggers probation. Tests: An IN must be resolved within one semester following the original semester; if not, the student must request conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office. An unaddressed Incomplete in the immediate next semester is a potential (not automatic) trigger for academic probation. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000889",
+  "my_answer": "An IN must be resolved within one semester after the original semester. Because the fall IN was not cleared in spring, you must request its conversion to a Permanent Incomplete (PIN) through the ECE Graduate Program Office (p.28). Probation is not automatic. 'Retaining an Incomplete grade that is not addressed in the immediate next semester' is listed under Potential Triggers, which 'may lead' to probation (p.29). The automatic IN trigger (3 Incompletes in a single semester) does not apply to a single IN.",
+  "pages": [
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

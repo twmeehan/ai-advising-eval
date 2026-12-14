@@ -1,0 +1,365 @@
+{
+ "question": "My manager left the company a week after I finished my for-credit MS internship, before sending my appraisal, so our HR department would submit it instead. It could reach the ECE Graduate Program Office three weeks after my internship ended. Will that meet the employer appraisal requirement?",
+ "answer": "Yes. The handbook allows the employer appraisal to come from the manager, the HR department, or other authorized personnel, so HR can submit it. Three weeks after the internship ended is within the four-week deadline for submission to the ECE Graduate Program Office.",
+ "key_points": [
+  "HR is an acceptable submitter of the employer appraisal.",
+  "The appraisal goes to the ECE Graduate Program Office.",
+  "Submission three weeks after internship completion is within the four-week deadline."
+ ],
+ "evidence": [
+  {
+   "page": 15,
+   "quote": "the appraisal from the employer, either through the manager,\nthe HR department, or any other authorized personnel within the internship company, must also be\nsubmitted to the ECE Graduate Program Office.",
+   "found_pages": [
+    15
+   ]
+  },
+  {
+   "page": 15,
+   "quote": "Both the faculty assessment and the employer\nappraisal must be submitted within four weeks of completing the internship.",
+   "found_pages": [
+    15
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "Employer appraisal submitter",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student completing a for-credit internship",
+ "id": "q000875",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Internship appraisal after a change of supervisor",
+   "theme": "An intern's original manager leaves the company before submitting the appraisal, and another authorized employee can submit it near the deadline.",
+   "tests": "The employer appraisal can come from a manager, HR, or other authorized personnel. The four-week deadline is measured from completion of the internship.",
+   "bank_sim": 0.794
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An intern's original manager leaves the company before submitting the appraisal, and another authorized employee can sub",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:30:07",
+   "version": {
+    "id": "q000875",
+    "question": "My manager left the company a week after I finished my for-credit MS internship, before sending my appraisal. Our HR partner is authorized to submit it and can get it to the ECE Graduate Program Office exactly four weeks after my last day. Will that meet the employer appraisal requirement?",
+    "answer": "Yes. HR can submit the employer appraisal to the ECE Graduate Program Office, and exactly four weeks after internship completion meets the deadline.",
+    "key_points": [
+     "HR is an acceptable submitter of the employer appraisal.",
+     "The appraisal goes to the ECE Graduate Program Office.",
+     "Submission exactly four weeks after internship completion is timely."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "the appraisal from the employer, either through the manager,\nthe HR department, or any other authorized personnel within the internship company, must also be\nsubmitted to the ECE Graduate Program Office.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "Both the faculty assessment and the employer\nappraisal must be submitted within four weeks of completing the internship.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Employer appraisal submitter",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student completing a for-credit internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000875",
+     "answer": "Yes, most likely. The employer appraisal, which may come from the manager, HR, or other authorized personnel, must reach the ECE Graduate Program Office within four weeks of completing the internship. HR is explicitly allowed to submit it, and delivery exactly four weeks after your last day falls within that window. Cutting it that close is risky, and the faculty assessment has the same four-week deadline.",
+     "pages": [
+      15
+     ],
+     "confidence": "medium",
+     "notes": "The boundary case is ambiguous. 'Within four weeks' most naturally includes day 28 but the handbook doesn't say so explicitly. It also doesn't define 'completing the internship' (last day of work vs. report submission) and doesn't say whether the Office has any discretion on late items."
+    },
+    "fact_checker": {
+     "id": "q000875",
+     "my_answer": "Yes, HR is an authorized submitter, but whether arrival exactly four weeks after the last day counts as 'within four weeks' is a boundary case the handbook does not settle.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference states flatly that submission 'exactly four weeks after internship completion meets the deadline'. The handbook (p.15) only says 'within four weeks of completing the internship'. It does not say whether day 28 is inclusive, so the 'Yes' depends on an interpretation the text does not confirm."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The question hinges on the inclusive or exclusive reading of 'within four weeks', and the blind solver flagged exactly this ambiguity."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the question's timing so it falls clearly inside the window, e.g. 'can get it to the ECE Graduate Program Office three weeks after my last day'. Update the answer to: 'Yes. HR is an authorized submitter of the employer appraisal, and three weeks after completing the internship is within the four-week deadline for submission to the ECE Graduate Program Office.' Change key point 3 to 'Submission three weeks after internship completion is within the four-week deadline.'"
+    },
+    "quality": {
+     "id": "q000875",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer relies on 'within four weeks' being inclusive of exactly four weeks. That is the natural reading, so this is minor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Moved the submission time from exactly four weeks to three weeks after the last day, so it falls clearly inside the 'within four weeks' window. This removes the inclusive/exclusive boundary ambiguity. The answer and key point 3 are updated to match.",
+   "at": "2026-12-13T19:30:36"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:33:33",
+   "version": {
+    "id": "q000875",
+    "question": "My manager left the company a week after I finished my for-credit MS internship, before sending my appraisal. Our HR partner is authorized to submit it and can get it to the ECE Graduate Program Office three weeks after my last day. Will that meet the employer appraisal requirement?",
+    "answer": "Yes. HR is an authorized submitter of the employer appraisal, and three weeks after completing the internship is within the four-week deadline for submission to the ECE Graduate Program Office.",
+    "key_points": [
+     "HR is an acceptable submitter of the employer appraisal.",
+     "The appraisal goes to the ECE Graduate Program Office.",
+     "Submission three weeks after internship completion is within the four-week deadline."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "the appraisal from the employer, either through the manager,\nthe HR department, or any other authorized personnel within the internship company, must also be\nsubmitted to the ECE Graduate Program Office.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "Both the faculty assessment and the employer\nappraisal must be submitted within four weeks of completing the internship.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Employer appraisal submitter",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student completing a for-credit internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000875",
+     "answer": "Probably yes. The employer appraisal may come from the manager, the HR department, or other authorized personnel, so an authorized HR partner is acceptable. The appraisal must reach the ECE Graduate Program Office within four weeks of completing the internship. If 'your last day' means your manager's last day, one week after you finished, then three weeks after that is exactly four weeks after completion. That is right at the deadline, with no margin, so aim to have HR submit earlier. If it means your own last day, it is comfortably in time. The faculty assessment is due in the same four-week window.",
+     "pages": [
+      15
+     ],
+     "confidence": "medium",
+     "notes": "Ambiguous: 'my last day' could mean the student's last day or the manager's last day. The answer depends on which. The handbook says 'within four weeks', which should include day 28, but it doesn't say how a deadline-day submission is treated."
+    },
+    "fact_checker": {
+     "id": "q000875",
+     "my_answer": "Yes. An authorized HR department may submit the employer appraisal to the ECE Graduate Program Office, and three weeks after the internship ended is within the four-week deadline (p. 15).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The question says 'three weeks after my last day'. The blind solver read 'my last day' as possibly the manager's last day, which puts the submission at exactly four weeks after completion. The intended reading (the student's last internship day) is the more natural one, but the wording let a careful solver reach a different, hedged answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reword the end of the question to remove the ambiguity, e.g. '...can get it to the ECE Graduate Program Office three weeks after my internship ended.' Keep the reference answer, key points and evidence unchanged."
+    },
+    "quality": {
+     "id": "q000875",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Leading: the question asserts that the HR partner is authorized to submit the appraisal, which is the exact rule the student is supposed to apply, so the item largely gives away its answer.",
+      "The rule itself checks out: the handbook allows the manager, HR, or other authorized personnel to submit, to the ECE Graduate Program Office, within four weeks, and three weeks is within that window."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the premise that HR is authorized. Replace the second sentence with something like: \"My manager left a week after my internship ended, before sending the appraisal, so our HR department would submit it. It could reach the ECE Graduate Program Office three weeks after my last day. Will that meet the employer appraisal requirement?\" Keep the reference answer as it is.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Fixed both reviewer issues in the question only. (1) Removed the premise that the HR partner is 'authorized', which gave away the rule being tested; the question now says only that HR would submit the appraisal. (2) Replaced 'three weeks after my last day' with 'three weeks after my internship ended', so the timing cannot be read as the manager's last day. Re-checked against p.15: HR is a",
+   "at": "2026-12-13T19:34:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:38",
+   "version": {
+    "id": "q000875",
+    "question": "My manager left the company a week after I finished my for-credit MS internship, before sending my appraisal, so our HR department would submit it instead. It could reach the ECE Graduate Program Office three weeks after my internship ended. Will that meet the employer appraisal requirement?",
+    "answer": "Yes. The handbook allows the employer appraisal to come from the manager, the HR department, or other authorized personnel, so HR can submit it. Three weeks after the internship ended is within the four-week deadline for submission to the ECE Graduate Program Office.",
+    "key_points": [
+     "HR is an acceptable submitter of the employer appraisal.",
+     "The appraisal goes to the ECE Graduate Program Office.",
+     "Submission three weeks after internship completion is within the four-week deadline."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "the appraisal from the employer, either through the manager,\nthe HR department, or any other authorized personnel within the internship company, must also be\nsubmitted to the ECE Graduate Program Office.",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "Both the faculty assessment and the employer\nappraisal must be submitted within four weeks of completing the internship.",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Employer appraisal submitter",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student completing a for-credit internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000875",
+     "answer": "Yes. The handbook allows the employer appraisal to come from the manager, the HR department, or any other authorized person at the internship company, so HR submitting it is acceptable. It must reach the ECE Graduate Program Office within four weeks of completing the internship (the same deadline applies to the faculty assessment). Arrival at three weeks is within that window. Separately, you still need your own report submitted to your supervising faculty within two weeks of finishing.",
+     "pages": [
+      15
+     ],
+     "confidence": "high",
+     "notes": "Section 3.5 items 5-6. The handbook does not say what happens if the appraisal is late, nor whether HR needs formal authorization; it only says 'authorized personnel'. The question says 'three weeks after my internship ended', which is clearly under the four-week limit. Note the student's own report has a shorter two-week deadline, which is a different requirement than the one asked about."
+    },
+    "fact_checker": {
+     "id": "q000875",
+     "my_answer": "Yes: the handbook lets the employer appraisal come from the manager, the HR department, or other authorized company personnel, and it must reach the ECE Graduate Program Office within four weeks of the internship ending, so HR's submission at three weeks qualifies.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000875",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question states that HR would submit the appraisal, which partly signals the answer. This is minor because the asker's situation is naturally phrased that way, and the verdict still depends on the handbook's 'authorized personnel' wording and the four-week window.",
+      "Answers only the employer-appraisal part; the question is focused, with no unrelated sub-questions.",
+      "The answer and key points match the handbook: Section 3.5 item 6 allows the manager, HR, or other authorized personnel to supply the appraisal, submitted to the ECE Graduate Program Office within four weeks of internship completion."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T19:36:38"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000875",
+   "answer": "Yes. The handbook allows the employer appraisal to come from the manager, the HR department, or any other authorized person at the internship company, so HR submitting it is acceptable. It must reach the ECE Graduate Program Office within four weeks of completing the internship (the same deadline applies to the faculty assessment). Arrival at three weeks is within that window. Separately, you still need your own report submitted to your supervising faculty within two weeks of finishing.",
+   "pages": [
+    15
+   ],
+   "confidence": "high",
+   "notes": "Section 3.5 items 5-6. The handbook does not say what happens if the appraisal is late, nor whether HR needs formal authorization; it only says 'authorized personnel'. The question says 'three weeks after my internship ended', which is clearly under the four-week limit. Note the student's own report has a shorter two-week deadline, which is a different requirement than the one asked about."
+  },
+  "fact_checker": {
+   "id": "q000875",
+   "my_answer": "Yes: the handbook lets the employer appraisal come from the manager, the HR department, or other authorized company personnel, and it must reach the ECE Graduate Program Office within four weeks of the internship ending, so HR's submission at three weeks qualifies.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000875",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question states that HR would submit the appraisal, which partly signals the answer. This is minor because the asker's situation is naturally phrased that way, and the verdict still depends on the handbook's 'authorized personnel' wording and the four-week window.",
+    "Answers only the employer-appraisal part; the question is focused, with no unrelated sub-questions.",
+    "The answer and key points match the handbook: Section 3.5 item 6 allows the manager, HR, or other authorized personnel to supply the appraisal, submitted to the ECE Graduate Program Office within four weeks of internship completion."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "MS internship employer appraisal",
+  "theme": "Whether an appraisal submitted by HR three weeks after a for-credit internship satisfies the employer appraisal requirement.",
+  "tests": "The employer appraisal may come through the manager, the HR department, or other authorized personnel at the internship company. It is submitted to the ECE Graduate Program Office within four weeks of completing the internship.",
+  "skill": "apply a rule to a case",
+  "text": "MS internship employer appraisal. Whether an appraisal submitted by HR three weeks after a for-credit internship satisfies the employer appraisal requirement. Tests: The employer appraisal may come through the manager, the HR department, or other authorized personnel at the internship company. It is submitted to the ECE Graduate Program Office within four weeks of completing the internship. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000875",
+  "my_answer": "Yes. The employer appraisal may be submitted by the manager, the HR department, or any other authorized personnel at the internship company. It goes to the ECE Graduate Program Office. Both the appraisal and the faculty assessment are due within four weeks of finishing the internship, so arriving three weeks after the end date meets the deadline.",
+  "pages": [
+   15
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "question": "My MS internship was approved for credit when the offer said I'd be testing wireless equipment. Before my start date, the company told me it now wants me to handle payroll for the summer instead. The employer, dates, and full-time hours are all the same. I'm in the Communications specialization. Can I still earn internship credit for this?",
+ "answer": "No. A for-credit internship must be related to your area of study, and payroll work does not relate to Communications. Credit also requires the internship to be pre-approved by the ECE Graduate Program Office before it starts, so you would need approval for an eligible, study-related role.",
+ "key_points": [
+  "The internship must be related to the student's area of study, so payroll duties do not qualify for credit.",
+  "A for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts."
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "The for-credit internship must be pre-approved by the ECE Graduate Program Office\nbefore the start of the internship.",
+   "found_pages": [
+    58
+   ]
+  }
+ ],
+ "sections": [
+  "3.5",
+  "Appendix G.1"
+ ],
+ "topic": "Changed Internship Duties",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student with an approved internship",
+ "id": "q001010",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:32:50",
+ "source": {
+  "idea": {
+   "category": "Internship approval after a change in duties",
+   "theme": "After securing pre-approval, a student learns before the start date that the employer has replaced the approved technical duties with work unrelated to the student's area of study.",
+   "tests": "The internship itself must relate to the student's area of study and receive Graduate Program Office pre-approval. The documentation must be accurate and complete.",
+   "bank_sim": 0.7581
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: After securing pre-approval, a student learns before the start date that the employer has replaced the approved technica",
+   "at": "2026-12-13T19:32:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:35:12",
+   "version": {
+    "id": "q001010",
+    "question": "My MS internship was approved for credit when the offer said I’d be testing wireless equipment. Before my start date, the company reassigned me to handle payroll, which is unrelated to my Communications specialization. The employer, dates, and full-time hours are all the same. Can I still earn internship credit under the original approval?",
+    "answer": "No. The internship as performed must relate to your area of study, and the Graduate Program Office must pre-approve it before it starts. The replacement payroll duties fail the relevance requirement, and the original approval was based on different duties.",
+    "key_points": [
+     "The unrelated replacement duties make the placement ineligible for credit as described.",
+     "The actual internship must be pre-approved by the ECE Graduate Program Office before it starts."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "The for-credit internship must be pre-approved by the ECE Graduate Program Office\nbefore the start of the internship.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "It is crucial that students submit comprehensive and accurate documents\nto expedite the approval process.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "Appendix G.1"
+    ],
+    "topic": "Changed Internship Duties",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with an approved internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001010",
+     "answer": "No, not safely. The internship must be related to your area of study, be full-time, last at least 10 weeks, and be pre-approved by the ECE Graduate Program Office before it starts. A payroll role unrelated to Communications fails the relatedness requirement, so the original approval, which rested on wireless testing, should not be assumed to cover it. Contact the Graduate Program Office right away. You would likely need to submit a new For-Credit Internship Application, which takes about 3 weeks, before the start date.",
+     "pages": [
+      14,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not address changes to a role after approval. My answer infers from the relatedness and pre-approval requirements. The Graduate Program Office may decide differently or allow an amendment."
+    },
+    "fact_checker": {
+     "id": "q001010",
+     "my_answer": "No; a for-credit internship must relate to the student's area of study and be pre-approved before it starts, and unrelated payroll work fails the relatedness requirement.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not address changes to duties after approval. However, the 'No' does not depend on that gap: unrelated duties fail the p.14 relatedness requirement whatever the approval status. The solver's suggestion to submit a new application is weaker, because a new application for unrelated duties would also fail."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001010",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Leading: the question states the disqualifying fact ('which is unrelated to my Communications specialization'), so the student does not have to apply the relevance rule themselves.",
+      "The answer claims 'the original approval was based on different duties.' The handbook does not say how a changed role affects an existing approval, so this is an unsupported inference.",
+      "Key point 2 (pre-approval before the start) is only loosely tied to what was asked."
+     ],
+     "verdict": "revise",
+     "fix": "Describe the payroll assignment neutrally (for example, 'the company now wants me to handle payroll for the summer') without calling it unrelated to the specialization. Rewrite the reference answer to say: the internship must relate to the student's area of study and must be pre-approved by the ECE Graduate Program Office before it starts, so payroll duties do not qualify and the student would need approval for an eligible role. Remove the unsupported claim about why the original approval fails.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the payroll assignment neutrally so the student has to apply the relevance rule. Removed the unsupported claim that the original approval was tied to the original duties. The answer now says payroll duties do not qualify and any eligible role needs pre-approval. Dropped the evidence quote that did not support the answer.",
+   "at": "2026-12-13T19:36:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:38:09",
+   "version": {
+    "id": "q001010",
+    "question": "My MS internship was approved for credit when the offer said I'd be testing wireless equipment. Before my start date, the company told me it now wants me to handle payroll for the summer instead. The employer, dates, and full-time hours are all the same. I'm in the Communications specialization. Can I still earn internship credit for this?",
+    "answer": "No. A for-credit internship must be related to your area of study, and payroll work does not relate to Communications. Credit also requires the internship to be pre-approved by the ECE Graduate Program Office before it starts, so you would need approval for an eligible, study-related role.",
+    "key_points": [
+     "The internship must be related to the student's area of study, so payroll duties do not qualify for credit.",
+     "A for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "The for-credit internship must be pre-approved by the ECE Graduate Program Office\nbefore the start of the internship.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "Appendix G.1"
+    ],
+    "topic": "Changed Internship Duties",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with an approved internship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001010",
+     "answer": "Almost certainly not. An internship for credit must be related to the student's area of study and be pre-approved by the ECE Graduate Program Office before it starts. Payroll work is not related to Communications, so the approval for the wireless-testing role does not carry over. Contact the Graduate Program Office before the start date. A new application for the changed role would have to be approved, and I would not expect payroll work to qualify.",
+     "pages": [
+      14,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say that a change of duties voids an approval already granted. This answer infers it from the requirements that the internship be related to the area of study and pre-approved. It also does not define 'related' beyond that, so the office makes the final call."
+    },
+    "fact_checker": {
+     "id": "q001010",
+     "my_answer": "No. A for-credit internship must relate to your area of study and be pre-approved by the ECE Graduate Program Office before it starts, and payroll work is not related to Communications.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001010",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook does not define 'related to the student's area of study,' so the verdict depends on a reasonable judgment that payroll is unrelated to Communications. This is defensible and does not need a change."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:38:09"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:39:34"
+  }
+ ],
+ "updated": "2026-12-13T19:39:34",
+ "reviews": {
+  "solver": {
+   "id": "q001010",
+   "answer": "Almost certainly not. An internship for credit must be related to the student's area of study and be pre-approved by the ECE Graduate Program Office before it starts. Payroll work is not related to Communications, so the approval for the wireless-testing role does not carry over. Contact the Graduate Program Office before the start date. A new application for the changed role would have to be approved, and I would not expect payroll work to qualify.",
+   "pages": [
+    14,
+    58
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say that a change of duties voids an approval already granted. This answer infers it from the requirements that the internship be related to the area of study and pre-approved. It also does not define 'related' beyond that, so the office makes the final call."
+  },
+  "fact_checker": {
+   "id": "q001010",
+   "my_answer": "No. A for-credit internship must relate to your area of study and be pre-approved by the ECE Graduate Program Office before it starts, and payroll work is not related to Communications.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001010",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook does not define 'related to the student's area of study,' so the verdict depends on a reasonable judgment that payroll is unrelated to Communications. This is defensible and does not need a change."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS for-credit internship eligibility",
+  "theme": "Whether an approved internship still earns credit after its duties change to work unrelated to the student's field.",
+  "tests": "A for-credit internship must be related to the student's area of study (also full-time, at least 10 weeks). It must be pre-approved by the ECE Graduate Program Office before the internship starts. Payroll work is unrelated to Communications.",
+  "skill": "apply a rule to a case",
+  "text": "MS for-credit internship eligibility. Whether an approved internship still earns credit after its duties change to work unrelated to the student's field. Tests: A for-credit internship must be related to the student's area of study (also full-time, at least 10 weeks). It must be pre-approved by the ECE Graduate Program Office before the internship starts. Payroll work is unrelated to Communications. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001010",
+  "my_answer": "No. A for-credit internship must be related to the student's area of study (p.14), and payroll duties are not related to Communications. The earlier approval covered a wireless-testing role. Credit requires pre-approval by the ECE Graduate Program Office before the internship starts (pp.14, 58), so only a study-related role approved in advance would qualify.",
+  "pages": [
+   14,
+   58
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

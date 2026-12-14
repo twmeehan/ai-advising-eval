@@ -1,0 +1,324 @@
+{
+ "question": "I'm finishing my BS and entering the non-thesis Computer Engineering MS through BS/MS. I have eight unused three-credit Rutgers graduate courses from my BS years that the program confirmed are eligible for the MS, and I've taken no courses in the MS phase yet. Can I finish the 30-credit coursework requirement with six new credits, or what's the minimum number of graduate course credits I must take after switching to MS status?",
+ "answer": "No. You must take at least 9 graduate course credits after transitioning to MS status. Your 24 eligible pre-transition credits plus 6 would reach 30, but BS/MS students must complete at least nine graduate course credits after the transition and cannot complete all 30 MS credits before earning the BS.",
+ "key_points": [
+  "Six new credits are not enough.",
+  "BS/MS students must complete at least 9 graduate course credits after transitioning to MS status."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "Additionally, students must complete at least nine (9) graduate course credits after\ntransitioning to the MS program.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "they are allowed to\ntake graduate courses, but they cannot complete all 30 MS credits prior to earning their BS degree.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "BS/MS students can transfer any number of graduate courses from\nRutgers provided they were not counted towards their undergraduate degree.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (Special Provisions for BS/MS Combined Program)",
+  "7"
+ ],
+ "topic": "Post-transition credit minimum",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "Computer Engineering BS/MS student",
+ "id": "q001006",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "BS/MS Topics recognition and post-transition credits",
+   "theme": "A BS/MS student has two Computer Engineering core requirements recognized through cross-listed Topics courses used for the BS and wants to know how that affects the amount of coursework still required after entering the MS phase.",
+   "tests": "Cross-listed Topics recognition can satisfy specialization course requirements even without transfer, while the degree credit total and the minimum of nine graduate course credits after transition still apply.",
+   "bank_sim": 0.835
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A BS/MS student has two Computer Engineering core requirements recognized through cross-listed Topics courses used for t",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:33:26",
+   "version": {
+    "id": "q001006",
+    "question": "I’m finishing my BS and entering the non-thesis Computer Engineering MS through BS/MS. Two Topics courses I used for my BS were recognized as my two List A cores. Separately, I have eight unused three-credit Rutgers graduate courses from my BS years that the program confirmed are otherwise eligible for the MS. I’ve taken no courses in the MS phase yet. Can I finish the 30-credit coursework requirement with six new credits, or how many graduate course credits do I need after I switch to MS status?",
+    "answer": "You need at least nine graduate course credits after switching to MS status. The two Topics courses satisfy your List A requirements and contribute zero MS credits because they were used for the BS. The non-thesis MS still requires 30 coursework credits, so at most 21 of those 30 can come from your eligible pre-transition courses.",
+    "key_points": [
+     "At least nine graduate course credits must be completed after transitioning to MS status.",
+     "The two Topics courses satisfy List A without contributing MS credits.",
+     "The non-thesis MS requires 30 coursework credits.",
+     "At most 21 of the required 30 can come from pre-transition coursework."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "Non-thesis option: 30 credits of coursework plus the master’s technical paper.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Additionally, students must complete at least nine (9) graduate course credits after\ntransitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 14,
+      "quote": "The eligible undergraduate credits\nare those that have not been used towards their undergraduate degree (including for the residency\nrequirement) and must appear as “unused” credits within the Degree Navigator.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 57,
+      "quote": "If a Topics course aligns with a graduate course listed as a Core or Restricted Elective for a student’s\nspecialization, it will be deemed that the student has met that course requirement. This holds true even if\nthe course was not transferred to the MS degree.",
+      "found_pages": [
+       57
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (Special Provisions for BS/MS Combined Program)",
+     "Appendix F.2"
+    ],
+    "topic": "Post-transition credit minimum",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "Computer Engineering BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001006",
+     "answer": "No, you need at least 9 graduate course credits after you switch to MS status. The handbook requires BS/MS students to complete at least nine graduate credits after transitioning, and says they cannot complete all 30 MS credits before earning the BS. Your 8 unused graduate courses (24 credits) can be transferred, since BS/MS students may transfer any number of Rutgers graduate courses not used for the BS. The 12-credit cap applies only to undergraduate-level credits. That leaves you needing 6 credits to reach 30, but the 9-credit minimum controls, so you would end up with about 33 credits. Core, restricted elective and residency requirements (21 ECE residency credits for non-thesis) still apply. The two cross-listed Topics courses satisfy your List A cores even if they are not transferred.",
+     "pages": [
+      13,
+      14,
+      26,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "Page 26's general policy says credits are transferable only after 9 graduate credits at Rutgers with a B or higher, which is in tension with BS/MS students holding transferable credits before entering the MS phase. The handbook does not say how that rule applies to BS/MS students. The 24 credits are assumed to be eligible for transfer (lecture-based, graded B or above) and the question says the program confirmed eligibility. The 21 ECE residency credits and the specialization course counts are not fully checked against the 24 transferred credits."
+    },
+    "fact_checker": {
+     "id": "q001006",
+     "my_answer": "No. Even though your 24 eligible pre-transition graduate credits plus 6 would reach 30, BS/MS students must complete at least 9 graduate course credits after transitioning to MS status.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'at most 21 of those 30 can come from your eligible pre-transition courses' (answer and key point 4) is not stated in the handbook. The handbook only requires at least 9 post-transition credits (p.13) and allows BS/MS students to transfer 'any number' of unused Rutgers graduate courses (p.26). Whether the 30 is read as 21+9 or the student ends with 24+9=33 is an interpretation; the blind solver read it as 33.",
+      "'contribute zero MS credits because they were used for the BS' is correct (p.14, p.26) but extraneous to the asked question."
+     ],
+     "missing_conditions_or_conflicts": [
+      "p.26 general policy says credits are transferable only after 9 graduate credits at Rutgers with B or higher. Its application to BS/MS pre-transition courses is unclear, but the question stipulates eligibility, so the asked count is unaffected."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the answer with: 'No. Six new credits would bring you to 30, but BS/MS students must complete at least nine graduate course credits after transitioning to MS status, so you need at least 9 new graduate credits. Your two Topics courses satisfy the List A core requirement even though they were not transferred.' Delete key point 4 ('At most 21...'). Optionally drop the 'zero MS credits' clause and its key point. Add evidence (p.26): 'BS/MS students can transfer any number of graduate courses from Rutgers provided they were not counted towards their undergraduate degree.'"
+    },
+    "quality": {
+     "id": "q001006",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The List A satisfaction of the two Topics courses is not what the question asks, so the answer's first sentence and the key point 'The two Topics courses satisfy List A without contributing MS credits' go beyond the question. The core numeric question is only how many credits must be earned after the transition.",
+      "The arithmetic is 30 minus 9 equals 21, which is simple. 'Hard' overstates the difficulty; the difficulty comes from knowing the BS/MS rules, which fits 'medium'.",
+      "The question offers two alternative asks ('can I finish with six credits, or how many do I need'). This is acceptable because both resolve to the same rule, but the answer should answer directly.",
+      "The zero-MS-credit statement for the Topics courses is supported: they were counted toward the BS, so they cannot count for the MS."
+     ],
+     "verdict": "revise",
+     "fix": "Drop the List A clause from the answer and remove the 'The two Topics courses satisfy List A' key point; keep only the zero-MS-credit point if you want it, phrased as 'Credits already counted toward the BS cannot count toward the MS.' Change the difficulty label to 'medium'. Keep the numeric key points: at least nine graduate credits after transition, 30 coursework credits for non-thesis, and at most 21 from pre-transition coursework.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unsupported 'at most 21 of 30 from pre-transition courses' claim and its key point. The handbook sets only a 9-credit post-transition minimum and allows any number of unused Rutgers graduate courses, so 24+9=33 is also consistent with it. Removed the Topics/List A detail from the question, answer and key points because it is not what is being asked. Narrowed the question to th",
+   "at": "2026-12-13T19:34:32"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:53",
+   "version": {
+    "id": "q001006",
+    "question": "I'm finishing my BS and entering the non-thesis Computer Engineering MS through BS/MS. I have eight unused three-credit Rutgers graduate courses from my BS years that the program confirmed are eligible for the MS, and I've taken no courses in the MS phase yet. Can I finish the 30-credit coursework requirement with six new credits, or what's the minimum number of graduate course credits I must take after switching to MS status?",
+    "answer": "No. You must take at least 9 graduate course credits after transitioning to MS status. Your 24 eligible pre-transition credits plus 6 would reach 30, but BS/MS students must complete at least nine graduate course credits after the transition and cannot complete all 30 MS credits before earning the BS.",
+    "key_points": [
+     "Six new credits are not enough.",
+     "BS/MS students must complete at least 9 graduate course credits after transitioning to MS status."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "Additionally, students must complete at least nine (9) graduate course credits after\ntransitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "they are allowed to\ntake graduate courses, but they cannot complete all 30 MS credits prior to earning their BS degree.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "BS/MS students can transfer any number of graduate courses from\nRutgers provided they were not counted towards their undergraduate degree.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (Special Provisions for BS/MS Combined Program)",
+     "7"
+    ],
+    "topic": "Post-transition credit minimum",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "Computer Engineering BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001006",
+     "answer": "No. You must complete at least 9 graduate course credits after you transition to MS status, and the program does not allow all 30 MS credits to be completed before the BS is conferred. Your eight unused graduate courses would be 24 credits. That leaves 6 credits to reach 30, but the 9-credit post-transition minimum overrides this, so the minimum is 9 new graduate credits after switching. Those 9 credits plus 24 credits would total 33.",
+     "pages": [
+      13,
+      14,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The 12-credit cap applies to unused undergraduate credits, not to graduate courses. BS/MS students can transfer any number of Rutgers graduate courses not counted toward the BS (p.26). Unresolved issues: (1) Taking graduate courses before the BS requires Graduate Program Office permission (p.13). (2) The non-thesis residency requirement is 21 ECE 5xx/6xx credits. Whether the 24 credits include enough 332 courses is unknown, and the new credits might need to cover any shortfall. (3) Specialization core and restricted-elective requirements still apply. (4) The general transfer policy requires 9 Rutgers graduate credits with grades of B or higher before transfer (p.26). It is unclear how this interacts with the BS/MS policy. The question does not say whether these credits count as 'transferred' or as already-earned Rutgers graduate credits."
+    },
+    "fact_checker": {
+     "id": "q001006",
+     "my_answer": "No. BS/MS students must complete at least 9 graduate course credits after transitioning to MS status and cannot complete all 30 MS credits before earning the BS, so the minimum is 9 new credits, not 6.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001006",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer adds the point that the student 'cannot complete all 30 MS credits before earning the BS.' That is not what was asked and is slightly beyond the reference answer's scope, though it restates the same rule.",
+      "The question offers two alternatives in one sentence (the 30-credit check and the minimum). This is a single closely related issue, so it is acceptable.",
+      "The question does not say whether the eight graduate courses are ECE courses, so the 21-credit ECE residency requirement for the non-thesis option is unaddressed. The question is scoped to the 30-credit and nine-credit rule, so this does not make it wrong."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:53"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q001006",
+   "answer": "No. You must complete at least 9 graduate course credits after you transition to MS status, and the program does not allow all 30 MS credits to be completed before the BS is conferred. Your eight unused graduate courses would be 24 credits. That leaves 6 credits to reach 30, but the 9-credit post-transition minimum overrides this, so the minimum is 9 new graduate credits after switching. Those 9 credits plus 24 credits would total 33.",
+   "pages": [
+    13,
+    14,
+    26
+   ],
+   "confidence": "medium",
+   "notes": "The 12-credit cap applies to unused undergraduate credits, not to graduate courses. BS/MS students can transfer any number of Rutgers graduate courses not counted toward the BS (p.26). Unresolved issues: (1) Taking graduate courses before the BS requires Graduate Program Office permission (p.13). (2) The non-thesis residency requirement is 21 ECE 5xx/6xx credits. Whether the 24 credits include enough 332 courses is unknown, and the new credits might need to cover any shortfall. (3) Specialization core and restricted-elective requirements still apply. (4) The general transfer policy requires 9 Rutgers graduate credits with grades of B or higher before transfer (p.26). It is unclear how this interacts with the BS/MS policy. The question does not say whether these credits count as 'transferred' or as already-earned Rutgers graduate credits."
+  },
+  "fact_checker": {
+   "id": "q001006",
+   "my_answer": "No. BS/MS students must complete at least 9 graduate course credits after transitioning to MS status and cannot complete all 30 MS credits before earning the BS, so the minimum is 9 new credits, not 6.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001006",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer adds the point that the student 'cannot complete all 30 MS credits before earning the BS.' That is not what was asked and is slightly beyond the reference answer's scope, though it restates the same rule.",
+    "The question offers two alternatives in one sentence (the 30-credit check and the minimum). This is a single closely related issue, so it is acceptable.",
+    "The question does not say whether the eight graduate courses are ECE courses, so the 21-credit ECE residency requirement for the non-thesis option is unaddressed. The question is scoped to the 30-credit and nine-credit rule, so this does not make it wrong."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS combined program credit requirements",
+  "theme": "Minimum graduate credits a BS/MS student must take after switching to MS status despite many eligible pre-transition credits.",
+  "tests": "BS/MS students must complete at least 9 graduate course credits after transitioning to MS; they cannot complete all 30 MS credits before earning the BS; Rutgers graduate courses not counted toward the BS can transfer in any number.",
+  "skill": "combine two rules and count credits",
+  "text": "BS/MS combined program credit requirements. Minimum graduate credits a BS/MS student must take after switching to MS status despite many eligible pre-transition credits. Tests: BS/MS students must complete at least 9 graduate course credits after transitioning to MS; they cannot complete all 30 MS credits before earning the BS; Rutgers graduate courses not counted toward the BS can transfer in any number. Skill: combine two rules and count credits."
+ },
+ "audit": {
+  "id": "q001006",
+  "my_answer": "No. BS/MS students must complete at least 9 graduate course credits after transitioning to the MS program. They also cannot complete all 30 MS credits before earning the BS. Your 24 eligible graduate credits plus 6 would reach 30 but violate the 9-credit rule. The minimum is 9 post-transition credits, even though 24 + 9 = 33 exceeds 30.",
+  "pages": [
+   13,
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

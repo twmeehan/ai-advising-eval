@@ -1,0 +1,299 @@
+{
+ "question": "I’m choosing the last core course for my standard Networking PhD qualifying plan. I can rearrange my lab hours to take CS 198:513 Design and Analysis of Data Structures and Algorithms, or keep my schedule and take CS 198:518 Operating Systems Design. Since both are CS courses, do they both need a substitution petition, or can one count as listed?",
+ "answer": "198:513 is a listed Networking core course and counts without a substitution petition. 198:518 is not listed for Networking and cannot be used as a substitute, because qualifying-exam substitutions must be Rutgers ECE courses.",
+ "key_points": [
+  "198:513 is a listed Networking core course and needs no substitution petition.",
+  "198:518 cannot be used as a substitute because qualifying-exam substitutions must be Rutgers ECE courses."
+ ],
+ "evidence": [
+  {
+   "page": 45,
+   "quote": "• 198:513 Design and Analysis of Data Structures and Algorithms",
+   "found_pages": [
+    39,
+    45
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Also, the substitutions must be Rutgers\nECE courses.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "Appendix C.2"
+ ],
+ "topic": "Networking Core Course Choices",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Networking PhD student",
+ "id": "q001021",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:32:58",
+ "source": {
+  "idea": {
+   "category": "Networking qualifying core choices and Rutgers ECE substitutions",
+   "theme": "A Networking student can take one Computer Science course listed as a core or petition to take a different Computer Science course in its place and wants to distinguish the two routes.",
+   "tests": "A course expressly listed as a Networking core is part of the standard plan. A proposed unlisted qualifying-course substitute needs advance approval and must be a Rutgers ECE course.",
+   "bank_sim": 0.809
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Networking student can take one Computer Science course listed as a core or petition to take a different Computer Scie",
+   "at": "2026-12-13T19:32:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:35:41",
+   "version": {
+    "id": "q001021",
+    "question": "I’m choosing the last core course for my standard Networking PhD qualifying plan. I can rearrange my lab hours to take CS 198:513 Design and Analysis of Data Structures and Algorithms, or keep my schedule and take CS 198:518 Operating Systems Design. Since both are CS courses, do they both need a substitution petition, or can one count as listed?",
+    "answer": "198:513 counts as a listed Networking core without a substitution petition. 198:518 is unlisted for Networking and is ineligible as a substitute because qualifying-course substitutions must be Rutgers ECE courses and require approval before enrollment.",
+    "key_points": [
+     "198:513 is a listed Networking core and needs no substitution petition.",
+     "198:518 cannot substitute because qualifying-course substitutions must be Rutgers ECE courses.",
+     "An eligible substitution requires approval before enrollment."
+    ],
+    "evidence": [
+     {
+      "page": 45,
+      "quote": "• 198:513 Design and Analysis of Data Structures and Algorithms",
+      "found_pages": [
+       39,
+       45
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "students should secure this approval before enrolling in the intended course.\nRetrospective substitution requests might not be entertained. Also, the substitutions must be Rutgers\nECE courses.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 44,
+      "quote": "Students wishing to substitute any core or elective courses must seek approval from the ECE Graduate\nProgram Office beforehand.",
+      "found_pages": [
+       44
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C",
+     "Appendix C.2"
+    ],
+    "topic": "Networking Core Course Choices",
+    "question_type": "direct",
+    "difficulty": "medium",
+    "persona": "Networking PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001021",
+     "answer": "198:513 can count as listed. It is on the Networking PhD qualifying-exam core list (Appendix C.2), so no petition is needed. 198:518 Operating Systems Design is not on that list, so it would need a substitution petition approved before you enroll. The handbook also says qualifying-exam substitutions must be Rutgers ECE courses, so a CS 198 course is unlikely to be approved as a substitute. Taking 198:513 is the safer route.",
+     "pages": [
+      45,
+      19,
+      44
+     ],
+     "confidence": "high",
+     "notes": "Tension: the Networking core list itself includes non-ECE CS courses (198:512, 198:513), while the substitution rule says substitutes must be Rutgers ECE courses. A listed course is not a substitution, so 198:513 is fine. Also, 198:512 is stated as equivalent to 332:573 with credit given for only one of them. The core GPA requirement (3.75 combined over 4 courses) still applies."
+    },
+    "fact_checker": {
+     "id": "q001021",
+     "my_answer": "198:513 is listed on the Networking qualifying core list and counts with no petition. 198:518 is unlisted and cannot serve as a substitute, because Section 4.1 requires qualifying-exam substitutions to be Rutgers ECE courses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer says 198:518 is ineligible 'because qualifying-course substitutions must be Rutgers ECE courses and require approval before enrollment'. Approval timing is not a reason 198:518 is ineligible; the ECE-course rule (p.19) alone settles that. Pairing the two reasons is logically sloppy and adds content beyond the question."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the answer to: '198:513 is a listed Networking core course and counts without a substitution petition. 198:518 is not listed for Networking and cannot be used as a substitute, because qualifying-exam substitutions must be Rutgers ECE courses.' Delete key point 3 ('An eligible substitution requires approval before enrollment.'). Drop the p.44 evidence quote, or keep it only if it is still needed."
+    },
+    "quality": {
+     "id": "q001021",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question is a concrete course-choice situation applying the substitution rules to two specific courses, so it fits the scenario type better than direct.",
+      "The 198 courses are outside-department codes, so the claim that 198:518 cannot be an ECE substitute is supported by the handbook's substitution rule (Rutgers ECE courses only).",
+      "The phrase 'Since both are CS courses' is the user's assumption and is not stated in the handbook. It does not give away the answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per the fact_checker, removed approval timing from the reason 198:518 is ineligible. Only the ECE-course rule settles that. Deleted key point 3. Dropped the p.44 evidence quote and trimmed the p.19 quote to the ECE-course sentence.",
+   "at": "2026-12-13T19:37:22"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:38:59",
+   "version": {
+    "id": "q001021",
+    "question": "I’m choosing the last core course for my standard Networking PhD qualifying plan. I can rearrange my lab hours to take CS 198:513 Design and Analysis of Data Structures and Algorithms, or keep my schedule and take CS 198:518 Operating Systems Design. Since both are CS courses, do they both need a substitution petition, or can one count as listed?",
+    "answer": "198:513 is a listed Networking core course and counts without a substitution petition. 198:518 is not listed for Networking and cannot be used as a substitute, because qualifying-exam substitutions must be Rutgers ECE courses.",
+    "key_points": [
+     "198:513 is a listed Networking core course and needs no substitution petition.",
+     "198:518 cannot be used as a substitute because qualifying-exam substitutions must be Rutgers ECE courses."
+    ],
+    "evidence": [
+     {
+      "page": 45,
+      "quote": "• 198:513 Design and Analysis of Data Structures and Algorithms",
+      "found_pages": [
+       39,
+       45
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers\nECE courses.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix C.2"
+    ],
+    "topic": "Networking Core Course Choices",
+    "question_type": "direct",
+    "difficulty": "medium",
+    "persona": "Networking PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001021",
+     "answer": "Take 198:513. It is explicitly listed among the Networking PhD qualifying core courses (along with 198:512 as the equivalent of 332:573), so it counts as listed with no petition. 198:518 Operating Systems Design is not on the Networking core list, so it would need an advance substitution petition to the Graduate Program Office, and the handbook says substitutions must be Rutgers ECE courses, which makes approval doubtful.",
+     "pages": [
+      45,
+      19
+     ],
+     "confidence": "high",
+     "notes": "The 'substitutions must be Rutgers ECE courses' language on p19 sits uneasily with the fact that outside-department courses like 198:513 are listed directly. Not every CS course is treated the same: only the listed ones count without a petition."
+    },
+    "fact_checker": {
+     "id": "q001021",
+     "my_answer": "198:513 is a listed Networking core course (p45) and counts with no petition. 198:518 is not listed, and PhD qualifying substitutions must be Rutgers ECE courses (p19), so it cannot be substituted.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver treats 198:518 as possibly approvable by petition. The p19 rule 'the substitutions must be Rutgers ECE courses' supports the reference's firmer statement that it cannot be substituted. Appendix C's substitution text does not contradict that rule, and the question restricts the asker to the standard (non-cross-cutting) plan."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001021",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Labeled 'direct', but the student's situation must be checked against the Networking list and the substitution rule (4.1 and Appendix C.2), so it is a scenario. Handbook support checks out: 198:513 is a listed Networking core course, and 198:518 is not listed and is not a Rutgers ECE course."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:38:59"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q001021",
+   "answer": "Take 198:513. It is explicitly listed among the Networking PhD qualifying core courses (along with 198:512 as the equivalent of 332:573), so it counts as listed with no petition. 198:518 Operating Systems Design is not on the Networking core list, so it would need an advance substitution petition to the Graduate Program Office, and the handbook says substitutions must be Rutgers ECE courses, which makes approval doubtful.",
+   "pages": [
+    45,
+    19
+   ],
+   "confidence": "high",
+   "notes": "The 'substitutions must be Rutgers ECE courses' language on p19 sits uneasily with the fact that outside-department courses like 198:513 are listed directly. Not every CS course is treated the same: only the listed ones count without a petition."
+  },
+  "fact_checker": {
+   "id": "q001021",
+   "my_answer": "198:513 is a listed Networking core course (p45) and counts with no petition. 198:518 is not listed, and PhD qualifying substitutions must be Rutgers ECE courses (p19), so it cannot be substituted.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver treats 198:518 as possibly approvable by petition. The p19 rule 'the substitutions must be Rutgers ECE courses' supports the reference's firmer statement that it cannot be substituted. Appendix C's substitution text does not contradict that rule, and the question restricts the asker to the standard (non-cross-cutting) plan."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001021",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Labeled 'direct', but the student's situation must be checked against the Networking list and the substitution rule (4.1 and Appendix C.2), so it is a scenario. Handbook support checks out: 198:513 is a listed Networking core course, and 198:518 is not listed and is not a Rutgers ECE course."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Networking PhD qualifying core courses and substitutions",
+  "theme": "Which of two CS courses counts as a listed Networking core course versus needing an unavailable substitution.",
+  "tests": "198:513 is on the Networking qualifying core list. 198:518 is not listed, and substitutions must be Rutgers ECE courses, so it cannot substitute.",
+  "skill": "apply a rule to a case",
+  "text": "Networking PhD qualifying core courses and substitutions. Which of two CS courses counts as a listed Networking core course versus needing an unavailable substitution. Tests: 198:513 is on the Networking qualifying core list. 198:518 is not listed, and substitutions must be Rutgers ECE courses, so it cannot substitute. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001021",
+  "my_answer": "198:513 is listed in the C.2 Networking core, so it counts without a petition (p45). 198:518 is not on the Networking list. It also cannot be approved as a substitute, because PhD qualifying substitutions must be Rutgers ECE courses (p19). So only 198:513 works for a standard plan.",
+  "pages": [
+   45,
+   19
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

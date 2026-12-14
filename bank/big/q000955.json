@@ -1,0 +1,283 @@
+{
+ "question": "I'm trying to graduate in May with a non-thesis MS. I'll have 27 coursework credits if I drop my backup class, and I've met all the other degree requirements. ECE just gave initial approval to transfer a 3-credit course that would fill the gap, but SGS hasn't decided yet. Can I treat the 30-credit requirement as met and drop the backup based on the ECE approval?",
+ "answer": "No. Keep the backup in your plan until the School of Graduate Studies gives final transfer approval. With the transfer still pending, dropping the course leaves you with 27 of the 30 coursework credits required for the non-thesis MS.",
+ "key_points": [
+  "Initial ECE approval is insufficient because SGS gives final transfer approval.",
+  "Dropping the backup while the transfer is pending leaves 27 of the required 30 coursework credits."
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "Once filled out, it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "• Non-thesis Option: For this program, candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+   "found_pages": [
+    11
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "7"
+ ],
+ "topic": "Pending Transfer and Graduation",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "graduating non-thesis MS student",
+ "id": "q000955",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "Transfer approvals and final-term planning",
+   "theme": "An MS student wants to remove a backup course from the final-term plan as soon as ECE gives initial approval to external credits needed for graduation.",
+   "tests": "The ECE Graduate Program Office gives initial transfer approval, and the School of Graduate Studies gives final approval. The MS degree still requires 30 credits under either option.",
+   "bank_sim": 0.8008
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student wants to remove a backup course from the final-term plan as soon as ECE gives initial approval to external",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:32:47",
+   "version": {
+    "id": "q000955",
+    "question": "I'm trying to graduate in May with a non-thesis MS. I'll have 27 qualifying coursework credits if I drop my backup class, and I've met all the other degree requirements. ECE just gave initial approval to transfer a 3-credit course that would fill the gap, but SGS hasn't decided yet. Can I treat the 30-credit requirement as met and drop the backup based on the ECE approval?",
+    "answer": "No. Keep the backup in your plan until the School of Graduate Studies gives final transfer approval. With the transfer still pending, dropping the course leaves you with 27 of the 30 coursework credits required for the non-thesis MS.",
+    "key_points": [
+     "Initial ECE approval is insufficient because SGS gives final transfer approval.",
+     "Dropping the backup while the transfer is pending leaves 27 of the required 30 coursework credits."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "Once filled out, it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "• Non-thesis Option: For this program, candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "7"
+    ],
+    "topic": "Pending Transfer and Graduation",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "graduating non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000955",
+     "answer": "No. Don't drop the backup class yet. ECE approval is only the first step: the Transfer of Credit Application goes to the ECE Graduate Program Office for initial approval and then to SGS for final approval. Until SGS approves, the transfer isn't final and you would have only 27 credits. The transfer must also meet the general rules: the course is relevant to ECE, graded B or higher (B- is not accepted), taken within six years, not research, lab, independent-study or online, and requested only after you have completed 9 Rutgers graduate credits with B or higher. MS students can transfer at most 12 external graduate credits. Keep the backup class until SGS approves, and plan around the SGS May degree deadlines and the Program Office's three-week lead time.",
+     "pages": [
+      10,
+      11,
+      26,
+      27,
+      17,
+      6
+     ],
+     "confidence": "high",
+     "notes": "The handbook gives no way to graduate on a pending SGS transfer decision, and it doesn't say what happens if SGS decides after the graduation paperwork deadline. The SGS deadlines are on the SGS website, not in the handbook. The question doesn't say whether the course is from an external institution or whether it meets the grade, age and relevance rules."
+    },
+    "fact_checker": {
+     "id": "q000955",
+     "my_answer": "No. ECE's approval is only the initial step and SGS gives final approval (p.27), so until SGS approves, dropping the backup leaves you with 27 of the 30 coursework credits the non-thesis MS requires (p.11).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000955",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "'27 qualifying coursework credits' uses 'qualifying', a PhD term, for an MS student and may confuse the reader."
+     ],
+     "verdict": "revise",
+     "fix": "Replace 'I'll have 27 qualifying coursework credits' with 'I'll have 27 coursework credits'. Leave the rest unchanged.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced '27 qualifying coursework credits' with '27 coursework credits' to remove the PhD-specific term 'qualifying', as the quality reviewer requested. Nothing else changed. Re-checked against pp.11 and 27: SGS gives final transfer approval and the non-thesis MS requires 30 coursework credits.",
+   "at": "2026-12-13T19:34:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:06",
+   "version": {
+    "id": "q000955",
+    "question": "I'm trying to graduate in May with a non-thesis MS. I'll have 27 coursework credits if I drop my backup class, and I've met all the other degree requirements. ECE just gave initial approval to transfer a 3-credit course that would fill the gap, but SGS hasn't decided yet. Can I treat the 30-credit requirement as met and drop the backup based on the ECE approval?",
+    "answer": "No. Keep the backup in your plan until the School of Graduate Studies gives final transfer approval. With the transfer still pending, dropping the course leaves you with 27 of the 30 coursework credits required for the non-thesis MS.",
+    "key_points": [
+     "Initial ECE approval is insufficient because SGS gives final transfer approval.",
+     "Dropping the backup while the transfer is pending leaves 27 of the required 30 coursework credits."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "Once filled out, it should be submitted to the ECE\nGraduate Program Office for initial approval, after which it is sent to the School of Graduate Studies for\nfinal approval.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "• Non-thesis Option: For this program, candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "7"
+    ],
+    "topic": "Pending Transfer and Graduation",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "graduating non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000955",
+     "answer": "No. Don't treat the 30 credits as met on ECE's initial approval alone. Transfer credit needs ECE approval first and then final approval from SGS, and SGS hasn't decided. The non-thesis MS requires 30 credits of coursework, so if you drop the backup class and SGS declines, you would be at 27 and not eligible to graduate. Keep the backup class until SGS approves. Also note that transfer requires 9 Rutgers graduate credits with B or higher, grades of B or above on the transferred course, a course taken within the last 6 years, and a limit of 12 external credits for MS students.",
+     "pages": [
+      10,
+      11,
+      26,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say explicitly whether credits can be counted as met before SGS gives final approval. The answer is inferred from the two-step procedure (ECE initial approval, then SGS final approval) on p.27. Lead-time of three weeks before deadlines is also relevant (p.6). The handbook does not state how the SGS decision timing interacts with the May graduation deadlines, which are on the SGS website."
+    },
+    "fact_checker": {
+     "id": "q000955",
+     "my_answer": "No. Transfer credit gets only initial approval from ECE and final approval from SGS (p.27), so until SGS approves, dropping the backup leaves you at 27 of the 30 required coursework credits (p.11).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000955",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:06"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000955",
+   "answer": "No. Don't treat the 30 credits as met on ECE's initial approval alone. Transfer credit needs ECE approval first and then final approval from SGS, and SGS hasn't decided. The non-thesis MS requires 30 credits of coursework, so if you drop the backup class and SGS declines, you would be at 27 and not eligible to graduate. Keep the backup class until SGS approves. Also note that transfer requires 9 Rutgers graduate credits with B or higher, grades of B or above on the transferred course, a course taken within the last 6 years, and a limit of 12 external credits for MS students.",
+   "pages": [
+    10,
+    11,
+    26,
+    27
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say explicitly whether credits can be counted as met before SGS gives final approval. The answer is inferred from the two-step procedure (ECE initial approval, then SGS final approval) on p.27. Lead-time of three weeks before deadlines is also relevant (p.6). The handbook does not state how the SGS decision timing interacts with the May graduation deadlines, which are on the SGS website."
+  },
+  "fact_checker": {
+   "id": "q000955",
+   "my_answer": "No. Transfer credit gets only initial approval from ECE and final approval from SGS (p.27), so until SGS approves, dropping the backup leaves you at 27 of the 30 required coursework credits (p.11).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000955",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Transfer credit approval process and non-thesis credit requirement",
+  "theme": "Whether initial ECE approval of a transfer is enough to count toward the 30-credit non-thesis requirement.",
+  "tests": "Transfer requests go to the ECE Graduate Program Office for initial approval, then the School of Graduate Studies gives final approval. The non-thesis MS requires 30 coursework credits.",
+  "skill": "apply a rule to a case",
+  "text": "Transfer credit approval process and non-thesis credit requirement. Whether initial ECE approval of a transfer is enough to count toward the 30-credit non-thesis requirement. Tests: Transfer requests go to the ECE Graduate Program Office for initial approval, then the School of Graduate Studies gives final approval. The non-thesis MS requires 30 coursework credits. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000955",
+  "my_answer": "No. Under Section 7, transfer credits get initial approval from the ECE Graduate Program Office and final approval from SGS. Until SGS approves, the 3 credits are not secured. Dropping the backup would leave 27 of the 30 coursework credits the non-thesis MS requires.",
+  "pages": [
+   11,
+   26,
+   27
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,283 @@
+{
+ "question": "I'm a non-degree student working toward the Cybersecurity certificate. I've taken four three-credit graduate courses (12 credits total) with a 3.25 GPA, but one was a C+. Can I use this record to transition to degree status, and could I take a fifth course while I'm still non-degree?",
+ "answer": "No to both. Transitioning to degree status requires a minimum grade of B in each of your 12 graduate credits, and your C+ falls short. Non-degree students are also capped at 12 credits, which you have already reached, so you cannot take a fifth course in that status.",
+ "key_points": [
+  "The C+ means the record does not meet the minimum grade of B in each of the 12 credits required to transition.",
+  "A fifth course would exceed the 12-credit maximum for non-degree students."
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree\nstudents may apply to transition to matriculated (degree) status. Importantly, a maximum of 12 credits can\nbe undertaken as a non-degree student.",
+   "found_pages": [
+    10
+   ]
+  }
+ ],
+ "sections": [
+  "2.5"
+ ],
+ "topic": "Non-degree bridge eligibility",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-degree Cybersecurity certificate student",
+ "id": "q000899",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:27:43",
+ "source": {
+  "idea": {
+   "category": "Certificate GPA and the non-degree bridge",
+   "theme": "Evaluating a certificate-only student's options when a four-course record clears the certificate's combined GPA threshold but contains a grade below B and uses the entire non-degree credit allowance.",
+   "tests": "The certificate uses a combined GPA. The non-degree transition requires at least a B in each course across 12 graduate credits, and non-degree enrollment is capped at 12 credits.",
+   "bank_sim": 0.8138
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Evaluating a certificate-only student's options when a four-course record clears the certificate's combined GPA threshol",
+   "at": "2026-12-13T19:27:43"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:29:25",
+   "version": {
+    "id": "q000899",
+    "question": "I'm a non-degree student who enrolled for the Cybersecurity certificate. My four three-credit graduate courses meet the certificate's course-list requirements, and my GPA across them is 3.25, but I earned a C+ in one. These are all 12 credits I've taken. Can I claim the certificate and use the same record to apply through the non-degree bridge to the MS? Could I take a fifth course while I'm still non-degree?",
+    "answer": "You meet the certificate coursework and GPA requirements and can complete the Certificate Program Application. Your current record falls short of the bridge requirement of at least a B in each of the 12 graduate credits. You have reached the 12-credit non-degree cap, so you cannot add a fifth course in that status.",
+    "key_points": [
+     "The record meets the certificate's combined 3.0 GPA requirement.",
+     "The student can complete the Certificate Program Application.",
+     "The C+ prevents this record from meeting the bridge's minimum B in each course.",
+     "A fifth course would exceed the 12-credit non-degree cap."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "• Cybersecurity: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree\nstudents may apply to transition to matriculated (degree) status. Importantly, a maximum of 12 credits can\nbe undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5",
+     "5"
+    ],
+    "topic": "Certificate and bridge eligibility",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "non-degree Cybersecurity certificate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000899",
+     "answer": "You can likely claim the certificate, but you cannot use this record for the bridge to the MS, and you cannot take a fifth course. The certificate needs the required course set with a minimum combined GPA of 3.0. Your 3.25 meets it, and the handbook sets no per-course minimum. Submit the Certificate Program Application. The non-degree route to matriculation requires 12 graduate credits with at least a B in each, so the C+ disqualifies this record. Non-degree students are capped at 12 credits, which you have used.",
+     "pages": [
+      25,
+      26,
+      10,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether a C+ can be replaced by retaking a course, or how a retake would count toward the 12-credit cap. It does not address whether certificate-seeking non-degree students are exempt from the cap. The cap is stated generally for non-degree students. 'Typically must complete' in the certificate section leaves slight wiggle room. Contact the ECE Graduate Program Coordinator."
+    },
+    "fact_checker": {
+     "id": "q000899",
+     "my_answer": "Yes, you can claim the certificate, since the courses meet the list rules and the 3.25 combined GPA exceeds 3.0. You cannot use this record for the bridge to the MS, because the C+ misses the minimum B in each of the 12 credits. You cannot take a fifth course as a non-degree student, because you are at the 12-credit cap.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "None material. The MS/PhD C-grade limits and probation triggers (Section 8, pp.27, 29) cover degree students, and one C+ would not trigger them anyway. The handbook has no per-course minimum for certificates (p.25)."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000899",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question bundles three asks: claiming the certificate, applying to the bridge, and taking a fifth course. That exceeds the two-part limit.",
+      "The certificate-claim part and the bridge/cap part are about different rules, so they are not closely related.",
+      "The 'hard' label is defensible but the item is mainly a lookup across two rules."
+     ],
+     "verdict": "revise",
+     "fix": "Remove one sub-question. The best option is to drop the certificate-claim question and keep the bridge and 12-credit-cap question: 'With a 3.25 GPA and one C+ across my 12 non-degree credits, can I use this record to transition to degree status, and could I take a fifth course?' Then remove key points 1 and 2 (certificate GPA and application) and keep the bridge B-minimum point and the cap point.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per quality_reviewer: the certificate-claim sub-question was dropped, leaving two closely related asks (bridge transition and the 12-credit cap). The certificate GPA and application key points and their evidence were removed. Topic and difficulty were adjusted because the item is now a lookup within a single section (2.5).",
+   "at": "2026-12-13T19:30:16"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:31:49",
+   "version": {
+    "id": "q000899",
+    "question": "I'm a non-degree student working toward the Cybersecurity certificate. I've taken four three-credit graduate courses (12 credits total) with a 3.25 GPA, but one was a C+. Can I use this record to transition to degree status, and could I take a fifth course while I'm still non-degree?",
+    "answer": "No to both. Transitioning to degree status requires a minimum grade of B in each of your 12 graduate credits, and your C+ falls short. Non-degree students are also capped at 12 credits, which you have already reached, so you cannot take a fifth course in that status.",
+    "key_points": [
+     "The C+ means the record does not meet the minimum grade of B in each of the 12 credits required to transition.",
+     "A fifth course would exceed the 12-credit maximum for non-degree students."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree\nstudents may apply to transition to matriculated (degree) status. Importantly, a maximum of 12 credits can\nbe undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree bridge eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-degree Cybersecurity certificate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000899",
+     "answer": "No on both counts. To transition to matriculated status, a non-degree student must complete 12 graduate credits with a minimum grade of B in each course. Your C+ disqualifies that course, regardless of the 3.25 average. You also cannot take a fifth course as a non-degree student, because a maximum of 12 credits may be taken in that status. You would need to speak with the ECE Graduate Program Coordinator about your options.",
+     "pages": [
+      10
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether a C+ course can be retaken to meet the requirement. The 12-credit non-degree cap also coincides with the 12-credit Cybersecurity certificate, so the certificate can be completed within the cap. Non-degree admission is described only for US citizens and permanent residents."
+    },
+    "fact_checker": {
+     "id": "q000899",
+     "my_answer": "No to both. Transition requires a minimum grade of B in each of the 12 credits, so the C+ disqualifies the record, and non-degree students may take at most 12 credits, which this student has already reached.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000899",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The 3.25 GPA and the Cybersecurity certificate detail are distractors. The handbook sets no GPA threshold for non-degree transition, and the answer does not depend on them. This is acceptable as realistic noise."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:31:49"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:36:55"
+  }
+ ],
+ "updated": "2026-12-13T19:36:55",
+ "reviews": {
+  "solver": {
+   "id": "q000899",
+   "answer": "No on both counts. To transition to matriculated status, a non-degree student must complete 12 graduate credits with a minimum grade of B in each course. Your C+ disqualifies that course, regardless of the 3.25 average. You also cannot take a fifth course as a non-degree student, because a maximum of 12 credits may be taken in that status. You would need to speak with the ECE Graduate Program Coordinator about your options.",
+   "pages": [
+    10
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether a C+ course can be retaken to meet the requirement. The 12-credit non-degree cap also coincides with the 12-credit Cybersecurity certificate, so the certificate can be completed within the cap. Non-degree admission is described only for US citizens and permanent residents."
+  },
+  "fact_checker": {
+   "id": "q000899",
+   "my_answer": "No to both. Transition requires a minimum grade of B in each of the 12 credits, so the C+ disqualifies the record, and non-degree students may take at most 12 credits, which this student has already reached.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000899",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The 3.25 GPA and the Cybersecurity certificate detail are distractors. The handbook sets no GPA threshold for non-degree transition, and the answer does not depend on them. This is acceptable as realistic noise."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Non-degree student status and transition",
+  "theme": "Whether a non-degree student with a C+ can transition to degree status and whether more courses can be taken as non-degree.",
+  "tests": "Transition to matriculated status requires 12 graduate credits with a minimum grade of B in each; non-degree students are limited to a maximum of 12 credits.",
+  "skill": "apply two rules to a case",
+  "text": "Non-degree student status and transition. Whether a non-degree student with a C+ can transition to degree status and whether more courses can be taken as non-degree. Tests: Transition to matriculated status requires 12 graduate credits with a minimum grade of B in each; non-degree students are limited to a maximum of 12 credits. Skill: apply two rules to a case."
+ },
+ "audit": {
+  "id": "q000899",
+  "my_answer": "No to both. To move to degree status, a non-degree student needs 12 graduate credits with a grade of B or better in each course. A C+ does not meet that standard, so this record cannot be used. A non-degree student may take at most 12 credits, and you have already taken 12, so you cannot take a fifth course while you remain non-degree.",
+  "pages": [
+   10
+  ],
+  "problems": [
+   "Minor: Section 1 contrasts certificate students with 'general non-degree' students, and Section 2.5 frames non-degree admission around US citizens and permanent residents. This leaves some doubt about whether the 12-credit cap applies to every certificate candidate. The asker says they are a non-degree student, though, and Section 2.4 explicitly counts non-degree students among certificate students. So Section 2.5 applies to this asker."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

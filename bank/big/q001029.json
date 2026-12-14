@@ -1,0 +1,385 @@
+{
+ "question": "I'm a Software Engineering thesis MS student deciding between 198:512 and 332:573. Both are 3-credit courses. I need another core and am also three credits short of ECE residency. Can I take both and put 198:512 in my core and 332:573 among my general electives, or can one of them cover both needs?",
+ "answer": "Take 332:573 alone. It fills the core slot and, as a 332:5xx course, supplies the missing ECE residency credits. You can't count both, because the two courses are equivalent and credit is given for only one. 198:512 could fill the core slot but earns no ECE residency credit.",
+ "key_points": [
+  "Only one of the two equivalent courses can earn degree credit.",
+  "332:573 can satisfy the core slot.",
+  "332:573 can supply the ECE residency credits.",
+  "198:512 can satisfy the core slot but supplies no ECE residency credits."
+ ],
+ "evidence": [
+  {
+   "page": 41,
+   "quote": "• 332:573 Data Structures and Algorithms\n• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)",
+   "found_pages": [
+    39,
+    41,
+    45
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.6"
+ ],
+ "topic": "Equivalent courses and residency",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "Software Engineering thesis MS student",
+ "id": "q001029",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:32:58",
+ "source": {
+  "idea": {
+   "category": "Software Engineering course equivalency and degree planning",
+   "theme": "A Software Engineering thesis student wants to use the Computer Science version of Data Structures and Algorithms alongside the ECE version by placing one in the core and the other among general electives.",
+   "tests": "The Software Engineering list identifies 198:512 and 332:573 as equivalent and allows credit for only one. General electives must be relevant to ECE.",
+   "bank_sim": 0.8184
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Software Engineering thesis student wants to use the Computer Science version of Data Structures and Algorithms alongs",
+   "at": "2026-12-13T19:32:58"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:35:07",
+   "version": {
+    "id": "q001029",
+    "question": "I’m a Software Engineering thesis MS student deciding between the in-person sections of 198:512 and 332:573. I need another core and am also three credits short of ECE residency. Can I take both and put 198:512 in my core and 332:573 among my general electives, or can one of them cover both needs?",
+    "answer": "Take 332:573 to satisfy both the core slot and the remaining ECE residency credits. The two courses are equivalent and only one can earn degree credit, even across different elective categories. The 198:512 course can fill the core slot but earns no ECE residency credit.",
+    "key_points": [
+     "Only one of the two equivalent courses can earn degree credit.",
+     "332:573 can satisfy the core slot.",
+     "332:573 can supply the ECE residency credits.",
+     "198:512 can satisfy the core slot but supplies no ECE residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 41,
+      "quote": "• 332:573 Data Structures and Algorithms\n• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)",
+      "found_pages": [
+       39,
+       41,
+       45
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.6"
+    ],
+    "topic": "Equivalent courses and residency",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Software Engineering thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001029",
+     "answer": "You cannot use both. In Software Engineering, 198:512 is listed as equivalent to 332:573 with 'credit given for only one', so taking both gives credit for just one of them. Take 332:573 (the ECE course). It satisfies one core requirement and also counts toward ECE residency, because it is a 16:332:5xx course. 198:512 is an outside-department course and does not count toward the 15 residency credits required for the thesis option. One 332:573 enrollment therefore covers both your core need and the three missing residency credits.",
+     "pages": [
+      11,
+      12,
+      41
+     ],
+     "confidence": "high",
+     "notes": "The 'in-person section only' notation in the handbook applies to the 137:541 and 137:560 List B electives, not to 198:512 or 332:573, so it doesn't change the answer. The handbook doesn't explicitly say a single course may count toward both core and residency, but residency is defined by course number (332:5xx/6xx) and core status by the list, so they overlap naturally."
+    },
+    "fact_checker": {
+     "id": "q001029",
+     "my_answer": "No. 198:512 and 332:573 are equivalent and credit is given for only one, so take 332:573 alone. It fills the core slot and, as a 332:5xx course, supplies the three missing ECE residency credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The phrase 'even across different elective categories' is imprecise. The student proposes using 198:512 as a core course and 332:573 as a general elective, and core is not an elective category. The handbook says only 'credit given for only one' (p.41). It does not discuss categories."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace 'even across different elective categories' with 'regardless of which requirement (core or general elective) you try to count it toward'. Alternatively, delete the phrase and keep 'The two courses are equivalent and credit is given for only one.' No other changes."
+    },
+    "quality": {
+     "id": "q001029",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The phrase 'in-person sections' is not supported by the handbook for these courses. The in-person restriction in Appendix B.6 applies only to 137:541 and 137:560, so the question introduces a false constraint."
+     ],
+     "verdict": "revise",
+     "fix": "Remove 'in-person sections of' from the first sentence so it reads: 'I'm deciding between 198:512 and 332:573.' Leave the rest of the question and the reference answer as they are.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed 'in-person sections of' from the question. The handbook's in-person restriction applies only to 137:541 and 137:560, so the phrase introduced a false constraint. Replaced the imprecise phrase 'even across different elective categories' with the handbook's plain 'credit is given for only one'.",
+   "at": "2026-12-13T19:36:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:38:02",
+   "version": {
+    "id": "q001029",
+    "question": "I'm a Software Engineering thesis MS student deciding between 198:512 and 332:573. I need another core and am also three credits short of ECE residency. Can I take both and put 198:512 in my core and 332:573 among my general electives, or can one of them cover both needs?",
+    "answer": "Take 332:573 alone. It fills the core slot and, as a 332:5xx course, supplies the missing ECE residency credits. You can't count both, because the two courses are equivalent and credit is given for only one. 198:512 could fill the core slot but earns no ECE residency credit.",
+    "key_points": [
+     "Only one of the two equivalent courses can earn degree credit.",
+     "332:573 can satisfy the core slot.",
+     "332:573 can supply the ECE residency credits.",
+     "198:512 can satisfy the core slot but supplies no ECE residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 41,
+      "quote": "• 332:573 Data Structures and Algorithms\n• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)",
+      "found_pages": [
+       39,
+       41,
+       45
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.6"
+    ],
+    "topic": "Equivalent courses and residency",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Software Engineering thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001029",
+     "answer": "You cannot take both for credit. The handbook lists 198:512 as 'equivalent to 332:573; credit given for only one', so you would not earn credit for the second course. Take 332:573 (Data Structures and Algorithms). It is a Software Engineering core course, and as a 16:332:5xx course it also counts toward your 15 ECE residency credits for the thesis option. That meets both needs with one course. 198:512 is outside the ECE department, so it would count toward the core requirement but not toward residency, and it would not close your 3-credit residency gap.",
+     "pages": [
+      41,
+      12,
+      11
+     ],
+     "confidence": "high",
+     "notes": "The question's premise that taking both could work is wrong because of the equivalence rule. The core requirement is at least 3 core courses for Software Engineering. Taking 332:573 as your core course is the efficient choice. Another 332 course, such as a core or restricted elective, could also fill other residency needs."
+    },
+    "fact_checker": {
+     "id": "q001029",
+     "my_answer": "Take only 332:573. It fills the Software Engineering core slot and, as a 16:332:5xx course, supplies the missing ECE residency credits. 198:512 is equivalent with credit given for only one, so you can't count both, and 198:512 earns no residency credit.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001029",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer depends on 332:573 supplying 3 ECE residency credits, since the student is 'three credits short', but the question does not state the credit value of either course and the handbook does not list it.",
+      "The core and residency analysis is otherwise correct: 332:573 and 198:512 are equivalent core options, credit is given for only one, and only the 332:5xx course counts toward ECE residency."
+     ],
+     "verdict": "revise",
+     "fix": "Add one self-contained detail to the question so the credit arithmetic is grounded, for example: 'Both courses are 3-credit courses.' Leave the rest of the question and the reference answer unchanged.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Added 'Both are 3-credit courses' to the question so that 332:573 covering the three-credit residency shortfall follows from stated facts. Answer, key points and evidence are unchanged; I re-verified the evidence quotes against pages 41 and 12. Removed the non-schema 'found_pages' field from the evidence entries.",
+   "at": "2026-12-13T19:38:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:39:13",
+   "version": {
+    "id": "q001029",
+    "question": "I'm a Software Engineering thesis MS student deciding between 198:512 and 332:573. Both are 3-credit courses. I need another core and am also three credits short of ECE residency. Can I take both and put 198:512 in my core and 332:573 among my general electives, or can one of them cover both needs?",
+    "answer": "Take 332:573 alone. It fills the core slot and, as a 332:5xx course, supplies the missing ECE residency credits. You can't count both, because the two courses are equivalent and credit is given for only one. 198:512 could fill the core slot but earns no ECE residency credit.",
+    "key_points": [
+     "Only one of the two equivalent courses can earn degree credit.",
+     "332:573 can satisfy the core slot.",
+     "332:573 can supply the ECE residency credits.",
+     "198:512 can satisfy the core slot but supplies no ECE residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 41,
+      "quote": "• 332:573 Data Structures and Algorithms\n• 198:512 Intro. to Data Structures & Alg. (equivalent to 332:573; credit given for only one)",
+      "found_pages": [
+       39,
+       41,
+       45
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.6"
+    ],
+    "topic": "Equivalent courses and residency",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Software Engineering thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001029",
+     "answer": "No, you can't take both for credit. The Software Engineering core list says 198:512 is equivalent to 332:573 and that credit is given for only one. Take 332:573 instead. It is a Software Engineering core course, and as a 16:332:5xx course it counts toward ECE residency, so one course meets both needs. 198:512 is an outside-department course and gives no residency credit, so using it as your core would leave you still 3 residency credits short.",
+     "pages": [
+      41,
+      11,
+      12
+     ],
+     "confidence": "high",
+     "notes": "The equivalence note appears on the Software Engineering core list (p. 41). The residency rule (p. 12) counts only ECE 16:332:5xx/6xx courses. The question doesn't say how many residency credits you have in total. The thesis option requires 15, and the 6 thesis credits don't count toward them."
+    },
+    "fact_checker": {
+     "id": "q001029",
+     "my_answer": "Take 332:573 alone: it is a Software Engineering core course and, as a 16:332:5xx course, earns ECE residency credit, so it covers both needs; 198:512 is equivalent to it with credit given for only one, so the two can't both count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001029",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question asks whether one course can cover both needs, which slightly hints that the answer is yes. This is minor and does not change the gradeable answer.",
+      "The answer requires combining the residency rule in Section 3.2 with the equivalence note in Appendix B.6, so it fits multi_hop better than scenario, even though it also applies rules to a concrete situation."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T19:39:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q001029",
+   "answer": "No, you can't take both for credit. The Software Engineering core list says 198:512 is equivalent to 332:573 and that credit is given for only one. Take 332:573 instead. It is a Software Engineering core course, and as a 16:332:5xx course it counts toward ECE residency, so one course meets both needs. 198:512 is an outside-department course and gives no residency credit, so using it as your core would leave you still 3 residency credits short.",
+   "pages": [
+    41,
+    11,
+    12
+   ],
+   "confidence": "high",
+   "notes": "The equivalence note appears on the Software Engineering core list (p. 41). The residency rule (p. 12) counts only ECE 16:332:5xx/6xx courses. The question doesn't say how many residency credits you have in total. The thesis option requires 15, and the 6 thesis credits don't count toward them."
+  },
+  "fact_checker": {
+   "id": "q001029",
+   "my_answer": "Take 332:573 alone: it is a Software Engineering core course and, as a 16:332:5xx course, earns ECE residency credit, so it covers both needs; 198:512 is equivalent to it with credit given for only one, so the two can't both count.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001029",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question asks whether one course can cover both needs, which slightly hints that the answer is yes. This is minor and does not change the gradeable answer.",
+    "The answer requires combining the residency rule in Section 3.2 with the equivalence note in Appendix B.6, so it fits multi_hop better than scenario, even though it also applies rules to a concrete situation."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "SE thesis MS core courses, equivalent courses and ECE residency credits",
+  "theme": "Whether equivalent courses 198:512 and 332:573 can both count, and which one can satisfy both core and ECE residency needs.",
+  "tests": "198:512 is equivalent to 332:573 and credit is given for only one. 332:573 is a core option and, as a 16:332:5xx course, counts toward the 15 ECE residency credits. 198:512 can fill the core slot but is not an ECE course so gives no ECE residency credit.",
+  "skill": "combine two rules (equivalence and residency) to a case",
+  "text": "SE thesis MS core courses, equivalent courses and ECE residency credits. Whether equivalent courses 198:512 and 332:573 can both count, and which one can satisfy both core and ECE residency needs. Tests: 198:512 is equivalent to 332:573 and credit is given for only one. 332:573 is a core option and, as a 16:332:5xx course, counts toward the 15 ECE residency credits. 198:512 can fill the core slot but is not an ECE course so gives no ECE residency credit. Skill: combine two rules (equivalence and residency) to a case."
+ },
+ "audit": {
+  "id": "q001029",
+  "my_answer": "Take 332:573 alone. It is a Software Engineering core course (p.41). Being 16:332:5xx, it also counts toward ECE residency (p.12). 198:512 is equivalent to 332:573 and credit is given for only one, so you cannot count both. 198:512 would fill the core slot but earn no residency credit.",
+  "pages": [
+   12,
+   41
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

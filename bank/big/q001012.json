@@ -1,0 +1,454 @@
+{
+ "question": "For my PhD application, does the letter that speaks to my research capabilities have to come from a faculty member, or can a research advisor write it?",
+ "answer": "Either works. The letter must come from a faculty member or a research advisor who is familiar with your research capabilities.",
+ "key_points": [
+  "The letter speaking to research capabilities must come from someone familiar with the applicant's research.",
+  "That letter may come from either a faculty member or a research advisor."
+ ],
+ "evidence": [
+  {
+   "page": 9,
+   "quote": "Three or more letters of recommendation, with at least one coming from a faculty member or research\nadvisor familiar with the applicant’s research capabilities.",
+   "found_pages": [
+    9
+   ]
+  }
+ ],
+ "sections": [
+  "2.3"
+ ],
+ "topic": "PhD Research Reference Letter",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "PhD applicant",
+ "id": "q001012",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:32:50",
+ "source": {
+  "idea": {
+   "category": "PhD application and industry research references",
+   "theme": "A PhD applicant whose research was entirely in industry plans to use a former research supervisor alongside references from colleagues who can speak to other qualifications.",
+   "tests": "At least one of the three or more letters must come from a faculty member or research advisor familiar with the applicant's research capabilities.",
+   "bank_sim": 0.7796
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD applicant whose research was entirely in industry plans to use a former research supervisor alongside references f",
+   "at": "2026-12-13T19:32:50"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:35:12",
+   "version": {
+    "id": "q001012",
+    "question": "All my research experience is from an industry lab. My former supervisor directed my experiments and can speak firsthand about my research abilities, but she has never held a faculty appointment. My other two references are coworkers who can speak to my engineering work. Can my supervisor fill the research-reference role for my PhD application?",
+    "answer": "Yes. Your industry supervisor can fill that role as a research advisor familiar with your research capabilities. The requirement allows either a faculty member or a research advisor.",
+    "key_points": [
+     "The industry research supervisor qualifies as the applicant’s research advisor under the stated circumstances.",
+     "A faculty appointment is unnecessary for the research-advisor route."
+    ],
+    "evidence": [
+     {
+      "page": 9,
+      "quote": "Three or more letters of recommendation, with at least one coming from a faculty member or research\nadvisor familiar with the applicant’s research capabilities.",
+      "found_pages": [
+       9
+      ]
+     }
+    ],
+    "sections": [
+     "2.3"
+    ],
+    "topic": "Industry Research References",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD applicant from industry"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001012",
+     "answer": "Probably yes, but the handbook does not settle it. The requirement is three or more letters, with at least one from 'a faculty member or research advisor familiar with the applicant's research capabilities'. Your supervisor directed your experiments and can speak firsthand about your research, which fits that purpose, even though she is not faculty. Confirm with the ECE Graduate Program Coordinator before relying on it.",
+     "pages": [
+      9,
+      18
+     ],
+     "confidence": "low",
+     "notes": "This is ambiguous. 'Research advisor' is not defined for applicants. Elsewhere the handbook defines a PhD research advisor as a member of the ECE graduate faculty (p.18). That could be read to exclude an industry supervisor, but that passage concerns enrolled students, not application letters. The handbook does not say whether industry supervisors qualify."
+    },
+    "fact_checker": {
+     "id": "q001012",
+     "my_answer": "The handbook requires at least one letter from 'a faculty member or research advisor familiar with the applicant's research capabilities' (p.9). It does not say whether an industry research supervisor counts as a 'research advisor'.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [
+      "The reference flatly says the industry supervisor 'qualifies as the applicant's research advisor'. The handbook never defines 'research advisor' for applicants (p.9). Elsewhere it defines a PhD research advisor as a member of the ECE graduate faculty (p.18). Classifying a non-faculty industry supervisor as a 'research advisor' is therefore an interpretation, not stated handbook text."
+     ],
+     "missing_conditions_or_conflicts": [
+      "'Research advisor' is undefined in the admissions section, and p.18 uses the term to mean ECE graduate faculty. The blind solver reasonably found this ambiguous."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Reframe the question so it does not hinge on whether an industry supervisor is a 'research advisor'. Ask instead: 'Does the research-focused recommendation letter for a PhD application have to come from a faculty member?' Answer: 'No. At least one of the three or more letters must come from a faculty member or a research advisor familiar with the applicant's research capabilities (p.9).' Replace the key points with: (1) at least one letter must address research capabilities; (2) that letter may come from a faculty member or a research advisor. Remove the claim that this specific industry supervisor qualifies. Otherwise reject."
+    },
+    "quality": {
+     "id": "q001012",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 3
+     },
+     "issues": [
+      "Labelled 'direct', but it describes a concrete applicant situation and asks for a verdict by applying the letter rule, which makes it a scenario.",
+      "The handbook does not define 'research advisor' for applicants. The answer should rely on the handbook's wording ('a faculty member or research advisor familiar with the applicant's research capabilities') and not add a definition."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reframed the question, as the fact checker suggested, so it no longer depends on whether an industry supervisor counts as a 'research advisor'. It now asks only whether the research letter must come from a faculty member. Removed the claim that this specific supervisor qualifies and replaced the key points.",
+   "at": "2026-12-13T19:36:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:38:09",
+   "version": {
+    "id": "q001012",
+    "question": "I'm applying to the ECE PhD program, and all my research experience comes from an industry lab. Does the recommendation letter that speaks to my research capabilities have to come from a faculty member?",
+    "answer": "No. At least one of your three or more letters must come from a faculty member or a research advisor who is familiar with your research capabilities. A faculty member is one of two permitted sources, not the only one.",
+    "key_points": [
+     "At least one of the three or more letters must come from someone familiar with the applicant's research capabilities.",
+     "That letter may come from either a faculty member or a research advisor."
+    ],
+    "evidence": [
+     {
+      "page": 9,
+      "quote": "Three or more letters of recommendation, with at least one coming from a faculty member or research\nadvisor familiar with the applicant’s research capabilities.",
+      "found_pages": [
+       9
+      ]
+     }
+    ],
+    "sections": [
+     "2.3"
+    ],
+    "topic": "PhD Research Reference Letter",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD applicant from industry"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001012",
+     "answer": "Not strictly. The handbook asks for three or more letters, with at least one coming from 'a faculty member or research advisor' familiar with your research capabilities. A research advisor from your industry lab could plausibly satisfy this, but the handbook does not say so explicitly. Confirm with the ECE Graduate Program Coordinator.",
+     "pages": [
+      9
+     ],
+     "confidence": "medium",
+     "notes": "It is ambiguous whether 'research advisor' must be an academic advisor. The wording of the sentence suggests the letter does not have to come from a faculty member, but it does not address industry supervisors."
+    },
+    "fact_checker": {
+     "id": "q001012",
+     "my_answer": "No. At least one of the three or more letters must come from 'a faculty member or research advisor' familiar with your research capabilities, so a faculty member is not the only permitted source.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor caveat, not disqualifying: the handbook does not define 'research advisor', so it does not explicitly say whether an industry-lab supervisor qualifies (p. 9). The reference answer correctly avoids claiming that an industry supervisor qualifies."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001012",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "The industry-lab premise creates ambiguity. Section 2.3 allows a letter from a 'faculty member or research advisor,' but the handbook never says whether a non-faculty industry supervisor qualifies. The answer's 'No' could be read as approving an industry supervisor, which the handbook does not establish.",
+      "As written, the item is a shallow single-fact lookup with a one-word-plus-restatement answer, and its value depends on the unclear industry framing."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the industry-lab premise and ask the question directly about the handbook's wording: 'For a PhD application, does the letter that speaks to my research capabilities have to come from a faculty member, or can a research advisor write it?' Keep the answer as: 'Either works. At least one of your three or more letters must come from a faculty member or a research advisor familiar with your research capabilities; the handbook does not say whether a supervisor outside those roles qualifies.' Keep the key points but state the second as 'That letter may come from either a faculty member or a research advisor.'",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the industry-lab premise, which implied the handbook approves or rejects an industry supervisor; it addresses neither. The question now asks directly whether a faculty member is required or a research advisor may write the letter. The answer leads with 'Either works' and briefly notes the handbook's silence on other supervisors. Key points are tightened to match.",
+   "at": "2026-12-13T19:38:46"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T19:39:26",
+   "version": {
+    "id": "q001012",
+    "question": "For my PhD application, does the letter that speaks to my research capabilities have to come from a faculty member, or can a research advisor write it?",
+    "answer": "Either works. At least one of your three or more letters must come from a faculty member or a research advisor familiar with your research capabilities. The handbook does not say whether a supervisor outside those two roles qualifies.",
+    "key_points": [
+     "At least one of the three or more letters must come from someone familiar with the applicant's research capabilities.",
+     "That letter may come from either a faculty member or a research advisor."
+    ],
+    "evidence": [
+     {
+      "page": 9,
+      "quote": "Three or more letters of recommendation, with at least one coming from a faculty member or research\nadvisor familiar with the applicant’s research capabilities.",
+      "found_pages": [
+       9
+      ]
+     }
+    ],
+    "sections": [
+     "2.3"
+    ],
+    "topic": "PhD Research Reference Letter",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001012",
+     "answer": "Either can write it. The handbook asks for three or more letters, with at least one coming from \"a faculty member or research advisor familiar with the applicant's research capabilities.\" A research advisor therefore satisfies the requirement, and the letter should show your potential for original research.",
+     "pages": [
+      9
+     ],
+     "confidence": "high",
+     "notes": "The wording is 'faculty member or research advisor', so the two are treated as alternatives. The handbook does not say whether the advisor must be at Rutgers or in academia."
+    },
+    "fact_checker": {
+     "id": "q001012",
+     "my_answer": "Either can write it: at least one of the three or more letters must come from a faculty member or research advisor familiar with the applicant's research capabilities (p.9).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The sentence 'The handbook does not say whether a supervisor outside those two roles qualifies' is accurate but answers a question that was not asked. The asker only asked whether a faculty member or a research advisor is required, so this sentence is grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the third sentence of the reference answer. The answer becomes: 'Either works. At least one of your three or more letters must come from a faculty member or a research advisor familiar with your research capabilities.' Leave the key points and evidence unchanged."
+    },
+    "quality": {
+     "id": "q001012",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Low-stakes direct lookup, but it is a realistic applicant question and the handbook is needed to answer it.",
+      "The answer's final sentence about whether a supervisor outside the two named roles qualifies goes beyond what was asked, though it is accurate to the handbook's silence."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the third answer sentence (about supervisors outside the two named roles). It was accurate but answered something the asker did not ask, so it added grading noise. Question, key points and evidence are unchanged; the quote was re-verified as verbatim on p.9.",
+   "at": "2026-12-13T19:39:30"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:39:40",
+   "version": {
+    "id": "q001012",
+    "question": "For my PhD application, does the letter that speaks to my research capabilities have to come from a faculty member, or can a research advisor write it?",
+    "answer": "Either works. At least one of your three or more letters must come from a faculty member or a research advisor familiar with your research capabilities.",
+    "key_points": [
+     "At least one of the three or more letters must come from someone familiar with the applicant's research capabilities.",
+     "That letter may come from either a faculty member or a research advisor."
+    ],
+    "evidence": [
+     {
+      "page": 9,
+      "quote": "Three or more letters of recommendation, with at least one coming from a faculty member or research\nadvisor familiar with the applicant’s research capabilities.",
+      "found_pages": [
+       9
+      ]
+     }
+    ],
+    "sections": [
+     "2.3"
+    ],
+    "topic": "PhD Research Reference Letter",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001012",
+     "answer": "Either works. The handbook requires three or more letters of recommendation, with at least one coming from \"a faculty member or research advisor familiar with the applicant's research capabilities.\" So a research advisor can write that letter, and it does not have to come from a faculty member specifically. The letter should be from someone who knows your research and can show your potential for original research contributions.",
+     "pages": [
+      9
+     ],
+     "confidence": "high",
+     "notes": "The handbook phrase is \"a faculty member or research advisor,\" which lists them as alternatives. It does not say whether the research advisor must be at Rutgers or hold a faculty appointment, so a research advisor who is not a faculty member (for example, an industry supervisor) is not explicitly addressed. In that case, check with the ECE Graduate Program Coordinator."
+    },
+    "fact_checker": {
+     "id": "q001012",
+     "my_answer": "Either can write it: at least one of your three or more PhD recommendation letters must come from a faculty member or a research advisor who is familiar with your research capabilities (p. 9).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001012",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The reference answer and key_points mention the total of 'three or more' letters, which the question does not ask about. Key point 1 goes beyond the question's scope.",
+      "The question is a narrow, single-fact lookup with modest advising value, since the distinction between a faculty member and a research advisor is small."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the 'three or more letters' detail from the answer and from key_point 1. Reword the answer to: 'Either works. The letter must come from a faculty member or a research advisor who is familiar with your research capabilities.' Reword key_point 1 to: 'The letter speaking to research capabilities must come from someone familiar with the applicant's research.' Keep key_point 2 as is. Keep question_type 'direct' and difficulty 'easy'.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the reviewer's fix. Removed the 'three or more letters' detail from the answer and from key_point 1, because the question does not ask about the total number of letters. Reworded key_point 1 to address only the research-capability letter. Kept the question, key_point 2, question_type and difficulty unchanged. Re-checked against handbook p.9: the letter may come from 'a faculty mem",
+   "at": "2026-12-13T19:39:46"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:39:55",
+   "version": {
+    "id": "q001012",
+    "question": "For my PhD application, does the letter that speaks to my research capabilities have to come from a faculty member, or can a research advisor write it?",
+    "answer": "Either works. The letter must come from a faculty member or a research advisor who is familiar with your research capabilities.",
+    "key_points": [
+     "The letter speaking to research capabilities must come from someone familiar with the applicant's research.",
+     "That letter may come from either a faculty member or a research advisor."
+    ],
+    "evidence": [
+     {
+      "page": 9,
+      "quote": "Three or more letters of recommendation, with at least one coming from a faculty member or research\nadvisor familiar with the applicant’s research capabilities.",
+      "found_pages": [
+       9
+      ]
+     }
+    ],
+    "sections": [
+     "2.3"
+    ],
+    "topic": "PhD Research Reference Letter",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001012",
+     "answer": "Either works. The handbook requires three or more letters of recommendation, with at least one coming from \"a faculty member or research advisor familiar with the applicant's research capabilities.\" So a research advisor can write that letter, and it does not have to come from a faculty member specifically. The letter should be from someone who knows your research and can show your potential for original research contributions.",
+     "pages": [
+      9
+     ],
+     "confidence": "high",
+     "notes": "The handbook phrase is \"a faculty member or research advisor,\" which lists them as alternatives. It does not say whether the research advisor must be at Rutgers or hold a faculty appointment, so a research advisor who is not a faculty member (for example, an industry supervisor) is not explicitly addressed. In that case, check with the ECE Graduate Program Coordinator."
+    },
+    "fact_checker": {
+     "id": "q001012",
+     "my_answer": "Either one is acceptable: at least one of the three or more letters must come from 'a faculty member or research advisor familiar with the applicant's research capabilities' (p. 9).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001012",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question refers to 'the letter that speaks to my research capabilities,' which implies a single dedicated letter. The handbook requires three or more letters, with at least one from a faculty member or research advisor familiar with the applicant's research capabilities. No letter is designated for that purpose.",
+      "The reference answer repeats the overstatement ('The letter must come from...'). It should say that at least one of the letters must meet this requirement.",
+      "The question is a narrow detail with limited advising value, though it is answerable from the handbook and not trivia."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the question to: 'For my PhD application, does at least one of my recommendation letters have to come from a faculty member, or can a research advisor write it?' Revise the reference answer to: 'Either works. At least one of the three or more required letters must come from a faculty member or research advisor familiar with your research capabilities.' Key point 1 should read: 'At least one recommendation letter must come from someone familiar with the applicant's research capabilities.' Key point 2 can stay as written.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-13T19:39:55"
+  }
+ ],
+ "updated": "2026-12-13T19:39:55",
+ "reviews": {
+  "solver": {
+   "id": "q001012",
+   "answer": "Either works. The handbook requires three or more letters of recommendation, with at least one coming from \"a faculty member or research advisor familiar with the applicant's research capabilities.\" So a research advisor can write that letter, and it does not have to come from a faculty member specifically. The letter should be from someone who knows your research and can show your potential for original research contributions.",
+   "pages": [
+    9
+   ],
+   "confidence": "high",
+   "notes": "The handbook phrase is \"a faculty member or research advisor,\" which lists them as alternatives. It does not say whether the research advisor must be at Rutgers or hold a faculty appointment, so a research advisor who is not a faculty member (for example, an industry supervisor) is not explicitly addressed. In that case, check with the ECE Graduate Program Coordinator."
+  },
+  "fact_checker": {
+   "id": "q001012",
+   "my_answer": "Either one is acceptable: at least one of the three or more letters must come from 'a faculty member or research advisor familiar with the applicant's research capabilities' (p. 9).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001012",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question refers to 'the letter that speaks to my research capabilities,' which implies a single dedicated letter. The handbook requires three or more letters, with at least one from a faculty member or research advisor familiar with the applicant's research capabilities. No letter is designated for that purpose.",
+    "The reference answer repeats the overstatement ('The letter must come from...'). It should say that at least one of the letters must meet this requirement.",
+    "The question is a narrow detail with limited advising value, though it is answerable from the handbook and not trivia."
+   ],
+   "verdict": "revise",
+   "fix": "Reword the question to: 'For my PhD application, does at least one of my recommendation letters have to come from a faculty member, or can a research advisor write it?' Revise the reference answer to: 'Either works. At least one of the three or more required letters must come from a faculty member or research advisor familiar with your research capabilities.' Key point 1 should read: 'At least one recommendation letter must come from someone familiar with the applicant's research capabilities.' Key point 2 can stay as written.",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ }
+}

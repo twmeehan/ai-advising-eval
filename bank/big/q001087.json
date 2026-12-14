@@ -1,0 +1,301 @@
+{
+ "question": "I started my non-thesis MS in Signal and Information Processing and got my Digital Signal Analytics instructor’s approval to develop my sensor-denoising project into a technical paper. I’ve since switched to Software Engineering. Do I have to find a new paper topic because of the switch, and who serves as the primary reader for the paper?",
+ "answer": "No new topic is needed. The handbook does not specifically address switching specializations, but it defines the technical paper only as an essay on a topic related to ECE, not tied to a specialization. Because your paper comes from a course project, your Digital Signal Analytics instructor must serve as the primary reader.",
+ "key_points": [
+  "The paper only has to be on an ECE-related topic and is not tied to a specialization, so the switch does not require a new topic.",
+  "The course instructor under whom the project was done (the Digital Signal Analytics instructor) must serve as the primary reader."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "The MS Technical Paper is a technical essay on a topic related to ECE, which is intended to evaluate the\nstudent’s technical communication skills.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 55,
+   "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+   "found_pages": [
+    55
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (MS without Thesis)",
+  "Appendix E.2"
+ ],
+ "topic": "Paper topic after switching",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q001087",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Technical paper topic after changing specializations",
+   "theme": "Keeping an approved paper topic based on an ECE project from the student's original specialization after changing to a different MS specialization.",
+   "tests": "The MS Technical Paper must address an ECE-related topic and receive the required faculty approvals. The specialization rules separately govern the student's course plan.",
+   "bank_sim": 0.8077
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Keeping an approved paper topic based on an ECE project from the student's original specialization after changing to a d",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:39:40",
+   "version": {
+    "id": "q001087",
+    "question": "I started my non-thesis MS in Signal and Information Processing and got my Digital Signal Analytics instructor’s approval to develop my sensor-denoising project into a technical paper. I’ve since switched to Software Engineering. If I meet the new specialization’s coursework requirements, can I keep the paper topic and finish getting it reviewed?",
+    "answer": "Yes. You can keep the ECE-related topic after switching specializations. The new specialization governs your coursework, and the paper still needs approval from three ECE graduate faculty members, including your advisor.",
+    "key_points": [
+     "The specialization switch does not require a new ECE-related paper topic.",
+     "The new specialization’s coursework requirements apply.",
+     "The paper requires approval from three ECE graduate faculty members, including the student’s advisor."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Except for those pursuing an approved cross-cutting\nspecialization, students must adhere to the respective core and restricted elective courses designated for\neach specialization area as outlined in Appendix B.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "The MS Technical Paper is a technical essay on a topic related to ECE, which is intended to evaluate the\nstudent’s technical communication skills.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Paper topic after switching",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001087",
+     "answer": "Yes. The technical paper is not tied to a specialization. It is a technical essay on an ECE-related topic, built ideally from a course project. Switching to Software Engineering doesn't invalidate your project or your Digital Signal Analytics instructor's role as primary reader. You still need to meet the new specialization's core and restricted-elective requirements and the other MS requirements. You also need to find two more ECE graduate faculty readers once the primary reader approves. All three approvals must be in before the graduation paperwork deadlines, and you get two attempts at passing the evaluation.",
+     "pages": [
+      11,
+      13,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says explicitly that a specialization change affects the paper. The answer is inferred from the paper requirement being specialization-neutral. The instructor's approval is described as the starting point; the formal primary-reader approval comes before the two additional readers. Course 332:521 is not on the Software Engineering lists, but nothing requires the paper's course to count toward the specialization."
+    },
+    "fact_checker": {
+     "id": "q001087",
+     "my_answer": "Yes. The technical paper only has to be on an ECE-related topic and is not tied to a specialization, so the project can still become your paper; your Digital Signal Analytics instructor serves as primary reader, and two more ECE graduate faculty readers review it after the primary reader approves.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer says the paper needs approval from three ECE graduate faculty 'including your advisor'. That wording is from p.13, but for this asker it is imprecise and possibly misleading. This is a non-thesis student whose paper comes from a course project, and the handbook (p.13 and E.2, p.55) says the course instructor 'must serve as the primary reader' and that two additional reviewers are added after the primary reader approves. The answer never mentions the instructor's role, which is the substance of 'finish getting it reviewed'. It also implies a separate advisor must be one of the three, which the handbook does not reconcile with the instructor-as-primary-reader rule (p.13 vs p.55)."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 3.4 (p.13) says the three approvers include 'the student's advisor', while E.2 (p.55) makes the course instructor the mandatory primary reader. The handbook does not say whether these are the same person for a non-thesis student. The answer should not pick the 'advisor' wording without the instructor framing.",
+      "The handbook never explicitly addresses changing specialization. The 'yes' rests on the paper being defined only as 'a topic related to ECE' (p.13), which is acceptable, but the answer should rest on that basis."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'Yes. The technical paper only needs to be on an ECE-related topic and is not tied to your specialization. Because it comes from a course project, your Digital Signal Analytics instructor serves as primary reader; after that approval you secure two additional ECE graduate faculty readers, and all three must approve before the MS graduation paperwork deadlines.' Replace key point 3 with: 'The course instructor is the primary reader, and two additional ECE graduate faculty readers review the paper after the primary reader approves.' Drop key point 2, since it only restates the question's premise. Add the E.2 (p.55) quote: 'When a technical paper is derived from a course project, the course instructor, under whom the project was undertaken, must serve as the primary reader. Once this primary reader has approved the technical paper, students need to engage two additional reviewers.'"
+    },
+    "quality": {
+     "id": "q001087",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The 'yes' answer and key_point 1 ('does not require a new ECE-related paper topic') are inferences. The handbook does not address what happens to a paper topic after a specialization switch; it only requires an ECE-related topic and approval by three ECE graduate faculty members, including the advisor (Section 3.4, Appendix E).",
+      "The answer omits that a course-project paper's course instructor serves as the primary reader, with two additional readers needed (Section 3.4, Appendix E.2). The question asks how to 'finish getting it reviewed,' so that step is relevant."
+     ],
+     "verdict": "revise",
+     "fix": "Reword key_point 1 to what the handbook supports: 'The paper must be on an ECE-related topic; the handbook ties the paper requirement to the topic and reviewers, not to the specialization.' Revise the answer to say the handbook does not address changing specializations mid-paper, then state the requirements: an ECE-related topic, the instructor as primary reader, and two more ECE graduate faculty readers, including the advisor. Keep the answer within about 80 words.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reviewers disagreed on the full approval panel. The fact_checker flagged that p.13 ('three ECE graduate faculty members, including the student's advisor') and E.2 (course instructor 'must serve as the primary reader') conflict. I narrowed the question to the two things the handbook answers cleanly: whether a new topic is needed, and who the primary reader is. The answer now says the handb",
+   "at": "2026-12-13T23:40:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:42:31",
+   "version": {
+    "id": "q001087",
+    "question": "I started my non-thesis MS in Signal and Information Processing and got my Digital Signal Analytics instructor’s approval to develop my sensor-denoising project into a technical paper. I’ve since switched to Software Engineering. Do I have to find a new paper topic because of the switch, and who serves as the primary reader for the paper?",
+    "answer": "No new topic is needed. The handbook does not specifically address switching specializations, but it defines the technical paper only as an essay on a topic related to ECE, not tied to a specialization. Because your paper comes from a course project, your Digital Signal Analytics instructor must serve as the primary reader.",
+    "key_points": [
+     "The paper only has to be on an ECE-related topic and is not tied to a specialization, so the switch does not require a new topic.",
+     "The course instructor under whom the project was done (the Digital Signal Analytics instructor) must serve as the primary reader."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "The MS Technical Paper is a technical essay on a topic related to ECE, which is intended to evaluate the\nstudent’s technical communication skills.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (MS without Thesis)",
+     "Appendix E.2"
+    ],
+    "topic": "Paper topic after switching",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001087",
+     "answer": "No. The handbook does not tie a non-thesis technical paper to your declared specialization. It only requires a technical essay on an ECE-related topic, so your sensor-denoising paper can stand after the switch. The primary reader is your Digital Signal Analytics course instructor, since the paper grows out of that course project. After that instructor approves it, you find two more ECE graduate faculty readers, for three approvals in total. You have two attempts at passing the evaluation.",
+     "pages": [
+      13,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says what happens to a paper topic when the specialization changes. This answer is inferred from the absence of any such link. The 'advisor' on the 3-reader committee is described loosely: page 13 says the readers include 'the student's advisor', but the instructor is usually the primary reader. Confirm with the Graduate Director that the switch causes no problems for the paper.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q001087",
+     "my_answer": "No new topic is required, because the handbook ties the technical paper only to an ECE-related topic and not to a specialization; since the paper comes from a course project, the Digital Signal Analytics instructor must be the primary reader (p.13, p.55).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor wording difference: p.13 says the course instructor 'typically' becomes the primary reader, while p.55 (E.2) says the instructor 'must' be the primary reader when the paper is derived from a course project. E.2 is the specific rule for this case, so this is not a real conflict. The answer correctly follows E.2."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001087",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer's 'No new topic is needed' rests on the inference that the paper is not tied to a specialization. The handbook only says the topic must be 'related to ECE'. The answer does flag that the handbook does not address switching, which keeps this honest."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:42:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001087",
+   "answer": "No. The handbook does not tie a non-thesis technical paper to your declared specialization. It only requires a technical essay on an ECE-related topic, so your sensor-denoising paper can stand after the switch. The primary reader is your Digital Signal Analytics course instructor, since the paper grows out of that course project. After that instructor approves it, you find two more ECE graduate faculty readers, for three approvals in total. You have two attempts at passing the evaluation.",
+   "pages": [
+    13,
+    55
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never says what happens to a paper topic when the specialization changes. This answer is inferred from the absence of any such link. The 'advisor' on the 3-reader committee is described loosely: page 13 says the readers include 'the student's advisor', but the instructor is usually the primary reader. Confirm with the Graduate Director that the switch causes no problems for the paper.",
+   "pages_note": ""
+  },
+  "fact_checker": {
+   "id": "q001087",
+   "my_answer": "No new topic is required, because the handbook ties the technical paper only to an ECE-related topic and not to a specialization; since the paper comes from a course project, the Digital Signal Analytics instructor must be the primary reader (p.13, p.55).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor wording difference: p.13 says the course instructor 'typically' becomes the primary reader, while p.55 (E.2) says the instructor 'must' be the primary reader when the paper is derived from a course project. E.2 is the specific rule for this case, so this is not a real conflict. The answer correctly follows E.2."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001087",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The reference answer's 'No new topic is needed' rests on the inference that the paper is not tied to a specialization. The handbook only says the topic must be 'related to ECE'. The answer does flag that the handbook does not address switching, which keeps this honest."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Non-thesis MS technical paper",
+  "theme": "Whether switching specialization requires a new technical paper topic and who is the primary reader for a course-project-derived paper.",
+  "tests": "Technical paper is an essay on an ECE-related topic, not tied to a specialization; handbook does not address switching. When derived from a course project, the course instructor must serve as primary reader.",
+  "skill": "apply a rule to a case",
+  "text": "Non-thesis MS technical paper. Whether switching specialization requires a new technical paper topic and who is the primary reader for a course-project-derived paper. Tests: Technical paper is an essay on an ECE-related topic, not tied to a specialization; handbook does not address switching. When derived from a course project, the course instructor must serve as primary reader. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q001087",
+  "my_answer": "No new topic is required. The technical paper only has to be a technical essay on an ECE-related topic (p.13), and the handbook does not tie it to the student's specialization. Because the paper is derived from a course project, the instructor of that course (Digital Signal Analytics) must serve as the primary reader (p.55). Two additional ECE graduate faculty readers are needed after the primary reader approves.",
+  "pages": [
+   13,
+   55
+  ],
+  "problems": [
+   "Minor wording difference: p.13 says the course instructor 'typically' becomes the primary reader, while p.55 says the instructor 'must' be. p.55 is the specific rule for course-project-derived papers, so the reference answer is correct and the two passages do not conflict in substance."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

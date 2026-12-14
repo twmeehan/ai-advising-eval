@@ -1,0 +1,221 @@
+{
+ "question": "I'm advising a Networking PhD student who earned an A in both 640:412 Mathematical Analysis II and a different 400-level course in subject 640. The second course is neither Mathematical Analysis I nor II. She would prefer to designate the second course as her qualifying-exam math elective. Which of the two can she use without a substitution?",
+ "answer": "Only 640:412 Mathematical Analysis II qualifies under the standard Networking list, and the A meets the B+ minimum. The list specifically names 640:411 and 640:412 and otherwise requires courses in subject 640 to be at the 500 level or above.",
+ "key_points": [
+  "640:412 can be used as the standard math elective.",
+  "The other 400-level 640 course is outside the standard Networking list.",
+  "The A meets the B+ minimum."
+ ],
+ "evidence": [
+  {
+   "page": 45,
+   "quote": "and 1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+   ]
+  },
+  {
+   "page": 45,
+   "quote": "• 640:411 Mathematical Analysis I\n• 640:412 Mathematical Analysis II\n• 640:5xx Any course in Mathematics (640) at the 500 level or above",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix C.2"
+ ],
+ "topic": "Networking Math Course Levels",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q001042",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:33:02",
+ "source": {
+  "idea": {
+   "category": "Networking qualifying electives and course levels",
+   "theme": "A Networking PhD student comparing two upper-division mathematics courses wants to use a 400-level 640 course other than Mathematical Analysis I or II as the standard math elective.",
+   "tests": "The standard Networking list names two 400-level mathematics courses individually and uses a separate 500-level-or-higher rule for other courses in subject 640.",
+   "bank_sim": 0.8251
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Networking PhD student comparing two upper-division mathematics courses wants to use a 400-level 640 course other than",
+   "at": "2026-12-13T19:33:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:05",
+   "version": {
+    "id": "q001042",
+    "question": "I'm advising a Networking PhD student who earned an A in both 640:412 Mathematical Analysis II and a different 400-level course in subject 640. The second course is neither Mathematical Analysis I nor II. She would prefer to designate the second course as her qualifying-exam math elective. Which of the two can she use without a substitution?",
+    "answer": "Only 640:412 Mathematical Analysis II qualifies under the standard Networking list, and the A meets the B+ minimum. The list specifically names 640:411 and 640:412 and otherwise requires courses in subject 640 to be at the 500 level or above.",
+    "key_points": [
+     "640:412 can be used as the standard math elective.",
+     "The other 400-level 640 course is outside the standard Networking list.",
+     "The A meets the B+ minimum."
+    ],
+    "evidence": [
+     {
+      "page": 45,
+      "quote": "and 1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     },
+     {
+      "page": 45,
+      "quote": "• 640:411 Mathematical Analysis I\n• 640:412 Mathematical Analysis II\n• 640:5xx Any course in Mathematics (640) at the 500 level or above",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.2"
+    ],
+    "topic": "Networking Math Course Levels",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001042",
+     "answer": "She can use 640:412 Mathematical Analysis II. The Networking math elective list names 640:411, 640:412, any 640 course at the 500 level or above, and several others. A different 400-level 640 course is not on the list, so using it would need a substitution approved by the Graduate Program Office before enrollment. Either way, she needs a B+ or higher in the math elective (an A meets that).",
+     "pages": [
+      45,
+      19,
+      20
+     ],
+     "confidence": "high",
+     "notes": "Section 4.1 says substitutions must be Rutgers ECE courses, so a non-ECE math course could be hard to substitute. The handbook does not settle this directly. The A grade clears the B+ requirement in either case."
+    },
+    "fact_checker": {
+     "id": "q001042",
+     "my_answer": "Only 640:412 can be used without a substitution, because the Networking list names 640:411 and 640:412 and otherwise accepts only 640 courses at the 500 level or above; her A meets the B+ minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001042",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The scenario is somewhat contrived, but a faculty advisor asking about a qualifying-exam math elective is plausible.",
+      "The question's description of the second course (\"a different 400-level course in subject 640\" that is \"neither Mathematical Analysis I nor II\") is clear enough to rule it out under Appendix C.2, which names only 640:411 and 640:412 at the 400 level."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T19:36:05"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q001042",
+   "answer": "She can use 640:412 Mathematical Analysis II. The Networking math elective list names 640:411, 640:412, any 640 course at the 500 level or above, and several others. A different 400-level 640 course is not on the list, so using it would need a substitution approved by the Graduate Program Office before enrollment. Either way, she needs a B+ or higher in the math elective (an A meets that).",
+   "pages": [
+    45,
+    19,
+    20
+   ],
+   "confidence": "high",
+   "notes": "Section 4.1 says substitutions must be Rutgers ECE courses, so a non-ECE math course could be hard to substitute. The handbook does not settle this directly. The A grade clears the B+ requirement in either case."
+  },
+  "fact_checker": {
+   "id": "q001042",
+   "my_answer": "Only 640:412 can be used without a substitution, because the Networking list names 640:411 and 640:412 and otherwise accepts only 640 courses at the 500 level or above; her A meets the B+ minimum.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001042",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "The scenario is somewhat contrived, but a faculty advisor asking about a qualifying-exam math elective is plausible.",
+    "The question's description of the second course (\"a different 400-level course in subject 640\" that is \"neither Mathematical Analysis I nor II\") is clear enough to rule it out under Appendix C.2, which names only 640:411 and 640:412 at the 400 level."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD Networking qualifying exam math elective",
+  "theme": "Which of two 640-subject courses qualifies as the standard math elective for the Networking PhD qualifying exam.",
+  "tests": "Math elective needs grade B+ or higher from the list: 640:411, 640:412, or 640:5xx and above; other 400-level 640 courses are not listed and would need a substitution.",
+  "skill": "apply list membership and grade rule to a case",
+  "text": "PhD Networking qualifying exam math elective. Which of two 640-subject courses qualifies as the standard math elective for the Networking PhD qualifying exam. Tests: Math elective needs grade B+ or higher from the list: 640:411, 640:412, or 640:5xx and above; other 400-level 640 courses are not listed and would need a substitution. Skill: apply list membership and grade rule to a case."
+ },
+ "audit": {
+  "id": "q001042",
+  "my_answer": "Only 640:412. The Networking math elective list names 640:411 and 640:412, and otherwise accepts subject-640 courses only at the 500 level or above. The A meets the B+ minimum. The other 400-level 640 course is not on the list. (Section 4.1 also says substitutions must be Rutgers ECE courses, but the question excludes substitutions.)",
+  "pages": [
+   19,
+   45
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

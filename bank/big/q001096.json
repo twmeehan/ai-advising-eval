@@ -1,0 +1,292 @@
+{
+ "question": "My Rutgers ECE MS thesis advisee wants to continue into our PhD program. I'm an Associate Member of the ECE Graduate Faculty and have been her sole MS thesis advisor. Can I serve as her sole PhD research advisor?",
+ "answer": "No. The PhD research advisor must be a Full Member of the ECE Graduate Faculty, and that advisor chairs the dissertation committee. Associate Members can directly advise MS theses but can only co-advise PhD theses. A Full Member would need to serve as her research advisor, and you could co-advise.",
+ "key_points": [
+  "The PhD research advisor must be a Full Member of the ECE Graduate Faculty.",
+  "An Associate Member can only co-advise PhD theses, so cannot be the sole PhD advisor."
+ ],
+ "evidence": [
+  {
+   "page": 24,
+   "quote": "The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the\nChair of the committee",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 34,
+   "quote": "• Full Members: Can advise both PhD and MS theses.\n• Associate Members: Can co-advise PhD theses and directly advise MS theses.",
+   "found_pages": [
+    34
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.1",
+  "Appendix A.1"
+ ],
+ "topic": "PhD advisor eligibility",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "MS thesis advisor",
+ "id": "q001096",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:38:04",
+ "source": {
+  "idea": {
+   "category": "Internal MS-to-PhD transition and faculty advising privileges",
+   "theme": "Whether a departing MS student's Associate Member thesis advisor can supply the advisor commitment by agreeing to supervise the PhD alone.",
+   "tests": "Internal continuation requires a Rutgers ECE faculty commitment to serve as PhD advisor. Associate Members can directly advise MS theses and co-advise PhD theses.",
+   "bank_sim": 0.8115
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a departing MS student's Associate Member thesis advisor can supply the advisor commitment by agreeing to superv",
+   "at": "2026-12-13T23:38:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T23:39:40",
+   "version": {
+    "id": "q001096",
+    "question": "My Rutgers ECE MS advisee is finishing with a 3.8 and wants to continue into our PhD program. I'm an Associate Member of the ECE Graduate Faculty and have been her sole MS thesis advisor. Can she use my commitment to supervise her PhD on my own for the change-of-status request?",
+    "answer": "No. The internal transition requires a Rutgers ECE faculty member to commit to serving as the PhD advisor. An Associate Member can directly advise an MS thesis and can co-advise at the PhD level, so a commitment to supervise the PhD alone does not satisfy that requirement.",
+    "key_points": [
+     "Internal MS-to-PhD continuation requires a commitment from a Rutgers ECE faculty member to serve as PhD advisor.",
+     "An Associate Member's PhD advising privilege is limited to co-advising.",
+     "The Associate Member's offer to supervise alone does not satisfy the advisor commitment requirement."
+    ],
+    "evidence": [
+     {
+      "page": 17,
+      "quote": "a commitment from a Rutgers ECE faculty\nmember to serve as their PhD advisor",
+      "found_pages": [
+       17
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "• Full Members: Can advise both PhD and MS theses.\n• Associate Members: Can co-advise PhD theses and directly advise MS theses.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "3.8",
+     "Appendix A.1"
+    ],
+    "topic": "PhD advisor eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS thesis advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001096",
+     "answer": "No, not on your own. An Associate Member can directly advise MS theses but can only co-advise PhD theses. The PhD research advisor, who chairs the dissertation committee, must be a Full Member of the ECE Graduate Faculty. Her 3.8 clears the 3.5 minimum GPA for MS-to-PhD continuation, but she needs a commitment from a Full Member to serve as advisor, with you as co-advisor if appropriate. She then submits the change of status form to the ECE Graduate Program Office.",
+     "pages": [
+      17,
+      34,
+      24,
+      18
+     ],
+     "confidence": "medium",
+     "notes": "Section 3.8 only says 'a Rutgers ECE faculty member' must commit to serve as PhD advisor. Section 4 says the advisor must be a graduate faculty member. Section 4.4.1 says the research advisor 'must be a full member', and Appendix A.1 lets Associate Members only co-advise PhD theses. The handbook is therefore somewhat loose about advisor tier at the change-of-status stage, but the stricter provisions point to a Full Member or co-advising."
+    },
+    "fact_checker": {
+     "id": "q001096",
+     "my_answer": "No: Associate Members can only co-advise PhD theses (p.34), and the PhD research advisor who chairs the dissertation committee must be a Full Member (p.24), so she needs a Full Member's commitment to serve as her PhD advisor.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer derives 'No' only from Appendix A.1 and does not cite the explicit Full-Member requirement. Section 3.8 (p.17) alone says only 'a Rutgers ECE faculty member', which an Associate Member arguably is. The conclusion therefore needs the p.24 rule to be firmly established."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 3.8 does not specify a faculty tier, and Section 4 (p.18) says only 'a member of the graduate faculty'. The stricter rule in 4.4.1 (p.24: research advisor 'must be a full member of the ECE Graduate Faculty') resolves this, but it is absent from both the answer and the evidence."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1) Add evidence from p.24: 'The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the\\nChair of the committee'. 2) Revise the answer to: 'No. Continuing to the PhD requires a Rutgers ECE faculty member's commitment to serve as PhD advisor. The PhD research advisor must be a Full Member of the ECE Graduate Faculty, and Associate Members can only co-advise PhD theses, so your sole commitment does not suffice; a Full Member must commit, with you possibly as co-advisor.' 3) Add a key point: 'The PhD research advisor must be a Full Member.'"
+    },
+    "quality": {
+     "id": "q001096",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Sections 3.8 and 4 conflict. Section 3.8 requires only 'a commitment from a Rutgers ECE faculty member to serve as their PhD advisor', which an Associate Member could arguably give. Section 4 and 4.4.1 say the research advisor must be a Full member, and Appendix A.1 limits Associate Members to co-advising PhD theses. The answer relies on the second set of rules without acknowledging the first.",
+      "The reference answer and key points state that a sole-advisor commitment from an Associate Member fails under the 3.8 requirement, but the 3.8 text does not say that. The reasoning actually comes from Section 4.4.1 and Appendix A.1.",
+      "The 3.8 GPA detail is harmless but unnecessary."
+     ],
+     "verdict": "revise",
+     "fix": "Ground the reference answer in Section 4 and 4.4.1 and Appendix A.1 instead of 3.8 alone: 'No. A PhD research advisor must be a Full member of the ECE Graduate Faculty and chairs the committee; an Associate Member can only co-advise PhD theses.' Replace the key point about the 3.8 requirement with: 'The PhD research advisor must be a Full member of the ECE Graduate Faculty (Section 4.4.1).' Optionally add that the student should confirm the 3.8 wording with the ECE Graduate Director, and remove the GPA detail from the question.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to whether an Associate Member can be her sole PhD research advisor. Section 3.8's general 'Rutgers ECE faculty member' wording therefore no longer carries the conclusion. The answer is now grounded in Section 4.4.1, which requires a Full Member as research advisor, and Appendix A.1, which limits Associate Members to co-advising PhD theses. Added the p.24 evidence an",
+   "at": "2026-12-13T23:40:34"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:42:31",
+   "version": {
+    "id": "q001096",
+    "question": "My Rutgers ECE MS thesis advisee wants to continue into our PhD program. I'm an Associate Member of the ECE Graduate Faculty and have been her sole MS thesis advisor. Can I serve as her sole PhD research advisor?",
+    "answer": "No. The PhD research advisor must be a Full Member of the ECE Graduate Faculty, and that advisor chairs the dissertation committee. Associate Members can directly advise MS theses but can only co-advise PhD theses. A Full Member would need to serve as her research advisor, and you could co-advise.",
+    "key_points": [
+     "The PhD research advisor must be a Full Member of the ECE Graduate Faculty.",
+     "An Associate Member can only co-advise PhD theses, so cannot be the sole PhD advisor."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "The research advisor, who must be a full member of the ECE Graduate Faculty and will serve as the\nChair of the committee",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "• Full Members: Can advise both PhD and MS theses.\n• Associate Members: Can co-advise PhD theses and directly advise MS theses.",
+      "found_pages": [
+       34
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.1",
+     "Appendix A.1"
+    ],
+    "topic": "PhD advisor eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS thesis advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001096",
+     "answer": "No, not as the sole advisor. Associate Members can co-advise PhD theses but cannot advise them alone. Only Full Members can advise PhD theses on their own. The PhD research advisor chairs the dissertation committee and must be a Full Member of the ECE Graduate Faculty. She would need a Full Member as her PhD research advisor and chair, and you could serve as co-advisor. You can keep advising MS theses directly. Her move to the PhD also requires a cumulative GPA of at least 3.5, a committed ECE faculty PhD advisor, and a change-of-status form.",
+     "pages": [
+      34,
+      24,
+      18,
+      17
+     ],
+     "confidence": "high",
+     "notes": "Section 4 (p.18) only says the PhD advisor must be a 'member of the graduate faculty'. The Appendix A.1 tiers (p.34) and the dissertation committee rule (p.24, advisor must be a Full member and chair) are stricter. Following the stricter rules, a sole Associate Member advisor is not allowed. The handbook does not say how co-advising works in practice, such as who chairs."
+    },
+    "fact_checker": {
+     "id": "q001096",
+     "my_answer": "No; Associate Members can only co-advise PhD theses, and the PhD research advisor, who chairs the dissertation committee, must be a Full Member (p.24, p.34).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001096",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Correct. Section 4.4.1 requires the research advisor to be a Full Member and chair the committee. Appendix A.1 says Associate Members can co-advise PhD theses but not be the sole PhD advisor. The multi-hop combination is clear and the answer is concise."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T23:42:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001096",
+   "answer": "No, not as the sole advisor. Associate Members can co-advise PhD theses but cannot advise them alone. Only Full Members can advise PhD theses on their own. The PhD research advisor chairs the dissertation committee and must be a Full Member of the ECE Graduate Faculty. She would need a Full Member as her PhD research advisor and chair, and you could serve as co-advisor. You can keep advising MS theses directly. Her move to the PhD also requires a cumulative GPA of at least 3.5, a committed ECE faculty PhD advisor, and a change-of-status form.",
+   "pages": [
+    34,
+    24,
+    18,
+    17
+   ],
+   "confidence": "high",
+   "notes": "Section 4 (p.18) only says the PhD advisor must be a 'member of the graduate faculty'. The Appendix A.1 tiers (p.34) and the dissertation committee rule (p.24, advisor must be a Full member and chair) are stricter. Following the stricter rules, a sole Associate Member advisor is not allowed. The handbook does not say how co-advising works in practice, such as who chairs."
+  },
+  "fact_checker": {
+   "id": "q001096",
+   "my_answer": "No; Associate Members can only co-advise PhD theses, and the PhD research advisor, who chairs the dissertation committee, must be a Full Member (p.24, p.34).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001096",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Correct. Section 4.4.1 requires the research advisor to be a Full Member and chair the committee. Appendix A.1 says Associate Members can co-advise PhD theses but not be the sole PhD advisor. The multi-hop combination is clear and the answer is concise."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD advisor eligibility by Graduate Faculty membership",
+  "theme": "Whether an Associate Member of the ECE Graduate Faculty can be sole PhD research advisor.",
+  "tests": "PhD research advisor must be a Full Member of ECE Graduate Faculty and chairs the dissertation committee. Full Members advise PhD and MS theses; Associate Members can directly advise MS theses but only co-advise PhD theses.",
+  "skill": "combine two rules",
+  "text": "PhD advisor eligibility by Graduate Faculty membership. Whether an Associate Member of the ECE Graduate Faculty can be sole PhD research advisor. Tests: PhD research advisor must be a Full Member of ECE Graduate Faculty and chairs the dissertation committee. Full Members advise PhD and MS theses; Associate Members can directly advise MS theses but only co-advise PhD theses. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q001096",
+  "my_answer": "No. The PhD dissertation committee chair, who is the research advisor, must be a Full Member of the ECE Graduate Faculty (p.24). Associate Members can only co-advise PhD theses (p.34). A Full Member must be her advisor, and you may co-advise.",
+  "pages": [
+   18,
+   24,
+   34
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

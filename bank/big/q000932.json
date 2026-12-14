@@ -1,0 +1,457 @@
+{
+ "question": "After I failed my MS thesis defense, my committee recommended switching to the non-thesis Machine Learning track. I had 24 applicable coursework credits and then earned six new graduate coursework credits toward my Machine Learning certificate. All 30 credits are 16:332 graduate courses and satisfy the Machine Learning core and restricted elective requirements, and the program confirmed both new courses count toward my MS. My certificate GPA is 3.4, but my cumulative graduate GPA is still 2.96 and I'm on probation. How many coursework credits am I still short, and does the certificate GPA satisfy the MS GPA requirement?",
+ "answer": "You are zero credits short. Your 24 earlier credits plus the 6 approved credits make the 30 coursework credits the non-thesis option requires. The certificate GPA does not satisfy the MS GPA requirement. The non-thesis MS requires a minimum GPA of 3.0, and your 2.96 graduate GPA is below it. The handbook has no provision letting a certificate GPA substitute for the MS GPA.",
+ "key_points": [
+  "The approved coursework totals 30 credits, so there is no coursework credit shortfall.",
+  "The cumulative graduate GPA of 2.96 is below the 3.0 non-thesis minimum; the certificate GPA does not substitute."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 27,
+   "quote": "Master’s students are required to maintain a grade point\naverage (GPA) of 3.0 or above",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+   "found_pages": [
+    25
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "3.3",
+  "5",
+  "8"
+ ],
+ "topic": "Certificate credits and MS GPA",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "MS student switching to non-thesis",
+ "id": "q000932",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:21",
+ "source": {
+  "idea": {
+   "category": "Machine Learning certificate and probation during an option change",
+   "theme": "After a failed thesis defense, a student switching to the non-thesis option wants to use certificate coursework to close the coursework gap while still on GPA probation.",
+   "tests": "The switch is available on committee recommendation and brings the non-thesis coursework, GPA, and technical paper requirements into play. Certificate completion has its own coursework and combined GPA criteria.",
+   "bank_sim": 0.7541
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: After a failed thesis defense, a student switching to the non-thesis option wants to use certificate coursework to close",
+   "at": "2026-12-13T19:30:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:32:16",
+   "version": {
+    "id": "q000932",
+    "question": "After I failed my MS thesis defense, my committee recommended switching to the non-thesis Machine Learning track. I had 24 applicable coursework credits and then earned six new graduate coursework credits toward my Machine Learning certificate. The program confirmed both new courses count toward my MS too. My certificate GPA is 3.4, but my cumulative graduate GPA is still 2.96 and I'm on probation. How many coursework credits am I still short, and does the certificate GPA satisfy the MS GPA requirement?",
+    "answer": "You are short zero coursework credits. Your 24 earlier credits plus the six approved credits meet the 30-credit coursework requirement. The certificate GPA is separate, and your cumulative graduate GPA of 2.96 is below the 3.0 required for the non-thesis MS.",
+    "key_points": [
+     "The approved coursework totals 30 credits, leaving no coursework credit shortfall.",
+     "The non-thesis MS requires a GPA of at least 3.0.",
+     "The certificate GPA cannot substitute for the cumulative graduate GPA of 2.96."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Master’s students are required to maintain a grade point\naverage (GPA) of 3.0 or above",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3",
+     "5",
+     "8"
+    ],
+    "topic": "Certificate credits and MS GPA",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "MS student switching to non-thesis"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000932",
+     "answer": "By your numbers, you are 0 coursework credits short: 24 + 6 = 30 credits, which is the non-thesis coursework requirement. Two other requirements remain. First, the MS GPA requirement is a minimum 3.0, and the handbook gives no way for a certificate GPA to satisfy it. The certificate's 3.0 combined GPA is a separate requirement, so your 3.4 helps only the certificate. Your cumulative 2.96 is below the MS minimum and leaves you on probation until it rises. Second, you still need the approved MS Technical Paper and the 21 ECE residency credits for non-thesis. Thesis research credits do not count toward residency.",
+     "pages": [
+      10,
+      11,
+      12,
+      13,
+      25,
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "It is assumed that all 24 earlier credits are coursework that counts toward the non-thesis 30 (not 701/702 research credits) and that the specialization's course mix and residency are met. The handbook does not explicitly address whether certificate GPA can substitute for the MS GPA; the answer follows from the MS GPA rule. Section 8.4 says that two further semesters below the threshold may lead to a dismissal recommendation."
+    },
+    "fact_checker": {
+     "id": "q000932",
+     "my_answer": "You are 0 coursework credits short (24 + 6 = 30), but the certificate GPA does not satisfy the MS requirement; your 2.96 cumulative GPA is below the required 3.0.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000932",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The 30-credit arithmetic (24 + 6 = 30, so zero short) is correct and supported by Sections 3.1 and 3.3-switch language.",
+      "Key point 3 and the answer's 'the certificate GPA is separate' claim are inferences the handbook does not state. Certificate GPA rules (Section 5) do not say they cannot substitute for the MS GPA.",
+      "The 'hard' label overstates the task: it is one subtraction plus a GPA threshold comparison."
+     ],
+     "verdict": "revise",
+     "fix": "Replace key point 3 with 'The cumulative graduate GPA of 2.96 is below the 3.0 non-thesis minimum.' Change the answer's last sentence to 'Your cumulative graduate GPA of 2.96 is below the 3.0 required for the non-thesis MS, and the handbook gives no exception based on certificate GPA.' Change difficulty to medium.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the reviewer's fix. I replaced the unsupported claim that 'the certificate GPA is separate' with a statement that the handbook gives no certificate-GPA exception. I merged the GPA key points into one handbook-grounded point: 2.96 is below the 3.0 non-thesis minimum. The credit arithmetic is unchanged and still correct. Difficulty is changed from hard to medium.",
+   "at": "2026-12-13T19:33:42"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:36:17",
+   "version": {
+    "id": "q000932",
+    "question": "After I failed my MS thesis defense, my committee recommended switching to the non-thesis Machine Learning track. I had 24 applicable coursework credits and then earned six new graduate coursework credits toward my Machine Learning certificate. The program confirmed both new courses count toward my MS too. My certificate GPA is 3.4, but my cumulative graduate GPA is still 2.96 and I'm on probation. How many coursework credits am I still short, and does the certificate GPA satisfy the MS GPA requirement?",
+    "answer": "You are short zero coursework credits. Your 24 earlier credits plus the six approved credits meet the 30-credit coursework requirement. The certificate GPA does not satisfy the MS GPA requirement. Your cumulative graduate GPA of 2.96 is below the 3.0 required for the non-thesis MS, and the handbook gives no exception based on certificate GPA.",
+    "key_points": [
+     "The approved coursework totals 30 credits, so there is no coursework credit shortfall.",
+     "The cumulative graduate GPA of 2.96 is below the 3.0 non-thesis minimum."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Master’s students are required to maintain a grade point\naverage (GPA) of 3.0 or above",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3",
+     "5",
+     "8"
+    ],
+    "topic": "Certificate credits and MS GPA",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "MS student switching to non-thesis"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000932",
+     "answer": "On the credit count, you are likely 0 credits short. The non-thesis option needs 30 coursework credits, and 24 + 6 = 30. You would still owe the MS Technical Paper and the colloquium requirement. You would also need at least 21 ECE residency credits, which the handbook can't confirm from your description. The certificate GPA does not satisfy the MS GPA requirement. The MS needs a minimum GPA of 3.0 in your program coursework, and your cumulative GPA of 2.96 is below that. The certificate's own 3.0 GPA is a separate requirement.",
+     "pages": [
+      10,
+      11,
+      12,
+      13,
+      25,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say explicitly that the certificate GPA is separate from the MS GPA. That is inferred from the MS GPA rule and the certificate's own 3.0 combined GPA rule. Section 3.3 says the student takes 'additional courses to accumulate 30 credits', which is consistent with counting 24 applicable credits plus 6 new ones. It is unclear whether the 24 credits were all ECE-coded or whether the residency count is met. Section 8 says probation can lead to a dismissal recommendation if GPA is not raised within two semesters. Whether double-counting courses toward a certificate and the MS is allowed is not addressed. The question says the program confirmed the courses count."
+    },
+    "fact_checker": {
+     "id": "q000932",
+     "my_answer": "You are short 0 coursework credits (24 + 6 = 30). The certificate GPA does not satisfy the MS requirement, because your 2.96 GPA is below the 3.0 MS minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000932",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question does not say whether the 30 coursework credits are ECE-numbered or meet the Machine Learning core and restricted elective requirements. The 'zero short' answer therefore depends on unstated facts, since non-thesis also requires 21 ECE residency credits and specialization requirements.",
+      "The answer's claim that the certificate GPA 'does not satisfy' the MS GPA is an inference, not an explicit handbook rule. It is acceptable only because the answer admits no exception exists."
+     ],
+     "verdict": "revise",
+     "fix": "Add that all 30 coursework credits (the 24 earlier and the six new) are ECE-numbered courses that satisfy the Machine Learning core and restricted elective requirements, so the only open issue is the GPA. Keep the two parts. Rewrite the reference answer's GPA sentence to say the handbook sets the MS GPA minimum on the graduate GPA and does not accept certificate GPA as a substitute.",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to state that all 30 coursework credits are 16:332 graduate courses meeting the Machine Learning core and restricted elective requirements. This removes the dependence on unstated residency and specialization facts. Reworded the GPA sentence so it reflects only what the handbook says: the 3.0 MS minimum applies to the MS GPA, and the handbook has no provision for sub",
+   "at": "2026-12-13T19:37:48"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:39:20",
+   "version": {
+    "id": "q000932",
+    "question": "After I failed my MS thesis defense, my committee recommended switching to the non-thesis Machine Learning track. I had 24 applicable coursework credits and then earned six new graduate coursework credits toward my Machine Learning certificate. All 30 credits are 16:332 graduate courses and satisfy the Machine Learning core and restricted elective requirements, and the program confirmed both new courses count toward my MS. My certificate GPA is 3.4, but my cumulative graduate GPA is still 2.96 and I'm on probation. How many coursework credits am I still short, and does the certificate GPA satisfy the MS GPA requirement?",
+    "answer": "You are zero credits short. Your 24 earlier credits plus the 6 approved credits make the 30 coursework credits the non-thesis option requires. The certificate GPA does not satisfy the MS GPA requirement. The non-thesis MS requires a minimum GPA of 3.0, and your 2.96 graduate GPA is below it. The handbook has no provision letting a certificate GPA substitute for the MS GPA.",
+    "key_points": [
+     "The approved coursework totals 30 credits, so there is no coursework credit shortfall.",
+     "The cumulative graduate GPA of 2.96 is below the 3.0 non-thesis minimum; the certificate GPA does not substitute."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Master’s students are required to maintain a grade point\naverage (GPA) of 3.0 or above",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3",
+     "5",
+     "8"
+    ],
+    "topic": "Certificate credits and MS GPA",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "MS student switching to non-thesis"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000932",
+     "answer": "On credits you are not short: 0. The non-thesis option requires 30 coursework credits, and you now have 24 + 6 = 30. All 30 are 16:332 courses, so they also exceed the 21 ECE residency credits required for non-thesis. They also meet the Machine Learning core and restricted elective requirements. The certificate GPA does not satisfy the MS GPA requirement. The MS requires a minimum GPA of 3.0, and falling below it triggers academic probation. Your cumulative graduate GPA of 2.96 is below 3.0, so you must raise it. The handbook says a GPA not raised within two semesters may lead to a dismissal recommendation. The certificate's separate 3.0 combined GPA requirement does not substitute for the MS GPA. You must also still complete and have approved the MS Technical Paper by three ECE graduate faculty readers.",
+     "pages": [
+      10,
+      11,
+      12,
+      13,
+      25,
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say explicitly how the GPA is computed. It does not say whether a certificate subset GPA could ever count, although the MS threshold is plainly a degree GPA. It does not say whether the original 6 thesis research credits count toward the 30 credits. I assumed they do not, since the question states 24 coursework credits. Page 13 says only 'take additional courses to accumulate 30 credits'. The policy that a student who fails the thesis defense may switch to non-thesis is stated on p13. Whether the technical paper has been completed is not stated in the question."
+    },
+    "fact_checker": {
+     "id": "q000932",
+     "my_answer": "You are 0 credits short (24 + 6 = 30 coursework credits), but your 2.96 graduate GPA is below the 3.0 MS minimum, and the certificate GPA does not substitute for it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Sec. 3.1 (p11) could be read as a GPA over the 30 coursework credits rather than a cumulative GPA. Sec. 8 (p27) requires Master's students to maintain a GPA of 3.0, and the asker states a cumulative 2.96 while on probation. Either way, the certificate GPA does not satisfy the requirement, so the answer holds."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000932",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "'24 applicable coursework credits' is vague; 'applicable' should say they are thesis-track coursework that count toward the non-thesis MS.",
+      "The question bundles two parts (credit shortfall and GPA rule), which is within the limit but the premise is heavy.",
+      "The reference answer's sentence 'The handbook has no provision letting a certificate GPA substitute' is an inference from silence; it is acceptable but could be phrased more directly.",
+      "The probation detail is a distractor not needed for the answer; harmless."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T19:39:20"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:40:16"
+  }
+ ],
+ "updated": "2026-12-13T19:40:16",
+ "reviews": {
+  "solver": {
+   "id": "q000932",
+   "answer": "On credits you are not short: 0. The non-thesis option requires 30 coursework credits, and you now have 24 + 6 = 30. All 30 are 16:332 courses, so they also exceed the 21 ECE residency credits required for non-thesis. They also meet the Machine Learning core and restricted elective requirements. The certificate GPA does not satisfy the MS GPA requirement. The MS requires a minimum GPA of 3.0, and falling below it triggers academic probation. Your cumulative graduate GPA of 2.96 is below 3.0, so you must raise it. The handbook says a GPA not raised within two semesters may lead to a dismissal recommendation. The certificate's separate 3.0 combined GPA requirement does not substitute for the MS GPA. You must also still complete and have approved the MS Technical Paper by three ECE graduate faculty readers.",
+   "pages": [
+    10,
+    11,
+    12,
+    13,
+    25,
+    27,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say explicitly how the GPA is computed. It does not say whether a certificate subset GPA could ever count, although the MS threshold is plainly a degree GPA. It does not say whether the original 6 thesis research credits count toward the 30 credits. I assumed they do not, since the question states 24 coursework credits. Page 13 says only 'take additional courses to accumulate 30 credits'. The policy that a student who fails the thesis defense may switch to non-thesis is stated on p13. Whether the technical paper has been completed is not stated in the question."
+  },
+  "fact_checker": {
+   "id": "q000932",
+   "my_answer": "You are 0 credits short (24 + 6 = 30 coursework credits), but your 2.96 graduate GPA is below the 3.0 MS minimum, and the certificate GPA does not substitute for it.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Sec. 3.1 (p11) could be read as a GPA over the 30 coursework credits rather than a cumulative GPA. Sec. 8 (p27) requires Master's students to maintain a GPA of 3.0, and the asker states a cumulative 2.96 while on probation. Either way, the certificate GPA does not satisfy the requirement, so the answer holds."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000932",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "'24 applicable coursework credits' is vague; 'applicable' should say they are thesis-track coursework that count toward the non-thesis MS.",
+    "The question bundles two parts (credit shortfall and GPA rule), which is within the limit but the premise is heavy.",
+    "The reference answer's sentence 'The handbook has no provision letting a certificate GPA substitute' is an inference from silence; it is acceptable but could be phrased more directly.",
+    "The probation detail is a distractor not needed for the answer; harmless."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Switching from MS thesis to non-thesis; credits and GPA",
+  "theme": "Whether credits suffice after switching to non-thesis and whether a certificate GPA can stand in for the MS GPA requirement.",
+  "tests": "Non-thesis MS requires 30 coursework credits and a minimum GPA of 3.0; master's students must maintain cumulative GPA of 3.0 or above. Certificate GPA (3.0 minimum for the certificate) is separate and does not substitute for the MS GPA.",
+  "skill": "count credits and apply GPA rule",
+  "text": "Switching from MS thesis to non-thesis; credits and GPA. Whether credits suffice after switching to non-thesis and whether a certificate GPA can stand in for the MS GPA requirement. Tests: Non-thesis MS requires 30 coursework credits and a minimum GPA of 3.0; master's students must maintain cumulative GPA of 3.0 or above. Certificate GPA (3.0 minimum for the certificate) is separate and does not substitute for the MS GPA. Skill: count credits and apply GPA rule."
+ },
+ "audit": {
+  "id": "q000932",
+  "my_answer": "0 credits short: 24 + 6 = 30 coursework credits, which meets the non-thesis requirement (p.11, p.13). All credits are 332, so the 21-credit residency requirement is also met. The certificate GPA does not substitute for the MS GPA requirement. The MS requires a minimum GPA of 3.0 (p.11, p.27), and 2.96 is below it. No provision lets a certificate GPA replace it.",
+  "pages": [
+   11,
+   13,
+   25,
+   27
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

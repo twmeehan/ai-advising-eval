@@ -1,0 +1,224 @@
+{
+ "question": "I’m a domestic PhD candidate with an official full-time GA appointment. This fall is a regular term in the middle of my dissertation work, and I’m planning to register only for the GA appointment and dissertation research. My labmate says one research credit is enough after qualifying. How many research credits do I need to stay full-time?",
+ "answer": "Three research credits. Your full-time GA registration supplies six of the nine credits needed for full-time status. Three research credits also satisfy the post-qualifying requirement to register for at least one research credit each semester.",
+ "key_points": [
+  "Three research credits are needed.",
+  "The full-time GA registration supplies six credits toward the nine-credit full-time load.",
+  "Post-qualifying students must register for at least one research credit each semester."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8.3",
+  "12.1",
+  "12.3"
+ ],
+ "topic": "GA and research credits",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "PhD candidate with assistantship",
+ "id": "q001158",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T23:40:51",
+ "source": {
+  "idea": {
+   "category": "Assistantship registration and dissertation research",
+   "theme": "A post-qualifying PhD student with a full-time GA appointment plans to register for only assistantship and research credits and wants to calculate the minimum research load for an ordinary full-time term.",
+   "tests": "Full-time GA appointment registration, research credits as part of the nine-credit full-time load, and the post-qualifying research registration minimum.",
+   "bank_sim": 0.8003
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A post-qualifying PhD student with a full-time GA appointment plans to register for only assistantship and research cred",
+   "at": "2026-12-13T23:40:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T23:42:27",
+   "version": {
+    "id": "q001158",
+    "question": "I’m a domestic PhD candidate with an official full-time GA appointment. This fall is a regular term in the middle of my dissertation work, and I’m planning to register only for the GA appointment and dissertation research. My labmate says one research credit is enough after qualifying. How many research credits do I need to stay full-time?",
+    "answer": "Three research credits. Your full-time GA registration supplies six of the nine credits needed for full-time status. Three research credits also satisfy the post-qualifying requirement to register for at least one research credit each semester.",
+    "key_points": [
+     "Three research credits are needed.",
+     "The full-time GA registration supplies six credits toward the nine-credit full-time load.",
+     "Post-qualifying students must register for at least one research credit each semester."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.1",
+     "12.3"
+    ],
+    "topic": "GA and research credits",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD candidate with assistantship"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q001158",
+     "answer": "Full-time status is defined as 9 credits, and a GA appointment and research credits both count toward it. A full-time GA appointment is registered as 6 credits (16:332:866), so you need 3 research credits (16:332:701/702) to reach 9. One research credit is the minimum for post-qualifying students to maintain registration, not to reach full-time status.",
+     "pages": [
+      28,
+      32,
+      29
+     ],
+     "confidence": "high",
+     "notes": "The labmate's '1 credit' reflects the minimum registration requirement for post-qualifying students (Matriculation Continued is not available to them), which differs from the 9-credit full-time definition. The only exceptions to 9 credits (final term, qualifying exam preparation) do not apply to a mid-dissertation regular term."
+    },
+    "fact_checker": {
+     "id": "q001158",
+     "my_answer": "Three research credits: the full-time GA registration counts as 6 of the 9 full-time credits, and 3 research credits also meet the post-qualifying one-research-credit minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q001158",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Answer is correct: the GA full-time registration is 6 credits (Section 12.3), the full-time load is 9 credits (Section 8.3), so 3 research credits are needed, and the post-qualifying minimum of one research credit each semester is in Section 4.1/4.5-related text (Section 12.1).",
+      "The third key point supports rebutting the labmate's claim, which is relevant rather than extra. The item is focused on one number with one reading.",
+      "Minor: the 'domestic' detail does not affect the answer, but it is harmless and realistic."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T23:42:27"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T23:46:01"
+  }
+ ],
+ "updated": "2026-12-13T23:46:01",
+ "reviews": {
+  "solver": {
+   "id": "q001158",
+   "answer": "Full-time status is defined as 9 credits, and a GA appointment and research credits both count toward it. A full-time GA appointment is registered as 6 credits (16:332:866), so you need 3 research credits (16:332:701/702) to reach 9. One research credit is the minimum for post-qualifying students to maintain registration, not to reach full-time status.",
+   "pages": [
+    28,
+    32,
+    29
+   ],
+   "confidence": "high",
+   "notes": "The labmate's '1 credit' reflects the minimum registration requirement for post-qualifying students (Matriculation Continued is not available to them), which differs from the 9-credit full-time definition. The only exceptions to 9 credits (final term, qualifying exam preparation) do not apply to a mid-dissertation regular term."
+  },
+  "fact_checker": {
+   "id": "q001158",
+   "my_answer": "Three research credits: the full-time GA registration counts as 6 of the 9 full-time credits, and 3 research credits also meet the post-qualifying one-research-credit minimum.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q001158",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Answer is correct: the GA full-time registration is 6 credits (Section 12.3), the full-time load is 9 credits (Section 8.3), so 3 research credits are needed, and the post-qualifying minimum of one research credit each semester is in Section 4.1/4.5-related text (Section 12.1).",
+    "The third key point supports rebutting the labmate's claim, which is relevant rather than extra. The item is focused on one number with one reading.",
+    "Minor: the 'domestic' detail does not affect the answer, but it is harmless and realistic."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "optional"
+ ],
+ "label": {
+  "category": "Full-time registration credits for GA PhD students",
+  "theme": "Calculating how many research credits a post-qualifying PhD student on a full-time GA needs to be full-time.",
+  "tests": "Full-time is 9 credits. Full-time TA and GA positions require registration of 6 credits per term. Post-qualifying PhD students must register for at least one research credit each semester. So 3 research credits are needed to reach 9.",
+  "skill": "count credits",
+  "text": "Full-time registration credits for GA PhD students. Calculating how many research credits a post-qualifying PhD student on a full-time GA needs to be full-time. Tests: Full-time is 9 credits. Full-time TA and GA positions require registration of 6 credits per term. Post-qualifying PhD students must register for at least one research credit each semester. So 3 research credits are needed to reach 9. Skill: count credits."
+ },
+ "audit": {
+  "id": "q001158",
+  "my_answer": "You need 3 research credits (701/702). Full-time status is 9 credits, and GA appointment codes count toward that total (p28). A full-time GA registers 6 credits (p32), leaving 3. The one-credit minimum applies to all post-qualifying students each semester (p32), but it does not make you full-time. The under-9 exceptions do not apply: you are not in your final term and not preparing for the qualifying exam. The 1-credit full-time rule for CPT does not apply to a domestic student.",
+  "pages": [
+   28,
+   29,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,309 @@
+{
+ "question": "I'm doing my MS part-time, and this spring was my first semester registered for ECE colloquium. I received credit for it. I attended twice the required number of eligible talks because my work schedule gets busier in the fall. How many more semesters of colloquium do I still need to complete?",
+ "answer": "One more semester. MS students must complete two semesters of 16:332:699, and part-time students have the same degree requirements as full-time students. Credit for 16:332:699 requires being formally enrolled and attending the minimum number of seminars. The handbook makes no provision for counting extra spring talks toward a second semester.",
+ "key_points": [
+  "One more colloquium semester is required.",
+  "Part-time MS students have the same degree requirements as full-time students (two semesters of 16:332:699).",
+  "Each semester of 16:332:699 requires formal enrollment and the minimum required attendance to earn credit."
+ ],
+ "evidence": [
+  {
+   "page": 7,
+   "quote": "Part-\ntime students, however, remain subject to the same admission and degree / program requirements as their\nfull-time counterparts.",
+   "found_pages": [
+    7
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "MS students must complete two (2) semesters of 16:332:699—Colloquium in\nElectrical and Computer Engineering.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "To secure credit for 16:332:699 (Colloquium in ECE), students must\nbe formally enrolled and attend a minimum number of seminars",
+   "found_pages": [
+    11
+   ]
+  }
+ ],
+ "sections": [
+  "2",
+  "3.2"
+ ],
+ "topic": "Part-time colloquium scheduling",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "part-time MS student",
+ "id": "q000965",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T19:30:24",
+ "source": {
+  "idea": {
+   "category": "MS colloquium and part-time scheduling",
+   "theme": "A part-time MS student enrolls in colloquium during one semester and plans to complete the entire two-semester requirement by attending extra talks that term.",
+   "tests": "Part-time students follow the same degree requirements, and colloquium completion requires formal enrollment and the required attendance over two semesters.",
+   "bank_sim": 0.8131
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A part-time MS student enrolls in colloquium during one semester and plans to complete the entire two-semester requireme",
+   "at": "2026-12-13T19:30:24"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T19:32:47",
+   "version": {
+    "id": "q000965",
+    "question": "I'm doing my MS part-time and was registered for ECE colloquium this spring. I attended twice the required number of eligible talks because my work schedule gets busier in the fall. How many more semesters of colloquium do I still need to complete?",
+    "answer": "One more semester. Part-time students have the same degree requirements, and the extra talks you attended in spring cannot replace a second semester of formal enrollment in 16:332:699 with the required attendance.",
+    "key_points": [
+     "One more colloquium semester is required.",
+     "Part-time MS students have the same degree requirements.",
+     "A second semester requires formal enrollment and the required attendance even if the student attended extra talks in the first."
+    ],
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Part-\ntime students, however, remain subject to the same admission and degree / program requirements as their\nfull-time counterparts.",
+      "found_pages": [
+       7
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "MS students must complete two (2) semesters of 16:332:699—Colloquium in\nElectrical and Computer Engineering.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "students must\nbe formally enrolled and attend a minimum number of seminars",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "2",
+     "3.2"
+    ],
+    "topic": "Part-time colloquium scheduling",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000965",
+     "answer": "One more semester. MS students need two semesters of 16:332:699. Credit comes from enrolling and meeting the minimum talk count in that semester, and the handbook has no provision for carrying extra attendance into a later semester. Part-time status does not change the requirement.",
+     "pages": [
+      11,
+      7
+     ],
+     "confidence": "medium",
+     "notes": "This assumes you met the minimum this spring and earned credit, and that this was your first 699 semester. The handbook does not explicitly say that extra talks cannot be banked. It only requires enrollment plus a minimum number of talks per enrolled semester."
+    },
+    "fact_checker": {
+     "id": "q000965",
+     "my_answer": "If this spring was the first colloquium semester and the student earned credit, one more formally enrolled semester of 16:332:699 is needed; part-time status does not change the two-semester requirement (pp. 7, 11).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "question_type is labelled \"direct\", but the item is a scenario."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The question does not say this spring was the student's first semester of 699, or that the student earned credit for it. The answer \"one more\" depends on both assumptions, and the blind solver had to state them explicitly."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the question to: \"...this spring was my first semester registered for ECE colloquium, and I received credit for it. I attended twice the required number of eligible talks...\" Change question_type to \"scenario\". The answer and key points can stay as they are."
+    },
+    "quality": {
+     "id": "q000965",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question is a personal situation requiring application of the two-semester colloquium rule, so 'direct' is the wrong label; 'scenario' fits better.",
+      "It is ambiguous whether the student earned spring colloquium credit or was only registered. The answer assumes credit was earned.",
+      "Key point 3 states that extra spring talks cannot count toward the second semester. The handbook implies this through per-semester credit rules but does not say it explicitly, so the key point goes slightly beyond the text."
+     ],
+     "verdict": "revise",
+     "fix": "Change question_type to scenario. Replace 'I was registered for ECE colloquium this spring' with 'I completed ECE colloquium this spring with credit'. Reword key point 3 to: 'Each semester of 16:332:699 requires formal enrollment and the minimum required attendance to earn credit.'",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the question to say spring was the student's first colloquium semester and that it earned credit. The 'one more' answer depends on both facts. Changed question_type from 'direct' to 'scenario'. The answer and key point 3 no longer claim the handbook explicitly forbids banking extra talks. They now say that credit requires formal enrollment plus minimum attendance and that the han",
+   "at": "2026-12-13T19:34:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:36:06",
+   "version": {
+    "id": "q000965",
+    "question": "I'm doing my MS part-time, and this spring was my first semester registered for ECE colloquium. I received credit for it. I attended twice the required number of eligible talks because my work schedule gets busier in the fall. How many more semesters of colloquium do I still need to complete?",
+    "answer": "One more semester. MS students must complete two semesters of 16:332:699, and part-time students have the same degree requirements as full-time students. Credit for 16:332:699 requires being formally enrolled and attending the minimum number of seminars. The handbook makes no provision for counting extra spring talks toward a second semester.",
+    "key_points": [
+     "One more colloquium semester is required.",
+     "Part-time MS students have the same degree requirements as full-time students (two semesters of 16:332:699).",
+     "Each semester of 16:332:699 requires formal enrollment and the minimum required attendance to earn credit."
+    ],
+    "evidence": [
+     {
+      "page": 7,
+      "quote": "Part-\ntime students, however, remain subject to the same admission and degree / program requirements as their\nfull-time counterparts.",
+      "found_pages": [
+       7
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "MS students must complete two (2) semesters of 16:332:699—Colloquium in\nElectrical and Computer Engineering.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "To secure credit for 16:332:699 (Colloquium in ECE), students must\nbe formally enrolled and attend a minimum number of seminars",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "2",
+     "3.2"
+    ],
+    "topic": "Part-time colloquium scheduling",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000965",
+     "answer": "One more semester. MS students must complete two semesters of 16:332:699 Colloquium (0 credit), and you have completed one. Attending extra talks in one semester does not substitute for a second semester; credit is earned per formally enrolled semester after meeting that semester's attendance minimum. Being part-time does not change this requirement.",
+     "pages": [
+      11
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly state that extra attendance cannot be banked, but the requirement is phrased as two semesters of enrollment, each with its own attendance minimum on Canvas. The actual attendance minimum is not stated in the handbook (it is on the Colloquium Canvas site). Part-time status is not mentioned as changing the requirement (p.7 says part-time students have the same degree requirements)."
+    },
+    "fact_checker": {
+     "id": "q000965",
+     "my_answer": "One more semester. MS students need two semesters of 16:332:699, each requiring formal enrollment and minimum attendance, and part-time students have the same requirements.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000965",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer is a short rule lookup (two required semesters of 16:332:699, with the same requirements for part-time students). It tests the part-time parity rule, but it is fairly easy and the 'busier fall' detail is a distractor.",
+      "Key point 3 restates the enrollment and attendance requirement, which the question does not ask about. This is minor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T19:36:06"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:38:25"
+  }
+ ],
+ "updated": "2026-12-13T19:38:25",
+ "reviews": {
+  "solver": {
+   "id": "q000965",
+   "answer": "One more semester. MS students must complete two semesters of 16:332:699 Colloquium (0 credit), and you have completed one. Attending extra talks in one semester does not substitute for a second semester; credit is earned per formally enrolled semester after meeting that semester's attendance minimum. Being part-time does not change this requirement.",
+   "pages": [
+    11
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly state that extra attendance cannot be banked, but the requirement is phrased as two semesters of enrollment, each with its own attendance minimum on Canvas. The actual attendance minimum is not stated in the handbook (it is on the Colloquium Canvas site). Part-time status is not mentioned as changing the requirement (p.7 says part-time students have the same degree requirements)."
+  },
+  "fact_checker": {
+   "id": "q000965",
+   "my_answer": "One more semester. MS students need two semesters of 16:332:699, each requiring formal enrollment and minimum attendance, and part-time students have the same requirements.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000965",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer is a short rule lookup (two required semesters of 16:332:699, with the same requirements for part-time students). It tests the part-time parity rule, but it is fairly easy and the 'busier fall' detail is a distractor.",
+    "Key point 3 restates the enrollment and attendance requirement, which the question does not ask about. This is minor."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "optional"
+ ],
+ "label": {
+  "category": "MS colloquium requirement",
+  "theme": "How many semesters of ECE colloquium remain for a part-time MS student after completing one.",
+  "tests": "MS students must complete two semesters of 16:332:699; part-time students have the same degree requirements as full-time; credit requires formal enrollment and minimum seminar attendance each semester; no provision for extra talks counting toward another semester.",
+  "skill": "apply a rule to a case",
+  "text": "MS colloquium requirement. How many semesters of ECE colloquium remain for a part-time MS student after completing one. Tests: MS students must complete two semesters of 16:332:699; part-time students have the same degree requirements as full-time; credit requires formal enrollment and minimum seminar attendance each semester; no provision for extra talks counting toward another semester. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000965",
+  "my_answer": "One more semester. MS students must complete two semesters of 16:332:699, and part-time students have the same degree requirements as full-time students. Credit requires formal enrollment and minimum attendance each semester. Nothing in the handbook lets extra talks count toward another semester.",
+  "pages": [
+   7,
+   11
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}
