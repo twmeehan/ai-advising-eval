@@ -1,0 +1,221 @@
+{
+ "question": "I'm auditing my thesis MS plan in Machine Learning after moving from the Rutgers BS into the combined BS/MS program. The transfer of my unused three-credit undergraduate 332:443 Machine Learning for Engineers course is already approved. Apart from that course, I have two completed ML core courses and 12 qualifying ECE residency credits. Does 332:443 fill my third core slot, and how many more residency credits do I need?",
+ "answer": "Yes, 332:443 fills your third Machine Learning core slot. You still need three ECE residency credits because the thesis option requires 15 credits from Rutgers ECE graduate courses numbered 16:332:5xx or 16:332:6xx, leaving the transferred undergraduate course outside the residency tally.",
+ "key_points": [
+  "The approved transfer of 332:443 satisfies the third Machine Learning core slot.",
+  "Undergraduate 332:443 adds zero ECE residency credits even after transfer.",
+  "With 12 of the required 15 residency credits, the student needs three more."
+ ],
+ "evidence": [
+  {
+   "page": 37,
+   "quote": "Students pursuing the MS degree with a specialization in Machine Learning are required to take at least 3\nCore courses and 3 Restricted Elective courses from the subsequent lists.",
+   "found_pages": [
+    37
+   ]
+  },
+  {
+   "page": 37,
+   "quote": "CORE COURSES\n• 332:443 Machine Learning for Engineers (or its corresponding cross-listed course)",
+   "found_pages": [
+    37
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Thesis Option: Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "They are also allowed to\ntransfer up to 12 undergraduate credits from Rutgers if they were not applied to the undergraduate\ndegree, including the residency requirement.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "7",
+  "Appendix B.3"
+ ],
+ "topic": "Undergraduate ML core transfer",
+ "question_type": "numeric",
+ "difficulty": "hard",
+ "persona": "BS/MS Machine Learning thesis student",
+ "id": "q000662",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:02",
+ "source": {
+  "idea": {
+   "category": "BS/MS Machine Learning core and undergraduate residency treatment",
+   "theme": "Auditing an approved transfer of unused undergraduate 332:443 to determine how it affects both the Machine Learning core and the graduate ECE residency tally.",
+   "tests": "The Machine Learning MS core list explicitly includes 332:443. ECE residency is limited to qualifying Rutgers ECE graduate courses numbered 16:332:5xx or 16:332:6xx. BS/MS transfer rules separately govern unused undergraduate coursework.",
+   "bank_sim": 0.7904
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Auditing an approved transfer of unused undergraduate 332:443 to determine how it affects both the Machine Learning core",
+   "at": "2026-12-13T18:31:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000662",
+    "question": "I'm auditing my thesis MS plan in Machine Learning after moving from the Rutgers BS into the combined BS/MS program. The transfer of my unused three-credit undergraduate 332:443 Machine Learning for Engineers course is already approved. Apart from that course, I have two completed ML core courses and 12 qualifying ECE residency credits. Does 332:443 fill my third core slot, and how many more residency credits do I need?",
+    "answer": "Yes, 332:443 fills your third Machine Learning core slot. You still need three ECE residency credits because the thesis option requires 15 credits from Rutgers ECE graduate courses numbered 16:332:5xx or 16:332:6xx, leaving the transferred undergraduate course outside the residency tally.",
+    "key_points": [
+     "The approved transfer of 332:443 satisfies the third Machine Learning core slot.",
+     "Undergraduate 332:443 adds zero ECE residency credits even after transfer.",
+     "With 12 of the required 15 residency credits, the student needs three more."
+    ],
+    "evidence": [
+     {
+      "page": 37,
+      "quote": "Students pursuing the MS degree with a specialization in Machine Learning are required to take at least 3\nCore courses and 3 Restricted Elective courses from the subsequent lists.",
+      "found_pages": [
+       37
+      ]
+     },
+     {
+      "page": 37,
+      "quote": "CORE COURSES\n• 332:443 Machine Learning for Engineers (or its corresponding cross-listed course)",
+      "found_pages": [
+       37
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Thesis Option: Students must accumulate at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "They are also allowed to\ntransfer up to 12 undergraduate credits from Rutgers if they were not applied to the undergraduate\ndegree, including the residency requirement.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "7",
+     "Appendix B.3"
+    ],
+    "topic": "Undergraduate ML core transfer",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "BS/MS Machine Learning thesis student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000662",
+     "answer": "Yes, 332:443 is on the Machine Learning core list, so with your two completed core courses it fills the third core slot. It does not help with residency, though. Residency credits must come from graduate 16:332:5xx or 6xx courses, and 332:443 is an undergraduate course. The thesis option needs 15 ECE residency credits, so you still need 3 more (3 credits beyond your 12). Thesis credits 701/702 don't count toward residency.",
+     "pages": [
+      37,
+      12,
+      14,
+      26,
+      57
+     ],
+     "confidence": "high",
+     "notes": "Appendix B lists 332:443 'or its corresponding cross-listed course'. The handbook does not state outright that transferred undergraduate credits can't count as residency, but the residency definition (5xx/6xx graduate courses) excludes it. Also note that you still need the 3 restricted electives."
+    },
+    "fact_checker": {
+     "id": "q000662",
+     "my_answer": "332:443 is on the ML core list, so it fills the third core slot. Whether it adds residency credit is unclear because the handbook conflicts: Section 3.2 limits residency to 16:332:5xx/6xx, but Appendix B.3 marks all 332 courses, including 332:443, as counting toward residency.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer states flatly that the transferred undergraduate 332:443 adds zero residency credits. Section 3.2 (p.12) does define residency as 16:332:5xx/6xx courses. However, Appendix B.3 (p.37) says the bolded courses, i.e. all 332-coded ones including 332:443, 'count towards the ECE residency requirement'."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is internally inconsistent on whether 332:443 counts toward ECE residency (p.12 vs. p.37). The 'three more credits' answer therefore hinges on conflicting text and cannot be settled from the handbook alone."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000662",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Whether a transferred undergraduate course fills a core slot is inferred from the core lists and Appendix F.2 rather than stated directly. This is reasonable.",
+      "The item tests the residency-counting trap well: 332:443 is undergraduate and adds zero residency credits.",
+      "The two parts (core slot and residency count) are closely related."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The answer states flatly that the transferred undergraduate 332:443 adds zero residency credits. Section 3.2 (p.12) does define residency as 16:332:5xx/6xx courses. However, Appendix B.3 (p.37) says the bolded courses, i.e. all 332-coded ones including 332:443, 'count towards the ECE residency requirement'.\"]",
+   "at": "2026-12-13T18:34:10"
+  }
+ ],
+ "updated": "2026-12-13T18:34:10",
+ "reviews": {
+  "solver": {
+   "id": "q000662",
+   "answer": "Yes, 332:443 is on the Machine Learning core list, so with your two completed core courses it fills the third core slot. It does not help with residency, though. Residency credits must come from graduate 16:332:5xx or 6xx courses, and 332:443 is an undergraduate course. The thesis option needs 15 ECE residency credits, so you still need 3 more (3 credits beyond your 12). Thesis credits 701/702 don't count toward residency.",
+   "pages": [
+    37,
+    12,
+    14,
+    26,
+    57
+   ],
+   "confidence": "high",
+   "notes": "Appendix B lists 332:443 'or its corresponding cross-listed course'. The handbook does not state outright that transferred undergraduate credits can't count as residency, but the residency definition (5xx/6xx graduate courses) excludes it. Also note that you still need the 3 restricted electives."
+  },
+  "fact_checker": {
+   "id": "q000662",
+   "my_answer": "332:443 is on the ML core list, so it fills the third core slot. Whether it adds residency credit is unclear because the handbook conflicts: Section 3.2 limits residency to 16:332:5xx/6xx, but Appendix B.3 marks all 332 courses, including 332:443, as counting toward residency.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [
+    "The answer states flatly that the transferred undergraduate 332:443 adds zero residency credits. Section 3.2 (p.12) does define residency as 16:332:5xx/6xx courses. However, Appendix B.3 (p.37) says the bolded courses, i.e. all 332-coded ones including 332:443, 'count towards the ECE residency requirement'."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The handbook is internally inconsistent on whether 332:443 counts toward ECE residency (p.12 vs. p.37). The 'three more credits' answer therefore hinges on conflicting text and cannot be settled from the handbook alone."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000662",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Whether a transferred undergraduate course fills a core slot is inferred from the core lists and Appendix F.2 rather than stated directly. This is reasonable.",
+    "The item tests the residency-counting trap well: 332:443 is undergraduate and adds zero residency credits.",
+    "The two parts (core slot and residency count) are closely related."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "hard"
+  }
+ }
+}

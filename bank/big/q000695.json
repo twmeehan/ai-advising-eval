@@ -1,0 +1,203 @@
+{
+ "question": "I’m an ECE MS student with two C+ grades and no Fs in my for-credit courses. I just got a U in a course I took with the N prefix. My GPA is above 3.0 and I have no Incompletes. Does the U count as an F or as my third grade of C+ or below for automatic probation?",
+ "answer": "The handbook does not specify that a U triggers either automatic probation rule. It identifies U as the unsatisfactory grade for a not-for-credit course and gives no rule equating it with an F or a grade of C+ or below.",
+ "key_points": [
+  "U is the unsatisfactory grade for an N-prefix course.",
+  "The handbook does not specify that U counts as an F for automatic probation.",
+  "The handbook does not specify that U counts toward the MS threshold of three grades of C+ or below."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 33,
+   "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+   "found_pages": [
+    33
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "• Earning 1 F in any course.\n• Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4",
+  "12.6"
+ ],
+ "topic": "Unsatisfactory grades and probation",
+ "question_type": "scenario",
+ "difficulty": "hard",
+ "persona": "MS student",
+ "id": "q000695",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:09",
+ "source": {
+  "idea": {
+   "category": "Unsatisfactory not-for-credit grade and academic standing",
+   "theme": "Whether the handbook specifies that a U earned in an N-prefix course counts as an F or as a C+ or lower grade for automatic probation.",
+   "tests": "N-prefix courses receive S or U grades. The probation policy lists F and accumulated grades of C+ or lower, and the handbook gives no equivalence for U.",
+   "bank_sim": 0.7436
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether the handbook specifies that a U earned in an N-prefix course counts as an F or as a C+ or lower grade for automa",
+   "at": "2026-12-13T18:46:09"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T18:47:37",
+   "version": {
+    "id": "q000695",
+    "question": "I’m an ECE MS student with two C+ grades and no Fs in my for-credit courses. I just got a U in a course I took with the N prefix. My GPA is above 3.0 and I have no Incompletes. Does the U count as an F or as my third grade of C+ or below for automatic probation?",
+    "answer": "The handbook does not specify that a U triggers either automatic probation rule. It identifies U as the unsatisfactory grade for a not-for-credit course and gives no rule equating it with an F or a grade of C+ or below.",
+    "key_points": [
+     "U is the unsatisfactory grade for an N-prefix course.",
+     "The handbook does not specify that U counts as an F for automatic probation.",
+     "The handbook does not specify that U counts toward the MS threshold of three grades of C+ or below."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Earning 1 F in any course.\n• Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "12.6"
+    ],
+    "topic": "Unsatisfactory grades and probation",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000695",
+     "answer": "No. On the handbook's wording, a U from an N-prefix course does not count as an F or as a grade of C+ or below. The N prefix means the course is taken not for credit, with an S or U grade (p.32-33). The probation triggers (an F, 3 grades of C+ or below for MS students, GPA under 3.0, 3 Incompletes) are all written in terms of F, C+ or below, and GPA (p.27, 29). With two C+ grades you are one C+ or below away from automatic probation, but the U does not move you to three.",
+     "pages": [
+      27,
+      29,
+      32,
+      33
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says outright that a U is excluded from the F and C+ counts. This answer is an inference from the grade definitions and the trigger wording. Section 8 says an MS student may count no more than three C/C+ grades, while 8.4 says three grades of C+ or below trigger probation; the two overlap awkwardly. Section 8's wording ('exceed these limits by receiving grades of C+ or below') also makes the exact threshold unclear. A U does not count under either reading.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q000695",
+     "my_answer": "The automatic-probation triggers name only an F or a grade of C+ or below, and the handbook never says how an N-prefix U is treated; on a plain reading the U is neither, but the handbook does not say so.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Two readings are defensible. The reference says the handbook is silent. The solver reads the triggers literally ('Earning 1 F'; 'Accumulating 3 grades of C+ or below', p.29) and answers 'No'. A grader could fairly accept either, so the item is ambiguous.",
+      "The question's premise ('my third grade of C+ or below' triggers automatic probation) conflicts with Section 8 (p.27). Section 8 allows 'no more than three grades of C or C+' and puts students on probation only when they 'exceed these limits'. Section 8.4 (p.29) instead triggers probation at 3 grades of C+ or below.",
+      "So the item depends on silent handbook text and on inconsistent handbook text."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000695",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Answer is 'the handbook does not specify,' so the item works as an unanswerable test embedded in a scenario. That is acceptable, but key points 2 and 3 overlap heavily.",
+      "No office is named, which is acceptable here because the handbook points to no office for this question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"Two readings are defensible. The reference says the handbook is silent. The solver reads the triggers literally ('Earning 1 F'; 'Accumulating 3 grades of C+ or below', p.29) and answers 'No'. A grader could fairly accept either, so the item is ambiguous.\", \"The question's premise ('my third grade of C+ or below' triggers automatic probation) conflicts with Section 8 (p.27). Section 8 allows 'no ",
+   "at": "2026-12-13T18:47:37"
+  }
+ ],
+ "updated": "2026-12-13T18:47:37",
+ "reviews": {
+  "solver": {
+   "id": "q000695",
+   "answer": "No. On the handbook's wording, a U from an N-prefix course does not count as an F or as a grade of C+ or below. The N prefix means the course is taken not for credit, with an S or U grade (p.32-33). The probation triggers (an F, 3 grades of C+ or below for MS students, GPA under 3.0, 3 Incompletes) are all written in terms of F, C+ or below, and GPA (p.27, 29). With two C+ grades you are one C+ or below away from automatic probation, but the U does not move you to three.",
+   "pages": [
+    27,
+    29,
+    32,
+    33
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never says outright that a U is excluded from the F and C+ counts. This answer is an inference from the grade definitions and the trigger wording. Section 8 says an MS student may count no more than three C/C+ grades, while 8.4 says three grades of C+ or below trigger probation; the two overlap awkwardly. Section 8's wording ('exceed these limits by receiving grades of C+ or below') also makes the exact threshold unclear. A U does not count under either reading.",
+   "pages_note": ""
+  },
+  "fact_checker": {
+   "id": "q000695",
+   "my_answer": "The automatic-probation triggers name only an F or a grade of C+ or below, and the handbook never says how an N-prefix U is treated; on a plain reading the U is neither, but the handbook does not say so.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Two readings are defensible. The reference says the handbook is silent. The solver reads the triggers literally ('Earning 1 F'; 'Accumulating 3 grades of C+ or below', p.29) and answers 'No'. A grader could fairly accept either, so the item is ambiguous.",
+    "The question's premise ('my third grade of C+ or below' triggers automatic probation) conflicts with Section 8 (p.27). Section 8 allows 'no more than three grades of C or C+' and puts students on probation only when they 'exceed these limits'. Section 8.4 (p.29) instead triggers probation at 3 grades of C+ or below.",
+    "So the item depends on silent handbook text and on inconsistent handbook text."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000695",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Answer is 'the handbook does not specify,' so the item works as an unanswerable test embedded in a scenario. That is acceptable, but key points 2 and 3 overlap heavily.",
+    "No office is named, which is acceptable here because the handbook points to no office for this question."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "hard"
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "question": "I'm in the combined BS/MS program and choosing the thesis option. My plan after officially starting the MS is one three-credit graduate lecture course and six credits of Research in ECE for my thesis. Does that meet the nine-credit post-transition minimum, or how many more coursework credits do I need after I transition?",
+ "answer": "No. You need six more graduate coursework credits after transitioning to the MS program. Your lecture course supplies three of the nine required graduate course credits, and the six thesis research credits count toward the separate research requirement.",
+ "key_points": [
+  "The post-transition minimum is nine graduate coursework credits.",
+  "The six thesis research credits do not count toward that minimum.",
+  "The student needs six additional graduate coursework credits after transitioning."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "o Thesis option: 24 credits of coursework, 6 credits of Research in ECE, plus the master’s thesis.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "Additionally, students must complete at least nine (9) graduate course credits after\ntransitioning to the MS program.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (Special Provisions for BS/MS Combined Program)"
+ ],
+ "topic": "BS/MS post-transition credits",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "thesis-track BS/MS student",
+ "id": "q000776",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "BS/MS pre-transition credits and thesis research",
+   "theme": "A thesis-track BS/MS student plans to meet the post-transition minimum with one three-credit graduate course and six thesis research credits.",
+   "tests": "The post-transition minimum is expressed in graduate course credits. The thesis option distinguishes coursework from Research in ECE.",
+   "bank_sim": 0.815
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis-track BS/MS student plans to meet the post-transition minimum with one three-credit graduate course and six the",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T18:53:42",
+   "version": {
+    "id": "q000776",
+    "question": "I'm in the combined BS/MS program and choosing the thesis option. My plan after officially starting the MS is one three-credit graduate lecture course and six credits of Research in ECE for my thesis. Does that meet the nine-credit post-transition minimum, or how many more coursework credits do I need after I transition?",
+    "answer": "No. You need six more graduate coursework credits after transitioning to the MS program. Your lecture course supplies three of the nine required graduate course credits, and the six thesis research credits count toward the separate research requirement.",
+    "key_points": [
+     "The post-transition minimum is nine graduate coursework credits.",
+     "The six thesis research credits do not count toward that minimum.",
+     "The student needs six additional graduate coursework credits after transitioning."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "o Thesis option: 24 credits of coursework, 6 credits of Research in ECE, plus the master’s thesis.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "Additionally, students must complete at least nine (9) graduate course credits after\ntransitioning to the MS program.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (Special Provisions for BS/MS Combined Program)"
+    ],
+    "topic": "BS/MS post-transition credits",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "thesis-track BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000776",
+     "answer": "Probably yes, but the handbook is not explicit. The requirement is at least nine graduate course credits after you officially transition to the MS. Your plan is 3 credits of a graduate lecture course plus 6 credits of thesis research, for 9 graduate credits in total. If research credits count as 'graduate course credits', you meet the minimum. If only lecture coursework counts, you would need 6 more coursework credits after transition. Confirm with the Graduate Program Office.",
+     "pages": [
+      13,
+      10,
+      28
+     ],
+     "confidence": "low",
+     "notes": "Section 3.4 (BS/MS) says 'at least nine (9) graduate course credits after transitioning'. It does not say whether research credits (332:701/702) count. Elsewhere the handbook separates 'coursework' (24 credits) from 'research' (6 credits) for the thesis option, and full-time load explicitly includes research codes. The wording is ambiguous."
+    },
+    "fact_checker": {
+     "id": "q000776",
+     "my_answer": "The handbook does not say whether thesis research credits (16:332:701/702) count toward the requirement of 'at least nine (9) graduate course credits after transitioning', so the answer cannot be determined from the handbook.",
+     "solver_agreement": "disagree",
+     "unsupported_or_wrong": [
+      "The reference says the six thesis research credits do not count toward the nine-credit post-transition minimum. The handbook does not say this. p.13 says 'at least nine (9) graduate course credits after transitioning', and the very next sentence frames that rule around the 30 MS credits ('they cannot complete all 30 MS credits prior to earning their BS degree'). For the thesis option, those 30 credits include the 6 research credits. That supports reading the nine credits as any MS credits, research included."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is ambiguous on this point. p.10/p.13 separate 'coursework' from 'Research in ECE', and p.28 lists 'graduate courses' separately from 'graduate research (codes 332:701 and 332:702)'. Both of these support the reference. The p.13 sentence about the 30 MS credits supports the solver. Both readings are defensible, and the handbook never defines 'graduate course credits'."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000776",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The arithmetic is simple (9 minus 3 gives 6), so the item is modest in difficulty, but it correctly tests the rule that thesis research credits do not count toward the post-transition minimum."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference says the six thesis research credits do not count toward the nine-credit post-transition minimum. The handbook does not say this. p.13 says 'at least nine (9) graduate course credits after transitioning', and the very next sentence frames that rule around the 30 MS credits ('they cannot complete all 30 MS credits prior to earning their BS degree'). For the thesis option, those 30 c",
+   "at": "2026-12-13T18:53:42"
+  }
+ ],
+ "updated": "2026-12-13T18:53:42",
+ "reviews": {
+  "solver": {
+   "id": "q000776",
+   "answer": "Probably yes, but the handbook is not explicit. The requirement is at least nine graduate course credits after you officially transition to the MS. Your plan is 3 credits of a graduate lecture course plus 6 credits of thesis research, for 9 graduate credits in total. If research credits count as 'graduate course credits', you meet the minimum. If only lecture coursework counts, you would need 6 more coursework credits after transition. Confirm with the Graduate Program Office.",
+   "pages": [
+    13,
+    10,
+    28
+   ],
+   "confidence": "low",
+   "notes": "Section 3.4 (BS/MS) says 'at least nine (9) graduate course credits after transitioning'. It does not say whether research credits (332:701/702) count. Elsewhere the handbook separates 'coursework' (24 credits) from 'research' (6 credits) for the thesis option, and full-time load explicitly includes research codes. The wording is ambiguous."
+  },
+  "fact_checker": {
+   "id": "q000776",
+   "my_answer": "The handbook does not say whether thesis research credits (16:332:701/702) count toward the requirement of 'at least nine (9) graduate course credits after transitioning', so the answer cannot be determined from the handbook.",
+   "solver_agreement": "disagree",
+   "unsupported_or_wrong": [
+    "The reference says the six thesis research credits do not count toward the nine-credit post-transition minimum. The handbook does not say this. p.13 says 'at least nine (9) graduate course credits after transitioning', and the very next sentence frames that rule around the 30 MS credits ('they cannot complete all 30 MS credits prior to earning their BS degree'). For the thesis option, those 30 credits include the 6 research credits. That supports reading the nine credits as any MS credits, research included."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The handbook is ambiguous on this point. p.10/p.13 separate 'coursework' from 'Research in ECE', and p.28 lists 'graduate courses' separately from 'graduate research (codes 332:701 and 332:702)'. Both of these support the reference. The p.13 sentence about the 30 MS credits supports the solver. Both readings are defensible, and the handbook never defines 'graduate course credits'."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000776",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The arithmetic is simple (9 minus 3 gives 6), so the item is modest in difficulty, but it correctly tests the rule that thesis research credits do not count toward the post-transition minimum."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

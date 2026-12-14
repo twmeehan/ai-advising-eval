@@ -1,0 +1,269 @@
+{
+ "question": "Our industry partner offered a conference room at its office off campus for my PhD proposal defense. I'd present there with my whole committee in the room, and an invited SGS faculty member would watch on Zoom from Rutgers. Can we use the company office as the main venue?",
+ "answer": "No. A proposal defense that uses Zoom must have its main event at Rutgers University. The off-campus company office therefore cannot be the main venue, even with your whole committee physically present there.",
+ "key_points": [
+  "The main event of a Zoom-enabled proposal defense must take place at Rutgers University.",
+  "The off-campus company office cannot serve as the main venue, even with committee members physically present."
+ ],
+ "evidence": [
+  {
+   "page": 23,
+   "quote": "virtual platforms like Zoom are allowed for the proposal defense, as long\nas the main event takes place at Rutgers University.",
+   "found_pages": [
+    23
+   ]
+  }
+ ],
+ "sections": [
+  "4.3"
+ ],
+ "topic": "Proposal defense venue",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "PhD candidate scheduling a proposal defense",
+ "id": "q000683",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:05",
+ "source": {
+  "idea": {
+   "category": "PhD proposal defense venue",
+   "theme": "A research group planning to hold the main proposal defense at an industry partner's office with the full committee physically present there.",
+   "tests": "The proposal defense rules require the main event to take place at Rutgers and separately govern physical and virtual committee attendance.",
+   "bank_sim": 0.8226
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A research group planning to hold the main proposal defense at an industry partner's office with the full committee phys",
+   "at": "2026-12-13T18:31:05"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000683",
+    "question": "Our industry partner offered a conference room at its office off campus for my PhD proposal defense. I’d present there with my whole committee in the room, and an invited SGS faculty member would watch on Zoom from Rutgers. Can we use the company office as the main venue?",
+    "answer": "No. For a proposal defense using Zoom, the main event must take place at Rutgers University. Having the full committee physically present at the company office satisfies the physical attendance requirement alone.",
+    "key_points": [
+     "The proposed company office cannot serve as the main venue for this hybrid defense.",
+     "For a proposal defense using Zoom, the main event must take place at Rutgers University.",
+     "Physical committee attendance is a separate requirement."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "virtual platforms like Zoom are allowed for the proposal defense, as long\nas the main event takes place at Rutgers University.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "a majority of the committee members\nmust be physically present, with a maximum of two members participating virtually.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.3"
+    ],
+    "topic": "Proposal defense venue",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD candidate scheduling a proposal defense"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000683",
+     "answer": "No. Zoom is allowed for the proposal defense only if the main event takes place at Rutgers University. A company conference room off campus does not meet that condition. A majority of the committee must also be physically present, with at most two members virtual. An invited SGS faculty member joining by Zoom is fine, but the physical venue should be at Rutgers.",
+     "pages": [
+      23
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether the Graduate Program Office can grant an exception for an off-campus venue. It simply states the Rutgers requirement. Ask the Graduate Program Office if an exception is important."
+    },
+    "fact_checker": {
+     "id": "q000683",
+     "my_answer": "No. Because Zoom will be used, the handbook requires the main event to take place at Rutgers University, so an off-campus company office cannot be the main venue, even though the whole committee would be in the room.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The last sentence, 'Having the full committee physically present at the company office satisfies the physical attendance requirement alone,' is ambiguous. It can be read as 'this alone is sufficient', which is the opposite of the intended meaning. Page 23 treats the majority-physically-present rule and the main-event-at-Rutgers condition as two separate requirements, and both must be met.",
+      "Key point 3, 'Physical committee attendance is a separate requirement,' is too vague to grade against."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the last sentence of the answer with: 'Having your whole committee in the room meets the rule that a majority of members be physically present (at most two virtual), but it does not remove the requirement that the main event be held at Rutgers.' Replace key point 3 with: 'Meeting the physical-presence rule for the committee does not waive the requirement that the main event be at Rutgers.'"
+    },
+    "quality": {
+     "id": "q000683",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer's second sentence ('Having the full committee physically present... satisfies the physical attendance requirement alone') is muddled and does not directly answer the venue question.",
+      "The key point 'Physical committee attendance is a separate requirement' is vague and goes beyond what the question asks.",
+      "The question is a scenario applying the Zoom/main-venue rule to a specific situation, not a plain lookup, so 'direct' is the wrong label."
+     ],
+     "verdict": "revise",
+     "fix": "Change question_type to 'scenario'. Replace the answer with: 'No. A proposal defense that uses Zoom must have its main event at Rutgers University, so the off-campus company office cannot be the main venue, even with the committee physically present.' Replace key_points with: (1) The main event of a Zoom-enabled proposal defense must take place at Rutgers University. (2) The off-campus company office cannot serve as the main venue, even with committee members physically present. Remove the 'Physical committee attendance is a separate requirement' key point.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Rewrote the answer to remove the ambiguous 'satisfies the physical attendance requirement alone' sentence, as both reviewers asked. The answer now states plainly that a Zoom-enabled proposal defense must have its main event at Rutgers, and that a physically present committee does not change this. Replaced the vague key point 3 with the quality reviewer's two-point set. Dropped the physica",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000683",
+    "question": "Our industry partner offered a conference room at its office off campus for my PhD proposal defense. I'd present there with my whole committee in the room, and an invited SGS faculty member would watch on Zoom from Rutgers. Can we use the company office as the main venue?",
+    "answer": "No. A proposal defense that uses Zoom must have its main event at Rutgers University. The off-campus company office therefore cannot be the main venue, even with your whole committee physically present there.",
+    "key_points": [
+     "The main event of a Zoom-enabled proposal defense must take place at Rutgers University.",
+     "The off-campus company office cannot serve as the main venue, even with committee members physically present."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "virtual platforms like Zoom are allowed for the proposal defense, as long\nas the main event takes place at Rutgers University.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.3"
+    ],
+    "topic": "Proposal defense venue",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "PhD candidate scheduling a proposal defense"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000683",
+     "answer": "No. Zoom is allowed for the proposal defense only if the main event takes place at Rutgers University. A company office off campus does not meet that condition, even with the whole committee in the room. Keep the main venue on a Rutgers campus. At most two committee members may join virtually, and a majority must be physically present. Having the invited SGS faculty member watch on Zoom is fine.",
+     "pages": [
+      23
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'the main event takes place at Rutgers University' without defining 'at Rutgers' (e.g., whether a Rutgers-affiliated off-campus site counts). An invited SGS faculty member is an attendee, not a committee member, so the two-virtual-member cap does not apply to them."
+    },
+    "fact_checker": {
+     "id": "q000683",
+     "my_answer": "No. Zoom is allowed for a proposal defense only if the main event takes place at Rutgers University, so an off-campus company office cannot be the main venue.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Nothing material. The handbook (p.23) ties the at-Rutgers condition to the use of virtual platforms, and this scenario uses Zoom, so the condition applies. The committee-presence rules (majority physically present, at most two virtual) are satisfied here, so they need not be mentioned."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000683",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Tests one clear rule: Zoom is allowed only if the main event is at Rutgers.",
+      "Easy difficulty is accurate for a single-rule lookup applied to a scenario."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:36:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000683",
+   "answer": "No. Zoom is allowed for the proposal defense only if the main event takes place at Rutgers University. A company office off campus does not meet that condition, even with the whole committee in the room. Keep the main venue on a Rutgers campus. At most two committee members may join virtually, and a majority must be physically present. Having the invited SGS faculty member watch on Zoom is fine.",
+   "pages": [
+    23
+   ],
+   "confidence": "high",
+   "notes": "The handbook says 'the main event takes place at Rutgers University' without defining 'at Rutgers' (e.g., whether a Rutgers-affiliated off-campus site counts). An invited SGS faculty member is an attendee, not a committee member, so the two-virtual-member cap does not apply to them."
+  },
+  "fact_checker": {
+   "id": "q000683",
+   "my_answer": "No. Zoom is allowed for a proposal defense only if the main event takes place at Rutgers University, so an off-campus company office cannot be the main venue.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Nothing material. The handbook (p.23) ties the at-Rutgers condition to the use of virtual platforms, and this scenario uses Zoom, so the condition applies. The committee-presence rules (majority physically present, at most two virtual) are satisfied here, so they need not be mentioned."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000683",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Tests one clear rule: Zoom is allowed only if the main event is at Rutgers.",
+    "Easy difficulty is accurate for a single-rule lookup applied to a scenario."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD proposal defense format and venue",
+  "theme": "Whether a proposal defense can be held mainly at an off-campus industry site with Zoom participants.",
+  "tests": "Virtual platforms like Zoom are allowed for the proposal defense only if the main event takes place at Rutgers University.",
+  "skill": "apply a rule to a case",
+  "text": "PhD proposal defense format and venue. Whether a proposal defense can be held mainly at an off-campus industry site with Zoom participants. Tests: Virtual platforms like Zoom are allowed for the proposal defense only if the main event takes place at Rutgers University. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000683",
+  "my_answer": "No. Zoom is allowed for a proposal defense only if the main event takes place at Rutgers University. Because Zoom is being used here (for the SGS faculty observer), an off-campus company office cannot be the main venue, even with the whole committee physically present.",
+  "pages": [
+   23
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

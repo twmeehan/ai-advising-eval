@@ -1,0 +1,181 @@
+{
+ "question": "I'm helping a BS/MS student review her transfer list. She earned an A in a relevant 400-level lecture as a senior. It filled no named BS course requirement, but it was used to meet her undergraduate residency requirement. Can we include those credits in her MS transfer request?",
+ "answer": "No. Credits used to meet undergraduate residency are treated as used toward the BS degree and are ineligible for BS/MS transfer.",
+ "key_points": [
+  "Using the course for undergraduate residency makes its credits ineligible for BS/MS transfer."
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "The eligible undergraduate credits\nare those that have not been used towards their undergraduate degree (including for the residency\nrequirement) and must appear as “unused” credits within the Degree Navigator.",
+   "found_pages": [
+    14
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (Special Provisions for BS/MS Combined Program)"
+ ],
+ "topic": "Undergraduate residency and transfer",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "faculty advisor to a BS/MS student",
+ "id": "q000765",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:26",
+ "source": {
+  "idea": {
+   "category": "BS/MS transfer and undergraduate residency",
+   "theme": "A BS/MS student wants to transfer a senior lecture course that did not satisfy a named BS course requirement but was used to meet undergraduate residency.",
+   "tests": "Courses applied to the BS residency requirement are treated as used toward the undergraduate degree for transfer purposes.",
+   "bank_sim": 0.8043
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A BS/MS student wants to transfer a senior lecture course that did not satisfy a named BS course requirement but was use",
+   "at": "2026-12-13T18:51:26"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:53:13",
+   "version": {
+    "id": "q000765",
+    "question": "I'm helping a BS/MS student review her transfer list. She earned an A in a relevant 400-level lecture as a senior. It filled no named BS course requirement, but it was used to meet her undergraduate residency requirement. Can we include those credits in her MS transfer request?",
+    "answer": "No. Credits used to meet undergraduate residency are treated as used toward the BS degree and are ineligible for BS/MS transfer.",
+    "key_points": [
+     "Using the course for undergraduate residency makes its credits ineligible for BS/MS transfer."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "The eligible undergraduate credits\nare those that have not been used towards their undergraduate degree (including for the residency\nrequirement) and must appear as “unused” credits within the Degree Navigator.",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (Special Provisions for BS/MS Combined Program)"
+    ],
+    "topic": "Undergraduate residency and transfer",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "faculty advisor to a BS/MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000765",
+     "answer": "No. For BS/MS students, only undergraduate credits not applied to the undergraduate degree can be used toward the MS, and the handbook explicitly says this includes the residency requirement. Credits used to meet her residency requirement count as used, so they should not show as \"unused\" in Degree Navigator and cannot go in the transfer request. The A grade and the 400-level, lecture-based, ECE-relevant nature of the course don't change this.",
+     "pages": [
+      14,
+      26,
+      57
+     ],
+     "confidence": "high",
+     "notes": "The A grade and 400-level status would normally make the course eligible, but the residency use disqualifies it. Even for eligible credits, the handbook caps undergraduate transfer at 12 credits. Her Degree Navigator screenshot should confirm which credits are unused."
+    },
+    "fact_checker": {
+     "id": "q000765",
+     "my_answer": "No. Undergraduate credits used for the residency requirement count as applied to the undergraduate degree, so they cannot be transferred (pp.14, 26).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000765",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Single-rule scenario that is correct but fairly easy. It is useful for checking the BS/MS eligibility rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:53:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:54:21"
+  }
+ ],
+ "updated": "2026-12-13T18:54:21",
+ "reviews": {
+  "solver": {
+   "id": "q000765",
+   "answer": "No. For BS/MS students, only undergraduate credits not applied to the undergraduate degree can be used toward the MS, and the handbook explicitly says this includes the residency requirement. Credits used to meet her residency requirement count as used, so they should not show as \"unused\" in Degree Navigator and cannot go in the transfer request. The A grade and the 400-level, lecture-based, ECE-relevant nature of the course don't change this.",
+   "pages": [
+    14,
+    26,
+    57
+   ],
+   "confidence": "high",
+   "notes": "The A grade and 400-level status would normally make the course eligible, but the residency use disqualifies it. Even for eligible credits, the handbook caps undergraduate transfer at 12 credits. Her Degree Navigator screenshot should confirm which credits are unused."
+  },
+  "fact_checker": {
+   "id": "q000765",
+   "my_answer": "No. Undergraduate credits used for the residency requirement count as applied to the undergraduate degree, so they cannot be transferred (pp.14, 26).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000765",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Single-rule scenario that is correct but fairly easy. It is useful for checking the BS/MS eligibility rule."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS transferable undergraduate credits",
+  "theme": "Whether credits used for undergraduate residency can be transferred to the MS.",
+  "tests": "Eligible BS/MS transfer credits must be unused toward the undergraduate degree, including the residency requirement, and appear as unused in Degree Navigator.",
+  "skill": "apply a rule to a case",
+  "text": "BS/MS transferable undergraduate credits. Whether credits used for undergraduate residency can be transferred to the MS. Tests: Eligible BS/MS transfer credits must be unused toward the undergraduate degree, including the residency requirement, and appear as unused in Degree Navigator. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000765",
+  "my_answer": "No. Transferable undergraduate credits must not have been used toward the undergraduate degree, and the handbook explicitly includes the residency requirement in that. A course used for undergraduate residency is ineligible, even if it filled no named requirement.",
+  "pages": [
+   14,
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

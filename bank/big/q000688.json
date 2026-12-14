@@ -1,0 +1,226 @@
+{
+ "question": "I'm checking a PhD advisee's credit audit. By the end of fall she'll have 36 graduate coursework credits and 30 dissertation research credits, including 3 research credits this fall. Her only other fall registration is 6 E-prefix credits for her full-time TA appointment. She added those 6 to her degree total and got 72. Is she full-time this fall, and if the degree audit still shows a shortfall, can she make it up entirely with dissertation research?",
+ "answer": "Yes, she is full-time this fall because the 6 TA appointment credits and 3 research credits make 9. Her degree total is 66 credits because the TA appointment credits are excluded. She can earn all 6 remaining credits through dissertation research because she already meets both the coursework and research minimums.",
+ "key_points": [
+  "The 6 TA appointment credits and 3 research credits satisfy the 9-credit full-time load.",
+  "The TA appointment credits are excluded from the 72-credit degree total.",
+  "The degree audit shows 66 qualifying credits, leaving a 6-credit shortfall.",
+  "All 6 remaining credits may be earned through dissertation research."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702. The remainder of 12 credits can be derived from additional graduate coursework or further\ndissertation research.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Students pursuing a PhD degree must accumulate a minimum of 72 credits",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "8.3"
+ ],
+ "topic": "TA degree credit audit",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "PhD faculty advisor",
+ "id": "q000688",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:12",
+ "source": {
+  "idea": {
+   "category": "Assistantship registration credits and PhD degree credits",
+   "theme": "Auditing a full-time TA's transcript when the appointment credits help meet the semester enrollment load and the student has included them in the PhD coursework total.",
+   "tests": "TA appointment registration uses the E prefix and can contribute to full-time status. The PhD degree credit distribution is made up of graduate coursework and dissertation research.",
+   "bank_sim": 0.8283
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Auditing a full-time TA's transcript when the appointment credits help meet the semester enrollment load and the student",
+   "at": "2026-12-13T18:31:12"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:34:11",
+   "version": {
+    "id": "q000688",
+    "question": "I'm checking a PhD advisee's credit audit. By the end of fall she'll have 36 graduate coursework credits and 30 dissertation research credits, including 3 research credits this fall. Her only other fall registration is 6 E-prefix credits for her full-time TA appointment. She added those 6 to her degree total and got 72. Is she full-time this fall, and if the degree audit still shows a shortfall, can she make it up entirely with dissertation research?",
+    "answer": "Yes, she is full-time this fall because the 6 TA appointment credits and 3 research credits make 9. Her degree total is 66 credits because the TA appointment credits are excluded. She can earn all 6 remaining credits through dissertation research because she already meets both the coursework and research minimums.",
+    "key_points": [
+     "The 6 TA appointment credits and 3 research credits satisfy the 9-credit full-time load.",
+     "The TA appointment credits are excluded from the 72-credit degree total.",
+     "The degree audit shows 66 qualifying credits, leaving a 6-credit shortfall.",
+     "All 6 remaining credits may be earned through dissertation research."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702. The remainder of 12 credits can be derived from additional graduate coursework or further\ndissertation research.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Students pursuing a PhD degree must accumulate a minimum of 72 credits",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "8.3"
+    ],
+    "topic": "TA degree credit audit",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "PhD faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000688",
+     "answer": "Yes, she is full-time this fall. Full-time means 9 credits, and that can include research (701/702) and TA appointment credits (877/878). Her 3 research credits plus 6 TA E-prefix credits make 9. Those E-prefix credits are not counted toward the degree total, so she has 36 coursework plus 30 research, which is 66 credits, not 72, and is 6 credits short. She can make up the shortfall entirely with dissertation research. Her 36 coursework credits meet the minimum, her 30 research credits exceed the 24 minimum, and the remaining 12 credits can be either coursework or research. She also needs to keep at least one research credit each semester as a post-qualifying student.",
+     "pages": [
+      18,
+      19,
+      28,
+      29,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say the E-prefix credits are excluded from the 72-credit degree total, only that they count for full-time status. The 'full-time TA registration of 6 credits' in Section 12.3 matches her 6 E credits. Whether she is post-qualifying is assumed from her research credits."
+    },
+    "fact_checker": {
+     "id": "q000688",
+     "my_answer": "Yes, she is full-time: 3 research credits plus 6 TA appointment credits make 9, and both kinds count toward full-time load. Her degree total is 66 (36 coursework + 30 research), because the 72 credits are made up only of coursework and dissertation research. She has met both minimums, so the remaining 6 credits can all be dissertation research.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000688",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two parts (full-time status and make-up credits) are closely related, so this is acceptable.",
+      "The claim that TA appointment credits are excluded from the 72-credit total is an inference, not a stated rule. The handbook's degree-credit rules imply it but do not say it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:34:11"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000688",
+   "answer": "Yes, she is full-time this fall. Full-time means 9 credits, and that can include research (701/702) and TA appointment credits (877/878). Her 3 research credits plus 6 TA E-prefix credits make 9. Those E-prefix credits are not counted toward the degree total, so she has 36 coursework plus 30 research, which is 66 credits, not 72, and is 6 credits short. She can make up the shortfall entirely with dissertation research. Her 36 coursework credits meet the minimum, her 30 research credits exceed the 24 minimum, and the remaining 12 credits can be either coursework or research. She also needs to keep at least one research credit each semester as a post-qualifying student.",
+   "pages": [
+    18,
+    19,
+    28,
+    29,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say the E-prefix credits are excluded from the 72-credit degree total, only that they count for full-time status. The 'full-time TA registration of 6 credits' in Section 12.3 matches her 6 E credits. Whether she is post-qualifying is assumed from her research credits."
+  },
+  "fact_checker": {
+   "id": "q000688",
+   "my_answer": "Yes, she is full-time: 3 research credits plus 6 TA appointment credits make 9, and both kinds count toward full-time load. Her degree total is 66 (36 coursework + 30 research), because the 72 credits are made up only of coursework and dissertation research. She has met both minimums, so the remaining 6 credits can all be dissertation research.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000688",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Two parts (full-time status and make-up credits) are closely related, so this is acceptable.",
+    "The claim that TA appointment credits are excluded from the 72-credit total is an inference, not a stated rule. The handbook's degree-credit rules imply it but do not say it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD credit totals and full-time status",
+  "theme": "Determining full-time status including appointment credits, and how TA appointment credits are excluded from the 72-credit degree total, with the remaining shortfall fillable by research.",
+  "tests": "Full-time is 9 credits and may include research (332:701/702) and TA appointment credits (332:877/878). PhD needs 72 credits: at least 36 coursework, 24 research, and 12 more from either coursework or research. Appointment credits do not count toward the degree total.",
+  "skill": "count credits",
+  "text": "PhD credit totals and full-time status. Determining full-time status including appointment credits, and how TA appointment credits are excluded from the 72-credit degree total, with the remaining shortfall fillable by research. Tests: Full-time is 9 credits and may include research (332:701/702) and TA appointment credits (332:877/878). PhD needs 72 credits: at least 36 coursework, 24 research, and 12 more from either coursework or research. Appointment credits do not count toward the degree total. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000688",
+  "my_answer": "Yes, she is full-time this fall. The 9-credit full-time load may combine graduate research (701/702) and TA appointment credits (877/878), and 3 + 6 = 9. The TA credits do not count toward the 72-credit degree total. That total is built only from graduate coursework (at least 36), dissertation research (at least 24) and 12 more of either. She therefore has 36 + 30 = 66 qualifying credits and is 6 short. She can make up all 6 with dissertation research, which would give 36 research credits (24 + the 12 flexible).",
+  "pages": [
+   19,
+   28
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

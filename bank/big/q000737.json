@@ -1,0 +1,301 @@
+{
+ "question": "My thesis advisee is arranging a for-credit MS internship. Another Rutgers professor who knows the project's hardware has agreed to supervise the Special Problems credits, and I'll continue supervising the thesis. Can we split those roles this way?",
+ "answer": "Yes. Internship credits are registered under a faculty member who agrees to supervise them. For thesis students this is typically, but not necessarily, the advisor, so the other Rutgers professor can supervise those credits while you continue supervising the thesis.",
+ "key_points": [
+  "A different Rutgers faculty member who agrees can supervise the internship credits.",
+  "The thesis advisor is the typical supervisor but is not required to supervise the internship credits."
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "16:332:602 (Special Problems) under a faculty who agrees to supervise the internship credits. For MS\nstudents pursuing the thesis option, this is typically the student’s advisor.",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "it is mandatory to first\narrange supervision with a Rutgers faculty member.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "3.5",
+  "12.4"
+ ],
+ "topic": "Internship credit supervision",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS thesis advisor",
+ "id": "q000737",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:20",
+ "source": {
+  "idea": {
+   "category": "MS internship faculty supervision",
+   "theme": "A thesis-track student wants a different Rutgers faculty member to supervise internship credits while the thesis advisor continues to supervise the thesis.",
+   "tests": "Internship credits require an agreeing faculty supervisor, and Special Problems registration requires Rutgers faculty supervision. The handbook describes the thesis advisor as the typical internship supervisor.",
+   "bank_sim": 0.7646
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis-track student wants a different Rutgers faculty member to supervise internship credits while the thesis advisor",
+   "at": "2026-12-13T18:51:20"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:52:46",
+   "version": {
+    "id": "q000737",
+    "question": "My thesis advisee is arranging a for-credit MS internship. Another Rutgers professor who knows the project's hardware has agreed to supervise the Special Problems credits, and I'll continue supervising the thesis. Can we split those roles this way?",
+    "answer": "Yes. An agreeing Rutgers faculty member can supervise the internship credits while you continue supervising the thesis. The thesis advisor is the typical internship supervisor, and the student must submit the Special Problems application to the ECE Graduate Program Office for approval before registering.",
+    "key_points": [
+     "A different Rutgers faculty member who agrees can supervise the internship credits.",
+     "The thesis advisor is the typical supervisor but is not required to supervise the internship credits.",
+     "The Special Problems application must be submitted to the ECE Graduate Program Office for approval before registration."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "16:332:602 (Special Problems) under a faculty who agrees to supervise the internship credits. For MS\nstudents pursuing the thesis option, this is typically the student’s advisor.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "it is mandatory to first\narrange supervision with a Rutgers faculty member.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Prior to registering for the course, a completed\nSpecial Problems Application form (available on the ECE Graduate Forms and Information page) must be\nsubmitted to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "12.4"
+    ],
+    "topic": "Internship credit supervision",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS thesis advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000737",
+     "answer": "Yes, this is allowed. Internship credits are registered as 1-3 credits of 16:332:601/602 under a faculty member who agrees to supervise them. For thesis students this is 'typically' the advisor, but not required. The supervisor must be a Rutgers faculty member. The student needs the Special Problems Application form and the For-Credit Internship pre-approval from the ECE Graduate Program Office before the internship starts (allow 3 weeks). The supervising faculty member must also assess the internship report (3,000+ words, due within two weeks of completion) and send that assessment, along with the employer appraisal, to the Graduate Program Office within four weeks.",
+     "pages": [
+      14,
+      15,
+      32,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "Handbook says 'typically the student's advisor' for thesis students, so it is not a mandate. It does not specify whether the supervisor must be ECE graduate faculty, only 'a faculty' / 'Rutgers faculty member'."
+    },
+    "fact_checker": {
+     "id": "q000737",
+     "my_answer": "Yes: internship credits are taken under any faculty member who agrees to supervise them, and the thesis advisor is only the typical choice, so another agreeing Rutgers professor can supervise the internship credits while you keep supervising the thesis.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The sentence and key point about submitting the Special Problems application before registering are correct (p.32) but extraneous. The question asks only whether the roles can be split."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the answer with: 'Yes. Internship credits are registered under a faculty member who agrees to supervise them. For thesis students this is typically, but not necessarily, the advisor, so the other Rutgers professor can supervise those credits while you continue supervising the thesis.' Delete key point 3 and the third evidence quote (Special Problems Application form, p.32). Keep key points 1–2 and the first two quotes."
+    },
+    "quality": {
+     "id": "q000737",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer correctly combines Section 3.5 (supervisor of internship credits is typically the thesis advisor but any agreeing faculty member can supervise) with Section 12.4 (Special Problems application approved before registration). It omits the separate internship pre-approval in Appendix G.1, but that is not needed to answer the question asked."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Took out the Special Problems application step from the answer, along with key point 3 and the third evidence quote. That step is correct but the question does not ask about it. The answer now says only whether the roles can be split.",
+   "at": "2026-12-13T18:53:40"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:54:40",
+   "version": {
+    "id": "q000737",
+    "question": "My thesis advisee is arranging a for-credit MS internship. Another Rutgers professor who knows the project's hardware has agreed to supervise the Special Problems credits, and I'll continue supervising the thesis. Can we split those roles this way?",
+    "answer": "Yes. Internship credits are registered under a faculty member who agrees to supervise them. For thesis students this is typically, but not necessarily, the advisor, so the other Rutgers professor can supervise those credits while you continue supervising the thesis.",
+    "key_points": [
+     "A different Rutgers faculty member who agrees can supervise the internship credits.",
+     "The thesis advisor is the typical supervisor but is not required to supervise the internship credits."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "16:332:602 (Special Problems) under a faculty who agrees to supervise the internship credits. For MS\nstudents pursuing the thesis option, this is typically the student’s advisor.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "it is mandatory to first\narrange supervision with a Rutgers faculty member.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "3.5",
+     "12.4"
+    ],
+    "topic": "Internship credit supervision",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS thesis advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000737",
+     "answer": "The handbook supports this in part, but it does not clearly prohibit it. Internship credits must be registered as 16:332:601 or 602 'under a faculty who agrees to supervise the internship credits'. For thesis-option students this is 'typically' the student's advisor, so another faculty member supervising is allowed. The supervising faculty member must also review the internship report and give an assessment to the Graduate Program Office. In addition, the Special Problems Application form requires arranging supervision with a Rutgers faculty member and approval by the Graduate Program Office before registration, and the internship needs pre-approval before it starts.",
+     "pages": [
+      14,
+      15,
+      32,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "'Typically' implies this is not mandatory, but the handbook does not explicitly say that a different professor may supervise a thesis student's internship credits. It also does not address whether the supervisor must be a graduate faculty member, only a 'Rutgers faculty member'."
+    },
+    "fact_checker": {
+     "id": "q000737",
+     "my_answer": "Yes: internship credits are registered as 16:332:601/602 under any faculty member who agrees to supervise them, and the thesis advisor is only the typical choice, so a different Rutgers professor can supervise those credits while you keep supervising the thesis.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000737",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question is single-purpose and realistic. The answer is supported by Section 3.5 item 4: the internship credits are registered under a faculty member who agrees to supervise, and that is 'typically' the thesis advisor.",
+      "'multi_hop' is the wrong label. The answer draws on one passage (3.5, item 4), so 'scenario' fits better.",
+      "The answer says the advisor is 'not required' to supervise. The handbook only says the advisor is typical and that any faculty member who agrees can supervise. The inference is reasonable but should be stated as 'the handbook does not require it'.",
+      "The Rutgers-faculty requirement comes from Section 12.4, not 3.5. The question's premise is correct, but the answer does not need to cite it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:54:40"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:50"
+  }
+ ],
+ "updated": "2026-12-13T18:55:50",
+ "reviews": {
+  "solver": {
+   "id": "q000737",
+   "answer": "The handbook supports this in part, but it does not clearly prohibit it. Internship credits must be registered as 16:332:601 or 602 'under a faculty who agrees to supervise the internship credits'. For thesis-option students this is 'typically' the student's advisor, so another faculty member supervising is allowed. The supervising faculty member must also review the internship report and give an assessment to the Graduate Program Office. In addition, the Special Problems Application form requires arranging supervision with a Rutgers faculty member and approval by the Graduate Program Office before registration, and the internship needs pre-approval before it starts.",
+   "pages": [
+    14,
+    15,
+    32,
+    58
+   ],
+   "confidence": "medium",
+   "notes": "'Typically' implies this is not mandatory, but the handbook does not explicitly say that a different professor may supervise a thesis student's internship credits. It also does not address whether the supervisor must be a graduate faculty member, only a 'Rutgers faculty member'."
+  },
+  "fact_checker": {
+   "id": "q000737",
+   "my_answer": "Yes: internship credits are registered as 16:332:601/602 under any faculty member who agrees to supervise them, and the thesis advisor is only the typical choice, so a different Rutgers professor can supervise those credits while you keep supervising the thesis.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000737",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The question is single-purpose and realistic. The answer is supported by Section 3.5 item 4: the internship credits are registered under a faculty member who agrees to supervise, and that is 'typically' the thesis advisor.",
+    "'multi_hop' is the wrong label. The answer draws on one passage (3.5, item 4), so 'scenario' fits better.",
+    "The answer says the advisor is 'not required' to supervise. The handbook only says the advisor is typical and that any faculty member who agrees can supervise. The inference is reasonable but should be stated as 'the handbook does not require it'.",
+    "The Rutgers-faculty requirement comes from Section 12.4, not 3.5. The question's premise is correct, but the answer does not need to cite it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS internship credit supervision",
+  "theme": "Whether internship credit supervision can be assigned to a faculty member other than the thesis advisor.",
+  "tests": "Internship credits are registered as 16:332:602 Special Problems under a Rutgers faculty member who agrees to supervise; for thesis students this is typically but not necessarily the advisor.",
+  "skill": "apply a rule to a case",
+  "text": "MS internship credit supervision. Whether internship credit supervision can be assigned to a faculty member other than the thesis advisor. Tests: Internship credits are registered as 16:332:602 Special Problems under a Rutgers faculty member who agrees to supervise; for thesis students this is typically but not necessarily the advisor. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000737",
+  "my_answer": "Yes. Internship credits are registered as 1–3 credits of 16:332:601/602 under a faculty member who agrees to supervise them. For thesis students this is only 'typically' the advisor, and Special Problems supervision just needs a Rutgers faculty member (pp. 14, 32). That supervisor must also agree to assess the internship report.",
+  "pages": [
+   14,
+   15,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

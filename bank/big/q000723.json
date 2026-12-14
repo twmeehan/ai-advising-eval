@@ -1,0 +1,268 @@
+{
+ "question": "I stopped registering for two semesters to care for a family member. Which application do I file to return to the ECE MS program?",
+ "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval. This application applies to students who have missed one or two semesters of registration.",
+ "key_points": [
+  "After missing two semesters, the student must submit an Application for Readmission to the ECE Graduate Program Office for approval."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.2"
+ ],
+ "topic": "Readmission After Absence",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "returning MS student",
+ "id": "q000723",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:19",
+ "source": {
+  "idea": {
+   "category": "MS readmission and an existing registration hold",
+   "theme": "Planning the return of an MS student who missed two semesters and still has an Incomplete-based registration hold.",
+   "tests": "After two missed semesters, the student applies for readmission through the ECE Graduate Program Office. An Incomplete-based registration block remains until all outstanding IN grades are addressed.",
+   "bank_sim": 0.8197
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Planning the return of an MS student who missed two semesters and still has an Incomplete-based registration hold.",
+   "at": "2026-12-13T18:46:19"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:47:44",
+   "version": {
+    "id": "q000723",
+    "question": "I stopped registering for two semesters to care for a family member. Before I left the ECE MS program, I already had a registration hold because I hadn’t reduced my Incomplete count by the deadline. Both grades still show as IN, and one instructor can clear theirs before registration opens. Which application do I file to return, and can I register if I’m readmitted with just one IN left?",
+    "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval. You can register only after all outstanding IN grades are addressed, so readmission and clearing one of the two grades would still leave the existing hold in place.",
+    "key_points": [
+     "After two missed semesters, submit an Application for Readmission to the ECE Graduate Program Office for approval.",
+     "The existing registration hold remains until all outstanding IN grades are addressed."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "12.2"
+    ],
+    "topic": "Readmission With Incomplete Hold",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "returning MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000723",
+     "answer": "File the Application for Readmission with the ECE Graduate Program Office, since you missed one or two semesters (Matriculation Continued is for staying enrolled, not for returning). Whether you can register with one IN left is unclear. The handbook gives students with more than one IN a semester to get down to one or none, but if that isn't achieved they are barred from registering until all IN grades are addressed. Clearing the instructor's IN before registration opens would help most; to be safe, get both INs resolved or confirm with the Graduate Program Office.",
+     "pages": [
+      32,
+      28
+     ],
+     "confidence": "low",
+     "notes": "Unclear whether one remaining IN lifts the hold. The 'one or none' wording suggests one is acceptable, but the prohibition says 'until all IN grades are addressed'. Separately, an IN must be resolved within one semester or converted to a Permanent Incomplete (PIN) through the ECE office, and students with INs are not eligible for TA/GA/Fellowship support, for-credit internships or practical training. Readmission is also subject to approval. The handbook does not say how a semester away interacts with the one-semester IN deadline."
+    },
+    "fact_checker": {
+     "id": "q000723",
+     "my_answer": "File an Application for Readmission with the ECE Graduate Program Office for approval; you remain barred from registering until all IN grades are addressed, so clearing only one of the two does not lift the prohibition.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver saw ambiguity between 'decrease the count to one or none' and 'until all IN grades are addressed'. The handbook resolves it on p.28. The one-or-none target applies only during the one-semester grace period. Once that target is missed, which the question states has happened, the prohibition lasts 'until all IN grades are addressed'. The reference answer is therefore correct.",
+      "The handbook does not use the word 'hold'; it says 'prohibited from registering'. The paraphrase is acceptable.",
+      "Converting an overdue IN to a PIN (p.28) would arguably count as 'addressing' it. The reference answer uses the handbook's own word 'addressed', so it stays accurate. Mentioning the PIN route is not needed for this question."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000723",
+     "scores": {
+      "clarity": 2,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "The second part conflicts with Section 8.2. That section requires students with multiple INs to reduce the count to one or none, so one remaining IN may meet the threshold. The answer's claim that the hold stays until all INs are cleared is therefore not clearly supported.",
+      "The IN/PIN and hold timeline is ambiguous (the handbook says INs must be resolved within one semester and the hold is described only as a prohibition), so the item is not gradeable as written.",
+      "The question bundles two unrelated sub-questions."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the Incomplete-grade and registration-hold details and the second question. Ask only: 'I stopped registering for two semesters to care for a family member. Which application do I file to return to the ECE MS program?' Set the reference answer to: 'Submit an Application for Readmission to the ECE Graduate Program Office for approval.' Change question_type to 'direct' and difficulty to 'easy'.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Following the quality reviewer, I removed the Incomplete-grade and registration-hold details and the second sub-question. As written, Section 8.2 makes that part ambiguous: reducing the count to 'one or none' conflicts with 'until all IN grades are addressed'. The item now tests only the readmission rule in Section 12.2. I removed the IN evidence and section, and changed question_type to ",
+   "at": "2026-12-13T18:47:56"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:48:14",
+   "version": {
+    "id": "q000723",
+    "question": "I stopped registering for two semesters to care for a family member. Which application do I file to return to the ECE MS program?",
+    "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval. This application applies to students who have missed one or two semesters of registration.",
+    "key_points": [
+     "After missing two semesters, the student must submit an Application for Readmission to the ECE Graduate Program Office for approval."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.2"
+    ],
+    "topic": "Readmission After Absence",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "returning MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000723",
+     "answer": "File the Application for Readmission with the ECE Graduate Program Office. A student who has missed one or two semesters of registration uses this form (p.32). If you had instead wanted to stay enrolled while away, the Matriculation Continued form was the option, but the handbook offers it only as a way to maintain enrollment, so it does not fit after the fact.",
+     "pages": [
+      31,
+      32
+     ],
+     "confidence": "high",
+     "notes": "The handbook says the readmission route applies to students who missed one or two semesters. If you have missed more than two, you would have to file a new Application for Admission through the Graduate Admissions Office (p.32). The question says 'two semesters', which is within the readmission limit, but the count should be confirmed as of the date of return. The handbook does not say how the readmission form is obtained; it likely sits on the ECE Graduate Forms and Information page, but that is not stated for this form."
+    },
+    "fact_checker": {
+     "id": "q000723",
+     "my_answer": "File an Application for Readmission with the ECE Graduate Program Office for approval, since you missed one or two semesters of registration (p.32).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000723",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Labeled 'direct', but the question describes a personal situation (two semesters of non-registration) and the answer depends on applying the handbook's 'one or two semesters' threshold to that case. That makes it a scenario item rather than a plain policy lookup.",
+      "The family-member detail is an unneeded distractor, but it does not make the item ambiguous.",
+      "The answer's second sentence restates the threshold; the reference answer is otherwise concise and correct."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:48:14"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:48:54"
+  }
+ ],
+ "updated": "2026-12-13T18:48:54",
+ "reviews": {
+  "solver": {
+   "id": "q000723",
+   "answer": "File the Application for Readmission with the ECE Graduate Program Office. A student who has missed one or two semesters of registration uses this form (p.32). If you had instead wanted to stay enrolled while away, the Matriculation Continued form was the option, but the handbook offers it only as a way to maintain enrollment, so it does not fit after the fact.",
+   "pages": [
+    31,
+    32
+   ],
+   "confidence": "high",
+   "notes": "The handbook says the readmission route applies to students who missed one or two semesters. If you have missed more than two, you would have to file a new Application for Admission through the Graduate Admissions Office (p.32). The question says 'two semesters', which is within the readmission limit, but the count should be confirmed as of the date of return. The handbook does not say how the readmission form is obtained; it likely sits on the ECE Graduate Forms and Information page, but that is not stated for this form."
+  },
+  "fact_checker": {
+   "id": "q000723",
+   "my_answer": "File an Application for Readmission with the ECE Graduate Program Office for approval, since you missed one or two semesters of registration (p.32).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000723",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Labeled 'direct', but the question describes a personal situation (two semesters of non-registration) and the answer depends on applying the handbook's 'one or two semesters' threshold to that case. That makes it a scenario item rather than a plain policy lookup.",
+    "The family-member detail is an unneeded distractor, but it does not make the item ambiguous.",
+    "The answer's second sentence restates the threshold; the reference answer is otherwise concise and correct."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "Readmission after lapse in registration",
+  "theme": "Which form a student files to return to the ECE MS program after missing two semesters of registration.",
+  "tests": "A student who has missed one or two semesters of registration must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval.",
+  "skill": "single fact lookup",
+  "text": "Readmission after lapse in registration. Which form a student files to return to the ECE MS program after missing two semesters of registration. Tests: A student who has missed one or two semesters of registration must complete an Application for Readmission and submit it to the ECE Graduate Program Office for approval. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000723",
+  "my_answer": "File an Application for Readmission and submit it to the ECE Graduate Program Office for approval. This applies to students who missed one or two semesters of registration. A new Application for Admission through Graduate Admissions is only required after missing more than two semesters.",
+  "pages": [
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

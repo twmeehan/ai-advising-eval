@@ -1,0 +1,350 @@
+{
+ "question": "My ECE MS GPA just dropped to 2.95, so I'm expecting a probation notice. I've already finished 12 credits for the Cybersecurity certificate, with three approved List A courses and one approved List B course. My GPA across those four courses is 3.25. Can I submit the certificate application now, or does my overall MS GPA have to recover first?",
+ "answer": "You can submit the Certificate Program Application now. Your three List A courses and one List B course (12 credits) meet the course rules, and your 3.25 combined GPA in them meets the certificate's 3.0 minimum. The handbook does not require your overall MS GPA to recover before you apply.",
+ "key_points": [
+  "The student can submit the Certificate Program Application now.",
+  "Three List A courses plus one List B course (12 credits) satisfy the Cybersecurity course rules.",
+  "The 3.25 combined GPA in the certificate courses meets the 3.0 minimum.",
+  "The handbook does not condition the certificate application on the overall MS GPA."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "Cybersecurity: 12 credits (equivalent to 4 courses)",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 53,
+   "quote": "The coursework for the cybersecurity certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+   "found_pages": [
+    53
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "5",
+  "Appendix D.1"
+ ],
+ "topic": "Certificate GPA eligibility",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS certificate student",
+ "id": "q000670",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:04",
+ "source": {
+  "idea": {
+   "category": "Certificate GPA and concurrent MS probation",
+   "theme": "An MS student's four Cybersecurity certificate courses meet the certificate GPA threshold while grades in other courses have lowered the overall MS GPA into probation range.",
+   "tests": "Certificate GPA is measured across the certificate coursework. MS academic probation uses the overall MS GPA, and the certificate completion instructions call for an application after meeting the certificate coursework and GPA criteria.",
+   "bank_sim": 0.8063
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student's four Cybersecurity certificate courses meet the certificate GPA threshold while grades in other courses ",
+   "at": "2026-12-13T18:31:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000670",
+    "question": "My ECE MS GPA just dropped to 2.95, so I'm expecting a probation notice. I've already finished 12 credits for the Cybersecurity certificate, with three approved List A courses and one approved List B course. My GPA across those four courses is 3.25. Can I submit the certificate application now, or does my overall MS GPA have to recover first?",
+    "answer": "You can submit the Certificate Program Application now. Your 3.25 GPA across the four qualifying courses meets the certificate's 3.0 minimum. Your 2.95 overall MS GPA triggers academic probation for the degree program.",
+    "key_points": [
+     "The student can submit the Certificate Program Application now.",
+     "The 3.25 combined GPA for the four certificate courses meets the 3.0 certificate minimum.",
+     "The 2.95 overall MS GPA triggers academic probation."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Cybersecurity: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the cybersecurity certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "8.4",
+     "Appendix D.1"
+    ],
+    "topic": "Certificate GPA and probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS certificate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000670",
+     "answer": "You can apply now. The certificate requires 12 credits with a minimum combined GPA of 3.0 and at least two List A courses with no more than two List B. Your 3 List A and 1 List B courses meet the course rule, and your 3.25 across them meets the GPA rule. The handbook sets no requirement that your overall MS GPA recover before you file the Certificate Program Application.",
+     "pages": [
+      25,
+      26,
+      53,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 'minimum combined GPA of 3.0' without saying whether that means the certificate courses or the overall record. I read it as the certificate courses. It does not say whether academic probation affects certificate eligibility. Probation applies to the MS GPA below 3.0 (pp.27, 29)."
+    },
+    "fact_checker": {
+     "id": "q000670",
+     "my_answer": "Yes. Three List A courses plus one List B course meets the List rules and the 12-credit requirement, 3.25 meets the 3.0 combined certificate GPA, and the handbook says to file the Certificate Program Application once the coursework criteria and required GPA are met. It does not make filing conditional on your overall MS GPA recovering.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The probation sentence ('Your 2.95 overall MS GPA triggers academic probation') and key point 3 are correct (p.29) but do not answer the question. The question asks whether the MS GPA must recover before filing, and the reference never states the direct answer: the handbook does not require that."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is silent on whether academic probation affects certificate eligibility. The answer should not imply anything beyond 'the handbook does not condition the application on overall MS GPA'."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'You can submit the Certificate Program Application now. Your three List A and one List B courses (12 credits) meet the course rules, and your 3.25 combined GPA in them meets the certificate's 3.0 minimum. The handbook does not require your overall MS GPA to recover before you apply.' Replace key point 3 with: 'The handbook does not condition the certificate application on the overall MS GPA.' Drop the p.29 probation evidence quote, or keep it only as context."
+    },
+    "quality": {
+     "id": "q000670",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Minor: the answer infers that the certificate's 3.0 GPA applies to the four certificate courses alone, which fits the handbook's 'combined GPA' language. The List A and List B counts (three and one) satisfy the stated minimum of two from A and maximum of two from B. The probation rule is applied correctly."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The answer now addresses the actual question: the handbook does not require the overall MS GPA to recover before applying. Removed the probation sentence and replaced key point 3 accordingly. Added a mention of the List A/List B course rules, and dropped the p.29 probation evidence, which does not support the answer.",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000670",
+    "question": "My ECE MS GPA just dropped to 2.95, so I'm expecting a probation notice. I've already finished 12 credits for the Cybersecurity certificate, with three approved List A courses and one approved List B course. My GPA across those four courses is 3.25. Can I submit the certificate application now, or does my overall MS GPA have to recover first?",
+    "answer": "You can submit the Certificate Program Application now. Your three List A courses and one List B course (12 credits) meet the course rules, and your 3.25 combined GPA in them meets the certificate's 3.0 minimum. The handbook does not require your overall MS GPA to recover before you apply.",
+    "key_points": [
+     "The student can submit the Certificate Program Application now.",
+     "Three List A courses plus one List B course (12 credits) satisfy the Cybersecurity course rules.",
+     "The 3.25 combined GPA in the certificate courses meets the 3.0 minimum.",
+     "The handbook does not condition the certificate application on the overall MS GPA."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Cybersecurity: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the cybersecurity certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "Appendix D.1"
+    ],
+    "topic": "Certificate GPA eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS certificate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000670",
+     "answer": "The handbook sets the certificate requirement as a minimum combined GPA of 3.0 across the certificate courses, not your overall MS GPA. Your 3.25 across the four courses and the course mix (3 from List A, 1 from List B, which fits at least 2 from A and at most 2 from B) meet it. So you can submit the Certificate Program Application now. Your overall MS GPA below 3.0 will still lead to probation separately.",
+     "pages": [
+      25,
+      26,
+      53,
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 'a minimum combined GPA of 3.0' for certificate courses and does not state explicitly that the overall degree GPA is irrelevant for the certificate application. It also does not say whether probation blocks applying for a certificate. The reading that the certificate GPA is computed over the certificate courses is an inference."
+    },
+    "fact_checker": {
+     "id": "q000670",
+     "my_answer": "Yes, you can apply now: 3 List A courses plus 1 List B course (12 credits) with a 3.25 combined GPA meets the Cybersecurity certificate rules, and the handbook does not make the application depend on your overall MS GPA or probation status.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000670",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question is answerable from the certificate course rules and the 3.0 combined-GPA minimum. The reference answer is concise and matches the handbook.",
+      "Minor: the final key point states what the handbook does not require, which is acceptable as a necessary point for this question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:36:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000670",
+   "answer": "The handbook sets the certificate requirement as a minimum combined GPA of 3.0 across the certificate courses, not your overall MS GPA. Your 3.25 across the four courses and the course mix (3 from List A, 1 from List B, which fits at least 2 from A and at most 2 from B) meet it. So you can submit the Certificate Program Application now. Your overall MS GPA below 3.0 will still lead to probation separately.",
+   "pages": [
+    25,
+    26,
+    53,
+    28,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says 'a minimum combined GPA of 3.0' for certificate courses and does not state explicitly that the overall degree GPA is irrelevant for the certificate application. It also does not say whether probation blocks applying for a certificate. The reading that the certificate GPA is computed over the certificate courses is an inference."
+  },
+  "fact_checker": {
+   "id": "q000670",
+   "my_answer": "Yes, you can apply now: 3 List A courses plus 1 List B course (12 credits) with a 3.25 combined GPA meets the Cybersecurity certificate rules, and the handbook does not make the application depend on your overall MS GPA or probation status.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000670",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question is answerable from the certificate course rules and the 3.0 combined-GPA minimum. The reference answer is concise and matches the handbook.",
+    "Minor: the final key point states what the handbook does not require, which is acceptable as a necessary point for this question."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Cybersecurity certificate application eligibility",
+  "theme": "Whether a student with a low overall MS GPA can apply for a certificate when certificate courses meet requirements.",
+  "tests": "Cybersecurity certificate: 12 credits (4 courses), at least two from List A and at most two from List B, with a combined certificate-course GPA of at least 3.0. Students apply once coursework and GPA criteria are met. No requirement ties the application to overall MS GPA.",
+  "skill": "apply a rule to a case",
+  "text": "Cybersecurity certificate application eligibility. Whether a student with a low overall MS GPA can apply for a certificate when certificate courses meet requirements. Tests: Cybersecurity certificate: 12 credits (4 courses), at least two from List A and at most two from List B, with a combined certificate-course GPA of at least 3.0. Students apply once coursework and GPA criteria are met. No requirement ties the application to overall MS GPA. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000670",
+  "my_answer": "Yes, you can apply now. Three List A courses and one List B course meet the rule of at least 2 from List A and at most 2 from List B (p.53), and they total the required 12 credits (p.25). The certificate's required GPA is the combined 3.0 across those courses, and 3.25 meets it (p.25). Once the coursework and GPA are met, the student completes the Certificate Program Application (p.26). The handbook does not make the application depend on overall MS GPA or probation status.",
+  "pages": [
+   25,
+   26,
+   53
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

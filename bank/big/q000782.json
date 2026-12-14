@@ -1,0 +1,206 @@
+{
+ "question": "I passed my qualifying exam last year. For next fall I'm already registered for six credits for my full-time TA appointment and three credits for a graduate lecture. Since that adds up to nine, can I leave dissertation research off my schedule?",
+ "answer": "No. The TA appointment and lecture credits satisfy the nine-credit full-time load. As a post-qualifying PhD student, you must also register for at least one research credit every semester until you complete the degree.",
+ "key_points": [
+  "The TA appointment and lecture credits satisfy the nine-credit full-time load.",
+  "A post-qualifying PhD student must register for at least one research credit each semester until degree completion."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8.3",
+  "12.1"
+ ],
+ "topic": "TA and research registration",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "PhD candidate with a TA appointment",
+ "id": "q000782",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Post-qualifying research registration with an assistantship",
+   "theme": "A PhD candidate already registered for nine credits through a TA appointment and a lecture course wants to omit research registration for the semester.",
+   "tests": "TA appointment and lecture credits can contribute to full-time status. Post-qualifying PhD students must separately register for at least one research credit each semester until degree completion.",
+   "bank_sim": 0.8204
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD candidate already registered for nine credits through a TA appointment and a lecture course wants to omit research",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:53:42",
+   "version": {
+    "id": "q000782",
+    "question": "I passed my qualifying exam last year. For next fall I'm already registered for six credits for my full-time TA appointment and three credits for a graduate lecture. Since that adds up to nine, can I leave dissertation research off my schedule?",
+    "answer": "No. The TA appointment and lecture credits satisfy the nine-credit full-time load. As a post-qualifying PhD student, you must also register for at least one research credit every semester until you complete the degree.",
+    "key_points": [
+     "The TA appointment and lecture credits satisfy the nine-credit full-time load.",
+     "A post-qualifying PhD student must register for at least one research credit each semester until degree completion."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "12.1"
+    ],
+    "topic": "TA and research registration",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "PhD candidate with a TA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000782",
+     "answer": "No. Post-qualifying PhD students must register for at least one research credit (16:332:701/702) every semester until the degree is complete. Your 6 TA credits plus a 3-credit lecture meet the 9-credit full-time load, because TA appointment credits count toward it. They do not replace the research registration. The PhD also requires at least 24 credits of dissertation research. So add at least one research credit, or swap the lecture for research credits if that fits your plan.",
+     "pages": [
+      32,
+      28,
+      18,
+      19
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether the one-credit research minimum must be on top of 9 credits or can be part of them. The straightforward reading is that research registration is required in addition to whatever else you take, which would bring you to 10 credits unless you swap the lecture. TA registration (332:877/878) is stated at 6 credits for a full-time TA."
+    },
+    "fact_checker": {
+     "id": "q000782",
+     "my_answer": "No. The TA credits plus the lecture make up the 9-credit full-time load, but a post-qualifying PhD student must still register for at least one research credit every semester until degree completion.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000782",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer is correct. Section 8.3 counts TA appointment credits (877/878) toward the 9-credit full-time load, and Section 12.1 requires post-qualifying PhD students to register for at least one research credit (701/702) each semester until completion. The TA credits do not satisfy the research-credit rule.",
+      "The question requires combining three separate handbook passages (8.3, 12.1, 12.3), so 'scenario' understates it and 'easy' understates the difficulty. The question is also somewhat leading in its 'Since that adds up to nine' framing, though the trap is still meaningful."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:53:42"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:15"
+  }
+ ],
+ "updated": "2026-12-13T18:55:15",
+ "reviews": {
+  "solver": {
+   "id": "q000782",
+   "answer": "No. Post-qualifying PhD students must register for at least one research credit (16:332:701/702) every semester until the degree is complete. Your 6 TA credits plus a 3-credit lecture meet the 9-credit full-time load, because TA appointment credits count toward it. They do not replace the research registration. The PhD also requires at least 24 credits of dissertation research. So add at least one research credit, or swap the lecture for research credits if that fits your plan.",
+   "pages": [
+    32,
+    28,
+    18,
+    19
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether the one-credit research minimum must be on top of 9 credits or can be part of them. The straightforward reading is that research registration is required in addition to whatever else you take, which would bring you to 10 credits unless you swap the lecture. TA registration (332:877/878) is stated at 6 credits for a full-time TA."
+  },
+  "fact_checker": {
+   "id": "q000782",
+   "my_answer": "No. The TA credits plus the lecture make up the 9-credit full-time load, but a post-qualifying PhD student must still register for at least one research credit every semester until degree completion.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000782",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer is correct. Section 8.3 counts TA appointment credits (877/878) toward the 9-credit full-time load, and Section 12.1 requires post-qualifying PhD students to register for at least one research credit (701/702) each semester until completion. The TA credits do not satisfy the research-credit rule.",
+    "The question requires combining three separate handbook passages (8.3, 12.1, 12.3), so 'scenario' understates it and 'easy' understates the difficulty. The question is also somewhat leading in its 'Since that adds up to nine' framing, though the trap is still meaningful."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Full-time load and post-qualifying research credit",
+  "theme": "Whether TA and course credits reaching nine can replace the required research credit for a post-qualifying PhD student.",
+  "tests": "Full-time study is 9 credits, which can include courses, research (332:701/702), GA (866/867), and TA (877/878) appointments. Post-qualifying PhD students must register for at least one research credit every semester until degree completion and are not eligible for Matriculation Continued.",
+  "skill": "combine two rules",
+  "text": "Full-time load and post-qualifying research credit. Whether TA and course credits reaching nine can replace the required research credit for a post-qualifying PhD student. Tests: Full-time study is 9 credits, which can include courses, research (332:701/702), GA (866/867), and TA (877/878) appointments. Post-qualifying PhD students must register for at least one research credit every semester until degree completion and are not eligible for Matriculation Continued. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000782",
+  "my_answer": "No. Six TA credits (332:877) plus a three-credit lecture make nine credits, which meets full-time status (p.28; p.32 says a full-time TA registers for 6 credits). Separately, post-qualifying PhD students must register for at least one research credit each semester until degree completion (p.32).",
+  "pages": [
+   28,
+   32
+  ],
+  "problems": [
+   "The one-research-credit rule appears inside the Matriculation Continued section, so one could read it as only a contrast with that status. However, the wording is unconditional ('required to register for a minimum of one research credit each semester until their degree completion'), so the literal reading supports the reference answer."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

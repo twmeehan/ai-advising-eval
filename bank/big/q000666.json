@@ -1,0 +1,182 @@
+{
+ "question": "I'm in the MS program and requesting transfer credit for one course from University A and one from University B. I have an official transcript from A, an unofficial transcript from B, and a grade report from the Rutgers student portal. Which of those records do I need to replace with official transcripts for the transfer request?",
+ "answer": "Replace the University B transcript and the Rutgers grade report with official transcripts from those institutions. Keep the official transcript from University A.",
+ "key_points": [
+  "An official transcript from University B is required.",
+  "An official Rutgers transcript is required.",
+  "The existing official transcript from University A satisfies the transcript requirement for that institution."
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "Their official transcripts from both the institution they are transferring credits from and Rutgers.",
+   "found_pages": [
+    27
+   ]
+  }
+ ],
+ "sections": [
+  "7"
+ ],
+ "topic": "Official transfer transcripts",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "MS transfer applicant",
+ "id": "q000666",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:04",
+ "source": {
+  "idea": {
+   "category": "Transfer transcript documentation",
+   "theme": "An MS student assembling a transfer request who has an official external transcript but plans to attach an unofficial Rutgers grade report.",
+   "tests": "The transfer application requires official transcripts from Rutgers and from the institution supplying the credits.",
+   "bank_sim": 0.7958
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student assembling a transfer request who has an official external transcript but plans to attach an unofficial Ru",
+   "at": "2026-12-13T18:31:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000666",
+    "question": "I'm in the MS program and requesting transfer credit for one course from University A and one from University B. I have an official transcript from A, an unofficial transcript from B, and a grade report from the Rutgers student portal. Which of those records do I need to replace with official transcripts for the transfer request?",
+    "answer": "Replace the University B transcript and the Rutgers grade report with official transcripts from those institutions. Keep the official transcript from University A.",
+    "key_points": [
+     "An official transcript from University B is required.",
+     "An official Rutgers transcript is required.",
+     "The existing official transcript from University A satisfies the transcript requirement for that institution."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "Their official transcripts from both the institution they are transferring credits from and Rutgers.",
+      "found_pages": [
+       27
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "Official transfer transcripts",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "MS transfer applicant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000666",
+     "answer": "You need official transcripts from both institutions you are transferring from, and also an official Rutgers transcript. Replace the unofficial transcript from University B. Replace the Rutgers portal grade report with an official Rutgers transcript. University A's official transcript is fine as is.",
+     "pages": [
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 'official transcripts from both the institution they are transferring credits from and Rutgers.' It does not say whether a portal grade report is ever acceptable, so I read it as requiring an official Rutgers transcript. MS students must also attach syllabi for each course."
+    },
+    "fact_checker": {
+     "id": "q000666",
+     "my_answer": "Replace the unofficial University B transcript and the Rutgers portal grade report with official transcripts; University A's official transcript is fine.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000666",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Minor: the handbook requires official transcripts from each transferring institution and from Rutgers, and the answer applies that correctly. The item is largely a lookup, but the scenario framing is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:34:10"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000666",
+   "answer": "You need official transcripts from both institutions you are transferring from, and also an official Rutgers transcript. Replace the unofficial transcript from University B. Replace the Rutgers portal grade report with an official Rutgers transcript. University A's official transcript is fine as is.",
+   "pages": [
+    27
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says 'official transcripts from both the institution they are transferring credits from and Rutgers.' It does not say whether a portal grade report is ever acceptable, so I read it as requiring an official Rutgers transcript. MS students must also attach syllabi for each course."
+  },
+  "fact_checker": {
+   "id": "q000666",
+   "my_answer": "Replace the unofficial University B transcript and the Rutgers portal grade report with official transcripts; University A's official transcript is fine.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000666",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Minor: the handbook requires official transcripts from each transferring institution and from Rutgers, and the answer applies that correctly. The item is largely a lookup, but the scenario framing is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Transfer credit transcript requirements",
+  "theme": "Which transcripts must be official when requesting transfer credit.",
+  "tests": "Transfer requests require official transcripts from both the institution the credits come from and from Rutgers. Unofficial transcripts and portal grade reports are not sufficient.",
+  "skill": "apply a rule to a case",
+  "text": "Transfer credit transcript requirements. Which transcripts must be official when requesting transfer credit. Tests: Transfer requests require official transcripts from both the institution the credits come from and from Rutgers. Unofficial transcripts and portal grade reports are not sufficient. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000666",
+  "my_answer": "The handbook requires official transcripts from each institution credits are transferred from and from Rutgers. The student must replace the unofficial University B transcript and the Rutgers portal grade report with official transcripts. The official University A transcript is already sufficient.",
+  "pages": [
+   27
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "question": "I'm advising an MS thesis student and a PhD student defending her proposal. Both committees have four members, and both defenses are scheduled at Rutgers. For each defense, two committee members will be in the room and two need to join by Zoom. Everyone on both committees agrees to the setup. Can both defenses go ahead with that split?",
+ "answer": "Only the MS thesis defense can go ahead with that split, because all its committee members agree to virtual participation. The PhD proposal defense allows at most two remote members but requires a majority of the committee to be physically present. Two of four members in the room is not a majority.",
+ "key_points": [
+  "The MS thesis defense can use the proposed split because all committee members agree.",
+  "Two remote members are within the PhD proposal defense's limit of two virtual participants.",
+  "The PhD proposal defense cannot use the proposed split because two of four members is not a physical majority."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "Virtual participation,\nsuch as via Zoom, is permitted upon the agreement among all the committee members.",
+   "found_pages": [
+    12,
+    24
+   ]
+  },
+  {
+   "page": 23,
+   "quote": "a majority of the committee members\nmust be physically present, with a maximum of two members participating virtually.",
+   "found_pages": [
+    23
+   ]
+  }
+ ],
+ "sections": [
+  "3.3",
+  "4.3"
+ ],
+ "topic": "Hybrid defense attendance",
+ "question_type": "scenario",
+ "difficulty": "hard",
+ "persona": "faculty advisor",
+ "id": "q000806",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Hybrid MS and PhD defenses",
+   "theme": "An advisor planning an MS thesis defense and a PhD proposal defense has two members who need to join remotely on each committee.",
+   "tests": "MS thesis defense virtual participation requires committee agreement. A PhD proposal defense must take place primarily at Rutgers, with a physical majority and at most two members attending virtually.",
+   "bank_sim": 0.8414
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An advisor planning an MS thesis defense and a PhD proposal defense has two members who need to join remotely on each co",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:53:49",
+   "version": {
+    "id": "q000806",
+    "question": "I'm advising an MS thesis student and a PhD student defending her proposal. Both committees have four members, and both defenses are scheduled at Rutgers. For each defense, two committee members will be in the room and two need to join by Zoom. Everyone on both committees agrees to the setup. Can both defenses go ahead with that split?",
+    "answer": "Only the MS thesis defense can go ahead with that split because all its committee members agree to virtual participation. The PhD proposal defense must take place primarily at Rutgers, with at most two remote members and a physical majority of the committee. Two of four members in the room falls short of a majority.",
+    "key_points": [
+     "The MS thesis defense can use the proposed split because all committee members agree.",
+     "The PhD proposal defense must take place primarily at Rutgers.",
+     "Two remote members are within the PhD proposal defense's virtual participation cap.",
+     "The PhD proposal defense cannot use the proposed split because two of four members is not a physical majority."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Virtual participation,\nsuch as via Zoom, is permitted upon the agreement among all the committee members.",
+      "found_pages": [
+       12,
+       24
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "virtual platforms like Zoom are allowed for the proposal defense, as long\nas the main event takes place at Rutgers University.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "a majority of the committee members\nmust be physically present, with a maximum of two members participating virtually.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "4.3"
+    ],
+    "topic": "Hybrid defense attendance",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000806",
+     "answer": "Only the MS thesis defense can go ahead with that split. For the MS thesis, virtual participation such as Zoom is permitted if all committee members agree, and no limit on how many may join remotely is given. The PhD proposal defense cannot go ahead as planned. A majority of the committee must be physically present, with at most two members virtual. With four members, two in the room is only half, not a majority. At least three members must be in person, with one or two remote, and the main event must be at Rutgers.",
+     "pages": [
+      12,
+      23
+     ],
+     "confidence": "high",
+     "notes": "The 'majority physically present' rule is read as applying to committee members only, not the student or advisor separately. If the advisor chairs and is counted among the four, the arithmetic is unchanged. The handbook gives no explicit headcount rule for MS thesis defenses beyond unanimous agreement."
+    },
+    "fact_checker": {
+     "id": "q000806",
+     "my_answer": "Only the MS thesis defense can proceed: MS thesis virtual participation just needs agreement of all committee members, while a proposal defense needs a physical majority of the committee (max two virtual), and 2 of 4 is not a majority.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'must take place primarily at Rutgers' paraphrases p.23, which actually says 'as long as the main event takes place at Rutgers University'. This point is also extraneous, since the question already states both defenses are scheduled at Rutgers."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, change 'The PhD proposal defense must take place primarily at Rutgers, with at most two remote members and a physical majority of the committee' to 'The PhD proposal defense allows at most two remote members but requires a majority of the committee to be physically present.' Delete key point 2 ('must take place primarily at Rutgers'). Optionally drop the second evidence quote about the main event at Rutgers."
+    },
+    "quality": {
+     "id": "q000806",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "None substantive. The MS thesis rule (virtual participation with all committee members agreeing) and the PhD proposal rule (physical majority, at most two remote members, defense held at Rutgers) are both tested, and 2 of 4 is not a majority.",
+      "The item is hard, but it is well-formed and gradeable. Medium would also be defensible."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the inaccurate paraphrase 'must take place primarily at Rutgers' with the actual rule: at most two remote members and a physical majority of the committee. The question already places both defenses at Rutgers, so the Rutgers-location point was extraneous. Deleted that key point and its evidence quote.",
+   "at": "2026-12-13T18:54:11"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:54:52",
+   "version": {
+    "id": "q000806",
+    "question": "I'm advising an MS thesis student and a PhD student defending her proposal. Both committees have four members, and both defenses are scheduled at Rutgers. For each defense, two committee members will be in the room and two need to join by Zoom. Everyone on both committees agrees to the setup. Can both defenses go ahead with that split?",
+    "answer": "Only the MS thesis defense can go ahead with that split, because all its committee members agree to virtual participation. The PhD proposal defense allows at most two remote members but requires a majority of the committee to be physically present. Two of four members in the room is not a majority.",
+    "key_points": [
+     "The MS thesis defense can use the proposed split because all committee members agree.",
+     "Two remote members are within the PhD proposal defense's limit of two virtual participants.",
+     "The PhD proposal defense cannot use the proposed split because two of four members is not a physical majority."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "Virtual participation,\nsuch as via Zoom, is permitted upon the agreement among all the committee members.",
+      "found_pages": [
+       12,
+       24
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "a majority of the committee members\nmust be physically present, with a maximum of two members participating virtually.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "4.3"
+    ],
+    "topic": "Hybrid defense attendance",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000806",
+     "answer": "The MS thesis defense can go ahead with two members in the room and two on Zoom. The handbook permits virtual participation in the thesis defense if all committee members agree, and it sets no limit on how many members join virtually. The PhD proposal defense cannot go ahead with that split. A majority of the committee must be physically present, and with four members that means at least 3 in the room. At most two may be virtual, so a 2-in-room/2-virtual split is only half and not a majority. Move at least one more member into the room.",
+     "pages": [
+      12,
+      23
+     ],
+     "confidence": "high",
+     "notes": "The 'maximum of two virtual' rule is met, but the majority-in-person rule is not. The MS thesis rules state no physical-presence minimum."
+    },
+    "fact_checker": {
+     "id": "q000806",
+     "my_answer": "Only the MS thesis defense can use the split, since all members agree to virtual participation (p.12). The PhD proposal defense needs a physical majority, which two of four is not, even though two virtual members is within the limit (p.23).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000806",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Two parts (MS thesis defense and PhD proposal defense), but they are closely related and the same split is tested against two different rules, so the item stays within the focus limit.",
+      "The answer matches the handbook: the MS thesis allows virtual participation when all committee members agree, and the PhD proposal allows at most two virtual members but requires a physical majority, which two of four is not.",
+      "The 'hard' label is defensible but arguably 'medium', since the task is two rule lookups plus one count."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:54:52"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:50"
+  }
+ ],
+ "updated": "2026-12-13T18:55:50",
+ "reviews": {
+  "solver": {
+   "id": "q000806",
+   "answer": "The MS thesis defense can go ahead with two members in the room and two on Zoom. The handbook permits virtual participation in the thesis defense if all committee members agree, and it sets no limit on how many members join virtually. The PhD proposal defense cannot go ahead with that split. A majority of the committee must be physically present, and with four members that means at least 3 in the room. At most two may be virtual, so a 2-in-room/2-virtual split is only half and not a majority. Move at least one more member into the room.",
+   "pages": [
+    12,
+    23
+   ],
+   "confidence": "high",
+   "notes": "The 'maximum of two virtual' rule is met, but the majority-in-person rule is not. The MS thesis rules state no physical-presence minimum."
+  },
+  "fact_checker": {
+   "id": "q000806",
+   "my_answer": "Only the MS thesis defense can use the split, since all members agree to virtual participation (p.12). The PhD proposal defense needs a physical majority, which two of four is not, even though two virtual members is within the limit (p.23).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000806",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 5
+   },
+   "issues": [
+    "Two parts (MS thesis defense and PhD proposal defense), but they are closely related and the same split is tested against two different rules, so the item stays within the focus limit.",
+    "The answer matches the handbook: the MS thesis allows virtual participation when all committee members agree, and the PhD proposal allows at most two virtual members but requires a physical majority, which two of four is not.",
+    "The 'hard' label is defensible but arguably 'medium', since the task is two rule lookups plus one count."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "hard"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "Virtual participation in thesis and proposal defenses",
+  "theme": "Whether a 2-in-room, 2-remote committee split is allowed for an MS thesis defense versus a PhD proposal defense.",
+  "tests": "MS thesis defense: virtual participation (e.g., Zoom) is permitted if all committee members agree, with no stated cap on remote members. PhD proposal defense: a majority of the committee must be physically present, with a maximum of two members participating virtually. With a four-member committee, two physically present is not a majority, so the split fails.",
+  "skill": "combine two rules and apply them to a case",
+  "text": "Virtual participation in thesis and proposal defenses. Whether a 2-in-room, 2-remote committee split is allowed for an MS thesis defense versus a PhD proposal defense. Tests: MS thesis defense: virtual participation (e.g., Zoom) is permitted if all committee members agree, with no stated cap on remote members. PhD proposal defense: a majority of the committee must be physically present, with a maximum of two members participating virtually. With a four-member committee, two physically present is not a majority, so the split fails. Skill: combine two rules and apply them to a case."
+ },
+ "audit": {
+  "id": "q000806",
+  "my_answer": "Only the MS thesis defense can go ahead with that split. For an MS thesis defense, Zoom participation is allowed if all committee members agree (p.12), and they do. The handbook sets no physical-presence quota for MS thesis defenses. The PhD proposal defense may use Zoom as long as the main event is at Rutgers, but a majority of the committee must be physically present, with at most two members joining virtually (p.23). Two remote members is within the cap of two. However, two of four members in the room is not a majority (that would need three), so the proposal defense cannot proceed as planned. At least one of the two remote members would need to attend in person.",
+  "pages": [
+   12,
+   23
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

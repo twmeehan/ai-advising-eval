@@ -1,0 +1,288 @@
+{
+ "question": "I’m a U.S. permanent resident doing my MS full-time. A professor offered me a part-time GA appointment on a grant, and the official letter confirms it’s part-time. What course code and credit prefix should I use to register for the appointment?",
+ "answer": "Register for 16:332:867, the part-time GA code, using the “E” credit prefix. Your official appointment letter is what entitles you to register for it; students without an official TA or GA appointment letter should not register for these courses.",
+ "key_points": [
+  "The part-time GA registration code is 16:332:867.",
+  "Assistantship registration uses the E credit prefix."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).\nThose without an official TA or GA appointment letter should refrain from registering for these courses.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.3"
+ ],
+ "topic": "Part-time GA registration",
+ "question_type": "procedural",
+ "difficulty": "easy",
+ "persona": "MS student with a part-time GA offer",
+ "id": "q000652",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:02",
+ "source": {
+  "idea": {
+   "category": "Part-time GA appointment and student status",
+   "theme": "A graduate student considering part-time enrollment because the faculty member offering grant funding described the GA appointment as part-time.",
+   "tests": "GA positions are available to full-time graduate students. Registration distinguishes full-time and part-time GA appointments.",
+   "bank_sim": 0.7597
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A graduate student considering part-time enrollment because the faculty member offering grant funding described the GA a",
+   "at": "2026-12-13T18:31:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000652",
+    "question": "I’m a U.S. permanent resident doing my MS full-time. A professor offered me a part-time GA appointment on a grant, and the official letter confirms it’s part-time. Could I switch to part-time student status and keep the appointment? What course code and credit prefix should I use for the appointment?",
+    "answer": "You must stay enrolled as a full-time student to hold the GA appointment. With your official part-time GA appointment letter, register for 16:332:867 using the E credit prefix.",
+    "key_points": [
+     "The GA appointment requires full-time student status.",
+     "The part-time GA registration code is 16:332:867.",
+     "Assistantship registration uses the E credit prefix."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).\nThose without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "Part-time GA registration",
+    "question_type": "procedural",
+    "difficulty": "medium",
+    "persona": "MS student with a part-time GA offer"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000652",
+     "answer": "Probably not, if you want to keep the GA. Section 10 says GA positions are available to full-time graduate students. As a permanent resident you may normally choose part-time status, but this appointment appears to require full-time enrollment. Stay full-time (9 credits), and GA registration credits count toward that load. Register for 16:332:867 (part-time GA) with the 'E' credit prefix. Full-time GA is 16:332:866.",
+     "pages": [
+      7,
+      10,
+      28,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is in tension. Section 2 lets US citizens and permanent residents choose part-time status, while section 10 says GAs are open to full-time graduate students. Section 12.3 says full-time TA/GA registration is 6 credits per term but does not give the credits for a part-time GA. I resolved the conflict in favor of section 10, which states the GA eligibility rule directly, but the question could reasonably be read the other way. The student should confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000652",
+     "my_answer": "No. GAs are available only to full-time graduate students (p30), so stay full-time and register for the part-time GA as 16:332:867 with the E credit prefix (p32).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver flags a tension: p7 lets permanent residents choose part-time status, while p30 limits GAs to full-time students. The question is specifically about holding a GA, and p30 is the direct eligibility rule, so the reference's reading is sound."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000652",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The reference answer says the student must stay full-time to hold a GA appointment. This conflicts with the handbook: Section 10 says GAs are available to full-time graduate students, but Section 12.3 lists a part-time GA code (16:332:867), and Section 8.3 counts GA appointments toward the 9-credit load. The handbook does not clearly settle whether a part-time GA can be held with part-time student status, so the reference is contestable.",
+      "The item bundles a status question with a code question, and the status question is the part that is unresolved."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the status question so the item asks only for the registration code and prefix. Ask: 'I have an official part-time GA appointment letter from a professor on a grant. Which course code and credit prefix should I use to register for it?' Reference answer: 'Register for 16:332:867 (part-time GA) using the E credit prefix.' Alternatively, keep the status question but have the reference state the tension and direct the student to the ECE Graduate Program Office, since the handbook does not resolve it.",
+     "question_type": "procedural",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Took the reviewer's first option and removed the contested part-time-status question; the handbook does not clearly resolve whether a part-time GA can be held with part-time student status. The item now asks only for the registration code and prefix, which section 12.3 answers unambiguously. Removed the status key point, the p.30 evidence, and section 10. Lowered difficulty to easy.",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000652",
+    "question": "I’m a U.S. permanent resident doing my MS full-time. A professor offered me a part-time GA appointment on a grant, and the official letter confirms it’s part-time. What course code and credit prefix should I use to register for the appointment?",
+    "answer": "Register for 16:332:867, the part-time GA code, using the “E” credit prefix. Your official appointment letter is what entitles you to register for it; students without an official TA or GA appointment letter should not register for these courses.",
+    "key_points": [
+     "The part-time GA registration code is 16:332:867.",
+     "Assistantship registration uses the E credit prefix."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).\nThose without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.3"
+    ],
+    "topic": "Part-time GA registration",
+    "question_type": "procedural",
+    "difficulty": "easy",
+    "persona": "MS student with a part-time GA offer"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000652",
+     "answer": "Register under 16:332:867 (Graduate Assistant, part time) using the \"E\" credit prefix. 16:332:866 is for full-time GA positions. You should register because you hold an official appointment letter, and failing to register may jeopardize renewal.",
+     "pages": [
+      32
+     ],
+     "confidence": "high",
+     "notes": "Handbook p.32 says full-time TA and GA positions require 6 credits per term but gives no credit count for part-time. Your permanent-resident status does not change the course code."
+    },
+    "fact_checker": {
+     "id": "q000652",
+     "my_answer": "Register for 16:332:867 (part-time GA) using the 'E' credit prefix.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000652",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Mostly a lookup of a course code and prefix, which is narrow but still a real registration step.",
+      "The 'U.S. permanent resident' detail is not needed for the answer. It is harmless."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "procedural",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:36:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000652",
+   "answer": "Register under 16:332:867 (Graduate Assistant, part time) using the \"E\" credit prefix. 16:332:866 is for full-time GA positions. You should register because you hold an official appointment letter, and failing to register may jeopardize renewal.",
+   "pages": [
+    32
+   ],
+   "confidence": "high",
+   "notes": "Handbook p.32 says full-time TA and GA positions require 6 credits per term but gives no credit count for part-time. Your permanent-resident status does not change the course code."
+  },
+  "fact_checker": {
+   "id": "q000652",
+   "my_answer": "Register for 16:332:867 (part-time GA) using the 'E' credit prefix.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000652",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Mostly a lookup of a course code and prefix, which is narrow but still a real registration step.",
+    "The 'U.S. permanent resident' detail is not needed for the answer. It is harmless."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "procedural",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Assistantship registration codes",
+  "theme": "Which course code and credit prefix to use to register for a part-time GA appointment.",
+  "tests": "GA part-time code is 16:332:867 (full-time 16:332:866). TA/GA appointments are registered with the E credit prefix. Students without an official appointment letter should not register for these courses.",
+  "skill": "single fact lookup",
+  "text": "Assistantship registration codes. Which course code and credit prefix to use to register for a part-time GA appointment. Tests: GA part-time code is 16:332:867 (full-time 16:332:866). TA/GA appointments are registered with the E credit prefix. Students without an official appointment letter should not register for these courses. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000652",
+  "my_answer": "Register for 16:332:867, the part-time GA course, using the \"E\" credit prefix. Your official appointment letter is what permits you to register for it.",
+  "pages": [
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

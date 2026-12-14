@@ -1,0 +1,199 @@
+{
+ "question": "I spent fall on MS academic probation because my cumulative GPA was below 3.0. After spring grades posted, my cumulative GPA rose to 3.08 even with my first F. Does the change in reason reset the probation count, or will the committee review whether I can stay in the program?",
+ "answer": "The Academic Standing Committee must review your case for possible dismissal. The F independently triggers probation despite your recovered GPA, so fall and spring count as two continuous semesters on probation.",
+ "key_points": [
+  "A single F automatically triggers probation even when the cumulative GPA meets the MS minimum.",
+  "Changing the reason for probation does not interrupt the two consecutive probation semesters in this scenario.",
+  "Two continuous semesters on probation require committee review for possible dismissal."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Earning 1 F in any course.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Being on academic probation continuously for two semesters.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4"
+ ],
+ "topic": "Continuous Academic Probation",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student",
+ "id": "q000676",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:04",
+ "source": {
+  "idea": {
+   "category": "Continuous probation with changing causes",
+   "theme": "An MS student whose GPA recovers after one semester on probation but who receives an F and remains on probation the next semester.",
+   "tests": "An F independently triggers probation. Two continuous semesters on probation require review for possible dismissal.",
+   "bank_sim": 0.8166
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student whose GPA recovers after one semester on probation but who receives an F and remains on probation the next",
+   "at": "2026-12-13T18:31:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000676",
+    "question": "I spent fall on MS academic probation because my cumulative GPA was below 3.0. After spring grades posted, my cumulative GPA rose to 3.08 even with my first F. Does the change in reason reset the probation count, or will the committee review whether I can stay in the program?",
+    "answer": "The Academic Standing Committee must review your case for possible dismissal. The F independently triggers probation despite your recovered GPA, so fall and spring count as two continuous semesters on probation.",
+    "key_points": [
+     "A single F automatically triggers probation even when the cumulative GPA meets the MS minimum.",
+     "Changing the reason for probation does not interrupt the two consecutive probation semesters in this scenario.",
+     "Two continuous semesters on probation require committee review for possible dismissal."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Earning 1 F in any course.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Being on academic probation continuously for two semesters.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4"
+    ],
+    "topic": "Continuous Academic Probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000676",
+     "answer": "The change in reason does not reset anything, because the handbook has no reset rule. Earning 1 F automatically triggers academic probation, independent of GPA. So raising your GPA to 3.08 cures the GPA trigger but not the F trigger. If you were on probation continuously through both fall and spring, the handbook lists 'being on academic probation continuously for two semesters' as a situation requiring Academic Standing Committee review for possible dismissal. Review is not automatic dismissal. The handbook also says that failing to raise the GPA within two semesters may lead to a dismissal recommendation, but you did raise it. Ask the Graduate Program Office how your status will be treated.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "low",
+     "notes": "The handbook does not say how probation ends, whether it is counted per reason or continuously, or when the F was earned. If the F came in spring, the two-semester count depends on whether probation continued. This is an ambiguity in the handbook, and the answer depends on how the committee reads it."
+    },
+    "fact_checker": {
+     "id": "q000676",
+     "my_answer": "The handbook does not say how probation semesters are counted or when probation begins or ends, so it cannot settle whether fall plus spring counts as 'continuously for two semesters'; a single F triggers probation, but committee review needs 2 Fs or two continuous probation semesters.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says 'fall and spring count as two continuous semesters on probation'. The handbook (p.29) never defines how a probation semester is counted. It also never says probation stays in place during a semester once a cure is under way.",
+      "The reasoning that the F makes spring a probation semester is flawed. The F was earned in spring, and the handbook (p.29) says only that earning 1 F places a student on probation, which would naturally apply going forward rather than to the semester already completed. Whether the student was on probation during spring depends on facts and mechanics the handbook does not give.",
+      "'The Academic Standing Committee must review your case' is stated as certain. In fact it depends on the undefined continuity rule. A single F is not itself a committee-review trigger; that requires 2 F grades (p.29)."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8 (p.27) gives the student two semesters to raise the GPA. The student did raise it, so the GPA-based path to dismissal does not apply. Whether a new trigger 'continues' the same probation period is not addressed anywhere in the handbook."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000676",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Answer is accurate: a single F automatically triggers probation, and two continuous probation semesters trigger a committee review for possible dismissal.",
+      "Key point 2 ('changing the reason does not interrupt the probation count') is a reasonable inference from the continuity rule but the handbook does not state it directly. This is minor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference says 'fall and spring count as two continuous semesters on probation'. The handbook (p.29) never defines how a probation semester is counted. It also never says probation stays in place during a semester once a cure is under way.\", \"The reasoning that the F makes spring a probation semester is flawed. The F was earned in spring, and the handbook (p.29) says only that earning 1 F pl",
+   "at": "2026-12-13T18:34:10"
+  }
+ ],
+ "updated": "2026-12-13T18:34:10",
+ "reviews": {
+  "solver": {
+   "id": "q000676",
+   "answer": "The change in reason does not reset anything, because the handbook has no reset rule. Earning 1 F automatically triggers academic probation, independent of GPA. So raising your GPA to 3.08 cures the GPA trigger but not the F trigger. If you were on probation continuously through both fall and spring, the handbook lists 'being on academic probation continuously for two semesters' as a situation requiring Academic Standing Committee review for possible dismissal. Review is not automatic dismissal. The handbook also says that failing to raise the GPA within two semesters may lead to a dismissal recommendation, but you did raise it. Ask the Graduate Program Office how your status will be treated.",
+   "pages": [
+    27,
+    29
+   ],
+   "confidence": "low",
+   "notes": "The handbook does not say how probation ends, whether it is counted per reason or continuously, or when the F was earned. If the F came in spring, the two-semester count depends on whether probation continued. This is an ambiguity in the handbook, and the answer depends on how the committee reads it."
+  },
+  "fact_checker": {
+   "id": "q000676",
+   "my_answer": "The handbook does not say how probation semesters are counted or when probation begins or ends, so it cannot settle whether fall plus spring counts as 'continuously for two semesters'; a single F triggers probation, but committee review needs 2 Fs or two continuous probation semesters.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference says 'fall and spring count as two continuous semesters on probation'. The handbook (p.29) never defines how a probation semester is counted. It also never says probation stays in place during a semester once a cure is under way.",
+    "The reasoning that the F makes spring a probation semester is flawed. The F was earned in spring, and the handbook (p.29) says only that earning 1 F places a student on probation, which would naturally apply going forward rather than to the semester already completed. Whether the student was on probation during spring depends on facts and mechanics the handbook does not give.",
+    "'The Academic Standing Committee must review your case' is stated as certain. In fact it depends on the undefined continuity rule. A single F is not itself a committee-review trigger; that requires 2 F grades (p.29)."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Section 8 (p.27) gives the student two semesters to raise the GPA. The student did raise it, so the GPA-based path to dismissal does not apply. Whether a new trigger 'continues' the same probation period is not addressed anywhere in the handbook."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000676",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Answer is accurate: a single F automatically triggers probation, and two continuous probation semesters trigger a committee review for possible dismissal.",
+    "Key point 2 ('changing the reason does not interrupt the probation count') is a reasonable inference from the continuity rule but the handbook does not state it directly. This is minor."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

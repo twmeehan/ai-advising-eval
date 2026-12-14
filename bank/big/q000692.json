@@ -1,0 +1,218 @@
+{
+ "question": "I just finished my first semester as a PhD Fellow. My grades are good, but the professor I've been working with hasn't agreed to be my research advisor. A labmate says I have two years to find one. Does that mean I'm still meeting the advisor expectation at my first fellowship review, and does being without an advisor this semester trigger academic probation?",
+ "answer": "You have missed the first-semester fellowship expectation to secure a research advisor. Being without one at the end of your first semester does not by itself trigger academic probation. That automatic probation rule applies after two years without a dissertation advisor as a pre-qualifying PhD student.",
+ "key_points": [
+  "A new PhD Fellow is expected to secure a research advisor by the end of the first semester.",
+  "Missing that expectation does not by itself trigger first-semester academic probation.",
+  "Automatic advisor-related probation applies after two years without a dissertation advisor for a pre-qualifying PhD student."
+ ],
+ "evidence": [
+  {
+   "page": 31,
+   "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "if they are pursuing the MS with a\nthesis option or a PhD, they should have secured a research advisor by the end of their first semester.",
+   "found_pages": [
+    31
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "A pre-qualifying PhD student spending two years without securing a dissertation advisor.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4",
+  "11"
+ ],
+ "topic": "Fellowship advisor review",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "first-year PhD Fellow",
+ "id": "q000692",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:12",
+ "source": {
+  "idea": {
+   "category": "First-semester fellowship expectations and PhD probation",
+   "theme": "A new PhD Fellow who ends the first semester without a research advisor expects the two-year probation threshold to settle their first fellowship review.",
+   "tests": "New Fellows are reviewed after their first semester, and those pursuing a PhD are expected to have secured a research advisor by then. Automatic advisor-related probation for a pre-qualifying PhD student applies after two years.",
+   "bank_sim": 0.8316
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A new PhD Fellow who ends the first semester without a research advisor expects the two-year probation threshold to sett",
+   "at": "2026-12-13T18:31:12"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:34:11",
+   "version": {
+    "id": "q000692",
+    "question": "I just finished my first semester as a PhD Fellow. My grades are good, but the professor I've been working with hasn't agreed to be my research advisor. A labmate says I have two years to find one. Does that mean I'm still meeting the advisor expectation at my first fellowship review, and does being without an advisor this semester trigger academic probation?",
+    "answer": "You have missed the first-semester fellowship expectation to secure a research advisor. Being without one at the end of your first semester does not by itself trigger academic probation. That automatic probation rule applies after two years without a dissertation advisor as a pre-qualifying PhD student.",
+    "key_points": [
+     "A new PhD Fellow is expected to secure a research advisor by the end of the first semester.",
+     "Missing that expectation does not by itself trigger first-semester academic probation.",
+     "Automatic advisor-related probation applies after two years without a dissertation advisor for a pre-qualifying PhD student."
+    ],
+    "evidence": [
+     {
+      "page": 31,
+      "quote": "New TAs and Fellows in the ECE Graduate Program are reviewed after their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "if they are pursuing the MS with a\nthesis option or a PhD, they should have secured a research advisor by the end of their first semester.",
+      "found_pages": [
+       31
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "A pre-qualifying PhD student spending two years without securing a dissertation advisor.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "11"
+    ],
+    "topic": "Fellowship advisor review",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "first-year PhD Fellow"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000692",
+     "answer": "No to both as worded. The 'two years' applies to academic probation for PhD students: those without a research advisor within the first two years are placed on probation. But the reappointment expectation for a Fellow is separate: a Fellow in the thesis/PhD track should have secured a research advisor by the end of the first semester, and new Fellows are reviewed after the first semester. So you are not meeting the first-review advisor expectation, even though that review does not itself trigger probation. Lacking an advisor this semester does not trigger academic probation; probation comes after two years without a dissertation advisor. Reappointment may be at risk. Fellows also need outstanding academic progress and a record of service. Talk to the Graduate Director.",
+     "pages": [
+      27,
+      29,
+      31
+     ],
+     "confidence": "high",
+     "notes": "The handbook is in tension: advisor required by end of first semester for TAs/Fellows (p.31) versus two-year probation trigger (p.27, 29). The handbook does not state the consequence of missing the first-semester expectation."
+    },
+    "fact_checker": {
+     "id": "q000692",
+     "my_answer": "No. A new PhD Fellow should have secured a research advisor by the end of the first semester (p.31), so you are not meeting that review expectation. Lacking an advisor now does not trigger academic probation; the advisor-related probation trigger is two years without one (pp.27, 29).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000692",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two closely related parts about the same advisor expectation. Acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:34:11"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000692",
+   "answer": "No to both as worded. The 'two years' applies to academic probation for PhD students: those without a research advisor within the first two years are placed on probation. But the reappointment expectation for a Fellow is separate: a Fellow in the thesis/PhD track should have secured a research advisor by the end of the first semester, and new Fellows are reviewed after the first semester. So you are not meeting the first-review advisor expectation, even though that review does not itself trigger probation. Lacking an advisor this semester does not trigger academic probation; probation comes after two years without a dissertation advisor. Reappointment may be at risk. Fellows also need outstanding academic progress and a record of service. Talk to the Graduate Director.",
+   "pages": [
+    27,
+    29,
+    31
+   ],
+   "confidence": "high",
+   "notes": "The handbook is in tension: advisor required by end of first semester for TAs/Fellows (p.31) versus two-year probation trigger (p.27, 29). The handbook does not state the consequence of missing the first-semester expectation."
+  },
+  "fact_checker": {
+   "id": "q000692",
+   "my_answer": "No. A new PhD Fellow should have secured a research advisor by the end of the first semester (p.31), so you are not meeting that review expectation. Lacking an advisor now does not trigger academic probation; the advisor-related probation trigger is two years without one (pp.27, 29).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000692",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Two closely related parts about the same advisor expectation. Acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD fellow advisor expectation and probation",
+  "theme": "Whether lacking a research advisor after the first semester breaches the fellowship review expectation and whether it triggers academic probation.",
+  "tests": "New TAs and Fellows are reviewed after their first semester. PhD (and MS thesis) students are expected to have secured a research advisor by the end of the first semester. Automatic academic probation for advisor reasons applies only to a pre-qualifying PhD student who spends two years without a dissertation advisor, not after one semester.",
+  "skill": "apply a rule to a case; distinguish an expectation from a probation trigger",
+  "text": "PhD fellow advisor expectation and probation. Whether lacking a research advisor after the first semester breaches the fellowship review expectation and whether it triggers academic probation. Tests: New TAs and Fellows are reviewed after their first semester. PhD (and MS thesis) students are expected to have secured a research advisor by the end of the first semester. Automatic academic probation for advisor reasons applies only to a pre-qualifying PhD student who spends two years without a dissertation advisor, not after one semester. Skill: apply a rule to a case; distinguish an expectation from a probation trigger."
+ },
+ "audit": {
+  "id": "q000692",
+  "my_answer": "No. As a new Fellow pursuing a PhD, you were expected to have secured a research advisor by the end of your first semester, and Fellows are reviewed after their first semester (p.31). So you do not currently meet that expectation. The two-year window your labmate mentioned applies to automatic academic probation, not to the fellowship expectation. A pre-qualifying PhD student who goes two years without securing a dissertation advisor is placed on probation (p.27, p.29). Being without an advisor after one semester does not by itself trigger probation.",
+  "pages": [
+   31,
+   27,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

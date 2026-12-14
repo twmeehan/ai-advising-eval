@@ -1,0 +1,272 @@
+{
+ "question": "I'm an F-1 PhD candidate. I've passed my qualifying exam, finished all my coursework, and have an approved Reduced Credit Load for spring. Can I use Matriculation Continued to stay enrolled this spring without registering for research?",
+ "answer": "No. As a post-qualifying PhD student, you are ineligible for Matriculation Continued and must register for at least one research credit each semester until degree completion.",
+ "key_points": [
+  "A post-qualifying PhD student is ineligible for Matriculation Continued.",
+  "A post-qualifying PhD student must register for at least one research credit each semester until degree completion."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "12.1"
+ ],
+ "topic": "Doctoral Research Registration",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "post-qualifying F-1 PhD student",
+ "id": "q000796",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Reduced Credit Load and doctoral registration",
+   "theme": "A post-qualifying international PhD student with an approved Reduced Credit Load wants to skip research registration while writing away from campus.",
+   "tests": "Reduced Credit Load approval addresses the international full-course-load requirement. Post-qualifying PhD students must register for at least one research credit each semester through degree completion.",
+   "bank_sim": 0.8341
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A post-qualifying international PhD student with an approved Reduced Credit Load wants to skip research registration whi",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:52:34",
+   "version": {
+    "id": "q000796",
+    "question": "I’m an F-1 PhD candidate. I’ve passed my qualifying exam, finished all my coursework, and have an approved Reduced Credit Load for spring. I’ll be writing my dissertation away from campus. Can I use Matriculation Continued to stay enrolled this spring without registering for research?",
+    "answer": "No. Your Reduced Credit Load approval covers the international full-time course-load requirement. As a post-qualifying PhD student, you must register for at least one research credit each semester until degree completion and are ineligible for Matriculation Continued.",
+    "key_points": [
+     "A post-qualifying PhD student is ineligible for Matriculation Continued.",
+     "A post-qualifying PhD student must register for at least one research credit each semester until degree completion.",
+     "Reduced Credit Load approval addresses the international full-time course-load requirement."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "F-1 and J-1 students must enroll in a full course load—equivalent to a minimum of 9 credits—every fall\nand spring semester.",
+      "found_pages": [
+       60
+      ]
+     },
+     {
+      "page": 60,
+      "quote": "If students find themselves unable to meet this requirement, or if they fit a situation\nthat qualifies for full-course status despite not taking a full-time credit load, they must obtain approval for\na reduced credit load.",
+      "found_pages": [
+       60
+      ]
+     }
+    ],
+    "sections": [
+     "12.1",
+     "Appendix G.3"
+    ],
+    "topic": "Doctoral Research Registration",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "post-qualifying F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000796",
+     "answer": "No. Post-qualifying PhD students (candidates) are not eligible for Matriculation Continued status. They must register for at least one research credit each semester until they finish the degree. Your approved RCL is an immigration-side approval and does not change the registration requirement. You should register for at least 1 credit of 16:332:701/702.",
+     "pages": [
+      32,
+      29,
+      60
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not address writing the dissertation off campus. The restriction applies to all post-qualifying students regardless of location. Confirm RCL details with Rutgers Global."
+    },
+    "fact_checker": {
+     "id": "q000796",
+     "my_answer": "No. Post-qualifying PhD students cannot use Matriculation Continued and must register for at least one research credit every semester until degree completion; an approved RCL does not change this.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000796",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer's first sentence ('Your Reduced Credit Load approval covers the international full-time course-load requirement') goes beyond the handbook, which describes RCL as a Rutgers Global process for immigration status and does not say it satisfies the research-credit requirement. It also does not answer the question asked.",
+      "Key point 3 (RCL addresses the full-time course-load requirement) is not needed to answer whether Matriculation Continued is allowed, so it goes beyond what the question asks.",
+      "The off-campus dissertation detail is irrelevant to the answer and adds distraction without changing the verdict.",
+      "The core rule (post-qualifying PhD students are ineligible for Matriculation Continued and must register for at least one research credit each semester) is well supported by Section 12.1."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the RCL key point and the sentence about RCL covering the course-load requirement from the answer. Reduce the answer to: 'No. As a post-qualifying PhD student, you are ineligible for Matriculation Continued and must register for at least one research credit each semester until degree completion.' Keep the two research-credit and ineligibility key points. Optionally drop the off-campus sentence from the question.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per the quality reviewer, I removed the unsupported claim that RCL covers the course-load requirement and dropped the RCL key point and its p.60 evidence and section. I also removed the off-campus dissertation detail from the question. The RCL approval stays in the question only as a distractor, and the answer is now just the Section 12.1 rule.",
+   "at": "2026-12-13T18:53:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:54:28",
+   "version": {
+    "id": "q000796",
+    "question": "I'm an F-1 PhD candidate. I've passed my qualifying exam, finished all my coursework, and have an approved Reduced Credit Load for spring. Can I use Matriculation Continued to stay enrolled this spring without registering for research?",
+    "answer": "No. As a post-qualifying PhD student, you are ineligible for Matriculation Continued and must register for at least one research credit each semester until degree completion.",
+    "key_points": [
+     "A post-qualifying PhD student is ineligible for Matriculation Continued.",
+     "A post-qualifying PhD student must register for at least one research credit each semester until degree completion."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Conversely, post-qualifying PhD\nstudents are not eligible for this status and are required to register for a minimum of one research\ncredit each semester until their degree completion.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "12.1"
+    ],
+    "topic": "Doctoral Research Registration",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "post-qualifying F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000796",
+     "answer": "No. Post-qualifying PhD students (candidates) are not eligible for Matriculation Continued status. They must register for at least one research credit every semester until the degree is completed. Matriculation Continued is only for pre-qualifying PhD students who have finished coursework and are waiting to take the qualifying exam.",
+     "pages": [
+      32
+     ],
+     "confidence": "high",
+     "notes": "The approved RCL is an immigration and credit-load matter handled through Rutgers Global (App. G.3, p.60). The handbook does not say it removes the research-credit registration requirement. The handbook does not say which research course (701/702) to use, nor how this interacts with a 0-credit load under RCL. It only says at least 1 research credit."
+    },
+    "fact_checker": {
+     "id": "q000796",
+     "my_answer": "No. Post-qualifying PhD students are not eligible for Matriculation Continued and must register for at least one research credit every semester until they finish the degree; an approved RCL does not change this.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000796",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The approved Reduced Credit Load detail is a distractor. It does not change the Matriculation Continued answer, and the handbook's RCL rules apply to registration hours rather than to the research-credit requirement. The item is still gradeable because the answer does not depend on it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:54:28"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:50"
+  }
+ ],
+ "updated": "2026-12-13T18:55:50",
+ "reviews": {
+  "solver": {
+   "id": "q000796",
+   "answer": "No. Post-qualifying PhD students (candidates) are not eligible for Matriculation Continued status. They must register for at least one research credit every semester until the degree is completed. Matriculation Continued is only for pre-qualifying PhD students who have finished coursework and are waiting to take the qualifying exam.",
+   "pages": [
+    32
+   ],
+   "confidence": "high",
+   "notes": "The approved RCL is an immigration and credit-load matter handled through Rutgers Global (App. G.3, p.60). The handbook does not say it removes the research-credit registration requirement. The handbook does not say which research course (701/702) to use, nor how this interacts with a 0-credit load under RCL. It only says at least 1 research credit."
+  },
+  "fact_checker": {
+   "id": "q000796",
+   "my_answer": "No. Post-qualifying PhD students are not eligible for Matriculation Continued and must register for at least one research credit every semester until they finish the degree; an approved RCL does not change this.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000796",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The approved Reduced Credit Load detail is a distractor. It does not change the Matriculation Continued answer, and the handbook's RCL rules apply to registration hours rather than to the research-credit requirement. The item is still gradeable because the answer does not depend on it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Matriculation Continued eligibility for PhD",
+  "theme": "Whether a post-qualifying PhD student can use Matriculation Continued instead of registering for research.",
+  "tests": "Post-qualifying PhD students are not eligible for Matriculation Continued and must register for at least one research credit every semester until degree completion; having finished coursework or a reduced credit load does not change this.",
+  "skill": "apply a rule to a case",
+  "text": "Matriculation Continued eligibility for PhD. Whether a post-qualifying PhD student can use Matriculation Continued instead of registering for research. Tests: Post-qualifying PhD students are not eligible for Matriculation Continued and must register for at least one research credit every semester until degree completion; having finished coursework or a reduced credit load does not change this. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000796",
+  "my_answer": "No. Post-qualifying PhD students are not eligible for Matriculation Continued. You must register for at least one research credit each semester until you complete the degree (p.32). The approved RCL does not change this; it only covers your reduced load for immigration purposes (p.60).",
+  "pages": [
+   32,
+   60
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

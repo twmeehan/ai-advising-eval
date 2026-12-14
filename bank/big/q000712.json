@@ -1,0 +1,480 @@
+{
+ "question": "I'm reviewing a PhD student's Electronic Devices, Circuits and Systems qualifying exam eligibility. She has 3 credits that were approved for transfer from another university for a course on her qualifying core list, and she earned an A in that course. Can that transferred A count toward her 3.75 qualifying GPA?",
+ "answer": "No. For Electronic Devices, Circuits and Systems, transfer credit for a qualifying prerequisite course cannot be used toward the Qualifying Exam requirement, and that requirement includes the 3.75 combined GPA.",
+ "key_points": [
+  "Transfer credit for a qualifying prerequisite course cannot be used toward the Qualifying Exam requirement, so the transferred A does not count toward the 3.75 GPA."
+ ],
+ "evidence": [
+  {
+   "page": 51,
+   "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement.",
+   "found_pages": [
+    49,
+    51
+   ]
+  },
+  {
+   "page": 51,
+   "quote": "The combined GPA\nof the three Core and the Restricted Elective courses must be at least 3.75.",
+   "found_pages": [
+    49,
+    51
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix C.10"
+ ],
+ "topic": "Transfer credits and qualifying GPA",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q000712",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:14",
+ "source": {
+  "idea": {
+   "category": "EDCS PhD degree credits and qualifying credits",
+   "theme": "Reconciling a PhD degree audit with a qualifying-exam plan after an EDCS student's external graduate core course has been approved for transfer.",
+   "tests": "Approved external graduate coursework can count toward the PhD degree within the 24-credit transfer cap. EDCS excludes transferred prerequisites from the qualifying requirements and provides a different course mix for students with transferred cores.",
+   "bank_sim": 0.8003
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Reconciling a PhD degree audit with a qualifying-exam plan after an EDCS student's external graduate core course has bee",
+   "at": "2026-12-13T18:46:14"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:47:58",
+   "version": {
+    "id": "q000712",
+    "question": "I'm reviewing a PhD student's Electronic Devices, Circuits and Systems degree audit. She has 33 Rutgers graduate coursework credits and 3 credits that were approved for transfer from another university for a course on her qualifying core list. She earned an A in that course. Does she now meet the 36-credit degree coursework minimum, and which courses should I use for her 3.75 qualifying GPA check?",
+    "answer": "Yes. The approved transfer brings her degree coursework total to 36 credits. For the qualifying GPA, use two Core courses and two Restricted Electives, which must have a combined GPA of at least 3.75. The transferred A is excluded from that calculation.",
+    "key_points": [
+     "The approved transfer brings the degree coursework total to 36 credits.",
+     "The transferred course grade is excluded from the qualifying GPA.",
+     "The qualifying GPA uses two Core courses and two Restricted Electives.",
+     "The combined qualifying GPA must be at least 3.75."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "PhD students can transfer up to 24 graduate course credits from another\ninstitution, usually stemming from the student’s MS degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "The combined GPA of the three Core and the Restricted Elective courses must be at least 3.75.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement. However, students can replace them with\nadditional Restricted Elective courses.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "A student with transfer credit for 1 Core course can take 2 Core courses, 2 Restricted Elective\ncourses, and 1 Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "7",
+     "Appendix C.10"
+    ],
+    "topic": "Degree and qualifying credits",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000712",
+     "answer": "Yes on total coursework, if the transfer is valid: 33 + 3 = 36 graduate coursework credits, which meets the 36-credit minimum (within the 72-credit total, with 24 dissertation research credits). Up to 24 transfer credits are allowed for PhD students. For the Electronic Devices, Circuits and Systems qualifying check, the transferred course cannot count toward the qualifying requirement, so exclude it and use only Rutgers-taken courses. Her 3.75 GPA is computed on the three core courses plus one restricted elective; the transfer can be replaced by additional restricted electives. The math elective needs a separate B+ or higher.",
+     "pages": [
+      18,
+      19,
+      26,
+      27,
+      51
+     ],
+     "confidence": "medium",
+     "notes": "The A in the transferred course does not enter the 3.75 calculation. Transfer eligibility conditions (9 Rutgers credits with B or higher, grade B or above, within six years, not an online course) are assumed to have been met since the credit was approved."
+    },
+    "fact_checker": {
+     "id": "q000712",
+     "my_answer": "Yes: 33 + 3 = 36 coursework credits. The transferred core course cannot count toward the EDCS qualifying requirement (p. 51), so her 3.75 check uses Rutgers-taken courses: either 2 Core + 2 Restricted Electives under the transfer-replacement option, or 3 Rutgers Core + 1 Restricted Elective.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer and key point 'use two Core courses and two Restricted Electives' are too prescriptive. Page 51 says students 'can' replace transferred core credits with additional Restricted Electives and that a student with transfer credit for 1 Core course 'can take' 2 Core + 2 RE. This is an option, not a mandate. The standard 3 Core + 1 RE combination of Rutgers courses remains valid.",
+      "The 3.75 threshold is stated explicitly only for 'the three Core and the Restricted Elective courses' (p. 51). Applying it to the 2+2 replacement set is a reasonable inference, but the answer presents it as stated fact."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The blind solver's answer is internally inconsistent: it says 3 core + 1 RE, then mentions replacement. The reference is closer to the handbook but overstates the 2+2 path as the only one."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the answer to: 'Yes—the approved transfer brings her coursework to 36 credits. The transferred core course cannot count toward the qualifying requirement, so exclude its A. Her 3.75 combined GPA is computed on four Rutgers-taken courses: either 2 Core + 2 Restricted Electives (the handbook's replacement option) or 3 Core + 1 Restricted Elective.' Replace key point 3 with: 'The qualifying set may be 2 Core + 2 Restricted Electives in place of the transferred core course (or 3 Rutgers Core + 1 RE).'"
+    },
+    "quality": {
+     "id": "q000712",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Multi-hop and well targeted. Appendix C.10 says transfer credit for a prerequisite cannot count toward the qualifying GPA and must be replaced by a Restricted Elective, which yields two Core and two Restricted Electives. Section 4.1 sets the 36-credit graduate-coursework minimum, and Section 7 governs transfer. The answer's 'Yes' assumes transferred graduate credits count toward the 36, which the handbook does not state explicitly but is reasonable. The two parts are closely related."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The reviewer showed that 'which courses should I use' had more than one valid answer: the 2 Core + 2 RE replacement option or 3 Rutgers Core + 1 RE. The 3.75 threshold is also stated explicitly only for the 3 Core + 1 RE set. Following the instruction to narrow the question rather than lengthen the answer, the second part now asks only whether the transferred A can count toward the 3.75 q",
+   "at": "2026-12-13T18:48:31"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:49:24",
+   "version": {
+    "id": "q000712",
+    "question": "I'm reviewing a PhD student's Electronic Devices, Circuits and Systems degree audit. She has 33 Rutgers graduate coursework credits and 3 credits that were approved for transfer from another university for a course on her qualifying core list. She earned an A in that course. Does she now meet the 36-credit degree coursework minimum, and can that transferred A count toward her 3.75 qualifying GPA?",
+    "answer": "Yes, the approved 3 transfer credits bring her graduate coursework to 36 credits, which meets the minimum. No, the transferred A cannot count toward her qualifying GPA, because transfer credits for Electronic Devices, Circuits and Systems prerequisite courses cannot be used toward the Qualifying Exam requirement.",
+    "key_points": [
+     "The approved transfer brings her degree coursework total to 36 credits, meeting the minimum.",
+     "The transferred course cannot count toward the qualifying exam requirement or its 3.75 GPA."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "PhD students can transfer up to 24 graduate course credits from another\ninstitution, usually stemming from the student’s MS degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement.",
+      "found_pages": [
+       49,
+       51
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "7",
+     "Appendix C.10"
+    ],
+    "topic": "Degree and qualifying credits",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000712",
+     "answer": "Yes on the credit count, no on the GPA. 33 Rutgers credits plus 3 approved transfer credits make 36, which meets the 36-credit graduate coursework minimum. PhD students may transfer up to 24 credits. However, in Electronic Devices, Circuits and Systems, transfer credits for a qualifying core course cannot be used toward the qualifying requirement, so that A does not count toward the 3.75 GPA. She must replace it with an additional Restricted Elective course taken at Rutgers.",
+     "pages": [
+      18,
+      19,
+      27,
+      51
+     ],
+     "confidence": "high",
+     "notes": "The 36 credits cover coursework only. She still needs 72 total credits, including 24 of dissertation research (332:701/702), and a 3.5 overall GPA. The transfer must also meet the general rules: grade of B or better, taken within the last six years, and approved by SGS."
+    },
+    "fact_checker": {
+     "id": "q000712",
+     "my_answer": "Yes, 33 + 3 = 36 graduate coursework credits meets the minimum (PhD students may transfer up to 24 credits, p. 27). No, the transferred A cannot count, because in Electronic Devices, Circuits and Systems transfer credits for qualifying prerequisite courses cannot be used toward the Qualifying Exam requirement (p. 51).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000712",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The first half ('the approved transfer brings her to 36 credits, meeting the minimum') depends on an inference the handbook does not state: that approved transfer credits count toward the 36-credit graduate-coursework minimum. The reference answer presents this as settled.",
+      "The question bundles two parts, and one of them rests on that unstated inference, so the item is not cleanly gradeable.",
+      "The second half is well grounded: Appendix C.10 (Electronic Devices, Circuits and Systems) says transfer credits for prerequisite courses cannot be used toward the Qualifying Exam requirement."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the 36-credit sub-question and its first key point. Keep only the question about whether the transferred A can count toward the 3.75 qualifying GPA, and reduce the answer to: 'No. For Electronic Devices, Circuits and Systems, transfer credits for prerequisite courses cannot be used toward the Qualifying Exam requirement (Appendix C.10), though she may replace them with additional restricted electives.' Keep the single key point about the transferred course being excluded from the qualifying requirement and GPA. Alternatively, add 'assume approved transfer credits count as graduate coursework' to the question and keep both halves.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the 36-credit sub-question and its key point, because the handbook does not say whether approved transfer credits count toward the 36-credit coursework minimum. The item now tests only the well-grounded Appendix C.10 rule that transfer credits cannot count toward the qualifying exam requirement. Removed the now-irrelevant 33-credit detail and the p. 19 and p. 27 evidence, and adde",
+   "at": "2026-12-13T18:50:08"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:50:54",
+   "version": {
+    "id": "q000712",
+    "question": "I'm reviewing a PhD student's Electronic Devices, Circuits and Systems qualifying exam eligibility. She has 3 credits that were approved for transfer from another university for a course on her qualifying core list, and she earned an A in that course. Can that transferred A count toward her 3.75 qualifying GPA?",
+    "answer": "No. For Electronic Devices, Circuits and Systems, transfer credits for any qualifying prerequisite course cannot be used toward the Qualifying Exam requirement. She can instead replace the transferred core course with an additional Restricted Elective course.",
+    "key_points": [
+     "The transferred course cannot count toward the qualifying exam requirement, including its 3.75 GPA."
+    ],
+    "evidence": [
+     {
+      "page": 51,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement. However, students can replace them with\nadditional Restricted Elective courses.",
+      "found_pages": [
+       49,
+       51
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.10"
+    ],
+    "topic": "Transfer credits and qualifying GPA",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000712",
+     "answer": "No. For Electronic Devices, Circuits and Systems, credits received by transfer for a prerequisite course cannot be used toward the qualifying exam requirement, so the transferred A cannot count toward the 3.75 GPA. She must replace it with an additional Restricted Elective course: with transfer credit for 1 Core course she takes 2 Core courses, 2 Restricted Electives, and 1 Restricted Mathematics Elective (the math elective still needs B+ or higher). The 3.75 combined GPA is computed over the three Core and the Restricted Elective courses she takes at Rutgers.",
+     "pages": [
+      51,
+      19
+     ],
+     "confidence": "high",
+     "notes": "The handbook's phrase for the 3.75 GPA structure is stated in terms of '3 Core + 1 Restricted Elective', and the replacement scenario lists 2 Core + 2 Restricted Electives; the combined GPA covering the replacement set is implied rather than restated. The same transfer rule appears for Computer Engineering (p.49); other specializations' appendices are silent on it."
+    },
+    "fact_checker": {
+     "id": "q000712",
+     "my_answer": "No. For Electronic Devices, Circuits and Systems, transfer credits for any listed prerequisite course cannot be used toward the Qualifying Exam requirement, so the transferred A does not count toward the 3.75 GPA; she can replace that course with an additional Restricted Elective (p.51).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000712",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The reference answer's second sentence (replace with an additional Restricted Elective) goes beyond what the question asks and is not covered by any key point, which violates the 'limited to what was asked' standard.",
+      "The 3.75 GPA point is an inference from the general 'cannot be used toward the Qualifying Exam requirement' wording; the handbook does not name the GPA explicitly for transfer credits. This is reasonable, but the key point should stay tied to the stated rule.",
+      "The rule is fairly direct once the Electronic Devices appendix is located; 'medium' is acceptable."
+     ],
+     "verdict": "revise",
+     "fix": "Shorten the answer to the direct verdict and its basis: 'No. For Electronic Devices, Circuits and Systems, transfer credit for a qualifying prerequisite course cannot be used toward the Qualifying Exam requirement, including the 3.75 GPA.' Delete the replacement-course sentence, or add a matching key point if you keep it. Keep the single key point, worded to match.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the replacement-course sentence because the question did not ask for it. The answer is now the direct verdict and its basis. The key point is reworded to follow the handbook's stated rule, which bars transfer credit from the Qualifying Exam requirement; that requirement includes the 3.75 combined GPA.",
+   "at": "2026-12-13T18:51:19"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:52:02",
+   "version": {
+    "id": "q000712",
+    "question": "I'm reviewing a PhD student's Electronic Devices, Circuits and Systems qualifying exam eligibility. She has 3 credits that were approved for transfer from another university for a course on her qualifying core list, and she earned an A in that course. Can that transferred A count toward her 3.75 qualifying GPA?",
+    "answer": "No. For Electronic Devices, Circuits and Systems, transfer credit for a qualifying prerequisite course cannot be used toward the Qualifying Exam requirement, and that requirement includes the 3.75 combined GPA.",
+    "key_points": [
+     "Transfer credit for a qualifying prerequisite course cannot be used toward the Qualifying Exam requirement, so the transferred A does not count toward the 3.75 GPA."
+    ],
+    "evidence": [
+     {
+      "page": 51,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "The combined GPA\nof the three Core and the Restricted Elective courses must be at least 3.75.",
+      "found_pages": [
+       49,
+       51
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.10"
+    ],
+    "topic": "Transfer credits and qualifying GPA",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000712",
+     "answer": "No. In Electronic Devices, Circuits and Systems, credits transferred for any qualifying prerequisite course cannot be used toward the qualifying exam requirement, so the transferred A cannot count toward the 3.75 GPA. She needs 3 Core courses, 1 Restricted Elective and 1 Restricted Math Elective (B+ or higher). With transfer credit for 1 Core course, she must instead take 2 Core courses, 2 Restricted Electives and the Math Elective at Rutgers. The 3.75 GPA is computed over the Core and Restricted Elective courses she takes at Rutgers.",
+     "pages": [
+      51,
+      52
+     ],
+     "confidence": "high",
+     "notes": "The rule is stated in C.10 (and C.7). The handbook does not say whether the transferred course still counts toward the 72 total degree credits, but that is not what was asked."
+    },
+    "fact_checker": {
+     "id": "q000712",
+     "my_answer": "No. Under C.10, transfer credit for an EDCS qualifying prerequisite course cannot be used toward the Qualifying Exam requirement, and that requirement includes the 3.75 combined Core/Restricted Elective GPA, so the transferred A does not count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000712",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Slightly leading in framing: the phrasing 'approved for transfer' and 'earned an A' sets up a 'No' answer, but the question still requires applying the specific Electronic Devices, Circuits and Systems rule, so this does not make it trivial.",
+      "The reference answer's clause that the transfer restriction 'includes the 3.75 combined GPA' is a reasonable reading of Appendix C.10 but is stated slightly more broadly than the handbook's wording. The key point is consistent with the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T18:52:02"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:53:32"
+  }
+ ],
+ "updated": "2026-12-13T18:53:32",
+ "reviews": {
+  "solver": {
+   "id": "q000712",
+   "answer": "No. In Electronic Devices, Circuits and Systems, credits transferred for any qualifying prerequisite course cannot be used toward the qualifying exam requirement, so the transferred A cannot count toward the 3.75 GPA. She needs 3 Core courses, 1 Restricted Elective and 1 Restricted Math Elective (B+ or higher). With transfer credit for 1 Core course, she must instead take 2 Core courses, 2 Restricted Electives and the Math Elective at Rutgers. The 3.75 GPA is computed over the Core and Restricted Elective courses she takes at Rutgers.",
+   "pages": [
+    51,
+    52
+   ],
+   "confidence": "high",
+   "notes": "The rule is stated in C.10 (and C.7). The handbook does not say whether the transferred course still counts toward the 72 total degree credits, but that is not what was asked."
+  },
+  "fact_checker": {
+   "id": "q000712",
+   "my_answer": "No. Under C.10, transfer credit for an EDCS qualifying prerequisite course cannot be used toward the Qualifying Exam requirement, and that requirement includes the 3.75 combined Core/Restricted Elective GPA, so the transferred A does not count.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000712",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Slightly leading in framing: the phrasing 'approved for transfer' and 'earned an A' sets up a 'No' answer, but the question still requires applying the specific Electronic Devices, Circuits and Systems rule, so this does not make it trivial.",
+    "The reference answer's clause that the transfer restriction 'includes the 3.75 combined GPA' is a reasonable reading of Appendix C.10 but is stated slightly more broadly than the handbook's wording. The key point is consistent with the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam requirements, Electronic Devices, Circuits and Systems",
+  "theme": "Whether transferred credit for a qualifying core course can count toward the 3.75 qualifying GPA in the Electronic Devices, Circuits and Systems area.",
+  "tests": "For Electronic Devices, Circuits and Systems, transfer credits for any of the listed qualifying prerequisite courses cannot be used toward the Qualifying Exam requirement. The requirement includes a combined GPA of at least 3.75 across the three Core courses and the Restricted Elective course. A transferred grade therefore does not count toward that GPA.",
+  "skill": "apply a rule to a case",
+  "text": "PhD qualifying exam requirements, Electronic Devices, Circuits and Systems. Whether transferred credit for a qualifying core course can count toward the 3.75 qualifying GPA in the Electronic Devices, Circuits and Systems area. Tests: For Electronic Devices, Circuits and Systems, transfer credits for any of the listed qualifying prerequisite courses cannot be used toward the Qualifying Exam requirement. The requirement includes a combined GPA of at least 3.75 across the three Core courses and the Restricted Elective course. A transferred grade therefore does not count toward that GPA. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000712",
+  "my_answer": "No. For Electronic Devices, Circuits and Systems, transfer credits for any of the listed prerequisite courses cannot be used towards the Qualifying Exam requirement (p. 51). That requirement includes the combined GPA of at least 3.75 across the three Core courses and the Restricted Elective (p. 51). So the transferred A does not count toward the 3.75 qualifying GPA. Instead, she can replace the transferred core course with an additional Restricted Elective, taking 2 Core, 2 Restricted Elective and 1 Restricted Mathematics Elective.",
+  "pages": [
+   51
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

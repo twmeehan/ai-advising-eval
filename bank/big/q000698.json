@@ -1,0 +1,402 @@
+{
+ "question": "I’m an ECE grad student taking Computer Graphics with the N prefix. A classmate said the university’s academic integrity policy only applies to work that earns degree credit. Does it still apply to the project I submit for my S/U grade?",
+ "answer": "Yes. The handbook requires all ECE graduate students to acquaint themselves with the Rutgers–New Brunswick academic integrity policy and says breaches in coursework could result in expulsion. It does not carve out not-for-credit (N-prefix) courses.",
+ "key_points": [
+  "The handbook applies academic integrity consequences to coursework by all ECE graduate students, with no carve-out in the handbook for not-for-credit (N-prefix) courses."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "All graduate students in the ECE Graduate Program must acquaint\nthemselves with the http://nbacademicintegrity.rutgers.edu/home/academic-integrity-policy of Rutgers\nUniversity–New Brunswick.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Breaches of this policy, whether in coursework or research endeavors, carry\nsevere repercussions and could result in expulsion from the graduate program.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "8",
+  "12.6"
+ ],
+ "topic": "Not-for-credit academic integrity",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "ECE graduate student",
+ "id": "q000698",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:09",
+ "source": {
+  "idea": {
+   "category": "Academic integrity in not-for-credit coursework",
+   "theme": "A graduate student registered with an N prefix wants to know whether the academic integrity policy applies to work submitted for an S/U grade.",
+   "tests": "N-prefix students must complete assignments other than the final exam, and Rutgers academic integrity rules apply to graduate students' coursework without an exception for not-for-credit registration.",
+   "bank_sim": 0.7482
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A graduate student registered with an N prefix wants to know whether the academic integrity policy applies to work submi",
+   "at": "2026-12-13T18:46:09"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:47:37",
+   "version": {
+    "id": "q000698",
+    "question": "I’m an ECE grad student taking Computer Graphics with the N prefix. A classmate said the university’s academic integrity policy only applies to work that earns degree credit. Does it still apply to the project I submit for my S/U grade?",
+    "answer": "Yes. The project is coursework, and the academic integrity policy applies to graduate coursework, including assignments submitted in a not-for-credit course.",
+    "key_points": [
+     "The academic integrity policy applies to assignments submitted in an N-prefix course."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Breaches of this policy, whether in coursework or research endeavors, carry\nsevere repercussions and could result in expulsion from the graduate program.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "courses, students are required to complete all assignments except the final exam, and they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "12.6"
+    ],
+    "topic": "Not-for-credit academic integrity",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "ECE graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000698",
+     "answer": "Yes, it still applies. The handbook requires all graduate students in the ECE program to follow the Rutgers New Brunswick academic integrity policy, and says breaches in coursework or research can lead to expulsion (p.28). It does not limit the policy to credit-bearing work. N-prefix courses require you to complete all assignments except the final exam and are graded S or U (p.32-33).",
+     "pages": [
+      28,
+      32,
+      33
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not address the classmate's claim directly. The answer rests on the policy applying to all graduate students and on N-prefix assignments being required work. The policy text itself is on the external Rutgers site, not in the handbook.",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q000698",
+     "my_answer": "Yes: the handbook requires all ECE graduate students to follow the academic integrity policy and makes breaches in coursework subject to severe repercussions, with no carve-out for not-for-credit courses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference states that the policy 'applies to graduate coursework, including assignments submitted in a not-for-credit course' as if the handbook said it. The handbook never mentions N-prefix courses in this context. The conclusion is an inference from 'All graduate students... must acquaint themselves with the... academic integrity policy' and 'Breaches... whether in coursework or research endeavors' (p.28)."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1) Add this p.28 evidence quote: 'All graduate students in the ECE Graduate Program must acquaint themselves with the'. 2) Reword the answer to: 'Yes. The handbook requires all ECE graduate students to follow the academic integrity policy and says breaches in coursework carry severe repercussions, without exempting not-for-credit courses. N-prefix courses still require all assignments except the final exam.' 3) Reword the key point to: 'The handbook applies academic integrity consequences to coursework by all ECE graduate students, with no exemption for N-prefix courses.'"
+    },
+    "quality": {
+     "id": "q000698",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "The handbook never states that the integrity policy covers not-for-credit courses. The answer's 'applies to ... assignments submitted in a not-for-credit course' is an inference presented as a rule.",
+      "The answer is a one-step yes with little advising value, so the item is weak as a benchmark."
+     ],
+     "verdict": "revise",
+     "fix": "Ground the reference answer in the handbook's wording. Replace the answer with: 'Yes. The handbook requires all ECE graduate students to follow the Rutgers-New Brunswick academic integrity policy and says breaches in coursework carry severe repercussions. It makes no exception for not-for-credit courses.' Set the single key point to: 'The handbook makes no exception for not-for-credit coursework, so the integrity policy applies to the S/U project.'",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers flagged that the answer presented an inference as a handbook rule. I reworded the answer and key point to use the handbook's actual wording ('must acquaint themselves with'; breaches in coursework carry severe repercussions) and to state that the handbook makes no exception for not-for-credit courses. I added the p.28 'All graduate students…' quote. I kept the single-key-po",
+   "at": "2026-12-13T18:48:16"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:49:09",
+   "version": {
+    "id": "q000698",
+    "question": "I’m an ECE grad student taking Computer Graphics with the N prefix. A classmate said the university’s academic integrity policy only applies to work that earns degree credit. Does it still apply to the project I submit for my S/U grade?",
+    "answer": "Yes. The handbook says all ECE graduate students must acquaint themselves with the Rutgers–New Brunswick academic integrity policy, and that breaches in coursework carry severe repercussions, up to expulsion. It makes no exception for not-for-credit (N-prefix) courses. Those courses still require you to complete all assignments except the final exam.",
+    "key_points": [
+     "The handbook applies academic integrity consequences to coursework by all ECE graduate students, with no exemption for not-for-credit (N-prefix) courses."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "All graduate students in the ECE Graduate Program must acquaint\nthemselves with the http://nbacademicintegrity.rutgers.edu/home/academic-integrity-policy of Rutgers\nUniversity–New Brunswick.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Breaches of this policy, whether in coursework or research endeavors, carry\nsevere repercussions and could result in expulsion from the graduate program.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "courses, students are required to complete all assignments except the final exam, and they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "12.6"
+    ],
+    "topic": "Not-for-credit academic integrity",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "ECE graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000698",
+     "answer": "Yes, the policy still applies, so your classmate is wrong as far as the handbook goes. The handbook requires all graduate students to know the Rutgers New Brunswick academic integrity policy. It says breaches, whether in coursework or research, carry severe consequences, up to expulsion. It does not limit the policy to credit-bearing work. Under the N-prefix rule you must still complete all assignments except the final exam, so your project is graded S/U and is coursework.",
+     "pages": [
+      27,
+      28,
+      32,
+      33
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never states explicitly that the integrity policy covers non-credit (N-prefix) courses. The answer rests on the wording 'all graduate students' and 'coursework or research'. The full policy text is external (nbacademicintegrity.rutgers.edu), so it is not in the handbook."
+    },
+    "fact_checker": {
+     "id": "q000698",
+     "my_answer": "Yes. The handbook requires all ECE graduate students to know the Rutgers–NB academic integrity policy and says breaches in coursework can lead to expulsion; it makes no exception for N-prefix courses, which still require all assignments except the final exam (pp. 28, 32–33).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000698",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook's academic integrity clause (Section 8) says breaches 'whether in coursework or research' could result in expulsion. It does not mention N-prefix courses. The answer's 'makes no exception' is an inference from silence, so it should say the handbook does not carve out not-for-credit courses.",
+      "The answer says 'up to expulsion', but the handbook says 'could result in expulsion'. The wording overstates the text.",
+      "The answer adds a sentence about completing assignments except the final exam. That is not asked and is not in the key points, so it breaks the 'limited to what was asked' rule."
+     ],
+     "verdict": "revise",
+     "fix": "Change the answer to: 'Yes. The handbook requires all ECE graduate students to acquaint themselves with the Rutgers–New Brunswick academic integrity policy and says breaches in coursework could result in expulsion. It does not carve out not-for-credit (N-prefix) courses.' Delete the final sentence about assignments and the final exam. Keep the single key point, but reword 'with no exemption' to 'with no carve-out in the handbook'.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the quality reviewer's fix. The answer now says the handbook does not carve out not-for-credit courses, rather than 'makes no exception'. 'Up to expulsion' is now 'could result in expulsion', matching the handbook. I removed the unasked sentence about assignments and the final exam, and dropped its p.33 evidence. The key point now says 'no carve-out in the handbook'. I kept the p.",
+   "at": "2026-12-13T18:49:46"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:50:23",
+   "version": {
+    "id": "q000698",
+    "question": "I’m an ECE grad student taking Computer Graphics with the N prefix. A classmate said the university’s academic integrity policy only applies to work that earns degree credit. Does it still apply to the project I submit for my S/U grade?",
+    "answer": "Yes. The handbook requires all ECE graduate students to acquaint themselves with the Rutgers–New Brunswick academic integrity policy and says breaches in coursework could result in expulsion. It does not carve out not-for-credit (N-prefix) courses.",
+    "key_points": [
+     "The handbook applies academic integrity consequences to coursework by all ECE graduate students, with no carve-out in the handbook for not-for-credit (N-prefix) courses."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "All graduate students in the ECE Graduate Program must acquaint\nthemselves with the http://nbacademicintegrity.rutgers.edu/home/academic-integrity-policy of Rutgers\nUniversity–New Brunswick.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Breaches of this policy, whether in coursework or research endeavors, carry\nsevere repercussions and could result in expulsion from the graduate program.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "12.6"
+    ],
+    "topic": "Not-for-credit academic integrity",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "ECE graduate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000698",
+     "answer": "Yes, it still applies. The handbook says all graduate students in the ECE Graduate Program must know and follow the Rutgers–New Brunswick Academic Integrity Policy. Breaches 'whether in coursework or research endeavors' carry severe consequences, up to expulsion. Nothing limits the policy to work that earns degree credit. A course taken with the N prefix is a non-credit course in which you must complete all assignments except the final exam, so your project is still coursework you submit for an S/U grade.",
+     "pages": [
+      28,
+      32,
+      33
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not spell out the policy's scope. It only links to the Rutgers policy, so the exact text of that policy is outside the handbook. The handbook does say the policy covers 'coursework' and applies to all graduate students, and it never carves out non-credit courses. Also, Computer Graphics is 332:560, an ECE course, so there is no outside-department issue."
+    },
+    "fact_checker": {
+     "id": "q000698",
+     "my_answer": "Yes. The handbook says all ECE graduate students must acquaint themselves with the Rutgers–New Brunswick academic integrity policy and that breaches in coursework can lead to expulsion, with no exception for N-prefix (not-for-credit) courses.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000698",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer relies on an inference from the handbook's general 'whether in coursework or research' wording, which is reasonable but not stated for N-prefix courses. The question is somewhat answerable from common sense, so its value as a handbook-dependent test is modest."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T18:50:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:50:37"
+  }
+ ],
+ "updated": "2026-12-13T18:50:37",
+ "reviews": {
+  "solver": {
+   "id": "q000698",
+   "answer": "Yes, it still applies. The handbook says all graduate students in the ECE Graduate Program must know and follow the Rutgers–New Brunswick Academic Integrity Policy. Breaches 'whether in coursework or research endeavors' carry severe consequences, up to expulsion. Nothing limits the policy to work that earns degree credit. A course taken with the N prefix is a non-credit course in which you must complete all assignments except the final exam, so your project is still coursework you submit for an S/U grade.",
+   "pages": [
+    28,
+    32,
+    33
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not spell out the policy's scope. It only links to the Rutgers policy, so the exact text of that policy is outside the handbook. The handbook does say the policy covers 'coursework' and applies to all graduate students, and it never carves out non-credit courses. Also, Computer Graphics is 332:560, an ECE course, so there is no outside-department issue."
+  },
+  "fact_checker": {
+   "id": "q000698",
+   "my_answer": "Yes. The handbook says all ECE graduate students must acquaint themselves with the Rutgers–New Brunswick academic integrity policy and that breaches in coursework can lead to expulsion, with no exception for N-prefix (not-for-credit) courses.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000698",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer relies on an inference from the handbook's general 'whether in coursework or research' wording, which is reasonable but not stated for N-prefix courses. The question is somewhat answerable from common sense, so its value as a handbook-dependent test is modest."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "Academic integrity policy scope",
+  "theme": "Whether the academic integrity policy applies to coursework taken not-for-credit (N prefix, S/U graded).",
+  "tests": "All ECE graduate students must acquaint themselves with the Rutgers–New Brunswick academic integrity policy; breaches in coursework or research can result in expulsion from the program. The handbook makes no exception for not-for-credit (N-prefix) courses.",
+  "skill": "apply a rule to a case; recognise absence of an exception",
+  "text": "Academic integrity policy scope. Whether the academic integrity policy applies to coursework taken not-for-credit (N prefix, S/U graded). Tests: All ECE graduate students must acquaint themselves with the Rutgers–New Brunswick academic integrity policy; breaches in coursework or research can result in expulsion from the program. The handbook makes no exception for not-for-credit (N-prefix) courses. Skill: apply a rule to a case; recognise absence of an exception."
+ },
+ "audit": {
+  "id": "q000698",
+  "my_answer": "Yes, as far as the handbook goes. It says all ECE graduate students must acquaint themselves with the Rutgers–New Brunswick academic integrity policy. It also says breaches, whether in coursework or research, carry severe repercussions and could result in expulsion. Nothing exempts not-for-credit (N-prefix) courses, which are coursework with assignments graded S/U.",
+  "pages": [
+   28,
+   32,
+   33
+  ],
+  "problems": [
+   "Minor: the handbook only tells students to acquaint themselves with the university policy. It does not restate that policy's scope. The reference correctly frames its answer around what the handbook says and the absence of any carve-out, so this is acceptable."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

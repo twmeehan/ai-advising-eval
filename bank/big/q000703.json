@@ -1,0 +1,215 @@
+{
+ "question": "I'm doing my final PhD graduation audit. I have 48 graduate coursework credits, 24 dissertation research credits, a 3.6 GPA, and three completed semesters of ECE Colloquium during the PhD. How many more colloquium semesters do I need, and will that change my credit total?",
+ "answer": "You need one more semester of 16:332:699. The PhD requires four completed semesters of colloquium, and the course carries zero credits, so your total will still be 72.",
+ "key_points": [
+  "One more colloquium semester is required.",
+  "The PhD requires four completed semesters of 16:332:699.",
+  "The additional colloquium semester adds zero credits."
+ ],
+ "evidence": [
+  {
+   "page": 19,
+   "quote": "Colloquium (0 credit): PhD students must complete four (4) semesters of 16:332:699—Colloquium\nin Electrical and Computer Engineering.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Students pursuing a PhD degree must accumulate a minimum of 72 credits and\nuphold a GPA of 3.5 or higher.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1"
+ ],
+ "topic": "PhD colloquium completion",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "graduating PhD candidate",
+ "id": "q000703",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:14",
+ "source": {
+  "idea": {
+   "category": "PhD graduation and zero-credit requirements",
+   "theme": "Auditing graduation readiness for a PhD candidate who has met the credit and GPA requirements but completed only three semesters of colloquium.",
+   "tests": "Four semesters of formally enrolled ECE colloquium are required. The colloquium carries zero credits and is a separate requirement from the 72-credit degree total.",
+   "bank_sim": 0.7716
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Auditing graduation readiness for a PhD candidate who has met the credit and GPA requirements but completed only three s",
+   "at": "2026-12-13T18:46:14"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:47:38",
+   "version": {
+    "id": "q000703",
+    "question": "I'm doing my final PhD graduation audit. I have 48 graduate coursework credits, 24 dissertation research credits, a 3.6 GPA, and three completed semesters of ECE Colloquium during the PhD. How many more colloquium semesters do I need, and will that change my credit total?",
+    "answer": "You need one more semester of 16:332:699. The PhD requires four completed semesters of colloquium, and the course carries zero credits, so your total will still be 72.",
+    "key_points": [
+     "One more colloquium semester is required.",
+     "The PhD requires four completed semesters of 16:332:699.",
+     "The additional colloquium semester adds zero credits."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Colloquium (0 credit): PhD students must complete four (4) semesters of 16:332:699—Colloquium\nin Electrical and Computer Engineering.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Students pursuing a PhD degree must accumulate a minimum of 72 credits and\nuphold a GPA of 3.5 or higher.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1"
+    ],
+    "topic": "PhD colloquium completion",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "graduating PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000703",
+     "answer": "You need one more semester of 16:332:699 Colloquium, because PhD students must complete four semesters and you have three. Colloquium is 0 credit, so it doesn't change your credit total. Your 48 coursework plus 24 research credits equal 72, which meets the 72-credit minimum, the 36-credit coursework minimum, the 24-credit research requirement, and your 3.6 GPA clears the 3.5 minimum.",
+     "pages": [
+      19,
+      18
+     ],
+     "confidence": "high",
+     "notes": "This assumes the 24 research credits are 332:701/702 and that the 48 coursework credits are graduate-level. Qualifying-exam course and grade requirements, which the audit also checks, are not addressed in the question."
+    },
+    "fact_checker": {
+     "id": "q000703",
+     "my_answer": "You need one more semester of 16:332:699, because the PhD requires four. Colloquium is 0 credit, so your total stays at 72 (48 + 24).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000703",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Mildly trivial: the arithmetic is one subtraction (4 required minus 3 completed) plus the fact that colloquium is zero-credit. The GPA and credit figures are distractors, which is acceptable for an easy item.",
+      "The reference answer is direct and within length. Its key points match the answer and the question asks for nothing more."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:47:38"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Check whether Section 12.1's rule (post-qualifying PhD students must register for at least 1 research credit each semester until completion) makes 'your total will still be 72' wrong whenever the fourth colloquium semester is an extra term. I would revise the answer to: the colloquium adds 0 credits, but any additional semester requires at least 1 research credit. Alternative",
+   "at": "2026-12-13T18:48:03"
+  },
+  {
+   "event": "rejected",
+   "why": "human review",
+   "at": "2026-12-13T18:51:22"
+  }
+ ],
+ "updated": "2026-12-13T18:51:22",
+ "reviews": {
+  "solver": {
+   "id": "q000703",
+   "answer": "You need one more semester of 16:332:699 Colloquium, because PhD students must complete four semesters and you have three. Colloquium is 0 credit, so it doesn't change your credit total. Your 48 coursework plus 24 research credits equal 72, which meets the 72-credit minimum, the 36-credit coursework minimum, the 24-credit research requirement, and your 3.6 GPA clears the 3.5 minimum.",
+   "pages": [
+    19,
+    18
+   ],
+   "confidence": "high",
+   "notes": "This assumes the 24 research credits are 332:701/702 and that the 48 coursework credits are graduate-level. Qualifying-exam course and grade requirements, which the audit also checks, are not addressed in the question."
+  },
+  "fact_checker": {
+   "id": "q000703",
+   "my_answer": "You need one more semester of 16:332:699, because the PhD requires four. Colloquium is 0 credit, so your total stays at 72 (48 + 24).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000703",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Mildly trivial: the arithmetic is one subtraction (4 required minus 3 completed) plus the fact that colloquium is zero-credit. The GPA and credit figures are distractors, which is acceptable for an easy item.",
+    "The reference answer is direct and within length. Its key points match the answer and the question asks for nothing more."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "PhD degree requirements: colloquium and credits",
+  "theme": "How many more semesters of ECE Colloquium a PhD student needs and whether it affects the credit total.",
+  "tests": "PhD requires four semesters of 16:332:699 Colloquium, which carries 0 credits; PhD requires minimum 72 credits and a 3.5 GPA.",
+  "skill": "count requirements and apply to a case",
+  "text": "PhD degree requirements: colloquium and credits. How many more semesters of ECE Colloquium a PhD student needs and whether it affects the credit total. Tests: PhD requires four semesters of 16:332:699 Colloquium, which carries 0 credits; PhD requires minimum 72 credits and a 3.5 GPA. Skill: count requirements and apply to a case."
+ },
+ "audit": {
+  "id": "q000703",
+  "my_answer": "You need one more semester of 16:332:699, because the PhD requires four and the course carries 0 credits. Your 48 + 24 = 72 credits and 3.6 GPA already meet the 72-credit and 3.5 GPA minimums. However, if that extra colloquium semester is an additional term of enrollment, Section 12.1 requires post-qualifying PhD students to register for at least one research credit every semester until degree completion. Matriculation Continued status is not available to them. So the colloquium itself adds 0 credits, but the required research registration would likely push your total above 72, unless the current semester's credits are already included in your 72.",
+  "pages": [
+   18,
+   19,
+   32
+  ],
+  "problems": [
+   "The reference says flatly that the total 'will still be 72'. If the fourth colloquium semester is a new term, Section 12.1 (p.32) requires a post-qualifying PhD student, which someone doing a final graduation audit must be, to register for at least 1 research credit that term. That would make the total at least 73.",
+   "The question does not say whether the asker is currently enrolled with the 72 credits already counted, or needs an extra term. The answer depends on which applies."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Check whether Section 12.1's rule (post-qualifying PhD students must register for at least 1 research credit each semester until completion) makes 'your total will still be 72' wrong whenever the fourth colloquium semester is an extra term. I would revise the answer to: the colloquium adds 0 credits, but any additional semester requires at least 1 research credit. Alternatively, reword the question to say the asker is taking the colloquium in a semester already counted in the 72. The current key points are fine as written."
+ },
+ "human": {
+  "decision": "reject",
+  "note": "",
+  "at": "2026-12-13T18:51:22"
+ }
+}

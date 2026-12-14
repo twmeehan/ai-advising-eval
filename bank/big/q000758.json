@@ -1,0 +1,433 @@
+{
+ "question": "I failed my first MS thesis defense. My committee wants me to revise and defend again, but I already have 24 graduate coursework credits, all from ECE courses numbered 16:332:5xx or 16:332:6xx, plus 6 thesis research credits in 16:332:701/702. Can I choose the non-thesis route on my own since I have 30 credits total? If the committee later recommends the switch, how many more coursework credits would I need, and would I need a technical paper?",
+ "answer": "No. After a failed thesis defense, you can switch to the non-thesis option only if your committee recommends it. If it does, you need six more coursework credits, because the non-thesis option requires 30 coursework credits and your thesis research credits are not coursework. You also need an approved MS Technical Paper.",
+ "key_points": [
+  "The post-failure switch requires the thesis committee’s recommendation.",
+  "The student needs six additional coursework credits because the non-thesis option requires 30 coursework credits.",
+  "The student must complete an approved MS Technical Paper."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "For this program, candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "3.3",
+  "3.4 (MS without Thesis)"
+ ],
+ "topic": "Post-defense MS option change",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS thesis student after a failed defense",
+ "id": "q000758",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:21",
+ "source": {
+  "idea": {
+   "category": "MS option change after a failed defense",
+   "theme": "A student who fails the first thesis defense wants to elect the non-thesis alternative immediately while the committee favors a rewrite and another defense.",
+   "tests": "The handbook provides one more opportunity to rewrite and defend after the first failure and describes the non-thesis alternative as available at the committee's recommendation.",
+   "bank_sim": 0.8004
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student who fails the first thesis defense wants to elect the non-thesis alternative immediately while the committee f",
+   "at": "2026-12-13T18:51:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:53:26",
+   "version": {
+    "id": "q000758",
+    "question": "I failed my first MS thesis defense. My committee wants me to revise and defend again, but I already have 24 credits of eligible coursework and 6 thesis research credits. Can I choose the non-thesis route on my own since I have 30 credits total? If the committee later recommends the switch, how many more coursework credits would I need, and would I need a technical paper?",
+    "answer": "No. After a failed thesis defense, switching to the non-thesis option requires the committee’s recommendation. If it recommends the switch, you need six more coursework credits to reach 30 coursework credits, plus an approved MS Technical Paper.",
+    "key_points": [
+     "The post-failure switch requires the thesis committee’s recommendation.",
+     "The student needs six additional coursework credits because the non-thesis option requires 30 coursework credits.",
+     "The student must complete an approved MS Technical Paper."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "For this program, candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3",
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Post-defense MS option change",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS thesis student after a failed defense"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000758",
+     "answer": "No. The handbook does not let a student switch to non-thesis on their own. After a failed thesis defense you get one more opportunity to rewrite and defend the thesis. The switch to non-thesis is an alternative only at the recommendation of the committee. If it is recommended, you would take additional courses to accumulate 30 credits and write the MS Technical Paper. Your 6 research credits (701/702) are not coursework, so you would have 24 coursework credits and need 6 more credits of coursework, which is about two 3-credit courses. Yes, a technical paper is required, approved by three ECE graduate faculty members including your advisor. Failing the repeated thesis defense would lead to a recommendation for dismissal.",
+     "pages": [
+      10,
+      11,
+      12,
+      13
+     ],
+     "confidence": "medium",
+     "notes": "Inference: the non-thesis option requires 30 credits of coursework (p. 10-11), and the 6 thesis research credits are described as research, not coursework, so 6 more coursework credits is the likely answer. The handbook does not say explicitly whether the thesis research credits could count toward the 30 after a switch; p. 13 only says 'take additional courses to accumulate 30 credits'. The 21 ECE residency credits for the non-thesis option (p. 12) must also be met, and the thesis credits don't count toward residency, so the student should check how many ECE-numbered courses they have. The advisor/Graduate Director should confirm. The handbook also does not say the committee's recommendation is binding, only that it is the route offered."
+    },
+    "fact_checker": {
+     "id": "q000758",
+     "my_answer": "No. After a failed defense, the switch to non-thesis happens on the committee's recommendation. You would then need 6 more coursework credits, because thesis research credits are not coursework and non-thesis requires 30 coursework credits, plus an approved MS Technical Paper.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Non-blocking: p. 13 says 'accumulate 30 credits', which is loose wording. Read together with p. 11 ('30 credits of coursework'), it supports 6 more coursework credits. The added courses may need to satisfy the non-thesis residency rule (21 ECE credits, p. 12) and any larger restricted-elective count, but 6 credits is still the correct number for the question asked."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000758",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "'Eligible coursework' is vague. The answer's arithmetic of six more coursework credits does not check the non-thesis ECE residency rule of 21 ECE residency credits (Section 3.2). The student's 24 credits may not all be ECE courses.",
+      "The handbook is ambiguous about whether the 6 thesis research credits could count toward the 30 non-thesis credits ('accumulate 30 credits'). The reference's reading (30 coursework credits, so six more) is the most natural one, but the question does not pin it down."
+     ],
+     "verdict": "revise",
+     "fix": "Replace 'I already have 24 credits of eligible coursework' with 'I already have 24 graduate coursework credits, all from ECE courses numbered 16:332:5xx or 16:332:6xx,' and keep the 6 thesis research credits as 16:332:701/702. This fixes both the residency check and the credit arithmetic. Keep the rest of the question and the reference answer unchanged, and add the residency point to the answer only if it stays under about 80 words.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the vague phrase 'eligible coursework' with 24 graduate coursework credits, all from 16:332:5xx/6xx courses. I also identified the 6 research credits as 16:332:701/702. These changes make the arithmetic unambiguous: the non-thesis option needs 30 coursework credits and research credits are not coursework, so six more are needed. They also show the 21-credit non-thesis residency m",
+   "at": "2026-12-13T18:53:51"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:54:38",
+   "version": {
+    "id": "q000758",
+    "question": "I failed my first MS thesis defense. My committee wants me to revise and defend again, but I already have 24 graduate coursework credits, all from ECE courses numbered 16:332:5xx or 16:332:6xx, plus 6 thesis research credits in 16:332:701/702. Can I choose the non-thesis route on my own since I have 30 credits total? If the committee later recommends the switch, how many more coursework credits would I need, and would I need a technical paper?",
+    "answer": "No. After a failed thesis defense, switching to the non-thesis option requires the committee’s recommendation. If it recommends the switch, you need six more coursework credits to reach 30 coursework credits, plus an approved MS Technical Paper. Your 24 ECE credits already meet the 21-credit ECE residency minimum, so that rule is not an obstacle.",
+    "key_points": [
+     "The post-failure switch requires the thesis committee’s recommendation.",
+     "The student needs six additional coursework credits because the non-thesis option requires 30 coursework credits.",
+     "The student must complete an approved MS Technical Paper."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "For this program, candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same\nguidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.2",
+     "3.3",
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Post-defense MS option change",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS thesis student after a failed defense"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000758",
+     "answer": "No, you cannot choose the switch on your own. After a failed final thesis defense you get one more attempt to rewrite and defend. Only 'at the recommendation of their committee' may you switch to the non-thesis option, take additional courses to reach 30 credits, and write the MS Technical Paper. The non-thesis option requires 30 credits of coursework, and the 6 thesis research credits (16:332:701/702) are research, not coursework. So you would likely need 6 more coursework credits (about two courses), plus a technical paper approved by three ECE graduate faculty members (your advisor/primary reader plus two more), with two attempts allowed. Your 24 ECE 5xx/6xx coursework credits already exceed the 21-credit non-thesis ECE residency requirement. Failing the repeated thesis defense leads to a recommendation for dismissal.",
+     "pages": [
+      10,
+      11,
+      12,
+      13
+     ],
+     "confidence": "medium",
+     "notes": "The handbook sentence says 'take additional courses to accumulate 30 credits' and does not say whether the 6 thesis research credits already count toward that 30. Section 3.1 defines non-thesis as 30 credits of coursework, so I read it as 6 more coursework credits. Your '30 credits total' premise therefore does not satisfy the non-thesis option. Your specialization may also require more restricted electives for non-thesis (e.g., Systems and Controls needs at least 4, Computer Engineering at least 4, Software Engineering at least 5), which could change which 6 credits you take."
+    },
+    "fact_checker": {
+     "id": "q000758",
+     "my_answer": "No; after a failed defense, the switch to non-thesis happens at the committee's recommendation. If recommended, you need 6 more coursework credits, because the 701/702 research credits are not coursework and non-thesis requires 30 coursework credits. You also need an MS Technical Paper approved by three ECE graduate faculty. Your 24 ECE 5xx/6xx credits already meet the 21-credit residency minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Not disqualifying: some specializations require more restricted electives for non-thesis (Systems and Controls and Computer Engineering at least 4; Software Engineering at least 5, with at most 3 from List B; pp. 38-40). This can constrain which 6 credits are taken but does not change the credit count asked about."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000758",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question bundles three sub-questions (can I switch on my own, how many more coursework credits, is a technical paper needed). They all concern one switch pathway, but the item is at the edge of the two-part limit.",
+      "The reference answer includes a residency-credit sentence that the student did not ask about. This goes beyond what the question asks and makes the answer less concise.",
+      "The phrase 'since I have 30 credits total' is a useful trap, because the 6 research credits are not coursework. The answer handles this correctly."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the final sentence of the answer ('Your 24 ECE credits already meet the 21-credit ECE residency minimum...'), since it answers an unasked question. Keep the rest, which covers committee recommendation, six additional coursework credits, and the approved Technical Paper. Optionally, drop 'and would I need a technical paper?' from the question and keep the other two parts, but the current three-part version is acceptable if the answer is trimmed.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the unasked-for ECE residency sentence from the answer, as the reviewer requested. Removed the matching residency evidence quote (p.12) and section 3.2, which only supported that sentence. Dropped the non-schema 'found_pages' fields. The question, the other evidence quotes and the key points are unchanged. I re-checked them against pp.11 and 13: a switch after a failed defense is ",
+   "at": "2026-12-13T18:54:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:55:18",
+   "version": {
+    "id": "q000758",
+    "question": "I failed my first MS thesis defense. My committee wants me to revise and defend again, but I already have 24 graduate coursework credits, all from ECE courses numbered 16:332:5xx or 16:332:6xx, plus 6 thesis research credits in 16:332:701/702. Can I choose the non-thesis route on my own since I have 30 credits total? If the committee later recommends the switch, how many more coursework credits would I need, and would I need a technical paper?",
+    "answer": "No. After a failed thesis defense, you can switch to the non-thesis option only if your committee recommends it. If it does, you need six more coursework credits, because the non-thesis option requires 30 coursework credits and your thesis research credits are not coursework. You also need an approved MS Technical Paper.",
+    "key_points": [
+     "The post-failure switch requires the thesis committee’s recommendation.",
+     "The student needs six additional coursework credits because the non-thesis option requires 30 coursework credits.",
+     "The student must complete an approved MS Technical Paper."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "Alternatively, at the recommendation of their committee, the student may\nswitch to the non-thesis option, take additional courses to accumulate 30 credits, and write the MS Technical\nPaper.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "For this program, candidates need to complete 30 credits of coursework while\nachieving a minimum GPA of 3.0.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3",
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Post-defense MS option change",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS thesis student after a failed defense"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000758",
+     "answer": "No, you cannot choose the non-thesis route on your own. After a failed first defense, the handbook gives you one more opportunity to rewrite and defend the thesis. The switch to non-thesis is available only at your committee's recommendation. If they do recommend it, you would need about 6 more credits of coursework (two 3-credit courses). The non-thesis option requires 30 credits of coursework, and your 6 thesis research credits (16:332:701/702) are research, not coursework, so they do not count toward the 30. You would also have to write and get approval for the MS Technical Paper. Three ECE graduate faculty readers must approve it, and you get two attempts to pass the evaluation. Failing the repeated thesis defense, with no switch, leads to a recommendation for dismissal.",
+     "pages": [
+      10,
+      11,
+      12,
+      13
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is somewhat ambiguous on the credit count after the switch. The failed-defense passage says to 'take additional courses to accumulate 30 credits', which could be read as counting the 6 research credits toward the 30 (zero additional courses). Section 3.1 requires 30 credits of coursework for non-thesis and defines research credits separately, so I read it as 6 more coursework credits. The advisor or Graduate Director should confirm. The ECE residency requirement (21 credits for non-thesis) is already met by your 24 ECE 5xx/6xx coursework credits, since thesis credits never count toward it. You would still need to satisfy the specialization's non-thesis core and restricted elective requirements. Some areas require more restricted electives in the non-thesis option: Systems and Controls and Computer Engineering require at least 4, and Software Engineering at least 5. The extra courses may therefore need to come from those lists, and the colloquium requirement still applies. The handbook does not say how long you have to complete the switch."
+    },
+    "fact_checker": {
+     "id": "q000758",
+     "my_answer": "No: after a failed defense, the switch to non-thesis happens only at the committee's recommendation. If the committee recommends it, you need 6 more coursework credits (30 coursework credits are required, and 701/702 research credits are not coursework) plus an approved MS Technical Paper.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor wording point, not disqualifying: p.13 says 'take additional courses to accumulate 30 credits' without the word 'coursework'. Read with p.10–11 (thesis = 24 coursework + 6 research; non-thesis = 30 credits of coursework) and with the phrase 'take additional courses', this can only mean 30 coursework credits. A student who failed the defense normally already has 24+6 = 30 total, so no additional courses would be needed under the other reading. The reference's figure of 6 is therefore the handbook's evident meaning.",
+      "'Only if your committee recommends it' is an inference from p.13, which frames the switch as the alternative available 'at the recommendation of their committee'. It is a fair reading of the post-failure rule, and the handbook gives no other route after a failed defense."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000758",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Two related parts (whether the student can switch on their own; then the credit and paper requirements if the committee recommends it), but they are closely linked and within the allowed scope.",
+      "The handbook's wording in Section 3.3 ('take additional courses to accumulate 30 credits') is ambiguous between 30 total and 30 coursework credits. Section 3.1 resolves this, so the item tests reasoning across passages rather than a single line.",
+      "The answer is supported by the handbook: Section 3.3 gives the switch only 'at the recommendation of their committee', and Section 3.1 requires 30 coursework credits for non-thesis, so 24 + 6 gives six more credits. The answer also correctly notes that the 6 thesis credits do not count as coursework and that a Technical Paper is required.",
+      "Key points are atomic and consistent with the reference answer. No point goes beyond the question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T18:55:18"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:56:33"
+  }
+ ],
+ "updated": "2026-12-13T18:56:33",
+ "reviews": {
+  "solver": {
+   "id": "q000758",
+   "answer": "No, you cannot choose the non-thesis route on your own. After a failed first defense, the handbook gives you one more opportunity to rewrite and defend the thesis. The switch to non-thesis is available only at your committee's recommendation. If they do recommend it, you would need about 6 more credits of coursework (two 3-credit courses). The non-thesis option requires 30 credits of coursework, and your 6 thesis research credits (16:332:701/702) are research, not coursework, so they do not count toward the 30. You would also have to write and get approval for the MS Technical Paper. Three ECE graduate faculty readers must approve it, and you get two attempts to pass the evaluation. Failing the repeated thesis defense, with no switch, leads to a recommendation for dismissal.",
+   "pages": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is somewhat ambiguous on the credit count after the switch. The failed-defense passage says to 'take additional courses to accumulate 30 credits', which could be read as counting the 6 research credits toward the 30 (zero additional courses). Section 3.1 requires 30 credits of coursework for non-thesis and defines research credits separately, so I read it as 6 more coursework credits. The advisor or Graduate Director should confirm. The ECE residency requirement (21 credits for non-thesis) is already met by your 24 ECE 5xx/6xx coursework credits, since thesis credits never count toward it. You would still need to satisfy the specialization's non-thesis core and restricted elective requirements. Some areas require more restricted electives in the non-thesis option: Systems and Controls and Computer Engineering require at least 4, and Software Engineering at least 5. The extra courses may therefore need to come from those lists, and the colloquium requirement still applies. The handbook does not say how long you have to complete the switch."
+  },
+  "fact_checker": {
+   "id": "q000758",
+   "my_answer": "No: after a failed defense, the switch to non-thesis happens only at the committee's recommendation. If the committee recommends it, you need 6 more coursework credits (30 coursework credits are required, and 701/702 research credits are not coursework) plus an approved MS Technical Paper.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor wording point, not disqualifying: p.13 says 'take additional courses to accumulate 30 credits' without the word 'coursework'. Read with p.10–11 (thesis = 24 coursework + 6 research; non-thesis = 30 credits of coursework) and with the phrase 'take additional courses', this can only mean 30 coursework credits. A student who failed the defense normally already has 24+6 = 30 total, so no additional courses would be needed under the other reading. The reference's figure of 6 is therefore the handbook's evident meaning.",
+    "'Only if your committee recommends it' is an inference from p.13, which frames the switch as the alternative available 'at the recommendation of their committee'. It is a fair reading of the post-failure rule, and the handbook gives no other route after a failed defense."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000758",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Two related parts (whether the student can switch on their own; then the credit and paper requirements if the committee recommends it), but they are closely linked and within the allowed scope.",
+    "The handbook's wording in Section 3.3 ('take additional courses to accumulate 30 credits') is ambiguous between 30 total and 30 coursework credits. Section 3.1 resolves this, so the item tests reasoning across passages rather than a single line.",
+    "The answer is supported by the handbook: Section 3.3 gives the switch only 'at the recommendation of their committee', and Section 3.1 requires 30 coursework credits for non-thesis, so 24 + 6 gives six more credits. The answer also correctly notes that the 6 thesis credits do not count as coursework and that a Technical Paper is required.",
+    "Key points are atomic and consistent with the reference answer. No point goes beyond the question."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis failed defense and switch to non-thesis",
+  "theme": "After a failed MS thesis defense, whether and how a student can switch to the non-thesis option and what it then requires.",
+  "tests": "After a failed thesis defense the switch to non-thesis is allowed only at the committee's recommendation. The non-thesis option requires 30 coursework credits; thesis research credits (16:332:701/702) are not coursework. The student must also write an MS Technical Paper approved by three ECE graduate faculty including the advisor.",
+  "skill": "apply a rule to a case and count credits",
+  "text": "MS thesis failed defense and switch to non-thesis. After a failed MS thesis defense, whether and how a student can switch to the non-thesis option and what it then requires. Tests: After a failed thesis defense the switch to non-thesis is allowed only at the committee's recommendation. The non-thesis option requires 30 coursework credits; thesis research credits (16:332:701/702) are not coursework. The student must also write an MS Technical Paper approved by three ECE graduate faculty including the advisor. Skill: apply a rule to a case and count credits."
+ },
+ "audit": {
+  "id": "q000758",
+  "my_answer": "No, not on your own. After a failed thesis defense, the handbook offers two paths: one more chance to rewrite and defend, or a switch to the non-thesis option 'at the recommendation of their committee' (p.13). If the committee recommends the switch, you need 30 credits of coursework (p.11). Your 6 thesis research credits (701/702) are not coursework, so you need 6 more coursework credits on top of your 24. You must also write an MS Technical Paper approved by three ECE graduate faculty members, including your advisor (p.13). Residency is already met: 24 ECE credits against the 21 required (p.12).",
+  "pages": [
+   11,
+   12,
+   13
+  ],
+  "problems": [
+   "Minor second reading: p.13 says 'take additional courses to accumulate 30 credits', which taken alone could mean 30 total credits. Read with p.11 ('30 credits of coursework'), the careful answer is 6 more coursework credits, which matches the reference."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

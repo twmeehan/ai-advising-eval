@@ -1,0 +1,492 @@
+{
+ "question": "I'm a U.S. citizen in the ECE PhD program and have finished my five qualifying-exam courses. I'm taking the qualifying exam in the March window this spring. Can I register for only 6 credits this spring and still be considered full-time under the ECE handbook?",
+ "answer": "Yes. Normally the ECE program requires 9 credits for full-time status. Students preparing for the PhD Qualifying Examination are an exception and may enroll in 6 credits during the examination semester. Because you are taking the exam this spring, a 6-credit spring keeps you full-time.",
+ "key_points": [
+  "Yes, 6 credits this spring keeps full-time status.",
+  "The exam-preparation exception allows 6 credits in the qualifying-examination semester, instead of the usual 9."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "The program mandates that students enroll in at least 9 credits to maintain full-time status, with only a\nfew exceptions:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Those preparing for the PhD Qualifying Examination can enroll in 6 credits during either the\nexamination semester, the preceding semester, or both.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.3"
+ ],
+ "topic": "Qualifying-exam reduced load",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "U.S. citizen pre-qualifying PhD student",
+ "id": "q000841",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:56:09",
+ "source": {
+  "idea": {
+   "category": "Qualifying-exam enrollment and doctoral exchange eligibility",
+   "theme": "A PhD student planning to use the Doctoral Consortium after the first year wants to account for a six-credit semester that qualifies for the department's exam-preparation exception.",
+   "tests": "The Doctoral Consortium requires a completed year of full-time PhD study. The ECE full-time policy permits six credits in the qualifying-exam semester, the preceding semester, or both.",
+   "bank_sim": 0.8177
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student planning to use the Doctoral Consortium after the first year wants to account for a six-credit semester th",
+   "at": "2026-12-13T18:56:09"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:57:33",
+   "version": {
+    "id": "q000841",
+    "question": "I’m a U.S. citizen in my first year of the ECE PhD. I took 9 credits in the fall and plan to take 6 this spring under the exam-preparation exception because I’ll take my qualifying exam next fall. Once I finish spring, will I have met the Inter-University Doctoral Consortium’s full-time PhD study requirement for taking a course next fall?",
+    "answer": "Yes. The six-credit spring immediately precedes your qualifying exam semester, so it counts as full-time under ECE’s exception. With your nine-credit fall and that spring completed, you meet the consortium’s requirement of one full year of full-time PhD study.",
+    "key_points": [
+     "The six-credit spring counts as full-time under the exception for the semester preceding the exam.",
+     "Completing those two terms meets the consortium’s one-year full-time PhD study requirement."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Reserved for doctoral students in the\nECE Graduate Program, this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Those preparing for the PhD Qualifying Examination can enroll in 6 credits during either the\nexamination semester, the preceding semester, or both.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "6",
+     "8.3"
+    ],
+    "topic": "Doctoral exchange eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "first-year PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000841",
+     "answer": "Most likely yes. The Consortium opens after at least a full year of full-time PhD study. Fall at 9 credits is full-time. The handbook allows 6 credits in the semester before the qualifying exam, or in the exam semester, and treats that as an exception to the 9-credit rule that preserves full-time status. Fall plus spring would therefore be a full year of full-time study before the fall course.",
+     "pages": [
+      26,
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define 'full year' precisely, and does not say outright that the 6-credit exception counts as full-time study for Consortium eligibility. It only says the exception lets you keep full-time status. Check with SGS or the ECE Graduate Program Office. Being a U.S. citizen does not change this."
+    },
+    "fact_checker": {
+     "id": "q000841",
+     "my_answer": "Under the ECE handbook's definitions, yes: a 9-credit fall plus a 6-credit spring before the qualifying-exam semester counts as a full year of full-time study, which is the stated threshold for the Inter-University Doctoral Consortium.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The flat 'Yes' overstates certainty. The 6-credit exception is an ECE Graduate Program rule (Section 8.3, p.28-29), while the Consortium is an SGS exchange whose details the handbook defers to the SGS website (p.26). The handbook never says the ECE exception counts as 'full-time PhD studies' for Consortium eligibility."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Whether the Consortium's 'full year of full-time PhD studies' uses ECE's full-time definition, including its exceptions, is not stated. The blind solver flagged exactly this point, so a hedged 'yes' and a firm 'yes' are both defensible readings."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the question to ask: 'Under the ECE handbook's definition of full-time status, will my fall and spring together count as the full year of full-time PhD study that the handbook requires before taking an Inter-University Doctoral Consortium course?' Rephrase the answer as 'Under the handbook's full-time definition, yes ...'. Add the p.29 quote 'Outside these exceptions, all students must maintain a 9-credit course load to retain full-time enrollment.' as evidence that the exception preserves full-time status."
+    },
+    "quality": {
+     "id": "q000841",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "None material. The exam-preparation exception for the preceding semester and the consortium's one-full-year requirement combine cleanly."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The question now asks only about the handbook's own definition of full-time status. The handbook does not say whether SGS's Consortium uses ECE's exceptions, so the question no longer asks about that. The answer is scoped as 'Under the handbook's full-time definition, yes'. Added the p.29 quote showing the 6-credit exception preserves full-time enrollment. Key points were adjusted to matc",
+   "at": "2026-12-13T18:58:08"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:59:09",
+   "version": {
+    "id": "q000841",
+    "question": "I’m a U.S. citizen in my first year of the ECE PhD. I took 9 credits in the fall and plan to take 6 this spring under the exam-preparation exception because I’ll take my qualifying exam next fall. Under the ECE handbook’s definition of full-time status, will my fall and spring together count as the full year of full-time PhD study that the handbook requires before taking an Inter-University Doctoral Consortium course?",
+    "answer": "Under the handbook’s full-time definition, yes. Your 9-credit fall is full-time. Your 6-credit spring immediately precedes your qualifying exam semester, so it falls under the exam-preparation exception to the 9-credit rule and keeps full-time status. Together they make the full year of full-time PhD study the handbook requires for the Consortium.",
+    "key_points": [
+     "Under the handbook’s definition, the answer is yes.",
+     "The 6-credit spring keeps full-time status under the exception for the semester preceding the qualifying exam.",
+     "The 9-credit fall plus that spring make the full year of full-time PhD study required for the Consortium."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Reserved for doctoral students in the\nECE Graduate Program, this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Those preparing for the PhD Qualifying Examination can enroll in 6 credits during either the\nexamination semester, the preceding semester, or both.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Outside these exceptions, all students must maintain a 9-credit course load to retain full-time\nenrollment.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "6",
+     "8.3"
+    ],
+    "topic": "Doctoral exchange eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "first-year PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000841",
+     "answer": "Probably yes. ECE defines full-time as 9 credits. The exception lets students preparing for the PhD qualifying exam enroll in 6 credits in the exam semester, the preceding semester, or both. Your spring is the semester before a fall exam, so 6 credits there should keep you full-time. That would make fall plus spring a full year of full-time study for the Consortium requirement.",
+     "pages": [
+      29,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say that exception semesters count toward the 'full year of full-time PhD studies' needed for the Doctoral Consortium. It only says the 6-credit load is allowed to maintain full-time status. The year would only be complete after the spring ends, so the Consortium would be usable from the following term. Confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000841",
+     "my_answer": "Only if the spring counts as 'the preceding semester' to a fall exam; the handbook also treats summer as a semester (CPT 'fall, spring, and summer semesters', p. 58; summer qualifying exams, p. 21), so it is unclear whether the 6-credit spring falls under the exception.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says the spring 'immediately precedes your qualifying exam semester'. For a fall exam, the immediately preceding term may be summer. The handbook calls summer a semester (p. 58) and allows qualifying exams in summer (p. 21), so the claim is not clearly supported."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8.3 (p. 29) allows 6 credits in 'the examination semester, the preceding semester, or both'. Whether spring 'precedes' a fall exam is ambiguous because summer is treated as a semester elsewhere in the handbook.",
+      "The handbook never says directly that an exception term counts toward the Consortium's 'full year of full-time PhD studies' (p. 26). It only implies it through 'Outside these exceptions, all students must maintain a 9-credit course load to retain full-time enrollment.' This is acceptable because the question is scoped to the ECE definition."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the summer ambiguity by making the spring the examination semester itself. Change the question to: '...plan to take 6 this spring under the exam-preparation exception because I'll take my qualifying exam in the March window this spring.' Update the answer and key point 2 to say the 6-credit spring is the examination semester, which the p. 29 exception covers. Keep the same evidence quotes."
+    },
+    "quality": {
+     "id": "q000841",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Section 8.3 allows 6 credits in 'the examination semester, the preceding semester, or both.' The student's spring is this spring, and the exam is 'next fall.' Between them is a summer, and the handbook never says whether summer counts as a 'semester' for this exception. The reference answer's claim that the spring 'immediately precedes' the exam semester therefore depends on an unstated reading of the calendar.",
+      "The rest is sound: the 9-credit fall is full-time, the Consortium requires a full year of full-time study (Section 6), and the two-semester total fits that requirement."
+     ],
+     "verdict": "revise",
+     "fix": "Make the timing unambiguous in the question, for example: 'My qualifying exam is in the fall semester immediately after this spring, and I'm not taking summer courses.' Then make the reference answer state the reading it relies on: the spring is the semester immediately preceding the exam semester, so the 8.3 exception applies. Keep the rest of the answer as written.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers flagged that a spring term before a 'next fall' exam may not be 'the preceding semester', because the handbook treats summer as a semester. I could not move the exam into the first-year spring: a first-year student taking 9 + 6 credits could not finish all five prerequisite courses before a March exam. So the student now studied part-time in year 1 and has finished the prer",
+   "at": "2026-12-13T18:59:44"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T19:00:14",
+   "version": {
+    "id": "q000841",
+    "question": "I'm a U.S. citizen in the ECE PhD. I studied part-time my first year and have already finished all five qualifying-exam courses. This fall I took 9 credits, and this spring I plan to take 6 under the exam-preparation exception because I'm taking my qualifying exam in the March window this spring. Under the ECE handbook's definition of full-time status, will this fall and spring together count as the full year of full-time PhD study the handbook requires before taking an Inter-University Doctoral Consortium course?",
+    "answer": "Yes, under the handbook's full-time definition. Your 9-credit fall meets the 9-credit full-time load. Your 6-credit spring is your qualifying-exam semester, and the exam-preparation exception allows 6 credits in that semester while keeping full-time status. Together they make the full year of full-time PhD study the handbook requires before the Consortium.",
+    "key_points": [
+     "Under the handbook's definition, the answer is yes.",
+     "The 6-credit spring keeps full-time status because it is the qualifying-examination semester, which the exception covers.",
+     "The 9-credit fall plus that spring make the full year of full-time PhD study required for the Consortium."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Reserved for doctoral students in the\nECE Graduate Program, this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Those preparing for the PhD Qualifying Examination can enroll in 6 credits during either the\nexamination semester, the preceding semester, or both.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Outside these exceptions, all students must maintain a 9-credit course load to retain full-time\nenrollment.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "6",
+     "8.3"
+    ],
+    "topic": "Doctoral exchange eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "PhD student who studied part-time in year one"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000841",
+     "answer": "Yes, most likely. The handbook defines full-time as 9 credits. The one exception relevant to you lets students preparing for the PhD Qualifying Exam enroll in 6 credits in the exam semester, the preceding semester, or both. The handbook treats that preparation time as equivalent to two 3-credit courses. Your 9 credits this fall are full-time. Your 6 credits this spring, in your March exam semester, fall under the exception and should retain full-time status. Fall plus spring would therefore be one full year of full-time PhD study, since your part-time first year does not count. You would become eligible for the Inter-University Doctoral Consortium only after the spring semester is completed.",
+     "pages": [
+      28,
+      29,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says the Consortium is available 'after one has completed at least a full year of full-time PhD studies' (p.26) but never says whether a semester at the 6-credit exam-preparation load counts toward that year. Section 8.3 (p.29) frames the exception as a way to 'retain full-time enrollment', which supports yes, but this is an inference. The handbook also does not say who confirms eligibility, so check with the Graduate Program Office or SGS. Your part-time first year is allowed for U.S. citizens (p.7) but does not count toward the full year."
+    },
+    "fact_checker": {
+     "id": "q000841",
+     "my_answer": "Yes. Under ECE's Section 8.3 definition, the 9-credit fall is full-time, and the 6-credit spring is the qualifying-exam semester, which the exam-preparation exception covers while keeping full-time status. Together they make a full year of full-time PhD study for Consortium eligibility (p.26).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000841",
+     "scores": {
+      "clarity": 2,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The Consortium eligibility depends on 'at least a full year of full-time PhD studies' (Section 6), which the handbook never defines in semesters. The answer treats fall plus spring as a full year without support, so the reference answer overstates what the handbook says.",
+      "The student's part-time first year is relevant to the 'full year' question, but the answer ignores it.",
+      "The question bundles two rules (the 8.3 exam-preparation exception and the Section 6 Consortium eligibility), and the Consortium rule is not gradeable from the handbook alone.",
+      "Key point 3 asserts the fall-plus-spring total satisfies the Consortium requirement, which is the unsupported step."
+     ],
+     "verdict": "revise",
+     "fix": "Drop the Inter-University Doctoral Consortium element and ask only whether a 6-credit spring qualifying-exam semester keeps a U.S. citizen PhD student full-time under ECE's rules. Example: 'I'm a U.S. citizen in the ECE PhD program and have finished my five qualifying-exam courses. I'm sitting for the qualifying exam in the March window this spring. Can I register for 6 credits this spring and still be full-time?' Reference answer: yes, the exam-preparation exception allows 6 credits in the examination semester while keeping full-time status. Key points: the exception covers the examination semester; the 6-credit load keeps full-time status; the student must be preparing for the qualifying exam in that semester. Set question_type to scenario and difficulty to easy.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Dropped the Inter-University Doctoral Consortium element, as the reviewer suggested. The handbook never defines 'a full year of full-time PhD studies' in semesters, and the part-time first year made that question ungradeable. The item now asks only whether a 6-credit spring in the qualifying-exam semester keeps the student full-time under Section 8.3. I trimmed the answer, key points, evi",
+   "at": "2026-12-13T19:00:23"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T19:00:36",
+   "version": {
+    "id": "q000841",
+    "question": "I'm a U.S. citizen in the ECE PhD program and have finished my five qualifying-exam courses. I'm taking the qualifying exam in the March window this spring. Can I register for only 6 credits this spring and still be considered full-time under the ECE handbook?",
+    "answer": "Yes. Normally the ECE program requires 9 credits for full-time status. Students preparing for the PhD Qualifying Examination are an exception and may enroll in 6 credits during the examination semester. Because you are taking the exam this spring, a 6-credit spring keeps you full-time.",
+    "key_points": [
+     "Yes, 6 credits this spring keeps full-time status.",
+     "The exam-preparation exception allows 6 credits in the qualifying-examination semester, instead of the usual 9."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "The program mandates that students enroll in at least 9 credits to maintain full-time status, with only a\nfew exceptions:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Those preparing for the PhD Qualifying Examination can enroll in 6 credits during either the\nexamination semester, the preceding semester, or both.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.3"
+    ],
+    "topic": "Qualifying-exam reduced load",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "U.S. citizen pre-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000841",
+     "answer": "Yes, with a caveat. The handbook sets full-time at 9 credits but exempts students preparing for the PhD Qualifying Examination: they may enroll in 6 credits during the exam semester, the preceding semester, or both, because exam preparation is treated as equivalent to two 3-credit graduate courses. You are taking the exam in the spring (March) window, so 6 credits this spring is permitted and you would still be considered full-time under the ECE definition.",
+     "pages": [
+      28,
+      29,
+      21
+     ],
+     "confidence": "high",
+     "notes": "Being a U.S. citizen does not change the answer; the 6-credit exception applies to all students. The caveat is that full-time status here is the ECE program definition. International students would additionally need Rutgers Global RCL approval (p.60), but that does not apply to a U.S. citizen. The handbook does not spell out whether the exception requires the exam to actually be taken that semester (it says 'during either the examination semester, the preceding semester, or both'). Also, 6 credits may not satisfy other requirements, such as TA/GA registration (6 credits per term for assistantship registration, p.32) or SGS/financial aid rules, which the handbook does not address."
+    },
+    "fact_checker": {
+     "id": "q000841",
+     "my_answer": "Yes: the handbook's exception for students preparing for the PhD Qualifying Examination lets you enroll in 6 credits during the examination semester (or the preceding semester, or both), so a 6-credit spring keeps you full-time under the ECE definition.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000841",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The answer is a yes/no that the question's framing largely hints at, since it names the exact exception it asks about. Mild leading, but the question still requires knowing that the exception covers the examination semester and that a U.S. citizen is not subject to the international RCL rules.",
+      "Value is moderate: it tests one exception in Section 8.3 rather than multi-step reasoning."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T19:00:36"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T19:01:01"
+  }
+ ],
+ "updated": "2026-12-13T19:01:01",
+ "reviews": {
+  "solver": {
+   "id": "q000841",
+   "answer": "Yes, with a caveat. The handbook sets full-time at 9 credits but exempts students preparing for the PhD Qualifying Examination: they may enroll in 6 credits during the exam semester, the preceding semester, or both, because exam preparation is treated as equivalent to two 3-credit graduate courses. You are taking the exam in the spring (March) window, so 6 credits this spring is permitted and you would still be considered full-time under the ECE definition.",
+   "pages": [
+    28,
+    29,
+    21
+   ],
+   "confidence": "high",
+   "notes": "Being a U.S. citizen does not change the answer; the 6-credit exception applies to all students. The caveat is that full-time status here is the ECE program definition. International students would additionally need Rutgers Global RCL approval (p.60), but that does not apply to a U.S. citizen. The handbook does not spell out whether the exception requires the exam to actually be taken that semester (it says 'during either the examination semester, the preceding semester, or both'). Also, 6 credits may not satisfy other requirements, such as TA/GA registration (6 credits per term for assistantship registration, p.32) or SGS/financial aid rules, which the handbook does not address."
+  },
+  "fact_checker": {
+   "id": "q000841",
+   "my_answer": "Yes: the handbook's exception for students preparing for the PhD Qualifying Examination lets you enroll in 6 credits during the examination semester (or the preceding semester, or both), so a 6-credit spring keeps you full-time under the ECE definition.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000841",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The answer is a yes/no that the question's framing largely hints at, since it names the exact exception it asks about. Mild leading, but the question still requires knowing that the exception covers the examination semester and that a U.S. citizen is not subject to the international RCL rules.",
+    "Value is moderate: it tests one exception in Section 8.3 rather than multi-step reasoning."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Full-time enrollment credit requirements",
+  "theme": "Whether a PhD student taking the qualifying exam this semester can enroll in 6 credits and still count as full-time.",
+  "tests": "Full-time status normally requires 9 credits. Exception: students preparing for the PhD Qualifying Examination may enroll in 6 credits in the exam semester, the preceding semester, or both.",
+  "skill": "apply a rule to a case",
+  "text": "Full-time enrollment credit requirements. Whether a PhD student taking the qualifying exam this semester can enroll in 6 credits and still count as full-time. Tests: Full-time status normally requires 9 credits. Exception: students preparing for the PhD Qualifying Examination may enroll in 6 credits in the exam semester, the preceding semester, or both. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000841",
+  "my_answer": "Yes. Full-time status normally requires 9 credits, but students preparing for the PhD Qualifying Examination may enroll in 6 credits during the examination semester, the preceding semester, or both (p.29). Since the exam is in the March window this spring, spring is the examination semester, so 6 credits keeps the student full-time. As a U.S. citizen, the student does not need the international RCL process.",
+  "pages": [
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "question": "I'm a PhD student with 30 credits of graduate coursework and 42 dissertation research credits. My full-time GA appointment shows up as six E-prefix credits, and I was hoping that would save me from taking two more classes. How many graduate coursework credits am I still short?",
+ "answer": "You are still 6 graduate coursework credits short. The PhD requires at least 36 graduate coursework credits. Your six E-prefix GA appointment credits (332:866/867) are assistantship registration, not graduate coursework, so they don't reduce the shortfall.",
+ "key_points": [
+  "The PhD requires at least 36 graduate coursework credits.",
+  "GA appointment credits cannot be applied toward the graduate coursework minimum.",
+  "The student is 6 graduate coursework credits short."
+ ],
+ "evidence": [
+  {
+   "page": 19,
+   "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867)",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "8.3",
+  "12.3"
+ ],
+ "topic": "GA coursework shortfall",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "PhD student with a GA appointment",
+ "id": "q000687",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:12",
+ "source": {
+  "idea": {
+   "category": "Assistantship registration and PhD coursework minimum",
+   "theme": "A PhD student with 30 graduate coursework credits wants to use a six-credit GA registration to reach the 36-credit coursework minimum.",
+   "tests": "The PhD requires at least 36 graduate coursework credits. Full-time GA registration uses six E-prefix appointment credits and can contribute to the full-time enrollment load.",
+   "bank_sim": 0.8274
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A PhD student with 30 graduate coursework credits wants to use a six-credit GA registration to reach the 36-credit cours",
+   "at": "2026-12-13T18:31:12"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:34:11",
+   "version": {
+    "id": "q000687",
+    "question": "I'm a PhD student with 30 credits of graduate coursework and 42 dissertation research credits. My full-time GA appointment shows up as six E-prefix credits, and I was hoping that would save me from taking two more classes. How many graduate coursework credits am I still short?",
+    "answer": "You are still 6 graduate coursework credits short. The PhD requires at least 36 graduate coursework credits, and the six E-prefix GA credits are appointment registration credits.",
+    "key_points": [
+     "The PhD requires at least 36 graduate coursework credits.",
+     "GA appointment credits cannot be applied toward the graduate coursework minimum.",
+     "The student is 6 graduate coursework credits short."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "12.3"
+    ],
+    "topic": "GA coursework shortfall",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD student with a GA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000687",
+     "answer": "You are 6 graduate coursework credits short, which is two 3-credit classes. The PhD requires at least 72 credits, including at least 36 of graduate coursework and 24 of dissertation research (701/702), plus 12 more from either. You have 30 coursework and 42 research credits, which gives 72 in total. The 36-credit coursework floor is separate, so extra research credits cannot fill the coursework gap. The six E-prefix GA credits (332:866/867) count toward full-time status, but they are not coursework or dissertation research credits, so they do not reduce the shortfall.",
+     "pages": [
+      18,
+      19,
+      28,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not state outright that assistantship (E-prefix) credits are excluded from the 72-credit degree total. It lists them as a separate category used for full-time status and as assistantship registration. That separation is the basis for the answer."
+    },
+    "fact_checker": {
+     "id": "q000687",
+     "my_answer": "You are still 6 graduate coursework credits short (36 − 30). GA appointment registration (332:866/867, E-prefix) is listed separately from graduate courses, so it does not count toward the 36-credit coursework minimum, and your extra research credits cannot fill that gap either.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The answer only implies the conclusion. It says the GA credits 'are appointment registration credits' but never states that they therefore do not count toward the coursework minimum.",
+      "The evidence does not establish that GA credits are distinct from graduate coursework. The p.28 list, which names 'graduate courses' and 'GA Appointment (codes 332:866 and 332:867)' as separate categories, is the textual basis for this and is missing."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the answer's second sentence to: 'The PhD requires at least 36 graduate coursework credits, and the six E-prefix GA appointment credits (332:866/867) are assistantship registration, not graduate coursework, so they don't reduce the shortfall.' Add p.28 evidence: 'This can comprise undergraduate remedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment (codes 332:866 and 332:867)'."
+    },
+    "quality": {
+     "id": "q000687",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The key point that GA appointment credits cannot count toward the graduate coursework minimum is an inference from the degree rules. The handbook lists GA codes only under full-time status and does not state this exclusion outright."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The answer now says outright that the E-prefix GA appointment credits are assistantship registration, not graduate coursework, so they do not reduce the shortfall. Before, it only implied this. Added the p.28 quote, which lists graduate courses and GA Appointment (332:866/867) as separate categories, so the evidence supports that distinction.",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000687",
+    "question": "I'm a PhD student with 30 credits of graduate coursework and 42 dissertation research credits. My full-time GA appointment shows up as six E-prefix credits, and I was hoping that would save me from taking two more classes. How many graduate coursework credits am I still short?",
+    "answer": "You are still 6 graduate coursework credits short. The PhD requires at least 36 graduate coursework credits. Your six E-prefix GA appointment credits (332:866/867) are assistantship registration, not graduate coursework, so they don't reduce the shortfall.",
+    "key_points": [
+     "The PhD requires at least 36 graduate coursework credits.",
+     "GA appointment credits cannot be applied toward the graduate coursework minimum.",
+     "The student is 6 graduate coursework credits short."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867)",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "8.3",
+     "12.3"
+    ],
+    "topic": "GA coursework shortfall",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD student with a GA appointment"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000687",
+     "answer": "You are still 6 graduate coursework credits short, which is two 3-credit courses. The PhD needs at least 36 credits of graduate coursework, plus at least 24 credits of dissertation research (332:701/702), within a 72-credit total. Your 42 research credits more than cover the 24 minimum. The extra research credits cannot replace the 36-credit coursework floor, so you need 36 − 30 = 6 more. The GA E-prefix registration (332:866/867) counts toward full-time load status, not toward the degree credit categories.",
+     "pages": [
+      18,
+      19,
+      28,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says GA appointment codes count toward the 9-credit full-time load (p.28). It never states outright whether they count toward the 72-credit degree total, so the exclusion is inferred. Another reading is that the 12 'flexible' credits can be research. That still leaves the 36-credit coursework minimum unmet, since the 36 coursework and 24 research minimums are separate floors."
+    },
+    "fact_checker": {
+     "id": "q000687",
+     "my_answer": "The student is 6 graduate coursework credits short (36 − 30), because GA appointment registration (332:866/867) is not graduate coursework.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook never says outright that GA credits are excluded from the degree. However, Section 8.3 (p.28) lists GA appointments as a category separate from 'graduate courses', and the question asks only about graduate coursework credits. The 36-credit coursework minimum (pp.18-19) is a separate floor that excess research credits cannot fill. The inference is sound."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000687",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Credit arithmetic is correct: 36 coursework minimum, 30 completed, so 6 short.",
+      "Tests the distinction between assistantship registration (8.3 full-time load) and graduate coursework (4.1), which is a useful discriminator.",
+      "Premise is realistic and the question is not leading."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:36:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000687",
+   "answer": "You are still 6 graduate coursework credits short, which is two 3-credit courses. The PhD needs at least 36 credits of graduate coursework, plus at least 24 credits of dissertation research (332:701/702), within a 72-credit total. Your 42 research credits more than cover the 24 minimum. The extra research credits cannot replace the 36-credit coursework floor, so you need 36 − 30 = 6 more. The GA E-prefix registration (332:866/867) counts toward full-time load status, not toward the degree credit categories.",
+   "pages": [
+    18,
+    19,
+    28,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says GA appointment codes count toward the 9-credit full-time load (p.28). It never states outright whether they count toward the 72-credit degree total, so the exclusion is inferred. Another reading is that the 12 'flexible' credits can be research. That still leaves the 36-credit coursework minimum unmet, since the 36 coursework and 24 research minimums are separate floors."
+  },
+  "fact_checker": {
+   "id": "q000687",
+   "my_answer": "The student is 6 graduate coursework credits short (36 − 30), because GA appointment registration (332:866/867) is not graduate coursework.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook never says outright that GA credits are excluded from the degree. However, Section 8.3 (p.28) lists GA appointments as a category separate from 'graduate courses', and the question asks only about graduate coursework credits. The 36-credit coursework minimum (pp.18-19) is a separate floor that excess research credits cannot fill. The inference is sound."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000687",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Credit arithmetic is correct: 36 coursework minimum, 30 completed, so 6 short.",
+    "Tests the distinction between assistantship registration (8.3 full-time load) and graduate coursework (4.1), which is a useful discriminator.",
+    "Premise is realistic and the question is not leading."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD credit requirements and GA appointment credits",
+  "theme": "Whether GA appointment E-prefix credits count toward the PhD graduate coursework minimum.",
+  "tests": "PhD requires at least 36 graduate coursework credits and 24 dissertation research credits within 72 total. GA appointment credits (332:866/867, E-prefix, 6 credits full-time) count toward full-time load but not toward degree coursework credits.",
+  "skill": "count credits",
+  "text": "PhD credit requirements and GA appointment credits. Whether GA appointment E-prefix credits count toward the PhD graduate coursework minimum. Tests: PhD requires at least 36 graduate coursework credits and 24 dissertation research credits within 72 total. GA appointment credits (332:866/867, E-prefix, 6 credits full-time) count toward full-time load but not toward degree coursework credits. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000687",
+  "my_answer": "Six credits short. The PhD requires at least 36 graduate coursework credits, and the student has 30. The extra research credits fill only the flexible 12 credits; they cannot replace coursework. Section 8.3 lists GA Appointment (332:866/867) as a category separate from graduate courses, and Section 12.3 treats it as assistantship registration, so the GA credits are not graduate coursework.",
+  "pages": [
+   19,
+   28,
+   32
+  ],
+  "problems": [
+   "The handbook never says outright that GA credits cannot count toward coursework. The conclusion relies on Section 8.3 listing 'graduate courses' and 'GA Appointment' as separate categories. The inference is strong and no other reading is plausible."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

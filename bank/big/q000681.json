@@ -1,0 +1,218 @@
+{
+ "question": "I want to transfer a graduate course into my ECE MS. At Rutgers I’ve completed two 3-credit graduate courses with an A and a B. I also finished a graduate course that normally carries 3 credits, but I registered with the N prefix and got an S. Have I cleared the Rutgers credit threshold to request the transfer, or do I still need more graded credits?",
+ "answer": "No. You have six qualifying Rutgers graduate credits and need three more with grades of B or higher to reach nine. The N-prefix course was taken for no credit, and its S does not count toward the threshold.",
+ "key_points": [
+  "The transfer threshold is nine completed Rutgers graduate credits with grades of B or higher.",
+  "The N-prefix course earns no credit toward the threshold.",
+  "The student has six qualifying credits and needs three more."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 33,
+   "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+   "found_pages": [
+    33
+   ]
+  }
+ ],
+ "sections": [
+  "7",
+  "12.6"
+ ],
+ "topic": "Noncredit enrollment and transfer",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "MS student seeking transfer credit",
+ "id": "q000681",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:05",
+ "source": {
+  "idea": {
+   "category": "Not-for-credit enrollment and the transfer request threshold",
+   "theme": "Checking transfer readiness when a student has six graded Rutgers graduate credits and an S in a three-credit course taken with the N prefix.",
+   "tests": "The transfer threshold is nine completed Rutgers graduate credits with grades of B or higher. An N-prefix enrollment is not for credit and uses S or U grading.",
+   "bank_sim": 0.8216
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Checking transfer readiness when a student has six graded Rutgers graduate credits and an S in a three-credit course tak",
+   "at": "2026-12-13T18:31:05"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000681",
+    "question": "I want to transfer a graduate course into my ECE MS. At Rutgers I’ve completed two 3-credit graduate courses with an A and a B. I also finished a graduate course that normally carries 3 credits, but I registered with the N prefix and got an S. Have I cleared the Rutgers credit threshold to request the transfer, or do I still need more graded credits?",
+    "answer": "No. You have six qualifying Rutgers graduate credits and need three more with grades of B or higher to reach nine. The N-prefix course was taken for no credit, and its S does not count toward the threshold.",
+    "key_points": [
+     "The transfer threshold is nine completed Rutgers graduate credits with grades of B or higher.",
+     "The N-prefix course earns no credit toward the threshold.",
+     "The student has six qualifying credits and needs three more."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "12.6"
+    ],
+    "topic": "Noncredit enrollment and transfer",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS student seeking transfer credit"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000681",
+     "answer": "Not yet. The threshold is 9 graduate credits at Rutgers with grades of B or higher. Your A and B courses give 6 credits. The N-prefix course was taken not for credit and graded S/U, so it is not a graded credit and should not count. You need about 3 more graded credits with B or better before requesting transfer.",
+     "pages": [
+      26,
+      32,
+      33
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says outright that N-prefix courses can't count toward the 9-credit threshold. That follows from their being 'not for credit' and graded S/U instead of a letter grade. Transferred courses also need a B or above, not B-."
+    },
+    "fact_checker": {
+     "id": "q000681",
+     "my_answer": "Not yet: you have 6 qualifying credits (A and B), and the N-prefix course was taken not for credit with an S rather than a grade of B or higher, so you need 3 more graded credits at B or higher to reach the 9-credit threshold.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000681",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Treating the N-prefix course as zero credit depends on Section 12.6 (not-for-credit courses take the N prefix) and the 9-credit rule in Section 7. The answer is correct but needs both passages."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:34:10"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000681",
+   "answer": "Not yet. The threshold is 9 graduate credits at Rutgers with grades of B or higher. Your A and B courses give 6 credits. The N-prefix course was taken not for credit and graded S/U, so it is not a graded credit and should not count. You need about 3 more graded credits with B or better before requesting transfer.",
+   "pages": [
+    26,
+    32,
+    33
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never says outright that N-prefix courses can't count toward the 9-credit threshold. That follows from their being 'not for credit' and graded S/U instead of a letter grade. Transferred courses also need a B or above, not B-."
+  },
+  "fact_checker": {
+   "id": "q000681",
+   "my_answer": "Not yet: you have 6 qualifying credits (A and B), and the N-prefix course was taken not for credit with an S rather than a grade of B or higher, so you need 3 more graded credits at B or higher to reach the 9-credit threshold.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000681",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Treating the N-prefix course as zero credit depends on Section 12.6 (not-for-credit courses take the N prefix) and the 9-credit rule in Section 7. The answer is correct but needs both passages."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Transfer credit eligibility threshold",
+  "theme": "Whether the student has completed enough Rutgers graduate credits to request a transfer, given an N-prefix course.",
+  "tests": "Transfer credits are eligible only after completing 9 graduate credits at Rutgers with grades of B or higher. Courses taken with N prefix are not for credit and are graded S/U, so they do not count.",
+  "skill": "combine two rules and count credits",
+  "text": "Transfer credit eligibility threshold. Whether the student has completed enough Rutgers graduate credits to request a transfer, given an N-prefix course. Tests: Transfer credits are eligible only after completing 9 graduate credits at Rutgers with grades of B or higher. Courses taken with N prefix are not for credit and are graded S/U, so they do not count. Skill: combine two rules and count credits."
+ },
+ "audit": {
+  "id": "q000681",
+  "my_answer": "No, the threshold is not yet met. Transfer requires 9 completed Rutgers graduate credits with grades of B or higher. The A and B courses give 6 credits. The N-prefix course is taken not for credit and graded S/U, so it adds no credit and no B-or-higher grade. The student needs 3 more graded credits at B or higher.",
+  "pages": [
+   26,
+   32,
+   33
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

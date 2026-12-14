@@ -1,0 +1,207 @@
+{
+ "question": "I took a graduate ECE course during my senior year with advance permission from the Graduate Program Office. Degree Navigator shows it fulfilled a technical elective for my BS. Now that I’m in the combined BS/MS master’s phase, does that permission let me transfer the course toward my MS too?",
+ "answer": "No. The permission allowed you to enroll during your BS. A Rutgers graduate course can transfer to the MS only if it was unused for the BS, and this course already fulfilled a BS requirement.",
+ "key_points": [
+  "The course cannot transfer to the MS because it counted toward the BS.",
+  "Advance permission authorized enrollment during the BS."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "If\nstudents wish to enroll in graduate courses before completing their BS degree, they must obtain\npermission from the Graduate Program Office (ECEGradProgram@soe.rutgers.edu).",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "BS/MS students can transfer any number of graduate courses from\nRutgers provided they were not counted towards their undergraduate degree.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (Special Provisions for BS/MS Combined Program)",
+  "7"
+ ],
+ "topic": "BS/MS Graduate Credit Transfer",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "combined BS/MS student in the MS phase",
+ "id": "q000795",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "BS/MS early graduate coursework",
+   "theme": "A BS/MS student took a graduate course with advance permission and wants to transfer it after using it to satisfy a BS requirement.",
+   "tests": "Graduate Program Office permission allows graduate enrollment before BS completion. Transfer to the MS requires that the course was unused for the BS.",
+   "bank_sim": 0.8322
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A BS/MS student took a graduate course with advance permission and wants to transfer it after using it to satisfy a BS r",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:52:34",
+   "version": {
+    "id": "q000795",
+    "question": "I took a graduate ECE course during my senior year with advance permission from the Graduate Program Office. Degree Navigator shows it fulfilled a technical elective for my BS. Now that I’m in the combined BS/MS master’s phase, does that permission let me transfer the course toward my MS too?",
+    "answer": "No. The permission allowed you to enroll during your BS. A Rutgers graduate course can transfer to the MS only if it was unused for the BS, and this course already fulfilled a BS requirement.",
+    "key_points": [
+     "The course cannot transfer to the MS because it counted toward the BS.",
+     "Advance permission authorized enrollment during the BS."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "If\nstudents wish to enroll in graduate courses before completing their BS degree, they must obtain\npermission from the Graduate Program Office (ECEGradProgram@soe.rutgers.edu).",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "BS/MS students can transfer any number of graduate courses from\nRutgers provided they were not counted towards their undergraduate degree.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (Special Provisions for BS/MS Combined Program)",
+     "7"
+    ],
+    "topic": "BS/MS Graduate Credit Transfer",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "combined BS/MS student in the MS phase"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000795",
+     "answer": "No. Permission from the Graduate Program Office let you enroll in the graduate course while still a BS student. It does not make the credits transferable. BS/MS students can transfer graduate courses only if the course was not counted toward the undergraduate degree, and Degree Navigator must show it as 'unused'. Your course fulfilled a BS technical elective, so it was used and cannot be transferred to the MS.",
+     "pages": [
+      13,
+      14,
+      26,
+      57
+     ],
+     "confidence": "high",
+     "notes": "The handbook never says advance permission overrides the 'not used for the BS' rule. The answer rests on the repeated 'unused credits' condition."
+    },
+    "fact_checker": {
+     "id": "q000795",
+     "my_answer": "No. The Graduate Program Office permission only allowed you to enroll in the graduate course while still a BS student; a Rutgers graduate course can transfer to the MS only if it was not counted toward the BS, and this one fulfilled a BS technical elective.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000795",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Labeled 'direct', but the question describes a concrete situation (a course that already fulfilled a BS requirement, with advance permission) and requires applying the transfer rule to it, so it is a scenario.",
+      "Difficulty 'easy' is a bit generous; it requires connecting the BS/MS 'unused credits' rule to the fact that the course counted toward the BS. 'Medium' fits better.",
+      "Handbook supports the answer: BS/MS graduate courses transfer only if not counted toward the undergraduate degree, and permission is needed to take graduate courses before the BS is complete."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:52:34"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:54:21"
+  }
+ ],
+ "updated": "2026-12-13T18:54:21",
+ "reviews": {
+  "solver": {
+   "id": "q000795",
+   "answer": "No. Permission from the Graduate Program Office let you enroll in the graduate course while still a BS student. It does not make the credits transferable. BS/MS students can transfer graduate courses only if the course was not counted toward the undergraduate degree, and Degree Navigator must show it as 'unused'. Your course fulfilled a BS technical elective, so it was used and cannot be transferred to the MS.",
+   "pages": [
+    13,
+    14,
+    26,
+    57
+   ],
+   "confidence": "high",
+   "notes": "The handbook never says advance permission overrides the 'not used for the BS' rule. The answer rests on the repeated 'unused credits' condition."
+  },
+  "fact_checker": {
+   "id": "q000795",
+   "my_answer": "No. The Graduate Program Office permission only allowed you to enroll in the graduate course while still a BS student; a Rutgers graduate course can transfer to the MS only if it was not counted toward the BS, and this one fulfilled a BS technical elective.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000795",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Labeled 'direct', but the question describes a concrete situation (a course that already fulfilled a BS requirement, with advance permission) and requires applying the transfer rule to it, so it is a scenario.",
+    "Difficulty 'easy' is a bit generous; it requires connecting the BS/MS 'unused credits' rule to the fact that the course counted toward the BS. 'Medium' fits better.",
+    "Handbook supports the answer: BS/MS graduate courses transfer only if not counted toward the undergraduate degree, and permission is needed to take graduate courses before the BS is complete."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "BS/MS combined program graduate course transfer",
+  "theme": "Whether a graduate course taken during the BS with permission and counted toward the BS can transfer to the MS.",
+  "tests": "Taking graduate courses before completing the BS requires Graduate Program Office permission, which only authorizes enrollment. BS/MS students can transfer Rutgers graduate courses only if they were not counted toward the undergraduate degree.",
+  "skill": "combine two rules",
+  "text": "BS/MS combined program graduate course transfer. Whether a graduate course taken during the BS with permission and counted toward the BS can transfer to the MS. Tests: Taking graduate courses before completing the BS requires Graduate Program Office permission, which only authorizes enrollment. BS/MS students can transfer Rutgers graduate courses only if they were not counted toward the undergraduate degree. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000795",
+  "my_answer": "No. The permission in Section 3.4 only authorizes enrolling in graduate courses before the BS is completed. BS/MS students may transfer Rutgers graduate courses only if they were not counted toward the undergraduate degree (Section 7, Appendix F.1 item 3). This course fulfilled a BS technical elective, so it cannot transfer. The Appendix F.2 deemed-met rule covers only undergraduate Topics courses (14:332:493/494), not this situation.",
+  "pages": [
+   13,
+   26,
+   57
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

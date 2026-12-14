@@ -1,0 +1,396 @@
+{
+ "question": "I’m an F-1 MS student. ECE confirmed that I finished all my program requirements in June, and a company wants me to start in July. Can I use CPT for this job, or is there a different option?",
+ "answer": "Not CPT, per the handbook: CPT is designed to be undertaken before the academic program's completion. The option meant for working after completing your degree requirements is post-completion OPT. You would submit the ECE OPT Request Form to the ECE Graduate Director, then apply through Rutgers Global, which has final approval.",
+ "key_points": [
+  "CPT is designed to be undertaken before the academic program's completion, so it does not fit work starting after completion.",
+  "Post-completion OPT is the option for working after completing degree requirements."
+ ],
+ "evidence": [
+  {
+   "page": 58,
+   "quote": "The CPT is a semester-specific work experience program for F-1 students, offered during the fall, spring,\nand summer semesters. It is designed to be undertaken before the academic program's completion.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "Post-completion OPT is the standard type, allowing students to work after completing their\ncoursework or degree requirements.",
+   "found_pages": [
+    59
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "while the ECE Graduate Program endorses these training programs, the final approval lies with Rutgers\nGlobal.",
+   "found_pages": [
+    58
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix G.2",
+  "Appendix G.2.1",
+  "Appendix G.2.2"
+ ],
+ "topic": "CPT after program completion",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "F-1 MS student who has completed requirements",
+ "id": "q000650",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:02",
+ "source": {
+  "idea": {
+   "category": "CPT eligibility between completion and conferral",
+   "theme": "An F-1 MS student who has completed the academic program and wants to start summer CPT before the next formal degree conferral date.",
+   "tests": "CPT is for work undertaken before academic program completion. SGS confers degrees on three dates during the year.",
+   "bank_sim": 0.7504
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An F-1 MS student who has completed the academic program and wants to start summer CPT before the next formal degree con",
+   "at": "2026-12-13T18:31:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000650",
+    "question": "I’m an F-1 MS student. ECE confirmed that I finished my program in June, but my degree will be conferred in October. A company wants me to start in July. Can I still start summer CPT during the gap?",
+    "answer": "No. CPT must take place before academic program completion. You completed the program in June, so the October conferral date does not extend your CPT eligibility into July.",
+    "key_points": [
+     "CPT must take place before academic program completion.",
+     "Finishing the program in June rules out a July CPT start even though the degree is conferred in October."
+    ],
+    "evidence": [
+     {
+      "page": 58,
+      "quote": "The CPT is a semester-specific work experience program for F-1 students, offered during the fall, spring,\nand summer semesters. It is designed to be undertaken before the academic program's completion.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 17,
+      "quote": "The Rutgers School of Graduate Studies (SGS) confers degrees at three distinct times throughout the\nacademic year, corresponding to January, May, and October degree dates.",
+      "found_pages": [
+       17,
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "3.7",
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT before degree conferral",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "F-1 MS student awaiting conferral"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000650",
+     "answer": "Probably not. The handbook describes CPT as work experience 'designed to be undertaken before the academic program's completion', and ECE confirmed you finished in June. The CPT project must also be integral to your thesis, technical paper or dissertation. Post-completion OPT is the more likely route, and Rutgers Global makes the final decision. Contact the Graduate Director and Rutgers Global before accepting the July start.",
+     "pages": [
+      58,
+      59
+     ],
+     "confidence": "low",
+     "notes": "The handbook does not define 'completion' as the date requirements are finished or the date the degree is conferred, so the October gap is not addressed directly. The handbook also does not explicitly prohibit CPT between finishing requirements and conferral. My answer is an inference from the 'before completion' language and the project-integral requirement. Immigration rules are decided by Rutgers Global."
+    },
+    "fact_checker": {
+     "id": "q000650",
+     "my_answer": "Very likely no. CPT is designed to be undertaken before the academic program's completion, and the CPT project must be an integral part of the thesis, technical paper or dissertation. Your program finished in June, so a July CPT doesn't fit, and Rutgers Global makes the final decision.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'CPT must take place before academic program completion' overstates the handbook. Page 58 says CPT 'is designed to be undertaken before the academic program's completion', which is descriptive, not a 'must'. The key point repeats the overstatement."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The answer leans on one soft sentence. Stronger support is the G.2.1 requirement that the CPT project 'must form an integral part of the student's MS thesis, MS technical paper, or PhD dissertation' (p.58). That cannot hold once the program is finished.",
+      "Final approval of practical training lies with Rutgers Global (p.58)."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1. Rewrite the reference answer: 'Likely not. The handbook describes CPT as designed to be undertaken before the academic program's completion, and the CPT project must form an integral part of your thesis or technical paper, which is already complete. The October conferral date does not change that your program finished in June. Rutgers Global makes the final decision.'\n2. Change key point 1 to 'CPT is designed to be undertaken before the academic program's completion.'\n3. Add a key point on the integral-project requirement.\n4. Add an evidence quote from p.58: 'This project must form an integral part of the student's MS thesis, MS technical paper, or PhD dissertation.'\n5. Consider removing the degree-conferral-dates quote, since it is not needed."
+    },
+    "quality": {
+     "id": "q000650",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The item applies the rule that CPT must occur before program completion to a concrete situation. That is a scenario, not a single-fact lookup, so 'direct' is the wrong label.",
+      "The answer is fairly direct once the rule is known, so the easy difficulty is appropriate."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the overstated 'must' and replaced it with the handbook's descriptive 'designed to be undertaken before' wording. Added the binding requirement that the CPT project be integral to the thesis or technical paper, plus Rutgers Global's final authority. Updated the key points to match. Added verbatim p.58 evidence and dropped the unneeded conferral-dates quote and section 3.7. Raised ",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000650",
+    "question": "I’m an F-1 MS student. ECE confirmed that I finished my program in June, but my degree will be conferred in October. A company wants me to start in July. Can I still start summer CPT during the gap?",
+    "answer": "Likely not. The handbook describes CPT as designed to be undertaken before the academic program's completion. The CPT project must also form an integral part of your MS thesis or technical paper, and your program, including that work, finished in June. The October conferral date does not change when your program finished. Final approval rests with Rutgers Global.",
+    "key_points": [
+     "CPT is designed to be undertaken before the academic program's completion.",
+     "The CPT project must form an integral part of the MS thesis or technical paper, which is not possible once the program is finished.",
+     "The later October conferral date does not extend CPT eligibility past the June completion."
+    ],
+    "evidence": [
+     {
+      "page": 58,
+      "quote": "The CPT is a semester-specific work experience program for F-1 students, offered during the fall, spring,\nand summer semesters. It is designed to be undertaken before the academic program's completion.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "This project must form an integral part of the student’s MS thesis, MS technical paper, or PhD dissertation.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "while the ECE Graduate Program endorses these training programs, the final approval lies with Rutgers\nGlobal.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2",
+     "Appendix G.2.1"
+    ],
+    "topic": "CPT before degree conferral",
+    "question_type": "direct",
+    "difficulty": "medium",
+    "persona": "F-1 MS student awaiting conferral"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000650",
+     "answer": "The handbook does not answer this directly. CPT is described as semester-specific work experience (fall, spring, summer) designed to be undertaken before the academic program's completion. If ECE has confirmed you completed your program requirements in June, CPT is likely no longer available. The post-completion option for F-1 students is OPT, which requires the ECE OPT Request Form and then an application through Rutgers Global. Final approval rests with Rutgers Global, so confirm with a Rutgers Global advisor.",
+     "pages": [
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define the program end date for CPT purposes (the degree conferral date versus the completion of requirements). Other details such as a thesis/non-thesis track, or whether the CPT would have started before completion, are not given. The handbook points to Rutgers Global for immigration questions."
+    },
+    "fact_checker": {
+     "id": "q000650",
+     "my_answer": "Likely not. CPT is designed to be undertaken before the academic program's completion, ECE confirmed completion in June, and final approval rests with Rutgers Global; the handbook does not say whether a later conferral date matters.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference says 'The October conferral date does not change when your program finished', and key point 3 says the conferral date 'does not extend CPT eligibility'. The handbook never addresses conferral date versus completion for CPT purposes (pp.58-59). This is an unsupported assertion on an immigration point the handbook defers to Rutgers Global (p.58; p.60 says ECE is 'not equipped to provide immigration counsel').",
+      "Key point 2 says integrating CPT into the thesis or technical paper is 'not possible once the program is finished'. That is the reviewer's own inference, not handbook text (p.58 only says the project must form an integral part of the thesis, paper or dissertation)."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not define what counts as 'program completion' for CPT. The answer must stay hedged and defer to Rutgers Global, not settle the conferral question."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1. Replace the answer with: 'Likely not. The handbook says CPT is designed to be undertaken before the academic program's completion, and ECE has confirmed your program was completed in June. The handbook does not say whether a later conferral date changes this. Final approval rests with Rutgers Global, so confirm with a Rutgers Global advisor.' 2. Delete key point 2 (the thesis-integration inference). 3. Change key point 3 to: 'The handbook does not address conferral date versus completion; Rutgers Global has final approval.'"
+    },
+    "quality": {
+     "id": "q000650",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Labeled 'direct' but it is a scenario with specific dates, visa status and a proposed start, so it should be 'scenario'.",
+      "The handbook does not explicitly say that CPT is barred after program completion. It says CPT is 'designed to be undertaken before the academic program's completion' and that CPT work must be integral to the thesis or technical paper. The key point 'which is not possible once the program is finished' and the claim that the October conferral date 'does not extend CPT eligibility' are inferences presented as handbook rules.",
+      "The answer's 'Likely not' hedge is reasonable, but the reference answer should say the handbook does not explicitly address CPT after program completion and that Rutgers Global makes the final decision."
+     ],
+     "verdict": "revise",
+     "fix": "Change question_type to 'scenario'. Rewrite key_points to only handbook-supported statements: (1) the handbook says CPT is designed to be undertaken before the academic program's completion; (2) for MS students, the CPT project must be an integral part of the MS thesis or technical paper; (3) the handbook does not explicitly address CPT after the program has finished, and final approval rests with Rutgers Global. Revise the answer to say that the handbook does not specifically resolve this, that the stated design points to 'likely not', and that Rutgers Global decides. Remove the inferred claims about the June completion and the October conferral date.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the October conferral gap from the question. The handbook does not address completion vs. conferral for CPT, so that issue cannot have a single handbook answer. The question now asks only about starting work after confirmed program completion. Deleted the inferred thesis-integration and conferral claims. The answer now rests on the 'before completion' design of CPT and the post-co",
+   "at": "2026-12-13T18:37:14"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:38:43",
+   "version": {
+    "id": "q000650",
+    "question": "I’m an F-1 MS student. ECE confirmed that I finished all my program requirements in June, and a company wants me to start in July. Can I use CPT for this job, or is there a different option?",
+    "answer": "Not CPT, per the handbook: CPT is designed to be undertaken before the academic program's completion. The option meant for working after completing your degree requirements is post-completion OPT. You would submit the ECE OPT Request Form to the ECE Graduate Director, then apply through Rutgers Global, which has final approval.",
+    "key_points": [
+     "CPT is designed to be undertaken before the academic program's completion, so it does not fit work starting after completion.",
+     "Post-completion OPT is the option for working after completing degree requirements."
+    ],
+    "evidence": [
+     {
+      "page": 58,
+      "quote": "The CPT is a semester-specific work experience program for F-1 students, offered during the fall, spring,\nand summer semesters. It is designed to be undertaken before the academic program's completion.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Post-completion OPT is the standard type, allowing students to work after completing their\ncoursework or degree requirements.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "while the ECE Graduate Program endorses these training programs, the final approval lies with Rutgers\nGlobal.",
+      "found_pages": [
+       58
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix G.2",
+     "Appendix G.2.1",
+     "Appendix G.2.2"
+    ],
+    "topic": "CPT after program completion",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "F-1 MS student who has completed requirements"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000650",
+     "answer": "CPT is probably not the right route. The handbook says CPT is designed to be undertaken before the academic program's completion, and you have finished all requirements. The fitting option is Optional Practical Training (OPT), which is the standard post-completion type for working after finishing coursework or degree requirements. To apply, submit the ECE OPT Request Form to the Graduate Director, then apply through Rutgers Global. Allow about 10-15 working days at each office. Rutgers Global makes the final approval. You must be in good academic standing with no more than one Incomplete, and it must be from the immediately preceding semester. OPT time is deducted from your one-year post-degree Practical Training allotment.",
+     "pages": [
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define exactly when a program is 'complete' (requirements met versus degree conferred), and it does not say that CPT is strictly prohibited after requirements are done. It only says CPT is 'designed to be undertaken before' completion. Immigration eligibility is decided by Rutgers Global, and the ECE program says it cannot give immigration counsel. The July start also falls within the typical 10-15 working-day processing times, which students need to plan around."
+    },
+    "fact_checker": {
+     "id": "q000650",
+     "my_answer": "CPT is designed to be done before program completion. The option for working after completing degree requirements is post-completion OPT, requested via the ECE OPT Request Form to the Graduate Director and then through Rutgers Global, which gives final approval.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000650",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer is accurate: the CPT text says it is 'designed to be undertaken before the academic program's completion,' and post-completion OPT covers work after degree requirements. The OPT steps (ECE OPT Request Form to the Graduate Director, then Rutgers Global) match the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T18:38:43"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000650",
+   "answer": "CPT is probably not the right route. The handbook says CPT is designed to be undertaken before the academic program's completion, and you have finished all requirements. The fitting option is Optional Practical Training (OPT), which is the standard post-completion type for working after finishing coursework or degree requirements. To apply, submit the ECE OPT Request Form to the Graduate Director, then apply through Rutgers Global. Allow about 10-15 working days at each office. Rutgers Global makes the final approval. You must be in good academic standing with no more than one Incomplete, and it must be from the immediately preceding semester. OPT time is deducted from your one-year post-degree Practical Training allotment.",
+   "pages": [
+    58,
+    59
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not define exactly when a program is 'complete' (requirements met versus degree conferred), and it does not say that CPT is strictly prohibited after requirements are done. It only says CPT is 'designed to be undertaken before' completion. Immigration eligibility is decided by Rutgers Global, and the ECE program says it cannot give immigration counsel. The July start also falls within the typical 10-15 working-day processing times, which students need to plan around."
+  },
+  "fact_checker": {
+   "id": "q000650",
+   "my_answer": "CPT is designed to be done before program completion. The option for working after completing degree requirements is post-completion OPT, requested via the ECE OPT Request Form to the Graduate Director and then through Rutgers Global, which gives final approval.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000650",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The reference answer is accurate: the CPT text says it is 'designed to be undertaken before the academic program's completion,' and post-completion OPT covers work after degree requirements. The OPT steps (ECE OPT Request Form to the Graduate Director, then Rutgers Global) match the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "F-1 CPT vs OPT work authorization",
+  "theme": "Whether CPT can be used for work starting after degree requirements are completed, or whether post-completion OPT is the right option.",
+  "tests": "CPT is designed to be undertaken before the academic program's completion. Post-completion OPT allows work after completing coursework or degree requirements. Request goes through the ECE OPT Request Form to the Graduate Director; Rutgers Global gives final approval.",
+  "skill": "apply a rule to a case",
+  "text": "F-1 CPT vs OPT work authorization. Whether CPT can be used for work starting after degree requirements are completed, or whether post-completion OPT is the right option. Tests: CPT is designed to be undertaken before the academic program's completion. Post-completion OPT allows work after completing coursework or degree requirements. Request goes through the ECE OPT Request Form to the Graduate Director; Rutgers Global gives final approval. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000650",
+  "my_answer": "CPT does not fit. It is designed to be undertaken before the academic program's completion, and it requires a collaborative project that is integral to your thesis or technical paper. Post-completion OPT is the option for working after you finish your degree requirements. First send the ECE OPT Request Form to the ECE Graduate Director. After the Director confirms, apply through Rutgers Global, which has final approval.",
+  "pages": [
+   58,
+   59
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

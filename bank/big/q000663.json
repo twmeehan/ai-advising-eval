@@ -1,0 +1,348 @@
+{
+ "question": "I'm forming my dissertation committee after passing my proposal defense. My advisor and I confirmed Dr. Patel as one of my initial committee members eight months after I passed qualifying. Dr. Rivera joined just before the proposal defense, 15 months after I passed qualifying. Both are ECE Graduate Faculty members. Which of them automatically carries over to my dissertation committee, and which is left to my discretion?",
+ "answer": "Dr. Patel automatically carries over, because members confirmed by the end of the year after the qualifying exam become part of the dissertation committee after the proposal defense. Dr. Rivera joined after that window, so as an additional member Dr. Rivera can be kept or changed at your discretion.",
+ "key_points": [
+  "Dr. Patel automatically becomes part of the dissertation committee because Patel was confirmed within the year after qualifying.",
+  "Dr. Rivera is an additional member whom the student may keep or change at their discretion."
+ ],
+ "evidence": [
+  {
+   "page": 23,
+   "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense. However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+   "found_pages": [
+    23
+   ]
+  }
+ ],
+ "sections": [
+  "4.3"
+ ],
+ "topic": "Proposal committee carryover",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD candidate",
+ "id": "q000663",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:04",
+ "source": {
+  "idea": {
+   "category": "Proposal-only and shared committee seats",
+   "theme": "A doctoral student deciding which of two specialists to retain after the proposal defense when one was confirmed in the first post-qualifying year and the other joined later for the proposal.",
+   "tests": "Members confirmed within the first year after qualifying carry over to the dissertation committee. Students have discretion over whether to retain later additions from the proposal committee.",
+   "bank_sim": 0.7908
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A doctoral student deciding which of two specialists to retain after the proposal defense when one was confirmed in the ",
+   "at": "2026-12-13T18:31:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000663",
+    "question": "I'm picking my four-person dissertation committee after passing my proposal defense. I have three eligible ECE members, including my advisor, and room for one of the two outside specialists who served on my proposal committee. My advisor and I confirmed Dr. Patel as one of my initial members eight months after I passed qualifying. Dr. Rivera joined just before the proposal defense, 15 months after I passed qualifying. Which specialist can I leave off without getting approval?",
+    "answer": "You can leave Dr. Rivera off when forming the dissertation committee. Dr. Patel carries over automatically as an initial member confirmed within a year of passing qualifying, and removing Dr. Patel requires the ECE Graduate Director's approval.",
+    "key_points": [
+     "The student may omit Dr. Rivera when forming the dissertation committee.",
+     "Dr. Patel automatically carries over as a member confirmed within one year of passing qualifying.",
+     "Removing Dr. Patel requires ECE Graduate Director approval."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense. However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "removing any of the initial committee members requires the ECE\nGraduate Director’s approval.",
+      "found_pages": [
+       22
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "Proposal committee carryover",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000663",
+     "answer": "You can leave off Dr. Rivera without approval. Members confirmed within a year of passing the qualifying exam (Dr. Patel, at 8 months) automatically carry over to the dissertation committee. Dr. Rivera was confirmed at 15 months, so is not automatic and you keep discretion over that membership. Note that removing Dr. Patel, as an initial member, would need the Graduate Director's approval.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "medium",
+     "notes": "The question implies Patel and Rivera are both outside specialists. The dissertation committee needs at least one non-ECE-faculty member. If the one you keep must be that member, check that the choice still meets the composition rules (advisor as full member, at least two other full/associate ECE members, at least two core ECE-appointed faculty). Page 22 and page 23 slightly differ in wording about when members must be named versus confirmed, but both use the one-year window."
+    },
+    "fact_checker": {
+     "id": "q000663",
+     "my_answer": "You can leave off Dr. Rivera, because members confirmed after the one-year post-qualifying window are 'additional members' you may keep or change; Dr. Patel, confirmed at 8 months, carries over automatically and cannot be dropped without approval.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer and key point 3 say removing Dr. Patel 'requires the ECE Graduate Director's approval'. That matches p.22. However, p.24 says that once the dissertation committee is formed, changes can be made only by the ECE Graduate Director, and only if a member is unable to serve or the topic shifts; in any other circumstances approval must come from the Dean of SGS. Patel becomes part of the dissertation committee automatically (p.23), so dropping Patel could fall under the p.24 rule. The handbook is therefore inconsistent about who approves. The question also does not ask about this."
+     ],
+     "missing_conditions_or_conflicts": [
+      "p.22 (Graduate Director approval for removing initial members) vs p.24 (Dean approval for changes other than unavailability or a topic change) conflict on who approves removing an automatically carried-over member."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the answer to: 'You can leave Dr. Rivera off. Dr. Patel, confirmed within a year of passing qualifying, automatically becomes part of your dissertation committee, while later-added members like Dr. Rivera remain at your discretion.' Delete key point 3 (the Graduate Director approval for removing Patel), since it is extraneous and conflicts with p.24. Delete the p.22 evidence quote or keep it only as context."
+    },
+    "quality": {
+     "id": "q000663",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook conflicts on committee changes. Section 4.2 says removing initial members requires ECE Graduate Director approval and that students may 'keep or change' additional members at their discretion. Section 4.4.1 says any membership change can only be made by the ECE Graduate Director, and changes for other reasons need the Dean's approval. The claim that Dr. Rivera can be dropped without approval is therefore contestable.",
+      "The question asks for an approval-free option, which invites the very conflict above. The affiliations of Dr. Patel and Dr. Rivera are also unstated, so it is unclear whether either is the required non-ECE member."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the final sentence to ask only which of the two specialists would require the ECE Graduate Director's approval to remove. The expected answer is Dr. Patel, per Section 4.2 (initial member confirmed within a year; removing initial members requires GD approval). Delete the key point and answer sentence claiming Dr. Rivera can be dropped without approval, since Section 4.4.1 conflicts with that claim. Optionally state that both specialists are outside (non-ECE) faculty.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to which specialist carries over automatically and which is at the student's discretion. Page 23 answers this directly. The question no longer asks about approval to remove a member, where p.22 (Graduate Director) and p.24 (Graduate Director only for unavailability or a topic change, otherwise the Dean) conflict. Removed the Graduate Director approval claim, its key ",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000663",
+    "question": "I'm forming my four-person dissertation committee after passing my proposal defense. I have three eligible ECE members, including my advisor, and room for one of the two outside (non-ECE) specialists who served on my proposal committee. My advisor and I confirmed Dr. Patel as one of my initial members eight months after I passed qualifying. Dr. Rivera joined just before the proposal defense, 15 months after I passed qualifying. Which of them automatically carries over to my dissertation committee, and which is left to my discretion?",
+    "answer": "Dr. Patel automatically carries over, because members confirmed by the end of the year after the qualifying exam become part of the dissertation committee after the proposal defense. Dr. Rivera joined after that window, so as an additional member Dr. Rivera can be kept or changed at your discretion.",
+    "key_points": [
+     "Dr. Patel automatically becomes part of the dissertation committee because Patel was confirmed within the year after qualifying.",
+     "Dr. Rivera is an additional member whom the student may keep or change at their discretion."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense. However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.3"
+    ],
+    "topic": "Proposal committee carryover",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000663",
+     "answer": "Dr. Patel carries over automatically, since members confirmed within a year after passing qualifying automatically join the dissertation committee after the proposal defense. Dr. Rivera, confirmed 15 months after qualifying, falls outside that window, so keeping or dropping Rivera is at your discretion.",
+     "pages": [
+      22,
+      23
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether Dr. Patel is ECE or outside faculty. The question also says the committee has room for only one outside specialist, which creates a possible conflict if Patel is an outside member. The dissertation committee requirement of at least 4 members, with at least one non-ECE Graduate Faculty member, is on p.24."
+    },
+    "fact_checker": {
+     "id": "q000663",
+     "my_answer": "Dr. Patel carries over automatically because Patel was confirmed within the year after qualifying (p.23). Dr. Rivera, added 15 months after qualifying, is an additional member whom the student may keep or change.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The question's framing conflicts with the answer. It describes a four-person committee with 'room for one of the two outside specialists'. If Patel (an outside specialist) carries over automatically, that premise leaves no room for Rivera. Yet the answer says Rivera can be kept at the student's discretion. The handbook sets a minimum of four members, not a maximum (p.24), so keeping Rivera is allowed only by abandoning the stated four-person plan. The blind solver flagged this tension."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the 'four-person' and 'room for one of the two outside (non-ECE) specialists' framing from the question. Suggested rewording: 'I'm forming my dissertation committee after passing my proposal defense. My advisor and I confirmed Dr. Patel as one of my initial committee members eight months after I passed qualifying. Dr. Rivera joined just before the proposal defense, 15 months after I passed qualifying. Which of them automatically carries over to my dissertation committee, and which is left to my discretion?' Keep the answer, key points and evidence as they are."
+    },
+    "quality": {
+     "id": "q000663",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question never says whether Dr. Patel and Dr. Rivera are ECE Graduate Faculty or outside (non-ECE) members. It also mentions 'three eligible ECE members, including my advisor' and 'room for one of the two outside specialists', so the reader cannot tell which affiliation applies to Rivera.",
+      "The answer's conclusion depends only on the timing rule, not on affiliation, so the affiliation ambiguity does not change the verdict, but the item should not leave it open.",
+      "The 'room for one outside specialist' framing adds committee-composition detail that the answer does not use."
+     ],
+     "verdict": "revise",
+     "fix": "State each member's affiliation explicitly (for example, 'both are ECE Graduate Faculty members'). Remove or clarify the sentence about the outside-specialist slot, since the answer does not depend on it. Keep the timing facts (Patel confirmed 8 months after qualifying, Rivera 15 months after) and the question about which member carries over automatically and which is at the student's discretion.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the 'four-person' and 'room for one of the two outside specialists' framing. It contradicted the answer's statement that Rivera can be kept, and the answer did not use it. Stated both members' affiliation explicitly (ECE Graduate Faculty) as the quality reviewer requested, so the verdict depends only on the timing rule. Kept the answer, key points and evidence.",
+   "at": "2026-12-13T18:37:14"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:38:43",
+   "version": {
+    "id": "q000663",
+    "question": "I'm forming my dissertation committee after passing my proposal defense. My advisor and I confirmed Dr. Patel as one of my initial committee members eight months after I passed qualifying. Dr. Rivera joined just before the proposal defense, 15 months after I passed qualifying. Both are ECE Graduate Faculty members. Which of them automatically carries over to my dissertation committee, and which is left to my discretion?",
+    "answer": "Dr. Patel automatically carries over, because members confirmed by the end of the year after the qualifying exam become part of the dissertation committee after the proposal defense. Dr. Rivera joined after that window, so as an additional member Dr. Rivera can be kept or changed at your discretion.",
+    "key_points": [
+     "Dr. Patel automatically becomes part of the dissertation committee because Patel was confirmed within the year after qualifying.",
+     "Dr. Rivera is an additional member whom the student may keep or change at their discretion."
+    ],
+    "evidence": [
+     {
+      "page": 23,
+      "quote": "Members confirmed by the end of the\nyear post-qualifying exam automatically become part of the student’s PhD Dissertation Committee\npost-proposal defense. However, students retain the discretion to keep or change the additional members\nfor the dissertation committee.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.3"
+    ],
+    "topic": "Proposal committee carryover",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000663",
+     "answer": "Dr. Patel carries over automatically. Members confirmed by the end of the year after passing the qualifying exam automatically join your dissertation committee after the proposal defense, and he was confirmed at 8 months. Dr. Rivera joined at 15 months, after that one-year window, so keeping her on the dissertation committee is at your discretion. You can keep or change members who were not confirmed within the year, subject to the committee composition rules.",
+     "pages": [
+      22,
+      23,
+      24
+     ],
+     "confidence": "high",
+     "notes": "Section 4.3 says members confirmed by the end of the year post-qualifying exam automatically become part of the dissertation committee. It also says students retain discretion to keep or change the additional members. The handbook separately requires at least three members to be chosen and notified within a year of the qualifying exam. Only Patel is mentioned as meeting that deadline, so the question does not say whether the other required members were notified in time. The dissertation committee still needs at least four members, including one non-ECE-Graduate-Faculty member. Once the committee is formed, changes need the Graduate Director's approval."
+    },
+    "fact_checker": {
+     "id": "q000663",
+     "my_answer": "Dr. Patel, confirmed within the year after the qualifying exam, automatically joins the dissertation committee. Dr. Rivera, added after that window, is an additional member you may keep or change.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000663",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The dates are the decisive facts, and the question includes them, so the item is self-contained. The fact that both members are ECE Graduate Faculty is a distractor that does not affect the outcome. That is acceptable, but it could be removed to sharpen the item."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T18:38:43"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000663",
+   "answer": "Dr. Patel carries over automatically. Members confirmed by the end of the year after passing the qualifying exam automatically join your dissertation committee after the proposal defense, and he was confirmed at 8 months. Dr. Rivera joined at 15 months, after that one-year window, so keeping her on the dissertation committee is at your discretion. You can keep or change members who were not confirmed within the year, subject to the committee composition rules.",
+   "pages": [
+    22,
+    23,
+    24
+   ],
+   "confidence": "high",
+   "notes": "Section 4.3 says members confirmed by the end of the year post-qualifying exam automatically become part of the dissertation committee. It also says students retain discretion to keep or change the additional members. The handbook separately requires at least three members to be chosen and notified within a year of the qualifying exam. Only Patel is mentioned as meeting that deadline, so the question does not say whether the other required members were notified in time. The dissertation committee still needs at least four members, including one non-ECE-Graduate-Faculty member. Once the committee is formed, changes need the Graduate Director's approval."
+  },
+  "fact_checker": {
+   "id": "q000663",
+   "my_answer": "Dr. Patel, confirmed within the year after the qualifying exam, automatically joins the dissertation committee. Dr. Rivera, added after that window, is an additional member you may keep or change.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000663",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The dates are the decisive facts, and the question includes them, so the item is self-contained. The fact that both members are ECE Graduate Faculty is a distractor that does not affect the outcome. That is acceptable, but it could be removed to sharpen the item."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD dissertation committee composition",
+  "theme": "Which committee members carry over automatically from the post-qualifying period to the dissertation committee.",
+  "tests": "Members confirmed by the end of the year after passing the qualifying exam automatically become part of the dissertation committee after the proposal defense. Later-added members can be kept or changed at the student's discretion.",
+  "skill": "apply a rule to a case",
+  "text": "PhD dissertation committee composition. Which committee members carry over automatically from the post-qualifying period to the dissertation committee. Tests: Members confirmed by the end of the year after passing the qualifying exam automatically become part of the dissertation committee after the proposal defense. Later-added members can be kept or changed at the student's discretion. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000663",
+  "my_answer": "Dr. Patel, confirmed 8 months after qualifying (within the year after the exam), automatically becomes part of the PhD Dissertation Committee after the proposal defense. Dr. Rivera, added 15 months after qualifying, is an additional member whom the student may keep or change at their discretion.",
+  "pages": [
+   22,
+   23,
+   24
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

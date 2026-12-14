@@ -1,0 +1,242 @@
+{
+ "question": "I’m checking whether a PhD advisee meets the full-time study requirement for the Inter-University Doctoral Consortium before her second fall. In each of her first two semesters, she registered for her official full-time TA appointment and three credits of 16:332:701 dissertation research. She took no lecture courses. How many credits count toward full-time status each term, and does that first year satisfy the consortium’s study requirement?",
+ "answer": "Nine credits count each semester, with six from the full-time TA appointment and three from dissertation research. Both semesters count as full-time PhD study, so she satisfies the consortium’s one-year study requirement.",
+ "key_points": [
+  "The full-time TA appointment contributes six credits to the full-time load each term.",
+  "The three dissertation research credits also count, bringing the full-time load to nine credits each term.",
+  "The completed first year meets the consortium’s full-time PhD study requirement."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "6",
+  "8.3",
+  "12.3"
+ ],
+ "topic": "Consortium Full-Time Eligibility",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "PhD faculty advisor",
+ "id": "q000725",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:19",
+ "source": {
+  "idea": {
+   "category": "Doctoral Consortium eligibility and assistantship credits",
+   "theme": "A first-year PhD student planning a second-year exchange has spent both semesters registered for a full-time TA appointment and dissertation research, with no lecture courses.",
+   "tests": "The consortium requires a completed year of full-time PhD study. TA appointment credits and dissertation research credits both count toward the nine-credit full-time load.",
+   "bank_sim": 0.8209
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A first-year PhD student planning a second-year exchange has spent both semesters registered for a full-time TA appointm",
+   "at": "2026-12-13T18:46:19"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:47:44",
+   "version": {
+    "id": "q000725",
+    "question": "I’m checking whether a PhD advisee meets the full-time study requirement for the Inter-University Doctoral Consortium before her second fall. In each of her first two semesters, she registered for her official full-time TA appointment and three credits of 16:332:701 dissertation research. She took no lecture courses. How many credits count toward full-time status each term, and does that first year satisfy the consortium’s study requirement?",
+    "answer": "Nine credits count each semester, with six from the full-time TA appointment and three from dissertation research. Both semesters count as full-time PhD study, so she satisfies the consortium’s one-year study requirement.",
+    "key_points": [
+     "The full-time TA appointment contributes six credits to the full-time load each term.",
+     "The three dissertation research credits also count, bringing the full-time load to nine credits each term.",
+     "The completed first year meets the consortium’s full-time PhD study requirement."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "this program becomes available after one has completed at least a full year of full-\ntime PhD studies.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "6",
+     "8.3",
+     "12.3"
+    ],
+    "topic": "Consortium Full-Time Eligibility",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "PhD faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000725",
+     "answer": "Nine credits count toward full-time status each term, and yes, the first year satisfies the consortium's full-time study requirement. A full-time TA appointment is registered as 6 credits (16:332:877), and 16:332:701 research credits also count toward full-time load. 6 + 3 = 9 credits, which meets the 9-credit full-time definition in both semesters. The consortium opens to ECE doctoral students after at least a full year of full-time PhD study, so two full-time semesters (fall and spring) qualify her.",
+     "pages": [
+      28,
+      29,
+      32,
+      26
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't define 'full year' precisely (e.g., whether summer is needed). I read it as fall plus spring. It also doesn't say whether the 6 TA credits alone are 'full time' for assistantship purposes, but 877 is explicitly listed as counting toward the 9-credit load. Section 12.3 says assistantships require 6 credits per term, and the TA codes are 877 (full time) and 878 (part time)."
+    },
+    "fact_checker": {
+     "id": "q000725",
+     "my_answer": "Nine credits count each term (6 for the full-time TA appointment plus 3 for 332:701), so both semesters were full-time and she has completed a full year of full-time PhD study for the consortium.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook does not define 'full year'. Reading it as fall plus spring of full-time study is the natural reading, and the question frames the year that way, so it is not material."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000725",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Requires combining Section 8.3 (full-time load and TA codes), Section 12.3 (full-time TA registers for 6 credits), and Section 6 (consortium eligibility after a full year of full-time PhD study). This is numeric with some multi-hop reasoning, which is acceptable.",
+      "The statement that both semesters 'count as full-time PhD study' is a reasonable inference from the 9-credit rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:47:44"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:48:43"
+  }
+ ],
+ "updated": "2026-12-13T18:48:43",
+ "reviews": {
+  "solver": {
+   "id": "q000725",
+   "answer": "Nine credits count toward full-time status each term, and yes, the first year satisfies the consortium's full-time study requirement. A full-time TA appointment is registered as 6 credits (16:332:877), and 16:332:701 research credits also count toward full-time load. 6 + 3 = 9 credits, which meets the 9-credit full-time definition in both semesters. The consortium opens to ECE doctoral students after at least a full year of full-time PhD study, so two full-time semesters (fall and spring) qualify her.",
+   "pages": [
+    28,
+    29,
+    32,
+    26
+   ],
+   "confidence": "high",
+   "notes": "The handbook doesn't define 'full year' precisely (e.g., whether summer is needed). I read it as fall plus spring. It also doesn't say whether the 6 TA credits alone are 'full time' for assistantship purposes, but 877 is explicitly listed as counting toward the 9-credit load. Section 12.3 says assistantships require 6 credits per term, and the TA codes are 877 (full time) and 878 (part time)."
+  },
+  "fact_checker": {
+   "id": "q000725",
+   "my_answer": "Nine credits count each term (6 for the full-time TA appointment plus 3 for 332:701), so both semesters were full-time and she has completed a full year of full-time PhD study for the consortium.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook does not define 'full year'. Reading it as fall plus spring of full-time study is the natural reading, and the question frames the year that way, so it is not material."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000725",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Requires combining Section 8.3 (full-time load and TA codes), Section 12.3 (full-time TA registers for 6 credits), and Section 6 (consortium eligibility after a full year of full-time PhD study). This is numeric with some multi-hop reasoning, which is acceptable.",
+    "The statement that both semesters 'count as full-time PhD study' is a reasonable inference from the 9-credit rule."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD full-time status and Inter-University Doctoral Consortium eligibility",
+  "theme": "Counting credits toward full-time status for a PhD student with a TA appointment plus dissertation research, and whether that satisfies the consortium's one-year full-time requirement.",
+  "tests": "Full-time TA/GA positions carry 6 registered credits per term; full-time study is 9 credits; 332:701/702 research credits and TA appointment codes count toward load; consortium requires at least one full year of full-time PhD study. So 6+3=9 each term and the requirement is met.",
+  "skill": "count credits",
+  "text": "PhD full-time status and Inter-University Doctoral Consortium eligibility. Counting credits toward full-time status for a PhD student with a TA appointment plus dissertation research, and whether that satisfies the consortium's one-year full-time requirement. Tests: Full-time TA/GA positions carry 6 registered credits per term; full-time study is 9 credits; 332:701/702 research credits and TA appointment codes count toward load; consortium requires at least one full year of full-time PhD study. So 6+3=9 each term and the requirement is met. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000725",
+  "my_answer": "Nine credits count each term: 6 from the full-time TA appointment (16:332:877) and 3 from 16:332:701. Both are listed as counting toward the 9-credit full-time load. Two full-time semesters complete a full year of full-time PhD study, so she meets the consortium's eligibility condition.",
+  "pages": [
+   26,
+   28,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "question": "My PhD advisee passed the qualifying exam last year and I'm still their advisor. They're now at the end of year three, still rotating among possible dissertation topics without actively pursuing a distinct one, and they have no tangible research progress to show. Does having me as their advisor mean they count as making research progress under the handbook?",
+ "answer": "No. The handbook defines making progress as having a research advisor, actively pursuing a unique dissertation topic, and showing tangible advancements in research. Having an advisor meets only one of these three conditions. Your advisee does not meet the other two.",
+ "key_points": [
+  "Having an advisor alone does not count as making research progress.",
+  "Progress also requires actively pursuing a unique dissertation topic.",
+  "Progress also requires showing tangible advancements in research."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "To be deemed as making progress, students should have a research advisor, be actively pursuing a\nunique dissertation topic, and show tangible advancements in their research.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.4"
+ ],
+ "topic": "PhD research progress standard",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "PhD research advisor",
+ "id": "q000730",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:20",
+ "source": {
+  "idea": {
+   "category": "Third-year PhD research progress review",
+   "theme": "Assessing dismissal-review exposure for a PhD student who has an advisor and passed the qualifying exam but reaches the end of year three without a distinct dissertation topic or tangible research progress.",
+   "tests": "The third-year review considers substantial research progress, including having an advisor, actively pursuing a unique dissertation topic, and showing tangible advances.",
+   "bank_sim": 0.738
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Assessing dismissal-review exposure for a PhD student who has an advisor and passed the qualifying exam but reaches the ",
+   "at": "2026-12-13T18:51:20"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:52:46",
+   "version": {
+    "id": "q000730",
+    "question": "My PhD advisee passed the qualifying exam last year and I'm still their advisor. They're now at the end of year three, still rotating among possible dissertation topics without actively pursuing a distinct one, and they have no tangible research progress to show. Does passing the qualifier and having me as an advisor keep them out of a dismissal review?",
+    "answer": "No. Reaching the end of year three without substantial research progress requires the Academic Standing Committee to review the student's continuation. Having an advisor satisfies one part of the progress standard, which also calls for actively pursuing a unique dissertation topic and showing tangible research advances.",
+    "key_points": [
+     "Lack of substantial research progress at the end of year three requires committee review for possible dismissal.",
+     "Having an advisor and passing the qualifying exam do not exempt the student from this review.",
+     "The progress standard calls for actively pursuing a unique dissertation topic.",
+     "The progress standard calls for tangible research advances."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "PhD students reaching the end of their third year without demonstrating substantial research progress.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "To be deemed as making progress, students should have a research advisor, be actively pursuing a\nunique dissertation topic, and show tangible advancements in their research.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4"
+    ],
+    "topic": "Third-year research review",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000730",
+     "answer": "No. Passing the qualifier and having an advisor does not exempt them. A committee review for possible dismissal is triggered when a PhD student reaches the end of the third year without substantial research progress. Progress means having a research advisor, actively pursuing a unique dissertation topic, and showing tangible research advances. Your advisee meets only the advisor condition, so the Graduate Academic Standing Committee would convene. Dismissal is not automatic. The review decides, and the student can appeal in writing to the Committee.",
+     "pages": [
+      29,
+      27,
+      28,
+      30
+     ],
+     "confidence": "medium",
+     "notes": "The third-year evaluation language on pp. 27-28 is aimed at students without dissertation advisors, while the p. 29 trigger is stated generally for PhD students at the end of their third year. It is unclear whether 'third year' is counted for post-qualifying students the same way, but the p. 29 criteria plainly apply to this situation."
+    },
+    "fact_checker": {
+     "id": "q000730",
+     "my_answer": "Under the p.29 list, a PhD student at the end of year three without substantial research progress triggers an Academic Standing Committee review. Progress requires an advisor, an actively pursued unique topic, and tangible advances, so having an advisor alone is not enough. However, pp.27-28 frame the third-year evaluation around students without dissertation advisors and say post-qualifying students with advisors are monitored by the advisor and the Proposal/Dissertation Committees.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The flat statement that reaching year three without progress 'requires' a committee review for this student ignores a conflicting passage. Pp.27-28 say the third-year evaluation targets 'students without dissertation advisors'. They also say that once PhD students 'have passed their qualifying exams and identified a dissertation advisor, their progress is consistently monitored by both their research advisor and the PhD Proposal and Dissertation Committees.'"
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is in tension on exactly the asked point: whether a post-qualifying student who has an advisor falls under the p.29 end-of-year-three review. P.29 states the trigger for all PhD students. Pp.27-28 limit the third-year evaluation to students without advisors and assign monitoring of post-qualifying advised students to the advisor and committees. The reference answer papers over this conflict."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer to keep the p.29 reading but flag the tension. Suggested wording: 'Not necessarily. Section 8.4 (p.29) lists reaching the end of year three without substantial research progress as requiring Academic Standing Committee review. Progress means having an advisor, actively pursuing a unique topic, and showing tangible advances, so having an advisor alone does not satisfy it. However, pp.27-28 aim the third-year evaluation at students without advisors and say advised post-qualifying students are monitored by their advisor and committees. Confirm with the Graduate Director.' Change key point 2 to cover this tension. Add the p.27 quote 'During their third year, the Graduate Academic Standing Committee will evaluate the research progress of students without dissertation advisors.' and the p.28 quote 'Once PhD students have passed their qualifying exams and identified a dissertation advisor, their progress is consistently monitored by both their research advisor and the PhD Proposal and Dissertation Committees.' If a hedged answer is unacceptable for this benchmark, reject the item instead."
+    },
+    "quality": {
+     "id": "q000730",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The question describes the failing conditions in detail, so it is close to leading. That is acceptable for a scenario because the details are needed to reach a verdict.",
+      "The key point that passing the qualifier does not exempt the student is a reasonable inference from the progress criteria, but the handbook does not state it outright."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question so it no longer asks whether the student is exempt from the dismissal review. That point is in tension between pp.27-28 and p.29. The question now asks whether having an advisor alone meets the handbook's definition of research progress, which p.29 answers unambiguously. Removed the review-trigger claims and evidence.",
+   "at": "2026-12-13T18:53:40"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:54:40",
+   "version": {
+    "id": "q000730",
+    "question": "My PhD advisee passed the qualifying exam last year and I'm still their advisor. They're now at the end of year three, still rotating among possible dissertation topics without actively pursuing a distinct one, and they have no tangible research progress to show. Does having me as their advisor mean they count as making research progress under the handbook?",
+    "answer": "No. The handbook defines making progress as having a research advisor, actively pursuing a unique dissertation topic, and showing tangible advancements in research. Having an advisor meets only one of these three conditions. Your advisee does not meet the other two.",
+    "key_points": [
+     "Having an advisor alone does not count as making research progress.",
+     "Progress also requires actively pursuing a unique dissertation topic.",
+     "Progress also requires showing tangible advancements in research."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "To be deemed as making progress, students should have a research advisor, be actively pursuing a\nunique dissertation topic, and show tangible advancements in their research.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.4"
+    ],
+    "topic": "PhD research progress standard",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "PhD research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000730",
+     "answer": "No. Having an advisor is only one of three elements. To be deemed making progress, the student must have a research advisor, be actively pursuing a unique dissertation topic, and show tangible advancements in the research. This student has an advisor but meets neither of the other two conditions, so they would not be deemed to be making substantial research progress. Reaching the end of the third year without substantial progress is a situation requiring Academic Standing Committee review for possible dismissal.",
+     "pages": [
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook's third-year progress review (p.27) is framed around students without dissertation advisors, while the p.29 trigger covers PhD students at the end of year three without progress. The student passed the qualifying exam, so the p.29 definition applies. The handbook says 'committee review for possible dismissal', not automatic dismissal. The wording 'last year' for passing the qualifying exam while being at the end of year three is consistent with the exam being taken in year two."
+    },
+    "fact_checker": {
+     "id": "q000730",
+     "my_answer": "No: being deemed to make progress requires having a research advisor, actively pursuing a unique dissertation topic, and showing tangible research advancements, and this student meets only the first condition.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000730",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question details every negative condition (no distinct topic, no tangible progress) so the 'No' answer is fairly obvious. This is mildly leading, though it is still a valid application of the rule.",
+      "The answer correctly applies the three-part definition of progress from Section 8.4 (advisor, unique dissertation topic, tangible advancements). The key points match it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:54:40"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:50"
+  }
+ ],
+ "updated": "2026-12-13T18:55:50",
+ "reviews": {
+  "solver": {
+   "id": "q000730",
+   "answer": "No. Having an advisor is only one of three elements. To be deemed making progress, the student must have a research advisor, be actively pursuing a unique dissertation topic, and show tangible advancements in the research. This student has an advisor but meets neither of the other two conditions, so they would not be deemed to be making substantial research progress. Reaching the end of the third year without substantial progress is a situation requiring Academic Standing Committee review for possible dismissal.",
+   "pages": [
+    29
+   ],
+   "confidence": "medium",
+   "notes": "The handbook's third-year progress review (p.27) is framed around students without dissertation advisors, while the p.29 trigger covers PhD students at the end of year three without progress. The student passed the qualifying exam, so the p.29 definition applies. The handbook says 'committee review for possible dismissal', not automatic dismissal. The wording 'last year' for passing the qualifying exam while being at the end of year three is consistent with the exam being taken in year two."
+  },
+  "fact_checker": {
+   "id": "q000730",
+   "my_answer": "No: being deemed to make progress requires having a research advisor, actively pursuing a unique dissertation topic, and showing tangible research advancements, and this student meets only the first condition.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000730",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question details every negative condition (no distinct topic, no tangible progress) so the 'No' answer is fairly obvious. This is mildly leading, though it is still a valid application of the rule.",
+    "The answer correctly applies the three-part definition of progress from Section 8.4 (advisor, unique dissertation topic, tangible advancements). The key points match it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD research progress criteria",
+  "theme": "Whether having an advisor alone counts as making research progress for a PhD student.",
+  "tests": "Making progress requires a research advisor, actively pursuing a unique dissertation topic, and tangible research advancements; all three are needed.",
+  "skill": "apply a rule to a case",
+  "text": "PhD research progress criteria. Whether having an advisor alone counts as making research progress for a PhD student. Tests: Making progress requires a research advisor, actively pursuing a unique dissertation topic, and tangible research advancements; all three are needed. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000730",
+  "my_answer": "No. Page 29 says making progress requires all three of these: having a research advisor, actively pursuing a unique dissertation topic, and showing tangible advancements in research. Having an advisor meets only one, and the advisee fails the other two.",
+  "pages": [
+   29,
+   27
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

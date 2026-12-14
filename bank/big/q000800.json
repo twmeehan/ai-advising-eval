@@ -1,0 +1,315 @@
+{
+ "question": "I'm a PhD student on a GA appointment. My cumulative GPA just fell to 3.42, but my advisor has already confirmed in writing that my dissertation research is advancing appropriately. Does my GPA automatically put me on probation, and is the advisor's letter enough on its own to meet the GA reappointment criteria?",
+ "answer": "Yes, a PhD GPA below 3.5, such as 3.42, automatically triggers academic probation. No, the letter is not enough on its own. It covers the research-progress criterion, but GA reappointment also requires satisfactory academic progress in the graduate program. The handbook does not define satisfactory academic progress further.",
+ "key_points": [
+  "A PhD GPA below 3.5 automatically triggers academic probation.",
+  "The advisor's confirmation satisfies the research-progress criterion for GA reappointment.",
+  "The letter alone is not sufficient: GA reappointment also requires satisfactory academic progress, which the handbook does not define further."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "• Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 31,
+   "quote": "• Graduate Assistants should be making satisfactory academic progress in the graduate program and must\nhave a research advisor who confirms that the student's research is advancing appropriately.",
+   "found_pages": [
+    31
+   ]
+  }
+ ],
+ "sections": [
+  "8.4",
+  "11"
+ ],
+ "topic": "GA reappointment criteria",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD Graduate Assistant",
+ "id": "q000800",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "GA reappointment during academic probation",
+   "theme": "A research advisor confirms that a PhD Graduate Assistant is making good research progress, but the student's GPA has fallen below the doctoral minimum.",
+   "tests": "A PhD GPA below 3.5 triggers academic probation. GA reappointment requires satisfactory academic progress as well as the advisor's confirmation of appropriate research progress.",
+   "bank_sim": 0.8388
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A research advisor confirms that a PhD Graduate Assistant is making good research progress, but the student's GPA has fa",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:53:49",
+   "version": {
+    "id": "q000800",
+    "question": "I'm a PhD student on a GA appointment. My cumulative GPA just fell to 3.42, but my advisor has already confirmed in writing that my dissertation research is advancing appropriately. Does my GPA automatically put me on probation, and is the advisor's letter enough on its own to meet the GA reappointment criteria?",
+    "answer": "Yes, a PhD GPA of 3.42 automatically triggers academic probation because it is below 3.5. The letter satisfies the research-progress requirement for GA reappointment, which also requires satisfactory academic progress.",
+    "key_points": [
+     "A PhD GPA below 3.5 automatically triggers academic probation.",
+     "The advisor's confirmation satisfies the research-progress criterion.",
+     "Satisfactory academic progress is also required for GA reappointment."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "• Graduate Assistants should be making satisfactory academic progress in the graduate program and must\nhave a research advisor who confirms that the student's research is advancing appropriately.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "11"
+    ],
+    "topic": "GA reappointment criteria",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD Graduate Assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000800",
+     "answer": "Yes. A cumulative GPA below 3.5 for a PhD student automatically triggers academic probation, so 3.42 puts you on probation. The advisor's letter is not enough by itself. GA reappointment requires both satisfactory academic progress in the graduate program and an advisor who confirms your research is advancing appropriately. The advisor's confirmation covers only the second requirement.",
+     "pages": [
+      27,
+      29,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never defines 'satisfactory academic progress' and does not say whether probation status makes you ineligible for GA reappointment. Whether you meet the first criterion with a 3.42 GPA is therefore a judgement for the Graduate Director or Academic Standing Committee. The handbook only says you must raise the GPA within two semesters to avoid a possible dismissal recommendation."
+    },
+    "fact_checker": {
+     "id": "q000800",
+     "my_answer": "Yes, a PhD GPA below 3.5 automatically triggers probation (p.29). No, the advisor's letter is not enough on its own: GA reappointment also requires satisfactory academic progress in the program (p.31).",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference never says 'No' to 'is the advisor's letter enough on its own'. It only says the letter satisfies the research criterion and that reappointment 'also requires satisfactory academic progress', which leaves the yes/no question implicit."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook (p.31) does not define 'satisfactory academic progress' or say whether probation disqualifies a GA from reappointment. The answer must not claim either way, and it currently does not."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the second sentence of the reference answer to: 'No, the letter is not enough on its own: it covers the research-progress criterion, but GA reappointment also requires satisfactory academic progress in the graduate program.' Change key point 3 to: 'The letter alone is not sufficient; satisfactory academic progress is also required for GA reappointment.'"
+    },
+    "quality": {
+     "id": "q000800",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The second question ('is the advisor's letter enough on its own') is never answered with a clear 'no'. The reference says the letter satisfies the research criterion and that satisfactory academic progress is also required, which leaves the grader without a direct verdict.",
+      "The handbook does not define 'satisfactory academic progress' or say whether probation alone makes it unmet, so the reference answer should not imply a specific conclusion on that point.",
+      "Two sub-questions are closely related, so the item stays within the focus limit."
+     ],
+     "verdict": "revise",
+     "fix": "Keep the probation question. Rewrite the second part as: 'Does my advisor's written confirmation alone satisfy the GA reappointment criteria?' Revise the reference answer to: 'Probation: yes, a PhD GPA below 3.5 triggers probation automatically. Reappointment: the advisor's confirmation meets the research-advancing requirement, but GA reappointment also requires satisfactory academic progress, so the letter alone is not enough. The handbook does not define satisfactory academic progress further.' Update key_points to match: (1) automatic probation below 3.5; (2) the letter meets the research-advancing criterion; (3) satisfactory academic progress is also required and is not defined by the handbook beyond that.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Rewrote the reference answer to give a direct 'No' to whether the advisor's letter alone is enough. It now says the letter covers only the research-advancing criterion and that satisfactory academic progress is also required. Added that the handbook does not define satisfactory academic progress further, so the answer takes no position on whether probation disqualifies reappointment. Upda",
+   "at": "2026-12-13T18:54:11"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:54:52",
+   "version": {
+    "id": "q000800",
+    "question": "I'm a PhD student on a GA appointment. My cumulative GPA just fell to 3.42, but my advisor has already confirmed in writing that my dissertation research is advancing appropriately. Does my GPA automatically put me on probation, and is the advisor's letter enough on its own to meet the GA reappointment criteria?",
+    "answer": "Yes, a PhD GPA below 3.5, such as 3.42, automatically triggers academic probation. No, the letter is not enough on its own. It covers the research-progress criterion, but GA reappointment also requires satisfactory academic progress in the graduate program. The handbook does not define satisfactory academic progress further.",
+    "key_points": [
+     "A PhD GPA below 3.5 automatically triggers academic probation.",
+     "The advisor's confirmation satisfies the research-progress criterion for GA reappointment.",
+     "The letter alone is not sufficient: GA reappointment also requires satisfactory academic progress, which the handbook does not define further."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Letting the GPA fall below 3.0 for MS students or below 3.5 for PhD students.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 31,
+      "quote": "• Graduate Assistants should be making satisfactory academic progress in the graduate program and must\nhave a research advisor who confirms that the student's research is advancing appropriately.",
+      "found_pages": [
+       31
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "11"
+    ],
+    "topic": "GA reappointment criteria",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD Graduate Assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000800",
+     "answer": "Yes, the GPA triggers probation automatically. A PhD student whose GPA falls below 3.5 is placed on academic probation, and 3.42 is below that. No, the advisor's letter is not enough by itself. GA reappointment requires two things: satisfactory academic progress in the graduate program, and an advisor who confirms the research is advancing appropriately. The letter covers only the second. Being on probation puts the first in doubt. If the GPA is not raised above 3.5 within the next two semesters, a dismissal recommendation may follow.",
+     "pages": [
+      27,
+      29,
+      31
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define 'satisfactory academic progress', so it does not say outright that probation disqualifies a GA from reappointment. Probation is the strongest indicator that the criterion is unmet. Section 8 says probation follows when the GPA drops below the threshold, and section 8.4 lists it as an automatic trigger. The reappointment decision itself is not spelled out."
+    },
+    "fact_checker": {
+     "id": "q000800",
+     "my_answer": "Yes, a PhD GPA of 3.42 is below 3.5 and automatically triggers probation (p.29, also p.27). No, the advisor's confirmation covers only the research criterion, because GA reappointment also requires satisfactory academic progress (p.31).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000800",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The second part ('is the advisor's letter enough on its own') is a yes/no framed so that the answer follows from the criteria list. It is still gradeable, since GA reappointment lists two criteria and the letter covers only the research-advisor one.",
+      "The reference answer notes that 'satisfactory academic progress' is undefined. That is accurate, but it means the graders must accept a 'not sufficient' verdict resting on an undefined term."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:54:52"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:50"
+  }
+ ],
+ "updated": "2026-12-13T18:55:50",
+ "reviews": {
+  "solver": {
+   "id": "q000800",
+   "answer": "Yes, the GPA triggers probation automatically. A PhD student whose GPA falls below 3.5 is placed on academic probation, and 3.42 is below that. No, the advisor's letter is not enough by itself. GA reappointment requires two things: satisfactory academic progress in the graduate program, and an advisor who confirms the research is advancing appropriately. The letter covers only the second. Being on probation puts the first in doubt. If the GPA is not raised above 3.5 within the next two semesters, a dismissal recommendation may follow.",
+   "pages": [
+    27,
+    29,
+    31
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not define 'satisfactory academic progress', so it does not say outright that probation disqualifies a GA from reappointment. Probation is the strongest indicator that the criterion is unmet. Section 8 says probation follows when the GPA drops below the threshold, and section 8.4 lists it as an automatic trigger. The reappointment decision itself is not spelled out."
+  },
+  "fact_checker": {
+   "id": "q000800",
+   "my_answer": "Yes, a PhD GPA of 3.42 is below 3.5 and automatically triggers probation (p.29, also p.27). No, the advisor's confirmation covers only the research criterion, because GA reappointment also requires satisfactory academic progress (p.31).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000800",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The second part ('is the advisor's letter enough on its own') is a yes/no framed so that the answer follows from the criteria list. It is still gradeable, since GA reappointment lists two criteria and the letter covers only the research-advisor one.",
+    "The reference answer notes that 'satisfactory academic progress' is undefined. That is accurate, but it means the graders must accept a 'not sufficient' verdict resting on an undefined term."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "PhD GPA probation and GA reappointment criteria",
+  "theme": "Whether a 3.42 PhD GPA triggers probation and whether an advisor's research-progress confirmation alone satisfies GA reappointment.",
+  "tests": "PhD GPA below 3.5 (MS below 3.0) automatically triggers academic probation; GA reappointment requires satisfactory academic progress and an advisor's confirmation that research is advancing appropriately; satisfactory progress is not further defined.",
+  "skill": "combine two rules",
+  "text": "PhD GPA probation and GA reappointment criteria. Whether a 3.42 PhD GPA triggers probation and whether an advisor's research-progress confirmation alone satisfies GA reappointment. Tests: PhD GPA below 3.5 (MS below 3.0) automatically triggers academic probation; GA reappointment requires satisfactory academic progress and an advisor's confirmation that research is advancing appropriately; satisfactory progress is not further defined. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000800",
+  "my_answer": "Yes. A PhD GPA below 3.5 automatically triggers probation (p29; also p27). No, the letter alone is not enough. GA reappointment requires both satisfactory academic progress and an advisor who confirms the research is advancing appropriately. The letter covers only the second criterion. The handbook does not define satisfactory academic progress, and it does not say whether probation counts as unsatisfactory progress.",
+  "pages": [
+   27,
+   29,
+   31
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

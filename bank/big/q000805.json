@@ -1,0 +1,289 @@
+{
+ "question": "I'm enrolled part-time in the ECE MS and just finished my third semester with a 3.6 GPA and no Incomplete grades. I have a 12-week summer internship offer in my specialization, and the company classifies it as full-time. Can I qualify for internship credit while staying a part-time MS student?",
+ "answer": "No. For-credit internships require students to be enrolled full-time in the MS program, so remaining part-time disqualifies you. The internship being full-time meets a separate condition and does not substitute for full-time enrollment.",
+ "key_points": [
+  "A part-time MS student fails the full-time enrollment requirement for internship credit.",
+  "The internship being full-time is a separate condition and does not make up for part-time enrollment."
+ ],
+ "evidence": [
+  {
+   "page": 14,
+   "quote": "Students must be enrolled full-time in the MS program,\nhave completed at least two semesters of coursework before applying for an internship (unless in the\nBS/MS program), and maintain a minimum cumulative grade point average (GPA) of 3.0.",
+   "found_pages": [
+    14
+   ]
+  },
+  {
+   "page": 14,
+   "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+   "found_pages": [
+    14
+   ]
+  }
+ ],
+ "sections": [
+  "3.5"
+ ],
+ "topic": "Internship enrollment eligibility",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "part-time MS student",
+ "id": "q000805",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Internship employment and enrollment status",
+   "theme": "A part-time MS student has an otherwise eligible full-time internship and assumes the work schedule satisfies both full-time conditions for internship credit.",
+   "tests": "Full-time enrollment in the MS program and full-time employment in the internship are separate eligibility requirements.",
+   "bank_sim": 0.8412
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A part-time MS student has an otherwise eligible full-time internship and assumes the work schedule satisfies both full-",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:53:49",
+   "version": {
+    "id": "q000805",
+    "question": "I'm enrolled part-time in the ECE MS and just finished my third semester with a 3.6 GPA and no Incomplete grades. I have a 12-week summer internship offer in my specialization, and the company classifies it as full-time. Can I qualify for internship credit while staying a part-time MS student?",
+    "answer": "No. Internship credit requires full-time enrollment in the MS program as well as a full-time internship. Your work schedule meets the internship requirement, and your part-time enrollment leaves the enrollment requirement unmet.",
+    "key_points": [
+     "A part-time MS student fails the full-time enrollment requirement for internship credit.",
+     "A full-time internship satisfies a separate requirement."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "Students must be enrolled full-time in the MS program,\nhave completed at least two semesters of coursework before applying for an internship (unless in the\nBS/MS program), and maintain a minimum cumulative grade point average (GPA) of 3.0.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship enrollment eligibility",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000805",
+     "answer": "As written, no. The internship policy requires students to be enrolled full-time in the MS program, and you are part-time. You would need to move to full-time status first. You already meet the other conditions: at least two semesters completed, a cumulative GPA of at least 3.0, and a full-time internship of at least 10 weeks. The internship must also relate to your area of study and be pre-approved by the ECE Graduate Program Office before it starts. Allow about 3 weeks for approval, and register for 1-3 credits of 16:332:601 or 602 under a supervising faculty member. Having no Incomplete grades helps, since Incompletes make students ineligible for for-credit internships.",
+     "pages": [
+      14,
+      15,
+      7,
+      28,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "The handbook lets US citizens and permanent residents be part-time (p.7), but the internship rule says 'enrolled full-time in the MS program' (p.14). It does not say whether this means program status or the load in the internship term. It also does not say whether a part-time student can switch to full-time for the term. The student's citizenship is unstated. Confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000805",
+     "my_answer": "No. For-credit internships require full-time enrollment in the MS program, so a part-time student does not qualify even though the internship itself is full-time and at least 10 weeks long.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'Your work schedule meets the internship requirement' overstates the point. The internship-approval item (p.14) has several conditions: related to the area of study, full-time, at least 10 weeks, and pre-approved by the ECE Graduate Program Office before the start. Pre-approval has not happened, so saying 'the internship requirement' is met is imprecise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, replace 'Your work schedule meets the internship requirement' with 'The internship's full-time schedule meets that separate condition'. Optionally revise key point 2 to 'The internship being full-time satisfies a separate condition (p.14).'"
+    },
+    "quality": {
+     "id": "q000805",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The question is labeled 'direct', but it describes a concrete situation (third semester, 3.6 GPA, no Incomplete grades, 12-week full-time internship) and asks for a verdict by applying the internship eligibility rules. That is a scenario.",
+      "The GPA and semester details are distractors that do not affect the outcome. The item is still valid, but it is easy and only tests one rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the overstated claim that the student's work schedule meets 'the internship requirement'. The approval item also requires relevance and Graduate Program Office pre-approval, which has not happened. The answer now says only that the internship being full-time meets a separate condition and cannot substitute for full-time enrollment. Revised key point 2 to match. The question's phra",
+   "at": "2026-12-13T18:54:11"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:54:52",
+   "version": {
+    "id": "q000805",
+    "question": "I'm enrolled part-time in the ECE MS and just finished my third semester with a 3.6 GPA and no Incomplete grades. I have a 12-week summer internship offer in my specialization, and the company classifies it as full-time. Can I qualify for internship credit while staying a part-time MS student?",
+    "answer": "No. For-credit internships require students to be enrolled full-time in the MS program, so remaining part-time disqualifies you. The internship being full-time meets a separate condition and does not substitute for full-time enrollment.",
+    "key_points": [
+     "A part-time MS student fails the full-time enrollment requirement for internship credit.",
+     "The internship being full-time is a separate condition and does not make up for part-time enrollment."
+    ],
+    "evidence": [
+     {
+      "page": 14,
+      "quote": "Students must be enrolled full-time in the MS program,\nhave completed at least two semesters of coursework before applying for an internship (unless in the\nBS/MS program), and maintain a minimum cumulative grade point average (GPA) of 3.0.",
+      "found_pages": [
+       14
+      ]
+     },
+     {
+      "page": 14,
+      "quote": "The internship must be related to the student’s area of study, be full-time, and\nlast at least 10 weeks in duration.",
+      "found_pages": [
+       14
+      ]
+     }
+    ],
+    "sections": [
+     "3.5"
+    ],
+    "topic": "Internship enrollment eligibility",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000805",
+     "answer": "Not as a part-time student. The for-credit internship requires the student to be enrolled full-time in the MS program. You meet the other conditions: you have completed at least two semesters, your GPA is above 3.0, and the 12-week full-time internship in your area exceeds the 10-week minimum. To qualify you would have to be enrolled full-time (9 credits, per the handbook's definition of full-time). The internship must also be pre-approved by the Graduate Program Office before it starts, with about 3 weeks of processing. Credit is 1-3 credits of 16:332:601/602 under a supervising faculty member, with a maximum of 6 internship credits in total.",
+     "pages": [
+      14,
+      15,
+      7,
+      28,
+      58
+     ],
+     "confidence": "medium",
+     "notes": "The handbook allows US citizens and permanent residents to be part-time (p.7), but the internship rule requires full-time MS enrollment (p.14). It does not say whether a part-time student can switch to full-time status for the term. 'Enrolled full-time' is also not explicitly tied to summer credit loads; the 0-credit summer full-time provision applies only to CPT for international students. The question does not state whether the student is a US citizen or an international student."
+    },
+    "fact_checker": {
+     "id": "q000805",
+     "my_answer": "No, a for-credit internship requires full-time enrollment in the MS program, and the internship itself being full-time is a separate requirement that does not substitute for it (p.14).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000805",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Labeled 'direct', but it is a concrete situation (part-time status, 3rd semester, GPA, 12-week internship) that requires applying several rules to reach a verdict, so 'scenario' is the correct type.",
+      "The answer is correct: Section 3.5 requires full-time MS enrollment, and the full-time internship condition does not substitute for it."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:54:52"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:50"
+  }
+ ],
+ "updated": "2026-12-13T18:55:50",
+ "reviews": {
+  "solver": {
+   "id": "q000805",
+   "answer": "Not as a part-time student. The for-credit internship requires the student to be enrolled full-time in the MS program. You meet the other conditions: you have completed at least two semesters, your GPA is above 3.0, and the 12-week full-time internship in your area exceeds the 10-week minimum. To qualify you would have to be enrolled full-time (9 credits, per the handbook's definition of full-time). The internship must also be pre-approved by the Graduate Program Office before it starts, with about 3 weeks of processing. Credit is 1-3 credits of 16:332:601/602 under a supervising faculty member, with a maximum of 6 internship credits in total.",
+   "pages": [
+    14,
+    15,
+    7,
+    28,
+    58
+   ],
+   "confidence": "medium",
+   "notes": "The handbook allows US citizens and permanent residents to be part-time (p.7), but the internship rule requires full-time MS enrollment (p.14). It does not say whether a part-time student can switch to full-time status for the term. 'Enrolled full-time' is also not explicitly tied to summer credit loads; the 0-credit summer full-time provision applies only to CPT for international students. The question does not state whether the student is a US citizen or an international student."
+  },
+  "fact_checker": {
+   "id": "q000805",
+   "my_answer": "No, a for-credit internship requires full-time enrollment in the MS program, and the internship itself being full-time is a separate requirement that does not substitute for it (p.14).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000805",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Labeled 'direct', but it is a concrete situation (part-time status, 3rd semester, GPA, 12-week internship) that requires applying several rules to reach a verdict, so 'scenario' is the correct type.",
+    "The answer is correct: Section 3.5 requires full-time MS enrollment, and the full-time internship condition does not substitute for it."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS for-credit internship eligibility",
+  "theme": "Whether a part-time MS student can get internship credit for a full-time internship.",
+  "tests": "For-credit internships require full-time MS enrollment, at least two semesters of coursework, and GPA at least 3.0; the internship itself must be related to area of study, full-time, and at least 10 weeks; internship being full-time does not replace full-time student enrollment.",
+  "skill": "apply a rule to a case",
+  "text": "MS for-credit internship eligibility. Whether a part-time MS student can get internship credit for a full-time internship. Tests: For-credit internships require full-time MS enrollment, at least two semesters of coursework, and GPA at least 3.0; the internship itself must be related to area of study, full-time, and at least 10 weeks; internship being full-time does not replace full-time student enrollment. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000805",
+  "my_answer": "No. For-credit internships require full-time enrollment in the MS program (p14). The student already meets the other conditions: two or more semesters completed, GPA of 3.0 or higher, an internship related to the area of study, full-time, and at least 10 weeks long. The internship being full-time is a separate requirement and does not substitute for the student's own full-time enrollment.",
+  "pages": [
+   7,
+   14
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

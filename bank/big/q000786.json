@@ -1,0 +1,290 @@
+{
+ "question": "I just finished my first semester as a full-time TA in the ECE MS program. I registered for six credits for the appointment, which carry no letter grade, and earned an A in my only Rutgers graduate course, a three-credit lecture. My schedule counted as nine credits for full-time status. Can I apply now to transfer a graduate course from my previous university?",
+ "answer": "No. Transfer requires 9 graduate credits completed at Rutgers with grades of B or higher. Your ungraded TA appointment credits don't meet that requirement, so you have only 3 qualifying credits and need 6 more.",
+ "key_points": [
+  "Transfer eligibility requires 9 Rutgers graduate credits completed with grades of B or higher.",
+  "The ungraded TA appointment credits do not count toward that threshold.",
+  "The student has 3 qualifying credits and needs 6 more."
+ ],
+ "evidence": [
+  {
+   "page": 26,
+   "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "7"
+ ],
+ "topic": "TA credits and transfer",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS teaching assistant",
+ "id": "q000786",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Assistantship credits and transfer eligibility",
+   "theme": "Whether a TA whose appointment registration and first graduate lecture course add up to nine full-time credits is ready to request transfer credit.",
+   "tests": "Appointment credits count toward a full-time load, while a transfer request requires nine completed Rutgers graduate credits with grades of B or higher.",
+   "bank_sim": 0.8226
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a TA whose appointment registration and first graduate lecture course add up to nine full-time credits is ready ",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:53:51",
+   "version": {
+    "id": "q000786",
+    "question": "I just finished my first semester as a full-time TA in the ECE MS program. I registered for six credits for the appointment and earned an A in my only Rutgers graduate course, a three-credit lecture. My schedule counted as nine credits for full-time status. Can I apply now to transfer a graduate course from my previous university?",
+    "answer": "No. Your six TA appointment credits count toward full-time enrollment, but you have only three Rutgers graduate credits completed with a grade of B or higher. You need six more such credits before you can request the transfer.",
+    "key_points": [
+     "TA appointment credits count toward the nine-credit full-time load.",
+     "Transfer eligibility requires nine Rutgers graduate credits completed with grades of B or higher.",
+     "The student has three qualifying credits and needs six more."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits. This can comprise undergraduate\nremedial courses, graduate courses, graduate research (codes 332:701 and 332:702), GA Appointment\n(codes 332:866 and 332:867), and TA Appointment (codes 332:877 and 332:878).",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix. Full-time TA and GA positions require a registration of 6 credits per term.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "8.3",
+     "12.3"
+    ],
+    "topic": "TA credits and transfer",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS teaching assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000786",
+     "answer": "Not yet. Transfer credits are eligible only after you have completed 9 graduate credits at Rutgers with grades of B or higher. You have one 3-credit graduate course, with an A. The 6 TA appointment credits (332:877/878) count toward the 9-credit full-time load but are appointment registrations, not graded graduate coursework. Once you reach 9 qualifying graduate credits, you can transfer up to 12 external graduate credits if the course is ECE-relevant, has a grade of B or higher, and was taken within the last six years. You would need the Transfer of Credit application, official transcripts and course syllabi.",
+     "pages": [
+      26,
+      27,
+      28,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say explicitly whether TA appointment credits count toward the '9 graduate credits' for transfer. Full-time status (section 8.3) and transfer eligibility (section 7) are separate rules. I read the transfer rule as requiring completed graded graduate coursework."
+    },
+    "fact_checker": {
+     "id": "q000786",
+     "my_answer": "Not yet. Transfer requires 9 completed Rutgers graduate credits with grades of B or higher. Only the 3-credit A course clearly qualifies, because the handbook never says TA appointment credits receive letter grades.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer treats the 6 TA appointment credits (332:877, 'E' prefix) as not qualifying for the transfer threshold. This is an inference: the handbook (p.26, p.32) does not state whether appointment credits are graded or whether they count toward '9 graduate credits at Rutgers with grades of B or higher'.",
+      "Key point 1 restates a fact already given in the question. It is extraneous to what is asked."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is silent on how TA appointment credits are graded, so the conclusion is defensible but not explicit."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove the ambiguity in the question. Add a stated fact, e.g. 'The TA appointment credits carry no letter grade.' Rephrase the answer to rely on that fact: 'No. The transfer rule requires 9 Rutgers graduate credits completed with grades of B or higher. Your ungraded TA appointment credits don't meet that, so you have 3 qualifying credits and need 6 more.' Drop key point 1, or reword it to 'TA appointment credits count for full-time status but do not satisfy the graded-credit transfer threshold.'"
+    },
+    "quality": {
+     "id": "q000786",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Requires combining the full-time credit rule (TA appointment credits count toward 9) with the transfer eligibility rule (9 Rutgers graduate credits at B or higher). This is a valid multi-hop item.",
+      "Answer is concise and correct: 3 qualifying credits, 6 still needed."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The question now states that the TA appointment credits carry no letter grade. This removes the inference about whether they meet the 'grades of B or higher' threshold. I rewrote the answer around that stated fact and dropped the key point that restated the full-time premise. I also removed the p.28 and p.32 evidence and sections 8.3 and 12.3, which only supported facts already given in t",
+   "at": "2026-12-13T18:54:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:55:40",
+   "version": {
+    "id": "q000786",
+    "question": "I just finished my first semester as a full-time TA in the ECE MS program. I registered for six credits for the appointment, which carry no letter grade, and earned an A in my only Rutgers graduate course, a three-credit lecture. My schedule counted as nine credits for full-time status. Can I apply now to transfer a graduate course from my previous university?",
+    "answer": "No. Transfer requires 9 graduate credits completed at Rutgers with grades of B or higher. Your ungraded TA appointment credits don't meet that requirement, so you have only 3 qualifying credits and need 6 more.",
+    "key_points": [
+     "Transfer eligibility requires 9 Rutgers graduate credits completed with grades of B or higher.",
+     "The ungraded TA appointment credits do not count toward that threshold.",
+     "The student has 3 qualifying credits and needs 6 more."
+    ],
+    "evidence": [
+     {
+      "page": 26,
+      "quote": "Credits are eligible for transfer only after a student has completed 9 graduate credits\nat Rutgers with grades of B or higher.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "7"
+    ],
+    "topic": "TA credits and transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS teaching assistant"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000786",
+     "answer": "Not yet. Credit transfer is allowed only after you have completed 9 graduate credits at Rutgers with grades of B or higher. You have a single three-credit graded course. The six TA-appointment credits carry no letter grade, so they cannot meet the 'grades of B or higher' condition, even though they counted toward your nine-credit full-time load. You would need roughly six more graded graduate credits at B or higher before applying.",
+     "pages": [
+      26,
+      28,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say that TA appointment credits (332:877/878) are excluded from the 9-credit transfer prerequisite. This is inferred from their lack of a letter grade and from the rule that the 9 credits must carry B or higher grades. Section 8.3 counts them toward full-time status only. The handbook also does not say whether the 9 credits must all be graded courses taken in residence."
+    },
+    "fact_checker": {
+     "id": "q000786",
+     "my_answer": "Not yet; transfer requires 9 Rutgers graduate credits completed with grades of B or higher, and the ungraded TA appointment credits can't meet that, so the student has 3 qualifying credits and needs 6 more.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000786",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook never explicitly says TA appointment credits are ungraded. The question stipulates this, so the item is still gradeable.",
+      "The question's 'which carry no letter grade' detail nearly gives away the verdict, but the student still has to apply the 9-credit B-or-higher rule.",
+      "The answer's arithmetic (3 of 9, so 6 more) is correct."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:55:40"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:56:33"
+  }
+ ],
+ "updated": "2026-12-13T18:56:33",
+ "reviews": {
+  "solver": {
+   "id": "q000786",
+   "answer": "Not yet. Credit transfer is allowed only after you have completed 9 graduate credits at Rutgers with grades of B or higher. You have a single three-credit graded course. The six TA-appointment credits carry no letter grade, so they cannot meet the 'grades of B or higher' condition, even though they counted toward your nine-credit full-time load. You would need roughly six more graded graduate credits at B or higher before applying.",
+   "pages": [
+    26,
+    28,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly say that TA appointment credits (332:877/878) are excluded from the 9-credit transfer prerequisite. This is inferred from their lack of a letter grade and from the rule that the 9 credits must carry B or higher grades. Section 8.3 counts them toward full-time status only. The handbook also does not say whether the 9 credits must all be graded courses taken in residence."
+  },
+  "fact_checker": {
+   "id": "q000786",
+   "my_answer": "Not yet; transfer requires 9 Rutgers graduate credits completed with grades of B or higher, and the ungraded TA appointment credits can't meet that, so the student has 3 qualifying credits and needs 6 more.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000786",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook never explicitly says TA appointment credits are ungraded. The question stipulates this, so the item is still gradeable.",
+    "The question's 'which carry no letter grade' detail nearly gives away the verdict, but the student still has to apply the 9-credit B-or-higher rule.",
+    "The answer's arithmetic (3 of 9, so 6 more) is correct."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Graduate credit transfer eligibility",
+  "theme": "Whether a student can apply to transfer a course from another university yet, given that ungraded TA appointment credits do not count toward the Rutgers credit prerequisite.",
+  "tests": "Credits are eligible for transfer only after the student has completed 9 graduate credits at Rutgers with grades of B or higher. Ungraded TA appointment credits and credits counted for full-time status do not count toward the 9. Only graded courses with B or higher count.",
+  "skill": "apply a rule to a case, count credits",
+  "text": "Graduate credit transfer eligibility. Whether a student can apply to transfer a course from another university yet, given that ungraded TA appointment credits do not count toward the Rutgers credit prerequisite. Tests: Credits are eligible for transfer only after the student has completed 9 graduate credits at Rutgers with grades of B or higher. Ungraded TA appointment credits and credits counted for full-time status do not count toward the 9. Only graded courses with B or higher count. Skill: apply a rule to a case, count credits."
+ },
+ "audit": {
+  "id": "q000786",
+  "my_answer": "No, not yet. Credits are eligible for transfer only after you have completed 9 graduate credits at Rutgers with grades of B or higher. The TA appointment credits (16:332:877) carry no grade, so they cannot be credits 'with grades of B or higher', even though they count toward the 9-credit full-time load. You have 3 qualifying credits (the A) and need 6 more. Once you reach 9, you can transfer up to 12 external graduate credits, subject to the other conditions (relevant to ECE, B or better, not online, not taken more than six years before the request).",
+  "pages": [
+   26,
+   27,
+   28,
+   32
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

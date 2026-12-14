@@ -1,0 +1,219 @@
+{
+ "question": "I entered the PhD full-time after my master's and passed my proposal defense last year. I'm in good standing, but dissertation revisions will push me a semester into year seven. Does passing the proposal let me go into that extra semester without an academic standing review?",
+ "answer": "No. The full-time PhD time limit after an MS is six years. Going into year seven triggers Academic Standing Committee review even if you have passed the proposal defense, and the review can lead to probation or eventual dismissal.",
+ "key_points": [
+  "The full-time PhD time limit after an MS is six years.",
+  "Exceeding that limit triggers Academic Standing Committee review even after a successful proposal defense.",
+  "The review can lead to probation or eventual dismissal."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "For those pursuing the full-time PhD degree post their MS, the ECE Graduate Program\nstipulates a time limit of 6 years.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students exceeding these durations will be subject to review by the Academic\nStanding Committee, leading to academic probation or eventual dismissal from the program.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "• Full-time PhD students exceeding the sixth year of study after earning their MS or the seventh year\n  after direct bachelor’s admission.",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8.1",
+  "8.4"
+ ],
+ "topic": "PhD time-limit review",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "full-time PhD candidate",
+ "id": "q000790",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "PhD time-limit review after the proposal defense",
+   "theme": "Assessing whether a full-time PhD candidate who entered with a master's and passed the proposal defense can move into a seventh year to finish revisions without academic standing review.",
+   "tests": "The full-time PhD time limit after a master's is six years. Exceeding it triggers Academic Standing Committee review and may lead to probation or dismissal.",
+   "bank_sim": 0.8236
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Assessing whether a full-time PhD candidate who entered with a master's and passed the proposal defense can move into a ",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:53:51",
+   "version": {
+    "id": "q000790",
+    "question": "I entered the PhD full-time after my master's and passed my proposal defense last year. I'm in good standing, but dissertation revisions will push me a semester into year seven. Does passing the proposal let me go into that extra semester without an academic standing review?",
+    "answer": "No. The full-time PhD time limit after an MS is six years. Going into year seven triggers Academic Standing Committee review even if you have passed the proposal defense, and the review can lead to probation or eventual dismissal.",
+    "key_points": [
+     "The full-time PhD time limit after an MS is six years.",
+     "Exceeding that limit triggers Academic Standing Committee review even after a successful proposal defense.",
+     "The review can lead to probation or eventual dismissal."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "For those pursuing the full-time PhD degree post their MS, the ECE Graduate Program\nstipulates a time limit of 6 years.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students exceeding these durations will be subject to review by the Academic\nStanding Committee, leading to academic probation or eventual dismissal from the program.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Full-time PhD students exceeding the sixth year of study after earning their MS or the seventh year\n  after direct bachelor’s admission.",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8.1",
+     "8.4"
+    ],
+    "topic": "PhD time-limit review",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "full-time PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000790",
+     "answer": "No. Passing the proposal defense does not exempt you from the time limit. For full-time students who entered the PhD after an MS, the limit is 6 years. Exceeding it subjects you to review by the Academic Standing Committee, which can lead to academic probation or eventual dismissal. Exceeding the sixth year is listed as a 'potential' probation trigger, so probation is possible but not automatic. Being in good standing may help in the review, but the handbook gives no extension for proposal status or revisions.",
+     "pages": [
+      28,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not describe any extension or exemption mechanism. It also does not say how a partial semester past year six is counted. The 6-year limit assumes you entered the PhD after the MS (7 years applies to direct-from-bachelor's admits). Wording differs slightly between 'review' (8.1) and 'may lead to probation' (8.4). The advisor or Graduate Director is the place to ask about a petition."
+    },
+    "fact_checker": {
+     "id": "q000790",
+     "my_answer": "No; the full-time post-MS PhD limit is 6 years, and exceeding it subjects you to Academic Standing Committee review that can lead to probation or dismissal, with no exemption for having passed the proposal.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000790",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Labeled 'direct', but the question describes the student's own situation and requires applying the six-year rule, so it is a scenario.",
+      "The six-year limit applies because the student entered after an MS, which the question states. The Academic Standing Committee review and the probation or dismissal outcome match Sections 8.1 and 8.4.",
+      "Difficulty 'easy' is appropriate."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:53:51"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:15"
+  }
+ ],
+ "updated": "2026-12-13T18:55:15",
+ "reviews": {
+  "solver": {
+   "id": "q000790",
+   "answer": "No. Passing the proposal defense does not exempt you from the time limit. For full-time students who entered the PhD after an MS, the limit is 6 years. Exceeding it subjects you to review by the Academic Standing Committee, which can lead to academic probation or eventual dismissal. Exceeding the sixth year is listed as a 'potential' probation trigger, so probation is possible but not automatic. Being in good standing may help in the review, but the handbook gives no extension for proposal status or revisions.",
+   "pages": [
+    28,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not describe any extension or exemption mechanism. It also does not say how a partial semester past year six is counted. The 6-year limit assumes you entered the PhD after the MS (7 years applies to direct-from-bachelor's admits). Wording differs slightly between 'review' (8.1) and 'may lead to probation' (8.4). The advisor or Graduate Director is the place to ask about a petition."
+  },
+  "fact_checker": {
+   "id": "q000790",
+   "my_answer": "No; the full-time post-MS PhD limit is 6 years, and exceeding it subjects you to Academic Standing Committee review that can lead to probation or dismissal, with no exemption for having passed the proposal.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000790",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Labeled 'direct', but the question describes the student's own situation and requires applying the six-year rule, so it is a scenario.",
+    "The six-year limit applies because the student entered after an MS, which the question states. The Academic Standing Committee review and the probation or dismissal outcome match Sections 8.1 and 8.4.",
+    "Difficulty 'easy' is appropriate."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD time limit and academic standing review",
+  "theme": "Whether passing the proposal defense exempts a full-time PhD student from standing review when exceeding the time limit.",
+  "tests": "Full-time PhD after an MS has a 6-year limit (7 years for direct bachelor's admission). Exceeding it triggers Academic Standing Committee review, leading to probation or eventual dismissal. Proposal defense gives no exemption.",
+  "skill": "apply a rule to a case",
+  "text": "PhD time limit and academic standing review. Whether passing the proposal defense exempts a full-time PhD student from standing review when exceeding the time limit. Tests: Full-time PhD after an MS has a 6-year limit (7 years for direct bachelor's admission). Exceeding it triggers Academic Standing Committee review, leading to probation or eventual dismissal. Proposal defense gives no exemption. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000790",
+  "my_answer": "No. A full-time PhD student who entered after an MS has a 6-year limit. Students who exceed it are subject to Academic Standing Committee review, which can lead to probation or eventual dismissal (p.28). Section 8.4 also lists exceeding the sixth year as a potential trigger for probation (p.29). The handbook gives no exception for having passed the proposal defense.",
+  "pages": [
+   28,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

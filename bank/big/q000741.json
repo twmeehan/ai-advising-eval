@@ -1,0 +1,195 @@
+{
+ "question": "I followed the three-semester non-thesis MS example that goes from a summer internship to classes in Year 2 spring. I took the intervening fall off without registering or arranging Matriculation Continued. That was the only semester I missed. Can I register for spring as usual because I followed the example, or do I need readmission?",
+ "answer": "You need readmission. The sample timeline is illustrative and gives no exemption from the readmission rule. After missing one semester of registration, submit an Application for Readmission to the ECE Graduate Program Office for approval.",
+ "key_points": [
+  "The sample timeline is illustrative and does not authorize a registration gap.",
+  "Missing one semester of registration requires an Application for Readmission.",
+  "The application goes to the ECE Graduate Program Office for approval."
+ ],
+ "evidence": [
+  {
+   "page": 15,
+   "quote": "these examples represent only a few among many viable approaches",
+   "found_pages": [
+    15
+   ]
+  },
+  {
+   "page": 16,
+   "quote": "Year 1, Summer\n(3 credits)\n1. For-Credit Internship (3 credits)\n• Complete the technical paper\n• Contact faculty to review\ntechnical paper\nYear 2, Spring",
+   "found_pages": [
+    16
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "3.6",
+  "12.2"
+ ],
+ "topic": "Sample timeline readmission",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student returning after a semester away",
+ "id": "q000741",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:20",
+ "source": {
+  "idea": {
+   "category": "MS sample timeline and continuous registration",
+   "theme": "Returning for the spring term after using the illustrative non-thesis timeline as a basis for taking the preceding fall off without registering.",
+   "tests": "The timelines are illustrative, and a student who misses one or two semesters of registration must apply to the ECE Graduate Program Office for readmission.",
+   "bank_sim": 0.7725
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Returning for the spring term after using the illustrative non-thesis timeline as a basis for taking the preceding fall ",
+   "at": "2026-12-13T18:51:20"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T18:52:38",
+   "version": {
+    "id": "q000741",
+    "question": "I followed the three-semester non-thesis MS example that goes from a summer internship to classes in Year 2 spring. I took the intervening fall off without registering or arranging Matriculation Continued. That was the only semester I missed. Can I register for spring as usual because I followed the example, or do I need readmission?",
+    "answer": "You need readmission. The sample timeline is illustrative and gives no exemption from the readmission rule. After missing one semester of registration, submit an Application for Readmission to the ECE Graduate Program Office for approval.",
+    "key_points": [
+     "The sample timeline is illustrative and does not authorize a registration gap.",
+     "Missing one semester of registration requires an Application for Readmission.",
+     "The application goes to the ECE Graduate Program Office for approval."
+    ],
+    "evidence": [
+     {
+      "page": 15,
+      "quote": "these examples represent only a few among many viable approaches",
+      "found_pages": [
+       15
+      ]
+     },
+     {
+      "page": 16,
+      "quote": "Year 1, Summer\n(3 credits)\n1. For-Credit Internship (3 credits)\n• Complete the technical paper\n• Contact faculty to review\ntechnical paper\nYear 2, Spring",
+      "found_pages": [
+       16
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "3.6",
+     "12.2"
+    ],
+    "topic": "Sample timeline readmission",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student returning after a semester away"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000741",
+     "answer": "You need to file an Application for Readmission. A student who missed one or two semesters of registration must submit it to the ECE Graduate Program Office for approval. Following the example timeline does not exempt you. Matriculation Continued status would have had to be arranged in advance, and for MS students it is meant for those who have finished all coursework and only owe the technical paper. You are not eligible to simply register as usual.",
+     "pages": [
+      32,
+      16
+     ],
+     "confidence": "medium",
+     "notes": "The handbook's three-semester non-thesis example itself skips Year 2 Fall, so it appears to show a gap without mentioning readmission or Matriculation Continued. This is in tension with the readmission rule. The examples are described as illustrative only, so the policy controls. The handbook does not say whether the example's gap implies pre-approved leave."
+    },
+    "fact_checker": {
+     "id": "q000741",
+     "my_answer": "Under p.32 a student who missed one semester of registration must file an Application for Readmission. However, the handbook's own three-semester non-thesis example (p.16) jumps from Year 1 Summer to Year 2 Spring and shows a skipped fall with no mention of readmission, so the handbook is internally inconsistent on this exact point.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'The sample timeline is illustrative and gives no exemption from the readmission rule' is an inference. The handbook (p.15, p.17) calls the examples illustrative and 'viable approaches' but never says they are subordinate to registration rules. It actually presents the gap plan as viable."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The p.16 three-semester non-thesis plan (Year 1 Fall, Spring, Summer, then Year 2 Spring) skips Year 2 Fall. This conflicts with the p.32 readmission rule and is likely a typo for Year 2 Fall (compare the three-semester thesis plan on p.15, which ends in Year 2 Fall). The item is built directly on this inconsistency and resolves it by assumption."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000741",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Tests whether the sample timeline in 3.6 overrides the readmission rule in 12.2. The key point that the timeline 'does not authorize a registration gap' is an inference, since the handbook only calls the examples illustrative. Acceptable as stated."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"'The sample timeline is illustrative and gives no exemption from the readmission rule' is an inference. The handbook (p.15, p.17) calls the examples illustrative and 'viable approaches' but never says they are subordinate to registration rules. It actually presents the gap plan as viable.\"]",
+   "at": "2026-12-13T18:52:38"
+  }
+ ],
+ "updated": "2026-12-13T18:52:38",
+ "reviews": {
+  "solver": {
+   "id": "q000741",
+   "answer": "You need to file an Application for Readmission. A student who missed one or two semesters of registration must submit it to the ECE Graduate Program Office for approval. Following the example timeline does not exempt you. Matriculation Continued status would have had to be arranged in advance, and for MS students it is meant for those who have finished all coursework and only owe the technical paper. You are not eligible to simply register as usual.",
+   "pages": [
+    32,
+    16
+   ],
+   "confidence": "medium",
+   "notes": "The handbook's three-semester non-thesis example itself skips Year 2 Fall, so it appears to show a gap without mentioning readmission or Matriculation Continued. This is in tension with the readmission rule. The examples are described as illustrative only, so the policy controls. The handbook does not say whether the example's gap implies pre-approved leave."
+  },
+  "fact_checker": {
+   "id": "q000741",
+   "my_answer": "Under p.32 a student who missed one semester of registration must file an Application for Readmission. However, the handbook's own three-semester non-thesis example (p.16) jumps from Year 1 Summer to Year 2 Spring and shows a skipped fall with no mention of readmission, so the handbook is internally inconsistent on this exact point.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "'The sample timeline is illustrative and gives no exemption from the readmission rule' is an inference. The handbook (p.15, p.17) calls the examples illustrative and 'viable approaches' but never says they are subordinate to registration rules. It actually presents the gap plan as viable."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The p.16 three-semester non-thesis plan (Year 1 Fall, Spring, Summer, then Year 2 Spring) skips Year 2 Fall. This conflicts with the p.32 readmission rule and is likely a typo for Year 2 Fall (compare the three-semester thesis plan on p.15, which ends in Year 2 Fall). The item is built directly on this inconsistency and resolves it by assumption."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000741",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Tests whether the sample timeline in 3.6 overrides the readmission rule in 12.2. The key point that the timeline 'does not authorize a registration gap' is an inference, since the handbook only calls the examples illustrative. Acceptable as stated."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

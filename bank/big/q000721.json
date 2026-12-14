@@ -1,0 +1,283 @@
+{
+ "question": "The ECE Graduate Program Office approved my cross-cutting MS plan, and a particular course is fundamental to that plan. Rutgers offers it next spring, and Princeton also offers it next spring at a time that fits my schedule better. Can I use my plan approval to take the Princeton section through the exchange?",
+ "answer": "No. The Princeton exchange separately requires that the course be fundamental to your degree and unavailable at Rutgers. Rutgers offers this course in the same semester, so it does not qualify. Your approved study plan does not waive the unavailability requirement.",
+ "key_points": [
+  "The Princeton exchange requires the course to be both fundamental to the degree and unavailable at Rutgers.",
+  "Approval of the cross-cutting plan does not make the Princeton course eligible when Rutgers offers it."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "any\nchosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "6"
+ ],
+ "topic": "Cross-Cutting Princeton Exchange",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "MS student with an approved cross-cutting plan",
+ "id": "q000721",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:19",
+ "source": {
+  "idea": {
+   "category": "Approved cross-cutting specialization and Princeton exchange",
+   "theme": "An MS student has an approved cross-cutting study plan and wants to take a fundamental course at Princeton even though Rutgers offers it.",
+   "tests": "Cross-cutting coursework requires ECE approval, and a Rutgers–Princeton exchange course must independently be fundamental to the degree and unavailable at Rutgers.",
+   "bank_sim": 0.8182
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student has an approved cross-cutting study plan and wants to take a fundamental course at Princeton even though R",
+   "at": "2026-12-13T18:46:19"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:47:44",
+   "version": {
+    "id": "q000721",
+    "question": "The ECE Graduate Program Office approved my cross-cutting MS plan, and a particular course is fundamental to that plan. Rutgers offers it next spring, but the Princeton section fits my schedule better. Can I use my plan approval to take the Princeton section through the exchange?",
+    "answer": "No. The Princeton exchange independently requires the course to be fundamental to your degree and unavailable at Rutgers. Your approved study plan does not waive the availability requirement.",
+    "key_points": [
+     "The Princeton exchange requires the course to be both fundamental to the degree and unavailable at Rutgers.",
+     "Approval of the cross-cutting plan does not make the Princeton course eligible when Rutgers offers it."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "any\nchosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "6"
+    ],
+    "topic": "Cross-Cutting Princeton Exchange",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with an approved cross-cutting plan"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000721",
+     "answer": "No. The Rutgers–Princeton exchange allows only a course that is fundamental to your degree program and unavailable at Rutgers. Because Rutgers offers this course next spring, it does not qualify, and your cross-cutting plan approval does not override that rule. Exchange enrollment is also subject to a per-semester cap on the number of courses.",
+     "pages": [
+      26,
+      11
+     ],
+     "confidence": "high",
+     "notes": "The cross-cutting approval covers only the coursework plan within ECE. The handbook says nothing about it extending to exchange courses. Scheduling convenience is not a stated exception. Details are on the SGS exchange website (p.26)."
+    },
+    "fact_checker": {
+     "id": "q000721",
+     "my_answer": "No. The Rutgers–Princeton exchange only allows courses that are fundamental to your degree and unavailable at Rutgers, and approval of your cross-cutting plan does not waive the unavailability condition.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "It is unclear when the Princeton section runs. If it runs in a different term from the Rutgers offering (e.g., this fall, when Rutgers does not offer the course), one could argue the course is 'unavailable at Rutgers' that term. The handbook (p.26) does not define the timeframe for 'unavailable', so the 'No' is only clear-cut if both sections run in the same semester."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the question to say both sections run in the same semester, e.g.: 'Rutgers offers it next spring, and Princeton also offers it next spring at a time that fits my schedule better.' Leave the answer and key points unchanged."
+    },
+    "quality": {
+     "id": "q000721",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The question states that Rutgers offers the course next spring, which supplies the decisive fact and makes the answer fairly easy to infer. This is mildly leading but still requires applying the 'unavailable at Rutgers' rule.",
+      "The claim that the approved cross-cutting plan does not waive the availability requirement is an inference, not an explicit handbook statement. It is reasonable but should not be presented as a direct rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Following the fact-checker, I narrowed the question so both sections run in the same semester (next spring). Without that, 'unavailable at Rutgers' could be argued for a different term, which the handbook does not define. I added a short clause to the answer tying the 'No' to the same-semester offering. The key points, evidence and other fields are unchanged.",
+   "at": "2026-12-13T18:47:56"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:48:14",
+   "version": {
+    "id": "q000721",
+    "question": "The ECE Graduate Program Office approved my cross-cutting MS plan, and a particular course is fundamental to that plan. Rutgers offers it next spring, and Princeton also offers it next spring at a time that fits my schedule better. Can I use my plan approval to take the Princeton section through the exchange?",
+    "answer": "No. The Princeton exchange separately requires that the course be fundamental to your degree and unavailable at Rutgers. Rutgers offers this course in the same semester, so it does not qualify. Your approved study plan does not waive the unavailability requirement.",
+    "key_points": [
+     "The Princeton exchange requires the course to be both fundamental to the degree and unavailable at Rutgers.",
+     "Approval of the cross-cutting plan does not make the Princeton course eligible when Rutgers offers it."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Formal\napproval from the Graduate Program Office is required before registering for the proposed cross-\ndisciplinary specialization coursework.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "any\nchosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "6"
+    ],
+    "topic": "Cross-Cutting Princeton Exchange",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student with an approved cross-cutting plan"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000721",
+     "answer": "No. The handbook gives no way to use your cross-cutting plan approval for the Princeton exchange. The Graduate Program Office approval only covers registering for the proposed cross-disciplinary specialization coursework (p.11). The Rutgers–Princeton Exchange requires that the course be fundamental to your degree program and unavailable at Rutgers (p.26). Because Rutgers offers it next spring, it is available at Rutgers, so the Princeton section does not qualify, even if it fits your schedule better. Take the Rutgers section.",
+     "pages": [
+      11,
+      26
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not say whether a Princeton course would count toward an MS cross-cutting plan, or what 'unavailable at Rutgers' means when the Rutgers section is only inconvenient. A schedule conflict is not listed as a reason. Exchange details are on the SGS website, which the handbook only points to (p.26)."
+    },
+    "fact_checker": {
+     "id": "q000721",
+     "my_answer": "No; the Rutgers–Princeton exchange requires that the course be fundamental to your degree and unavailable at Rutgers, and Rutgers offers it next spring, so a better-fitting Princeton time does not qualify, whatever your plan approval says.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000721",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook says the course must be 'unavailable at Rutgers' without defining whether that means never offered or not offered this term. The answer quietly reads it as 'not offered in the same semester.' The verdict holds under either reading because the question states Rutgers offers the course next spring, but the answer should not present its reading as the only one.",
+      "The second key point (approved plan does not waive the unavailability rule) is a reasonable inference from the handbook's silence, not a stated rule. It is consistent with the answer but goes slightly beyond the explicit text."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:48:14"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:48:54"
+  }
+ ],
+ "updated": "2026-12-13T18:48:54",
+ "reviews": {
+  "solver": {
+   "id": "q000721",
+   "answer": "No. The handbook gives no way to use your cross-cutting plan approval for the Princeton exchange. The Graduate Program Office approval only covers registering for the proposed cross-disciplinary specialization coursework (p.11). The Rutgers–Princeton Exchange requires that the course be fundamental to your degree program and unavailable at Rutgers (p.26). Because Rutgers offers it next spring, it is available at Rutgers, so the Princeton section does not qualify, even if it fits your schedule better. Take the Rutgers section.",
+   "pages": [
+    11,
+    26
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not say whether a Princeton course would count toward an MS cross-cutting plan, or what 'unavailable at Rutgers' means when the Rutgers section is only inconvenient. A schedule conflict is not listed as a reason. Exchange details are on the SGS website, which the handbook only points to (p.26)."
+  },
+  "fact_checker": {
+   "id": "q000721",
+   "my_answer": "No; the Rutgers–Princeton exchange requires that the course be fundamental to your degree and unavailable at Rutgers, and Rutgers offers it next spring, so a better-fitting Princeton time does not qualify, whatever your plan approval says.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000721",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook says the course must be 'unavailable at Rutgers' without defining whether that means never offered or not offered this term. The answer quietly reads it as 'not offered in the same semester.' The verdict holds under either reading because the question states Rutgers offers the course next spring, but the answer should not present its reading as the only one.",
+    "The second key point (approved plan does not waive the unavailability rule) is a reasonable inference from the handbook's silence, not a stated rule. It is consistent with the answer but goes slightly beyond the explicit text."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Princeton course exchange eligibility",
+  "theme": "Whether approval of a cross-cutting MS plan lets a student take a Princeton course that Rutgers also offers in the same semester.",
+  "tests": "Courses taken at Princeton through the exchange must be fundamental to the student's degree program AND unavailable at Rutgers. Graduate Program Office approval of a cross-disciplinary/cross-cutting plan is required before registering for that coursework, but it does not waive the exchange's unavailability requirement. A course offered at Rutgers that semester does not qualify, even if the Princeton schedule is more convenient.",
+  "skill": "combine two rules",
+  "text": "Princeton course exchange eligibility. Whether approval of a cross-cutting MS plan lets a student take a Princeton course that Rutgers also offers in the same semester. Tests: Courses taken at Princeton through the exchange must be fundamental to the student's degree program AND unavailable at Rutgers. Graduate Program Office approval of a cross-disciplinary/cross-cutting plan is required before registering for that coursework, but it does not waive the exchange's unavailability requirement. A course offered at Rutgers that semester does not qualify, even if the Princeton schedule is more convenient. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000721",
+  "my_answer": "No. Under the Rutgers–Princeton exchange, a course must be fundamental to the student's degree program and also unavailable at Rutgers. Rutgers offers this course next spring, so it is available, and a better time slot at Princeton does not change that. The Graduate Program Office's approval of a cross-cutting plan covers registering for that plan's coursework. Nothing in the handbook says it waives the exchange's unavailability condition.",
+  "pages": [
+   11,
+   26
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,523 @@
+{
+ "question": "I'm a PhD student in Electronic Devices, Circuits and Systems. Rutgers approved transfer credit for a graduate statistics course from my previous university, where I earned an A. It's the kind of course that would count as a 960:5xx restricted mathematics elective if taken at Rutgers. I've completed the three qualifying cores and one restricted elective at Rutgers with the required GPA. Does the transferred A clear the qualifying math requirement, or do I still need to take a math elective?",
+ "answer": "No. Appendix C.10 says transfer credits for prerequisite courses listed in that appendix cannot be used toward the Qualifying Exam requirement. Restricted mathematics electives (e.g., 960:5xx) are on that list, so the transferred A does not count. You still need an eligible restricted mathematics elective with a grade of B+ or higher.",
+ "key_points": [
+  "The transferred statistics course cannot satisfy the EDCS qualifying mathematics requirement.",
+  "The student still needs an eligible restricted mathematics elective with a grade of B+ or higher."
+ ],
+ "evidence": [
+  {
+   "page": 51,
+   "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement.",
+   "found_pages": [
+    49,
+    51
+   ]
+  },
+  {
+   "page": 51,
+   "quote": "Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+   "found_pages": [
+    49,
+    51
+   ]
+  },
+  {
+   "page": 52,
+   "quote": "960:5xx Any course in Statistics (960) at the 500 level or above",
+   "found_pages": [
+    47,
+    50,
+    51,
+    52
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix C.10"
+ ],
+ "topic": "Transferred qualifying math",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Electronic Devices, Circuits and Systems PhD student",
+ "id": "q000740",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:20",
+ "source": {
+  "idea": {
+   "category": "EDCS qualifying mathematics and transfer credit",
+   "theme": "Assessing whether approved transfer credit for a graduate statistics course with an A clears the EDCS qualifying mathematics requirement when the student's Rutgers core and restricted-elective work is complete.",
+   "tests": "EDCS excludes transferred prerequisite coursework from qualifying-exam credit and separately requires a restricted mathematics elective with a grade of B+ or higher.",
+   "bank_sim": 0.7714
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Assessing whether approved transfer credit for a graduate statistics course with an A clears the EDCS qualifying mathema",
+   "at": "2026-12-13T18:51:20"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:52:38",
+   "version": {
+    "id": "q000740",
+    "question": "I'm a PhD student in Electronic Devices, Circuits and Systems. Rutgers approved transfer credit for a graduate statistics course from my previous university, where I earned an A. I've completed the three qualifying cores and one restricted elective at Rutgers with the required GPA. Does the transferred A clear the qualifying math requirement, or do I still need to take a math elective?",
+    "answer": "You still need to complete an eligible restricted mathematics elective with a B+ or higher. Approved transfer credit can count toward the PhD degree, but transferred prerequisite credit cannot satisfy the EDCS qualifying exam requirements.",
+    "key_points": [
+     "Approved transfer credit can count toward the PhD degree.",
+     "The transferred statistics course cannot satisfy the EDCS qualifying mathematics requirement.",
+     "The student still needs an eligible restricted mathematics elective with a grade of B+ or higher."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "Policy for PhD Students: PhD students can transfer up to 24 graduate course credits from another\ninstitution, usually stemming from the student’s MS degree.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 52,
+      "quote": "960:5xx Any course in Statistics (960) at the 500 level or above",
+      "found_pages": [
+       47,
+       50,
+       51,
+       52
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "Appendix C.10"
+    ],
+    "topic": "Transferred qualifying math",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "Electronic Devices, Circuits and Systems PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000740",
+     "answer": "No, you still need a math elective. For Electronic Devices, Circuits and Systems, the qualifying exam requires 3 core courses, 1 restricted elective, and 1 restricted mathematics elective with a B+ or higher. The handbook says transfer credit for any of the prerequisite courses cannot be used toward the qualifying exam requirement. So the transferred A does not count, even though the transfer itself is valid for degree credit. You would take a Rutgers course from the 640:5xx, 642:5xx or 960:5xx math/applied math/statistics lists.",
+     "pages": [
+      51,
+      52,
+      19
+     ],
+     "confidence": "medium",
+     "notes": "The replacement rules (swap in extra restricted electives) are spelled out only for transferred core courses. The no-transfer sentence refers to \"any of the prerequisite courses\", which should include the math elective, but the handbook does not give a replacement scheme for a transferred math course. Whether the transferred statistics course would have qualified as a math elective is not addressed, since it is not a Rutgers 960 course."
+    },
+    "fact_checker": {
+     "id": "q000740",
+     "my_answer": "No, the transferred A does not count; for EDCS, transfer credit for any of the listed prerequisite courses (the math list includes 960:5xx) cannot be used toward the qualifying exam, so you still need a restricted mathematics elective with a B+ or higher.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Key point 1 and the answer's sentence 'Approved transfer credit can count toward the PhD degree' are correct (p.27 allows up to 24 transferred graduate credits) but go beyond the question. As a key point, it makes graders require an extraneous claim."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Minor: the EDCS replacement scheme (p.51) covers only transferred core courses. The prohibition sentence, though, covers 'any of the prerequisite courses mentioned below', and the restricted mathematics list is below it, so the answer holds."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Remove key point 1 ('Approved transfer credit can count toward the PhD degree'). Reword the answer to: 'No. You still need an eligible restricted mathematics elective with a B+ or higher. For EDCS, transfer credits for any of the listed qualifying prerequisite courses cannot be used toward the Qualifying Exam requirement.' Drop the p.27 evidence quote, which is then unnecessary."
+    },
+    "quality": {
+     "id": "q000740",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The first key point and first answer sentence (transfer credit can count toward the PhD degree) go beyond what the question asks, which is only whether the transferred A clears the EDCS math requirement.",
+      "The question depends on the transfer rule in Section 7 and the EDCS transfer restriction in Appendix C.10, so it is multi-hop rather than scenario.",
+      "The reference answer reads the C.10 rule ('prerequisite courses') as covering math electives. That is a reasonable inference but should be stated as such."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the key point 'Approved transfer credit can count toward the PhD degree.' and drop 'Approved transfer credit can count toward the PhD degree, but' from the answer so it reads: 'You still need to complete an eligible restricted mathematics elective with a B+ or higher, because transferred prerequisite credit cannot satisfy the EDCS qualifying exam requirements.' Change question_type to multi_hop.",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the extraneous key point and answer clause saying transfer credit can count toward the PhD degree, and dropped the p.27 evidence and Section 7. The answer now states the inference explicitly: the C.10 prohibition covers 'any of the prerequisite courses mentioned below', and the restricted mathematics elective list is among them. Changed question_type to multi_hop, since the answer",
+   "at": "2026-12-13T18:53:47"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:54:55",
+   "version": {
+    "id": "q000740",
+    "question": "I'm a PhD student in Electronic Devices, Circuits and Systems. Rutgers approved transfer credit for a graduate statistics course from my previous university, where I earned an A. I've completed the three qualifying cores and one restricted elective at Rutgers with the required GPA. Does the transferred A clear the qualifying math requirement, or do I still need to take a math elective?",
+    "answer": "No, the transferred A does not clear it. You still need an eligible restricted mathematics elective with a grade of B+ or higher. Appendix C.10 says transfer credits for any of the prerequisite courses listed below that statement cannot be used toward the Qualifying Exam requirement. That list includes the restricted mathematics electives (e.g., 960:5xx), so transferred math credit is excluded.",
+    "key_points": [
+     "The transferred statistics course cannot satisfy the EDCS qualifying mathematics requirement.",
+     "The student still needs an eligible restricted mathematics elective with a grade of B+ or higher."
+    ],
+    "evidence": [
+     {
+      "page": 51,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 52,
+      "quote": "960:5xx Any course in Statistics (960) at the 500 level or above",
+      "found_pages": [
+       47,
+       50,
+       51,
+       52
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.10"
+    ],
+    "topic": "Transferred qualifying math",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "Electronic Devices, Circuits and Systems PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000740",
+     "answer": "No. The transferred A does not clear the math requirement, so you still need to take a Rutgers restricted mathematics elective and earn a B+ or higher. For Electronic Devices, Circuits and Systems, the qualifying prerequisites are 3 core courses, 1 restricted elective and 1 restricted mathematics elective. The handbook says transfer credit for any prerequisite course cannot be used toward the qualifying-exam requirement. Math electives are drawn from 640:5xx, 642:5xx or 960:5xx courses (Rutgers courses).",
+     "pages": [
+      51,
+      52,
+      19
+     ],
+     "confidence": "medium",
+     "notes": "The no-transfer rule is stated for 'any of the prerequisite courses', and the replacement scheme only describes swapping core courses for additional restricted electives. The handbook does not spell out what happens when the transferred course would be the math elective. The reading that you must still take a math elective follows from the general rule. Separately, p.19 says substitutions must be Rutgers ECE courses. A statistics course would be on the math list (960:5xx) only if taken at Rutgers, with a B+ or higher. Confirm with the Graduate Program Office."
+    },
+    "fact_checker": {
+     "id": "q000740",
+     "my_answer": "No. Appendix C.10 says transfer credit for any listed prerequisite course, including the restricted mathematics electives listed below that statement (640/642/960:5xx), cannot be used toward the Qualifying Exam requirement, so you still need an eligible math elective with B+ or higher.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The C.10 replacement scheme (p.51) only covers transferred core courses and says nothing about a transferred math elective. This does not change the outcome: either the course is a listed prerequisite and is excluded by the general rule, or it is not a listed course and cannot count anyway. Section 4.1 (p.19) also requires substitutions to be Rutgers ECE courses."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000740",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer's first sentence is garbled: 'Appendix C.10 says transfer credits for any of the prerequisite courses listed below that statement cannot be used' is unreadable.",
+      "Labeled multi_hop, but the verdict rests on one passage (the C.10 transfer-credit clause and its math elective list), so scenario is the better label.",
+      "The answer holds whether or not the statistics course is on the list (if it is not, it is not an eligible elective either), so the 'No' is robust."
+     ],
+     "verdict": "revise",
+     "fix": "Replace the answer with: \"No. Appendix C.10 says transfer credits for prerequisite courses listed in that appendix cannot be used toward the Qualifying Exam requirement. Restricted mathematics electives (e.g., 960:5xx) are on that list, so the transferred A does not count. You still need an eligible restricted mathematics elective with a grade of B+ or higher.\" Change question_type to scenario. Keep difficulty as hard.",
+     "question_type": "scenario",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the garbled answer with the reviewer's clearer wording. Changed question_type from multi_hop to scenario because the verdict rests on one passage. Kept difficulty as hard. Re-verified the evidence quotes against pp. 51-52 and removed the non-schema found_pages fields.",
+   "at": "2026-12-13T18:55:22"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:55:45",
+   "version": {
+    "id": "q000740",
+    "question": "I'm a PhD student in Electronic Devices, Circuits and Systems. Rutgers approved transfer credit for a graduate statistics course from my previous university, where I earned an A. I've completed the three qualifying cores and one restricted elective at Rutgers with the required GPA. Does the transferred A clear the qualifying math requirement, or do I still need to take a math elective?",
+    "answer": "No. Appendix C.10 says transfer credits for prerequisite courses listed in that appendix cannot be used toward the Qualifying Exam requirement. Restricted mathematics electives (e.g., 960:5xx) are on that list, so the transferred A does not count. You still need an eligible restricted mathematics elective with a grade of B+ or higher.",
+    "key_points": [
+     "The transferred statistics course cannot satisfy the EDCS qualifying mathematics requirement.",
+     "The student still needs an eligible restricted mathematics elective with a grade of B+ or higher."
+    ],
+    "evidence": [
+     {
+      "page": 51,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 52,
+      "quote": "960:5xx Any course in Statistics (960) at the 500 level or above",
+      "found_pages": [
+       47,
+       50,
+       51,
+       52
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.10"
+    ],
+    "topic": "Transferred qualifying math",
+    "question_type": "scenario",
+    "difficulty": "hard",
+    "persona": "Electronic Devices, Circuits and Systems PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000740",
+     "answer": "No, the transferred statistics course does not count toward the qualifying exam coursework. For Electronic Devices, Circuits and Systems, transfer credit for any prerequisite course cannot be used toward the Qualifying Exam requirement. You still need to take a Restricted Mathematics Elective at Rutgers (a 640:5xx, 642:5xx or 960:5xx course) and earn a B+ or higher.",
+     "pages": [
+      51,
+      52,
+      19
+     ],
+     "confidence": "medium",
+     "notes": "The handbook's transfer rule in C.10 says 'any of the prerequisite courses', which covers the math elective, though the examples that follow only discuss Core courses (substituting extra Restricted Electives). The handbook does not explicitly say that a transferred math course is excluded, so the math elective case is an inference from the general wording. The 960:5xx statistics course would otherwise have been eligible as a math elective. Confirm with the Graduate Program Office. Also, section 7 allows PhD students to transfer up to 24 credits, but that is separate from the qualifying requirement."
+    },
+    "fact_checker": {
+     "id": "q000740",
+     "my_answer": "No. Under C.10, transfer credits for any of the listed prerequisite courses, including the restricted mathematics electives (640:5xx, 642:5xx, 960:5xx), cannot count toward the Qualifying Exam requirement, so you still need an eligible restricted mathematics elective with a B+ or higher.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "C.10's replacement examples only cover transferred Core courses, but the rule itself says 'any of the prerequisite courses mentioned below', and the mathematics elective list is below it. This is not a contradiction, and it does not change the answer."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000740",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer depends on the transferred statistics course matching a course on the EDCS restricted mathematics list (e.g., 960:5xx), but the question never says this. Appendix C.10 only excludes transfer credit for listed prerequisite courses, so for an unlisted course the verdict could differ. The item is ambiguous as written.",
+      "The question is a scenario that requires one Appendix C.10 rule, so 'hard' overstates the difficulty. 'Medium' fits better.",
+      "The answer's reasoning that 'restricted mathematics electives (e.g., 960:5xx) are on that list' is accurate. Key points are atomic and consistent with the answer."
+     ],
+     "verdict": "revise",
+     "fix": "Make the premise explicit in the question. For example, after 'a graduate statistics course from my previous university,' add: 'the kind of course that would count as a 960:5xx restricted mathematics elective if taken at Rutgers.' Keep the rest of the question and the answer as they are. Change difficulty from 'hard' to 'medium'.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Stated in the question that the transferred course would count as a 960:5xx restricted mathematics elective at Rutgers. Appendix C.10's transfer exclusion applies only to listed prerequisite courses, so the verdict now depends on one rule. Lowered difficulty from hard to medium. Removed the found_pages metadata to match the item schema. Answer, key points, and quotes were re-checked again",
+   "at": "2026-12-13T18:56:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:56:41",
+   "version": {
+    "id": "q000740",
+    "question": "I'm a PhD student in Electronic Devices, Circuits and Systems. Rutgers approved transfer credit for a graduate statistics course from my previous university, where I earned an A. It's the kind of course that would count as a 960:5xx restricted mathematics elective if taken at Rutgers. I've completed the three qualifying cores and one restricted elective at Rutgers with the required GPA. Does the transferred A clear the qualifying math requirement, or do I still need to take a math elective?",
+    "answer": "No. Appendix C.10 says transfer credits for prerequisite courses listed in that appendix cannot be used toward the Qualifying Exam requirement. Restricted mathematics electives (e.g., 960:5xx) are on that list, so the transferred A does not count. You still need an eligible restricted mathematics elective with a grade of B+ or higher.",
+    "key_points": [
+     "The transferred statistics course cannot satisfy the EDCS qualifying mathematics requirement.",
+     "The student still needs an eligible restricted mathematics elective with a grade of B+ or higher."
+    ],
+    "evidence": [
+     {
+      "page": 51,
+      "quote": "If students have received transfer credits for any of the prerequisite courses mentioned below, these\ncredits cannot be used towards the Qualifying Exam requirement.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 51,
+      "quote": "Additionally, students must\nattain a grade of B+ or higher in the Restricted Mathematics Elective course.",
+      "found_pages": [
+       49,
+       51
+      ]
+     },
+     {
+      "page": 52,
+      "quote": "960:5xx Any course in Statistics (960) at the 500 level or above",
+      "found_pages": [
+       47,
+       50,
+       51,
+       52
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.10"
+    ],
+    "topic": "Transferred qualifying math",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Electronic Devices, Circuits and Systems PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000740",
+     "answer": "No. The transferred A does not clear the qualifying math requirement. You still need to take a Rutgers restricted mathematics elective (640:5xx, 642:5xx or 960:5xx) and earn a B+ or higher. For Electronic Devices, Circuits and Systems, the handbook says transfer credit for any of the prerequisite courses cannot be used toward the Qualifying Exam requirement. Your 3 cores and 1 restricted elective are fine, but the fifth course must be a Rutgers math elective with at least a B+.",
+     "pages": [
+      51,
+      52,
+      19
+     ],
+     "confidence": "medium",
+     "notes": "The C.10 text on transfer credit only spells out substitution scenarios for transferred Core courses, which are replaced by additional Restricted Electives. It does not explicitly say how a transferred math elective is handled. The general sentence, 'credits for any of the prerequisite courses... cannot be used', is what supports the answer. Section 4.1 also says substitutions must be Rutgers ECE courses and approved beforehand, and it does not mention using transfer credit for qualifying coursework. Confirm with the Graduate Program Office if you want certainty. Separately, Section 7 allows PhD students to transfer up to 24 credits generally, so the credit may still count toward the 72-credit degree total, just not toward the qualifying prerequisite."
+    },
+    "fact_checker": {
+     "id": "q000740",
+     "my_answer": "No. Appendix C.10 says transfer credits for any of the listed prerequisite courses, which include the 960:5xx restricted mathematics electives, cannot be used toward the Qualifying Exam requirement, so you still need an eligible restricted mathematics elective with a B+ or higher.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor, not blocking: the worked examples in C.10 only show substitutions for transferred Core courses. However, the general sentence ('any of the prerequisite courses mentioned below', p.51) covers the Restricted Mathematics Elective list on p.52. If the transferred course instead were read as not being a listed course at all, it would still not count. The answer 'No' holds under either reading."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000740",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T18:56:41"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:56:59"
+  }
+ ],
+ "updated": "2026-12-13T18:56:59",
+ "reviews": {
+  "solver": {
+   "id": "q000740",
+   "answer": "No. The transferred A does not clear the qualifying math requirement. You still need to take a Rutgers restricted mathematics elective (640:5xx, 642:5xx or 960:5xx) and earn a B+ or higher. For Electronic Devices, Circuits and Systems, the handbook says transfer credit for any of the prerequisite courses cannot be used toward the Qualifying Exam requirement. Your 3 cores and 1 restricted elective are fine, but the fifth course must be a Rutgers math elective with at least a B+.",
+   "pages": [
+    51,
+    52,
+    19
+   ],
+   "confidence": "medium",
+   "notes": "The C.10 text on transfer credit only spells out substitution scenarios for transferred Core courses, which are replaced by additional Restricted Electives. It does not explicitly say how a transferred math elective is handled. The general sentence, 'credits for any of the prerequisite courses... cannot be used', is what supports the answer. Section 4.1 also says substitutions must be Rutgers ECE courses and approved beforehand, and it does not mention using transfer credit for qualifying coursework. Confirm with the Graduate Program Office if you want certainty. Separately, Section 7 allows PhD students to transfer up to 24 credits generally, so the credit may still count toward the 72-credit degree total, just not toward the qualifying prerequisite."
+  },
+  "fact_checker": {
+   "id": "q000740",
+   "my_answer": "No. Appendix C.10 says transfer credits for any of the listed prerequisite courses, which include the 960:5xx restricted mathematics electives, cannot be used toward the Qualifying Exam requirement, so you still need an eligible restricted mathematics elective with a B+ or higher.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor, not blocking: the worked examples in C.10 only show substitutions for transferred Core courses. However, the general sentence ('any of the prerequisite courses mentioned below', p.51) covers the Restricted Mathematics Elective list on p.52. If the transferred course instead were read as not being a listed course at all, it would still not count. The answer 'No' holds under either reading."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000740",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD EDCS qualifying exam math requirement and transfer credit",
+  "theme": "Whether transferred graduate statistics credit can satisfy the EDCS PhD qualifying restricted mathematics elective requirement.",
+  "tests": "Appendix C.10: transfer credits for prerequisite courses listed in the appendix, including restricted mathematics electives such as 960:5xx, cannot be used toward the Qualifying Exam requirement. The student must still take an eligible restricted mathematics elective at Rutgers and earn a B+ or higher.",
+  "skill": "apply a rule to a case",
+  "text": "PhD EDCS qualifying exam math requirement and transfer credit. Whether transferred graduate statistics credit can satisfy the EDCS PhD qualifying restricted mathematics elective requirement. Tests: Appendix C.10: transfer credits for prerequisite courses listed in the appendix, including restricted mathematics electives such as 960:5xx, cannot be used toward the Qualifying Exam requirement. The student must still take an eligible restricted mathematics elective at Rutgers and earn a B+ or higher. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000740",
+  "my_answer": "No. The transferred A does not clear the qualifying math requirement. Appendix C.10 says transfer credits for any of the prerequisite courses listed below it cannot be used towards the Qualifying Exam requirement, and the Restricted Mathematics Elective list (including 960:5xx) is among those listed courses. The student still needs to complete an eligible restricted mathematics elective (640:5xx, 642:5xx or 960:5xx) with a grade of B+ or higher. The student's cores and restricted elective already meet the 3+1 structure with the required GPA.",
+  "pages": [
+   49,
+   51,
+   52,
+   19
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

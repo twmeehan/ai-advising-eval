@@ -1,0 +1,287 @@
+{
+ "question": "My MS advisee in Communications needs one general elective and found a Princeton graduate course on power management for sensor hardware that Rutgers doesn't offer. It's relevant enough to ECE that I'd accept a Rutgers course on the same topic as a general elective. She would be taking it only to fill her general elective slot. Is my assessment of its relevance enough for her to take it through the Rutgers–Princeton exchange?",
+ "answer": "No. ECE relevance is the test for counting a Rutgers course as a general elective. The Rutgers–Princeton exchange has its own requirement: the course must be fundamental to her degree program and unavailable at Rutgers. Unavailability at Rutgers does not satisfy the requirement that the course be fundamental.",
+ "key_points": [
+  "ECE relevance alone is not enough for an exchange course.",
+  "ECE relevance is the criterion for a Rutgers general elective.",
+  "An exchange course must be fundamental to the student's degree program and unavailable at Rutgers."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "Unless specified for a particular specialization in Appendix B, students\nmay choose general elective courses from any Rutgers graduate course, including those offered by\nother departments, provided they are relevant to electrical and computer engineering.",
+   "found_pages": [
+    11
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "any\nchosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "6"
+ ],
+ "topic": "Princeton Exchange Elective Eligibility",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "MS faculty advisor",
+ "id": "q000793",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Princeton exchange and general electives",
+   "theme": "An MS advisor is assessing a Princeton course that is unavailable at Rutgers and relevant enough for a general elective, but peripheral to the student’s degree program.",
+   "tests": "Relevance to ECE is the general-elective standard. The Rutgers–Princeton exchange also requires the proposed course to be fundamental to the degree program and unavailable at Rutgers.",
+   "bank_sim": 0.8279
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS advisor is assessing a Princeton course that is unavailable at Rutgers and relevant enough for a general elective,",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:53:51",
+   "version": {
+    "id": "q000793",
+    "question": "My MS advisee in Communications needs one general elective and found a Princeton graduate course on power management for sensor hardware that Rutgers doesn’t offer. It’s relevant enough to ECE that I’d accept a Rutgers course on the same topic as a general elective, but it’s peripheral to her degree plan. Is my assessment of its relevance enough for her to take it through the Rutgers–Princeton exchange?",
+    "answer": "No. ECE relevance satisfies the subject-matter criterion for a Rutgers general elective. The exchange also requires the Princeton course to be fundamental to her degree program, even when it is unavailable at Rutgers.",
+    "key_points": [
+     "The proposed course does not qualify for the exchange.",
+     "ECE relevance is the subject-matter criterion for a Rutgers general elective.",
+     "Exchange courses must be fundamental to the degree program.",
+     "Exchange courses must be unavailable at Rutgers."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Unless specified for a particular specialization in Appendix B, students\nmay choose general elective courses from any Rutgers graduate course, including those offered by\nother departments, provided they are relevant to electrical and computer engineering.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "any\nchosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "6"
+    ],
+    "topic": "Princeton Exchange Elective Eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000793",
+     "answer": "No. The Rutgers–Princeton exchange requires the course to be fundamental to the student's degree program and unavailable at Rutgers. Your own judgment that it is relevant to ECE is not the test, and a course that is peripheral to her degree plan does not meet the 'fundamental' requirement. There is also a cap on the number of exchange courses per semester, and the exchange is administered through SGS.",
+     "pages": [
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say who judges 'fundamental' or how the exchange is approved beyond pointing to the SGS website. The general-elective relevance standard (any Rutgers graduate course relevant to ECE) is looser than the exchange standard. Also, if Rutgers offers a course on the same topic, as your phrasing suggests, the 'unavailable at Rutgers' condition would fail; the Rutgers course could be taken instead as a general elective."
+    },
+    "fact_checker": {
+     "id": "q000793",
+     "my_answer": "No. ECE relevance is the test for a Rutgers general elective, but a Rutgers–Princeton exchange course must also be fundamental to the student's degree program (and unavailable at Rutgers), and a peripheral course is not fundamental.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000793",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The phrase 'but it's peripheral to her degree plan' states the key judgment outright, so the question nearly gives away the 'No' answer (not-leading criterion).",
+      "The answer is correct: ECE relevance governs Rutgers general electives (Section 3.2), while the Rutgers–Princeton exchange (Section 6) requires the course to be fundamental to the degree program and unavailable at Rutgers."
+     ],
+     "verdict": "revise",
+     "fix": "Remove 'but it's peripheral to her degree plan' and replace it with a neutral fact, for example: 'She would be taking it only to fill her general elective slot.' Leave the rest of the question unchanged.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the leading phrase 'but it's peripheral to her degree plan' with the reviewer's neutral fact. With that phrase gone, the question no longer decides whether the course is fundamental. So the answer and key points now state only that ECE relevance is not sufficient and that the exchange separately requires the course to be fundamental to the degree program and unavailable at Rutger",
+   "at": "2026-12-13T18:54:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:55:40",
+   "version": {
+    "id": "q000793",
+    "question": "My MS advisee in Communications needs one general elective and found a Princeton graduate course on power management for sensor hardware that Rutgers doesn't offer. It's relevant enough to ECE that I'd accept a Rutgers course on the same topic as a general elective. She would be taking it only to fill her general elective slot. Is my assessment of its relevance enough for her to take it through the Rutgers–Princeton exchange?",
+    "answer": "No. ECE relevance is the test for counting a Rutgers course as a general elective. The Rutgers–Princeton exchange has its own requirement: the course must be fundamental to her degree program and unavailable at Rutgers. Unavailability at Rutgers does not satisfy the requirement that the course be fundamental.",
+    "key_points": [
+     "ECE relevance alone is not enough for an exchange course.",
+     "ECE relevance is the criterion for a Rutgers general elective.",
+     "An exchange course must be fundamental to the student's degree program and unavailable at Rutgers."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "Unless specified for a particular specialization in Appendix B, students\nmay choose general elective courses from any Rutgers graduate course, including those offered by\nother departments, provided they are relevant to electrical and computer engineering.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "any\nchosen course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "6"
+    ],
+    "topic": "Princeton Exchange Elective Eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "MS faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000793",
+     "answer": "No. The exchange rule does not turn on your view of the course's relevance. A Princeton exchange course must be fundamental to the student's degree program and unavailable at Rutgers, and there is also a cap on courses per semester. A course taken only to fill a general elective slot does not clearly meet 'fundamental to the degree program'. Your own comment that you would accept a Rutgers course on the same topic suggests the topic is not unique to Princeton. 'Relevant to ECE' is the standard for general electives in general. It is not the test for the exchange program.",
+     "pages": [
+      11,
+      26
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not define 'fundamental' or say who judges it. It points to the SGS inter-university exchange website for details and forms. It is ambiguous whether 'unavailable at Rutgers' means the exact course or the topic. The question says Rutgers does not offer the Princeton course but would accept a Rutgers course on the same topic, so availability is unclear. The per-semester cap number is not given."
+    },
+    "fact_checker": {
+     "id": "q000793",
+     "my_answer": "No. ECE relevance is the test for a Rutgers general elective, but a Rutgers–Princeton exchange course must be fundamental to the student's degree program and unavailable at Rutgers (p. 26), so relevance alone does not establish eligibility.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000793",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook does not define 'fundamental'. The answer's 'No' depends on the stipulated fact that the course is only for filling a general elective slot, which the question supplies, so the item remains gradeable.",
+      "The question mixes the advisor's relevance judgment with the exchange-eligibility test. This is a closely related two-part ask and is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:55:40"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:56:33"
+  }
+ ],
+ "updated": "2026-12-13T18:56:33",
+ "reviews": {
+  "solver": {
+   "id": "q000793",
+   "answer": "No. The exchange rule does not turn on your view of the course's relevance. A Princeton exchange course must be fundamental to the student's degree program and unavailable at Rutgers, and there is also a cap on courses per semester. A course taken only to fill a general elective slot does not clearly meet 'fundamental to the degree program'. Your own comment that you would accept a Rutgers course on the same topic suggests the topic is not unique to Princeton. 'Relevant to ECE' is the standard for general electives in general. It is not the test for the exchange program.",
+   "pages": [
+    11,
+    26
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not define 'fundamental' or say who judges it. It points to the SGS inter-university exchange website for details and forms. It is ambiguous whether 'unavailable at Rutgers' means the exact course or the topic. The question says Rutgers does not offer the Princeton course but would accept a Rutgers course on the same topic, so availability is unclear. The per-semester cap number is not given."
+  },
+  "fact_checker": {
+   "id": "q000793",
+   "my_answer": "No. ECE relevance is the test for a Rutgers general elective, but a Rutgers–Princeton exchange course must be fundamental to the student's degree program and unavailable at Rutgers (p. 26), so relevance alone does not establish eligibility.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000793",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook does not define 'fundamental'. The answer's 'No' depends on the stipulated fact that the course is only for filling a general elective slot, which the question supplies, so the item remains gradeable.",
+    "The question mixes the advisor's relevance judgment with the exchange-eligibility test. This is a closely related two-part ask and is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional",
+  "required"
+ ],
+ "label": {
+  "category": "Rutgers–Princeton exchange course vs general elective",
+  "theme": "Distinguishing the criterion for a Rutgers general elective (ECE relevance) from the stricter requirement for taking a course through the Rutgers–Princeton exchange.",
+  "tests": "General electives may be any Rutgers graduate course relevant to electrical and computer engineering, unless a specialization in Appendix B specifies otherwise. A Rutgers–Princeton exchange course must be fundamental to the student's degree program and unavailable at Rutgers. Being unavailable at Rutgers alone does not meet the fundamental requirement, and ECE relevance alone is not enough.",
+  "skill": "combine two rules",
+  "text": "Rutgers–Princeton exchange course vs general elective. Distinguishing the criterion for a Rutgers general elective (ECE relevance) from the stricter requirement for taking a course through the Rutgers–Princeton exchange. Tests: General electives may be any Rutgers graduate course relevant to electrical and computer engineering, unless a specialization in Appendix B specifies otherwise. A Rutgers–Princeton exchange course must be fundamental to the student's degree program and unavailable at Rutgers. Being unavailable at Rutgers alone does not meet the fundamental requirement, and ECE relevance alone is not enough. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000793",
+  "my_answer": "No, relevance alone is not enough. ECE relevance is the test for choosing a Rutgers graduate course as a general elective (p.11). The Rutgers–Princeton exchange has a separate rule: the course must be fundamental to the student's degree program and unavailable at Rutgers. There is also a per-semester cap on exchange courses (p.26). Unavailability covers only one of the two conditions. A judgment that the course is relevant, made for a course taken just to fill a general-elective slot, does not establish that it is fundamental to her degree.",
+  "pages": [
+   11,
+   26
+  ],
+  "problems": [
+   "Minor: the handbook does not define 'fundamental'. The reference correctly avoids claiming the course definitely fails that test and only says relevance plus unavailability is not enough. This is gradeable as written."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

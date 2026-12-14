@@ -1,0 +1,232 @@
+{
+ "question": "My non-thesis MS audit shows 18 ECE residency credits. I also got an S in a Rutgers 16:332 graduate course that normally carries three credits, but I registered with the N prefix. How many ECE residency credits am I still short?",
+ "answer": "You are still 3 credits short of the 21-credit residency minimum. The N-prefix enrollment was for no credit, so the S leaves your residency total at 18.",
+ "key_points": [
+  "The non-thesis ECE residency minimum is 21 credits.",
+  "The N-prefix enrollment contributes zero residency credits.",
+  "The student still needs 3 residency credits."
+ ],
+ "evidence": [
+  {
+   "page": 12,
+   "quote": "This requirement ensures that\nstudents earn a specific number of credits from courses bearing ECE course numbers.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same\nguidelines as the thesis option.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 33,
+   "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+   "found_pages": [
+    33
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "12.6"
+ ],
+ "topic": "Noncredit enrollment and residency",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "non-thesis MS student",
+ "id": "q000714",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:14",
+ "source": {
+  "idea": {
+   "category": "MS residency and not-for-credit enrollment",
+   "theme": "Auditing whether a satisfactory N-prefix enrollment in a Rutgers ECE graduate course can close an MS residency credit gap.",
+   "tests": "MS residency is measured in earned credits from qualifying Rutgers ECE graduate courses. The N prefix identifies a non-credit enrollment graded S or U.",
+   "bank_sim": 0.8044
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Auditing whether a satisfactory N-prefix enrollment in a Rutgers ECE graduate course can close an MS residency credit ga",
+   "at": "2026-12-13T18:46:14"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:47:58",
+   "version": {
+    "id": "q000714",
+    "question": "My non-thesis MS audit shows 18 ECE residency credits. I also got an S in a Rutgers 16:332 graduate course that normally carries three credits, but I registered with the N prefix. How many ECE residency credits am I still short?",
+    "answer": "You are still 3 credits short of the 21-credit residency minimum. The N-prefix enrollment was for no credit, so the S leaves your residency total at 18.",
+    "key_points": [
+     "The non-thesis ECE residency minimum is 21 credits.",
+     "The N-prefix enrollment contributes zero residency credits.",
+     "The student still needs 3 residency credits."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "This requirement ensures that\nstudents earn a specific number of credits from courses bearing ECE course numbers.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Non-Thesis Option: A minimum of 21 ECE residency credits is required, following the same\nguidelines as the thesis option.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "12.6"
+    ],
+    "topic": "Noncredit enrollment and residency",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000714",
+     "answer": "You are still 3 ECE residency credits short. The non-thesis option requires at least 21 ECE residency credits, and you have 18. A course taken with the N prefix is 'not for credit' and is graded S/U, so it adds no credits toward the degree or the residency count.",
+     "pages": [
+      12,
+      32,
+      33
+     ],
+     "confidence": "high",
+     "notes": "The handbook never says explicitly that N-prefix courses are excluded from residency. That follows from their being 'not for credit'. The question does not say whether the 18 credits already include other courses."
+    },
+    "fact_checker": {
+     "id": "q000714",
+     "my_answer": "3 credits short: the non-thesis option requires 21 ECE residency credits, and an N-prefix ('not for credit') course graded S adds no credits, so she stays at 18.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000714",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Section 12.6 says 'not for credit' courses use the N prefix and are graded S/U. The answer's claim that the N-prefix course contributes zero residency credits is inferred from 'not for credit' rather than stated outright, but the inference is sound. Arithmetic is correct: 18 of 21 leaves 3 short. The question is simple, so value is moderate."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:47:58"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:48:43"
+  }
+ ],
+ "updated": "2026-12-13T18:48:43",
+ "reviews": {
+  "solver": {
+   "id": "q000714",
+   "answer": "You are still 3 ECE residency credits short. The non-thesis option requires at least 21 ECE residency credits, and you have 18. A course taken with the N prefix is 'not for credit' and is graded S/U, so it adds no credits toward the degree or the residency count.",
+   "pages": [
+    12,
+    32,
+    33
+   ],
+   "confidence": "high",
+   "notes": "The handbook never says explicitly that N-prefix courses are excluded from residency. That follows from their being 'not for credit'. The question does not say whether the 18 credits already include other courses."
+  },
+  "fact_checker": {
+   "id": "q000714",
+   "my_answer": "3 credits short: the non-thesis option requires 21 ECE residency credits, and an N-prefix ('not for credit') course graded S adds no credits, so she stays at 18.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000714",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Section 12.6 says 'not for credit' courses use the N prefix and are graded S/U. The answer's claim that the N-prefix course contributes zero residency credits is inferred from 'not for credit' rather than stated outright, but the inference is sound. Arithmetic is correct: 18 of 21 leaves 3 short. The question is simple, so value is moderate."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS non-thesis ECE residency credits",
+  "theme": "Computing remaining residency credits when a course was taken not-for-credit with the N prefix.",
+  "tests": "Non-thesis MS requires a minimum of 21 ECE residency credits. Courses registered with the N prefix are not for credit and do not count; S/U grading applies but gives no credit under N. 21 - 18 = 3 short.",
+  "skill": "count credits; combine two rules",
+  "text": "MS non-thesis ECE residency credits. Computing remaining residency credits when a course was taken not-for-credit with the N prefix. Tests: Non-thesis MS requires a minimum of 21 ECE residency credits. Courses registered with the N prefix are not for credit and do not count; S/U grading applies but gives no credit under N. 21 - 18 = 3 short. Skill: count credits; combine two rules."
+ },
+ "audit": {
+  "id": "q000714",
+  "my_answer": "The non-thesis option requires at least 21 ECE residency credits (p.12). A course taken with the N prefix is not for credit and is graded S/U (pp.32-33), so it adds 0 residency credits. The student remains at 18 and is 3 credits short.",
+  "pages": [
+   12,
+   32,
+   33
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "question": "I'm auditing electives for a non-thesis Computer Engineering MS student. They listed 198:515, 198:518, 198:519, and 198:530 as their four restricted electives. How many of those four count as CE restricted electives as listed, and what approval would 198:530 need to fill the fourth restricted slot?",
+ "answer": "Three. 198:515, 198:518, and 198:519 are on the Computer Engineering restricted elective list, but 198:530 is not. A non-thesis CE student needs at least 4 restricted electives. To use 198:530 as the fourth, the student must petition the Graduate Program Office for a substitution, give a rationale, and get it approved.",
+ "key_points": [
+  "Exactly three of the courses (198:515, 198:518, 198:519) are listed CE restricted electives; 198:530 is not.",
+  "Using 198:530 in the fourth restricted slot requires an approved substitution petition to the Graduate Program Office."
+ ],
+ "evidence": [
+  {
+   "page": 39,
+   "quote": "On the other hand, students pursuing the non-thesis option are required to take at least 4\nRestricted Elective courses.",
+   "found_pages": [
+    38,
+    39
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "• 332:579 Advanced Topics in Computer Engineering\n• 198:515 Programming Languages and Compilers\n• 198:518 Operating Systems Design\n• 198:519 Operating System Theory",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 11,
+   "quote": "If students wish to replace one or more core and/or elective courses within their\nspecialization area with an unlisted course, they may petition the Graduate Program Office.",
+   "found_pages": [
+    11
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "Appendix B.5"
+ ],
+ "topic": "Computer Engineering elective audit",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q000781",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Computer Engineering restricted electives and general electives",
+   "theme": "A non-thesis Computer Engineering student wants to use four outside-department courses in the restricted elective block and place every other elective in the general elective block.",
+   "tests": "The non-thesis track requires four restricted electives from the Computer Engineering list, which contains three outside-department entries. A relevant Rutgers graduate course may qualify as a general elective under the general policy, and an unlisted restricted elective requires a substitution petition.",
+   "bank_sim": 0.8203
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A non-thesis Computer Engineering student wants to use four outside-department courses in the restricted elective block ",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:53:42",
+   "version": {
+    "id": "q000781",
+    "question": "I'm auditing electives for a non-thesis Computer Engineering MS student. They listed 198:515, 198:518, 198:519, and 198:530 as their four restricted electives and put all their ECE electives in the general elective column. Assume 198:530 is a relevant, in-person Rutgers graduate course. How many of those four CS courses can fill restricted slots as listed, and what approval would let 198:530 fill the last one?",
+    "answer": "Three. 198:515, 198:518, and 198:519 are listed restricted electives. The student would need an approved substitution from the Graduate Program Office to use 198:530 as the fourth restricted elective. Under the general elective policy, 198:530 can instead go in the general elective column.",
+    "key_points": [
+     "Exactly three proposed courses are listed restricted electives, 198:515, 198:518, and 198:519.",
+     "Using 198:530 in the fourth restricted slot requires an approved substitution from the Graduate Program Office.",
+     "The relevant in-person Rutgers graduate course 198:530 can be a general elective."
+    ],
+    "evidence": [
+     {
+      "page": 39,
+      "quote": "On the other hand, students pursuing the non-thesis option are required to take at least 4\nRestricted Elective courses.",
+      "found_pages": [
+       38,
+       39
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "RESTRICTED ELECTIVE COURSES\n• 332:507 Security Engineering\n• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep Learning\n• 332:534 Distributed Deep Learning\n• 332:539 Advanced Topics in Digital Signal Processing",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:543 Communication Networks I\n• 332:544 Communication Networks II\n• 332:560 Computer Graphics\n• 322:561 Machine Vision\n• 332:566 Introduction to Parallel and Distributed Computing\n• 332:567 Software Engineering I\n• 332:568 Software Engineering for Web Applications\n• 332:569 Database System Engineering",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:571 Virtual Reality Technology\n• 332:574 Computer Aided Digital VLSI Design\n• 332:575 VLSI Array Processors\n• 332:576 Testing of ULSI Circuits\n• 332:577 Analog and Low-Power Digital VLSI Design\n• 332:578 Deep Submicron VLSI Design",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:579 Advanced Topics in Computer Engineering\n• 198:515 Programming Languages and Compilers\n• 198:518 Operating Systems Design\n• 198:519 Operating System Theory",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "students\nmay choose general elective courses from any Rutgers graduate course, including those offered by\nother departments, provided they are relevant to electrical and computer engineering.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "If students wish to replace one or more core and/or elective courses within their\nspecialization area with an unlisted course, they may petition the Graduate Program Office.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.5"
+    ],
+    "topic": "Computer Engineering elective audit",
+    "question_type": "numeric",
+    "difficulty": "hard",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000781",
+     "answer": "Three of the four fill restricted slots as listed. 198:515, 198:518 and 198:519 are on the Computer Engineering restricted elective list. 198:530 is not on that list; it appears only in other specializations' lists, such as Software Engineering List B, Machine Learning and Cybersecurity. A non-thesis CE student needs at least 4 restricted electives. For 198:530 to fill the fourth slot, the student must petition the Graduate Program Office for a substitution with a rationale. A thesis-advisor endorsement would apply only if relevant, which it is not for a non-thesis student. Otherwise 198:530 could count as a general elective, since it is a relevant Rutgers graduate course. Separately, check that the student still meets the 21 ECE residency credits for non-thesis, which the ECE electives in the general column help with.",
+     "pages": [
+      40,
+      11,
+      12
+     ],
+     "confidence": "high",
+     "notes": "The CE list shows '198:515 Programming Languages and Compilers' while the Software Engineering list shows 'Compilers I'. It is the same course number, so no issue. The handbook does not say whether a single course can be petitioned in this way; Section 3.2 and Appendix B describe substitution petitions generally."
+    },
+    "fact_checker": {
+     "id": "q000781",
+     "my_answer": "Three (198:515, 198:518, 198:519); using 198:530 as the fourth restricted elective requires a substitution petition approved by the Graduate Program Office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The last answer sentence and key point 3 (198:530 can go in the general elective column) are correct per p.11 but answer a question that was not asked. This is extraneous grading noise."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the final answer sentence ('Under the general elective policy, 198:530 can instead go in the general elective column.') and delete key point 3, along with the p.11 general-elective evidence quote. Optionally, also remove the now-unneeded 'relevant, in-person' assumption from the question. Alternatively, keep the content and add an explicit sub-question to the question, e.g. 'and where could it count without approval?'."
+    },
+    "quality": {
+     "id": "q000781",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "The phrase 'in-person' has no basis in the handbook's policy for general electives or substitutions. It appears only in the Software Engineering List B for specific 137 courses, so it confuses the scenario and key point 3 relies on it.",
+      "The question bundles a counting task with an approval question and an alternative placement, so it is not a single clear ask. 'As listed' is ambiguous.",
+      "The question asks what approval would let 198:530 fill the restricted slot, but the answer then offers a general-elective route. The question should make clear whether it wants the restricted-slot approval or the overall placement.",
+      "The 'numeric' label is generous. The count of three is a direct reading of the CE restricted list, so 'scenario' fits better. 'Hard' is overstated for this reasoning.",
+      "The 'relevant to ECE' assumption for 198:530 is needed for general-elective eligibility and should be stated plainly rather than tied to 'in-person'."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the 'in-person' detail everywhere, including key point 3. Replace it with a plain statement that 198:530 is a Rutgers graduate course relevant to electrical and computer engineering. Reduce the question to one ask, for example: 'For a non-thesis Computer Engineering MS student listing 198:515, 198:518, 198:519, and 198:530 as restricted electives, which of these count as listed restricted electives, and what approval would 198:530 need to occupy a restricted slot?' Keep the reference answer concise and consistent with that ask. Relabel question_type as 'scenario' and difficulty as 'medium'.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question to two asks: how many count as listed, and what approval 198:530 needs for a restricted slot. Removed the 'in-person' and 'relevant' assumption and the irrelevant general-elective column detail. Deleted the general-elective sentence from the answer, key point 3, and the p.11 general-elective evidence. Relabeled as scenario/medium, as the reviewers requested.",
+   "at": "2026-12-13T18:54:19"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:55:16",
+   "version": {
+    "id": "q000781",
+    "question": "I'm auditing electives for a non-thesis Computer Engineering MS student. They listed 198:515, 198:518, 198:519, and 198:530 as their four restricted electives. How many of those four count as CE restricted electives as listed, and what approval would 198:530 need to fill the fourth restricted slot?",
+    "answer": "Three. 198:515, 198:518, and 198:519 are on the Computer Engineering restricted elective list, but 198:530 is not. A non-thesis CE student needs at least 4 restricted electives. To use 198:530 as the fourth, the student must petition the Graduate Program Office for a substitution, give a rationale, and get it approved.",
+    "key_points": [
+     "Exactly three of the courses (198:515, 198:518, 198:519) are listed CE restricted electives; 198:530 is not.",
+     "Using 198:530 in the fourth restricted slot requires an approved substitution petition to the Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 39,
+      "quote": "On the other hand, students pursuing the non-thesis option are required to take at least 4\nRestricted Elective courses.",
+      "found_pages": [
+       38,
+       39
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:579 Advanced Topics in Computer Engineering\n• 198:515 Programming Languages and Compilers\n• 198:518 Operating Systems Design\n• 198:519 Operating System Theory",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 11,
+      "quote": "If students wish to replace one or more core and/or elective courses within their\nspecialization area with an unlisted course, they may petition the Graduate Program Office.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "Appendix B.5"
+    ],
+    "topic": "Computer Engineering elective audit",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000781",
+     "answer": "Three of the four count as listed (198:515, 198:518, 198:519 are on the CE restricted-elective list). 198:530 is not on that list. To use it as the fourth restricted elective, the student would need to petition the Graduate Program Office for a substitution, with a rationale. A thesis-advisor endorsement applies only if there is a thesis advisor, which a non-thesis student typically lacks. A non-thesis CE student needs at least 4 restricted electives.",
+     "pages": [
+      11,
+      35,
+      40
+     ],
+     "confidence": "high",
+     "notes": "198:530 appears on the ML and Software Engineering lists but not the CE restricted list. It could otherwise count as a general elective, but the question asks about the restricted slot. The handbook lists 198:515 as 'Programming Languages and Compilers' in B.5 and 'Compilers I' elsewhere, a minor naming inconsistency."
+    },
+    "fact_checker": {
+     "id": "q000781",
+     "my_answer": "Three (198:515, 198:518, 198:519) are listed CE restricted electives; using 198:530 as the fourth requires an approved substitution petition to the Graduate Program Office with a rationale.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000781",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Verified against Appendix B.5: 198:515, 198:518, and 198:519 are listed; 198:530 is not. The non-thesis minimum of 4 restricted electives is correct.",
+      "The answer requires combining the Appendix B.5 list with the Section 3.2 substitution rule, which sits in a different section. That makes it multi_hop rather than scenario.",
+      "The answer says the student must 'get it approved'. The handbook says the student 'may petition' with a rationale, so the approval step is a reasonable inference but slightly beyond the text."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:55:16"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:56:33"
+  }
+ ],
+ "updated": "2026-12-13T18:56:33",
+ "reviews": {
+  "solver": {
+   "id": "q000781",
+   "answer": "Three of the four count as listed (198:515, 198:518, 198:519 are on the CE restricted-elective list). 198:530 is not on that list. To use it as the fourth restricted elective, the student would need to petition the Graduate Program Office for a substitution, with a rationale. A thesis-advisor endorsement applies only if there is a thesis advisor, which a non-thesis student typically lacks. A non-thesis CE student needs at least 4 restricted electives.",
+   "pages": [
+    11,
+    35,
+    40
+   ],
+   "confidence": "high",
+   "notes": "198:530 appears on the ML and Software Engineering lists but not the CE restricted list. It could otherwise count as a general elective, but the question asks about the restricted slot. The handbook lists 198:515 as 'Programming Languages and Compilers' in B.5 and 'Compilers I' elsewhere, a minor naming inconsistency."
+  },
+  "fact_checker": {
+   "id": "q000781",
+   "my_answer": "Three (198:515, 198:518, 198:519) are listed CE restricted electives; using 198:530 as the fourth requires an approved substitution petition to the Graduate Program Office with a rationale.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000781",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Verified against Appendix B.5: 198:515, 198:518, and 198:519 are listed; 198:530 is not. The non-thesis minimum of 4 restricted electives is correct.",
+    "The answer requires combining the Appendix B.5 list with the Section 3.2 substitution rule, which sits in a different section. That makes it multi_hop rather than scenario.",
+    "The answer says the student must 'get it approved'. The handbook says the student 'may petition' with a rationale, so the approval step is a reasonable inference but slightly beyond the text."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Computer Engineering restricted electives and substitution",
+  "theme": "Which listed courses count as CE restricted electives and what approval is needed to use an unlisted course.",
+  "tests": "Non-thesis CE students need at least 4 restricted electives. 198:515, 198:518, 198:519 are on the CE restricted list; 198:530 is not. Using an unlisted course requires petitioning the Graduate Program Office for substitution with rationale and approval.",
+  "skill": "combine two rules, list membership check",
+  "text": "Computer Engineering restricted electives and substitution. Which listed courses count as CE restricted electives and what approval is needed to use an unlisted course. Tests: Non-thesis CE students need at least 4 restricted electives. 198:515, 198:518, 198:519 are on the CE restricted list; 198:530 is not. Using an unlisted course requires petitioning the Graduate Program Office for substitution with rationale and approval. Skill: combine two rules, list membership check."
+ },
+ "audit": {
+  "id": "q000781",
+  "my_answer": "Three count. 198:515, 198:518 and 198:519 are on the CE MS Restricted Elective list. 198:530 is not on it (it appears only on the ML and SE lists). A non-thesis CE student needs at least 4 Restricted Electives. To use 198:530 as the fourth, the student must petition the Graduate Program Office for a substitution, with a rationale, and have it approved. No thesis-advisor endorsement applies because the student is non-thesis.",
+  "pages": [
+   11,
+   35,
+   39,
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

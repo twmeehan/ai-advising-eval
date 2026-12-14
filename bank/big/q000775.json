@@ -1,0 +1,337 @@
+{
+ "question": "For my Computer Engineering MS, I've already completed 332:565 and 332:501, and I'm planning to take 332:543 and 332:544 next. How many more Core courses do I need and from which list, and would either Networks course count as one?",
+ "answer": "You need one more Core course, and it must come from Core List A. 332:565 is List A and 332:501 is List B, and the rule is at least 3 Core courses with at least 2 from List A and at least 1 from List B. Neither 332:543 nor 332:544 counts as Core; both are restricted electives.",
+ "key_points": [
+  "One more Core course is needed.",
+  "That remaining Core course must be from Core List A.",
+  "332:543 and 332:544 are restricted electives, not Core courses."
+ ],
+ "evidence": [
+  {
+   "page": 39,
+   "quote": "All students are required to take a minimum of 3 Core courses. Among these, at least\n2 courses should be selected from List A of Core courses, and at least 1 course must be chosen from List\nB of Core courses.",
+   "found_pages": [
+    39
+   ]
+  },
+  {
+   "page": 39,
+   "quote": "CORE COURSES: LIST A\n• 332:516 Cloud Computing and Big Data\n• 332:518 Mobile Embedded Systems and On-Device AI\n• 332:563 Computer Architecture I\n• 332:565 Hardware and Systems Security",
+   "found_pages": [
+    39
+   ]
+  },
+  {
+   "page": 39,
+   "quote": "CORE COURSES: LIST B\n• 332:501 System Analysis",
+   "found_pages": [
+    39
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "• 332:543 Communication Networks I\n• 332:544 Communication Networks II",
+   "found_pages": [
+    35,
+    40,
+    41
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix B.5"
+ ],
+ "topic": "CE MS core distribution",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "Computer Engineering MS student",
+ "id": "q000775",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Cybersecurity certificate and Computer Engineering MS planning",
+   "theme": "Mapping Hardware and Systems Security, Communication Networks I, Systems Analysis, and Communication Networks II across the Cybersecurity certificate and the Computer Engineering MS core and restricted-elective requirements.",
+   "tests": "The certificate has its own List A and List B distribution. Computer Engineering has two separate core lists and a restricted-elective list, with its own distribution requirements.",
+   "bank_sim": 0.8139
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Mapping Hardware and Systems Security, Communication Networks I, Systems Analysis, and Communication Networks II across ",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:53:42",
+   "version": {
+    "id": "q000775",
+    "question": "I'm planning a Computer Engineering MS and a Cybersecurity certificate. My worksheet has four courses on it: 332:565 Hardware and Systems Security, 332:543 Communication Networks I, 332:501 System Analysis, and 332:544 Communication Networks II. Which list does each course belong to on the certificate worksheet and on the MS worksheet?",
+    "answer": "For the Cybersecurity certificate, 332:565 and 332:543 are List A, and 332:501 and 332:544 are List B. For the Computer Engineering MS, 332:565 is Core List A, 332:501 is Core List B, and both Networks courses are restricted electives.",
+    "key_points": [
+     "332:565 is certificate List A and MS Core List A.",
+     "332:543 is certificate List A and an MS restricted elective.",
+     "332:501 is certificate List B and MS Core List B.",
+     "332:544 is certificate List B and an MS restricted elective."
+    ],
+    "evidence": [
+     {
+      "page": 53,
+      "quote": "LIST A\n• 332:506 Applied Controls\n• 332:507 Security Engineering\n• 332:514 Data-Driven Systems and Controls\n• 332:530 Introduction to Deep Learning\n• 332:543 Communication Networks I\n• 332:548 Error Control Coding",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "• 332:565 Hardware and System Security\nLIST B\n• 332:501 Systems Analysis\n• 332:542 Information Theory and Coding\n• 332:544 Communication Networks II",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 39,
+      "quote": "CORE COURSES: LIST A\n• 332:516 Cloud Computing and Big Data\n• 332:518 Mobile Embedded Systems and On-Device AI\n• 332:563 Computer Architecture I\n• 332:565 Hardware and Systems Security",
+      "found_pages": [
+       39
+      ]
+     },
+     {
+      "page": 39,
+      "quote": "CORE COURSES: LIST B\n• 332:501 System Analysis",
+      "found_pages": [
+       39
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "RESTRICTED ELECTIVE COURSES\n• 332:507 Security Engineering\n• 332:514 Data-Driven Systems and Controls\n• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep Learning\n• 332:534 Distributed Deep Learning\n• 332:539 Advanced Topics in Digital Signal Processing\n• 332:543 Communication Networks I\n• 332:544 Communication Networks II",
+      "found_pages": [
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix B.5",
+     "Appendix D.1"
+    ],
+    "topic": "Certificate and MS mapping",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "Computer Engineering MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000775",
+     "answer": "Certificate worksheet (Cybersecurity): 332:565 and 332:543 are List A; 332:501 and 332:544 are List B. MS Computer Engineering worksheet: 332:565 is Core List A; 332:501 is Core List B; 332:543 and 332:544 are Restricted Electives.",
+     "pages": [
+      39,
+      40,
+      53
+     ],
+     "confidence": "high",
+     "notes": "The certificate list spells the title 'Hardware and System Security', while the CE list says 'Hardware and Systems Security'. These are clearly the same course. The certificate requires at least 2 courses from List A and at most 2 from List B. The MS CE requirement is at least 2 List A core courses plus at least 1 List B core course."
+    },
+    "fact_checker": {
+     "id": "q000775",
+     "my_answer": "On the Cybersecurity certificate, 332:565 and 332:543 are List A and 332:501 and 332:544 are List B; on the Computer Engineering MS, 332:565 is Core List A, 332:501 is Core List B, and 332:543 and 332:544 are Restricted Electives.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000775",
+     "scores": {
+      "clarity": 4,
+      "realism": 2,
+      "value": 2
+     },
+     "issues": [
+      "The item is an appendix lookup of list membership across two credentials, which reads as a reading-comprehension quiz rather than advising reasoning.",
+      "A student rarely needs to know both list memberships for four courses at once.",
+      "The difficulty label 'hard' overstates a table lookup."
+     ],
+     "verdict": "revise",
+     "fix": "Turn it into a scenario that requires applying the MS core rules. Example question: 'I have already completed 332:565 and 332:501 for my Computer Engineering MS and plan to take 332:543 and 332:544. How many more Core courses must I take, and do 332:543 and 332:544 satisfy Core requirements?' Reference answer: the CE MS needs at least 3 Core courses, with at least 2 from List A and at least 1 from List B. The two completed courses give one List A and one List B, so one more Core course is needed and it must be from List A. Neither Networks course is a Core course; both are restricted electives. Relabel as scenario, difficulty medium.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per the quality reviewer, I replaced the two-credential list-membership lookup with an advising scenario that applies the Computer Engineering MS core rules: at least 3 Core courses, with at least 2 from List A and at least 1 from List B. I dropped the certificate context. The type changed to scenario and the difficulty to medium. The evidence now cites the core-distribution rule plus the",
+   "at": "2026-12-13T18:54:19"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:55:16",
+   "version": {
+    "id": "q000775",
+    "question": "For my Computer Engineering MS, I've already completed 332:565 and 332:501, and I'm planning to take 332:543 and 332:544 next. How many more Core courses do I need and from which list, and would either Networks course count as one?",
+    "answer": "You need one more Core course, and it must come from Core List A. 332:565 is List A and 332:501 is List B, and the rule is at least 3 Core courses with at least 2 from List A and at least 1 from List B. Neither 332:543 nor 332:544 counts as Core; both are restricted electives.",
+    "key_points": [
+     "One more Core course is needed.",
+     "That remaining Core course must be from Core List A.",
+     "332:543 and 332:544 are restricted electives, not Core courses."
+    ],
+    "evidence": [
+     {
+      "page": 39,
+      "quote": "All students are required to take a minimum of 3 Core courses. Among these, at least\n2 courses should be selected from List A of Core courses, and at least 1 course must be chosen from List\nB of Core courses.",
+      "found_pages": [
+       39
+      ]
+     },
+     {
+      "page": 39,
+      "quote": "CORE COURSES: LIST A\n• 332:516 Cloud Computing and Big Data\n• 332:518 Mobile Embedded Systems and On-Device AI\n• 332:563 Computer Architecture I\n• 332:565 Hardware and Systems Security",
+      "found_pages": [
+       39
+      ]
+     },
+     {
+      "page": 39,
+      "quote": "CORE COURSES: LIST B\n• 332:501 System Analysis",
+      "found_pages": [
+       39
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "• 332:543 Communication Networks I\n• 332:544 Communication Networks II",
+      "found_pages": [
+       35,
+       40,
+       41
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix B.5"
+    ],
+    "topic": "CE MS core distribution",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "Computer Engineering MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000775",
+     "answer": "You need at least 1 more Core course, and it must come from Core List A. The MS requires 3 Core courses, with at least 2 from List A and at least 1 from List B. 332:565 is List A and 332:501 is List B, so you have 2 of 3 and the missing one must be List A (e.g., 332:516, 518, 563, 573, or equivalent 198 courses). Neither 332:543 nor 332:544 counts as an MS Core course, because both are Computer Engineering restricted electives.",
+     "pages": [
+      39,
+      40
+     ],
+     "confidence": "high",
+     "notes": "332:543 is a Core course in the PhD qualifying exam list for Computer Engineering (Appendix C.7), which differs from the MS lists. Do not confuse the two."
+    },
+    "fact_checker": {
+     "id": "q000775",
+     "my_answer": "One more Core course is needed and it must come from Core List A, since 332:565 is List A and 332:501 is List B; 332:543 and 332:544 are CE MS restricted electives, not Core.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000775",
+     "scores": {
+      "clarity": 5,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "Verified against Appendix B.5: 332:565 is List A, 332:501 is List B, and 332:543 and 332:544 are restricted electives, not Core. The one remaining Core course must be from List A to reach the minimum of 2 from List A."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:55:16"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:56:33"
+  }
+ ],
+ "updated": "2026-12-13T18:56:33",
+ "reviews": {
+  "solver": {
+   "id": "q000775",
+   "answer": "You need at least 1 more Core course, and it must come from Core List A. The MS requires 3 Core courses, with at least 2 from List A and at least 1 from List B. 332:565 is List A and 332:501 is List B, so you have 2 of 3 and the missing one must be List A (e.g., 332:516, 518, 563, 573, or equivalent 198 courses). Neither 332:543 nor 332:544 counts as an MS Core course, because both are Computer Engineering restricted electives.",
+   "pages": [
+    39,
+    40
+   ],
+   "confidence": "high",
+   "notes": "332:543 is a Core course in the PhD qualifying exam list for Computer Engineering (Appendix C.7), which differs from the MS lists. Do not confuse the two."
+  },
+  "fact_checker": {
+   "id": "q000775",
+   "my_answer": "One more Core course is needed and it must come from Core List A, since 332:565 is List A and 332:501 is List B; 332:543 and 332:544 are CE MS restricted electives, not Core.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000775",
+   "scores": {
+    "clarity": 5,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "Verified against Appendix B.5: 332:565 is List A, 332:501 is List B, and 332:543 and 332:544 are restricted electives, not Core. The one remaining Core course must be from List A to reach the minimum of 2 from List A."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Computer Engineering MS core course requirements",
+  "theme": "Counting remaining Core courses and list requirements for CE MS, and whether Networks courses are Core.",
+  "tests": "CE MS requires at least 3 Core courses: at least 2 from List A and at least 1 from List B. 332:565 is List A; 332:501 is List B. 332:543 and 332:544 (Communication Networks I/II) are restricted electives, not Core.",
+  "skill": "combine rules and classify courses",
+  "text": "Computer Engineering MS core course requirements. Counting remaining Core courses and list requirements for CE MS, and whether Networks courses are Core. Tests: CE MS requires at least 3 Core courses: at least 2 from List A and at least 1 from List B. 332:565 is List A; 332:501 is List B. 332:543 and 332:544 (Communication Networks I/II) are restricted electives, not Core. Skill: combine rules and classify courses."
+ },
+ "audit": {
+  "id": "q000775",
+  "my_answer": "You need one more Core course, and it must come from Core List A. The Computer Engineering MS requires at least 3 Core courses, with at least 2 from List A and at least 1 from List B. 332:565 is on List A and 332:501 is on List B, so the remaining minimum is one List A course. Neither 332:543 nor 332:544 is a CE MS Core course; both appear on the CE Restricted Elective list.",
+  "pages": [
+   39,
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

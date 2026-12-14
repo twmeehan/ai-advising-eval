@@ -1,0 +1,333 @@
+{
+ "question": "I'm a U.S. citizen enrolled as a general non-matriculated student, and I want to move into the MS through the non-degree route. I've finished four 3-credit graduate courses, 332:507, 332:565, 332:542 and 332:561, but I got a C+ in Machine Vision (332:561) and B or better in the others. Can I apply to transition to the MS? If the C+ blocks it, can I add a fifth course while I'm still non-degree?",
+ "answer": "No on both counts. The non-degree transition requires 12 graduate credits with at least a B in each, and your C+ means you don't meet that. You also can't add a fifth course as a non-degree student, because the handbook caps non-degree enrollment at 12 credits and you have already taken 12.",
+ "key_points": [
+  "The C+ prevents the student from meeting the transition requirement of a B or higher in each of 12 graduate credits.",
+  "The 12-credit non-degree cap prevents the student from adding a fifth course."
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "US Citizens or Permanent Residents with the requisite qualifications can seek admission to the ECE Graduate Program as non-matriculated (non-degree) students.",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 10,
+   "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree\nstudents may apply to transition to matriculated (degree) status. Importantly, a maximum of 12 credits can\nbe undertaken as a non-degree student.",
+   "found_pages": [
+    10
+   ]
+  }
+ ],
+ "sections": [
+  "2.5"
+ ],
+ "topic": "Non-degree transition grades",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "general non-degree student",
+ "id": "q000693",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:12",
+ "source": {
+  "idea": {
+   "category": "Non-degree certificate completion and bridge progression",
+   "theme": "Assessing the two outcomes for a non-degree student who has completed 12 Cybersecurity certificate credits at a combined GPA of 3.0 or higher but earned a C+ in one course.",
+   "tests": "Certificate eligibility uses a combined GPA threshold. The non-degree transition requires at least a B in each of 12 graduate credits, and general non-degree enrollment is capped at 12 credits.",
+   "bank_sim": 0.8334
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Assessing the two outcomes for a non-degree student who has completed 12 Cybersecurity certificate credits at a combined",
+   "at": "2026-12-13T18:31:12"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:34:11",
+   "version": {
+    "id": "q000693",
+    "question": "I enrolled as a general non-matriculated student hoping to earn the Cybersecurity certificate and then apply to move into the MS. I've finished four 3-credit courses, 332:507, 332:565, 332:542 and 332:561. My combined GPA is 3.2, but I got a C+ in Machine Vision. Can I still apply for the certificate and transition to the MS through the non-degree route? If the C+ blocks the transition, can I add a fifth course while I'm still non-degree?",
+    "answer": "You can apply for the certificate because your 12 credits meet the list requirements and your combined GPA exceeds 3.0. The C+ leaves you short of the non-degree transition requirement of a B or higher in each of 12 graduate credits. You cannot add a fifth course as a general non-degree student because you have already reached the 12-credit cap.",
+    "key_points": [
+     "The student is eligible to apply for the certificate under its credit, course list, and combined GPA requirements.",
+     "The C+ prevents the student from meeting the transition requirement of a B or higher in each of 12 graduate credits.",
+     "The 12-credit non-degree cap prevents the student from adding a fifth course."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "including current Rutgers graduate students, whether they are non-degree students, MS, or PhD candidates.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree\nstudents may apply to transition to matriculated (degree) status. Importantly, a maximum of 12 credits can\nbe undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "Cybersecurity: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Once students fulfill the coursework criteria and attain the required GPA, they should complete the\nCertificate Program Application",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the cybersecurity certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "• 332:507 Security Engineering",
+      "found_pages": [
+       40,
+       41,
+       42,
+       51,
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "• 332:565 Hardware and System Security\nLIST B\n• 332:501 Systems Analysis\n• 332:542 Information Theory and Coding\n• 332:544 Communication Networks II\n• 332:557 Quantum Computing and Communications Algorithms\n• 332:561 Machine Vision",
+      "found_pages": [
+       53
+      ]
+     }
+    ],
+    "sections": [
+     "2.4",
+     "2.5",
+     "5",
+     "Appendix D.1"
+    ],
+    "topic": "Certificate and bridge grades",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "general non-degree student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000693",
+     "answer": "You can likely apply for the certificate, since Cybersecurity certificate is open to non-degree students. Your courses: 507 and 565 are List A, 542 and 561 are List B, which satisfies at least two from List A and at most two from List B, giving 12 credits. The combined GPA of 3.0 or above is required, and your 3.2 meets it, so the C+ does not block the certificate. For transition to the MS, however, non-degree students need 12 graduate credits with a minimum grade of B in each course, so the C+ in Machine Vision blocks the transition. The cap is 12 credits as a non-degree student, so you cannot add a fifth course while non-degree. Also, the non-degree route is described for US citizens or Permanent Residents. You could instead apply directly as a regular MS applicant (the handbook does not state whether you can).",
+     "pages": [
+      10,
+      25,
+      26,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "Whether a C+ course can be retaken is not addressed. The question says 'general non-matriculated' without citizenship; non-degree admission is limited to US citizens/permanent residents. The handbook says 'maximum of 12 credits can be undertaken as a non-degree student' and does not say whether the Machine Vision credits count if the grade is poor."
+    },
+    "fact_checker": {
+     "id": "q000693",
+     "my_answer": "Yes to the certificate: 507 and 565 are List A, 542 and 561 are List B, that totals 12 credits, and the combined GPA of 3.2 is at least 3.0. The C+ blocks the non-degree transition, which needs a B or higher in each of 12 graduate credits. A fifth course is not allowed because non-degree students are capped at 12 credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000693",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "Self-containment: the handbook limits non-degree admission to US citizens and permanent residents (Section 2.5), but the question does not state the student's status, and the answer does not address it.",
+      "Three sub-asks (certificate eligibility, transition, fifth course) bundle several questions beyond the two-part limit."
+     ],
+     "verdict": "revise",
+     "fix": "State in the question that the student is a U.S. citizen or permanent resident. Remove the certificate-eligibility sub-question and keep the item to the transition requirement and whether a fifth course can be added. Update the reference answer to drop the certificate sentence and keep the C+/transition and 12-credit-cap points.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per reviewer feedback: the question now says the student is a U.S. citizen, so non-degree eligibility (Sec. 2.5) is settled. Removed the certificate-eligibility sub-question and the irrelevant combined-GPA detail, leaving two sub-asks: transition and fifth course. Removed the certificate sentence and key point from the answer. Swapped certificate evidence (pp. 25, 26, 53) for the Sec. 2.5",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000693",
+    "question": "I'm a U.S. citizen enrolled as a general non-matriculated student, and I want to move into the MS through the non-degree route. I've finished four 3-credit graduate courses, 332:507, 332:565, 332:542 and 332:561, but I got a C+ in Machine Vision (332:561) and B or better in the others. Can I apply to transition to the MS? If the C+ blocks it, can I add a fifth course while I'm still non-degree?",
+    "answer": "No on both counts. The non-degree transition requires 12 graduate credits with at least a B in each, and your C+ means you don't meet that. You also can't add a fifth course as a non-degree student, because the handbook caps non-degree enrollment at 12 credits and you have already taken 12.",
+    "key_points": [
+     "The C+ prevents the student from meeting the transition requirement of a B or higher in each of 12 graduate credits.",
+     "The 12-credit non-degree cap prevents the student from adding a fifth course."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "US Citizens or Permanent Residents with the requisite qualifications can seek admission to the ECE Graduate Program as non-matriculated (non-degree) students.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "After successfully completing 12 graduate credits with a minimum grade of B in each, non-degree\nstudents may apply to transition to matriculated (degree) status. Importantly, a maximum of 12 credits can\nbe undertaken as a non-degree student.",
+      "found_pages": [
+       10
+      ]
+     }
+    ],
+    "sections": [
+     "2.5"
+    ],
+    "topic": "Non-degree transition grades",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "general non-degree student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000693",
+     "answer": "No, not yet. Non-degree students may apply to transition to matriculated status only after completing 12 graduate credits with a minimum grade of B in each course. The C+ in 332:561 fails that condition. Adding a fifth course will not fix it, because a maximum of 12 credits can be taken as a non-degree student, and you have already used all 12 with your four 3-credit courses. Contact the ECE Graduate Program Coordinator about your options.",
+     "pages": [
+      10
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether the C+ course can be retaken or replaced to meet the 12-credit B requirement. It also does not say whether the student could instead apply through regular MS admission, which it says uses the same criteria as standard degree applicants. It only says to contact the Graduate Program Coordinator for further details. The 12-credit cap is read as a hard limit, with no exception stated."
+    },
+    "fact_checker": {
+     "id": "q000693",
+     "my_answer": "No. The transition requires 12 graduate credits with at least a B in each, which the C+ prevents, and a fifth course is not allowed because non-degree students may take at most 12 credits, all of which are used.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The question is limited to the non-degree transition route, so the regular-admission route need not be mentioned. Both conditions come directly from p.10."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000693",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Correctly uses the non-degree eligibility rules: U.S. citizen status, B minimum in each of 12 credits, and the 12-credit cap.",
+      "Two closely related parts (transition eligibility and adding a fifth course), which is within the limit.",
+      "Reference answer is concise and matches the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:36:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000693",
+   "answer": "No, not yet. Non-degree students may apply to transition to matriculated status only after completing 12 graduate credits with a minimum grade of B in each course. The C+ in 332:561 fails that condition. Adding a fifth course will not fix it, because a maximum of 12 credits can be taken as a non-degree student, and you have already used all 12 with your four 3-credit courses. Contact the ECE Graduate Program Coordinator about your options.",
+   "pages": [
+    10
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether the C+ course can be retaken or replaced to meet the 12-credit B requirement. It also does not say whether the student could instead apply through regular MS admission, which it says uses the same criteria as standard degree applicants. It only says to contact the Graduate Program Coordinator for further details. The 12-credit cap is read as a hard limit, with no exception stated."
+  },
+  "fact_checker": {
+   "id": "q000693",
+   "my_answer": "No. The transition requires 12 graduate credits with at least a B in each, which the C+ prevents, and a fifth course is not allowed because non-degree students may take at most 12 credits, all of which are used.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The question is limited to the non-degree transition route, so the regular-admission route need not be mentioned. Both conditions come directly from p.10."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000693",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Correctly uses the non-degree eligibility rules: U.S. citizen status, B minimum in each of 12 credits, and the 12-credit cap.",
+    "Two closely related parts (transition eligibility and adding a fifth course), which is within the limit.",
+    "Reference answer is concise and matches the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Non-degree (non-matriculated) transition to MS",
+  "theme": "Whether a non-degree student with a C+ among 12 credits can transition to the MS, and whether more non-degree courses can be added.",
+  "tests": "Transition from non-degree to matriculated status requires 12 graduate credits with at least a B in each course. A maximum of 12 credits can be taken as a non-degree student, so no additional courses can be added.",
+  "skill": "apply a rule to a case; combine two rules (grade requirement and credit cap)",
+  "text": "Non-degree (non-matriculated) transition to MS. Whether a non-degree student with a C+ among 12 credits can transition to the MS, and whether more non-degree courses can be added. Tests: Transition from non-degree to matriculated status requires 12 graduate credits with at least a B in each course. A maximum of 12 credits can be taken as a non-degree student, so no additional courses can be added. Skill: apply a rule to a case; combine two rules (grade requirement and credit cap)."
+ },
+ "audit": {
+  "id": "q000693",
+  "my_answer": "No to both. Non-degree students may apply to move to degree status only after completing 12 graduate credits with at least a B in each course. Your C+ in 332:561 means you do not meet that requirement. You also cannot add a fifth course, because non-degree students may take at most 12 credits, and you have already taken 12.",
+  "pages": [
+   10
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

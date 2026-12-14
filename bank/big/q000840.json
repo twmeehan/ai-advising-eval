@@ -1,0 +1,325 @@
+{
+ "question": "I’m on the MS thesis track and will finish my first spring with 18 credits of degree coursework and no thesis research credits. I can’t register this summer, but I’d still like my second fall to be my last term. On paper, how many coursework credits and how many research credits would that fall have to carry, and what’s the combined load?",
+ "answer": "Your second fall would have to carry 12 credits total: 6 coursework credits and 6 thesis research credits. That brings you to the required 24 coursework credits and 6 research credits.",
+ "key_points": [
+  "The final fall would need 6 coursework credits.",
+  "The final fall would need 6 thesis research credits.",
+  "The combined final-fall load would be 12 credits."
+ ],
+ "evidence": [
+  {
+   "page": 10,
+   "quote": "candidates are required to complete 24 credits of coursework,\nmaintaining a minimum grade point average (GPA) of 3.0.",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 10,
+   "quote": "Additionally, they must undertake 6\ncredits of research culminating in a master’s thesis",
+   "found_pages": [
+    10
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "the 6\ncredits of thesis work from 16:332:701 and 16:332:702",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "Before\ncompleting the thesis defense, the student must have completed or are completing in the same semester all\nthe credit and coursework requirements",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.1",
+  "3.3"
+ ],
+ "topic": "Thesis credit scheduling",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "thesis MS student",
+ "id": "q000840",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:56:09",
+ "source": {
+  "idea": {
+   "category": "MS thesis research scheduling",
+   "theme": "A thesis-track MS student who cannot register for summer research wants to adapt the three-semester plan by moving the research to regular semesters while retaining the required coursework and research totals.",
+   "tests": "The thesis option sets separate coursework and research totals. The illustrative three- and four-semester plans place the research credits in different terms.",
+   "bank_sim": 0.8174
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis-track MS student who cannot register for summer research wants to adapt the three-semester plan by moving the r",
+   "at": "2026-12-13T18:56:09"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:57:33",
+   "version": {
+    "id": "q000840",
+    "question": "I’m on the MS thesis track and will finish my first spring with 18 credits of degree coursework and no thesis research credits. I can’t register this summer, but I’d still like my second fall to be my last term. On paper, how many coursework credits and how many research credits would that fall have to carry, and what’s the combined load?",
+    "answer": "Your second fall would have to carry 12 credits total: 6 coursework credits and 6 thesis research credits. That brings you to the required 24 coursework credits and 6 research credits.",
+    "key_points": [
+     "The final fall would need 6 coursework credits.",
+     "The final fall would need 6 thesis research credits.",
+     "The combined final-fall load would be 12 credits."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "candidates are required to complete 24 credits of coursework,\nmaintaining a minimum grade point average (GPA) of 3.0.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Additionally, they must undertake 6\ncredits of research culminating in a master’s thesis",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 15,
+      "quote": "Year 1, Summer\n(3 credits)\n1. Research Elec Engg (3 credits)",
+      "found_pages": [
+       15
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.6"
+    ],
+    "topic": "Thesis credit scheduling",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000840",
+     "answer": "Fall would need 6 coursework credits and 6 research credits (16:332:701/702), for a combined load of 12 credits. The thesis option requires 24 coursework credits plus 6 research credits, 30 in total. You will have 18 coursework credits and 0 research credits, so you are 6 and 6 short. The thesis defense can happen in the same semester you complete the remaining requirements.",
+     "pages": [
+      10,
+      12
+     ],
+     "confidence": "medium",
+     "notes": "Assumes all 18 credits count toward the 24 and that the ECE residency requirement (at least 15 ECE 5xx/6xx credits, excluding thesis credits) is already met. Other degree conditions, such as GPA, colloquium, and the 15-credit residency minimum, are not checked."
+    },
+    "fact_checker": {
+     "id": "q000840",
+     "my_answer": "The fall would carry 6 coursework credits and 6 thesis research credits (16:332:701/702), 12 credits in total, to reach the thesis option's 24 coursework plus 6 research credits.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "Evidence quote 3 (p.15, 'Year 1, Summer (3 credits) Research Elec Engg') comes from a sample timeline. It does not support the answer and suggests summer research, which the asker has ruled out."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": false,
+     "verdict": "revise",
+     "fix": "Replace the p.15 timeline quote with one or both of these p.12 quotes: 'the 6 credits of thesis work from 16:332:701 and 16:332:702' (identifies the research credits) and 'Before completing the thesis defense, the student must have completed or are completing in the same semester all the credit and coursework requirements' (supports finishing in one term). Keep the answer and key points as they are."
+    },
+    "quality": {
+     "id": "q000840",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Mostly arithmetic on the 24+6 thesis split, so it leans toward a lookup-plus-subtraction exercise. Still gradeable and correctly derived from the 30-credit thesis structure."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Replaced the p.15 sample-timeline quote, which implied summer research the asker has ruled out, with two verbatim p.12 quotes. One identifies the 6 thesis research credits (701/702). The other supports finishing the remaining requirements in the defense semester. Sections updated to 3.1 and 3.3 to match. Question, answer and key points are unchanged.",
+   "at": "2026-12-13T18:58:08"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:59:09",
+   "version": {
+    "id": "q000840",
+    "question": "I’m on the MS thesis track and will finish my first spring with 18 credits of degree coursework and no thesis research credits. I can’t register this summer, but I’d still like my second fall to be my last term. On paper, how many coursework credits and how many research credits would that fall have to carry, and what’s the combined load?",
+    "answer": "Your second fall would have to carry 12 credits total: 6 coursework credits and 6 thesis research credits. That brings you to the required 24 coursework credits and 6 research credits.",
+    "key_points": [
+     "The final fall would need 6 coursework credits.",
+     "The final fall would need 6 thesis research credits.",
+     "The combined final-fall load would be 12 credits."
+    ],
+    "evidence": [
+     {
+      "page": 10,
+      "quote": "candidates are required to complete 24 credits of coursework,\nmaintaining a minimum grade point average (GPA) of 3.0.",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 10,
+      "quote": "Additionally, they must undertake 6\ncredits of research culminating in a master’s thesis",
+      "found_pages": [
+       10
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "the 6\ncredits of thesis work from 16:332:701 and 16:332:702",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "Before\ncompleting the thesis defense, the student must have completed or are completing in the same semester all\nthe credit and coursework requirements",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.1",
+     "3.3"
+    ],
+    "topic": "Thesis credit scheduling",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000840",
+     "answer": "The fall would have to carry 6 coursework credits plus 6 research credits, a combined load of 12. The thesis option requires 24 coursework credits and 6 research credits (701/702), for 30 in total. With 18 coursework credits and no research credits done, you still need 6 of each.",
+     "pages": [
+      10,
+      12
+     ],
+     "confidence": "medium",
+     "notes": "This assumes the 18 credits are all degree-eligible coursework and ignores the 0-credit colloquium. The handbook also does not say whether all 6 research credits can be taken in one term, and the sample timelines (p.15-16) spread research over two terms. Other requirements (15 ECE residency credits, specialization core and elective counts, defense scheduling) are not checked here. The 12-credit load is above 9, so no reduced-credit exception is needed. 12 credits is also within the full-time threshold."
+    },
+    "fact_checker": {
+     "id": "q000840",
+     "my_answer": "The final fall would carry 6 coursework credits and 6 thesis research credits (16:332:701/702), 12 credits in total, which completes the 24 coursework and 6 research credits the thesis option requires.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook sets no per-semester cap on research credits. The sample timelines (pp. 15–16) spread research over two terms, but they are explicitly illustrative. The defense rule (p. 12) allows requirements to be 'completing in the same semester'. Nothing contradicts a 6+6 final fall, and the question's 'on paper' framing covers the rest."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000840",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "Numeric question with a clear, single answer. Checked: 18 coursework credits plus 6 more gives the 24 required for the thesis option, and 6 research credits give 30 in total. The 12-credit final-fall load also clears the 9-credit full-time minimum.",
+      "The 'on paper' framing is a little artificial, but it is a plausible planning question."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:59:09"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:59:23"
+  }
+ ],
+ "updated": "2026-12-13T18:59:23",
+ "reviews": {
+  "solver": {
+   "id": "q000840",
+   "answer": "The fall would have to carry 6 coursework credits plus 6 research credits, a combined load of 12. The thesis option requires 24 coursework credits and 6 research credits (701/702), for 30 in total. With 18 coursework credits and no research credits done, you still need 6 of each.",
+   "pages": [
+    10,
+    12
+   ],
+   "confidence": "medium",
+   "notes": "This assumes the 18 credits are all degree-eligible coursework and ignores the 0-credit colloquium. The handbook also does not say whether all 6 research credits can be taken in one term, and the sample timelines (p.15-16) spread research over two terms. Other requirements (15 ECE residency credits, specialization core and elective counts, defense scheduling) are not checked here. The 12-credit load is above 9, so no reduced-credit exception is needed. 12 credits is also within the full-time threshold."
+  },
+  "fact_checker": {
+   "id": "q000840",
+   "my_answer": "The final fall would carry 6 coursework credits and 6 thesis research credits (16:332:701/702), 12 credits in total, which completes the 24 coursework and 6 research credits the thesis option requires.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook sets no per-semester cap on research credits. The sample timelines (pp. 15–16) spread research over two terms, but they are explicitly illustrative. The defense rule (p. 12) allows requirements to be 'completing in the same semester'. Nothing contradicts a 6+6 final fall, and the question's 'on paper' framing covers the rest."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000840",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 3
+   },
+   "issues": [
+    "Numeric question with a clear, single answer. Checked: 18 coursework credits plus 6 more gives the 24 required for the thesis option, and 6 research credits give 30 in total. The 12-credit final-fall load also clears the 9-credit full-time minimum.",
+    "The 'on paper' framing is a little artificial, but it is a plausible planning question."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS thesis degree credit requirements",
+  "theme": "Working out what the final semester must carry to reach the thesis-track credit totals when no summer term is used.",
+  "tests": "MS thesis track requires 24 credits of coursework (min GPA 3.0) plus 6 credits of thesis research (16:332:701 and 702), 30 total. Remaining requirements must be completed or be in progress in the semester of the thesis defense. With 18 coursework credits done and 0 research credits, the final term needs 6 coursework + 6 research = 12 credits.",
+  "skill": "count credits",
+  "text": "MS thesis degree credit requirements. Working out what the final semester must carry to reach the thesis-track credit totals when no summer term is used. Tests: MS thesis track requires 24 credits of coursework (min GPA 3.0) plus 6 credits of thesis research (16:332:701 and 702), 30 total. Remaining requirements must be completed or be in progress in the semester of the thesis defense. With 18 coursework credits done and 0 research credits, the final term needs 6 coursework + 6 research = 12 credits. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000840",
+  "my_answer": "The thesis option requires 24 coursework credits plus 6 research credits (30 total). After 18 coursework credits and no research, with no summer registration, the second fall must carry 6 coursework credits and 6 research credits (16:332:701/702), for a combined load of 12 credits. Coursework may be completed in the same semester as the defense.",
+  "pages": [
+   10,
+   12
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

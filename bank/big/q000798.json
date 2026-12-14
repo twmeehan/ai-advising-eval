@@ -1,0 +1,389 @@
+{
+ "question": "I'm finishing a non-thesis MS technical paper on an ECE topic. Who must approve it before I submit my graduation paperwork?",
+ "answer": "Three ECE Graduate Faculty members must approve it, and your advisor must be one of them. You need all three approvals before the MS graduation paperwork deadlines.",
+ "key_points": [
+  "The paper must be approved by three ECE Graduate Faculty members.",
+  "The student's advisor must be one of the three approvers."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "For the paper to be approved, it must be evaluated and approved by three ECE graduate faculty members, including the student’s advisor.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 13,
+   "quote": "The student is responsible for incorporating feedback from the readers, revising the paper as needed, and securing the approval of all three readers prior to the MS graduation paperwork deadlines.",
+   "found_pages": [
+    13
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (MS without Thesis)"
+ ],
+ "topic": "Technical Paper Approval",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "non-thesis MS student",
+ "id": "q000798",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Standalone MS technical paper approval",
+   "theme": "A student writing a standalone technical paper secures approval from three ECE graduate faculty members while leaving the student's own advisor off the reader list.",
+   "tests": "Technical paper approval requires three ECE graduate faculty readers, including the student's advisor.",
+   "bank_sim": 0.8382
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A student writing a standalone technical paper secures approval from three ECE graduate faculty members while leaving th",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:52:34",
+   "version": {
+    "id": "q000798",
+    "question": "I wrote my non-thesis MS technical paper as a standalone essay on an ECE topic. Three ECE Graduate Faculty members have approved the final draft, and my advisor, who is also on the ECE Graduate Faculty, wasn’t one of them. Whose approval is still missing before I submit my graduation paperwork?",
+    "answer": "Your advisor’s approval is still required. The required group of three ECE Graduate Faculty approvers must include your advisor, including for a standalone paper.",
+    "key_points": [
+     "The student's advisor must approve the paper.",
+     "The advisor must be one of the three required ECE Graduate Faculty approvers for a standalone paper."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "The student is responsible for\nincorporating feedback from the readers, revising the paper as needed, and securing the approval of all three\nreaders prior to the MS graduation paperwork deadlines.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Standalone Technical Paper Approval",
+    "question_type": "procedural",
+    "difficulty": "easy",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000798",
+     "answer": "Your advisor's approval is still missing. The non-thesis technical paper must be approved by three ECE graduate faculty members including the student's advisor. Approval from three other faculty members does not satisfy this. Get your advisor's sign-off before the graduation paperwork deadlines.",
+     "pages": [
+      13,
+      11,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "Page 11 only says approval from at least three ECE Graduate Faculty members, with no mention of the advisor. Page 13 says 'three ECE graduate faculty members, including the student's advisor'. Page 13 is more specific, so I followed it. The question does not say whether your advisor is a Full, Associate, or Affiliate member. The handbook does not define who counts as 'advisor' for a standalone paper with no course instructor."
+    },
+    "fact_checker": {
+     "id": "q000798",
+     "my_answer": "Your advisor's approval is still missing, because the technical paper must be approved by three ECE graduate faculty members including the student's advisor.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000798",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "The question is leading: it states that the three approvers exclude the advisor and then asks whether the advisor's approval is missing, so the answer is nearly given by the premise.",
+      "Labeled 'procedural', but the item is really a single-rule check of whether the advisor must be among the three approvers; it is trivially answerable from the scenario wording and is low value for advising.",
+      "The answer's phrase 'including for a standalone paper' is consistent with Section 3.4, which does not carve out standalone papers, so the key point is supported.",
+      "The premise 'Three ECE Graduate Faculty members have approved the final draft' conflicts with the usual approval sequence and is confusing; it is unclear whether the approvals are final."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the premise that the three approvers exclude the advisor. Rewrite as a neutral procedural question, for example: 'I'm finishing a standalone non-thesis MS technical paper on an ECE topic. Who must approve it before I submit graduation paperwork?' Keep the reference answer: the paper must be approved by three ECE Graduate Faculty members, including the student's advisor. Keep the two key points.",
+     "question_type": "procedural",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per the quality reviewer, I removed the leading premise that the three approvers excluded the advisor and rewrote it as a neutral question about who must approve the paper. I restated the key points to cover the three-member requirement and the advisor's inclusion. I also changed question_type to 'direct', since this is a single-rule lookup.",
+   "at": "2026-12-13T18:53:35"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:54:28",
+   "version": {
+    "id": "q000798",
+    "question": "I'm finishing a standalone non-thesis MS technical paper on an ECE topic. Who must approve it before I submit my graduation paperwork?",
+    "answer": "Three ECE Graduate Faculty members, and your advisor must be one of them. You need all three approvals before the MS graduation paperwork deadlines.",
+    "key_points": [
+     "The paper must be approved by three ECE Graduate Faculty members.",
+     "The student's advisor must be one of the three approvers."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "The student is responsible for\nincorporating feedback from the readers, revising the paper as needed, and securing the approval of all three\nreaders prior to the MS graduation paperwork deadlines.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Technical Paper Approval",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000798",
+     "answer": "Three ECE Graduate Faculty members must evaluate and approve the paper, and the student's advisor must be one of them. Because this paper is not tied to a course project, there is no course instructor serving as primary reader. You would need your advisor plus two other ECE graduate faculty readers. All three approvals must be secured before the MS graduation paperwork deadlines. You get two attempts to pass the evaluation.",
+     "pages": [
+      11,
+      13,
+      55
+     ],
+     "confidence": "medium",
+     "notes": "The handbook describes the process mainly for papers derived from course projects, where the instructor is the primary reader. For a standalone paper it does not say who the primary reader is, only that the advisor is one of the three. It does not define 'advisor' for non-thesis students. It also does not say whether Affiliate members count as 'ECE graduate faculty' for this purpose."
+    },
+    "fact_checker": {
+     "id": "q000798",
+     "my_answer": "Three ECE Graduate Faculty members, including your advisor, must approve the paper before the MS graduation paperwork deadlines.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor wording difference only: Sec. 3.1 (p.11) says 'at least three members' and Sec. 3.4 (p.13) says 'three ... including the student's advisor'. The answer's 'three' is consistent with both and is not wrong."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000798",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The word 'standalone' introduces a case the handbook does not cover. Section 3.4 and Appendix E describe papers that come from course projects, with the course instructor as primary reader. The handbook does not say who the primary reader is for a standalone paper, so the question is ambiguous about the approval path.",
+      "Answer key points are accurate to Section 3.4 (three ECE graduate faculty members, including the student's advisor). The item is still a simple lookup, so it adds modest value."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the word 'standalone' so the question reads: 'I'm finishing a non-thesis MS technical paper on an ECE topic. Who must approve it before I submit my graduation paperwork?' Keep the reference answer and key points as they are.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed 'standalone' from the question. The handbook does not describe a primary-reader path for a paper that isn't built on a course project, so the word made the question ambiguous. The answer and key points are unchanged; they match Section 3.4. I also dropped the non-schema 'found_pages' fields and re-checked both quotes as verbatim text on page 13.",
+   "at": "2026-12-13T18:54:42"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:54:57",
+   "version": {
+    "id": "q000798",
+    "question": "I'm finishing a non-thesis MS technical paper on an ECE topic. Who must approve it before I submit my graduation paperwork?",
+    "answer": "Three ECE Graduate Faculty members must approve it, and your advisor must be one of them. You need all three approvals before the MS graduation paperwork deadlines.",
+    "key_points": [
+     "The paper must be approved by three ECE Graduate Faculty members.",
+     "The student's advisor must be one of the three approvers."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "For the paper to be approved, it must be evaluated and approved by three ECE graduate faculty members, including the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 13,
+      "quote": "The student is responsible for incorporating feedback from the readers, revising the paper as needed, and securing the approval of all three readers prior to the MS graduation paperwork deadlines.",
+      "found_pages": [
+       13
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (MS without Thesis)"
+    ],
+    "topic": "Technical Paper Approval",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000798",
+     "answer": "Three ECE graduate faculty members must evaluate and approve the technical paper, one of whom is your advisor. Typically the course instructor (if the paper grew out of a course project) is the primary reader, and after that reader approves, you find two additional ECE graduate faculty members to review it. You must secure all three approvals before the MS graduation paperwork deadlines, and you get two opportunities to pass the evaluation.",
+     "pages": [
+      11,
+      13,
+      55
+     ],
+     "confidence": "high",
+     "notes": "Minor wording variation: Section 3.1 (p.11) says approval by 'at least three members of the ECE Graduate Faculty', while Section 3.4 (p.13) says 'three ECE graduate faculty members, including the student's advisor' and describes the course instructor as typically the primary reader. These are consistent in practice (three approvers), but the handbook does not say whether the 'advisor' and the primary reader (course instructor) are the same person. Also note the handbook has two sections numbered 3.4; this question concerns the 'MS without Thesis' one."
+    },
+    "fact_checker": {
+     "id": "q000798",
+     "my_answer": "Three ECE Graduate Faculty members, including your advisor, must evaluate and approve the technical paper, and you need all three approvals before the MS graduation paperwork deadlines (p. 13; p. 11 states it as 'at least three').",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor wording difference, not material: Section 3.1 (p. 11) says 'at least three members of the ECE Graduate Faculty', and Section 3.4 (p. 13) says 'three ECE graduate faculty members, including the student's advisor'. Three approvals meets both, so the reference answer is not wrong.",
+      "When the paper comes from a course project, Appendix E.2 (p. 55) and Section 3.4 (p. 13) make the course instructor the primary reader. The handbook does not say whether that person is the 'advisor'. The question does not mention a course project, so the answer stays correct for this asker."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000798",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Supported by Section 3.4: the technical paper must be approved by three ECE graduate faculty members, including the student's advisor, and approvals must be secured before the MS graduation paperwork deadlines.",
+      "The question says 'before I submit my graduation paperwork' while the handbook ties the requirement to the graduation paperwork deadlines. The answer's wording handles this correctly, so it is a minor phrasing point only.",
+      "Single-hop direct lookup that is somewhat basic, but it is a realistic advising question for a non-thesis student and needs the handbook to answer."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T18:54:57"
+  },
+  {
+   "event": "needs_human",
+   "why": "final auditor unsure: Decide whether the advisor-vs-course-instructor tension (p13 vs App. E.2) is acceptable. I would keep the item only if a key point is added: if the paper is based on a course project, the course instructor must be the primary reader (App. E.2). Otherwise I would discard it.",
+   "at": "2026-12-13T18:55:50"
+  },
+  {
+   "event": "final",
+   "why": "human review",
+   "at": "2026-12-13T18:58:29"
+  }
+ ],
+ "updated": "2026-12-13T18:58:29",
+ "reviews": {
+  "solver": {
+   "id": "q000798",
+   "answer": "Three ECE graduate faculty members must evaluate and approve the technical paper, one of whom is your advisor. Typically the course instructor (if the paper grew out of a course project) is the primary reader, and after that reader approves, you find two additional ECE graduate faculty members to review it. You must secure all three approvals before the MS graduation paperwork deadlines, and you get two opportunities to pass the evaluation.",
+   "pages": [
+    11,
+    13,
+    55
+   ],
+   "confidence": "high",
+   "notes": "Minor wording variation: Section 3.1 (p.11) says approval by 'at least three members of the ECE Graduate Faculty', while Section 3.4 (p.13) says 'three ECE graduate faculty members, including the student's advisor' and describes the course instructor as typically the primary reader. These are consistent in practice (three approvers), but the handbook does not say whether the 'advisor' and the primary reader (course instructor) are the same person. Also note the handbook has two sections numbered 3.4; this question concerns the 'MS without Thesis' one."
+  },
+  "fact_checker": {
+   "id": "q000798",
+   "my_answer": "Three ECE Graduate Faculty members, including your advisor, must evaluate and approve the technical paper, and you need all three approvals before the MS graduation paperwork deadlines (p. 13; p. 11 states it as 'at least three').",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor wording difference, not material: Section 3.1 (p. 11) says 'at least three members of the ECE Graduate Faculty', and Section 3.4 (p. 13) says 'three ECE graduate faculty members, including the student's advisor'. Three approvals meets both, so the reference answer is not wrong.",
+    "When the paper comes from a course project, Appendix E.2 (p. 55) and Section 3.4 (p. 13) make the course instructor the primary reader. The handbook does not say whether that person is the 'advisor'. The question does not mention a course project, so the answer stays correct for this asker."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000798",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Supported by Section 3.4: the technical paper must be approved by three ECE graduate faculty members, including the student's advisor, and approvals must be secured before the MS graduation paperwork deadlines.",
+    "The question says 'before I submit my graduation paperwork' while the handbook ties the requirement to the graduation paperwork deadlines. The answer's wording handles this correctly, so it is a minor phrasing point only.",
+    "Single-hop direct lookup that is somewhat basic, but it is a realistic advising question for a non-thesis student and needs the handbook to answer."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS non-thesis technical paper approval",
+  "theme": "Who must approve the MS technical paper before graduation paperwork.",
+  "tests": "Paper must be evaluated and approved by three ECE graduate faculty members, including the student's advisor, before MS graduation paperwork deadlines.",
+  "skill": "single fact lookup",
+  "text": "MS non-thesis technical paper approval. Who must approve the MS technical paper before graduation paperwork. Tests: Paper must be evaluated and approved by three ECE graduate faculty members, including the student's advisor, before MS graduation paperwork deadlines. Skill: single fact lookup."
+ },
+ "audit": {
+  "id": "q000798",
+  "my_answer": "Section 3.4 (p13) says three ECE graduate faculty members, including the student's advisor, must approve the paper, and all three approvals are needed before the MS graduation paperwork deadlines. Section 3.1 (p11) says 'at least three'. If the paper comes from a course project, Appendix E.2 (p55) says the course instructor must be the primary reader, and two more reviewers are added after that reader approves. Non-thesis students may have no formal advisor, and the handbook does not reconcile 'advisor' with 'course instructor as primary reader'.",
+  "pages": [
+   11,
+   13,
+   55
+  ],
+  "problems": [
+   "The reference states flatly that 'your advisor must be one of them'. It omits the E.2 rule that the course instructor must be the primary reader when the paper comes from a course project, which is the strategy the handbook recommends.",
+   "For non-thesis students, the handbook's 'advisor' and 'course instructor as primary reader' wording is in tension. The key point on the advisor therefore rests on an unreconciled passage.",
+   "Minor: Section 3.1 says 'at least three' members, while Section 3.4 says 'three'."
+  ],
+  "verdict": "unsure",
+  "for_reviewer": "Decide whether the advisor-vs-course-instructor tension (p13 vs App. E.2) is acceptable. I would keep the item only if a key point is added: if the paper is based on a course project, the course instructor must be the primary reader (App. E.2). Otherwise I would discard it."
+ },
+ "human": {
+  "decision": "approve",
+  "note": "",
+  "at": "2026-12-13T18:58:29"
+ }
+}

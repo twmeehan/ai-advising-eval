@@ -1,0 +1,226 @@
+{
+ "question": "As a Rutgers senior in the combined BS/MS program, I took an in-person, 400-level computer science lecture on operating systems with the N prefix and earned an S. I never used it toward my BS. I’m now in the MS phase and have completed nine Rutgers graduate credits with grades of B or better. Can I transfer that operating systems course toward my MS?",
+ "answer": "No. The N prefix means you took the course without credit, and an S does not meet the transfer requirement of a grade of B or higher.",
+ "key_points": [
+  "An N-prefix course earns no credit to transfer.",
+  "An S does not satisfy the minimum transfer grade of B."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 33,
+   "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+   "found_pages": [
+    33
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Only courses that are relevant to the ECE Graduate Program and\nhave grades of B or above will be considered for transfer",
+   "found_pages": [
+    26
+   ]
+  }
+ ],
+ "sections": [
+  "7",
+  "12.6"
+ ],
+ "topic": "Non-Credit BS/MS Transfer",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "BS/MS student in the MS phase",
+ "id": "q000724",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:19",
+ "source": {
+  "idea": {
+   "category": "BS/MS transfer of non-credit coursework",
+   "theme": "Assessing a relevant 400-level lecture a BS/MS student took with an N prefix and received an S in before finishing the BS.",
+   "tests": "BS/MS transfer eligibility depends on course level, relevance, and unused credit. An N-prefix course is taken without credit and receives an S or U, while transfer requires credit with a grade of B or higher.",
+   "bank_sim": 0.8202
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Assessing a relevant 400-level lecture a BS/MS student took with an N prefix and received an S in before finishing the B",
+   "at": "2026-12-13T18:46:19"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:47:44",
+   "version": {
+    "id": "q000724",
+    "question": "As a Rutgers senior in the combined BS/MS program, I took an in-person, 400-level computer science lecture on operating systems with the N prefix and earned an S. I never used it toward my BS. I’m now in the MS phase and have completed nine Rutgers graduate credits with grades of B or better. Can I transfer that operating systems course toward my MS?",
+    "answer": "No. The N prefix means you took the course without credit, and an S does not meet the transfer requirement of a grade of B or higher.",
+    "key_points": [
+     "An N-prefix course earns no credit to transfer.",
+     "An S does not satisfy the minimum transfer grade of B."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Only courses that are relevant to the ECE Graduate Program and\nhave grades of B or above will be considered for transfer",
+      "found_pages": [
+       26
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "12.6"
+    ],
+    "topic": "Non-Credit BS/MS Transfer",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "BS/MS student in the MS phase"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000724",
+     "answer": "Almost certainly no. Transfer requires a grade of B or above, and an N-prefix 'not for credit' course is graded only S or U and earns no credit. The course would otherwise look eligible (400-level, relevant, unused, lecture-based), and you meet the 9-credit prerequisite, but the S grade and non-credit status block it.",
+     "pages": [
+      26,
+      32,
+      33,
+      57
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never states outright that N-prefix courses cannot be transferred. This is inferred from the B-or-above grade rule (p.26) and the description of N courses as not for credit, graded S/U (pp.32–33). A not-for-credit course would also not show as unused credit in Degree Navigator. Confirm with the Graduate Director."
+    },
+    "fact_checker": {
+     "id": "q000724",
+     "my_answer": "No. Transfer requires a grade of B or above, and an N-prefix not-for-credit course graded S does not meet that requirement.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook never says outright that N-prefix courses cannot be transferred. The B-or-above rule on p.26 combined with S/U grading on pp.32-33 is enough to support 'No'. The other conditions in the question (400-level, unused, lecture-based, 9 graduate credits at B or better) are all met, so the grade is the deciding factor."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000724",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The 'nine graduate credits with B or better' detail is a distractor for the general transfer rule, and the BS/MS-specific rules are what decide the case. This is acceptable.",
+      "Answer is correct: Section 12.6 makes N-prefix courses not-for-credit with S/U grades, and Section 7 and Appendix F treat unused, credit-bearing courses as the transferable ones."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:47:44"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:48:43"
+  }
+ ],
+ "updated": "2026-12-13T18:48:43",
+ "reviews": {
+  "solver": {
+   "id": "q000724",
+   "answer": "Almost certainly no. Transfer requires a grade of B or above, and an N-prefix 'not for credit' course is graded only S or U and earns no credit. The course would otherwise look eligible (400-level, relevant, unused, lecture-based), and you meet the 9-credit prerequisite, but the S grade and non-credit status block it.",
+   "pages": [
+    26,
+    32,
+    33,
+    57
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never states outright that N-prefix courses cannot be transferred. This is inferred from the B-or-above grade rule (p.26) and the description of N courses as not for credit, graded S/U (pp.32–33). A not-for-credit course would also not show as unused credit in Degree Navigator. Confirm with the Graduate Director."
+  },
+  "fact_checker": {
+   "id": "q000724",
+   "my_answer": "No. Transfer requires a grade of B or above, and an N-prefix not-for-credit course graded S does not meet that requirement.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The handbook never says outright that N-prefix courses cannot be transferred. The B-or-above rule on p.26 combined with S/U grading on pp.32-33 is enough to support 'No'. The other conditions in the question (400-level, unused, lecture-based, 9 graduate credits at B or better) are all met, so the grade is the deciding factor."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000724",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "The 'nine graduate credits with B or better' detail is a distractor for the general transfer rule, and the BS/MS-specific rules are what decide the case. This is acceptable.",
+    "Answer is correct: Section 12.6 makes N-prefix courses not-for-credit with S/U grades, and Section 7 and Appendix F treat unused, credit-bearing courses as the transferable ones."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Transfer credit for combined BS/MS courses",
+  "theme": "Whether a not-for-credit (N prefix) undergraduate course graded S can be transferred toward the MS.",
+  "tests": "Courses taken with an N prefix are not for credit; such courses are graded S/U; transfer requires relevant courses with grade of B or above, so S does not qualify.",
+  "skill": "apply a rule to a case",
+  "text": "Transfer credit for combined BS/MS courses. Whether a not-for-credit (N prefix) undergraduate course graded S can be transferred toward the MS. Tests: Courses taken with an N prefix are not for credit; such courses are graded S/U; transfer requires relevant courses with grade of B or above, so S does not qualify. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000724",
+  "my_answer": "No. N-prefix registration is 'not for credit' and is graded S or U. Transfer requires a grade of B or above, and B- is not accepted, so an S does not qualify. This applies even though the 9-credit threshold is met and the course is a relevant, unused, 400-level lecture.",
+  "pages": [
+   26,
+   32,
+   33,
+   57
+  ],
+  "problems": [
+   "Minor: the N-prefix rule in 12.6 is stated for graduate students. It is used here for a course taken as an undergraduate, but the 'not for credit' meaning and the S-grade disqualification hold regardless."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

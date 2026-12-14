@@ -1,0 +1,296 @@
+{
+ "question": "Two students I advise are defending in the same week, one an MS thesis and the other a PhD dissertation. Which defense has a separately stated minimum lead time for its public announcement, and how long is it?",
+ "answer": "The PhD dissertation defense must be announced publicly at least one week in advance. The handbook sets no separate minimum announcement interval for the MS thesis defense. Its three-week requirement applies to scheduling, not announcement.",
+ "key_points": [
+  "The PhD dissertation defense requires at least one week's public notice.",
+  "No separate minimum announcement interval is stated for the MS thesis defense.",
+  "The MS thesis three-week requirement is for scheduling, not announcement."
+ ],
+ "evidence": [
+  {
+   "page": 24,
+   "quote": "Be announced publicly a minimum of one week prior to the event",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "MS Theis defense must be scheduled 3 weeks before the defense date by\nfollowing the “MS Thesis Defense” section in the “ECE Graduate Program Paperwork” document.",
+   "found_pages": [
+    12
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "The thesis\ndefense must be announced by the ECE Graduate Office and is open to the public.",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.3",
+  "4.4.2"
+ ],
+ "topic": "Defense announcement lead times",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "faculty advisor",
+ "id": "q000812",
+ "status": "rejected",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:55:49",
+ "source": {
+  "idea": {
+   "category": "Public announcement of thesis and dissertation defenses",
+   "theme": "A faculty advisor arranging an MS thesis defense and a PhD dissertation defense in the same week wants to identify which event has a separately stated minimum public announcement period.",
+   "tests": "The MS thesis defense requires an office announcement and public access. The PhD dissertation defense states a minimum interval for public announcement in addition to the advance scheduling requirement.",
+   "bank_sim": 0.7812
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A faculty advisor arranging an MS thesis defense and a PhD dissertation defense in the same week wants to identify which",
+   "at": "2026-12-13T18:55:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:57:07",
+   "version": {
+    "id": "q000812",
+    "question": "Two students I advise are defending in the same week, one an MS thesis and the other a PhD dissertation. We handled the scheduling three weeks ahead. Which defense has a separately stated minimum lead time for its public announcement, and how long is it?",
+    "answer": "The PhD dissertation defense must be announced publicly at least one week in advance. The MS thesis defense must be announced by the ECE Graduate Office and be open to the public, with no separate minimum announcement interval specified.",
+    "key_points": [
+     "The PhD dissertation defense requires at least one week’s public notice.",
+     "The ECE Graduate Office must announce the MS thesis defense.",
+     "The MS thesis defense is open to the public.",
+     "No separate minimum public announcement interval is specified for the MS thesis defense."
+    ],
+    "evidence": [
+     {
+      "page": 12,
+      "quote": "MS Theis defense must be scheduled 3 weeks before the defense date by\nfollowing the “MS Thesis Defense” section in the “ECE Graduate Program Paperwork” document.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "The thesis\ndefense must be announced by the ECE Graduate Office and is open to the public.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "To schedule the dissertation defense, the student must complete the “PhD Dissertation Defense\nScheduling Application” form available on the ECE Graduate Forms and Information page and send it to\nthe Graduate Program Office at least three weeks in advance of the dissertation defense date.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "Be announced publicly a minimum of one week prior to the event",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "4.4.2"
+    ],
+    "topic": "Defense announcement lead times",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000812",
+     "answer": "The PhD dissertation defense. It must be announced publicly at least one week before the event. The MS thesis defense is announced by the ECE Graduate Office and is open to the public, but the handbook gives no minimum announcement lead time for it. Its separately stated lead time is the 3-week scheduling and draft deadline.",
+     "pages": [
+      12,
+      24
+     ],
+     "confidence": "high",
+     "notes": "Both defenses share the 3-week scheduling and draft requirements. Only the PhD defense states a separate public-announcement minimum."
+    },
+    "fact_checker": {
+     "id": "q000812",
+     "my_answer": "Only the PhD dissertation defense has a stated minimum announcement lead time: it must be announced publicly at least one week before the event (p. 24). The MS thesis defense must be announced by the ECE Graduate Office and be open to the public, but no announcement interval is given (p. 12).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000812",
+     "scores": {
+      "clarity": 3,
+      "realism": 3,
+      "value": 3
+     },
+     "issues": [
+      "'We handled the scheduling three weeks ahead' is a distractor that invites confusion with the three-week scheduling lead time for MS thesis defenses.",
+      "The answer does not mention that the MS thesis defense has a three-week scheduling requirement, which is separate from announcement, so a reader could mistake it for an announcement interval.",
+      "Key points 2 and 3 (announced by the ECE Graduate Office; open to the public) go beyond the question, which asks only about minimum announcement lead time.",
+      "The question is answerable and the PhD one-week rule is correct."
+     ],
+     "verdict": "revise",
+     "fix": "Delete 'We handled the scheduling three weeks ahead.' Make the answer: 'The PhD dissertation defense must be announced publicly at least one week in advance. The handbook sets no separate minimum announcement interval for the MS thesis defense; its three-week requirement applies to scheduling, not announcement.' Reduce key points to: (1) the PhD dissertation defense requires at least one week's public notice; (2) no separate minimum announcement interval is stated for the MS thesis defense; (3) the MS thesis three-week requirement is for scheduling, not announcement.",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the distracting 'We handled the scheduling three weeks ahead' sentence. Rewrote the answer to state that the MS thesis three-week requirement applies to scheduling, not announcement. Cut the key points down to the three the reviewer specified. Removed the PhD scheduling-form evidence because the answer no longer relies on it.",
+   "at": "2026-12-13T18:57:29"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: reject",
+   "at": "2026-12-13T18:57:54",
+   "version": {
+    "id": "q000812",
+    "question": "Two students I advise are defending in the same week, one an MS thesis and the other a PhD dissertation. Which defense has a separately stated minimum lead time for its public announcement, and how long is it?",
+    "answer": "The PhD dissertation defense must be announced publicly at least one week in advance. The handbook sets no separate minimum announcement interval for the MS thesis defense. Its three-week requirement applies to scheduling, not announcement.",
+    "key_points": [
+     "The PhD dissertation defense requires at least one week's public notice.",
+     "No separate minimum announcement interval is stated for the MS thesis defense.",
+     "The MS thesis three-week requirement is for scheduling, not announcement."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "Be announced publicly a minimum of one week prior to the event",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "MS Theis defense must be scheduled 3 weeks before the defense date by\nfollowing the “MS Thesis Defense” section in the “ECE Graduate Program Paperwork” document.",
+      "found_pages": [
+       12
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "The thesis\ndefense must be announced by the ECE Graduate Office and is open to the public.",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.3",
+     "4.4.2"
+    ],
+    "topic": "Defense announcement lead times",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000812",
+     "answer": "The PhD dissertation defense. It must be announced publicly at least one week before the event. For the MS thesis defense, the handbook states that the ECE Graduate Office announces it and that it is open to the public. It gives no separate minimum lead time for that announcement. The 3-week figures for the MS thesis (scheduling the defense and submitting the final draft) are scheduling and draft deadlines, not announcement lead times. The PhD defense also has 3-week requirements for scheduling and for submitting the dissertation.",
+     "pages": [
+      12,
+      24
+     ],
+     "confidence": "high",
+     "notes": "The only possible confusion is mistaking the MS 3-week scheduling/draft deadline for an announcement lead time. The handbook states no announcement lead time for the MS thesis defense."
+    },
+    "fact_checker": {
+     "id": "q000812",
+     "my_answer": "Only the PhD dissertation defense has a stated minimum announcement lead time, which is one week (p.24); the MS thesis defense must be announced by the ECE Graduate Office and be public, but no lead time is given (p.12).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Minor imprecision: the MS thesis has two three-week requirements, one for scheduling and one for providing the final draft (p.12). Neither is an announcement requirement, so 'Its three-week requirement applies to scheduling' is incomplete but not misleading."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000812",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 2
+     },
+     "issues": [
+      "Essentially a single-fact lookup of a notice period, which is closer to a reading-comprehension check than to a useful advising question.",
+      "The 'two students defending in the same week' framing adds nothing to the answer.",
+      "The third key point (the three-week requirement is for scheduling) goes beyond what the question asks.",
+      "The handbook's MS thesis scheduling rule (three weeks before the defense) could confuse a reader who is trying to answer about announcement timing."
+     ],
+     "verdict": "reject",
+     "fix": "",
+     "question_type": "direct",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "quality reviewer: [\"Essentially a single-fact lookup of a notice period, which is closer to a reading-comprehension check than to a useful advising question.\", \"The 'two students defending in the same week' framing adds nothing to the answer.\", \"The third key point (the three-week requirement is for scheduling) goes beyond what the question asks.\", \"The handbook's MS thesis scheduling rule (three weeks before the d",
+   "at": "2026-12-13T18:57:54"
+  }
+ ],
+ "updated": "2026-12-13T18:57:54",
+ "reviews": {
+  "solver": {
+   "id": "q000812",
+   "answer": "The PhD dissertation defense. It must be announced publicly at least one week before the event. For the MS thesis defense, the handbook states that the ECE Graduate Office announces it and that it is open to the public. It gives no separate minimum lead time for that announcement. The 3-week figures for the MS thesis (scheduling the defense and submitting the final draft) are scheduling and draft deadlines, not announcement lead times. The PhD defense also has 3-week requirements for scheduling and for submitting the dissertation.",
+   "pages": [
+    12,
+    24
+   ],
+   "confidence": "high",
+   "notes": "The only possible confusion is mistaking the MS 3-week scheduling/draft deadline for an announcement lead time. The handbook states no announcement lead time for the MS thesis defense."
+  },
+  "fact_checker": {
+   "id": "q000812",
+   "my_answer": "Only the PhD dissertation defense has a stated minimum announcement lead time, which is one week (p.24); the MS thesis defense must be announced by the ECE Graduate Office and be public, but no lead time is given (p.12).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "Minor imprecision: the MS thesis has two three-week requirements, one for scheduling and one for providing the final draft (p.12). Neither is an announcement requirement, so 'Its three-week requirement applies to scheduling' is incomplete but not misleading."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000812",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 2
+   },
+   "issues": [
+    "Essentially a single-fact lookup of a notice period, which is closer to a reading-comprehension check than to a useful advising question.",
+    "The 'two students defending in the same week' framing adds nothing to the answer.",
+    "The third key point (the three-week requirement is for scheduling) goes beyond what the question asks.",
+    "The handbook's MS thesis scheduling rule (three weeks before the defense) could confuse a reader who is trying to answer about announcement timing."
+   ],
+   "verdict": "reject",
+   "fix": "",
+   "question_type": "direct",
+   "difficulty": "easy"
+  }
+ }
+}

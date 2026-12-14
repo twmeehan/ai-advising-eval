@@ -1,0 +1,223 @@
+{
+ "question": "I’m a full-time Software Engineering MS student planning to graduate next term. I’ve already earned my 30 degree credits and met the ECE residency minimum. My undergrad transcript shows Programming Methodology I, but I’ve never taken Programming Methodology II. If I make that my only course next term, can I use the final-term exception to the nine-credit load?",
+ "answer": "No. The final-term exception requires you to have met all course requirements. You still owe 332:351 Programming Methodology II even though it does not contribute to ECE residency.",
+ "key_points": [
+  "The final-term exception requires all course requirements to have been met.",
+  "332:351 remains a required course for this student despite completion of the degree credits and residency minimum.",
+  "The student cannot use the final-term exception."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "• Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "these remedial courses\ndo not contribute to the ECE residency requirement.",
+   "found_pages": [
+    40
+   ]
+  }
+ ],
+ "sections": [
+  "8.3",
+  "Appendix B.6"
+ ],
+ "topic": "Remedial coursework and enrollment",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "full-time Software Engineering MS student",
+ "id": "q000697",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:09",
+ "source": {
+  "idea": {
+   "category": "Software Engineering remedial coursework and final-term status",
+   "theme": "Checking the final-term full-time-load exception for a Software Engineering MS student who has earned all degree credits but still owes a required Programming Methodology course.",
+   "tests": "Missing Programming Methodology courses must be completed even though they do not contribute to ECE residency. The final-term exception applies once all course requirements have been met.",
+   "bank_sim": 0.7476
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Checking the final-term full-time-load exception for a Software Engineering MS student who has earned all degree credits",
+   "at": "2026-12-13T18:46:09"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:47:37",
+   "version": {
+    "id": "q000697",
+    "question": "I’m a full-time Software Engineering MS student planning to graduate next term. I’ve already earned my 30 degree credits and met the ECE residency minimum. My undergrad transcript shows Programming Methodology I, but I’ve never taken Programming Methodology II. If I make that my only course next term, can I use the final-term exception to the nine-credit load?",
+    "answer": "No. The final-term exception requires you to have met all course requirements. You still owe 332:351 Programming Methodology II even though it does not contribute to ECE residency.",
+    "key_points": [
+     "The final-term exception requires all course requirements to have been met.",
+     "332:351 remains a required course for this student despite completion of the degree credits and residency minimum.",
+     "The student cannot use the final-term exception."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "• Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "these remedial courses\ndo not contribute to the ECE residency requirement.",
+      "found_pages": [
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "8.3",
+     "Appendix B.6"
+    ],
+    "topic": "Remedial coursework and enrollment",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "full-time Software Engineering MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000697",
+     "answer": "Probably not. The final-term exception to the 9-credit load applies only to a student who has met all course requirements for the degree (p.29). Software Engineering requires you to complete Programming Methodology II (332:351) if your transcript lacks it, and you need the graduate director's approval to enroll (p.40). So that requirement is still unmet. Confirm with the Graduate Director before relying on the exception. Otherwise you would need a 9-credit load to keep full-time status.",
+     "pages": [
+      28,
+      29,
+      40
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is ambiguous on whether a remedial prerequisite counts as a 'course requirement' for the exception. The remedial courses do not count toward ECE residency, and the handbook does not say whether they count toward the 30 credits. Undergraduate remedial courses do count toward the 9-credit full-time load (p.28). If you are an international student, a reduced load also needs an RCL approval (p.29, 60).",
+     "pages_note": ""
+    },
+    "fact_checker": {
+     "id": "q000697",
+     "my_answer": "No: the final-term exception requires all course requirements to be met (p.29), and Software Engineering requires 332:351 for anyone whose transcript lacks it (p.40), so that requirement is still unmet.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver hedged on whether a remedial course counts as a 'course requirement'. Appendix B.6 presents it inside the specialization's 'course requirements' and says 'they must be completed', so 'No' is well supported."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000697",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Correct per Section 8.3 (final-term exception requires all course requirements met) and Section 3.5/B.6 (332:351 must be completed if missing from transcript; remedial courses do not count toward residency). The question states the trap clearly, which is acceptable for a scenario."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:47:37"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:48:03"
+  }
+ ],
+ "updated": "2026-12-13T18:48:03",
+ "reviews": {
+  "solver": {
+   "id": "q000697",
+   "answer": "Probably not. The final-term exception to the 9-credit load applies only to a student who has met all course requirements for the degree (p.29). Software Engineering requires you to complete Programming Methodology II (332:351) if your transcript lacks it, and you need the graduate director's approval to enroll (p.40). So that requirement is still unmet. Confirm with the Graduate Director before relying on the exception. Otherwise you would need a 9-credit load to keep full-time status.",
+   "pages": [
+    28,
+    29,
+    40
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is ambiguous on whether a remedial prerequisite counts as a 'course requirement' for the exception. The remedial courses do not count toward ECE residency, and the handbook does not say whether they count toward the 30 credits. Undergraduate remedial courses do count toward the 9-credit full-time load (p.28). If you are an international student, a reduced load also needs an RCL approval (p.29, 60).",
+   "pages_note": ""
+  },
+  "fact_checker": {
+   "id": "q000697",
+   "my_answer": "No: the final-term exception requires all course requirements to be met (p.29), and Software Engineering requires 332:351 for anyone whose transcript lacks it (p.40), so that requirement is still unmet.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver hedged on whether a remedial course counts as a 'course requirement'. Appendix B.6 presents it inside the specialization's 'course requirements' and says 'they must be completed', so 'No' is well supported."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000697",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Correct per Section 8.3 (final-term exception requires all course requirements met) and Section 3.5/B.6 (332:351 must be completed if missing from transcript; remedial courses do not count toward residency). The question states the trap clearly, which is acceptable for a scenario."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Reduced course load final-term exception",
+  "theme": "Whether a student with outstanding remedial prerequisite coursework can use the final-term exception to the nine-credit minimum load.",
+  "tests": "Students in their final term who have met all course requirements may register for fewer than 9 credits. Missing undergraduate prerequisites such as 332:351 Programming Methodology II must be completed, and these remedial courses do not count toward ECE residency, but they remain course requirements.",
+  "skill": "combine two rules to apply to a case",
+  "text": "Reduced course load final-term exception. Whether a student with outstanding remedial prerequisite coursework can use the final-term exception to the nine-credit minimum load. Tests: Students in their final term who have met all course requirements may register for fewer than 9 credits. Missing undergraduate prerequisites such as 332:351 Programming Methodology II must be completed, and these remedial courses do not count toward ECE residency, but they remain course requirements. Skill: combine two rules to apply to a case."
+ },
+ "audit": {
+  "id": "q000697",
+  "my_answer": "No. The final-term exception applies only to students who have met all course requirements for their degree (p.29). Software Engineering MS students whose undergraduate transcripts lack 332:351 must complete it (p.40). Earning 30 credits and meeting the residency minimum does not remove that requirement; the remedial courses simply don't count toward residency. Because the requirement is still outstanding, the exception doesn't apply.",
+  "pages": [
+   29,
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "question": "I’m a domestic MS student enrolled part-time. A professor has a part-time GA opening on a grant and pointed me to the part-time registration code. Can I hold that appointment while staying a part-time student? If I switch to full-time enrollment and get the official letter for the same part-time appointment, which code and prefix do I use?",
+ "answer": "No. Graduate Assistantships are available to full-time graduate students. If you enroll full-time and receive the official letter for a part-time GA appointment, register for 16:332:867 with the “E” credit prefix.",
+ "key_points": [
+  "GA eligibility requires full-time graduate student status.",
+  "With an official part-time GA appointment, register for 16:332:867.",
+  "Assistantship registration uses the E credit prefix."
+ ],
+ "evidence": [
+  {
+   "page": 30,
+   "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students",
+   "found_pages": [
+    30
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+   "found_pages": [
+    32
+   ]
+  }
+ ],
+ "sections": [
+  "10",
+  "12.3"
+ ],
+ "topic": "GA enrollment eligibility",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "part-time MS student",
+ "id": "q000773",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:26",
+ "source": {
+  "idea": {
+   "category": "GA appointment versus enrollment status",
+   "theme": "Distinguishing whether a part-time graduate student can accept a part-time GA appointment from how a full-time student registers for that same appointment.",
+   "tests": "Graduate Assistantships are available to full-time graduate students. The registration policy provides a separate appointment code for part-time GAs.",
+   "bank_sim": 0.8133
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Distinguishing whether a part-time graduate student can accept a part-time GA appointment from how a full-time student r",
+   "at": "2026-12-13T18:51:26"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:53:42",
+   "version": {
+    "id": "q000773",
+    "question": "I’m a domestic MS student enrolled part-time. A professor has a part-time GA opening on a grant and pointed me to the part-time registration code. Can I hold that appointment while staying a part-time student? If I switch to full-time enrollment and get the official letter for the same part-time appointment, which code and prefix do I use?",
+    "answer": "No. Graduate Assistantships are available to full-time graduate students. If you enroll full-time and receive the official letter for a part-time GA appointment, register for 16:332:867 with the “E” credit prefix.",
+    "key_points": [
+     "GA eligibility requires full-time graduate student status.",
+     "With an official part-time GA appointment, register for 16:332:867.",
+     "Assistantship registration uses the E credit prefix."
+    ],
+    "evidence": [
+     {
+      "page": 30,
+      "quote": "Graduate Assistantships (GAs): Like TAs, GAs are also available to full-time graduate students",
+      "found_pages": [
+       30
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Students holding TA or GA positions must register for their assistantship appointments using the “E” credit\nprefix.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Graduate Assistants (GAs): 16:332:866 (full time) and 16:332:867 (part time).",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "Those without an official TA or GA appointment letter should refrain from registering for these courses.",
+      "found_pages": [
+       32
+      ]
+     }
+    ],
+    "sections": [
+     "10",
+     "12.3"
+    ],
+    "topic": "GA enrollment eligibility",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "part-time MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000773",
+     "answer": "Per the handbook, no: GA positions are described as available to full-time graduate students. The handbook also says students without an official appointment letter should not register for the GA codes, so you should not register for the part-time code while you remain part-time. If you switch to full-time and have the official letter for a part-time GA appointment, register under 16:332:867 (GA part-time) with the 'E' credit prefix.",
+     "pages": [
+      7,
+      28,
+      30,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly bar part-time students from GA appointments beyond saying GAs are 'available to full-time graduate students'. The 6-credit-per-term rule is stated only for full-time TA/GA positions, so the credit count for a part-time appointment is unspecified. GA registration codes count toward the 9-credit full-time load."
+    },
+    "fact_checker": {
+     "id": "q000773",
+     "my_answer": "No. The handbook describes GAs as available to full-time graduate students. If you enroll full-time and have the official letter for a part-time GA appointment, register for 16:332:867 with the 'E' credit prefix.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The 'No' rests on reading 'GAs are also available to full-time graduate students' (p.30) as an eligibility limit. That is the natural reading and the blind solver reached it independently. The 867 code is for a part-time appointment, not a part-time student (p.32), so the two do not conflict."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000773",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The second half is a slightly contrived hypothetical (switching to full-time and receiving the same part-time appointment). It is still a closely related part and is answerable from the handbook."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:53:42"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:15"
+  }
+ ],
+ "updated": "2026-12-13T18:55:15",
+ "reviews": {
+  "solver": {
+   "id": "q000773",
+   "answer": "Per the handbook, no: GA positions are described as available to full-time graduate students. The handbook also says students without an official appointment letter should not register for the GA codes, so you should not register for the part-time code while you remain part-time. If you switch to full-time and have the official letter for a part-time GA appointment, register under 16:332:867 (GA part-time) with the 'E' credit prefix.",
+   "pages": [
+    7,
+    28,
+    30,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not explicitly bar part-time students from GA appointments beyond saying GAs are 'available to full-time graduate students'. The 6-credit-per-term rule is stated only for full-time TA/GA positions, so the credit count for a part-time appointment is unspecified. GA registration codes count toward the 9-credit full-time load."
+  },
+  "fact_checker": {
+   "id": "q000773",
+   "my_answer": "No. The handbook describes GAs as available to full-time graduate students. If you enroll full-time and have the official letter for a part-time GA appointment, register for 16:332:867 with the 'E' credit prefix.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The 'No' rests on reading 'GAs are also available to full-time graduate students' (p.30) as an eligibility limit. That is the natural reading and the blind solver reached it independently. The 867 code is for a part-time appointment, not a part-time student (p.32), so the two do not conflict."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000773",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The second half is a slightly contrived hypothetical (switching to full-time and receiving the same part-time appointment). It is still a closely related part and is answerable from the handbook."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Graduate assistantship eligibility and registration",
+  "theme": "Whether a part-time student can hold a GA appointment, and which registration code and prefix apply for a part-time GA appointment.",
+  "tests": "GAs are available to full-time graduate students. Part-time GA appointments register under 16:332:867 (full-time is 16:332:866). Assistantship registration uses the 'E' credit prefix, and only with an official appointment letter.",
+  "skill": "apply a rule to a case",
+  "text": "Graduate assistantship eligibility and registration. Whether a part-time student can hold a GA appointment, and which registration code and prefix apply for a part-time GA appointment. Tests: GAs are available to full-time graduate students. Part-time GA appointments register under 16:332:867 (full-time is 16:332:866). Assistantship registration uses the 'E' credit prefix, and only with an official appointment letter. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000773",
+  "my_answer": "No. GAs are described as available to full-time graduate students (p.30). As a full-time student with an official letter for a part-time GA appointment, register for 16:332:867 using the 'E' credit prefix (p.32).",
+  "pages": [
+   30,
+   32
+  ],
+  "problems": [
+   "The handbook says GAs are 'available to full-time graduate students' rather than 'only'. However, that is the only eligibility statement, and the natural reading is restrictive. 'Part time' in 867 refers to the appointment, not student status, so the answer handles this correctly."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

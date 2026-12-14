@@ -1,0 +1,238 @@
+{
+ "question": "My MS grades just posted. I got a U in a course I took with the N prefix and my first F in a course I took for credit. My cumulative GPA is still 3.3. For the failing-grade rules, am I at the one-F probation trigger or the two-F dismissal review trigger?",
+ "answer": "You are at the one-F trigger, so academic probation is automatic. The N-prefix U is an unsatisfactory grade for a course taken for zero credit, so your F count remains one. The two-F trigger for committee review for possible dismissal has yet to be reached.",
+ "key_points": [
+  "One F automatically triggers probation.",
+  "A U in an N-prefix course does not count as an F.",
+  "The two-F trigger for committee review for possible dismissal is not met."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Earning 1 F in any course.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:\n• Accumulating 2 F grades in courses.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 33,
+   "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+   "found_pages": [
+    33
+   ]
+  }
+ ],
+ "sections": [
+  "8.4",
+  "12.6"
+ ],
+ "topic": "Unsatisfactory and failing grades",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "MS student",
+ "id": "q000817",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:55:53",
+ "source": {
+  "idea": {
+   "category": "Not-for-credit grading and failing-grade probation",
+   "theme": "An MS student receives a U in an N-prefix course and an F in a credit-bearing course and wants to know how the two outcomes figure into the failing-grade triggers.",
+   "tests": "N-prefix courses use S or U grades. One F triggers academic probation, and two F grades trigger committee review for possible dismissal.",
+   "bank_sim": 0.7943
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student receives a U in an N-prefix course and an F in a credit-bearing course and wants to know how the two outco",
+   "at": "2026-12-13T18:55:53"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:57:00",
+   "version": {
+    "id": "q000817",
+    "question": "My MS grades just posted. I got a U in a course I took with the N prefix and my first F in a course I took for credit. My cumulative GPA is still 3.3. For the failing-grade rules, am I at the one-F probation trigger or the two-F dismissal review trigger?",
+    "answer": "You are at the one-F trigger, so academic probation is automatic. The N-prefix U is an unsatisfactory grade for a course taken for zero credit, so your F count remains one. The two-F trigger for committee review for possible dismissal has yet to be reached.",
+    "key_points": [
+     "One F automatically triggers probation.",
+     "A U in an N-prefix course does not count as an F.",
+     "The two-F trigger for committee review for possible dismissal is not met."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Earning 1 F in any course.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Situations Requiring a Committee Review for Possible Dismissal: Certain scenarios necessitate the\nconvening of the Academic Standing Committee to determine the student’s continuation in the ECE\ngraduate program:\n• Accumulating 2 F grades in courses.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "12.6"
+    ],
+    "topic": "Unsatisfactory and failing grades",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000817",
+     "answer": "You are at the one-F probation trigger. Earning 1 F in a course automatically triggers academic probation. The two-F committee review needs 2 F grades, and you have one. The U came from a not-for-credit (N-prefix) course, where grades are S or U rather than letter grades, so it is not an F. Your 3.3 GPA is above the MS minimum of 3.0, so GPA is not a separate trigger.",
+     "pages": [
+      29,
+      32,
+      33,
+      27
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say whether a U in a not-for-credit course has any academic-standing consequence. I treated it as not counting as an F. If you are actually a PhD student, the 3.5 GPA threshold would apply instead."
+    },
+    "fact_checker": {
+     "id": "q000817",
+     "my_answer": "The one-F automatic probation trigger: the S/U-graded N-prefix course yields a U, not an F, so the F count is one and the two-F dismissal-review trigger is not reached.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000817",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The answer assumes a U in an N-prefix course is not an F. This is a reasonable reading because N-prefix courses are graded only S or U, but the handbook does not say it outright.",
+      "The question offers a binary choice (probation trigger or dismissal trigger), which mildly hints at the structure of the answer. This is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:57:00"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:57:45"
+  }
+ ],
+ "updated": "2026-12-13T18:57:45",
+ "reviews": {
+  "solver": {
+   "id": "q000817",
+   "answer": "You are at the one-F probation trigger. Earning 1 F in a course automatically triggers academic probation. The two-F committee review needs 2 F grades, and you have one. The U came from a not-for-credit (N-prefix) course, where grades are S or U rather than letter grades, so it is not an F. Your 3.3 GPA is above the MS minimum of 3.0, so GPA is not a separate trigger.",
+   "pages": [
+    29,
+    32,
+    33,
+    27
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say whether a U in a not-for-credit course has any academic-standing consequence. I treated it as not counting as an F. If you are actually a PhD student, the 3.5 GPA threshold would apply instead."
+  },
+  "fact_checker": {
+   "id": "q000817",
+   "my_answer": "The one-F automatic probation trigger: the S/U-graded N-prefix course yields a U, not an F, so the F count is one and the two-F dismissal-review trigger is not reached.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000817",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 4
+   },
+   "issues": [
+    "The answer assumes a U in an N-prefix course is not an F. This is a reasonable reading because N-prefix courses are graded only S or U, but the handbook does not say it outright.",
+    "The question offers a binary choice (probation trigger or dismissal trigger), which mildly hints at the structure of the answer. This is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "MS academic standing: F grades and probation/dismissal",
+  "theme": "Whether a U in an N-prefix course plus one F reaches the probation or dismissal-review trigger.",
+  "tests": "One F in any course triggers academic probation. Two F grades trigger committee review for possible dismissal. N-prefix courses are not for credit and graded S/U, so a U is not an F.",
+  "skill": "apply a rule to a case",
+  "text": "MS academic standing: F grades and probation/dismissal. Whether a U in an N-prefix course plus one F reaches the probation or dismissal-review trigger. Tests: One F in any course triggers academic probation. Two F grades trigger committee review for possible dismissal. N-prefix courses are not for credit and graded S/U, so a U is not an F. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000817",
+  "my_answer": "The one-F trigger: earning 1 F in any course automatically triggers probation. A U is an S/U grade for a not-for-credit N-prefix course, not an F, so the F count is one. The two-F committee-review trigger is not reached. GPA 3.3 does not trigger the GPA rule.",
+  "pages": [
+   29,
+   32,
+   33
+  ],
+  "problems": [
+   "The handbook does not explicitly say a U is not an F; the item relies on the literal grade distinction, which is the natural reading."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

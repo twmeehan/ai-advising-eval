@@ -1,0 +1,230 @@
+{
+ "question": "I'm checking my PhD graduation plan. I have 36 graduate coursework credits, 36 dissertation research credits in 16:332:701 and 16:332:702, a 3.50 GPA, and three completed semesters of 16:332:699. How many more colloquium semesters and credit hours do I need to meet the credit, GPA, and colloquium requirements?",
+ "answer": "You need one more semester of 16:332:699 and zero additional credit hours for these requirements. The PhD requires four completed semesters of the zero-credit colloquium, and your 72-credit distribution and 3.50 GPA already meet the stated thresholds.",
+ "key_points": [
+  "One more semester of 16:332:699 is required to reach four.",
+  "Zero additional credit hours are needed because the credit distribution and GPA meet the thresholds and colloquium carries zero credits."
+ ],
+ "evidence": [
+  {
+   "page": 19,
+   "quote": "Colloquium (0 credit): PhD students must complete four (4) semesters of 16:332:699—Colloquium\nin Electrical and Computer Engineering.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Credit Requirements: Students pursuing a PhD degree must accumulate a minimum of 72 credits and\nuphold a GPA of 3.5 or higher.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+   "found_pages": [
+    19
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "The remainder of 12 credits can be derived from additional graduate coursework or further\ndissertation research.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1"
+ ],
+ "topic": "PhD graduation colloquium audit",
+ "question_type": "numeric",
+ "difficulty": "easy",
+ "persona": "PhD student nearing graduation",
+ "id": "q000749",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:21",
+ "source": {
+  "idea": {
+   "category": "PhD degree credits and colloquium",
+   "theme": "Auditing a PhD graduation plan that meets the 72-credit distribution and GPA minimum but includes only three completed colloquium semesters.",
+   "tests": "The four semesters of formally enrolled, zero-credit ECE colloquium are a degree requirement in addition to the coursework, research credit, and GPA requirements.",
+   "bank_sim": 0.7865
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Auditing a PhD graduation plan that meets the 72-credit distribution and GPA minimum but includes only three completed c",
+   "at": "2026-12-13T18:51:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:52:38",
+   "version": {
+    "id": "q000749",
+    "question": "I'm checking my PhD graduation plan. I have 36 graduate coursework credits, 36 dissertation research credits in 16:332:701 and 16:332:702, a 3.50 GPA, and three completed semesters of 16:332:699. How many more colloquium semesters and credit hours do I need to meet the credit, GPA, and colloquium requirements?",
+    "answer": "You need one more semester of 16:332:699 and zero additional credit hours for these requirements. The PhD requires four completed semesters of the zero-credit colloquium, and your 72-credit distribution and 3.50 GPA already meet the stated thresholds.",
+    "key_points": [
+     "One more semester of 16:332:699 is required to reach four.",
+     "Zero additional credit hours are needed because the credit distribution and GPA meet the thresholds and colloquium carries zero credits."
+    ],
+    "evidence": [
+     {
+      "page": 19,
+      "quote": "Colloquium (0 credit): PhD students must complete four (4) semesters of 16:332:699—Colloquium\nin Electrical and Computer Engineering.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Credit Requirements: Students pursuing a PhD degree must accumulate a minimum of 72 credits and\nuphold a GPA of 3.5 or higher.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "This total should encompass at least 36 credits from graduate coursework\nand another 24 credits dedicated to dissertation research, identified by course codes 16:332:701 and\n16:332:702.",
+      "found_pages": [
+       19
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "The remainder of 12 credits can be derived from additional graduate coursework or further\ndissertation research.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1"
+    ],
+    "topic": "PhD graduation colloquium audit",
+    "question_type": "numeric",
+    "difficulty": "easy",
+    "persona": "PhD student nearing graduation"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000749",
+     "answer": "You need 1 more colloquium semester (4 required, 3 done) and no more credits. You meet the 72-credit minimum (36 coursework + 36 research, at least 24 research is satisfied). A 3.50 GPA meets the 'at least 3.5' requirement exactly. 16:332:699 is 0 credit.",
+     "pages": [
+      18,
+      19,
+      27
+     ],
+     "confidence": "high",
+     "notes": "A 3.50 GPA has no margin, and dropping below 3.5 triggers probation. The 36 coursework credits should include the five qualifying-exam courses. Post-qualifying PhD students must also register for at least 1 research credit each semester until the degree is complete (p.32), which is a registration rule rather than a credit shortfall."
+    },
+    "fact_checker": {
+     "id": "q000749",
+     "my_answer": "One more semester of 16:332:699 and no additional credits: 36 coursework plus 36 research credits equals 72, which meets the minimum of 36 coursework and 24 research, and a 3.50 GPA meets the 3.5 floor.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000749",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Mostly arithmetic on stated thresholds, so it has limited advising value.",
+      "It does not mention whether the mandatory qualifying-exam coursework (five courses, 3.75 GPA on four, B+ in a math elective) is complete. The answer quietly treats only the credit, GPA, and colloquium rules as the scope, which is acceptable because the question says 'these requirements'."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:52:38"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:54:21"
+  }
+ ],
+ "updated": "2026-12-13T18:54:21",
+ "reviews": {
+  "solver": {
+   "id": "q000749",
+   "answer": "You need 1 more colloquium semester (4 required, 3 done) and no more credits. You meet the 72-credit minimum (36 coursework + 36 research, at least 24 research is satisfied). A 3.50 GPA meets the 'at least 3.5' requirement exactly. 16:332:699 is 0 credit.",
+   "pages": [
+    18,
+    19,
+    27
+   ],
+   "confidence": "high",
+   "notes": "A 3.50 GPA has no margin, and dropping below 3.5 triggers probation. The 36 coursework credits should include the five qualifying-exam courses. Post-qualifying PhD students must also register for at least 1 research credit each semester until the degree is complete (p.32), which is a registration rule rather than a credit shortfall."
+  },
+  "fact_checker": {
+   "id": "q000749",
+   "my_answer": "One more semester of 16:332:699 and no additional credits: 36 coursework plus 36 research credits equals 72, which meets the minimum of 36 coursework and 24 research, and a 3.50 GPA meets the 3.5 floor.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000749",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Mostly arithmetic on stated thresholds, so it has limited advising value.",
+    "It does not mention whether the mandatory qualifying-exam coursework (five courses, 3.75 GPA on four, B+ in a math elective) is complete. The answer quietly treats only the credit, GPA, and colloquium rules as the scope, which is acceptable because the question says 'these requirements'."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD degree requirements (credits, GPA, colloquium)",
+  "theme": "Determining remaining colloquium semesters and credits needed to meet PhD graduation requirements.",
+  "tests": "PhD requires minimum 72 credits with at least 36 graduate coursework and 24 dissertation research credits (16:332:701/702), remaining 12 from either, and GPA of 3.5 or higher. Four semesters of 16:332:699 Colloquium (0 credit) are required.",
+  "skill": "count credits and apply thresholds",
+  "text": "PhD degree requirements (credits, GPA, colloquium). Determining remaining colloquium semesters and credits needed to meet PhD graduation requirements. Tests: PhD requires minimum 72 credits with at least 36 graduate coursework and 24 dissertation research credits (16:332:701/702), remaining 12 from either, and GPA of 3.5 or higher. Four semesters of 16:332:699 Colloquium (0 credit) are required. Skill: count credits and apply thresholds."
+ },
+ "audit": {
+  "id": "q000749",
+  "my_answer": "You need one more semester of 16:332:699, the zero-credit colloquium; four semesters are required. You need 0 more credit hours. Your 36 coursework credits meet the 36 minimum. Your 36 credits of 701/702 meet the 24 research minimum, and the extra 12 count toward the flexible 12 credits that can be coursework or research. That makes 72, which meets the 72 minimum. A 3.50 GPA meets the 3.5 minimum.",
+  "pages": [
+   18,
+   19
+  ],
+  "problems": [
+   "Minor: if the extra colloquium semester has to be a separate registered semester, other registration rules may apply (for example, post-qualifying students must register for at least 1 research credit each semester, p.32). These are outside the question's stated scope (credit, GPA, colloquium requirements), and the reference correctly limits its claim with 'for these requirements'."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "question": "I’m returning to the MS program after taking a semester off to help my family. The ECE Graduate Program Office approved my readmission, but I still have the registration block I got when my grace semester ended with two Incompletes. Both grades still show as IN. Does readmission clear the block, or do both grades still have to be addressed before I can register?",
+ "answer": "The registration block still applies after readmission. Both remaining IN grades must be addressed before you can register for courses.",
+ "key_points": [
+  "Approved readmission does not clear the Incomplete-grade registration block.",
+  "Both remaining IN grades must be addressed before course registration."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "12.2"
+ ],
+ "topic": "Readmission with registration block",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "returning MS student",
+ "id": "q000808",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:55:49",
+ "source": {
+  "idea": {
+   "category": "Readmission and unresolved registration restrictions",
+   "theme": "An MS student returning after a semester away has obtained readmission while a registration block for unresolved Incompletes is still active.",
+   "tests": "Readmission after a lapse requires program approval, and the Incomplete-grade rule separately specifies when a registration block can be lifted.",
+   "bank_sim": 0.7643
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student returning after a semester away has obtained readmission while a registration block for unresolved Incompl",
+   "at": "2026-12-13T18:55:49"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: revise",
+   "at": "2026-12-13T18:57:07",
+   "version": {
+    "id": "q000808",
+    "question": "I’m returning to the MS program after taking a semester off to help my family. The ECE Graduate Program Office approved my readmission, but I still have the registration block I got when my grace semester ended with two Incompletes. Both grades still show as IN. Does readmission clear the block, or do both grades still have to be addressed before I can register?",
+    "answer": "The registration block still applies after readmission. Both remaining IN grades must be addressed before you can register for courses.",
+    "key_points": [
+     "Approved readmission does not clear the Incomplete-grade registration block.",
+     "Both remaining IN grades must be addressed before course registration."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "A student who has missed one or two semesters of registration must complete an Application for\nReadmission and submit it to the ECE Graduate Program Office for approval.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with more than one IN grade are\ngiven one semester to decrease the count to one or none. If this is not achieved, they will be prohibited\nfrom registering for further courses until all IN grades are addressed.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "12.2"
+    ],
+    "topic": "Readmission with registration block",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "returning MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000808",
+     "answer": "The handbook does not say that readmission clears the registration block. A student with more than one IN who does not reduce the count to one or none within a semester is barred from registering until all IN grades are addressed. So you should plan on both grades still needing to be addressed, either resolved or converted to Permanent Incomplete (PIN) through the ECE Graduate Program Office. Confirm with the Program Office whether the block can be lifted.",
+     "pages": [
+      28,
+      32
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is silent on any interaction between readmission and the IN-based block. It is also somewhat inconsistent: one sentence gives a semester to reduce the count to 'one or none', while the penalty sentence says the block lasts until 'all IN grades are addressed'. 'Addressed' is not defined; the handbook mentions resolving the grade or converting it to PIN. Having more than two PINs affects degree endorsement. The 'grace semester' appears to be the one-semester period."
+    },
+    "fact_checker": {
+     "id": "q000808",
+     "my_answer": "The handbook never says whether readmission affects the IN-grade registration block. The block text (p. 28) only says registration is barred 'until all IN grades are addressed', and the same passage also refers to reducing the count to 'one or none'.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "'The registration block still applies after readmission' is stated as handbook policy. The handbook says nothing about how readmission (p. 32) and the IN-grade block (p. 28) interact, so this is an inference from silence.",
+      "'Both remaining IN grades must be addressed' depends on the penalty sentence ('until all IN grades are addressed', p. 28). The preceding sentence sets the target as reducing the count to 'one or none', which leaves open whether getting down to one IN would be enough to lift the block."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8.2 is internally in tension: the 'one or none' target conflicts with the 'all IN grades addressed' condition for lifting the block, and the question turns on exactly this point.",
+      "The answer does not say what 'addressed' means. The handbook mentions resolving the grade or requesting conversion to PIN through the ECE Graduate Program Office (p. 28).",
+      "The handbook does not cover readmission interacting with academic blocks at all."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000808",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook says nothing about how readmission interacts with the Incomplete-grade block, so the answer's first claim ('readmission does not clear the block') and key point 1 go beyond the source.",
+      "The handbook's block applies 'until all IN grades are addressed', but 'addressed' is ambiguous: it is unclear whether conversion to a PIN counts.",
+      "The scenario's core (two IN grades still showing, block in force) is well grounded in Section 8.2."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the readmission framing from the question (e.g., 'I was blocked from registering after my grace semester ended with two Incompletes, and both still show as IN. Do I have to resolve both before I can register?'). Then set the answer to: 'Yes. The registration block stays in place until all IN grades are addressed, so both must be resolved before you can register.' Replace key point 1 with 'The block remains until all IN grades are addressed.' Optionally state what 'addressed' means in the handbook's terms, or drop it if the source does not settle it.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"'The registration block still applies after readmission' is stated as handbook policy. The handbook says nothing about how readmission (p. 32) and the IN-grade block (p. 28) interact, so this is an inference from silence.\", \"'Both remaining IN grades must be addressed' depends on the penalty sentence ('until all IN grades are addressed', p. 28). The preceding sentence sets the target as reducing",
+   "at": "2026-12-13T18:57:07"
+  }
+ ],
+ "updated": "2026-12-13T18:57:07",
+ "reviews": {
+  "solver": {
+   "id": "q000808",
+   "answer": "The handbook does not say that readmission clears the registration block. A student with more than one IN who does not reduce the count to one or none within a semester is barred from registering until all IN grades are addressed. So you should plan on both grades still needing to be addressed, either resolved or converted to Permanent Incomplete (PIN) through the ECE Graduate Program Office. Confirm with the Program Office whether the block can be lifted.",
+   "pages": [
+    28,
+    32
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is silent on any interaction between readmission and the IN-based block. It is also somewhat inconsistent: one sentence gives a semester to reduce the count to 'one or none', while the penalty sentence says the block lasts until 'all IN grades are addressed'. 'Addressed' is not defined; the handbook mentions resolving the grade or converting it to PIN. Having more than two PINs affects degree endorsement. The 'grace semester' appears to be the one-semester period."
+  },
+  "fact_checker": {
+   "id": "q000808",
+   "my_answer": "The handbook never says whether readmission affects the IN-grade registration block. The block text (p. 28) only says registration is barred 'until all IN grades are addressed', and the same passage also refers to reducing the count to 'one or none'.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "'The registration block still applies after readmission' is stated as handbook policy. The handbook says nothing about how readmission (p. 32) and the IN-grade block (p. 28) interact, so this is an inference from silence.",
+    "'Both remaining IN grades must be addressed' depends on the penalty sentence ('until all IN grades are addressed', p. 28). The preceding sentence sets the target as reducing the count to 'one or none', which leaves open whether getting down to one IN would be enough to lift the block."
+   ],
+   "missing_conditions_or_conflicts": [
+    "Section 8.2 is internally in tension: the 'one or none' target conflicts with the 'all IN grades addressed' condition for lifting the block, and the question turns on exactly this point.",
+    "The answer does not say what 'addressed' means. The handbook mentions resolving the grade or requesting conversion to PIN through the ECE Graduate Program Office (p. 28).",
+    "The handbook does not cover readmission interacting with academic blocks at all."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000808",
+   "scores": {
+    "clarity": 3,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook says nothing about how readmission interacts with the Incomplete-grade block, so the answer's first claim ('readmission does not clear the block') and key point 1 go beyond the source.",
+    "The handbook's block applies 'until all IN grades are addressed', but 'addressed' is ambiguous: it is unclear whether conversion to a PIN counts.",
+    "The scenario's core (two IN grades still showing, block in force) is well grounded in Section 8.2."
+   ],
+   "verdict": "revise",
+   "fix": "Remove the readmission framing from the question (e.g., 'I was blocked from registering after my grace semester ended with two Incompletes, and both still show as IN. Do I have to resolve both before I can register?'). Then set the answer to: 'Yes. The registration block stays in place until all IN grades are addressed, so both must be resolved before you can register.' Replace key point 1 with 'The block remains until all IN grades are addressed.' Optionally state what 'addressed' means in the handbook's terms, or drop it if the source does not settle it.",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

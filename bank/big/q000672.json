@@ -1,0 +1,378 @@
+{
+ "question": "I held off applying for a for-credit summer internship because I had an Incomplete. The program office has now officially converted that grade to a Permanent Incomplete, and I have no other Incompletes. Does that one PIN still trigger the Incomplete-grade bar on for-credit internships?",
+ "answer": "The handbook does not address whether a PIN affects for-credit internship eligibility. Its bar is written for students with IN grades, and PINs are not mentioned in connection with internships. Confirm with the ECE Graduate Program Office.",
+ "key_points": [
+  "The handbook's for-credit internship bar is written for students with IN grades.",
+  "The handbook does not address whether a PIN affects for-credit internship eligibility.",
+  "The student should confirm with the ECE Graduate Program Office."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8.2"
+ ],
+ "topic": "Permanent Incomplete and Internships",
+ "question_type": "unanswerable",
+ "difficulty": "medium",
+ "persona": "MS student",
+ "id": "q000672",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:04",
+ "source": {
+  "idea": {
+   "category": "Permanent Incomplete and MS internship eligibility",
+   "theme": "Checking whether the outstanding-Incomplete internship restriction still applies after the only IN on a student's record has officially become a PIN.",
+   "tests": "The for-credit internship exclusion is written for outstanding IN grades. The handbook separately limits graduation endorsement for students with more than two PINs.",
+   "bank_sim": 0.8101
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Checking whether the outstanding-Incomplete internship restriction still applies after the only IN on a student's record",
+   "at": "2026-12-13T18:31:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000672",
+    "question": "I held off applying for a for-credit summer internship because I had an Incomplete. The program office has now officially converted that grade to a Permanent Incomplete, and I have no other Incompletes. Does that one PIN still trigger the Incomplete-grade bar on for-credit internships?",
+    "answer": "No. The for-credit internship restriction applies to IN grades. Your only IN has officially been converted to a PIN, so you have no IN grade that triggers that restriction.",
+    "key_points": [
+     "The internship restriction is written for IN grades.",
+     "A student whose only IN has been converted to a PIN is no longer barred by that rule."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Permanent Incomplete and Internships",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000672",
+     "answer": "Probably not, but the handbook does not say so explicitly. Section 8.2 bars students 'with IN grades' from for-credit internships and practical training. A PIN is a separate grade status that results from converting an IN. The only PIN-specific rule in the handbook is that the program will not endorse degree applications for students with more than two PINs. On the text, one PIN with no other Incompletes does not trigger the internship bar. Confirm with the Graduate Program Office before relying on this. You must still meet the other internship requirements and get pre-approval before the internship starts.",
+     "pages": [
+      28,
+      14
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says whether a PIN counts as an 'IN grade' for the internship bar. This is an inference from the wording. The bar might be meant to cover a lingering unresolved incomplete, which a PIN arguably still is."
+    },
+    "fact_checker": {
+     "id": "q000672",
+     "my_answer": "Most likely not: the bar covers students 'with IN grades', and the handbook treats PINs as distinct from INs (students with up to two PINs can still have degree applications endorsed, whereas SGS will not let students with IN grades graduate). The handbook never says so explicitly, however.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The flat 'No' overstates the handbook. Section 8.2 (p.28) never says whether a PIN counts as an 'IN grade' for the internship and TA/GA bar. The conclusion is an inference."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The strongest textual support for the answer is missing from the evidence. On p.28, SGS 'will not permit students with IN grades to graduate', yet the program will endorse degree applications unless a student has 'over two PINs'. This implies a PIN is not an IN grade."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1) Soften the answer to: 'Not under the handbook's wording. The bar applies to students with IN grades. The handbook treats PINs separately: SGS bars graduation with IN grades, but the program endorses degrees for students with up to two PINs. Your one PIN is therefore not an IN grade, although the handbook does not address PINs and internships explicitly.' 2) Add p.28 quotes 'the School of Graduate Studies will not permit students with IN grades to graduate' and 'the ECE Graduate Program will not endorse degree applications for students with over two PINs on their records'. 3) Add a key point that a PIN is treated as distinct from an IN grade."
+    },
+    "quality": {
+     "id": "q000672",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "The handbook's internship restriction (Section 8.2) is written for IN grades. It does not explicitly say whether a PIN affects internship eligibility, so the reference answer's 'No' and its key point 2 go beyond the text.",
+      "The item is labeled 'direct' but requires applying a rule to a specific student situation, which is the definition of 'scenario'.",
+      "The 2-PIN threshold in Section 8.2 concerns degree endorsement and is not relevant to internships."
+     ],
+     "verdict": "revise",
+     "fix": "Relabel question_type to 'scenario'. Change the reference answer to: 'The handbook bars students with IN grades from for-credit internships. It does not separately address PINs for internship eligibility, so confirm with the ECE Graduate Program Office.' Replace key point 2 with 'The handbook's internship restriction is stated for IN grades and does not explicitly cover PINs.' Keep the question as is.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: The flat 'No' was replaced with a hedged answer. It states that the handbook does not explicitly address PINs for internship eligibility, gives the textual inference, and recommends confirming with the Graduate Program Office. The two-PIN degree-endorsement rule is used only to show that a PIN is a status distinct from an IN grade. It is not presented as an internship rule, which addresse",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000672",
+    "question": "I held off applying for a for-credit summer internship because I had an Incomplete. The program office has now officially converted that grade to a Permanent Incomplete, and I have no other Incompletes. Does that one PIN still trigger the Incomplete-grade bar on for-credit internships?",
+    "answer": "The handbook doesn't say explicitly. Section 8.2 bars students 'with IN grades' from for-credit internships, and it treats a PIN as a separate status. SGS won't let students with IN grades graduate, yet the program endorses degrees for students with up to two PINs. On that wording, one PIN and no INs shouldn't trigger the bar. PINs aren't addressed for internships, though, so confirm with the ECE Graduate Program Office.",
+    "key_points": [
+     "The for-credit internship bar is stated for students with IN grades.",
+     "The handbook does not explicitly address whether a PIN affects for-credit internship eligibility.",
+     "Section 8.2 treats a PIN as distinct from an IN grade: IN grades block graduation, but up to two PINs do not block degree endorsement.",
+     "The student should confirm with the ECE Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "the School of Graduate Studies will not permit students with IN grades to graduate.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "the ECE Graduate Program will not endorse degree applications for students with over two PINs on their\nrecords.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Permanent Incomplete and Internships",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000672",
+     "answer": "The handbook bars students with IN grades from for-credit internships. It does not say that a Permanent Incomplete is also barred, so the handbook does not explicitly answer this. The bar is written for 'IN grades', and a PIN is a separate grade category, so a literal reading suggests it is no longer triggered, but you should confirm with the Graduate Program Office. Also note that a PIN still counts against you: the program will not endorse degree applications with more than two PINs, and you have one.",
+     "pages": [
+      28
+     ],
+     "confidence": "low",
+     "notes": "Ambiguous: the text says 'Students with IN grades will not be eligible for TA/GA/Fellowship support or for-credit internships and practical training' and separately describes conversion to PIN. It is unclear whether PIN is covered. Also, SGS will not let students with IN grades graduate, again silent on PIN."
+    },
+    "fact_checker": {
+     "id": "q000672",
+     "my_answer": "The handbook does not say explicitly: Section 8.2 bars students 'with IN grades' from for-credit internships and treats a PIN as a separate status, so one PIN and no INs literally falls outside the bar, but you should confirm with the ECE Graduate Program Office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'the program endorses degrees for students with up to two PINs' overstates p.28. The handbook only says the program 'will not endorse degree applications for students with over two PINs'. It does not affirmatively say it endorses those with up to two."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, replace 'yet the program endorses degrees for students with up to two PINs' with 'yet the program refuses degree endorsement only for students with over two PINs'. Make the matching change in key point 3: 'IN grades block graduation, while only more than two PINs block degree endorsement.'"
+    },
+    "quality": {
+     "id": "q000672",
+     "scores": {
+      "clarity": 2,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Labeled 'scenario', but the reference answer concludes that the handbook does not explicitly address PINs for internships. That makes it an unanswerable item, not a scenario with a gradeable verdict.",
+      "The reference's inference ('shouldn't trigger the bar') is hedged, so the item has no single gradeable answer.",
+      "The key point that up to two PINs do not block degree endorsement goes beyond what the question asks and is not needed for the internship verdict."
+     ],
+     "verdict": "revise",
+     "fix": "Change question_type to 'unanswerable'. Rewrite the reference answer to: 'The handbook does not address whether a PIN affects for-credit internship eligibility. Its bar applies to students with IN grades, and PINs are not mentioned for internships. Confirm with the ECE Graduate Program Office.' Replace the key points with: (1) The handbook's for-credit internship bar is written for students with IN grades. (2) The handbook does not address whether a PIN affects internship eligibility. (3) The student should confirm with the ECE Graduate Program Office. Remove the degree-endorsement point and the 'treats a PIN as distinct' inference.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the quality reviewer's fix. Changed question_type to 'unanswerable', since the handbook never says whether a PIN affects for-credit internship eligibility. Removed the hedged 'shouldn't trigger the bar' inference. Removed the degree-endorsement reasoning and key point, which also resolves the fact-checker's objection that 'endorses degrees with up to two PINs' overstates p.28. Tri",
+   "at": "2026-12-13T18:37:14"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:38:43",
+   "version": {
+    "id": "q000672",
+    "question": "I held off applying for a for-credit summer internship because I had an Incomplete. The program office has now officially converted that grade to a Permanent Incomplete, and I have no other Incompletes. Does that one PIN still trigger the Incomplete-grade bar on for-credit internships?",
+    "answer": "The handbook does not address whether a PIN affects for-credit internship eligibility. Its bar is written for students with IN grades, and PINs are not mentioned in connection with internships. Confirm with the ECE Graduate Program Office.",
+    "key_points": [
+     "The handbook's for-credit internship bar is written for students with IN grades.",
+     "The handbook does not address whether a PIN affects for-credit internship eligibility.",
+     "The student should confirm with the ECE Graduate Program Office."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If not addressed within this period, the student must request its conversion to a “Permanent\nIncomplete” (PIN) through the ECE Graduate Program Office.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8.2"
+    ],
+    "topic": "Permanent Incomplete and Internships",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000672",
+     "answer": "The handbook does not explicitly say. The bar in Section 8.2 is worded for students 'with IN grades.' Once the office converts your Incomplete to a Permanent Incomplete (PIN) and you have no other INs, you have no open IN. On the literal text, the IN-based bar would then no longer apply. The PIN rules that are stated concern degree endorsement: the ECE Graduate Program will not endorse degree applications for students with over two PINs. You must still meet the other internship requirements: full-time, two semesters of coursework, cumulative GPA of at least 3.0, and pre-approval from the Graduate Program Office before the internship starts (allow about 3 weeks). Confirm with the Graduate Program Office that the PIN does not still block you.",
+     "pages": [
+      28,
+      14,
+      58
+     ],
+     "confidence": "low",
+     "notes": "The handbook is silent on whether a PIN counts as an 'IN grade' for the internship and practical-training bar. The answer relies on a literal reading that treats IN and PIN as distinct grades. A stricter reading would treat a PIN as an unresolved Incomplete that still blocks you. The handbook is also ambiguous about whether the PIN conversion affects the bar at all."
+    },
+    "fact_checker": {
+     "id": "q000672",
+     "my_answer": "The handbook does not say. The bar in Section 8.2 is written for students 'with IN grades' and never mentions PINs in relation to internships, so the student should confirm with the ECE Graduate Program Office.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000672",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Correctly unanswerable: Section 8.2 bars students 'with IN grades' from for-credit internships, and PINs are not addressed for internships.",
+      "The reference answer names the ECE Graduate Program Office, which is the handbook's general contact for unlisted questions, so the referral is grounded."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T18:38:43"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000672",
+   "answer": "The handbook does not explicitly say. The bar in Section 8.2 is worded for students 'with IN grades.' Once the office converts your Incomplete to a Permanent Incomplete (PIN) and you have no other INs, you have no open IN. On the literal text, the IN-based bar would then no longer apply. The PIN rules that are stated concern degree endorsement: the ECE Graduate Program will not endorse degree applications for students with over two PINs. You must still meet the other internship requirements: full-time, two semesters of coursework, cumulative GPA of at least 3.0, and pre-approval from the Graduate Program Office before the internship starts (allow about 3 weeks). Confirm with the Graduate Program Office that the PIN does not still block you.",
+   "pages": [
+    28,
+    14,
+    58
+   ],
+   "confidence": "low",
+   "notes": "The handbook is silent on whether a PIN counts as an 'IN grade' for the internship and practical-training bar. The answer relies on a literal reading that treats IN and PIN as distinct grades. A stricter reading would treat a PIN as an unresolved Incomplete that still blocks you. The handbook is also ambiguous about whether the PIN conversion affects the bar at all."
+  },
+  "fact_checker": {
+   "id": "q000672",
+   "my_answer": "The handbook does not say. The bar in Section 8.2 is written for students 'with IN grades' and never mentions PINs in relation to internships, so the student should confirm with the ECE Graduate Program Office.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000672",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "Correctly unanswerable: Section 8.2 bars students 'with IN grades' from for-credit internships, and PINs are not addressed for internships.",
+    "The reference answer names the ECE Graduate Program Office, which is the handbook's general contact for unlisted questions, so the referral is grounded."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "optional",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "Incomplete grades and internship eligibility",
+  "theme": "Whether a Permanent Incomplete (PIN) triggers the bar on for-credit internships written for IN grades.",
+  "tests": "The handbook says students with IN grades are ineligible for TA/GA/fellowship support and for-credit internships. It describes conversion of an IN to PIN through the ECE Graduate Program Office but does not say whether a PIN carries the internship bar.",
+  "skill": "recognise the document is silent",
+  "text": "Incomplete grades and internship eligibility. Whether a Permanent Incomplete (PIN) triggers the bar on for-credit internships written for IN grades. Tests: The handbook says students with IN grades are ineligible for TA/GA/fellowship support and for-credit internships. It describes conversion of an IN to PIN through the ECE Graduate Program Office but does not say whether a PIN carries the internship bar. Skill: recognise the document is silent."
+ },
+ "audit": {
+  "id": "q000672",
+  "my_answer": "Section 8.2 (p.28) bars students 'with IN grades' from for-credit internships. It treats a PIN as a separate status that the IN is converted into. The only PIN-specific rule it gives is that degree applications are not endorsed for students with more than two PINs. It never says whether a PIN triggers the internship bar. The student should confirm with the ECE Graduate Program Office.",
+  "pages": [
+   28
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

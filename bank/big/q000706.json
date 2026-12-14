@@ -1,0 +1,428 @@
+{
+ "question": "I passed my PhD qualifying exam eleven months ago, and my candidacy form has been submitted to SGS. My advisor and I have picked three initial members for both committees, and four members are available for a proposal defense next week. I haven't filed any scheduling paperwork or sent out the proposal yet. Can I notify the program of my committee members now, and can I hold the defense next week?",
+ "answer": "Yes to the notification: you can notify the ECE Graduate Program of your three members now, and it is due within a year of passing the qualifying exam. No to a defense next week: the PhD Proposal Scheduling Application must be sent at least three weeks before the defense date, and the proposal must reach the committee and the Graduate Program Office at least two weeks before it.",
+ "key_points": [
+  "The committee notification can be made now and is due within one year of passing the qualifying exam.",
+  "A proposal defense next week is not possible.",
+  "The PhD Proposal Scheduling Application must be sent to the Graduate Program Office at least three weeks before the defense.",
+  "The proposal must be distributed to the committee and the Graduate Program Office at least two weeks before the defense."
+ ],
+ "evidence": [
+  {
+   "page": 22,
+   "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+   "found_pages": [
+    22
+   ]
+  },
+  {
+   "page": 23,
+   "quote": "send it to the Graduate Program Office at least three weeks in advance of the\nproposal defense date.",
+   "found_pages": [
+    23
+   ]
+  },
+  {
+   "page": 23,
+   "quote": "the student must distribute the proposal to both the committee members and the ECE Graduate\nProgram Office no less than two weeks before the proposal defense.",
+   "found_pages": [
+    23
+   ]
+  }
+ ],
+ "sections": [
+  "4.2.1",
+  "4.3"
+ ],
+ "topic": "Proposal committee and scheduling",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "post-qualifying PhD student",
+ "id": "q000706",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:14",
+ "source": {
+  "idea": {
+   "category": "Committee formation while candidacy paperwork is pending",
+   "theme": "How a student should time the initial committee nominations and proposal defense when the qualifying exam is complete but candidacy signatures are still outstanding.",
+   "tests": "The one-year committee notification period starts upon passing the qualifying exam. Formal candidacy requires the signed form to be filed with the School of Graduate Studies, and the proposal defense follows advancement to candidacy.",
+   "bank_sim": 0.7782
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: How a student should time the initial committee nominations and proposal defense when the qualifying exam is complete bu",
+   "at": "2026-12-13T18:46:14"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:47:38",
+   "version": {
+    "id": "q000706",
+    "question": "I passed my PhD qualifying exam eleven months ago, but I'm still waiting for the last signature on my candidacy form. My advisor and I have picked three initial members for both committees, and four members are available for a proposal defense next week. Which can go ahead while the form is pending, the committee notification or the defense?",
+    "answer": "Notify the ECE Graduate Program of the three initial members now, within one year of passing the qualifying exam. Hold the proposal defense after advancing to candidacy, which requires submitting the PhD Candidacy Form with all required signatures to the School of Graduate Studies.",
+    "key_points": [
+     "The initial committee notification can proceed while the candidacy form is pending.",
+     "The one-year notification period runs from passing the qualifying exam.",
+     "Formal candidacy requires submitting the fully signed PhD Candidacy Form to the School of Graduate Studies.",
+     "The proposal defense follows advancement to candidacy."
+    ],
+    "evidence": [
+     {
+      "page": 22,
+      "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 18,
+      "quote": "Upon passing this exam and submitting the PhD\nCandidacy Form to the Rutgers School of Graduate Studies, a student gains the formal designation of\na PhD Candidate",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 22,
+      "quote": "signatures\nfrom all members of the PhD Qualifying Examination Committee, including the ECE Graduate Director,\nare required. Once all signatures are obtained, students should submit the form to SGS following the\ninstructions provided on the form.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 18,
+      "quote": "After advancing to PhD candidacy, students are expected to draft a PhD\nProposal typically one year before their anticipated graduation.",
+      "found_pages": [
+       18
+      ]
+     },
+     {
+      "page": 18,
+      "quote": "The proposal is then defended\nbefore the PhD Proposal Committee, which is chaired by the student’s research advisor.",
+      "found_pages": [
+       18
+      ]
+     }
+    ],
+    "sections": [
+     "4",
+     "4.2.1"
+    ],
+    "topic": "Pending candidacy paperwork",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "PhD student awaiting candidacy"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000706",
+     "answer": "The committee notification can go ahead. You must notify the ECE Graduate Program of at least three members within a year of passing the qualifying exam, and you are at eleven months, so do it now. The defense should wait. The handbook places the proposal defense after advancing to candidacy, which happens once the SGS Candidacy Form with all signatures is submitted. A defense also needs the scheduling form submitted at least three weeks ahead and the proposal distributed at least two weeks ahead, so a defense next week is not feasible anyway.",
+     "pages": [
+      22,
+      23,
+      18,
+      20
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not explicitly say whether a proposal defense may occur while the candidacy form is pending. Candidacy is described as the transition triggered by the form, and the defense follows candidacy. The three-week scheduling lead time independently rules out next week. The defense also requires a minimum committee of four, so the three initial members plus at least one more are needed."
+    },
+    "fact_checker": {
+     "id": "q000706",
+     "my_answer": "The committee notification can go ahead now: it is due within a year of passing the qualifier, and you are at eleven months. The defense cannot be held next week. The scheduling form must be submitted at least three weeks ahead, the proposal distributed at least two weeks ahead, and the handbook places the proposal after advancement to candidacy.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The answer presents 'hold the defense after candidacy' as a firm rule. The handbook only sequences it: p.18 says 'After advancing to PhD candidacy, students are expected to draft a PhD Proposal', and p.23 says committee formation begins upon candidacy. Nothing explicitly bars a defense while the form is pending."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The answer omits the explicit, decisive constraint on 'next week'. p.23: the 'PhD Proposal Scheduling Application' must be sent 'at least three weeks in advance', and the proposal must be distributed 'no less than two weeks before the proposal defense'. So a defense next week is impossible regardless of candidacy status."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Revise the answer to: 'Notify the ECE Graduate Program of your three initial members now; this is due within a year of passing the qualifying exam. The defense cannot be held next week. The scheduling application must be sent at least three weeks ahead and the proposal distributed at least two weeks ahead (p.23). The handbook also places the proposal after advancing to candidacy, which requires submitting the fully signed Candidacy Form to SGS.' Add a key point on the three-week scheduling and two-week distribution lead times. Soften the last key point to 'The handbook sequences the proposal after advancement to candidacy.' Add a p.23 evidence quote: 'send it to the Graduate Program Office at least three weeks in advance of the proposal defense date'."
+    },
+    "quality": {
+     "id": "q000706",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "Realistic and well-grounded in Sections 4.2.1 and 4.3. Notification is within one year of the exam and candidacy requires the fully signed form submitted to SGS. The proposal-after-candidacy sequence is supported by the handbook's wording, though it is inferred rather than stated as a prohibition.",
+      "The question says four members are available, but the proposal committee needs at least four members including the advisor, while the initial group is three. The answer does not address this, which is a small gap but not a grading error because the question asks only about sequencing."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question so it has one clear answer. It now asks whether the defense can happen next week and states that no scheduling form has been filed and no proposal distributed. The p.23 lead times answer that part definitively. This avoids the unresolved question of whether a defense may occur while the candidacy form is pending, which the handbook only sequences and never prohibits.",
+   "at": "2026-12-13T18:48:16"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:49:09",
+   "version": {
+    "id": "q000706",
+    "question": "I passed my PhD qualifying exam eleven months ago, but I'm still waiting for the last signature on my candidacy form. My advisor and I have picked three initial members for both committees, and four members are available for a proposal defense next week. I haven't filed any scheduling paperwork or sent out the proposal yet. Can I notify the program of my committee members now, and can I hold the defense next week?",
+    "answer": "Yes to the notification: notify the ECE Graduate Program of your three members now, because this is due within a year of passing the qualifying exam. No to a defense next week: the PhD Proposal Scheduling Application must be sent at least three weeks before the defense date, and the proposal must reach the committee and the Graduate Program Office at least two weeks before it.",
+    "key_points": [
+     "The committee notification can and should be made now; it is due within one year of passing the qualifying exam.",
+     "A proposal defense next week is not possible.",
+     "The PhD Proposal Scheduling Application must be sent to the Graduate Program Office at least three weeks before the defense.",
+     "The proposal must be distributed to the committee and the Graduate Program Office at least two weeks before the defense."
+    ],
+    "evidence": [
+     {
+      "page": 22,
+      "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "send it to the Graduate Program Office at least three weeks in advance of the\nproposal defense date.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "the student must distribute the proposal to both the committee members and the ECE Graduate\nProgram Office no less than two weeks before the proposal defense.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "Pending candidacy paperwork",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "PhD student awaiting candidacy"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000706",
+     "answer": "You can notify the program of your three committee members now. They must be named within a year of passing the qualifying exam, and your eleven months leave about one month. The defense cannot be held next week. You must submit the PhD Proposal Scheduling Application at least three weeks before the defense and distribute the proposal to the committee and the office at least two weeks before. You have done neither. Your candidacy form has also not been fully signed and filed with SGS, which is what formally makes you a candidate.",
+     "pages": [
+      6,
+      22,
+      23
+     ],
+     "confidence": "medium",
+     "notes": "The proposal defense needs a committee of at least four, with at least three being Full or Associate ECE Graduate Faculty. The handbook does not confirm that the four available members meet this. Section 4.3 says the defense happens 'after advancing to PhD candidacy', so the pending candidacy signature may be a further obstacle. The Graduate Program Office says it will accommodate unforeseen emergencies, but nothing here qualifies. The handbook encourages proposal defenses between the 7th and 10th semesters, which is a recommendation, not a rule."
+    },
+    "fact_checker": {
+     "id": "q000706",
+     "my_answer": "Yes, notify the program of the three members now, because they are due within a year of passing the qualifying exam (p. 22). No, the defense cannot be held next week, because the scheduling application is due at least three weeks before the defense and the proposal must be distributed at least two weeks before it (p. 23).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "Sections 4.2 and 4.3 (pp. 18, 22) say candidacy follows submission of the Candidacy Form, and the proposal comes 'after advancing to PhD candidacy'. The pending signature is therefore a further obstacle to the defense. It does not change the 'No' answer or the notification deadline, so omitting it is not misleading."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000706",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "The question combines two parts (committee notification and defense timing). That is within the limit, but they need to be tightly related, which they are.",
+      "The 'still waiting for the last signature on my candidacy form' detail is ambiguous. Section 4.3 says the proposal follows advancement to candidacy, so the student's status could be a second reason the defense cannot happen next week. The answer does not address this, so it leaves a gap.",
+      "The key point that notification 'should be made now' goes slightly beyond the handbook, which only says 'within a year'.",
+      "The multi-hop reasoning (Section 4.2.1 notification deadline plus Section 4.3 lead times) is sound. Difficulty 'hard' overstates it; this is a moderate application of two rules."
+     ],
+     "verdict": "revise",
+     "fix": "Replace the candidacy clause with 'my candidacy paperwork is complete' so the status is not in question, or have the answer note that the proposal defense follows advancement to candidacy. Change the key point to 'The committee notification can be made now and is due within one year of passing the qualifying exam.' Change the difficulty label to 'medium'.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the pending-candidacy detail so candidacy status no longer offers a second, unaddressed reason the defense cannot happen. The question now says the candidacy form has been submitted. Reworded the answer and first key point to 'can be made now and is due within one year', dropping 'should'. Changed difficulty from hard to medium.",
+   "at": "2026-12-13T18:49:46"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:50:23",
+   "version": {
+    "id": "q000706",
+    "question": "I passed my PhD qualifying exam eleven months ago, and my candidacy form has been submitted to SGS. My advisor and I have picked three initial members for both committees, and four members are available for a proposal defense next week. I haven't filed any scheduling paperwork or sent out the proposal yet. Can I notify the program of my committee members now, and can I hold the defense next week?",
+    "answer": "Yes to the notification: you can notify the ECE Graduate Program of your three members now, and it is due within a year of passing the qualifying exam. No to a defense next week: the PhD Proposal Scheduling Application must be sent at least three weeks before the defense date, and the proposal must reach the committee and the Graduate Program Office at least two weeks before it.",
+    "key_points": [
+     "The committee notification can be made now and is due within one year of passing the qualifying exam.",
+     "A proposal defense next week is not possible.",
+     "The PhD Proposal Scheduling Application must be sent to the Graduate Program Office at least three weeks before the defense.",
+     "The proposal must be distributed to the committee and the Graduate Program Office at least two weeks before the defense."
+    ],
+    "evidence": [
+     {
+      "page": 22,
+      "quote": "Within a year of passing\nthe PhD Qualifying Exam, students—in consultation with their research advisors—must identify and notify\nthe ECE Graduate Program of their selection of at least three committee members.",
+      "found_pages": [
+       22
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "send it to the Graduate Program Office at least three weeks in advance of the\nproposal defense date.",
+      "found_pages": [
+       23
+      ]
+     },
+     {
+      "page": 23,
+      "quote": "the student must distribute the proposal to both the committee members and the ECE Graduate\nProgram Office no less than two weeks before the proposal defense.",
+      "found_pages": [
+       23
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "4.3"
+    ],
+    "topic": "Proposal committee and scheduling",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "post-qualifying PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000706",
+     "answer": "You can notify the program of your committee members now, and you should do so soon. Students must identify and notify the ECE Graduate Program of at least three members within a year of passing the qualifying exam, and you are at 11 months. You cannot hold the defense next week under the handbook's rules. The 'PhD Proposal Scheduling Application' must reach the Graduate Program Office at least three weeks before the defense. The proposal must be distributed to the committee and the office at least two weeks before. You have filed and sent neither, so the earliest compliant date is about three weeks after you submit the form. The four available members meet the minimum committee size of four, provided at least three are Full or Associate ECE Graduate Faculty.",
+     "pages": [
+      22,
+      23,
+      6
+     ],
+     "confidence": "high",
+     "notes": "The handbook offers some flexibility for 'unforeseen emergencies', but nothing suggests a routine defense qualifies. The seventh-to-tenth-semester window for proposal defenses is only 'encouraged', so it is not a barrier. The handbook doesn't state whether a committee member's availability affects the lead times."
+    },
+    "fact_checker": {
+     "id": "q000706",
+     "my_answer": "Yes, you can notify the program now, and it is due within a year of passing the qualifying exam. No, you cannot defend next week: the PhD Proposal Scheduling Application must reach the Graduate Program Office at least three weeks before the defense, and the proposal must reach the committee and the office at least two weeks before it.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000706",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 5
+     },
+     "issues": [
+      "The question has two parts (committee notification and defense timing), but they are closely related and both concern the proposal stage, so this is acceptable.",
+      "The reference correctly combines the one-year committee-notification rule (Section 4.2.1) with the three-week scheduling and two-week distribution rules (Section 4.3)."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T18:50:23"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:50:37"
+  }
+ ],
+ "updated": "2026-12-13T18:50:37",
+ "reviews": {
+  "solver": {
+   "id": "q000706",
+   "answer": "You can notify the program of your committee members now, and you should do so soon. Students must identify and notify the ECE Graduate Program of at least three members within a year of passing the qualifying exam, and you are at 11 months. You cannot hold the defense next week under the handbook's rules. The 'PhD Proposal Scheduling Application' must reach the Graduate Program Office at least three weeks before the defense. The proposal must be distributed to the committee and the office at least two weeks before. You have filed and sent neither, so the earliest compliant date is about three weeks after you submit the form. The four available members meet the minimum committee size of four, provided at least three are Full or Associate ECE Graduate Faculty.",
+   "pages": [
+    22,
+    23,
+    6
+   ],
+   "confidence": "high",
+   "notes": "The handbook offers some flexibility for 'unforeseen emergencies', but nothing suggests a routine defense qualifies. The seventh-to-tenth-semester window for proposal defenses is only 'encouraged', so it is not a barrier. The handbook doesn't state whether a committee member's availability affects the lead times."
+  },
+  "fact_checker": {
+   "id": "q000706",
+   "my_answer": "Yes, you can notify the program now, and it is due within a year of passing the qualifying exam. No, you cannot defend next week: the PhD Proposal Scheduling Application must reach the Graduate Program Office at least three weeks before the defense, and the proposal must reach the committee and the office at least two weeks before it.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000706",
+   "scores": {
+    "clarity": 4,
+    "realism": 5,
+    "value": 5
+   },
+   "issues": [
+    "The question has two parts (committee notification and defense timing), but they are closely related and both concern the proposal stage, so this is acceptable.",
+    "The reference correctly combines the one-year committee-notification rule (Section 4.2.1) with the three-week scheduling and two-week distribution rules (Section 4.3)."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD proposal committee notification and defense scheduling timelines",
+  "theme": "Whether a student can notify the program of committee members now and hold a proposal defense next week, given the notice deadlines.",
+  "tests": "Within one year of passing the PhD qualifying exam, the student must notify the ECE Graduate Program of at least three committee members. The PhD Proposal Scheduling Application must be sent to the Graduate Program Office at least three weeks before the defense. The proposal must be distributed to the committee and Graduate Program Office at least two weeks before the defense.",
+  "skill": "combine two rules; apply timelines to a case",
+  "text": "PhD proposal committee notification and defense scheduling timelines. Whether a student can notify the program of committee members now and hold a proposal defense next week, given the notice deadlines. Tests: Within one year of passing the PhD qualifying exam, the student must notify the ECE Graduate Program of at least three committee members. The PhD Proposal Scheduling Application must be sent to the Graduate Program Office at least three weeks before the defense. The proposal must be distributed to the committee and Graduate Program Office at least two weeks before the defense. Skill: combine two rules; apply timelines to a case."
+ },
+ "audit": {
+  "id": "q000706",
+  "my_answer": "Yes, you can notify the program now. You must notify the ECE Graduate Program of at least three committee members within a year of passing the qualifying exam, and at 11 months you are still inside that window. No, you cannot defend next week. The PhD Proposal Scheduling Application must reach the Graduate Program Office at least three weeks before the defense. The proposal must also go to the committee and the office at least two weeks before. Neither has been done.",
+  "pages": [
+   6,
+   22,
+   23
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

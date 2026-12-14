@@ -1,0 +1,410 @@
+{
+ "question": "I'm a PhD student and got a C+ in two courses, 332:515 and 332:530, which I took for the Machine Learning certificate. My overall PhD GPA is still 3.60. Can both C+ grades count toward my PhD, and do they put me on academic probation?",
+ "answer": "No. PhD students may count only one C or C+ toward the degree, so only one of the two C+ grades can count (the handbook does not specify which). Yes. Accumulating two grades of C+ or below automatically places a PhD student on academic probation, even with a 3.60 overall GPA.",
+ "key_points": [
+  "Only one of the two C+ grades can count toward the PhD degree, because PhD students may count at most one C or C+.",
+  "Two grades of C+ or below automatically trigger PhD academic probation regardless of the 3.60 overall GPA."
+ ],
+ "evidence": [
+  {
+   "page": 27,
+   "quote": "Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion. Students who exceed these limits by receiving grades of C+ or below will\nbe placed on academic probation.",
+   "found_pages": [
+    27
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "• Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+   "found_pages": [
+    29
+   ]
+  }
+ ],
+ "sections": [
+  "8",
+  "8.4"
+ ],
+ "topic": "PhD C+ grades and probation",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD student pursuing the Machine Learning certificate",
+ "id": "q000774",
+ "status": "final",
+ "revisions": 2,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Machine Learning certificate GPA and PhD low-grade limits",
+   "theme": "Assessing certificate eligibility and academic standing for a PhD student with two C+ grades in Machine Learning certificate courses, a qualifying certificate GPA, and an overall GPA above 3.5.",
+   "tests": "The certificate uses the combined GPA in its required courses. The PhD separately limits the number of C or C+ grades that count toward the degree and has a low-grade probation trigger independent of overall GPA.",
+   "bank_sim": 0.8139
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Assessing certificate eligibility and academic standing for a PhD student with two C+ grades in Machine Learning certifi",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:53:42",
+   "version": {
+    "id": "q000774",
+    "question": "I’m a PhD student finishing the Machine Learning certificate. I took four three-credit courses: 332:515 and 332:530 from List A, and 332:509 and 332:531 from List B. I earned a C+ in each List A course and an A in each List B course. My combined GPA for the four courses is 3.25, and my overall PhD GPA is 3.60. Do I meet the certificate’s coursework and GPA requirements, can I count both C+ courses toward the PhD, and do those grades put me on probation?",
+    "answer": "Yes, the four courses meet the Machine Learning certificate’s list, credit, and combined GPA requirements. Only one C or C+ grade can count toward the PhD. Two C+ grades automatically trigger PhD academic probation even with a 3.60 overall GPA.",
+    "key_points": [
+     "Two List A courses and two List B courses satisfy the certificate’s four-course, 12-credit requirement.",
+     "The combined certificate GPA of 3.25 meets the 3.0 minimum.",
+     "At most one C or C+ can count toward the PhD degree.",
+     "Two C+ grades automatically trigger PhD probation regardless of the 3.60 overall GPA."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "To earn a certificate, students typically must complete a specific set of courses, maintaining a minimum\ncombined grade point average (GPA) of 3.0.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "• Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "The coursework for the machine learning certificate program must include a minimum of two courses from\nList A, and a maximum of two courses from List B:",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "• 332:515 Reinforcement Learning for Engineers\n• 332:530 Introduction to Deep Learning",
+      "found_pages": [
+       37,
+       40,
+       47,
+       53
+      ]
+     },
+     {
+      "page": 53,
+      "quote": "LIST B\n• 332:509 Convex Optimization\n• 332:514 Data-Driven Systems and Controls\n• 332:518 Mobile Embedded Systems and On-Device AI\n• 332:525 Optimum Signal Processing\n• 332:531 Probabilistic Methods for Large Scale Signal Processing and Learning",
+      "found_pages": [
+       53
+      ]
+     },
+     {
+      "page": 27,
+      "quote": "Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "8",
+     "8.4",
+     "Appendix D.2"
+    ],
+    "topic": "Certificate grades and probation",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "PhD student pursuing the Machine Learning certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000774",
+     "answer": "Certificate: yes. The Machine Learning certificate requires 12 credits (4 courses), at least 2 from List A and at most 2 from List B, with a combined GPA of at least 3.0. Your 2 List A plus 2 List B courses fit that, and a 3.25 combined GPA clears the 3.0 minimum. PhD degree: only one grade of C or C+ may count toward a PhD, so only one of your two C+ courses can count. Probation: yes. Two grades of C+ or below automatically trigger academic probation for PhD students, and exceeding the one-C+ limit also leads to probation. Your 3.60 GPA is above the 3.5 minimum, but that does not prevent the probation. A third such grade would trigger a committee review for possible dismissal.",
+     "pages": [
+      25,
+      27,
+      29,
+      53
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not give a grade-point scale, so I took the stated 3.25 as given. The handbook does not say whether courses used for a certificate must also count toward the degree. Section 8.4 says probation applies at 2 C+-or-below grades for PhD students. Section 8 describes the limit as 'only one grade of C or C+ may be counted'."
+    },
+    "fact_checker": {
+     "id": "q000774",
+     "my_answer": "Yes, 2 List A + 2 List B courses (12 credits) with a 3.25 combined GPA meet the ML certificate requirements. Only one C/C+ can count toward the PhD, and two C+ grades automatically place a PhD student on probation regardless of the 3.60 GPA.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "None material. The stated 3.25 GPA is consistent with a C+ = 2.5 scale; the handbook gives no scale, but the question supplies the figure. The probation trigger on p.29 is consistent with p.27, which says exceeding the limit by receiving C+ or below grades leads to probation."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000774",
+     "scores": {
+      "clarity": 3,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Bundles four asks (certificate list eligibility, certificate GPA, whether both C+ courses count toward the PhD, and probation). This exceeds the two-related-parts limit.",
+      "The 3.25 combined certificate GPA and 3.0 minimum are a side check unrelated to the PhD grade limit and probation question."
+     ],
+     "verdict": "revise",
+     "fix": "Remove the certificate-eligibility and certificate-GPA parts. Keep only: 'Can both of my C+ grades count toward my PhD, and do they put me on probation given my 3.60 overall GPA?' Reference answer: only one C or C+ can count toward the PhD, so the second cannot; two C+ grades trigger PhD academic probation regardless of the 3.60 GPA. Key points: (1) at most one C or C+ can count toward the PhD degree; (2) two C+ grades automatically trigger PhD probation regardless of overall GPA.",
+     "question_type": "multi_hop",
+     "difficulty": "hard"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per the quality reviewer, I removed the certificate list-eligibility and certificate-GPA parts, which were a side check. The question now asks two related things: whether both C+ grades count toward the PhD, and whether they trigger probation given the 3.60 GPA. Key points are reduced to those two facts. The type changed to scenario and the difficulty to medium. I dropped the certificate-",
+   "at": "2026-12-13T18:54:19"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:55:16",
+   "version": {
+    "id": "q000774",
+    "question": "I'm a PhD student and got a C+ in two courses, 332:515 and 332:530, which I took for the Machine Learning certificate. My overall PhD GPA is still 3.60. Can both C+ grades count toward my PhD, and do they put me on academic probation?",
+    "answer": "No, only one C or C+ can count toward the PhD, so the second C+ cannot. Yes, accumulating two grades of C+ or below automatically places a PhD student on academic probation, even with a 3.60 overall GPA.",
+    "key_points": [
+     "At most one C or C+ can count toward the PhD degree.",
+     "Two grades of C+ or below automatically trigger PhD academic probation regardless of the 3.60 overall GPA."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion. Students who exceed these limits by receiving grades of C+ or below will\nbe placed on academic probation.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "PhD C+ grades and probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD student pursuing the Machine Learning certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000774",
+     "answer": "No, only one of the two C+ grades can count toward your PhD, since PhD students may count only one C or C+. Yes, you are placed on academic probation. Accumulating 2 grades of C+ or below triggers automatic probation for PhD students, and exceeding the one-C limit also triggers probation. Your 3.60 GPA being above 3.5 does not prevent this. A third such grade would trigger a committee review for possible dismissal.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say which of the two C+ courses would be the one that counts. It also does not say how the certificate's own 3.0 GPA requirement treats these grades. Section 8 says exceeding the limit leads to probation, and Section 8.4 says 2 C+ grades trigger probation. These agree for this case."
+    },
+    "fact_checker": {
+     "id": "q000774",
+     "my_answer": "Only one of the two C+ grades can count toward the PhD, and having two grades of C+ or below automatically places a PhD student on academic probation even with a 3.60 GPA.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "'so the second C+ cannot' suggests the handbook says which grade is excluded, for example by chronological order. The handbook only says PhD students can count one C or C+ (p.27) and does not say which one."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, replace 'so the second C+ cannot' with 'so only one of the two C+ grades can count (the handbook does not specify which)'. Leave the rest unchanged."
+    },
+    "quality": {
+     "id": "q000774",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook does not say whether certificate-course grades count toward PhD grade limits. The answer assumes they do. The question asks that directly, so this is minor.",
+      "The reference answer is concise and matches Sections 8 and 8.4."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Per the fact_checker, replaced 'so the second C+ cannot' with wording that says only one of the two C+ grades can count and that the handbook does not specify which. This removes an implied ordering rule the handbook never states. Rewrote key point 1 to match. Everything else is unchanged: both evidence quotes were re-verified as verbatim on pp. 27 and 29.",
+   "at": "2026-12-13T18:55:25"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:55:41",
+   "version": {
+    "id": "q000774",
+    "question": "I'm a PhD student and got a C+ in two courses, 332:515 and 332:530, which I took for the Machine Learning certificate. My overall PhD GPA is still 3.60. Can both C+ grades count toward my PhD, and do they put me on academic probation?",
+    "answer": "No. PhD students may count only one C or C+ toward the degree, so only one of the two C+ grades can count (the handbook does not specify which). Yes. Accumulating two grades of C+ or below automatically places a PhD student on academic probation, even with a 3.60 overall GPA.",
+    "key_points": [
+     "Only one of the two C+ grades can count toward the PhD degree, because PhD students may count at most one C or C+.",
+     "Two grades of C+ or below automatically trigger PhD academic probation regardless of the 3.60 overall GPA."
+    ],
+    "evidence": [
+     {
+      "page": 27,
+      "quote": "Conversely, PhD students can count only one grade of C or C+\ntowards their degree completion. Students who exceed these limits by receiving grades of C+ or below will\nbe placed on academic probation.",
+      "found_pages": [
+       27
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "• Accumulating 3 grades of C+ or below (for MS students) or 2 grades of C+ or below (for PhD students).",
+      "found_pages": [
+       29
+      ]
+     }
+    ],
+    "sections": [
+     "8",
+     "8.4"
+    ],
+    "topic": "PhD C+ grades and probation",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD student pursuing the Machine Learning certificate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000774",
+     "answer": "No, only one of the two C+ grades can count toward your PhD, and yes, you will be placed on academic probation. PhD students may count only one grade of C or C+ toward the degree. A second one exceeds that limit, and exceeding it places you on probation. Section 8.4 also lists 2 grades of C+ or below for a PhD student as an automatic probation trigger. Your 3.60 GPA is above the 3.5 minimum, so GPA is not the cause. A third C+ or below would require Academic Standing Committee review for possible dismissal, and any further grades beyond the limits can lead to a dismissal recommendation. Probation also carries a risk: being on probation continuously for two semesters is itself a trigger for committee review.",
+     "pages": [
+      27,
+      29
+     ],
+     "confidence": "medium",
+     "notes": "Pages 27 and 29 agree on probation but are worded differently. Page 27 says exceeding the one-grade limit gives probation, with a dismissal recommendation for further grades beyond it. Page 29 says 2 grades gives probation and 3 gives committee review. The handbook does not say which of your two C+ grades would be the one that counts, or whether you can retake a course to replace one. It also does not say whether a C+ in these courses still counts toward the 3.0 combined GPA for the Machine Learning certificate. The question does not say whether the courses are needed for your qualifying-exam coursework. The PhD qualifying-exam requirement (p.19) is a combined GPA of 3.75 across the four core/restricted-elective courses (in most specializations), so a C+ would likely hurt that regardless. The handbook does not address that interaction directly."
+    },
+    "fact_checker": {
+     "id": "q000774",
+     "my_answer": "No, only one of the two C+ grades can count toward your PhD, since PhD students may count only one C or C+; and yes, two grades of C+ or below automatically place a PhD student on academic probation, even though your 3.60 GPA is above the 3.5 minimum.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000774",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer adds that the handbook does not specify which C+ counts. This is accurate and useful, but it goes slightly beyond the two questions asked, so graders should not require it.",
+      "The 3.60 GPA is a deliberate distractor, which is acceptable for a scenario item. The question is a little tidy for a real student but plausible."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 2 revision(s)",
+   "at": "2026-12-13T18:55:41"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:56:33"
+  }
+ ],
+ "updated": "2026-12-13T18:56:33",
+ "reviews": {
+  "solver": {
+   "id": "q000774",
+   "answer": "No, only one of the two C+ grades can count toward your PhD, and yes, you will be placed on academic probation. PhD students may count only one grade of C or C+ toward the degree. A second one exceeds that limit, and exceeding it places you on probation. Section 8.4 also lists 2 grades of C+ or below for a PhD student as an automatic probation trigger. Your 3.60 GPA is above the 3.5 minimum, so GPA is not the cause. A third C+ or below would require Academic Standing Committee review for possible dismissal, and any further grades beyond the limits can lead to a dismissal recommendation. Probation also carries a risk: being on probation continuously for two semesters is itself a trigger for committee review.",
+   "pages": [
+    27,
+    29
+   ],
+   "confidence": "medium",
+   "notes": "Pages 27 and 29 agree on probation but are worded differently. Page 27 says exceeding the one-grade limit gives probation, with a dismissal recommendation for further grades beyond it. Page 29 says 2 grades gives probation and 3 gives committee review. The handbook does not say which of your two C+ grades would be the one that counts, or whether you can retake a course to replace one. It also does not say whether a C+ in these courses still counts toward the 3.0 combined GPA for the Machine Learning certificate. The question does not say whether the courses are needed for your qualifying-exam coursework. The PhD qualifying-exam requirement (p.19) is a combined GPA of 3.75 across the four core/restricted-elective courses (in most specializations), so a C+ would likely hurt that regardless. The handbook does not address that interaction directly."
+  },
+  "fact_checker": {
+   "id": "q000774",
+   "my_answer": "No, only one of the two C+ grades can count toward your PhD, since PhD students may count only one C or C+; and yes, two grades of C+ or below automatically place a PhD student on academic probation, even though your 3.60 GPA is above the 3.5 minimum.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000774",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The answer adds that the handbook does not specify which C+ counts. This is accurate and useful, but it goes slightly beyond the two questions asked, so graders should not require it.",
+    "The 3.60 GPA is a deliberate distractor, which is acceptable for a scenario item. The question is a little tidy for a real student but plausible."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Academic standing: C grades and PhD probation",
+  "theme": "Limit on C/C+ grades counting toward the PhD and the probation trigger for PhD students.",
+  "tests": "PhD students can count only one grade of C or C+ toward the degree. Accumulating 2 grades of C+ or below automatically places a PhD student on academic probation (3 for MS students), regardless of overall GPA.",
+  "skill": "apply a rule to a case",
+  "text": "Academic standing: C grades and PhD probation. Limit on C/C+ grades counting toward the PhD and the probation trigger for PhD students. Tests: PhD students can count only one grade of C or C+ toward the degree. Accumulating 2 grades of C+ or below automatically places a PhD student on academic probation (3 for MS students), regardless of overall GPA. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000774",
+  "my_answer": "No. A PhD student can count only one C or C+ toward the degree, so only one of the two can count (p.27). Yes, you are on probation: two grades of C+ or below automatically trigger academic probation for PhD students (p.29), and exceeding the one-grade limit also does (p.27). This applies regardless of your 3.60 GPA.",
+  "pages": [
+   27,
+   29
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

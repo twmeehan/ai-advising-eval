@@ -1,0 +1,223 @@
+{
+ "question": "I'm wrapping up the Machine Learning certificate. I earned nine credits across three courses on the certificate lists, two from List A and one from List B, with a combined GPA of 3.7. I also got an S in a fourth listed course, from List B, which I took with the N prefix. How many certificate credits am I still short?",
+ "answer": "You are 3 credits short. The certificate requires 12 credits, and the S in the N-prefix course represents satisfactory work in a course taken for zero credit.",
+ "key_points": [
+  "The student still needs 3 certificate credits.",
+  "The Machine Learning certificate requires 12 credits.",
+  "The N-prefix course earns zero credits even with an S."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "Machine Learning: 12 credits (equivalent to 4 courses)",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 33,
+   "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+   "found_pages": [
+    33
+   ]
+  }
+ ],
+ "sections": [
+  "5",
+  "12.6"
+ ],
+ "topic": "Certificate credit shortfall",
+ "question_type": "numeric",
+ "difficulty": "medium",
+ "persona": "Machine Learning certificate student",
+ "id": "q000816",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:55:53",
+ "source": {
+  "idea": {
+   "category": "Graduate certificate and not-for-credit enrollment",
+   "theme": "A Machine Learning certificate student has three letter-graded certificate courses and an S in a fourth listed course taken with the N prefix.",
+   "tests": "The certificate has a credit and combined GPA requirement, and N-prefix enrollment is not for credit and uses S/U grading.",
+   "bank_sim": 0.7917
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Machine Learning certificate student has three letter-graded certificate courses and an S in a fourth listed course ta",
+   "at": "2026-12-13T18:55:53"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:57:00",
+   "version": {
+    "id": "q000816",
+    "question": "I'm wrapping up the Machine Learning certificate. I earned nine credits across three courses on the certificate lists, two from List A and one from List B, with a combined GPA of 3.7. I also got an S in a fourth listed course, from List B, which I took with the N prefix. How many certificate credits am I still short?",
+    "answer": "You are 3 credits short. The certificate requires 12 credits, and the S in the N-prefix course represents satisfactory work in a course taken for zero credit.",
+    "key_points": [
+     "The student still needs 3 certificate credits.",
+     "The Machine Learning certificate requires 12 credits.",
+     "The N-prefix course earns zero credits even with an S."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "Machine Learning: 12 credits (equivalent to 4 courses)",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 33,
+      "quote": "they will be graded\nwith either an “S” (satisfactory) or “U” (unsatisfactory).",
+      "found_pages": [
+       33
+      ]
+     }
+    ],
+    "sections": [
+     "5",
+     "12.6"
+    ],
+    "topic": "Certificate credit shortfall",
+    "question_type": "numeric",
+    "difficulty": "medium",
+    "persona": "Machine Learning certificate student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000816",
+     "answer": "You are 3 credits short, which is one more course. The Machine Learning certificate needs 12 credits (4 courses) with a combined GPA of at least 3.0. Your nine credits and 3.7 GPA count. The N-prefix course is a not-for-credit registration, graded S/U, so it earns no credit toward the certificate. Your fourth course can be from List A, or from List B because you are at one List B course and the maximum is two. You already satisfy the minimum of two List A courses.",
+     "pages": [
+      25,
+      53,
+      32,
+      33
+     ],
+     "confidence": "medium",
+     "notes": "The handbook never says outright that N-prefix courses cannot count toward a certificate. This is inferred from 'not for credit' in Section 12.6."
+    },
+    "fact_checker": {
+     "id": "q000816",
+     "my_answer": "3 credits short: the ML certificate needs 12 credits, and an N-prefix course is taken on a 'not for credit' basis (S/U), so only the 9 graded credits count.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000816",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The handbook says N-prefix courses are 'not for credit' and graded S/U, but it never states 'zero credits' outright. The zero-credit conclusion is a reasonable inference, and the answer and key points are consistent with it.",
+      "The 3.7 GPA is a distractor that does not affect the answer. This is acceptable for realism."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "numeric",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:57:00"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:57:45"
+  }
+ ],
+ "updated": "2026-12-13T18:57:45",
+ "reviews": {
+  "solver": {
+   "id": "q000816",
+   "answer": "You are 3 credits short, which is one more course. The Machine Learning certificate needs 12 credits (4 courses) with a combined GPA of at least 3.0. Your nine credits and 3.7 GPA count. The N-prefix course is a not-for-credit registration, graded S/U, so it earns no credit toward the certificate. Your fourth course can be from List A, or from List B because you are at one List B course and the maximum is two. You already satisfy the minimum of two List A courses.",
+   "pages": [
+    25,
+    53,
+    32,
+    33
+   ],
+   "confidence": "medium",
+   "notes": "The handbook never says outright that N-prefix courses cannot count toward a certificate. This is inferred from 'not for credit' in Section 12.6."
+  },
+  "fact_checker": {
+   "id": "q000816",
+   "my_answer": "3 credits short: the ML certificate needs 12 credits, and an N-prefix course is taken on a 'not for credit' basis (S/U), so only the 9 graded credits count.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000816",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The handbook says N-prefix courses are 'not for credit' and graded S/U, but it never states 'zero credits' outright. The zero-credit conclusion is a reasonable inference, and the answer and key points are consistent with it.",
+    "The 3.7 GPA is a distractor that does not affect the answer. This is acceptable for realism."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "numeric",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Machine Learning certificate credits and N-prefix courses",
+  "theme": "Computing remaining certificate credits when one course was taken not for credit.",
+  "tests": "The Machine Learning certificate requires 12 credits (4 courses). Courses taken with the N prefix are not for credit, and are graded S/U, so earn zero credits. 9 credits earned leaves 3 short.",
+  "skill": "count credits",
+  "text": "Machine Learning certificate credits and N-prefix courses. Computing remaining certificate credits when one course was taken not for credit. Tests: The Machine Learning certificate requires 12 credits (4 courses). Courses taken with the N prefix are not for credit, and are graded S/U, so earn zero credits. 9 credits earned leaves 3 short. Skill: count credits."
+ },
+ "audit": {
+  "id": "q000816",
+  "my_answer": "3 credits short. The ML certificate needs 12 credits (4 courses). An N-prefix course is taken on a 'not for credit' basis and graded S/U, so it adds 0 credits. The student has 9 credits: 2 List A and 1 List B, so one more for-credit course from List A or List B would satisfy the list constraints. The 3.7 GPA exceeds the 3.0 minimum.",
+  "pages": [
+   25,
+   32,
+   33,
+   53
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

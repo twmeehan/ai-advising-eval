@@ -1,0 +1,288 @@
+{
+ "question": "I'm a second-year PhD student. The professor supervising my Special Problems project agreed to supervise only that course, and I still have no research advisor. I drafted my annual IDP with that professor. Who should I work with on the IDP, and could my next registration be held up if the IDP isn't approved?",
+ "answer": "Work with the Graduate Program Director on your IDP, not your Special Problems supervisor, because you have no research advisor. Yes: if your annual IDP is not approved, you may face an academic block on your next registration until the IDP requirement is fulfilled.",
+ "key_points": [
+  "A PhD student without a research advisor works with the Graduate Program Director on the IDP.",
+  "Failing to receive approval for the annual IDP may block subsequent registration until the requirement is fulfilled."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "If a\nstudent has not secured an advisor, they should work with the Graduate Program Director.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students who fail to receive approval for\ntheir annual IDP may encounter an academic block on their subsequent registration until the IDP\nrequirement is fulfilled.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8"
+ ],
+ "topic": "IDP registration hold",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "second-year PhD student",
+ "id": "q000668",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:04",
+ "source": {
+  "idea": {
+   "category": "Special Problems supervision and IDP responsibility",
+   "theme": "A second-year PhD student who has a Special Problems supervisor but no formal research advisor and is preparing the annual Individual Development Plan.",
+   "tests": "Special Problems provides supervised research for second-year students who lack a research advisor. A student without an advisor develops the annual IDP with the Graduate Program Director.",
+   "bank_sim": 0.8006
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A second-year PhD student who has a Special Problems supervisor but no formal research advisor and is preparing the annu",
+   "at": "2026-12-13T18:31:04"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000668",
+    "question": "I'm a second-year PhD student. The professor supervising my Special Problems project agreed to supervise only that course. I still have no research advisor, and the annual IDP I drafted with that professor is still awaiting approval. Who should I work with on the IDP, and could the pending approval hold up my next registration?",
+    "answer": "Work with the Graduate Program Director on your IDP while you have no research advisor. Your next registration may be blocked until the IDP requirement is fulfilled.",
+    "key_points": [
+     "A PhD student without a research advisor works with the Graduate Program Director on the IDP.",
+     "An unapproved annual IDP may block subsequent registration until the requirement is fulfilled."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "In the absence of a research advisor, students must register for “Special\nProblems” in their second doctoral year.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "If a\nstudent has not secured an advisor, they should work with the Graduate Program Director.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students who fail to receive approval for\ntheir annual IDP may encounter an academic block on their subsequent registration until the IDP\nrequirement is fulfilled.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "8"
+    ],
+    "topic": "IDP registration hold",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "second-year PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000668",
+     "answer": "Since you have no research advisor, you should work on the IDP with the Graduate Program Director, not the Special Problems supervisor. Yes, the pending approval can hold up your next registration. Students whose annual IDP is not approved may face an academic block on subsequent registration until the requirement is fulfilled.",
+     "pages": [
+      28,
+      27
+     ],
+     "confidence": "high",
+     "notes": "The handbook says 'Graduate Program Director' here, while elsewhere it uses 'Graduate Director'. I treat them as the same person. Having no advisor within two years also triggers academic probation (pp.27, 29), which is separate from the IDP block."
+    },
+    "fact_checker": {
+     "id": "q000668",
+     "my_answer": "Without a research advisor, you work on the IDP with the Graduate Program Director. If your annual IDP is not approved, you may face an academic block on your next registration until the IDP requirement is fulfilled.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference says the next registration 'may be blocked' without stating the trigger. Page 28 ties the block to students who 'fail to receive approval for their annual IDP'. A pending IDP is not yet a failed approval, so the answer should make the block conditional on the IDP not being approved."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Rewrite the answer as: 'Since you have no research advisor, work with the Graduate Program Director on your IDP, not your Special Problems supervisor. If your annual IDP is not approved, you may face an academic block on your next registration until the IDP requirement is fulfilled.' Reword key point 2 to say: 'Failing to receive approval for the annual IDP may block subsequent registration until the requirement is fulfilled.' The p.20 Special Problems quote is optional context and can be dropped."
+    },
+    "quality": {
+     "id": "q000668",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "Minor: the question has two closely related parts (who to work with, and whether approval can block registration), which is acceptable. The answer matches the handbook's IDP rules for students without an advisor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the second question to ask whether registration could be held up if the IDP is not approved, so it matches the handbook's trigger (failing to receive approval). The answer now makes the block conditional. Reworded key point 2 and dropped the optional p.20 Special Problems evidence.",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000668",
+    "question": "I'm a second-year PhD student. The professor supervising my Special Problems project agreed to supervise only that course, and I still have no research advisor. I drafted my annual IDP with that professor. Who should I work with on the IDP, and could my next registration be held up if the IDP isn't approved?",
+    "answer": "Work with the Graduate Program Director on your IDP, not your Special Problems supervisor, because you have no research advisor. Yes: if your annual IDP is not approved, you may face an academic block on your next registration until the IDP requirement is fulfilled.",
+    "key_points": [
+     "A PhD student without a research advisor works with the Graduate Program Director on the IDP.",
+     "Failing to receive approval for the annual IDP may block subsequent registration until the requirement is fulfilled."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "If a\nstudent has not secured an advisor, they should work with the Graduate Program Director.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students who fail to receive approval for\ntheir annual IDP may encounter an academic block on their subsequent registration until the IDP\nrequirement is fulfilled.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8"
+    ],
+    "topic": "IDP registration hold",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "second-year PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000668",
+     "answer": "Because you have no research advisor, the handbook says to work with the Graduate Program Director (the ECE Graduate Director) on your IDP. A Special Problems supervisor is not a research advisor. Yes: a student who fails to get the annual IDP approved may face an academic block on subsequent registration until the IDP requirement is fulfilled. Note also that having no advisor within the first two years puts you on academic probation.",
+     "pages": [
+      28,
+      27,
+      20
+     ],
+     "confidence": "medium",
+     "notes": "The handbook says 'Graduate Program Director' for the IDP but elsewhere uses 'Graduate Director' (same role presumably). The handbook says the block 'may' occur, so it is not guaranteed. It does not say whether the draft you already made with the Special Problems professor needs to be redone; it only says that without an advisor you should work with the Director. Page 20 says students without an advisor register for Special Problems in the second year, which may tension with the probation rule on page 27, which counts no advisor within the first two years."
+    },
+    "fact_checker": {
+     "id": "q000668",
+     "my_answer": "With no research advisor, work on the IDP with the Graduate Program Director. Yes: failing to get the annual IDP approved may block subsequent registration until the requirement is fulfilled (p.28).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000668",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The question combines two closely related parts (who to work with on the IDP, and whether registration can be blocked), which is within the focus limit.",
+      "The handbook refers to the 'Graduate Program Director' in the IDP section and to the 'ECE Graduate Director' elsewhere. The answer follows the IDP wording, which is acceptable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:36:31"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000668",
+   "answer": "Because you have no research advisor, the handbook says to work with the Graduate Program Director (the ECE Graduate Director) on your IDP. A Special Problems supervisor is not a research advisor. Yes: a student who fails to get the annual IDP approved may face an academic block on subsequent registration until the IDP requirement is fulfilled. Note also that having no advisor within the first two years puts you on academic probation.",
+   "pages": [
+    28,
+    27,
+    20
+   ],
+   "confidence": "medium",
+   "notes": "The handbook says 'Graduate Program Director' for the IDP but elsewhere uses 'Graduate Director' (same role presumably). The handbook says the block 'may' occur, so it is not guaranteed. It does not say whether the draft you already made with the Special Problems professor needs to be redone; it only says that without an advisor you should work with the Director. Page 20 says students without an advisor register for Special Problems in the second year, which may tension with the probation rule on page 27, which counts no advisor within the first two years."
+  },
+  "fact_checker": {
+   "id": "q000668",
+   "my_answer": "With no research advisor, work on the IDP with the Graduate Program Director. Yes: failing to get the annual IDP approved may block subsequent registration until the requirement is fulfilled (p.28).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000668",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The question combines two closely related parts (who to work with on the IDP, and whether registration can be blocked), which is within the focus limit.",
+    "The handbook refers to the 'Graduate Program Director' in the IDP section and to the 'ECE Graduate Director' elsewhere. The answer follows the IDP wording, which is acceptable."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Annual IDP for PhD students",
+  "theme": "Who a PhD student without a research advisor works with on the annual IDP, and the registration consequence of not getting it approved.",
+  "tests": "A student who has not secured an advisor works with the Graduate Program Director on the IDP. Failure to receive approval of the annual IDP may cause an academic block on subsequent registration until the IDP requirement is fulfilled.",
+  "skill": "combine two rules",
+  "text": "Annual IDP for PhD students. Who a PhD student without a research advisor works with on the annual IDP, and the registration consequence of not getting it approved. Tests: A student who has not secured an advisor works with the Graduate Program Director on the IDP. Failure to receive approval of the annual IDP may cause an academic block on subsequent registration until the IDP requirement is fulfilled. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000668",
+  "my_answer": "Because you have no research advisor, work on the IDP with the Graduate Program Director. Yes: if your annual IDP is not approved, you may face an academic block on your next registration until the IDP requirement is fulfilled.",
+  "pages": [
+   28
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

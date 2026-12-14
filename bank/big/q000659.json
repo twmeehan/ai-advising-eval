@@ -1,0 +1,221 @@
+{
+ "question": "I'm checking my BS/MS plan for Software Engineering. My Rutgers undergraduate transcript lists both Programming Methodology courses. I got an A in 332:351 Programming Methodology II, and Degree Navigator shows it as unused. Do I have to take II again for the specialization, and can I transfer its credits toward the MS?",
+ "answer": "No to both. Your undergraduate transcript already shows 332:351, which satisfies the Programming Methodology II preparation requirement. The course is a 300-level ECE course, and BS/MS undergraduate transfers start at the 400 level for courses outside the Department of Mathematics.",
+ "key_points": [
+  "Programming Methodology II on the undergraduate transcript satisfies that preparation requirement.",
+  "The unused 332:351 credits are ineligible for transfer because the 300-level exception is for Mathematics."
+ ],
+ "evidence": [
+  {
+   "page": 40,
+   "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 26,
+   "quote": "Courses meant for transfer should be at the 400 level (or 300\nlevel for math courses) or higher and appear as “unused” within the Degree Navigator.",
+   "found_pages": [
+    26
+   ]
+  },
+  {
+   "page": 57,
+   "quote": "Mathematics Courses: For the Department of Mathematics, courses coded as 01:640 that are 300-\nlevel or above qualify for transfer.",
+   "found_pages": [
+    57
+   ]
+  }
+ ],
+ "sections": [
+  "7",
+  "Appendix B.6",
+  "Appendix F.1"
+ ],
+ "topic": "Programming preparation and transfer",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "BS/MS Software Engineering student",
+ "id": "q000659",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:02",
+ "source": {
+  "idea": {
+   "category": "BS/MS Software Engineering preparation and undergraduate transfer",
+   "theme": "Auditing whether Programming Methodology II on a BS/MS transcript can satisfy the specialization's preparation requirement and also supply MS credits if it is marked unused.",
+   "tests": "Software Engineering checks the undergraduate transcript for Programming Methodology II. BS/MS undergraduate transfers generally start at the 400 level, with a 300-level exception for Mathematics. The remedial programming courses do not count toward ECE residency.",
+   "bank_sim": 0.7783
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Auditing whether Programming Methodology II on a BS/MS transcript can satisfy the specialization's preparation requireme",
+   "at": "2026-12-13T18:31:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000659",
+    "question": "I'm checking my BS/MS plan for Software Engineering. My Rutgers undergraduate transcript lists both Programming Methodology courses. I got an A in 332:351 Programming Methodology II, and Degree Navigator shows it as unused. Do I have to take II again for the specialization, and can I transfer its credits toward the MS?",
+    "answer": "No to both. Your undergraduate transcript already shows 332:351, which satisfies the Programming Methodology II preparation requirement. The course is a 300-level ECE course, and BS/MS undergraduate transfers start at the 400 level for courses outside the Department of Mathematics.",
+    "key_points": [
+     "Programming Methodology II on the undergraduate transcript satisfies that preparation requirement.",
+     "The unused 332:351 credits are ineligible for transfer because the 300-level exception is for Mathematics."
+    ],
+    "evidence": [
+     {
+      "page": 40,
+      "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 26,
+      "quote": "Courses meant for transfer should be at the 400 level (or 300\nlevel for math courses) or higher and appear as “unused” within the Degree Navigator.",
+      "found_pages": [
+       26
+      ]
+     },
+     {
+      "page": 57,
+      "quote": "Mathematics Courses: For the Department of Mathematics, courses coded as 01:640 that are 300-\nlevel or above qualify for transfer.",
+      "found_pages": [
+       57
+      ]
+     }
+    ],
+    "sections": [
+     "7",
+     "Appendix B.6",
+     "Appendix F.1"
+    ],
+    "topic": "Programming preparation and transfer",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "BS/MS Software Engineering student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000659",
+     "answer": "No, you don't need to retake 332:351. The Software Engineering remedial courses (332:252 and 332:351) are only required if they are missing from your undergraduate transcript, and yours lists both. You also can't transfer 332:351 toward the MS. Only unused undergraduate courses at the 400 level or above (300 level or above for 01:640 math) are eligible, and 332:351 is a 300-level course. Showing as 'unused' in Degree Navigator does not by itself make a course valid. These remedial courses also never count toward ECE residency. Check with the Graduate Director before finalizing the plan.",
+     "pages": [
+      40,
+      26,
+      14,
+      57
+     ],
+     "confidence": "high",
+     "notes": "The handbook doesn't say directly that a 300-level non-math course is ineligible; this follows from the 400-level rule in Section 7 and Appendix F.1. The 'Programming Methodology' courses are undergraduate remedial courses and are not listed as transferable."
+    },
+    "fact_checker": {
+     "id": "q000659",
+     "my_answer": "No to both: your transcript already shows 332:351, so you need not retake it, and as a 300-level non-math course it cannot be transferred, since BS/MS undergraduate transfers must be 400-level or higher (300-level only for math).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000659",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The 300-level status of 332:351 is inferred from its course number, since the handbook does not state course levels explicitly. This is a minor gap.",
+      "Two related parts (preparation requirement and transfer eligibility) are within the focus limit."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:34:10"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000659",
+   "answer": "No, you don't need to retake 332:351. The Software Engineering remedial courses (332:252 and 332:351) are only required if they are missing from your undergraduate transcript, and yours lists both. You also can't transfer 332:351 toward the MS. Only unused undergraduate courses at the 400 level or above (300 level or above for 01:640 math) are eligible, and 332:351 is a 300-level course. Showing as 'unused' in Degree Navigator does not by itself make a course valid. These remedial courses also never count toward ECE residency. Check with the Graduate Director before finalizing the plan.",
+   "pages": [
+    40,
+    26,
+    14,
+    57
+   ],
+   "confidence": "high",
+   "notes": "The handbook doesn't say directly that a 300-level non-math course is ineligible; this follows from the 400-level rule in Section 7 and Appendix F.1. The 'Programming Methodology' courses are undergraduate remedial courses and are not listed as transferable."
+  },
+  "fact_checker": {
+   "id": "q000659",
+   "my_answer": "No to both: your transcript already shows 332:351, so you need not retake it, and as a 300-level non-math course it cannot be transferred, since BS/MS undergraduate transfers must be 400-level or higher (300-level only for math).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000659",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The 300-level status of 332:351 is inferred from its course number, since the handbook does not state course levels explicitly. This is a minor gap.",
+    "Two related parts (preparation requirement and transfer eligibility) are within the focus limit."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "BS/MS Software Engineering preparation and transfer credit",
+  "theme": "Whether a Programming Methodology II course already on the undergraduate transcript satisfies the prep requirement, and whether its 300-level credits can transfer to the MS.",
+  "tests": "Software Engineering specialization requires 332:252 and 332:351 only if missing from the undergraduate transcript. Undergraduate transfer credits must be at 400 level or higher, with the 300-level exception only for Mathematics (01:640) courses. 332:351 is a 300-level ECE course and not transferable.",
+  "skill": "combine two rules",
+  "text": "BS/MS Software Engineering preparation and transfer credit. Whether a Programming Methodology II course already on the undergraduate transcript satisfies the prep requirement, and whether its 300-level credits can transfer to the MS. Tests: Software Engineering specialization requires 332:252 and 332:351 only if missing from the undergraduate transcript. Undergraduate transfer credits must be at 400 level or higher, with the 300-level exception only for Mathematics (01:640) courses. 332:351 is a 300-level ECE course and not transferable. Skill: combine two rules."
+ },
+ "audit": {
+  "id": "q000659",
+  "my_answer": "No to both. The Software Engineering specialization requires 332:252 and 332:351 only if they are missing from the undergraduate transcript. Yours lists both, so you do not need to retake II. BS/MS undergraduate transfers must be at the 400 level, with a 300-level exception only for math (01:640) courses. 332:351 is a 300-level ECE course, so it cannot be transferred even though Degree Navigator shows it as unused.",
+  "pages": [
+   26,
+   40,
+   57
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

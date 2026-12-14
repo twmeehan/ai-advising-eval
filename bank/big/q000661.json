@@ -1,0 +1,212 @@
+{
+ "question": "One of my Software Engineering MS advisees just earned an F in Programming Methodology I, which she had to take because it was missing from her undergraduate transcript. Her GPA in degree coursework is 3.8. Does the fact that the failed course is remedial and earns no ECE residency credit keep it from automatically triggering probation?",
+ "answer": "No. An F in any course automatically triggers academic probation, including remedial Programming Methodology I. The course's exclusion from residency and the student's 3.8 GPA in degree coursework leave that trigger in effect.",
+ "key_points": [
+  "One F in any course automatically triggers academic probation.",
+  "The F in required remedial Programming Methodology I triggers probation despite the residency exclusion and strong degree-coursework GPA."
+ ],
+ "evidence": [
+  {
+   "page": 29,
+   "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:\n• Earning 1 F in any course.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+   "found_pages": [
+    40
+   ]
+  },
+  {
+   "page": 40,
+   "quote": "these remedial courses\ndo not contribute to the ECE residency requirement.",
+   "found_pages": [
+    40
+   ]
+  }
+ ],
+ "sections": [
+  "8.4",
+  "Appendix B.6"
+ ],
+ "topic": "Remedial course failure",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "faculty advisor",
+ "id": "q000661",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:02",
+ "source": {
+  "idea": {
+   "category": "Academic probation and failed remedial coursework",
+   "theme": "A Software Engineering MS student earns an F in required remedial Programming Methodology while maintaining a strong GPA in courses applied to the degree.",
+   "tests": "An F in any course automatically triggers probation. The programming courses are remedial and provide no ECE residency credits.",
+   "bank_sim": 0.7822
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A Software Engineering MS student earns an F in required remedial Programming Methodology while maintaining a strong GPA",
+   "at": "2026-12-13T18:31:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000661",
+    "question": "One of my Software Engineering MS advisees just earned an F in Programming Methodology I, which she had to take because it was missing from her undergraduate transcript. Her GPA in degree coursework is 3.8. Does the fact that the failed course is remedial and earns no ECE residency credit keep it from automatically triggering probation?",
+    "answer": "No. An F in any course automatically triggers academic probation, including remedial Programming Methodology I. The course's exclusion from residency and the student's 3.8 GPA in degree coursework leave that trigger in effect.",
+    "key_points": [
+     "One F in any course automatically triggers academic probation.",
+     "The F in required remedial Programming Methodology I triggers probation despite the residency exclusion and strong degree-coursework GPA."
+    ],
+    "evidence": [
+     {
+      "page": 29,
+      "quote": "Automatically Triggering Academic Probation: Graduate students will be placed on academic\nprobation under the following circumstances:\n• Earning 1 F in any course.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "Furthermore, if a student's undergraduate transcripts lack any of the following courses, they must be\ncompleted:\n• 332:252 Programming Methodology I\n• 332:351 Programming Methodology II",
+      "found_pages": [
+       40
+      ]
+     },
+     {
+      "page": 40,
+      "quote": "these remedial courses\ndo not contribute to the ECE residency requirement.",
+      "found_pages": [
+       40
+      ]
+     }
+    ],
+    "sections": [
+     "8.4",
+     "Appendix B.6"
+    ],
+    "topic": "Remedial course failure",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000661",
+     "answer": "No. The handbook says earning 1 F in any course automatically triggers academic probation. It has no exception for remedial courses or for courses that earn no residency credit, and her 3.8 GPA doesn't change that. A second F would require a committee review for possible dismissal.",
+     "pages": [
+      29,
+      40
+     ],
+     "confidence": "high",
+     "notes": "Residency is only relevant to degree-credit counting, not to the probation rules. A probation policy that differs for remedial courses is not mentioned anywhere. Whether an undergraduate-level remedial course counts for the GPA is also unaddressed."
+    },
+    "fact_checker": {
+     "id": "q000661",
+     "my_answer": "No: earning one F in any course automatically triggers academic probation, and the handbook makes no exception for remedial or non-residency courses or for a high GPA.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000661",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Easy single-rule application: one F triggers automatic probation regardless of residency or GPA. Value is modest but the item is valid and realistic for an advisor."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:34:10"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:41:49"
+  }
+ ],
+ "updated": "2026-12-13T18:41:49",
+ "reviews": {
+  "solver": {
+   "id": "q000661",
+   "answer": "No. The handbook says earning 1 F in any course automatically triggers academic probation. It has no exception for remedial courses or for courses that earn no residency credit, and her 3.8 GPA doesn't change that. A second F would require a committee review for possible dismissal.",
+   "pages": [
+    29,
+    40
+   ],
+   "confidence": "high",
+   "notes": "Residency is only relevant to degree-credit counting, not to the probation rules. A probation policy that differs for remedial courses is not mentioned anywhere. Whether an undergraduate-level remedial course counts for the GPA is also unaddressed."
+  },
+  "fact_checker": {
+   "id": "q000661",
+   "my_answer": "No: earning one F in any course automatically triggers academic probation, and the handbook makes no exception for remedial or non-residency courses or for a high GPA.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000661",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Easy single-rule application: one F triggers automatic probation regardless of residency or GPA. Value is modest but the item is valid and realistic for an advisor."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Academic probation triggers",
+  "theme": "Whether an F in a remedial course that gives no residency credit still automatically triggers probation.",
+  "tests": "One F in any course automatically triggers academic probation. Remedial Programming Methodology courses (332:252, 332:351) do not count toward ECE residency, but this does not exempt them from the F trigger. A high GPA does not prevent it.",
+  "skill": "apply a rule to a case",
+  "text": "Academic probation triggers. Whether an F in a remedial course that gives no residency credit still automatically triggers probation. Tests: One F in any course automatically triggers academic probation. Remedial Programming Methodology courses (332:252, 332:351) do not count toward ECE residency, but this does not exempt them from the F trigger. A high GPA does not prevent it. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000661",
+  "my_answer": "No. Earning 1 F in any course automatically triggers academic probation. The handbook makes no exception for remedial or non-residency courses, and a strong GPA does not offset this trigger.",
+  "pages": [
+   29,
+   40
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

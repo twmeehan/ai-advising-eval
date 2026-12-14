@@ -1,0 +1,622 @@
+{
+ "question": "I’m an F-1 ECE PhD student finishing my second year. My advisor and a company have planned a summer CPT project that will be part of my dissertation. I’d register for three research credits in 16:332:701, but I still have one unresolved Incomplete from last fall. Can I do CPT this summer if the Incomplete is still on my record when the job starts?",
+ "answer": "No. Section 8.2 says students with IN grades are not eligible for practical training, which includes CPT (Appendix G.2). Registering for 16:332:701 doesn't change that. The only Incomplete allowance is in the OPT rules (G.2.2): one IN from the immediately preceding semester. The handbook doesn't reconcile that with 8.2 for CPT, but a fall IN isn't from the semester before summer anyway. Note that 8.2 also required you to resolve a fall IN during spring or request a PIN conversion.",
+ "key_points": [
+  "Under Section 8.2, an unresolved Incomplete makes the student ineligible for practical training, which includes CPT, so CPT is not available.",
+  "The OPT rule allows one Incomplete only if it is from the immediately preceding semester. This is in tension with 8.2 and is unreconciled for CPT, and it would not cover a fall Incomplete for summer training."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 58,
+   "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+   "found_pages": [
+    58
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+   "found_pages": [
+    59
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 59,
+   "quote": "PhD students: They have the option to register for 1 to 9 credits of 16:332:701 or 16:332:702\n(Research in Electrical Engineering)",
+   "found_pages": [
+    59
+   ]
+  }
+ ],
+ "sections": [
+  "8.2",
+  "Appendix G.2",
+  "Appendix G.2.1",
+  "Appendix G.2.2"
+ ],
+ "topic": "PhD CPT eligibility",
+ "question_type": "multi_hop",
+ "difficulty": "hard",
+ "persona": "F-1 PhD student",
+ "id": "q000647",
+ "status": "rejected",
+ "revisions": 4,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:31:02",
+ "source": {
+  "idea": {
+   "category": "PhD CPT and an outstanding Incomplete",
+   "theme": "Checking whether a recent unresolved Incomplete affects a PhD student's CPT plan even when the student would register for research credits instead of claiming MS internship credit.",
+   "tests": "The academic-standing policy makes students with outstanding Incompletes ineligible for practical training. CPT is practical training regardless of which permitted registration option the PhD student selects.",
+   "bank_sim": 0.7433
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Checking whether a recent unresolved Incomplete affects a PhD student's CPT plan even when the student would register fo",
+   "at": "2026-12-13T18:31:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:34:10",
+   "version": {
+    "id": "q000647",
+    "question": "I’m an F-1 ECE PhD student finishing my second year. My advisor and a company have planned a summer CPT project that will be part of my dissertation. I’d register for three research credits in 16:332:701, but I still have one unresolved Incomplete from spring. Can I do CPT this summer if the Incomplete is still on my record when the job starts?",
+    "answer": "No. An unresolved Incomplete makes you ineligible for practical training, which includes CPT. Registering for PhD research credits is an allowed CPT registration option, but it does not change that eligibility rule.",
+    "key_points": [
+     "An outstanding Incomplete makes the student ineligible for CPT.",
+     "Registering for dissertation research credits does not remove the eligibility bar."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "PhD students: They have the option to register for 1 to 9 credits of 16:332:701 or 16:332:702\n(Research in Electrical Engineering)",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.1"
+    ],
+    "topic": "PhD CPT eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000647",
+     "answer": "Probably not while the Incomplete is on your record. Section 8.2 says students with IN grades are not eligible for TA/GA/Fellowship support or for-credit internships and practical training. CPT is practical training, so the Incomplete blocks it. Resolve it before the job starts and CPT could go ahead. The other CPT criteria appear met: two semesters completed, a project central to your dissertation, and summer registration of 0 credits or more (1-9 credits of 16:332:701 is allowed). You also need the ECE CPT Request Form, confirmation from the Graduate Director, and then the Rutgers Global application.",
+     "pages": [
+      28,
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is in tension here. The CPT eligibility list (G.2.1) says nothing about Incompletes, and the OPT section (G.2.2) allows one Incomplete if it is from the immediately preceding semester. Section 8.2 is a blanket bar on 'practical training' for anyone with an IN. I applied 8.2 to CPT, but the handbook does not say how the two sections interact. Section 8.2 also says an unresolved IN must be resolved within one semester, and the student should confirm with the Graduate Director and Rutgers Global."
+    },
+    "fact_checker": {
+     "id": "q000647",
+     "my_answer": "No. Section 8.2 bars students with IN grades from practical training, which includes CPT. The CPT section (G.2.1) has no exception for an Incomplete, so registering for 701 research credits does not help.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook is in tension here. Section 8.2 (p.28) is a blanket bar on 'practical training' for students with IN grades. The OPT section (G.2.2, p.59) allows one Incomplete if it is from the immediately preceding semester. This student's spring IN before a summer job is exactly that pattern. That carve-out is written only for OPT, and G.2.1 (CPT) has none, so 8.2 governs CPT. The answer should still say this explicitly, because a reader could carry the OPT exception over by analogy."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1. Add one sentence to the reference answer: 'The one-Incomplete allowance in the handbook applies only to OPT (p.59); the CPT criteria contain no such exception.'\n2. Add a key point: 'The one-preceding-semester Incomplete allowance is stated only for OPT and does not extend to CPT.'\n3. Add an evidence quote from p.59: 'Eligibility for OPT includes maintaining good academic standing and having no more than one \"Incomplete\" grade, granted it is from the immediately preceding semester.'\n4. Keep the answer under 80 words."
+    },
+    "quality": {
+     "id": "q000647",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Rests on the general Section 8.2 rule that students with IN grades are ineligible for practical training. Appendix G.2.2 (OPT) permits one Incomplete from the immediately preceding semester, which is in tension with 8.2. The item is about CPT, so the answer holds, but the reference should not present 8.2 as the only rule without noting this.",
+      "Whether the summer job start falls inside the one-semester window for resolving the spring Incomplete is not addressed. The answer does not depend on it, because 8.2 bars IN holders from practical training regardless."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the fact-checker's fix. The answer now states that the one-Incomplete allowance applies only to OPT and that the CPT criteria have no such exception. Added a matching key point and the verbatim p.59 OPT eligibility quote. Removed the 'registration doesn't remove the bar' key point to keep the key points minimal; the answer still covers it. The answer stays under 80 words.",
+   "at": "2026-12-13T18:34:59"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:36:31",
+   "version": {
+    "id": "q000647",
+    "question": "I’m an F-1 ECE PhD student finishing my second year. My advisor and a company have planned a summer CPT project that will be part of my dissertation. I’d register for three research credits in 16:332:701, but I still have one unresolved Incomplete from spring. Can I do CPT this summer if the Incomplete is still on my record when the job starts?",
+    "answer": "No. Section 8.2 bars students with Incomplete grades from practical training, which includes CPT. The handbook allows one Incomplete from the immediately preceding semester only for OPT; the CPT criteria contain no such exception. Registering for 16:332:701 research credits is a permitted CPT option for PhD students, but it does not change this eligibility rule.",
+    "key_points": [
+     "An outstanding Incomplete makes the student ineligible for practical training, including CPT.",
+     "The one-preceding-semester Incomplete allowance is stated only for OPT and does not extend to CPT."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "PhD students: They have the option to register for 1 to 9 credits of 16:332:701 or 16:332:702\n(Research in Electrical Engineering)",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.1",
+     "Appendix G.2.2"
+    ],
+    "topic": "PhD CPT eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000647",
+     "answer": "Probably not as the handbook is written. CPT eligibility requires two completed semesters, satisfactory academic progress, and a collaborative project central to the dissertation (you meet those). But the handbook says students with Incomplete (IN) grades are not eligible for for-credit internships and practical training. Separately, OPT allows at most one Incomplete, and only if it is from the immediately preceding semester. Resolve the Incomplete before the job starts, or ask the Graduate Director. If you do get CPT, 1-9 credits of 16:332:701 (your 3 credits) is a permitted registration; summer needs a minimum of 0 credits for full-time status.",
+     "pages": [
+      8,
+      28,
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook's Incomplete rule (p.28) covers 'practical training' generally, and the CPT section (p.58-59) does not mention Incompletes. The only explicit Incomplete exception (one from the immediately preceding semester) is in the OPT paragraph, so applying it to CPT is an inference. A spring Incomplete would also normally be due within one semester. The question does not say whether the project and advisor letters are already in place."
+    },
+    "fact_checker": {
+     "id": "q000647",
+     "my_answer": "Under Section 8.2, probably not: students with IN grades are not eligible for practical training, and G.2 classes CPT as practical training. But the OPT section allows one Incomplete from the immediately preceding semester, which conflicts with 8.2, and the CPT section says nothing about Incompletes.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference gives a flat 'No' and says the one-Incomplete allowance applies 'only for OPT', presenting it as a clean, narrow exception. In fact the OPT text (p.59) contradicts Section 8.2 (p.28). Section 8.2 bars students with IN grades from 'practical training', which by p.58 includes OPT, yet p.59 lets OPT applicants have one IN. The handbook is inconsistent on Incompletes and practical training. Applying the general bar to CPT is a reasonable reading, but it is an inference, not an explicit CPT rule.",
+      "Key point 2 ('does not extend to CPT') states as settled something the handbook never addresses. The CPT criteria on pp.58-59 are silent on Incompletes."
+     ],
+     "missing_conditions_or_conflicts": [
+      "Section 8.2 (p.28) conflicts with the OPT eligibility text (p.59). This student's Incomplete is from the immediately preceding semester (spring before summer), so the conflict decides the outcome. The answer must disclose it rather than paper over it."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "1. Replace the answer with: 'Probably not as written. Section 8.2 says students with IN grades are not eligible for practical training, and the handbook classes CPT as practical training. The CPT criteria do not mention Incompletes. The OPT section allows one Incomplete from the immediately preceding semester, but that conflicts with Section 8.2, and nothing extends it to CPT. Resolve the Incomplete before the start date or confirm with the ECE Graduate Director. Registering for 16:332:701 does not change this.' 2. Reword key point 2: 'The handbook allows one preceding-semester Incomplete only in the OPT section, which is in tension with Section 8.2; the CPT section is silent.' 3. Alternatively, reject the item if conflict-dependent items are excluded."
+    },
+    "quality": {
+     "id": "q000647",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 5
+     },
+     "issues": [
+      "Section 8.2 bars students with an Incomplete from practical training, while Appendix G.2.2 allows one Incomplete from the immediately preceding semester for OPT. The answer resolves this tension correctly for CPT, but the reference should not present the OPT allowance as if it were ambiguous for CPT.",
+      "The spring Incomplete may also be past its one-semester resolution window by summer, but the answer does not depend on this, so the item is still gradeable."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Narrowed the question instead of hedging the answer. The Incomplete is now from 'last fall', not 'spring', so it falls outside the OPT allowance (one Incomplete from the immediately preceding semester). The Section 8.2 vs. OPT tension therefore no longer affects the outcome, and the answer is a clean 'No' under either reading. Dropped the disputed key point that said the OPT allowance 'do",
+   "at": "2026-12-13T18:37:14"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:38:43",
+   "version": {
+    "id": "q000647",
+    "question": "I’m an F-1 ECE PhD student finishing my second year. My advisor and a company have planned a summer CPT project that will be part of my dissertation. I’d register for three research credits in 16:332:701, but I still have one unresolved Incomplete from last fall. Can I do CPT this summer if the Incomplete is still on my record when the job starts?",
+    "answer": "No. Section 8.2 says students with IN grades are not eligible for practical training, and the handbook classes CPT as practical training. The only Incomplete allowance in the handbook, in the OPT section, covers one Incomplete from the immediately preceding semester, and a fall Incomplete at summer is not from that semester. Registering for 16:332:701 is a permitted CPT option for PhD students but does not change this.",
+    "key_points": [
+     "An unresolved Incomplete makes the student ineligible for practical training, which includes CPT, so CPT is not available."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "PhD students: They have the option to register for 1 to 9 credits of 16:332:701 or 16:332:702\n(Research in Electrical Engineering)",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.1",
+     "Appendix G.2.2"
+    ],
+    "topic": "PhD CPT eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000647",
+     "answer": "No. Under Section 8.2, students with Incomplete (IN) grades are not eligible for TA/GA/Fellowship support, for-credit internships, or practical training, and CPT is practical training. So the open Incomplete bars CPT until it is cleared. If you resolve the Incomplete (or the office converts it to a Permanent Incomplete) before the job starts, check your eligibility again. Your plan otherwise fits the CPT rules: you have two semesters completed, a collaborative project central to your dissertation, and 1-9 credits of 16:332:701/702 (or 0-credit 16:332:844) for CPT. Application steps: submit the ECE CPT Request Form to the Graduate Director, then apply through Rutgers Global.",
+     "pages": [
+      28,
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The CPT section (G.2.1) lists no Incomplete criterion. The bar comes only from the general statement in 8.2 that IN grades block 'practical training'. The OPT section (G.2.2) separately allows one Incomplete from the immediately preceding semester, which is in tension with the blanket 8.2 bar. That exception is written only for OPT, not CPT. A fall Incomplete is also normally due within one semester (by end of spring), so it should already be resolved or converted to a PIN by summer. Whether a PIN would then lift the bar is not stated (see q000672). Confirm with the Graduate Program Office and Rutgers Global."
+    },
+    "fact_checker": {
+     "id": "q000647",
+     "my_answer": "No. Section 8.2 makes students with IN grades ineligible for practical training, CPT is a form of practical training, and the CPT section has no Incomplete exception.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The sentence about the OPT allowance (p.59) is misleading. It implies the one-Incomplete allowance could apply to CPT and fails only because the fall grade is not from the immediately preceding semester. The handbook writes that allowance only under OPT (G.2.2, p.59). It is not a CPT rule, so the timing analysis does not belong in a CPT answer.",
+      "Calling it 'the only Incomplete allowance in the handbook' is extraneous to this CPT question."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook is internally inconsistent on Incompletes and practical training. Section 8.2 (p.28) bars all practical training for students with IN grades, but the OPT section (p.59) permits one Incomplete from the immediately preceding semester. This does not change the CPT answer, because the exception is written only for OPT. The answer should not lean on that exception."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the reference answer with: 'No. Section 8.2 says students with IN grades are not eligible for practical training, and the handbook lists CPT as practical training (Appendix G.2). The CPT eligibility rules give no exception for Incompletes. Registering for 16:332:701 is a permitted CPT option for PhD students but does not change this.' Remove the OPT-allowance sentence and drop the p.59 OPT evidence quote. Keep the p.28, p.58 and p.59 PhD-registration quotes."
+    },
+    "quality": {
+     "id": "q000647",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The answer calls the OPT one-Incomplete rule 'the only Incomplete allowance in the handbook.' That overstates the text. It also does not flag that Section 8.2 (no practical training with IN grades) and the OPT rule (one IN from the immediately preceding semester is allowed) read in tension. The conclusion holds either way, because the fall Incomplete is not from the immediately preceding semester.",
+      "Registering for 16:332:701 is a distractor that does not change the answer, but it is harmless."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Applied the fact-checker fix. I removed the OPT-allowance sentence, which wrongly implied the OPT Incomplete exception could apply to CPT. I dropped the p.59 OPT evidence quote and Appendix G.2.2 from sections. The answer now rests only on the Section 8.2 bar, CPT being classed as practical training, and the CPT rules having no Incomplete exception. The question is unchanged.",
+   "at": "2026-12-13T18:39:08"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:39:43",
+   "version": {
+    "id": "q000647",
+    "question": "I’m an F-1 ECE PhD student finishing my second year. My advisor and a company have planned a summer CPT project that will be part of my dissertation. I’d register for three research credits in 16:332:701, but I still have one unresolved Incomplete from last fall. Can I do CPT this summer if the Incomplete is still on my record when the job starts?",
+    "answer": "No. Section 8.2 says students with IN grades are not eligible for practical training, and the handbook lists CPT as practical training (Appendix G.2). The CPT eligibility rules give no exception for Incompletes. Registering for 16:332:701 is a permitted CPT option for PhD students but does not change this.",
+    "key_points": [
+     "An unresolved Incomplete makes the student ineligible for practical training, which includes CPT, so CPT is not available."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "PhD students: They have the option to register for 1 to 9 credits of 16:332:701 or 16:332:702\n(Research in Electrical Engineering)",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.1"
+    ],
+    "topic": "PhD CPT eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000647",
+     "answer": "No. Hold off on the CPT until the Incomplete is cleared. Section 8.2 says students with IN grades are not eligible for for-credit internships and practical training, and CPT is practical training. The Incomplete from last fall should already have been resolved by now, because an IN must be cleared within one semester of the original semester. Resolve it (or request conversion to a Permanent Incomplete through the Graduate Program Office), then apply. The rest of your plan is fine: you've done two semesters, the project is part of your dissertation, and 1-9 credits of 16:332:701 are allowed for PhD students during CPT. The process is the ECE CPT Request Form to the Graduate Director, then Rutgers Global.",
+     "pages": [
+      28,
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is not fully consistent. The CPT criteria in G.2.1 never mention Incompletes, but 8.2 bars practical training for students with any IN grade. OPT (G.2.2) allows one IN if it is from the immediately preceding semester, and a fall IN is not from the preceding semester in summer, so that exception would not help here either. Whether the 8.2 bar applies to CPT is my reading, since 8.2 says 'practical training' generally. A PIN conversion is mentioned in 8.2 but its effect on eligibility is not stated. Final CPT approval rests with Rutgers Global."
+    },
+    "fact_checker": {
+     "id": "q000647",
+     "my_answer": "No: Section 8.2 makes students with IN grades ineligible for practical training, which includes CPT, so an unresolved fall Incomplete blocks summer CPT; registering for 16:332:701 does not change this.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The handbook is in tension: 8.2 bars practical training for any IN, while G.2.2 lets OPT applicants have one IN from the immediately preceding semester. This does not change the answer. For a summer CPT the immediately preceding semester is spring, not fall, and the exception is written only for OPT. The fall IN is also past the one-semester resolution window in 8.2. The 'No' holds under every reading."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000647",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer treats 'practical training' as one category with no exceptions. Appendix G.2.2 (OPT) allows one Incomplete from the immediately preceding semester, while Section 8.2 says any IN bars practical training. The answer's claim that the rules give no exception is only true for CPT, and it does not mention this tension.",
+      "The answer does not address the timing detail in the question. The IN is from last fall, so under Section 8.2's one-semester window it may already need conversion to a PIN, and the handbook's rule on this is relevant to whether it is 'still on my record.'"
+     ],
+     "verdict": "revise",
+     "fix": "Keep the question. Rewrite the answer so it says: Under Section 8.2, students with IN grades are not eligible for practical training. The handbook lists CPT as practical training (Appendix G.2), and the CPT criteria in G.2.1 do not mention Incompletes, so the strict reading is that CPT is not available while the IN is unresolved. Registering for 16:332:701 does not change this. Then note the tension: Appendix G.2.2 allows OPT with one Incomplete from the immediately preceding semester, and the handbook does not explicitly reconcile this with 8.2 for CPT. Update the key points to match: (1) an unresolved IN under Section 8.2 blocks practical training, and CPT is treated as practical training; (2) the handbook's OPT rule allows one IN from the preceding semester, which conflicts with this, and the handbook does not reconcile it for CPT.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Kept the question. Rewrote the answer to say the strict reading under 8.2 bars CPT while an IN remains. Removed the overstated 'no exception' claim. Added the unreconciled tension with the OPT rule in G.2.2, and noted that the OPT allowance would not apply anyway, because a fall IN is not from the semester immediately before summer. Briefly addressed the timing issue: 8.2's one-semester w",
+   "at": "2026-12-13T18:40:15"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:40:46",
+   "version": {
+    "id": "q000647",
+    "question": "I’m an F-1 ECE PhD student finishing my second year. My advisor and a company have planned a summer CPT project that will be part of my dissertation. I’d register for three research credits in 16:332:701, but I still have one unresolved Incomplete from last fall. Can I do CPT this summer if the Incomplete is still on my record when the job starts?",
+    "answer": "No. Section 8.2 says students with IN grades are not eligible for practical training, which includes CPT (Appendix G.2). Registering for 16:332:701 doesn't change that. The only Incomplete allowance is in the OPT rules (G.2.2): one IN from the immediately preceding semester. The handbook doesn't reconcile that with 8.2 for CPT, but a fall IN isn't from the semester before summer anyway. Note that 8.2 also required you to resolve a fall IN during spring or request a PIN conversion.",
+    "key_points": [
+     "Under Section 8.2, an unresolved Incomplete makes the student ineligible for practical training, which includes CPT, so CPT is not available.",
+     "The OPT rule allows one Incomplete only if it is from the immediately preceding semester. This is in tension with 8.2 and is unreconciled for CPT, and it would not cover a fall Incomplete for summer training."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Students with IN grades will not be\neligible for TA/GA/Fellowship support or for-credit internships and practical training.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 58,
+      "quote": "Practical Training (CPT and OPT): This program grants F-1 students temporary off-campus\nemployment opportunities to further their expertise or broaden their knowledge in their respective fields\nof study.",
+      "found_pages": [
+       58
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "Eligibility for OPT includes maintaining good academic standing and having no more than one\n“Incomplete” grade, granted it is from the immediately preceding semester.",
+      "found_pages": [
+       59
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Students receiving an “Incomplete” (IN) grade must resolve it within one semester following the original\nsemester.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 59,
+      "quote": "PhD students: They have the option to register for 1 to 9 credits of 16:332:701 or 16:332:702\n(Research in Electrical Engineering)",
+      "found_pages": [
+       59
+      ]
+     }
+    ],
+    "sections": [
+     "8.2",
+     "Appendix G.2",
+     "Appendix G.2.1",
+     "Appendix G.2.2"
+    ],
+    "topic": "PhD CPT eligibility",
+    "question_type": "multi_hop",
+    "difficulty": "hard",
+    "persona": "F-1 PhD student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000647",
+     "answer": "No, not while the Incomplete is still on your record. Section 8.2 says students with IN grades are not eligible for for-credit internships and practical training, and CPT is practical training. You otherwise look eligible: you have two semesters in the department, the project is central to your dissertation, and 3 credits of 16:332:701 is an allowed registration (summer needs a minimum of 0 credits). Resolve the Incomplete before the CPT starts, and have the ECE CPT Request Form approved by the Graduate Director before applying through Rutgers Global.",
+     "pages": [
+      28,
+      58,
+      59
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is not fully consistent. The CPT criteria (p.58-59) do not mention Incompletes. Section 8.2 (p.28) bars practical training for students with IN grades. The OPT paragraph (p.59) tolerates one Incomplete only if it is from the immediately preceding semester. A fall Incomplete would not be the immediately preceding semester by summer. Sec 8.2 also says an unresolved IN should be converted to a PIN after one semester. The handbook does not say whether a PIN blocks CPT, though it does limit degree endorsement to students with no more than two PINs. Whether the ECE office would apply 8.2 to CPT in practice should be confirmed with the Graduate Director. Rutgers Global makes the final approval, and processing takes 10-15 working days, so plan ahead.",
+     "confidence_note": ""
+    },
+    "fact_checker": {
+     "id": "q000647",
+     "my_answer": "No. Section 8.2 makes students with IN grades ineligible for practical training, which includes CPT. The only Incomplete allowance is in the OPT rules, and it covers only an IN from the immediately preceding semester, so a fall IN would not qualify for summer training in any case.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The final sentence ('8.2 also required you to resolve a fall IN during spring or request a PIN conversion') is extraneous to what was asked. It is also imprecise. Section 8.2 (p.28) says only 'within one semester following the original semester', and the handbook treats summer as a semester for CPT purposes (p.58), so 'during spring' is an interpretation. The sentence may also imply that converting to a PIN would restore CPT eligibility, which the handbook never says."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The tension between 8.2 and the OPT Incomplete allowance in G.2.2 is acknowledged in the answer. The core 'No' holds under either reading, because the fall IN is not from the semester immediately before summer."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Delete the last sentence of the reference answer ('Note that 8.2 also required you to resolve a fall IN during spring or request a PIN conversion.'). Remove the matching evidence quote ('Students receiving an \"Incomplete\" (IN) grade must resolve it within one semester following the original semester.'), since it is only needed for that sentence. Keep the rest of the answer and both key points unchanged."
+    },
+    "quality": {
+     "id": "q000647",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer and key_points go beyond the question. The OPT-rule tension in G.2.2 concerns OPT, not CPT, and the asker never mentions OPT. The second key point and the closing note about resolving a fall IN during spring are extra content.",
+      "The answer runs past the roughly 80-word guideline once the extra OPT and PIN material is included.",
+      "'Hard' overstates the difficulty. The answer rests on one explicit rule in 8.2 (IN grades bar practical training) plus the CPT registration context, which is a medium-level multi-hop."
+     ],
+     "verdict": "revise",
+     "fix": "Trim the answer and key_points to the CPT question only. Keep one key point: under Section 8.2, a student with an unresolved Incomplete is not eligible for practical training, which includes CPT, so the summer CPT plan cannot proceed, and registering for 16:332:701 does not change this. Delete the OPT key point and the OPT and PIN sentences. Change difficulty from 'hard' to 'medium'. Keep question_type as 'multi_hop'.",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "still failing review after the revision limit",
+   "at": "2026-12-13T18:40:46"
+  }
+ ],
+ "updated": "2026-12-13T18:40:46",
+ "reviews": {
+  "solver": {
+   "id": "q000647",
+   "answer": "No, not while the Incomplete is still on your record. Section 8.2 says students with IN grades are not eligible for for-credit internships and practical training, and CPT is practical training. You otherwise look eligible: you have two semesters in the department, the project is central to your dissertation, and 3 credits of 16:332:701 is an allowed registration (summer needs a minimum of 0 credits). Resolve the Incomplete before the CPT starts, and have the ECE CPT Request Form approved by the Graduate Director before applying through Rutgers Global.",
+   "pages": [
+    28,
+    58,
+    59
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is not fully consistent. The CPT criteria (p.58-59) do not mention Incompletes. Section 8.2 (p.28) bars practical training for students with IN grades. The OPT paragraph (p.59) tolerates one Incomplete only if it is from the immediately preceding semester. A fall Incomplete would not be the immediately preceding semester by summer. Sec 8.2 also says an unresolved IN should be converted to a PIN after one semester. The handbook does not say whether a PIN blocks CPT, though it does limit degree endorsement to students with no more than two PINs. Whether the ECE office would apply 8.2 to CPT in practice should be confirmed with the Graduate Director. Rutgers Global makes the final approval, and processing takes 10-15 working days, so plan ahead.",
+   "confidence_note": ""
+  },
+  "fact_checker": {
+   "id": "q000647",
+   "my_answer": "No. Section 8.2 makes students with IN grades ineligible for practical training, which includes CPT. The only Incomplete allowance is in the OPT rules, and it covers only an IN from the immediately preceding semester, so a fall IN would not qualify for summer training in any case.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [
+    "The final sentence ('8.2 also required you to resolve a fall IN during spring or request a PIN conversion') is extraneous to what was asked. It is also imprecise. Section 8.2 (p.28) says only 'within one semester following the original semester', and the handbook treats summer as a semester for CPT purposes (p.58), so 'during spring' is an interpretation. The sentence may also imply that converting to a PIN would restore CPT eligibility, which the handbook never says."
+   ],
+   "missing_conditions_or_conflicts": [
+    "The tension between 8.2 and the OPT Incomplete allowance in G.2.2 is acknowledged in the answer. The core 'No' holds under either reading, because the fall IN is not from the semester immediately before summer."
+   ],
+   "evidence_ok": true,
+   "verdict": "revise",
+   "fix": "Delete the last sentence of the reference answer ('Note that 8.2 also required you to resolve a fall IN during spring or request a PIN conversion.'). Remove the matching evidence quote ('Students receiving an \"Incomplete\" (IN) grade must resolve it within one semester following the original semester.'), since it is only needed for that sentence. Keep the rest of the answer and both key points unchanged."
+  },
+  "quality": {
+   "id": "q000647",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The reference answer and key_points go beyond the question. The OPT-rule tension in G.2.2 concerns OPT, not CPT, and the asker never mentions OPT. The second key point and the closing note about resolving a fall IN during spring are extra content.",
+    "The answer runs past the roughly 80-word guideline once the extra OPT and PIN material is included.",
+    "'Hard' overstates the difficulty. The answer rests on one explicit rule in 8.2 (IN grades bar practical training) plus the CPT registration context, which is a medium-level multi-hop."
+   ],
+   "verdict": "revise",
+   "fix": "Trim the answer and key_points to the CPT question only. Keep one key point: under Section 8.2, a student with an unresolved Incomplete is not eligible for practical training, which includes CPT, so the summer CPT plan cannot proceed, and registering for 16:332:701 does not change this. Delete the OPT key point and the OPT and PIN sentences. Change difficulty from 'hard' to 'medium'. Keep question_type as 'multi_hop'.",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ }
+}

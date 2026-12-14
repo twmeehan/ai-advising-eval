@@ -1,0 +1,245 @@
+{
+ "question": "I’m advising a Signal and Information Processing PhD student who has one qualifying-exam math elective left. A 711:685 section on Stochastic Scheduling fits better, but the student can also take 640:515. Which one qualifies under the standard course list, and what’s the minimum grade?",
+ "answer": "Take 640:515 and earn at least a B+. The list accepts Mathematics (640) courses at the 500 level or above and specifies Convex Analysis and Optimization as the eligible 711:685 topic.",
+ "key_points": [
+  "640:515 qualifies under the Mathematics (640) rule for courses at the 500 level or above.",
+  "The Stochastic Scheduling section of 711:685 does not qualify under the listed Convex Analysis and Optimization entry.",
+  "The minimum mathematics elective grade is B+."
+ ],
+ "evidence": [
+  {
+   "page": 46,
+   "quote": "• 640:5xx Any course in Mathematics (640) at the 500 level or above",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "page": 46,
+   "quote": "• 711:685 Special Topics in Operations Research: Convex Analysis and Optimization",
+   "found_pages": [
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "page": 46,
+   "quote": "1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+   "found_pages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    50
+   ]
+  }
+ ],
+ "sections": [
+  "Appendix C.3"
+ ],
+ "topic": "Qualifying math topic restriction",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "PhD faculty advisor",
+ "id": "q000846",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:56:09",
+ "source": {
+  "idea": {
+   "category": "PhD qualifying mathematics topic restrictions",
+   "theme": "Checking a Signal and Information Processing student's plan to use a 711:685 section on a different topic when a graduate Mathematics course is also available.",
+   "tests": "Appendix C.3 lists 711:685 for Convex Analysis and Optimization and separately allows any Mathematics 640 course at the 500 level or above. The mathematics elective requires B+ or higher.",
+   "bank_sim": 0.8253
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Checking a Signal and Information Processing student's plan to use a 711:685 section on a different topic when a graduat",
+   "at": "2026-12-13T18:56:09"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:57:33",
+   "version": {
+    "id": "q000846",
+    "question": "I’m advising a Signal and Information Processing PhD student who has one qualifying-exam math elective left. A 711:685 section on Stochastic Scheduling fits better, but the student can also take 640:515. Which one qualifies under the standard course list, and what’s the minimum grade?",
+    "answer": "Take 640:515 and earn at least a B+. The list accepts Mathematics (640) courses at the 500 level or above and specifies Convex Analysis and Optimization as the eligible 711:685 topic.",
+    "key_points": [
+     "640:515 qualifies under the Mathematics (640) rule for courses at the 500 level or above.",
+     "The Stochastic Scheduling section of 711:685 does not qualify under the listed Convex Analysis and Optimization entry.",
+     "The minimum mathematics elective grade is B+."
+    ],
+    "evidence": [
+     {
+      "page": 46,
+      "quote": "• 640:5xx Any course in Mathematics (640) at the 500 level or above",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50,
+       51,
+       52
+      ]
+     },
+     {
+      "page": 46,
+      "quote": "• 711:685 Special Topics in Operations Research: Convex Analysis and Optimization",
+      "found_pages": [
+       45,
+       46,
+       47,
+       48,
+       49
+      ]
+     },
+     {
+      "page": 46,
+      "quote": "1 Mathematics Elective course with a grade of B+\nor higher from the provided lists.",
+      "found_pages": [
+       44,
+       45,
+       46,
+       47,
+       48,
+       50
+      ]
+     }
+    ],
+    "sections": [
+     "Appendix C.3"
+    ],
+    "topic": "Qualifying math topic restriction",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "PhD faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000846",
+     "answer": "Both qualify under the Signal and Information Processing math elective list (C.3), and either needs a grade of B+ or higher. 640:515 qualifies through the entry \"640:5xx Any course in Mathematics (640) at the 500 level or above\". 711:685 is listed only as \"Special Topics in Operations Research: Convex Analysis and Optimization\". A Stochastic Scheduling section is a different topic, so it is not clearly covered by that listing. The safe choice under the standard list is 640:515. For the 711:685 Stochastic Scheduling section, get written approval from the Graduate Program Office before enrolling, because retrospective substitution requests may be declined.",
+     "pages": [
+      19,
+      46
+     ],
+     "confidence": "medium",
+     "notes": "The handbook lists 711:685 by a specific topic title, so whether other topic sections qualify is not stated. I treated this as unclear and recommended pre-approval. 640:515 appears in the MS Systems and Controls list (B.4), but for the PhD it qualifies through the 640:5xx catch-all in C.3."
+    },
+    "fact_checker": {
+     "id": "q000846",
+     "my_answer": "640:515 qualifies under C.3's '640:5xx' entry, while 711:685 is listed only for the Convex Analysis and Optimization topic, and the math elective needs a B+ or higher (p.46).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000846",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Tests whether a restricted math elective qualifies under the 640:5xx rule and the topic-specific 711:685 entry, with the B+ grade rule. Gradeable and handbook-specific, though fairly direct."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:57:33"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:58:12"
+  }
+ ],
+ "updated": "2026-12-13T18:58:12",
+ "reviews": {
+  "solver": {
+   "id": "q000846",
+   "answer": "Both qualify under the Signal and Information Processing math elective list (C.3), and either needs a grade of B+ or higher. 640:515 qualifies through the entry \"640:5xx Any course in Mathematics (640) at the 500 level or above\". 711:685 is listed only as \"Special Topics in Operations Research: Convex Analysis and Optimization\". A Stochastic Scheduling section is a different topic, so it is not clearly covered by that listing. The safe choice under the standard list is 640:515. For the 711:685 Stochastic Scheduling section, get written approval from the Graduate Program Office before enrolling, because retrospective substitution requests may be declined.",
+   "pages": [
+    19,
+    46
+   ],
+   "confidence": "medium",
+   "notes": "The handbook lists 711:685 by a specific topic title, so whether other topic sections qualify is not stated. I treated this as unclear and recommended pre-approval. 640:515 appears in the MS Systems and Controls list (B.4), but for the PhD it qualifies through the 640:5xx catch-all in C.3."
+  },
+  "fact_checker": {
+   "id": "q000846",
+   "my_answer": "640:515 qualifies under C.3's '640:5xx' entry, while 711:685 is listed only for the Convex Analysis and Optimization topic, and the math elective needs a B+ or higher (p.46).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000846",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Tests whether a restricted math elective qualifies under the 640:5xx rule and the topic-specific 711:685 entry, with the B+ grade rule. Gradeable and handbook-specific, though fairly direct."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying exam: Signal and Information Processing math elective list",
+  "theme": "Determining which of two courses qualifies as the math elective on the standard list and the minimum grade required.",
+  "tests": "The list accepts any Mathematics (640) course at the 500 level or above, so 640:515 qualifies. For 711:685 only the Convex Analysis and Optimization special topic is listed, so a Stochastic Scheduling section does not qualify. The math elective requires a grade of B+ or higher.",
+  "skill": "apply a rule to a case",
+  "text": "PhD qualifying exam: Signal and Information Processing math elective list. Determining which of two courses qualifies as the math elective on the standard list and the minimum grade required. Tests: The list accepts any Mathematics (640) course at the 500 level or above, so 640:515 qualifies. For 711:685 only the Convex Analysis and Optimization special topic is listed, so a Stochastic Scheduling section does not qualify. The math elective requires a grade of B+ or higher. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000846",
+  "my_answer": "640:515 qualifies under the C.3 entry '640:5xx Any course in Mathematics (640) at the 500 level or above'. The only listed 711:685 topic is Convex Analysis and Optimization, so a Stochastic Scheduling section does not qualify. The minimum grade is B+. A substitution petition would not help either, because PhD substitutions must be Rutgers ECE courses.",
+  "pages": [
+   19,
+   46
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

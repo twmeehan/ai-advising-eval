@@ -1,0 +1,427 @@
+{
+ "question": "As an MS student, how many ECE Colloquium talks and how many Guest Speaker Series talks do I need to attend to get credit for 16:332:699?",
+ "answer": "The handbook doesn't specify a number or a per-series split. It only says MS students must be formally enrolled and attend a minimum number of seminars 'deriving from both the ECE Colloquium and the ECE Guest Speaker Series,' following the requirements on the Colloquium Canvas site. Check that Canvas site for the actual counts.",
+ "key_points": [
+  "The handbook does not state the number of talks or a split between the ECE Colloquium and the Guest Speaker Series.",
+  "The attendance requirements are set on the Colloquium Canvas site."
+ ],
+ "evidence": [
+  {
+   "page": 11,
+   "quote": "attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+   "found_pages": [
+    11
+   ]
+  }
+ ],
+ "sections": [
+  "3.2"
+ ],
+ "topic": "Colloquium attendance requirements",
+ "question_type": "unanswerable",
+ "difficulty": "medium",
+ "persona": "MS student",
+ "id": "q000747",
+ "status": "final",
+ "revisions": 3,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:21",
+ "source": {
+  "idea": {
+   "category": "MS and PhD colloquium attendance",
+   "theme": "An MS student and a PhD student who attend the same Guest Speaker Series talks want to know whether the two programs describe the same attendance mix.",
+   "tests": "The MS provision describes seminars from both series. The PhD provision uses ECE Colloquium and/or Guest Speaker talks. The Canvas requirements govern attendance for the course.",
+   "bank_sim": 0.7857
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: An MS student and a PhD student who attend the same Guest Speaker Series talks want to know whether the two programs des",
+   "at": "2026-12-13T18:51:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: pass",
+   "at": "2026-12-13T18:52:38",
+   "version": {
+    "id": "q000747",
+    "question": "I'm an MS student, and my PhD labmate and I are both registered for 16:332:699. We've attended the same Guest Speaker Series talks and are planning the rest of the semester. Which of us has to include talks from both series, and where do we check the required number?",
+    "answer": "The MS policy calls for seminars from both the ECE Colloquium and the ECE Guest Speaker Series. The PhD policy allows talks from either or both series. Check the Colloquium Canvas site for the required attendance minimum.",
+    "key_points": [
+     "The MS policy specifies attendance from both series.",
+     "The PhD policy allows talks from either or both series.",
+     "The Colloquium Canvas site sets the attendance minimum."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "attend the minimum number of ECE Colloquium and/or Guest Speaker\ntalks required on the Canvas site of the colloquium course.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "4.1"
+    ],
+    "topic": "Colloquium attendance mix",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000747",
+     "answer": "The MS student has to include talks from both series. The MS rule says credit comes from seminars 'from both the ECE Colloquium and the ECE Guest Speaker Series'. The PhD rule says 'ECE Colloquium and/or Guest Speaker talks', so the PhD student can use either. For both of you, the required minimum number is on the Colloquium Canvas site, not in the handbook.",
+     "pages": [
+      11,
+      19
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not give the number of talks. The MS wording ('both') and PhD wording ('and/or') differ, so the PhD labmate may not need both series. Confirm on the Canvas site."
+    },
+    "fact_checker": {
+     "id": "q000747",
+     "my_answer": "The MS policy (p.11) says the required seminars derive 'from both the ECE Colloquium and the ECE Guest Speaker Series' and the PhD policy (p.19) says 'ECE Colloquium and/or Guest Speaker talks'; for both students the required minimum is set on the colloquium Canvas site.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference treats the MS wording as a firm mandate to attend talks from each series. The p.11 text ('attend a minimum number of seminars, deriving from both the ECE Colloquium and the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site') can equally be read as naming the pool of eligible seminars. It does not clearly require a minimum from each series, and it defers the actual requirements to Canvas."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The MS (p.11) and PhD (p.19) descriptions of the same course, 16:332:699, use different wording ('both' vs 'and/or'). Both point to the Canvas site for the real requirements. The question's premise that one student 'has to include talks from both series' depends on one reading of ambiguous wording and on the gap between the two passages, which the reference glosses over."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Change the question so it no longer asks which student 'has to' attend both series. Suggested wording: 'How does the handbook describe the eligible talks for MS versus PhD students in 16:332:699, and where is the attendance minimum set?' Revised answer: 'The MS section says seminars derive from both the ECE Colloquium and the ECE Guest Speaker Series. The PhD section says ECE Colloquium and/or Guest Speaker talks. Both defer to the colloquium Canvas site, which sets the required minimum (and any per-series rule).' Update the key points to match, and drop any claim that the MS rule definitely requires talks from each series."
+    },
+    "quality": {
+     "id": "q000747",
+     "scores": {
+      "clarity": 4,
+      "realism": 5,
+      "value": 4
+     },
+     "issues": [
+      "The reference answer never explicitly says the MS student is the one who must attend talks from both series, which is what 'which of us' asks. Stating that would make the grading cleaner.",
+      "'Allows talks from either or both series' is a reasonable reading of the PhD text ('Colloquium and/or Guest Speaker talks') but is an interpretation, not a quoted rule."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reframed the question so it no longer asks which student 'has to' attend both series. The p.11 'deriving from both' wording is ambiguous, so the question now asks how the handbook words the eligible talks for each program and where the minimum is set. The answer and key points now report the two wordings without claiming a definite per-series MS mandate, note that the handbook gives no nu",
+   "at": "2026-12-13T18:53:47"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:54:55",
+   "version": {
+    "id": "q000747",
+    "question": "I'm an MS student, and my PhD labmate and I are both registered for 16:332:699. How does the handbook describe which talks count toward the colloquium for me versus for my labmate, and where do we find the required number of talks?",
+    "answer": "The wording differs. For MS students, the handbook says the seminars derive \"from both the ECE Colloquium and the ECE Guest Speaker Series.\" For PhD students, it says \"ECE Colloquium and/or Guest Speaker talks.\" The handbook gives no number of talks for either of you. Both sections defer to the colloquium Canvas site, which sets the required minimum and any rule about the mix of series.",
+    "key_points": [
+     "The MS section describes seminars deriving from both the ECE Colloquium and the ECE Guest Speaker Series.",
+     "The PhD section describes ECE Colloquium and/or Guest Speaker talks.",
+     "The required minimum is set on the colloquium Canvas site, not in the handbook."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+      "found_pages": [
+       11
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "attend the minimum number of ECE Colloquium and/or Guest Speaker\ntalks required on the Canvas site of the colloquium course.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "4.1"
+    ],
+    "topic": "Colloquium attendance wording",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000747",
+     "answer": "The handbook describes it differently for each of you. For you as an MS student, you must complete 2 semesters of 16:332:699. You must be formally enrolled and attend a minimum number of seminars drawn from both the ECE Colloquium and the ECE Guest Speaker Series. Your PhD labmate needs 4 semesters. They must attend the minimum number of ECE Colloquium and/or Guest Speaker talks. The required number is not in the handbook. Both of you find it on the Colloquium Canvas site.",
+     "pages": [
+      11,
+      19
+     ],
+     "confidence": "high",
+     "notes": "The MS text says talks from 'both' series, while the PhD text says 'and/or'. The handbook does not say whether this is an intended difference. The actual number of talks is not given."
+    },
+    "fact_checker": {
+     "id": "q000747",
+     "my_answer": "The MS text (p.11) says seminars derive 'from both the ECE Colloquium and the ECE Guest Speaker Series', while the PhD text (p.19) says 'ECE Colloquium and/or Guest Speaker talks'; neither gives a number, and both point to the colloquium Canvas site for the requirements.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The reference says the Canvas site sets 'any rule about the mix of series'. The handbook does not say this. The PhD text (p.19) only says the minimum number of talks is 'required on the Canvas site', and the MS text (p.11) says 'following the requirements on the Colloquium Canvas site'. Neither passage says Canvas governs the mix of series."
+     ],
+     "missing_conditions_or_conflicts": [
+      "The handbook wording is in tension ('both' vs 'and/or'). The reference correctly reports the two wordings without resolving them and must not go on to interpret them."
+     ],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "In the reference answer, replace the last sentence with: 'Both sections defer to the colloquium Canvas site for the required minimum number of talks.' (delete 'and any rule about the mix of series'). Keep the key points unchanged."
+    },
+    "quality": {
+     "id": "q000747",
+     "scores": {
+      "clarity": 3,
+      "realism": 2,
+      "value": 2
+     },
+     "issues": [
+      "The question asks how the handbook words things, which is a meta-question about wording rather than a real advising question.",
+      "The labmate comparison is contrived and adds nothing to the policy.",
+      "The answer says 'the wording differs' but does not state the practical consequence: MS seminars must derive from both series, while PhD talks may come from either ('and/or').",
+      "Key points 1 and 2 describe wording rather than the policy a student needs."
+     ],
+     "verdict": "revise",
+     "fix": "Rewrite the question as a practical one: \"As an MS student, do I need talks from both the ECE Colloquium and the ECE Guest Speaker Series to earn credit for 16:332:699, or can I use either?\" Rewrite the answer: \"For MS students, the seminars must derive from both the ECE Colloquium and the ECE Guest Speaker Series. PhD students may count talks from either series ('and/or'). The handbook does not give the minimum number of talks; that is set on the colloquium Canvas site.\" Key points: (1) MS students need seminars from both series. (2) PhD students may count either series. (3) The minimum number is set on the colloquium Canvas site, not in the handbook. Change question_type to scenario.",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Removed the contrived labmate comparison and the meta question about wording, as the quality reviewer asked. I did not adopt the quality reviewer's proposed answer. It claims MS students 'must' draw talks from both series and PhD students 'may count either', which interprets a wording tension the handbook leaves unresolved; the fact checker flagged that as not allowed. Instead, I narrowed",
+   "at": "2026-12-13T18:55:22"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: revise",
+   "at": "2026-12-13T18:55:45",
+   "version": {
+    "id": "q000747",
+    "question": "As an MS student, does the handbook say how many talks I need from the ECE Colloquium versus the ECE Guest Speaker Series to earn credit for 16:332:699?",
+    "answer": "No. The handbook says MS students must be formally enrolled and attend a minimum number of seminars 'deriving from both the ECE Colloquium and the ECE Guest Speaker Series.' It gives no number and no per-series split. Instead, it says to follow the requirements on the Colloquium Canvas site.",
+    "key_points": [
+     "The handbook does not state the number of talks or a split between the two series.",
+     "MS colloquium seminars are described as deriving from both the ECE Colloquium and the ECE Guest Speaker Series.",
+     "The requirements are set on the Colloquium Canvas site."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Colloquium attendance requirements",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000747",
+     "answer": "No. The handbook does not give a split. For MS students it says only that you must be formally enrolled in two semesters of 16:332:699 and attend a minimum number of seminars drawn from both the ECE Colloquium and the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site. Check that Canvas site for the actual numbers.",
+     "pages": [
+      11,
+      19
+     ],
+     "confidence": "high",
+     "notes": "No numeric requirement appears in the handbook. For PhD students (p.19) the wording is 'ECE Colloquium and/or Guest Speaker talks', which differs slightly from the MS wording ('both'). The handbook defers to the Canvas site for the number."
+    },
+    "fact_checker": {
+     "id": "q000747",
+     "my_answer": "No. For MS students the handbook only requires formal enrollment and attendance at a minimum number of seminars drawn from both the ECE Colloquium and the ECE Guest Speaker Series, as set on the Colloquium Canvas site, and it gives no count or per-series split.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000747",
+     "scores": {
+      "clarity": 4,
+      "realism": 2,
+      "value": 2
+     },
+     "issues": [
+      "The reference answer correctly says the handbook gives no number and no per-series split, and points to the Colloquium Canvas site. This is an unanswerable item, not a scenario, so the question_type label is wrong.",
+      "The phrasing 'does the handbook say...' is meta and unnatural. A student would ask how many talks they need, not whether the handbook specifies it. This mirrors an evaluation check rather than a realistic advising question.",
+      "Value is limited. The question asks for a number the handbook defers to a Canvas site, which is a fairly narrow detail.",
+      "Key point 2 restates background rather than answering the question. It is only loosely needed for the answer."
+     ],
+     "verdict": "revise",
+     "fix": "Reword the question as a natural student question with no reference to the handbook, for example: 'As an MS student, how many ECE Colloquium talks and how many Guest Speaker Series talks do I need to attend to get credit for 16:332:699?' Keep the reference answer, which says the handbook does not specify the number or the split and names the Colloquium Canvas site. Change question_type to 'unanswerable'. Remove key point 2 or fold it into key point 1 so the key points only cover what was asked.",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Reworded the question as a natural student question with no reference to the handbook. Changed question_type to 'unanswerable'. Folded the 'deriving from both' background point into key point 1, so the key points cover only what was asked. Removed the found_pages metadata to match the schema. The answer was lightly adjusted to fit the new wording, and the quote was re-checked against page",
+   "at": "2026-12-13T18:56:02"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:56:41",
+   "version": {
+    "id": "q000747",
+    "question": "As an MS student, how many ECE Colloquium talks and how many Guest Speaker Series talks do I need to attend to get credit for 16:332:699?",
+    "answer": "The handbook doesn't specify a number or a per-series split. It only says MS students must be formally enrolled and attend a minimum number of seminars 'deriving from both the ECE Colloquium and the ECE Guest Speaker Series,' following the requirements on the Colloquium Canvas site. Check that Canvas site for the actual counts.",
+    "key_points": [
+     "The handbook does not state the number of talks or a split between the ECE Colloquium and the Guest Speaker Series.",
+     "The attendance requirements are set on the Colloquium Canvas site."
+    ],
+    "evidence": [
+     {
+      "page": 11,
+      "quote": "attend a minimum number of seminars, deriving from both the ECE Colloquium\nand the ECE Guest Speaker Series, following the requirements on the Colloquium Canvas site.",
+      "found_pages": [
+       11
+      ]
+     }
+    ],
+    "sections": [
+     "3.2"
+    ],
+    "topic": "Colloquium attendance requirements",
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "persona": "MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000747",
+     "answer": "The handbook does not give specific numbers. It says MS students must complete two semesters of 16:332:699, be formally enrolled, and attend a minimum number of seminars drawn from both the ECE Colloquium and the ECE Guest Speaker Series. The exact counts are on the Colloquium Canvas site, so check there or ask the Graduate Program Office.",
+     "pages": [
+      11,
+      19
+     ],
+     "confidence": "high",
+     "notes": "The handbook does not state the required number of talks or the split between the two series. For the PhD version (Section 4.1, p.19), it says 'ECE Colloquium and/or Guest Speaker talks', which is slightly looser than the MS wording ('both'). Both sections defer to the Canvas site for the numbers."
+    },
+    "fact_checker": {
+     "id": "q000747",
+     "my_answer": "The handbook gives no count and no split between the two series; it only requires formal enrollment and a minimum number of seminars from both the ECE Colloquium and the Guest Speaker Series, as set on the Colloquium Canvas site.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000747",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "unanswerable",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 3 revision(s)",
+   "at": "2026-12-13T18:56:41"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:56:59"
+  }
+ ],
+ "updated": "2026-12-13T18:56:59",
+ "reviews": {
+  "solver": {
+   "id": "q000747",
+   "answer": "The handbook does not give specific numbers. It says MS students must complete two semesters of 16:332:699, be formally enrolled, and attend a minimum number of seminars drawn from both the ECE Colloquium and the ECE Guest Speaker Series. The exact counts are on the Colloquium Canvas site, so check there or ask the Graduate Program Office.",
+   "pages": [
+    11,
+    19
+   ],
+   "confidence": "high",
+   "notes": "The handbook does not state the required number of talks or the split between the two series. For the PhD version (Section 4.1, p.19), it says 'ECE Colloquium and/or Guest Speaker talks', which is slightly looser than the MS wording ('both'). Both sections defer to the Canvas site for the numbers."
+  },
+  "fact_checker": {
+   "id": "q000747",
+   "my_answer": "The handbook gives no count and no split between the two series; it only requires formal enrollment and a minimum number of seminars from both the ECE Colloquium and the Guest Speaker Series, as set on the Colloquium Canvas site.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000747",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "unanswerable",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "MS seminar attendance requirement (16:332:699)",
+  "theme": "Number of ECE Colloquium and Guest Speaker Series talks an MS student must attend for 16:332:699 credit, which the handbook does not specify.",
+  "tests": "The handbook gives no specific number or per-series split; it only says MS students must enroll and attend a minimum number of seminars drawn from both the ECE Colloquium and the ECE Guest Speaker Series, per the requirements on the Colloquium Canvas site.",
+  "skill": "recognise the document is silent",
+  "text": "MS seminar attendance requirement (16:332:699). Number of ECE Colloquium and Guest Speaker Series talks an MS student must attend for 16:332:699 credit, which the handbook does not specify. Tests: The handbook gives no specific number or per-series split; it only says MS students must enroll and attend a minimum number of seminars drawn from both the ECE Colloquium and the ECE Guest Speaker Series, per the requirements on the Colloquium Canvas site. Skill: recognise the document is silent."
+ },
+ "audit": {
+  "id": "q000747",
+  "my_answer": "The handbook gives no number and no split between the two series. MS students must be formally enrolled and attend a minimum number of seminars, deriving from both the ECE Colloquium and the ECE Guest Speaker Series, as set out on the Colloquium Canvas site. The actual counts must be checked on that Canvas site.",
+  "pages": [
+   11
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

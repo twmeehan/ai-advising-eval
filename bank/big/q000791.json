@@ -1,0 +1,231 @@
+{
+ "question": "My non-thesis MS paper grew out of a course project. My instructor is also my advisor and has already approved the paper as primary reader. I’ve lined up two more readers. All three are Full Members of the ECE Graduate Faculty, but their primary appointments are in other departments. Is this reading group eligible to approve my paper?",
+ "answer": "Yes. All three readers are ECE Graduate Faculty members, and the group includes your advisor, who also taught the course. Their primary appointments can be outside ECE.",
+ "key_points": [
+  "The proposed reading group is eligible.",
+  "ECE Graduate Faculty membership qualifies readers whose primary appointments are outside ECE.",
+  "The approval group includes the student's advisor.",
+  "The course instructor serves as primary reader for a paper based on that course's project."
+ ],
+ "evidence": [
+  {
+   "page": 13,
+   "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+   "found_pages": [
+    13
+   ]
+  },
+  {
+   "page": 34,
+   "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+   "found_pages": [
+    34
+   ]
+  },
+  {
+   "page": 55,
+   "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+   "found_pages": [
+    55
+   ]
+  }
+ ],
+ "sections": [
+  "3.4 (MS without Thesis)",
+  "Appendix A.1",
+  "Appendix E.2"
+ ],
+ "topic": "Technical Paper Reader Eligibility",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "non-thesis MS student",
+ "id": "q000791",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:27",
+ "source": {
+  "idea": {
+   "category": "Technical paper readers with outside primary appointments",
+   "theme": "Evaluating a proposed technical-paper reading group whose three members all hold full ECE Graduate Faculty membership and have their primary appointments in other departments.",
+   "tests": "Technical-paper approval depends on ECE Graduate Faculty membership and includes the student's advisor. ECE Graduate Faculty can have primary appointments outside the ECE department.",
+   "bank_sim": 0.8251
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Evaluating a proposed technical-paper reading group whose three members all hold full ECE Graduate Faculty membership an",
+   "at": "2026-12-13T18:51:27"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:53:51",
+   "version": {
+    "id": "q000791",
+    "question": "My non-thesis MS paper grew out of a course project. My instructor is also my advisor and has already approved the paper as primary reader. I’ve lined up two more readers. All three are Full Members of the ECE Graduate Faculty, but their primary appointments are in other departments. Is this reading group eligible to approve my paper?",
+    "answer": "Yes. All three readers are ECE Graduate Faculty members, and the group includes your advisor, who also taught the course. Their primary appointments can be outside ECE.",
+    "key_points": [
+     "The proposed reading group is eligible.",
+     "ECE Graduate Faculty membership qualifies readers whose primary appointments are outside ECE.",
+     "The approval group includes the student's advisor.",
+     "The course instructor serves as primary reader for a paper based on that course's project."
+    ],
+    "evidence": [
+     {
+      "page": 13,
+      "quote": "For the\npaper to be approved, it must be evaluated and approved by three ECE graduate faculty members,\nincluding the student’s advisor.",
+      "found_pages": [
+       13
+      ]
+     },
+     {
+      "page": 34,
+      "quote": "This faculty includes individuals with\nprimary appointments in the ECE department, as well as members from other departments whose research\naligns closely with ECE’s areas of specialization.",
+      "found_pages": [
+       34
+      ]
+     },
+     {
+      "page": 55,
+      "quote": "When a technical paper is derived from a course project, the course instructor, under whom the project was\nundertaken, must serve as the primary reader.",
+      "found_pages": [
+       55
+      ]
+     }
+    ],
+    "sections": [
+     "3.4 (MS without Thesis)",
+     "Appendix A.1",
+     "Appendix E.2"
+    ],
+    "topic": "Technical Paper Reader Eligibility",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "non-thesis MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000791",
+     "answer": "Yes. The technical paper must be approved by three ECE Graduate Faculty members including the advisor, and the handbook sets no requirement on where their primary appointments are. Full Members of the ECE Graduate Faculty qualify even if their primary appointment is in another department, because the Graduate Faculty explicitly includes members from other departments. Your instructor/advisor as primary reader plus two additional readers fits the process in Section 3.4 and Appendix E.",
+     "pages": [
+      11,
+      13,
+      34,
+      55
+     ],
+     "confidence": "high",
+     "notes": "The 'at least two core faculty with primary ECE appointment' rule applies only to the PhD dissertation committee, not to the MS technical paper. Verify that all three are active Graduate Faculty in the SGS roster."
+    },
+    "fact_checker": {
+     "id": "q000791",
+     "my_answer": "Yes. The technical paper needs approval from three ECE Graduate Faculty members including the advisor, and the Graduate Faculty explicitly includes members from other departments, so Full Members appointed elsewhere qualify, with the instructor/advisor as primary reader.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "None. The rule requiring at least two core-ECE faculty applies only to the PhD dissertation committee (p.24), not to MS technical paper readers (p.11, p.13, p.55)."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000791",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Key point 4 (the course instructor serves as primary reader) is consistent with the handbook (Section 3.4, Appendix E.2) but is not stated in the reference answer text."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:53:51"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:55:15"
+  }
+ ],
+ "updated": "2026-12-13T18:55:15",
+ "reviews": {
+  "solver": {
+   "id": "q000791",
+   "answer": "Yes. The technical paper must be approved by three ECE Graduate Faculty members including the advisor, and the handbook sets no requirement on where their primary appointments are. Full Members of the ECE Graduate Faculty qualify even if their primary appointment is in another department, because the Graduate Faculty explicitly includes members from other departments. Your instructor/advisor as primary reader plus two additional readers fits the process in Section 3.4 and Appendix E.",
+   "pages": [
+    11,
+    13,
+    34,
+    55
+   ],
+   "confidence": "high",
+   "notes": "The 'at least two core faculty with primary ECE appointment' rule applies only to the PhD dissertation committee, not to the MS technical paper. Verify that all three are active Graduate Faculty in the SGS roster."
+  },
+  "fact_checker": {
+   "id": "q000791",
+   "my_answer": "Yes. The technical paper needs approval from three ECE Graduate Faculty members including the advisor, and the Graduate Faculty explicitly includes members from other departments, so Full Members appointed elsewhere qualify, with the instructor/advisor as primary reader.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "None. The rule requiring at least two core-ECE faculty applies only to the PhD dissertation committee (p.24), not to MS technical paper readers (p.11, p.13, p.55)."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000791",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Key point 4 (the course instructor serves as primary reader) is consistent with the handbook (Section 3.4, Appendix E.2) but is not stated in the reference answer text."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional",
+  "optional"
+ ],
+ "label": {
+  "category": "Non-thesis MS technical paper approval",
+  "theme": "Whether a three-member reading group of ECE Graduate Faculty with outside primary appointments, including the advisor/instructor, can approve a course-project-based paper.",
+  "tests": "The paper must be approved by three ECE graduate faculty members including the advisor. ECE Graduate Faculty includes members with primary appointments in other departments. For a paper derived from a course project, the course instructor must be primary reader.",
+  "skill": "apply a rule to a case",
+  "text": "Non-thesis MS technical paper approval. Whether a three-member reading group of ECE Graduate Faculty with outside primary appointments, including the advisor/instructor, can approve a course-project-based paper. Tests: The paper must be approved by three ECE graduate faculty members including the advisor. ECE Graduate Faculty includes members with primary appointments in other departments. For a paper derived from a course project, the course instructor must be primary reader. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000791",
+  "my_answer": "Yes. The paper needs approval from three ECE graduate faculty members, including the advisor (p.11, p.13). When the paper comes from a course project, the course instructor is the primary reader (p.55). Graduate faculty includes members whose primary appointments are in other departments (p.34). The core-faculty requirement applies only to PhD dissertation committees (p.24), not to technical papers. This group qualifies.",
+  "pages": [
+   11,
+   13,
+   24,
+   34,
+   55
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

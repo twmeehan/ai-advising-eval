@@ -1,0 +1,231 @@
+{
+ "question": "I’m helping a Systems and Controls PhD student choose two of her qualifying core courses. She wants to take 650:505 Advanced Controls II and petition to use 650:512 Robotics and Mechatronics for the other slot because it appears on the Systems and Controls MS elective list. Can either course count as a PhD qualifying core?",
+ "answer": "650:505 Advanced Controls II can count because it is listed as a Systems and Controls PhD qualifying core. 650:512 Robotics and Mechatronics is listed as an MS restricted elective, and it cannot substitute for a PhD qualifying core because unlisted substitutions must be Rutgers ECE courses.",
+ "key_points": [
+  "650:505 is a listed Systems and Controls PhD qualifying core.",
+  "The MS restricted elective listing for 650:512 does not make it a PhD qualifying core.",
+  "650:512 is ineligible as an unlisted substitution because substitutions must be Rutgers ECE courses."
+ ],
+ "evidence": [
+  {
+   "page": 48,
+   "quote": "• 650:505 Advanced Controls II",
+   "found_pages": [
+    38,
+    48
+   ]
+  },
+  {
+   "page": 39,
+   "quote": "• 650:512 Robotics and Mechatronics",
+   "found_pages": [
+    39
+   ]
+  },
+  {
+   "page": 19,
+   "quote": "Also, the substitutions must be Rutgers\nECE courses.",
+   "found_pages": [
+    19
+   ]
+  }
+ ],
+ "sections": [
+  "4.1",
+  "Appendix B.4",
+  "Appendix C.6"
+ ],
+ "topic": "Qualifying core substitutions",
+ "question_type": "multi_hop",
+ "difficulty": "medium",
+ "persona": "faculty advisor",
+ "id": "q000767",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:26",
+ "source": {
+  "idea": {
+   "category": "Systems and Controls PhD listed courses and substitutions",
+   "theme": "Distinguishing a listed Mechanical Engineering control course from an unlisted course in the same department when an advisor proposes both for the qualifying core.",
+   "tests": "Appendix C.6 can designate an outside-department course as a core, and the Rutgers ECE restriction applies to proposed substitutions for unlisted courses.",
+   "bank_sim": 0.8049
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Distinguishing a listed Mechanical Engineering control course from an unlisted course in the same department when an adv",
+   "at": "2026-12-13T18:51:26"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:53:13",
+   "version": {
+    "id": "q000767",
+    "question": "I’m helping a Systems and Controls PhD student choose two of her qualifying core courses. She wants to take 650:505 Advanced Controls II and petition to use 650:512 Robotics and Mechatronics for the other slot because it appears on the Systems and Controls MS elective list. Can either course count as a PhD qualifying core?",
+    "answer": "650:505 Advanced Controls II can count because it is listed as a Systems and Controls PhD qualifying core. 650:512 Robotics and Mechatronics is listed as an MS restricted elective, and it cannot substitute for a PhD qualifying core because unlisted substitutions must be Rutgers ECE courses.",
+    "key_points": [
+     "650:505 is a listed Systems and Controls PhD qualifying core.",
+     "The MS restricted elective listing for 650:512 does not make it a PhD qualifying core.",
+     "650:512 is ineligible as an unlisted substitution because substitutions must be Rutgers ECE courses."
+    ],
+    "evidence": [
+     {
+      "page": 48,
+      "quote": "• 650:505 Advanced Controls II",
+      "found_pages": [
+       38,
+       48
+      ]
+     },
+     {
+      "page": 39,
+      "quote": "• 650:512 Robotics and Mechatronics",
+      "found_pages": [
+       39
+      ]
+     },
+     {
+      "page": 19,
+      "quote": "Also, the substitutions must be Rutgers\nECE courses.",
+      "found_pages": [
+       19
+      ]
+     }
+    ],
+    "sections": [
+     "4.1",
+     "Appendix B.4",
+     "Appendix C.6"
+    ],
+    "topic": "Qualifying core substitutions",
+    "question_type": "multi_hop",
+    "difficulty": "medium",
+    "persona": "faculty advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000767",
+     "answer": "650:505 Advanced Controls II: yes. It is listed as a core course in Appendix C.6 (Systems and Controls PhD qualifying list). 650:512 Robotics and Mechatronics: no. It is not on the C.6 core list; it appears only on the MS List B restricted electives (Appendix B.4). The PhD substitution rule requires that substitutes be Rutgers ECE courses, and 650:512 is an outside-department (650) course, so the petition would not qualify. Any substitution must also be approved before enrolling.",
+     "pages": [
+      19,
+      44,
+      48,
+      38,
+      39
+     ],
+     "confidence": "medium",
+     "notes": "The MS lists in Appendix B do not carry over to the PhD qualifying lists in Appendix C. The \"substitutions must be Rutgers ECE courses\" rule is in tension with 650:504 and 650:505 being on the C.6 core list, though those are listed explicitly. A cross-cutting specialization is a different route that could in principle include other courses, but it needs prior Graduate Program Office approval, and the handbook does not rule on 650:512 under it."
+    },
+    "fact_checker": {
+     "id": "q000767",
+     "my_answer": "650:505 counts because it is listed as a C.6 Systems and Controls PhD core course; 650:512 does not, because it is not on the C.6 list (it is only an MS List B restricted elective, p.39) and PhD substitutions must be Rutgers ECE courses (p.19).",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The 'substitutions must be Rutgers ECE courses' rule could look inconsistent with C.6 listing 650:504 and 650:505. It is not a conflict: listed courses are not substitutions, so the answer is unaffected."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000767",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The reasoning that 650:512 is ineligible relies on the handbook's convention that only subject-332 courses are ECE courses, which is implied by the bolding note rather than stated for 650 directly. The answer should be read as applying that convention."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "multi_hop",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:53:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:54:21"
+  }
+ ],
+ "updated": "2026-12-13T18:54:21",
+ "reviews": {
+  "solver": {
+   "id": "q000767",
+   "answer": "650:505 Advanced Controls II: yes. It is listed as a core course in Appendix C.6 (Systems and Controls PhD qualifying list). 650:512 Robotics and Mechatronics: no. It is not on the C.6 core list; it appears only on the MS List B restricted electives (Appendix B.4). The PhD substitution rule requires that substitutes be Rutgers ECE courses, and 650:512 is an outside-department (650) course, so the petition would not qualify. Any substitution must also be approved before enrolling.",
+   "pages": [
+    19,
+    44,
+    48,
+    38,
+    39
+   ],
+   "confidence": "medium",
+   "notes": "The MS lists in Appendix B do not carry over to the PhD qualifying lists in Appendix C. The \"substitutions must be Rutgers ECE courses\" rule is in tension with 650:504 and 650:505 being on the C.6 core list, though those are listed explicitly. A cross-cutting specialization is a different route that could in principle include other courses, but it needs prior Graduate Program Office approval, and the handbook does not rule on 650:512 under it."
+  },
+  "fact_checker": {
+   "id": "q000767",
+   "my_answer": "650:505 counts because it is listed as a C.6 Systems and Controls PhD core course; 650:512 does not, because it is not on the C.6 list (it is only an MS List B restricted elective, p.39) and PhD substitutions must be Rutgers ECE courses (p.19).",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The 'substitutions must be Rutgers ECE courses' rule could look inconsistent with C.6 listing 650:504 and 650:505. It is not a conflict: listed courses are not substitutions, so the answer is unaffected."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000767",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The reasoning that 650:512 is ineligible relies on the handbook's convention that only subject-332 courses are ECE courses, which is implied by the bolding note rather than stated for 650 directly. The answer should be read as applying that convention."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "multi_hop",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "PhD qualifying core course eligibility (Systems and Controls)",
+  "theme": "Whether a listed PhD qualifying core course and an MS-elective-only course can each count as PhD qualifying cores.",
+  "tests": "650:505 Advanced Controls II is listed as a Systems and Controls PhD qualifying core. 650:512 Robotics and Mechatronics appears only on the Systems and Controls MS restricted elective list, not the PhD qualifying core list. Unlisted substitutions for qualifying cores must be Rutgers ECE courses, so 650:512 cannot be substituted.",
+  "skill": "combine two rules (list lookup plus substitution restriction)",
+  "text": "PhD qualifying core course eligibility (Systems and Controls). Whether a listed PhD qualifying core course and an MS-elective-only course can each count as PhD qualifying cores. Tests: 650:505 Advanced Controls II is listed as a Systems and Controls PhD qualifying core. 650:512 Robotics and Mechatronics appears only on the Systems and Controls MS restricted elective list, not the PhD qualifying core list. Unlisted substitutions for qualifying cores must be Rutgers ECE courses, so 650:512 cannot be substituted. Skill: combine two rules (list lookup plus substitution restriction)."
+ },
+ "audit": {
+  "id": "q000767",
+  "my_answer": "650:505 Advanced Controls II is on the C.6 Systems and Controls PhD core list (p48), so it can count. 650:512 Robotics and Mechatronics appears only on the MS Systems and Controls Restricted Elective List B (p39), not on the PhD qualifying list. A petition to substitute it fails because PhD qualifying substitutions must be Rutgers ECE courses (p19), and 650 is not an ECE code.",
+  "pages": [
+   19,
+   39,
+   44,
+   48
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

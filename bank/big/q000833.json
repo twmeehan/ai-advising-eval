@@ -1,0 +1,261 @@
+{
+ "question": "I started my second PhD year without a research advisor and signed up for Special Problems with Professor Lee. Professor Patel has since agreed to be my PhD research advisor, but Professor Lee is still supervising the course. Who should I work with to write this year's IDP?",
+ "answer": "Work with Professor Patel, your research advisor, because each PhD student develops the IDP with their advisor.",
+ "key_points": [
+  "Professor Patel is the IDP collaborator because Patel is now the student's research advisor."
+ ],
+ "evidence": [
+  {
+   "page": 28,
+   "quote": "Each PhD student is required to develop their IDP in collaboration with their advisor.",
+   "found_pages": [
+    28
+   ]
+  }
+ ],
+ "sections": [
+  "8"
+ ],
+ "topic": "Annual IDP collaboration",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "second-year PhD student with a new research advisor",
+ "id": "q000833",
+ "status": "final",
+ "revisions": 1,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:56:03",
+ "source": {
+  "idea": {
+   "category": "IDP collaboration under temporary research supervision",
+   "theme": "A second-year PhD student doing Special Problems with a faculty supervisor wants to determine who should help prepare the annual IDP while the student is still looking for a research advisor.",
+   "tests": "Special Problems provides supervised research for a doctoral student without a research advisor. A student who has not secured a research advisor works with the Graduate Program Director on the annual IDP.",
+   "bank_sim": 0.8141
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A second-year PhD student doing Special Problems with a faculty supervisor wants to determine who should help prepare th",
+   "at": "2026-12-13T18:56:03"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: revise, quality reviewer: revise",
+   "at": "2026-12-13T18:57:48",
+   "version": {
+    "id": "q000833",
+    "question": "I started my second PhD year without a research advisor and signed up for Special Problems with Professor Lee. Professor Patel has since agreed to be my PhD research advisor, but Professor Lee is still supervising the course. Who should I work with to write this year's IDP?",
+    "answer": "Work with Professor Patel, your research advisor. The Graduate Program Director helps students who are still without an advisor.",
+    "key_points": [
+     "Professor Patel is the collaborator for this year's IDP because Patel is now the student's research advisor.",
+     "The Graduate Program Director is the fallback for students who have yet to secure an advisor."
+    ],
+    "evidence": [
+     {
+      "page": 20,
+      "quote": "In the absence of a research advisor, students must register for “Special\nProblems” in their second doctoral year.",
+      "found_pages": [
+       20
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "Each PhD student is required to develop their IDP in collaboration with their advisor. If a\nstudent has not secured an advisor, they should work with the Graduate Program Director.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "4.2.1",
+     "8"
+    ],
+    "topic": "Annual IDP collaboration",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "second-year PhD student with a new research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000833",
+     "answer": "Work with Professor Patel, your research advisor. Each PhD student develops the IDP in collaboration with their advisor, and only a student without an advisor works with the Graduate Program Director. Professor Lee supervises a Special Problems course, which does not make him your advisor. The IDP is submitted annually through the SGS IDP site, and an unapproved IDP can block your registration.",
+     "pages": [
+      28
+     ],
+     "confidence": "high",
+     "notes": "The handbook calls the role 'Graduate Program Director' here and 'Graduate Director' elsewhere, which are presumably the same person. It does not address a formal advisor-of-record change. Patel should presumably be a Full member of the graduate faculty, since advisors must be graduate faculty members."
+    },
+    "fact_checker": {
+     "id": "q000833",
+     "my_answer": "Work with Professor Patel, because the IDP is developed with the student's advisor (p.28); the Graduate Program Director option applies only to students who have not secured an advisor, and supervising Special Problems does not make Professor Lee the advisor.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [
+      "The answer and key point 2 present the Graduate Program Director fallback as a separate graded fact. It is correct (p.28) but does not answer this asker, who now has an advisor. As a required key point it penalizes a correct answer that simply names Patel."
+     ],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "revise",
+     "fix": "Replace the second sentence of the answer with: 'The IDP is developed with your advisor; working with the Graduate Program Director applies only if you have no advisor, and Professor Lee's Special Problems supervision does not change this.' Delete key point 2, or reword it as: 'Professor Lee (Special Problems supervisor) and the Graduate Program Director are not the IDP collaborators once an advisor is secured.' Optionally change question_type to 'scenario'."
+    },
+    "quality": {
+     "id": "q000833",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "The second key point and final sentence (Graduate Program Director as fallback) address a situation the student no longer has, so they go beyond what the question asks.",
+      "The item applies the IDP rule to a specific situation with a distractor (Special Problems supervised by a different professor), which makes it a scenario rather than a direct lookup."
+     ],
+     "verdict": "revise",
+     "fix": "Delete the sentence about the Graduate Program Director and delete the second key point. The reference answer should be only: 'Work with Professor Patel, your research advisor, because each PhD student develops the IDP with their advisor.' Change question_type from direct to scenario. Difficulty stays easy.",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "in_review",
+   "why": "revised: Both reviewers flagged the Graduate Program Director fallback because it does not apply to this student, who now has an advisor. Removed that sentence from the answer and deleted key point 2. The answer now names only Patel and gives the reason from p.28. Dropped the p.20 Special Problems quote and section 4.2.1, which the answer no longer relies on. Changed question_type from direct to s",
+   "at": "2026-12-13T18:58:28"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:59:24",
+   "version": {
+    "id": "q000833",
+    "question": "I started my second PhD year without a research advisor and signed up for Special Problems with Professor Lee. Professor Patel has since agreed to be my PhD research advisor, but Professor Lee is still supervising the course. Who should I work with to write this year's IDP?",
+    "answer": "Work with Professor Patel, your research advisor, because each PhD student develops the IDP with their advisor.",
+    "key_points": [
+     "Professor Patel is the IDP collaborator because Patel is now the student's research advisor."
+    ],
+    "evidence": [
+     {
+      "page": 28,
+      "quote": "Each PhD student is required to develop their IDP in collaboration with their advisor.",
+      "found_pages": [
+       28
+      ]
+     }
+    ],
+    "sections": [
+     "8"
+    ],
+    "topic": "Annual IDP collaboration",
+    "question_type": "scenario",
+    "difficulty": "easy",
+    "persona": "second-year PhD student with a new research advisor"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000833",
+     "answer": "Work with Professor Patel, your research advisor. Each PhD student develops the annual IDP in collaboration with their advisor, and only a student without an advisor works with the Graduate Program Director. Supervising a Special Problems course does not make Professor Lee your advisor. Submit the IDP through the SGS IDP site. An unapproved IDP can block your later registration.",
+     "pages": [
+      28,
+      20
+     ],
+     "confidence": "high",
+     "notes": "Assumes Patel is a graduate faculty member who has formally become your advisor (p18 requires the advisor to be graduate faculty). The handbook says 'Graduate Program Director' here and 'Graduate Director' elsewhere. These appear to be the same role."
+    },
+    "fact_checker": {
+     "id": "q000833",
+     "my_answer": "Work with Professor Patel, since PhD students develop their IDP with their advisor and Patel is now the research advisor.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000833",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 2
+     },
+     "issues": [
+      "Low value: the answer is a single direct lookup (the IDP is developed with the research advisor), and the Special Problems supervisor is only a distractor. The item tests little beyond reading the IDP sentence."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 1 revision(s)",
+   "at": "2026-12-13T18:59:24"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:59:48"
+  }
+ ],
+ "updated": "2026-12-13T18:59:48",
+ "reviews": {
+  "solver": {
+   "id": "q000833",
+   "answer": "Work with Professor Patel, your research advisor. Each PhD student develops the annual IDP in collaboration with their advisor, and only a student without an advisor works with the Graduate Program Director. Supervising a Special Problems course does not make Professor Lee your advisor. Submit the IDP through the SGS IDP site. An unapproved IDP can block your later registration.",
+   "pages": [
+    28,
+    20
+   ],
+   "confidence": "high",
+   "notes": "Assumes Patel is a graduate faculty member who has formally become your advisor (p18 requires the advisor to be graduate faculty). The handbook says 'Graduate Program Director' here and 'Graduate Director' elsewhere. These appear to be the same role."
+  },
+  "fact_checker": {
+   "id": "q000833",
+   "my_answer": "Work with Professor Patel, since PhD students develop their IDP with their advisor and Patel is now the research advisor.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000833",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 2
+   },
+   "issues": [
+    "Low value: the answer is a single direct lookup (the IDP is developed with the research advisor), and the Special Problems supervisor is only a distractor. The item tests little beyond reading the IDP sentence."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required"
+ ],
+ "label": {
+  "category": "PhD Individual Development Plan (IDP)",
+  "theme": "Identifies who a PhD student collaborates with to develop the annual IDP when the research advisor differs from the Special Problems course supervisor.",
+  "tests": "Each PhD student must develop their IDP in collaboration with their (research) advisor; a Special Problems course supervisor is not the IDP collaborator.",
+  "skill": "apply a rule to a case",
+  "text": "PhD Individual Development Plan (IDP). Identifies who a PhD student collaborates with to develop the annual IDP when the research advisor differs from the Special Problems course supervisor. Tests: Each PhD student must develop their IDP in collaboration with their (research) advisor; a Special Problems course supervisor is not the IDP collaborator. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000833",
+  "my_answer": "Work with Professor Patel. Each PhD student develops the IDP with their advisor (p.28). Only a student without an advisor works with the Graduate Program Director instead. Patel is now your research advisor. Professor Lee only supervises your Special Problems course, so Lee is not the IDP collaborator.",
+  "pages": [
+   28,
+   20
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

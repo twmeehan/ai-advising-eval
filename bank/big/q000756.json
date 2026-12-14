@@ -1,0 +1,225 @@
+{
+ "question": "I passed my PhD defense in July, and everyone signed both my final defense form and my dissertation title page. A recruiter asked what degree date Rutgers will list. Can the signed documents alone get me a July degree date, and what is the next scheduled conferral if I finish the remaining paperwork on time?",
+ "answer": "No. October is the next scheduled conferral after July, provided you complete the steps by the deadlines in the ECE Graduate Program Paperwork document. SGS confers degrees in January, May, and October.",
+ "key_points": [
+  "July is not a scheduled conferral month.",
+  "October is the next scheduled conferral after July.",
+  "Graduation requires completing the steps by the deadlines in the ECE Graduate Program Paperwork document."
+ ],
+ "evidence": [
+  {
+   "page": 25,
+   "quote": "When the dissertation is approved, all committee members must sign the student’s final defense form\nand the dissertation’s title page.",
+   "found_pages": [
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "The Rutgers School of Graduate Studies (SGS) confers degrees at three distinct times throughout the\nacademic year, corresponding to January, May, and October degree dates.",
+   "found_pages": [
+    17,
+    25
+   ]
+  },
+  {
+   "page": 25,
+   "quote": "To graduate with an ECE PhD degree, students are required to complete the paperwork following the steps\nand deadlines described in the “ECE Graduate Program Paperwork” document.",
+   "found_pages": [
+    25
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.2",
+  "4.5"
+ ],
+ "topic": "PhD degree conferral",
+ "question_type": "scenario",
+ "difficulty": "easy",
+ "persona": "PhD candidate after a successful defense",
+ "id": "q000756",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:21",
+ "source": {
+  "idea": {
+   "category": "PhD defense approval and degree conferral",
+   "theme": "Whether a successful defense with signed final documents can produce a summer degree conferral without completing the graduation paperwork.",
+   "tests": "Defense approval requires the committee's signatures, ECE graduation requires its paperwork, and SGS confers degrees in January, May, and October.",
+   "bank_sim": 0.7976
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Whether a successful defense with signed final documents can produce a summer degree conferral without completing the gr",
+   "at": "2026-12-13T18:51:21"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:53:26",
+   "version": {
+    "id": "q000756",
+    "question": "I passed my PhD defense in July, and everyone signed both my final defense form and my dissertation title page. A recruiter asked what degree date Rutgers will list. Can the signed documents alone get me a July degree date, and what is the next scheduled conferral if I finish the remaining paperwork on time?",
+    "answer": "No. October is the next scheduled conferral after July, provided you complete the steps by the deadlines in the ECE Graduate Program Paperwork document. SGS confers degrees in January, May, and October.",
+    "key_points": [
+     "July is not a scheduled conferral month.",
+     "October is the next scheduled conferral after July.",
+     "Graduation requires completing the steps by the deadlines in the ECE Graduate Program Paperwork document."
+    ],
+    "evidence": [
+     {
+      "page": 25,
+      "quote": "When the dissertation is approved, all committee members must sign the student’s final defense form\nand the dissertation’s title page.",
+      "found_pages": [
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "The Rutgers School of Graduate Studies (SGS) confers degrees at three distinct times throughout the\nacademic year, corresponding to January, May, and October degree dates.",
+      "found_pages": [
+       17,
+       25
+      ]
+     },
+     {
+      "page": 25,
+      "quote": "To graduate with an ECE PhD degree, students are required to complete the paperwork following the steps\nand deadlines described in the “ECE Graduate Program Paperwork” document.",
+      "found_pages": [
+       25
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.2",
+     "4.5"
+    ],
+    "topic": "PhD degree conferral",
+    "question_type": "multi_hop",
+    "difficulty": "easy",
+    "persona": "PhD candidate after a successful defense"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000756",
+     "answer": "No. Signatures on the defense form and title page are required but not enough. You must also complete the ECE graduation paperwork steps and meet the SGS deadlines for a given degree date. SGS confers degrees only in January, May and October, so there is no July degree date. The handbook gives no specific dates, so check the SGS graduation site. If a July defense missed the October deadlines, the next conferral is January. If you completed all paperwork on time for October, that date would apply.",
+     "pages": [
+      24,
+      25
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say which conferral date a July defense maps to. That depends on SGS deadlines posted online, and the 'ECE Graduate Program Paperwork' document is not included. Given today's date (Dec 2026), October 2026 has passed, so January 2027 would be the next if the defense was July 2026, but this is inferred."
+    },
+    "fact_checker": {
+     "id": "q000756",
+     "my_answer": "No. SGS confers degrees only in January, May and October, and you must still finish the remaining graduation paperwork, so October is the next conferral if you meet its deadlines.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [
+      "The solver hedged toward January because it did not know whether the October deadlines could be met. The question's premise ('finish the remaining paperwork on time') removes that uncertainty, so October is correct. Pages 17 and 25 also point to the SGS website for degree-date deadlines; the answer cites the ECE Paperwork document, which p. 25 also names. This is acceptable."
+     ],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000756",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Only the degree-date rule in Section 4.5 is needed to answer, so the multi_hop label overstates the reasoning. This is a concrete situation applied to a rule, which fits scenario.",
+      "The item is quite easy, and the answer is somewhat thin on whether signed forms alone are insufficient (it says only 'No')."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "easy"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:53:26"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:54:21"
+  }
+ ],
+ "updated": "2026-12-13T18:54:21",
+ "reviews": {
+  "solver": {
+   "id": "q000756",
+   "answer": "No. Signatures on the defense form and title page are required but not enough. You must also complete the ECE graduation paperwork steps and meet the SGS deadlines for a given degree date. SGS confers degrees only in January, May and October, so there is no July degree date. The handbook gives no specific dates, so check the SGS graduation site. If a July defense missed the October deadlines, the next conferral is January. If you completed all paperwork on time for October, that date would apply.",
+   "pages": [
+    24,
+    25
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say which conferral date a July defense maps to. That depends on SGS deadlines posted online, and the 'ECE Graduate Program Paperwork' document is not included. Given today's date (Dec 2026), October 2026 has passed, so January 2027 would be the next if the defense was July 2026, but this is inferred."
+  },
+  "fact_checker": {
+   "id": "q000756",
+   "my_answer": "No. SGS confers degrees only in January, May and October, and you must still finish the remaining graduation paperwork, so October is the next conferral if you meet its deadlines.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [
+    "The solver hedged toward January because it did not know whether the October deadlines could be met. The question's premise ('finish the remaining paperwork on time') removes that uncertainty, so October is correct. Pages 17 and 25 also point to the SGS website for degree-date deadlines; the answer cites the ECE Paperwork document, which p. 25 also names. This is acceptable."
+   ],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000756",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Only the degree-date rule in Section 4.5 is needed to answer, so the multi_hop label overstates the reasoning. This is a concrete situation applied to a rule, which fits scenario.",
+    "The item is quite easy, and the answer is somewhat thin on whether signed forms alone are insufficient (it says only 'No')."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "easy"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "optional"
+ ],
+ "label": {
+  "category": "PhD degree conferral dates and graduation paperwork",
+  "theme": "Whether signed defense documents alone yield a July degree date, and when the next conferral occurs.",
+  "tests": "SGS confers degrees only in January, May, and October; July is not a conferral date. Committee signatures on the final defense form and dissertation title page are not sufficient alone; students must complete the steps and deadlines in the ECE Graduate Program Paperwork document to graduate.",
+  "skill": "apply a rule to a case",
+  "text": "PhD degree conferral dates and graduation paperwork. Whether signed defense documents alone yield a July degree date, and when the next conferral occurs. Tests: SGS confers degrees only in January, May, and October; July is not a conferral date. Committee signatures on the final defense form and dissertation title page are not sufficient alone; students must complete the steps and deadlines in the ECE Graduate Program Paperwork document to graduate. Skill: apply a rule to a case."
+ },
+ "audit": {
+  "id": "q000756",
+  "my_answer": "No. The signed final defense form and title page do not by themselves produce a degree. SGS confers degrees only in January, May and October, so July is not a degree date. The next conferral after July is October, provided you complete the steps and deadlines in the ECE Graduate Program Paperwork document and meet the SGS deadlines for that degree date.",
+  "pages": [
+   17,
+   25
+  ],
+  "problems": [
+   "Minor: the reference answer cites only the ECE Paperwork document. The handbook also points to the SGS deadlines on the SGS website. This does not change the answer."
+  ],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

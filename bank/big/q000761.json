@@ -1,0 +1,240 @@
+{
+ "question": "I'm a thesis-track MS student with 12 ECE residency credits already earned. Next fall isn't my final term, and I'm planning to register for six credits of graduate courses outside ECE. If I also enroll in a normally 3-credit 16:332 graduate course with the N prefix, will that get me to full-time status for the fall and finish my ECE residency requirement?",
+ "answer": "No on both counts. The N-prefix course carries no credit, so your fall load stays at 6 credits, 3 short of full-time status. You would still have 12 ECE residency credits, 3 short of the 15 required for the thesis option.",
+ "key_points": [
+  "The N-prefix course carries no credit.",
+  "The fall load remains 6 credits, short of the 9-credit full-time threshold.",
+  "ECE residency remains at 12 credits, short of the 15-credit thesis-option requirement."
+ ],
+ "evidence": [
+  {
+   "page": 32,
+   "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+   "found_pages": [
+    32
+   ]
+  },
+  {
+   "page": 28,
+   "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+   "found_pages": [
+    28
+   ]
+  },
+  {
+   "page": 29,
+   "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+   "found_pages": [
+    29
+   ]
+  },
+  {
+   "page": 12,
+   "quote": "at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+   "found_pages": [
+    12
+   ]
+  }
+ ],
+ "sections": [
+  "3.2",
+  "8.3",
+  "12.6"
+ ],
+ "topic": "Noncredit enrollment and residency",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "thesis-track MS student",
+ "id": "q000761",
+ "status": "final",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:26",
+ "source": {
+  "idea": {
+   "category": "Not-for-credit enrollment and MS planning",
+   "theme": "A thesis-track MS student with six credit-bearing credits plans to take an ECE graduate course with the N prefix and use it for both full-time enrollment and the remaining ECE residency credits.",
+   "tests": "N-prefix enrollment is not for credit. Full-time status uses registered credits, and MS residency requires earned ECE graduate course credits.",
+   "bank_sim": 0.8016
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: A thesis-track MS student with six credit-bearing credits plans to take an ECE graduate course with the N prefix and use",
+   "at": "2026-12-13T18:51:26"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: pass, quality reviewer: pass",
+   "at": "2026-12-13T18:53:13",
+   "version": {
+    "id": "q000761",
+    "question": "I'm a thesis-track MS student with 12 ECE residency credits already earned. Next fall isn't my final term, and I'm planning to register for six credits of graduate courses outside ECE. If I also enroll in a normally 3-credit 16:332 graduate course with the N prefix, will that get me to full-time status for the fall and finish my ECE residency requirement?",
+    "answer": "No on both counts. The N-prefix course carries no credit, so your fall load stays at 6 credits, 3 short of full-time status. You would still have 12 ECE residency credits, 3 short of the 15 required for the thesis option.",
+    "key_points": [
+     "The N-prefix course carries no credit.",
+     "The fall load remains 6 credits, short of the 9-credit full-time threshold.",
+     "ECE residency remains at 12 credits, short of the 15-credit thesis-option requirement."
+    ],
+    "evidence": [
+     {
+      "page": 32,
+      "quote": "If taking a course on a “not for credit” basis, they must use an “N” prefix during registration.",
+      "found_pages": [
+       32
+      ]
+     },
+     {
+      "page": 28,
+      "quote": "The ECE Graduate Program defines full-time study as a load of 9 credits.",
+      "found_pages": [
+       28
+      ]
+     },
+     {
+      "page": 29,
+      "quote": "Students in their final term who have met all course requirements for their degree can register for fewer\nthan 9 credits.",
+      "found_pages": [
+       29
+      ]
+     },
+     {
+      "page": 12,
+      "quote": "at least 15 ECE residency credits, which are graduate\ncourses from the Rutgers ECE department (16:332:5xx or 16:332:6xx).",
+      "found_pages": [
+       12
+      ]
+     }
+    ],
+    "sections": [
+     "3.2",
+     "8.3",
+     "12.6"
+    ],
+    "topic": "Noncredit enrollment and residency",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "thesis-track MS student"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000761",
+     "answer": "No. An N-prefix 'not for credit' course earns no credit. It would not count toward the 9-credit full-time load or toward residency. Your six outside-ECE credits would leave you at 6 credits, below full-time. You would not qualify for the final-term exception, and residency would stay at 12 of the 15 needed for the thesis option. You would need about 3 more credits of graded 16:332:5xx/6xx coursework for residency, and 3 more credits to reach 9 for full-time status. The 6 credits of thesis research (701/702) count toward the full-time load but not toward residency.",
+     "pages": [
+      12,
+      28,
+      29,
+      32,
+      33
+     ],
+     "confidence": "medium",
+     "notes": "The handbook does not say outright that N-prefix courses are excluded from the full-time load. This is inferred from 'not for credit' and from full-time being defined as 9 credits. Whether outside-ECE graduate courses count toward the 9 credits is not addressed beyond 'graduate courses'."
+    },
+    "fact_checker": {
+     "id": "q000761",
+     "my_answer": "No; an N-prefix course is taken 'not for credit', so your fall load stays at 6 credits (below the 9-credit full-time load) and your residency stays at 12 of the 15 ECE credits required for the thesis option.",
+     "solver_agreement": "agree",
+     "unsupported_or_wrong": [],
+     "missing_conditions_or_conflicts": [],
+     "evidence_ok": true,
+     "verdict": "pass",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000761",
+     "scores": {
+      "clarity": 4,
+      "realism": 3,
+      "value": 4
+     },
+     "issues": [
+      "The N-prefix course carries no credit is inferred from 'not for credit' grading. That inference is sound."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "passed",
+   "why": "passed both reviewers after 0 revision(s)",
+   "at": "2026-12-13T18:53:13"
+  },
+  {
+   "event": "final",
+   "why": "passed the final audit",
+   "at": "2026-12-13T18:54:21"
+  }
+ ],
+ "updated": "2026-12-13T18:54:21",
+ "reviews": {
+  "solver": {
+   "id": "q000761",
+   "answer": "No. An N-prefix 'not for credit' course earns no credit. It would not count toward the 9-credit full-time load or toward residency. Your six outside-ECE credits would leave you at 6 credits, below full-time. You would not qualify for the final-term exception, and residency would stay at 12 of the 15 needed for the thesis option. You would need about 3 more credits of graded 16:332:5xx/6xx coursework for residency, and 3 more credits to reach 9 for full-time status. The 6 credits of thesis research (701/702) count toward the full-time load but not toward residency.",
+   "pages": [
+    12,
+    28,
+    29,
+    32,
+    33
+   ],
+   "confidence": "medium",
+   "notes": "The handbook does not say outright that N-prefix courses are excluded from the full-time load. This is inferred from 'not for credit' and from full-time being defined as 9 credits. Whether outside-ECE graduate courses count toward the 9 credits is not addressed beyond 'graduate courses'."
+  },
+  "fact_checker": {
+   "id": "q000761",
+   "my_answer": "No; an N-prefix course is taken 'not for credit', so your fall load stays at 6 credits (below the 9-credit full-time load) and your residency stays at 12 of the 15 ECE credits required for the thesis option.",
+   "solver_agreement": "agree",
+   "unsupported_or_wrong": [],
+   "missing_conditions_or_conflicts": [],
+   "evidence_ok": true,
+   "verdict": "pass",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000761",
+   "scores": {
+    "clarity": 4,
+    "realism": 3,
+    "value": 4
+   },
+   "issues": [
+    "The N-prefix course carries no credit is inferred from 'not for credit' grading. That inference is sound."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ },
+ "key_point_roles": [
+  "required",
+  "required",
+  "required"
+ ],
+ "label": {
+  "category": "Full-time status and MS thesis residency credits",
+  "theme": "Whether registering for a not-for-credit N-prefix course helps reach full-time status or ECE residency credits.",
+  "tests": "Courses taken with an N prefix are not for credit. Full-time load is 9 credits; fewer is allowed only in the final term with all course requirements met. The thesis option requires at least 15 ECE residency credits (16:332:5xx/6xx). Non-ECE courses do not count toward ECE residency.",
+  "skill": "combine two rules and count credits",
+  "text": "Full-time status and MS thesis residency credits. Whether registering for a not-for-credit N-prefix course helps reach full-time status or ECE residency credits. Tests: Courses taken with an N prefix are not for credit. Full-time load is 9 credits; fewer is allowed only in the final term with all course requirements met. The thesis option requires at least 15 ECE residency credits (16:332:5xx/6xx). Non-ECE courses do not count toward ECE residency. Skill: combine two rules and count credits."
+ },
+ "audit": {
+  "id": "q000761",
+  "my_answer": "No to both. An N-prefix course is taken 'not for credit', so it adds 0 credits. Your fall load stays at 6 credits, below the 9 needed for full time, and the final-term exception does not apply. Your ECE residency stays at 12 credits, 3 short of the 15 required for the thesis option.",
+  "pages": [
+   12,
+   28,
+   29,
+   32,
+   33
+  ],
+  "problems": [],
+  "verdict": "pass",
+  "for_reviewer": ""
+ }
+}

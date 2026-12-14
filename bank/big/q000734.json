@@ -1,0 +1,181 @@
+{
+ "question": "My PhD dissertation committee is already formed. One member can still serve but offered to step aside to make scheduling easier, and another Rutgers ECE professor has agreed to take the seat. My topic is unchanged and the committee would still meet the membership requirements. Whose approval do we need for the swap?",
+ "answer": "The Dean of the School of Graduate Studies must approve the swap. The ECE Graduate Director can authorize a change when a member is unable to serve or when a change in the dissertation topic requires it.",
+ "key_points": [
+  "The Dean of the School of Graduate Studies must approve a convenience substitution on an already formed dissertation committee.",
+  "The ECE Graduate Director can authorize a change if a member cannot serve or a dissertation topic change requires it."
+ ],
+ "evidence": [
+  {
+   "page": 24,
+   "quote": "Once the committee is formed, changes to its membership can only be made by the ECE Graduate\nDirector and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation\ntopic necessitates a committee modification.",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 24,
+   "quote": "In any other circumstances, approval must come from the\nDean of the School of Graduate Studies.",
+   "found_pages": [
+    24
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.1"
+ ],
+ "topic": "Dissertation committee substitution",
+ "question_type": "scenario",
+ "difficulty": "medium",
+ "persona": "PhD candidate",
+ "id": "q000734",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:51:20",
+ "source": {
+  "idea": {
+   "category": "Discretionary changes to a formed dissertation committee",
+   "theme": "Identifying the approval authority when two available committee members agree to a substitution for convenience and the dissertation topic is unchanged.",
+   "tests": "The Graduate Director can approve a change when a member cannot serve or a topic change requires it, and other circumstances require approval from the SGS Dean.",
+   "bank_sim": 0.7558
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Identifying the approval authority when two available committee members agree to a substitution for convenience and the ",
+   "at": "2026-12-13T18:51:20"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T18:52:46",
+   "version": {
+    "id": "q000734",
+    "question": "My PhD dissertation committee is already formed. One member can still serve but offered to step aside to make scheduling easier, and another Rutgers ECE professor has agreed to take the seat. My topic is unchanged and the committee would still meet the membership requirements. Whose approval do we need for the swap?",
+    "answer": "The Dean of the School of Graduate Studies must approve the swap. The ECE Graduate Director can authorize a change when a member is unable to serve or when a change in the dissertation topic requires it.",
+    "key_points": [
+     "The Dean of the School of Graduate Studies must approve a convenience substitution on an already formed dissertation committee.",
+     "The ECE Graduate Director can authorize a change if a member cannot serve or a dissertation topic change requires it."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "Once the committee is formed, changes to its membership can only be made by the ECE Graduate\nDirector and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation\ntopic necessitates a committee modification.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "In any other circumstances, approval must come from the\nDean of the School of Graduate Studies.",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.1"
+    ],
+    "topic": "Dissertation committee substitution",
+    "question_type": "scenario",
+    "difficulty": "medium",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000734",
+     "answer": "Approval of the ECE Graduate Director. Once the committee is formed, membership changes can be made only by the ECE Graduate Director, and only if a member is unable to serve or a change in dissertation topic requires modification. Your case (member can still serve, topic unchanged) fits neither condition, so the Director cannot approve it on those grounds; under the handbook that 'any other circumstances' case needs approval from the Dean of the School of Graduate Studies.",
+     "pages": [
+      24,
+      22
+     ],
+     "confidence": "medium",
+     "notes": "Tension: p.24 says Director-only changes for unable-to-serve or topic change, otherwise Dean's approval. The member is willing to leave but 'can still serve', so the Dean route applies literally. Also p.22 says removing an initial committee member (those named within a year of qualifying) requires the Director's approval, so the Director is likely involved too. The handbook does not clearly state whether the Director must also sign off before escalation to the Dean."
+    },
+    "fact_checker": {
+     "id": "q000734",
+     "my_answer": "Under p.24 a convenience swap (member able to serve, topic unchanged) needs approval from the Dean of the School of Graduate Studies. However, p.24 also says changes 'can only be made by the ECE Graduate Director', and p.22 says removing an initial committee member requires the Director's approval, so whether the Director must also approve is unclear.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference's second sentence describes when the Director can authorize a change. The question does not ask this, so it is extraneous."
+     ],
+     "missing_conditions_or_conflicts": [
+      "p.22: 'removing any of the initial committee members requires the ECE Graduate Director's approval.' Members confirmed within a year after the qualifying exam automatically join the dissertation committee (p.23). If the departing member is one of these initial members, Director approval is also required. The question does not say which kind of member is leaving.",
+      "p.24 says membership changes 'can only be made by the ECE Graduate Director' and then 'In any other circumstances, approval must come from the Dean'. It is unclear whether the Dean replaces the Director or whether the Director still makes the change after the Dean approves. The blind solver's answer reflects this ambiguity: it opens with 'Approval of the ECE Graduate Director' before concluding that the Dean is needed."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000734",
+     "scores": {
+      "clarity": 4,
+      "realism": 4,
+      "value": 4
+     },
+     "issues": [
+      "The scenario states the conditions that decide the rule (member can still serve, topic unchanged). These are needed to reach the verdict, so this is acceptable.",
+      "The contrast with the Graduate Director's authority is needed to make the answer complete. Key points are atomic and consistent with the handbook's Section 4.4.1."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference's second sentence describes when the Director can authorize a change. The question does not ask this, so it is extraneous.\"]",
+   "at": "2026-12-13T18:52:46"
+  }
+ ],
+ "updated": "2026-12-13T18:52:46",
+ "reviews": {
+  "solver": {
+   "id": "q000734",
+   "answer": "Approval of the ECE Graduate Director. Once the committee is formed, membership changes can be made only by the ECE Graduate Director, and only if a member is unable to serve or a change in dissertation topic requires modification. Your case (member can still serve, topic unchanged) fits neither condition, so the Director cannot approve it on those grounds; under the handbook that 'any other circumstances' case needs approval from the Dean of the School of Graduate Studies.",
+   "pages": [
+    24,
+    22
+   ],
+   "confidence": "medium",
+   "notes": "Tension: p.24 says Director-only changes for unable-to-serve or topic change, otherwise Dean's approval. The member is willing to leave but 'can still serve', so the Dean route applies literally. Also p.22 says removing an initial committee member (those named within a year of qualifying) requires the Director's approval, so the Director is likely involved too. The handbook does not clearly state whether the Director must also sign off before escalation to the Dean."
+  },
+  "fact_checker": {
+   "id": "q000734",
+   "my_answer": "Under p.24 a convenience swap (member able to serve, topic unchanged) needs approval from the Dean of the School of Graduate Studies. However, p.24 also says changes 'can only be made by the ECE Graduate Director', and p.22 says removing an initial committee member requires the Director's approval, so whether the Director must also approve is unclear.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference's second sentence describes when the Director can authorize a change. The question does not ask this, so it is extraneous."
+   ],
+   "missing_conditions_or_conflicts": [
+    "p.22: 'removing any of the initial committee members requires the ECE Graduate Director's approval.' Members confirmed within a year after the qualifying exam automatically join the dissertation committee (p.23). If the departing member is one of these initial members, Director approval is also required. The question does not say which kind of member is leaving.",
+    "p.24 says membership changes 'can only be made by the ECE Graduate Director' and then 'In any other circumstances, approval must come from the Dean'. It is unclear whether the Dean replaces the Director or whether the Director still makes the change after the Dean approves. The blind solver's answer reflects this ambiguity: it opens with 'Approval of the ECE Graduate Director' before concluding that the Dean is needed."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000734",
+   "scores": {
+    "clarity": 4,
+    "realism": 4,
+    "value": 4
+   },
+   "issues": [
+    "The scenario states the conditions that decide the rule (member can still serve, topic unchanged). These are needed to reach the verdict, so this is acceptable.",
+    "The contrast with the Graduate Director's authority is needed to make the answer complete. Key points are atomic and consistent with the handbook's Section 4.4.1."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}

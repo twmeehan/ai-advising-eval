@@ -1,0 +1,183 @@
+{
+ "question": "My PhD dissertation committee is already formed. I found a professor with expertise that would round out the committee, and I’d like to replace one of my current members. That member is still available to serve, and my dissertation topic hasn’t changed. Who has to approve the swap?",
+ "answer": "The Dean of the School of Graduate Studies must approve the swap. The ECE Graduate Director can authorize a change when a member is unable to serve or a change in the dissertation topic requires it.",
+ "key_points": [
+  "The Dean of the School of Graduate Studies must approve this replacement.",
+  "The ECE Graduate Director’s authority covers a member’s inability to serve or a topic change that requires a committee modification."
+ ],
+ "evidence": [
+  {
+   "page": 24,
+   "quote": "changes to its membership can only be made by the ECE Graduate\nDirector and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation\ntopic necessitates a committee modification.",
+   "found_pages": [
+    24
+   ]
+  },
+  {
+   "page": 24,
+   "quote": "In any other circumstances, approval must come from the\nDean of the School of Graduate Studies.",
+   "found_pages": [
+    24
+   ]
+  }
+ ],
+ "sections": [
+  "4.4.1"
+ ],
+ "topic": "Dissertation Committee Replacement",
+ "question_type": "direct",
+ "difficulty": "easy",
+ "persona": "PhD candidate",
+ "id": "q000719",
+ "status": "rejected",
+ "revisions": 0,
+ "review_errors": 0,
+ "feedback": [],
+ "created": "2026-12-13T18:46:19",
+ "source": {
+  "idea": {
+   "category": "Dissertation committee changes for expertise",
+   "theme": "Identifying the approval authority when a student wants to replace an available dissertation committee member solely to bring in complementary expertise and the dissertation topic has stayed the same.",
+   "tests": "Once the dissertation committee is formed, the Graduate Director can authorize a change when a member cannot serve or a topic change requires it. Other circumstances require approval from the SGS Dean.",
+   "bank_sim": 0.8156
+  }
+ },
+ "history": [
+  {
+   "event": "generated",
+   "why": "from idea: Identifying the approval authority when a student wants to replace an available dissertation committee member solely to ",
+   "at": "2026-12-13T18:46:19"
+  },
+  {
+   "event": "reviewed",
+   "why": "fact-checker: reject, quality reviewer: pass",
+   "at": "2026-12-13T18:47:44",
+   "version": {
+    "id": "q000719",
+    "question": "My PhD dissertation committee is already formed. I found a professor with expertise that would round out the committee, and I’d like to replace one of my current members. That member is still available to serve, and my dissertation topic hasn’t changed. Who has to approve the swap?",
+    "answer": "The Dean of the School of Graduate Studies must approve the swap. The ECE Graduate Director can authorize a change when a member is unable to serve or a change in the dissertation topic requires it.",
+    "key_points": [
+     "The Dean of the School of Graduate Studies must approve this replacement.",
+     "The ECE Graduate Director’s authority covers a member’s inability to serve or a topic change that requires a committee modification."
+    ],
+    "evidence": [
+     {
+      "page": 24,
+      "quote": "changes to its membership can only be made by the ECE Graduate\nDirector and will be allowed solely if a member is unable to serve or if a shift in the student’s dissertation\ntopic necessitates a committee modification.",
+      "found_pages": [
+       24
+      ]
+     },
+     {
+      "page": 24,
+      "quote": "In any other circumstances, approval must come from the\nDean of the School of Graduate Studies.",
+      "found_pages": [
+       24
+      ]
+     }
+    ],
+    "sections": [
+     "4.4.1"
+    ],
+    "topic": "Dissertation Committee Replacement",
+    "question_type": "direct",
+    "difficulty": "easy",
+    "persona": "PhD candidate"
+   },
+   "reviews": {
+    "solver": {
+     "id": "q000719",
+     "answer": "Because your member is still able to serve and your topic hasn't changed, the swap needs approval from the Dean of the School of Graduate Studies. The ECE Graduate Director can approve changes alone only when a member is unable to serve or a shift in the dissertation topic requires a modification.",
+     "pages": [
+      24,
+      22
+     ],
+     "confidence": "medium",
+     "notes": "The handbook is inconsistent. Section 4.2.1 (p.22) says removing any of the initial committee members requires the ECE Graduate Director's approval. Section 4.4.1 (p.24) says the Director may approve changes only if a member can't serve or the topic shifts, and otherwise approval must come from the SGS Dean. I followed the more specific p.24 rule, which fits your facts. The Director is probably still the first point of contact, but the handbook does not say so. The handbook also does not say who approves adding a member, other than that students may add members as research progresses (p.22)."
+    },
+    "fact_checker": {
+     "id": "q000719",
+     "my_answer": "The handbook gives conflicting answers: p.24 says the SGS Dean must approve because the member can still serve and the topic is unchanged; p.22 says removing an initial committee member needs the ECE Graduate Director's approval; p.23 says students may keep or change additional members at their own discretion.",
+     "solver_agreement": "partial",
+     "unsupported_or_wrong": [
+      "The reference presents the SGS Dean as the single, settled answer. That rests only on Section 4.4.1 (p.24) and ignores two other passages on the same action."
+     ],
+     "missing_conditions_or_conflicts": [
+      "p.22 (4.2.1): 'removing any of the initial committee members requires the ECE Graduate Director's approval.' This names a different approver for the same swap.",
+      "p.23 (4.3): 'students retain the discretion to keep or change the additional members for the dissertation committee.' This suggests no approval may be needed if the member being replaced is an additional (non-initial) member.",
+      "The question does not say whether the member being replaced is an initial or an additional member. Even if it did, p.22 and p.24 still conflict for initial members: p.24 says the Director may approve only when a member cannot serve or the topic changes."
+     ],
+     "evidence_ok": true,
+     "verdict": "reject",
+     "fix": ""
+    },
+    "quality": {
+     "id": "q000719",
+     "scores": {
+      "clarity": 5,
+      "realism": 4,
+      "value": 3
+     },
+     "issues": [
+      "Labeled 'direct', but the answer requires applying the Director-versus-Dean exception rule to the stated facts (member available, topic unchanged), so it is a scenario.",
+      "Second key point restates the Director's authority, which goes slightly beyond what the question asks, but it supports the reasoning and does not change the verdict."
+     ],
+     "verdict": "pass",
+     "fix": "",
+     "question_type": "scenario",
+     "difficulty": "medium"
+    }
+   }
+  },
+  {
+   "event": "rejected",
+   "why": "fact-checker: [\"The reference presents the SGS Dean as the single, settled answer. That rests only on Section 4.4.1 (p.24) and ignores two other passages on the same action.\"]",
+   "at": "2026-12-13T18:47:44"
+  }
+ ],
+ "updated": "2026-12-13T18:47:44",
+ "reviews": {
+  "solver": {
+   "id": "q000719",
+   "answer": "Because your member is still able to serve and your topic hasn't changed, the swap needs approval from the Dean of the School of Graduate Studies. The ECE Graduate Director can approve changes alone only when a member is unable to serve or a shift in the dissertation topic requires a modification.",
+   "pages": [
+    24,
+    22
+   ],
+   "confidence": "medium",
+   "notes": "The handbook is inconsistent. Section 4.2.1 (p.22) says removing any of the initial committee members requires the ECE Graduate Director's approval. Section 4.4.1 (p.24) says the Director may approve changes only if a member can't serve or the topic shifts, and otherwise approval must come from the SGS Dean. I followed the more specific p.24 rule, which fits your facts. The Director is probably still the first point of contact, but the handbook does not say so. The handbook also does not say who approves adding a member, other than that students may add members as research progresses (p.22)."
+  },
+  "fact_checker": {
+   "id": "q000719",
+   "my_answer": "The handbook gives conflicting answers: p.24 says the SGS Dean must approve because the member can still serve and the topic is unchanged; p.22 says removing an initial committee member needs the ECE Graduate Director's approval; p.23 says students may keep or change additional members at their own discretion.",
+   "solver_agreement": "partial",
+   "unsupported_or_wrong": [
+    "The reference presents the SGS Dean as the single, settled answer. That rests only on Section 4.4.1 (p.24) and ignores two other passages on the same action."
+   ],
+   "missing_conditions_or_conflicts": [
+    "p.22 (4.2.1): 'removing any of the initial committee members requires the ECE Graduate Director's approval.' This names a different approver for the same swap.",
+    "p.23 (4.3): 'students retain the discretion to keep or change the additional members for the dissertation committee.' This suggests no approval may be needed if the member being replaced is an additional (non-initial) member.",
+    "The question does not say whether the member being replaced is an initial or an additional member. Even if it did, p.22 and p.24 still conflict for initial members: p.24 says the Director may approve only when a member cannot serve or the topic changes."
+   ],
+   "evidence_ok": true,
+   "verdict": "reject",
+   "fix": ""
+  },
+  "quality": {
+   "id": "q000719",
+   "scores": {
+    "clarity": 5,
+    "realism": 4,
+    "value": 3
+   },
+   "issues": [
+    "Labeled 'direct', but the answer requires applying the Director-versus-Dean exception rule to the stated facts (member available, topic unchanged), so it is a scenario.",
+    "Second key point restates the Director's authority, which goes slightly beyond what the question asks, but it supports the reasoning and does not change the verdict."
+   ],
+   "verdict": "pass",
+   "fix": "",
+   "question_type": "scenario",
+   "difficulty": "medium"
+  }
+ }
+}
