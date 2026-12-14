@@ -116,6 +116,9 @@ and by type and difficulty). Runs resume where they stopped.
     pip install -r scripts/requirements-set11.txt
     python scripts/evaluate_set11.py --benchmark benchmark/<name>/benchmark.jsonl
 
+To browse how each answer was graded, `python scripts/view_grades.py runs/eval/<run>` writes a
+`viewer.html` into the run folder (the set 11 script does this itself at the end).
+
 It also records what set 11 retrieved and reports accuracy by whether the evidence was found. `--limit N`
 runs the first N questions, `--answers-only` stops before grading.
 

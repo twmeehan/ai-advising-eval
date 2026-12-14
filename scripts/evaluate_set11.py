@@ -125,6 +125,8 @@ def main() -> None:
     (out / "report.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1))
     print("\n" + evaluate.summary(rep, out))
     print("By retrieval: " + ", ".join(f"{k} {v['accurate']}/{v['questions']} accurate" for k, v in rep["retrieval"].items()))
+    from view_grades import build          # scripts/view_grades.py: one page to browse how each answer was graded
+    print(f"Open in a browser to look through the grading: {build(out)}")
 
 
 if __name__ == "__main__":
