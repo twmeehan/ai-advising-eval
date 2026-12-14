@@ -138,9 +138,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made virtual-agreement optional: the member cannot attend by video either, so the rule does not change the answer",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "All dissertation committee members must attend.",
+     "Virtual attendance requires agreement from all committee members.",
+     "An advance written vote cannot substitute for attendance.",
+     "Passing requires approval from the research advisor and all but one committee member."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000972",
@@ -183,7 +202,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "optional"
  ],
@@ -208,10 +227,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. Attendance is the direct answer, the all-members virtual-agreement condition applies because the asker raised video, and the advance-vote point answers the email proposal.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Can the defense be held as scheduled with three committee members present in person and the fourth voting by advance email, given that the fourth cannot attend in person or by video?"
+  "asked": "Can the defense be held as scheduled with three committee members present in person and the fourth voting by advance email, given that the fourth cannot attend in person or by video?",
+  "by": "arbiter (after checker)",
+  "why": "Made virtual-agreement optional: the member cannot attend by video either, so the rule does not change the answer",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

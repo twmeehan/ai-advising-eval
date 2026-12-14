@@ -239,9 +239,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:38:25"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the letter point to optional: the question already describes the letter, and it does not change the 'no' verdict. The age and credit-type exclusions answer both parts of the question.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "An instructor support letter can supply missing syllabus information.",
+     "The course is currently excluded because it was taken more than six years before the request.",
+     "By-arrangement independent research credit is non-transferable, so it is still ineligible at five years."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000944",
@@ -281,7 +298,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -304,10 +321,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. Each point answers part of the question: the letter route, the current age exclusion, and the credit-type exclusion that still applies at five years.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Is a six-years-and-two-months-old by-arrangement independent research course from a previous university eligible for transfer to Rutgers now, using an instructor letter in place of the lost syllabus, and would the answer change if the course were five years old?"
+  "asked": "Is a six-years-and-two-months-old by-arrangement independent research course from a previous university eligible for transfer to Rutgers now, using an instructor letter in place of the lost syllabus, and would the answer change if the course were five years old?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the letter point to optional: the question already describes the letter, and it does not change the 'no' verdict. The age and credit-type exclusions answer both parts of the question.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

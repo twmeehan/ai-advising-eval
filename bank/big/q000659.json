@@ -3,7 +3,8 @@
  "answer": "No to both. Your undergraduate transcript already shows 332:351, which satisfies the Programming Methodology II preparation requirement. The course is a 300-level ECE course, and BS/MS undergraduate transfers start at the 400 level for courses outside the Department of Mathematics.",
  "key_points": [
   "Programming Methodology II on the undergraduate transcript satisfies that preparation requirement.",
-  "The unused 332:351 credits are ineligible for transfer because the 300-level exception is for Mathematics."
+  "The unused 332:351 credits are ineligible for transfer toward the MS.",
+  "The 300-level exception for BS/MS transfers is for Mathematics courses only."
  ],
  "evidence": [
   {
@@ -152,9 +153,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 2. The transfer verdict stays required; the Mathematics 300-level rule behind it is optional because the question did not ask why.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Programming Methodology II on the undergraduate transcript satisfies that preparation requirement.",
+     "The unused 332:351 credits are ineligible for transfer because the 300-level exception is for Mathematics."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000659",
@@ -197,7 +213,8 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "BS/MS Software Engineering preparation and transfer credit",
@@ -219,10 +236,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. The first point answers the retake question; the second gives the transfer verdict and the rule (300-level exception is for Mathematics) that determines it.",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Does the undergraduate Programming Methodology II on the transcript satisfy the preparation requirement so the student need not retake it, and can the unused 332:351 credits transfer toward the MS?"
+  "asked": "Does the undergraduate Programming Methodology II on the transcript satisfy the preparation requirement so the student need not retake it, and can the unused 332:351 credits transfer toward the MS?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 2. The transfer verdict stays required; the Mathematics 300-level rule behind it is optional because the question did not ask why.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

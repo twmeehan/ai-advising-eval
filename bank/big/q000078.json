@@ -192,9 +192,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:37:38"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the 'not on the list' point to optional: it restates the required verdict, and the question did not ask why.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "No, 960:565 does not count for Communications",
+     "960:565 is not on the Communications mathematics elective list",
+     "The math elective must come from the Communications list with a grade of B+ or higher"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000078",
@@ -258,14 +275,15 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "key_check": {
-  "by": "checker",
-  "why": "no change; the verdict and the fact that 960:565 is not on the Communications math list are both required.",
-  "changed": false,
-  "at": "2026-12-14T02:37:56",
-  "asked": "Can an A in 960:565 Applied Time Series Analysis be used as the mathematics elective for the Communications PhD qualifying exam prerequisites?"
+  "asked": "Can an A in 960:565 Applied Time Series Analysis be used as the mathematics elective for the Communications PhD qualifying exam prerequisites?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the 'not on the list' point to optional: it restates the required verdict, and the question did not ask why.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

@@ -156,9 +156,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the clock-start rule to optional: it is the working behind the required deadline, and the qualifying exam pass date is already given in the question.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The deadline is May 8, 2027.",
+     "The one-year clock starts when the qualifying exam is passed.",
+     "At least three shared committee members must be identified.",
+     "The selections must be reported to the ECE Graduate Program."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001099",
@@ -201,7 +220,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "optional"
  ],
@@ -225,10 +244,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "Demoted the one-year clock-start point to optional: the qualifying exam pass date is already stated and conceded in the question, and the deadline itself (May 8, 2027) is a separate required point, so omitting the clock rule does not leave the asker with a wrong or incomplete answer to what was asked.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "What is the latest date to report the initial shared proposal and dissertation committee selections, and how many members must be named by then?"
+  "asked": "What is the latest date to report the initial shared proposal and dissertation committee selections, and how many members must be named by then?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the clock-start rule to optional: it is the working behind the required deadline, and the qualifying exam pass date is already given in the question.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

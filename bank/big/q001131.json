@@ -3,7 +3,8 @@
  "answer": "Name at least one recognized specialization in the online application, statement, and CV. Discussing prospective faculty collaborators is encouraged and does not satisfy the specialization requirement.",
  "key_points": [
   "Declare at least one recognized specialization in the online application and both supporting materials.",
-  "Discussing prospective faculty collaborators is encouraged and cannot substitute for declaring a specialization."
+  "Discussing prospective faculty collaborators cannot substitute for declaring a specialization.",
+  "Discussing prospective faculty collaborators is encouraged."
  ],
  "evidence": [
   {
@@ -137,9 +138,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 2: 'cannot substitute' stays required as the direct answer, and 'encouraged' becomes optional because it was not asked.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Declare at least one recognized specialization in the online application and both supporting materials.",
+     "Discussing prospective faculty collaborators is encouraged and cannot substitute for declaring a specialization."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001131",
@@ -183,7 +199,8 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "PhD admissions application requirements",
@@ -205,10 +222,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change. Naming a specialization answers the 'should I name one' part, and the faculty-discussion point answers whether discussion can substitute.",
-  "changed": false,
-  "at": "2026-12-14T02:37:59",
-  "asked": "Can the faculty discussion of networked-systems collaborators stand in for a specialization, or should I name one in the application, statement, and CV before submitting?"
+  "asked": "Can the faculty discussion of networked-systems collaborators stand in for a specialization, or should I name one in the application, statement, and CV before submitting?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 2: 'cannot substitute' stays required as the direct answer, and 'encouraged' becomes optional because it was not asked.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

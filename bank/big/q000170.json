@@ -2,7 +2,8 @@
  "question": "My PhD proposal defense is set for Tuesday, April 20, 2027. What do I have to get to the Graduate Program Office beforehand, by what dates, and what form do I need signed at the defense?",
  "answer": "1. By March 30, 2027 (three weeks before): send the PhD Proposal Scheduling Application form, with your committee list, the date and time, and the proposal abstract.\n2. By April 6, 2027 (two weeks before): distribute the full proposal to your committee members and the ECE Graduate Program Office.\n3. At the end of the defense: have the PhD Proposal Committee sign the Doctoral Dissertation Proposal Presentation Form.",
  "key_points": [
-  "PhD Proposal Scheduling Application, with committee list, date/time and abstract, due at least three weeks before (by March 30, 2027)",
+  "PhD Proposal Scheduling Application due at least three weeks before (by March 30, 2027)",
+  "The Scheduling Application includes the committee list, date/time and abstract",
   "Proposal distributed to committee and Graduate Program Office at least two weeks before (by April 6, 2027)",
   "Doctoral Dissertation Proposal Presentation Form signed by the committee at the conclusion of the defense"
  ],
@@ -146,9 +147,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:57:05"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the application's contents (not asked) from its name and deadline, and made the contents optional; the other points are direct answers.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "PhD Proposal Scheduling Application, with committee list, date/time and abstract, due at least three weeks before (by March 30, 2027)",
+     "Proposal distributed to committee and Graduate Program Office at least two weeks before (by April 6, 2027)",
+     "Doctoral Dissertation Proposal Presentation Form signed by the committee at the conclusion of the defense"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000170",
@@ -206,14 +224,16 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
   "required"
  ],
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:56",
-  "asked": "For a PhD proposal defense on April 20, 2027, what must be submitted to the Graduate Program Office beforehand, by what dates, and what form must the committee sign at the defense?"
+  "asked": "For a PhD proposal defense on April 20, 2027, what must be submitted to the Graduate Program Office beforehand, by what dates, and what form must the committee sign at the defense?",
+  "by": "arbiter (after checker)",
+  "why": "Split the application's contents (not asked) from its name and deadline, and made the contents optional; the other points are direct answers.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

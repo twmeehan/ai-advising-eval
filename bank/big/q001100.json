@@ -3,7 +3,8 @@
  "answer": "You need to apply again. Because you missed more than two semesters of registration, the ECE Graduate Program Office cannot reinstate you. You must file a new Application for Admission through the Graduate Admissions Office.",
  "key_points": [
   "Missing more than two semesters of registration makes the student ineligible for reinstatement through the ECE Graduate Program Office.",
-  "The student must file a new Application for Admission through the Graduate Admissions Office."
+  "The student must file a new Application for Admission.",
+  "The new application is filed through the Graduate Admissions Office."
  ],
  "evidence": [
   {
@@ -222,9 +223,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:43:57"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 2 so the direct answer (apply again) stays required and the Graduate Admissions Office routing, which was not asked, becomes optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Missing more than two semesters of registration makes the student ineligible for reinstatement through the ECE Graduate Program Office.",
+     "The student must file a new Application for Admission through the Graduate Admissions Office."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001100",
@@ -264,7 +280,8 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "Reinstatement after lapse in registration",
@@ -284,10 +301,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Can an F-1 ECE master's student who missed three consecutive semesters of registration return through the ECE Graduate Program Office, or must they apply again?"
+  "asked": "Can an F-1 ECE master's student who missed three consecutive semesters of registration return through the ECE Graduate Program Office, or must they apply again?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 2 so the direct answer (apply again) stays required and the Graduate Admissions Office routing, which was not asked, becomes optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

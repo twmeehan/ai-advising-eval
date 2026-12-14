@@ -132,9 +132,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made the academic-progress criterion optional: the question already concedes excellent grades, and the verdict rests on the missing advisor confirmation.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The student does not meet the GA reappointment criteria.",
+     "GAs must make satisfactory academic progress.",
+     "The research advisor must confirm that research is advancing appropriately."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000552",
@@ -173,7 +190,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -194,10 +211,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. The verdict is required, and both criteria (satisfactory academic progress and advisor confirmation) are conditions that determine that verdict for this student.",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Does a PhD GA with excellent grades but an advisor who withholds confirmation of adequate research progress meet the criteria for GA reappointment this year?"
+  "asked": "Does a PhD GA with excellent grades but an advisor who withholds confirmation of adequate research progress meet the criteria for GA reappointment this year?",
+  "by": "arbiter (after checker)",
+  "why": "Made the academic-progress criterion optional: the question already concedes excellent grades, and the verdict rests on the missing advisor confirmation.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

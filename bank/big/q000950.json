@@ -4,6 +4,7 @@
  "key_points": [
   "No: the 12-credit external transfer cap still applies after the switch, and it has already been reached.",
   "The non-thesis option requires 30 coursework credits.",
+  "The non-thesis option requires an MS Technical Paper.",
   "The MS Technical Paper requires approval by at least three ECE Graduate Faculty members."
  ],
  "evidence": [
@@ -272,9 +273,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:38:25"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the third point: the MS Technical Paper (the written requirement asked about) stays required, and the three-faculty approval detail, which was not asked, is optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "No: the 12-credit external transfer cap still applies after the switch, and it has already been reached.",
+     "The non-thesis option requires 30 coursework credits.",
+     "The MS Technical Paper requires approval by at least three ECE Graduate Faculty members."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000950",
@@ -317,7 +335,8 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "Switch to non-thesis MS and external transfer cap",
@@ -339,10 +358,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. Each point answers one part: the transfer verdict with the cap, the 30-credit total, and the three-faculty approval for the Technical Paper.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "After a switch to the non-thesis MS option, can one more eligible 3-credit graduate lecture from a prior university be transferred, and what coursework total and written requirement should be planned?"
+  "asked": "After a switch to the non-thesis MS option, can one more eligible 3-credit graduate lecture from a prior university be transferred, and what coursework total and written requirement should be planned?",
+  "by": "arbiter (after checker)",
+  "why": "Split the third point: the MS Technical Paper (the written requirement asked about) stays required, and the three-faculty approval detail, which was not asked, is optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

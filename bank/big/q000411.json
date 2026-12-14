@@ -2,7 +2,8 @@
  "question": "I got hired as an hourly grader for an ECE course this semester. A friend said I should register for 16:332:878, the part-time TA course, so I look more official. Am I allowed to do that?",
  "answer": "No. The TA courses are only for students with an official TA appointment letter, and those without one should refrain from registering for them. Grader positions are hourly roles, separate from TA appointments.",
  "key_points": [
-  "Students without an official TA or GA appointment letter should not register for the assistantship courses",
+  "Students without an official TA appointment letter should not register for the TA courses",
+  "The same applies to students without an official GA appointment letter and the assistantship courses",
   "Grader positions are hourly roles, not TA appointments"
  ],
  "evidence": [
@@ -230,9 +231,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:45:13"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 1: the TA-letter rule is the direct 'no' and stays required. The GA/assistantship extension was not asked, so it is now optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Students without an official TA or GA appointment letter should not register for the assistantship courses",
+     "Grader positions are hourly roles, not TA appointments"
+    ],
+    "key_point_roles": [
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000411",
@@ -273,6 +289,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -294,10 +311,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Can a student hired as an hourly ECE grader register for 16:332:878, the part-time TA course, without an official TA appointment?"
+  "asked": "Can a student hired as an hourly ECE grader register for 16:332:878, the part-time TA course, without an official TA appointment?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1: the TA-letter rule is the direct 'no' and stays required. The GA/assistantship extension was not asked, so it is now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

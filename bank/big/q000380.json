@@ -2,7 +2,8 @@
  "question": "I'm an F-1 student in the ECE MS program and I plan to apply for post-completion OPT. What do I have to do first, and in what order?",
  "answer": "First complete the ECE OPT Request Form with all required signatures and email it to the ECE Graduate Director. Only after the Director confirms do you apply for OPT through Rutgers Global.",
  "key_points": [
-  "Step 1: complete the ECE OPT Request Form with all required signatures and email it to the ECE Graduate Director",
+  "Step 1: complete the ECE OPT Request Form and email it to the ECE Graduate Director",
+  "The ECE OPT Request Form must have all required signatures",
   "Step 2: after the Director's confirmation, apply for OPT through Rutgers Global"
  ],
  "evidence": [
@@ -226,9 +227,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split Step 1. The steps and their order stay required as the direct answer. The required-signatures detail becomes optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Step 1: complete the ECE OPT Request Form with all required signatures and email it to the ECE Graduate Director",
+     "Step 2: after the Director's confirmation, apply for OPT through Rutgers Global"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:38:42",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000380",
@@ -273,6 +289,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -297,9 +314,9 @@
  "key_check": {
   "asked": "What steps must an F-1 ECE MS student complete before applying for post-completion OPT, and in what order?",
   "by": "arbiter (after checker)",
-  "why": "No change. The question asks what must be done, and getting the required signatures is part of that first step, so it is not an unasked detail.",
-  "changed": false,
-  "at": "2026-12-14T02:38:42",
+  "why": "Split Step 1. The steps and their order stay required as the direct answer. The required-signatures detail becomes optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
   "escalated": "checker"
  }
 }

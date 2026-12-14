@@ -146,9 +146,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:59:04"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Point 2 made optional: the asker asked how to start each challenge, and the escalation after the Director is a later step they did not ask about.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The qualifying-result challenge starts with the ECE Graduate Director.",
+     "An unresolved qualifying-result dispute can be appealed in writing to the Graduate Academic Standing Committee.",
+     "The dismissal recommendation is appealed in writing to the Graduate Academic Standing Committee."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000635",
@@ -187,7 +204,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -208,10 +225,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. Each point gives a routing step the asker needs to know: where the exam dispute starts, where it goes if unresolved, and where the dismissal appeal goes.",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Can the user start both the qualifying-result challenge and the dismissal-recommendation challenge by sending one letter to the Graduate Academic Standing Committee, and if not, where does each challenge start or go?"
+  "asked": "Can the user start both the qualifying-result challenge and the dismissal-recommendation challenge by sending one letter to the Graduate Academic Standing Committee, and if not, where does each challenge start or go?",
+  "by": "arbiter (after checker)",
+  "why": "Point 2 made optional: the asker asked how to start each challenge, and the escalation after the Director is a later step they did not ask about.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

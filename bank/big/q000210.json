@@ -209,9 +209,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:46:40"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made the ECE-only rule optional: the asker asked yes or no, not which rule applies or why.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "No, 198:536 cannot be used as a substitution",
+     "Substitutions for PhD qualifying-exam courses must be Rutgers ECE courses"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000210",
@@ -253,7 +268,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam course substitutions",
@@ -274,10 +289,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change; the ECE-only substitution rule is the reason for the verdict",
-  "changed": false,
-  "at": "2026-12-14T02:37:56",
-  "asked": "Can a Communications PhD student who plans to stay in Communications substitute 198:536 Machine Learning (a Computer Science course) for one of the four qualifying-exam core courses?"
+  "asked": "Can a Communications PhD student who plans to stay in Communications substitute 198:536 Machine Learning (a Computer Science course) for one of the four qualifying-exam core courses?",
+  "by": "arbiter (after checker)",
+  "why": "Made the ECE-only rule optional: the asker asked yes or no, not which rule applies or why.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

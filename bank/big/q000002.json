@@ -118,9 +118,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T19:57:39"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 2 optional: the asker only asked about sole advising, which point 1 answers, and point 2 restates it from the co-advising side.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "No, an Affiliate Member cannot be the sole MS thesis advisor",
+     "Affiliate Members can only co-advise MS theses"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000002",
@@ -181,13 +196,14 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:56",
-  "asked": "Can an Affiliate Member of the ECE graduate faculty serve as my sole MS thesis advisor?"
+  "asked": "Can an Affiliate Member of the ECE graduate faculty serve as my sole MS thesis advisor?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 2 optional: the asker only asked about sole advising, which point 1 answers, and point 2 restates it from the co-advising side.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

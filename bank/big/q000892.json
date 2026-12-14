@@ -5,7 +5,8 @@
   "All four courses appear on Cybersecurity certificate List A.",
   "Applied Controls (332:506) is a Systems and Controls core course, not a restricted elective.",
   "Error Control Coding (332:548) is not on any Systems and Controls list.",
-  "Only Introduction to Deep Learning (332:530) and Communication Networks I (332:543) are Systems and Controls restricted electives (S&C restricted-elective List B)."
+  "Only Introduction to Deep Learning (332:530) and Communication Networks I (332:543) are Systems and Controls restricted electives.",
+  "Both 332:530 and 332:543 are on S&C restricted-elective List B."
  ],
  "evidence": [
   {
@@ -581,9 +582,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:40:42"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made the Applied Controls and Error Control Coding points optional because 'only 530 and 543' already answers which courses count. Split the List B label off into its own optional point.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "All four courses appear on Cybersecurity certificate List A.",
+     "Applied Controls (332:506) is a Systems and Controls core course, not a restricted elective.",
+     "Error Control Coding (332:548) is not on any Systems and Controls list.",
+     "Only Introduction to Deep Learning (332:530) and Communication Networks I (332:543) are Systems and Controls restricted electives (S&C restricted-elective List B)."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000892",
@@ -630,9 +650,10 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
+  "optional",
   "required",
-  "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Systems and Controls MS course lists vs Cybersecurity certificate lists",
@@ -654,10 +675,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change. The parenthetical list label in point 4 is a naming detail attached to the direct answer of which two courses are restricted electives, so it does not need splitting.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Is the planner right that all four courses (Applied Controls, Error Control Coding, Introduction to Deep Learning, Communication Networks I) are on Cybersecurity certificate List A, and do all four count as Systems and Controls MS restricted electives?"
+  "asked": "Is the planner right that all four courses (Applied Controls, Error Control Coding, Introduction to Deep Learning, Communication Networks I) are on Cybersecurity certificate List A, and do all four count as Systems and Controls MS restricted electives?",
+  "by": "arbiter (after checker)",
+  "why": "Made the Applied Controls and Error Control Coding points optional because 'only 530 and 543' already answers which courses count. Split the List B label off into its own optional point.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

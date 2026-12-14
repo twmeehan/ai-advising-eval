@@ -4,7 +4,8 @@
  "key_points": [
   "At most two internship credits can be applied toward this degree plan.",
   "The credits are taken as 16:332:601 or 16:332:602 (Special Problems).",
-  "The restricted elective remains outstanding because internship credits count only as general electives."
+  "The internship credits do not clear the restricted elective, which remains outstanding.",
+  "Internship credits count only as general electives."
  ],
  "evidence": [
   {
@@ -271,9 +272,26 @@
    "event": "final",
    "why": "human review",
    "at": "2026-12-13T18:57:39"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 3 so the direct answer to the 'will it clear' question stays required and the general-elective-only reason, which was not asked, is optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "At most two internship credits can be applied toward this degree plan.",
+     "The credits are taken as 16:332:601 or 16:332:602 (Special Problems).",
+     "The restricted elective remains outstanding because internship credits count only as general electives."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000772",
@@ -318,7 +336,8 @@
  "key_point_roles": [
   "required",
   "optional",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "Internship credit for non-thesis MS",
@@ -349,10 +368,11 @@
   "at": "2026-12-13T18:57:39"
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "What is the most internship credit that can be applied toward the non-thesis MS degree, and does that internship credit also satisfy the outstanding restricted elective?"
+  "asked": "What is the most internship credit that can be applied toward the non-thesis MS degree, and does that internship credit also satisfy the outstanding restricted elective?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 3 so the direct answer to the 'will it clear' question stays required and the general-elective-only reason, which was not asked, is optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

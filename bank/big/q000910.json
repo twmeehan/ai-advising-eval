@@ -223,9 +223,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 3 optional: the question already states the residency exclusion as a premise. Point 1 carries the full-time answer, and the arithmetic in point 2 stays optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Undergraduate remedial credits can count toward the nine-credit full-time load.",
+     "The stated schedule totals nine credits for full-time status.",
+     "332:351 contributes zero ECE residency credits."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000910",
@@ -267,7 +284,7 @@
  "key_point_roles": [
   "required",
   "optional",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Full-time status and remedial courses",
@@ -288,10 +305,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Will my fall schedule of six graduate credits plus the three-credit undergraduate 332:351 count as full-time, and does 332:351 contribute any ECE residency credits?"
+  "asked": "Will my fall schedule of six graduate credits plus the three-credit undergraduate 332:351 count as full-time, and does 332:351 contribute any ECE residency credits?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 3 optional: the question already states the residency exclusion as a premise. Point 1 carries the full-time answer, and the arithmetic in point 2 stays optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

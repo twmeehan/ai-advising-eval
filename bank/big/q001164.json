@@ -167,9 +167,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 3 to optional: the asker only asked whether she can list this professor; the Affiliate Member limit gives the 'No', and the deadline is a next step she did not ask about.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "A Rutgers faculty member can supervise Special Problems.",
+     "An Affiliate Member can only co-advise MS theses and cannot serve as the PhD research advisor.",
+     "A new PhD Fellow is expected to secure a research advisor by the end of the first semester."
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001164",
@@ -212,7 +229,7 @@
  "key_point_roles": [
   "optional",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Graduate faculty membership and PhD advisor eligibility",
@@ -236,10 +253,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change. The Affiliate Member limit is the direct answer. I kept the end-of-first-semester advisor expectation as required because the asker is asking about the fellowship review and says she has no other advisor, so the deadline is what she needs to act on. This is a judgement call, but I am reasonably confident in it.",
-  "changed": false,
-  "at": "2026-12-14T02:37:59",
-  "asked": "Asked whether an ECE Affiliate Member professor supervising her Special Problems project can be listed as her PhD research advisor for the first-semester fellowship review, given she has no other advisor."
+  "asked": "Asked whether an ECE Affiliate Member professor supervising her Special Problems project can be listed as her PhD research advisor for the first-semester fellowship review, given she has no other advisor.",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 3 to optional: the asker only asked whether she can list this professor; the Affiliate Member limit gives the 'No', and the deadline is a next step she did not ask about.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

@@ -363,9 +363,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:59:04"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 2 optional: naming the general-elective slot for the ML MS already answers which slot it fills, so stating that it is not a restricted elective repeats that answer.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "960:565 is a restricted elective for the Signal and Information Processing MS.",
+     "960:565 is not on the Machine Learning MS restricted elective list.",
+     "For the Machine Learning MS, it can count as a general elective because it is a relevant Rutgers graduate course.",
+     "960:565 is on the Machine Learning PhD qualifying mathematics elective list and requires a B+ or higher."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000592",
@@ -408,7 +427,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -435,10 +454,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. Each point answers one part: the SIP restricted-elective slot, its absence from the ML MS restricted list, its general-elective status in the ML MS, and the ML PhD math list with the B+ minimum.",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Which MS elective slot could 960:565 Applied Time Series Analysis fill in the Signal and Information Processing MS and the Machine Learning MS, and for a Machine Learning PhD, is it on the qualifying-exam math elective list and with what minimum grade?"
+  "asked": "Which MS elective slot could 960:565 Applied Time Series Analysis fill in the Signal and Information Processing MS and the Machine Learning MS, and for a Machine Learning PhD, is it on the qualifying-exam math elective list and with what minimum grade?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 2 optional: naming the general-elective slot for the ML MS already answers which slot it fills, so stating that it is not a restricted elective repeats that answer.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

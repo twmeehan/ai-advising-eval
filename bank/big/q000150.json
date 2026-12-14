@@ -137,9 +137,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:57:05"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the equivalence point to optional: the asker asked only whether the courses count, not why, and the 'no' verdict fully answers that.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "No, they do not count as three cores",
+     "198:512 is equivalent to 332:573 and credit is given for only one",
+     "A third core must come from the remaining core list (332:563, 332:566, 332:568, or 332:569)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000150",
@@ -197,14 +214,15 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:56",
-  "asked": "Can 198:512 (taken last semester), 332:573 (taken now), and 332:567 together count as my three Software Engineering MS core courses?"
+  "asked": "Can 198:512 (taken last semester), 332:573 (taken now), and 332:567 together count as my three Software Engineering MS core courses?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the equivalence point to optional: the asker asked only whether the courses count, not why, and the 'no' verdict fully answers that.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

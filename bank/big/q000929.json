@@ -134,9 +134,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 2 to optional: 'cannot replace the project' repeats point 1, which already gives the direct 'no', and the exam exemption was not asked.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The term project must be completed.",
+     "The final exam is exempt and cannot replace the project."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000929",
@@ -179,7 +194,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Not-for-credit (N prefix) course enrollment",
@@ -200,10 +215,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Can the user take the final exam in place of the term project in the N-prefix Computer Graphics course?"
+  "asked": "Can the user take the final exam in place of the term project in the N-prefix Computer Graphics course?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 2 to optional: 'cannot replace the project' repeats point 1, which already gives the direct 'no', and the exam exemption was not asked.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

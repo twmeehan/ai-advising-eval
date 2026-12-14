@@ -2,7 +2,8 @@
  "question": "I passed my PhD qualifying exam eleven months ago, and my candidacy form has been submitted to SGS. My advisor and I have picked three initial members for both committees, and four members are available for a proposal defense next week. I haven't filed any scheduling paperwork or sent out the proposal yet. Can I notify the program of my committee members now, and can I hold the defense next week?",
  "answer": "Yes to the notification: you can notify the ECE Graduate Program of your three members now, and it is due within a year of passing the qualifying exam. No to a defense next week: the PhD Proposal Scheduling Application must be sent at least three weeks before the defense date, and the proposal must reach the committee and the Graduate Program Office at least two weeks before it.",
  "key_points": [
-  "The committee notification can be made now and is due within one year of passing the qualifying exam.",
+  "The committee notification can be made now.",
+  "The committee notification is due within one year of passing the qualifying exam.",
   "A proposal defense next week is not possible.",
   "The PhD Proposal Scheduling Application must be sent to the Graduate Program Office at least three weeks before the defense.",
   "The proposal must be distributed to the committee and the Graduate Program Office at least two weeks before the defense."
@@ -358,9 +359,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:50:37"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 1 so 'can notify now' is required and the unasked one-year deadline is optional. Made both lead-time rules optional: each is the reason behind the 'no', why wasn't asked, and either one alone rules out next week.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The committee notification can be made now and is due within one year of passing the qualifying exam.",
+     "A proposal defense next week is not possible.",
+     "The PhD Proposal Scheduling Application must be sent to the Graduate Program Office at least three weeks before the defense.",
+     "The proposal must be distributed to the committee and the Graduate Program Office at least two weeks before the defense."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000706",
@@ -402,9 +422,10 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
-  "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "label": {
   "category": "PhD proposal committee notification and defense scheduling timelines",
@@ -426,10 +447,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. The notification timing answers the first part, and the scheduling and proposal-distribution lead times are the conditions that make next week impossible for this asker.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Can the asker notify the ECE Graduate Program of their three committee members now, and can they hold a PhD proposal defense next week given they have filed no scheduling paperwork and have not sent the proposal?"
+  "asked": "Can the asker notify the ECE Graduate Program of their three committee members now, and can they hold a PhD proposal defense next week given they have filed no scheduling paperwork and have not sent the proposal?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1 so 'can notify now' is required and the unasked one-year deadline is optional. Made both lead-time rules optional: each is the reason behind the 'no', why wasn't asked, and either one alone rules out next week.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

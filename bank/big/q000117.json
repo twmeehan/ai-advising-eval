@@ -4,7 +4,8 @@
  "key_points": [
   "One more opportunity to rewrite and re-defend the thesis is allowed",
   "Failing the repeated defense results in a recommendation for dismissal",
-  "At the committee's recommendation, the student may switch to the non-thesis option (additional courses to 30 credits plus the MS Technical Paper)"
+  "At the committee's recommendation, the student may instead switch to the non-thesis option",
+  "The non-thesis switch involves additional courses to reach 30 credits plus the MS Technical Paper"
  ],
  "evidence": [
   {
@@ -160,9 +161,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:51:05"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the switch point: the committee's alternative to dismissal limits the answer to 'what happens if I fail again', so it is now required, while the details of what the non-thesis option involves are now optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "One more opportunity to rewrite and re-defend the thesis is allowed",
+     "Failing the repeated defense results in a recommendation for dismissal",
+     "At the committee's recommendation, the student may switch to the non-thesis option (additional courses to 30 credits plus the MS Technical Paper)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000117",
@@ -221,13 +239,15 @@
  "key_point_roles": [
   "required",
   "required",
+  "required",
   "optional"
  ],
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:56",
-  "asked": "Do I get another try after failing my MS thesis defense, and what happens if I fail the second defense too?"
+  "asked": "Do I get another try after failing my MS thesis defense, and what happens if I fail the second defense too?",
+  "by": "arbiter (after checker)",
+  "why": "Split the switch point: the committee's alternative to dismissal limits the answer to 'what happens if I fail again', so it is now required, while the details of what the non-thesis option involves are now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

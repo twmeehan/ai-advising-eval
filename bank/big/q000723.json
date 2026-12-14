@@ -2,7 +2,8 @@
  "question": "I stopped registering for two semesters to care for a family member. Which application do I file to return to the ECE MS program?",
  "answer": "Submit an Application for Readmission to the ECE Graduate Program Office for approval. This application applies to students who have missed one or two semesters of registration.",
  "key_points": [
-  "After missing two semesters, the student must submit an Application for Readmission to the ECE Graduate Program Office for approval."
+  "After missing two semesters, the student must submit an Application for Readmission.",
+  "The Application for Readmission is submitted to the ECE Graduate Program Office for approval."
  ],
  "evidence": [
   {
@@ -203,9 +204,22 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:48:54"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split: the application name is the direct answer and stays required; the office and approval step were not asked, so they are now optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "After missing two semesters, the student must submit an Application for Readmission to the ECE Graduate Program Office for approval."
+    ],
+    "key_point_roles": [
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000723",
@@ -246,7 +260,8 @@
   }
  },
  "key_point_roles": [
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "Readmission after lapse in registration",
@@ -266,10 +281,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "After stopping registration for two semesters, which application must the student file to return to the ECE MS program?"
+  "asked": "After stopping registration for two semesters, which application must the student file to return to the ECE MS program?",
+  "by": "arbiter (after checker)",
+  "why": "Split: the application name is the direct answer and stays required; the office and approval step were not asked, so they are now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

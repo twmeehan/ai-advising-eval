@@ -4,7 +4,8 @@
  "key_points": [
   "The three approved external credits can still count toward the PhD degree.",
   "The transferred 635:503 cannot count as a qualifying core.",
-  "750:501 is eligible as the second restricted elective under the one-transferred-core option."
+  "750:501 is eligible as the second restricted elective in the asker's qualifying plan.",
+  "This use of 750:501 as the second restricted elective falls under the one-transferred-core option."
  ],
  "evidence": [
   {
@@ -186,9 +187,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 2 optional because the plan uses two Rutgers cores and does not rely on the transferred course as a core. Split point 3 so the eligibility of 750:501 stays required and the option label that conflicts with the reference becomes optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The three approved external credits can still count toward the PhD degree.",
+     "The transferred 635:503 cannot count as a qualifying core.",
+     "750:501 is eligible as the second restricted elective under the one-transferred-core option."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001147",
@@ -231,8 +249,9 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD transfer credits and qualifying coursework (EDCS)",
@@ -254,10 +273,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change; the transfer-degree credit, the bar on the transferred course as a core (which determines whether the plan is valid), and the 750:501 eligibility are each needed to answer the question",
-  "changed": false,
-  "at": "2026-12-14T02:37:59",
-  "asked": "Can the three approved transfer credits still count toward the PhD, and can 750:501 be used as the extra restricted elective for the qualifying plan with two Rutgers cores?"
+  "asked": "Can the three approved transfer credits still count toward the PhD, and can 750:501 be used as the extra restricted elective for the qualifying plan with two Rutgers cores?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 2 optional because the plan uses two Rutgers cores and does not rely on the transferred course as a core. Split point 3 so the eligibility of 750:501 stays required and the option label that conflicts with the reference becomes optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

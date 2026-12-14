@@ -483,9 +483,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:50:41"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 3 optional because 640:507's math-elective status does not change the verdict or the list of shared cores.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The same five courses cannot satisfy both areas, because no fourth core is shared.",
+     "332:530 and 332:544 are the only additional cores shared with 332:573.",
+     "640:507 qualifies as the mathematics elective (640:5xx) for both Networking and Cybersecurity."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001226",
@@ -529,7 +546,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam cores: Networking vs Cybersecurity",
@@ -552,10 +569,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. The first point gives the 'No', the second answers the 'which cores' part, and the third confirms the mathematics elective works for both areas, which bears on the 'either area' question.",
-  "changed": false,
-  "at": "2026-12-14T02:37:59",
-  "asked": "Can the same five courses (including 332:573 and 640:507) make the student eligible for either the Networking or Cybersecurity PhD specialization, and if not, which additional cores should be taken before choosing?"
+  "asked": "Can the same five courses (including 332:573 and 640:507) make the student eligible for either the Networking or Cybersecurity PhD specialization, and if not, which additional cores should be taken before choosing?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 3 optional because 640:507's math-elective status does not change the verdict or the list of shared cores.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

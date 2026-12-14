@@ -307,9 +307,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:01:58"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made points 2 and 3 optional: the asker asked only for the maximum, and these points are the working behind the required number 3.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Maximum of 3 more internship credits",
+     "Internship credits are registered as Special Problems (16:332:601/602)",
+     "At most 6 Special Problems credits count toward the MS, and 3 are already used"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000206",
@@ -375,14 +392,15 @@
  },
  "key_point_roles": [
   "required",
-  "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "key_check": {
-  "by": "checker",
-  "why": "no change; the 3-credit maximum is the direct answer, and the Special Problems registration and 6-credit cap are the conditions that set that limit for this asker, so all stay required.",
-  "changed": false,
-  "at": "2026-12-14T02:37:56",
-  "asked": "What is the maximum number of additional internship credits a non-thesis Communications MS student who has already used 3 Special Problems credits can still earn toward the degree?"
+  "asked": "What is the maximum number of additional internship credits a non-thesis Communications MS student who has already used 3 Special Problems credits can still earn toward the degree?",
+  "by": "arbiter (after checker)",
+  "why": "Made points 2 and 3 optional: the asker asked only for the maximum, and these points are the working behind the required number 3.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

@@ -368,8 +368,8 @@
   },
   {
    "event": "key points",
-   "why": "checker: changed point 2 (332:443 does not count) to optional. Listing exactly three courses already excludes 332:443, so the point repeats point 1 and the reason is not asked. Points 3 and 4 are kept: point 4 gives the specific fourth-core condition that flips the answer for her.",
-   "at": "2026-12-14T02:37:59",
+   "why": "arbiter (after checker): Demoted point 2 to optional because naming the three counting courses already excludes 443. Demoted point 4 to optional because it restates point 3 as an action step.",
+   "at": "2026-12-14T02:49:48",
    "before": {
     "key_points": [
      "Exactly three count: 332:530, 332:514, and 332:531.",
@@ -386,7 +386,7 @@
    }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001165",
@@ -431,7 +431,7 @@
   "required",
   "optional",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS-to-PhD transition: qualifying exam via MS thesis defense and core course lists",
@@ -455,10 +455,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "changed point 2 (332:443 does not count) to optional. Listing exactly three courses already excludes 332:443, so the point repeats point 1 and the reason is not asked. Points 3 and 4 are kept: point 4 gives the specific fourth-core condition that flips the answer for her.",
+  "asked": "Asked how many of four listed ECE courses count as PhD qualifying cores, and whether she can defend her MS thesis before completing another qualifying core and still use the defense as the qualifying exam.",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 2 to optional because naming the three counting courses already excludes 443. Demoted point 4 to optional because it restates point 3 as an action step.",
   "changed": true,
-  "at": "2026-12-14T02:37:59",
-  "asked": "Asked how many of four listed ECE courses count as PhD qualifying cores, and whether she can defend her MS thesis before completing another qualifying core and still use the defense as the qualifying exam."
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

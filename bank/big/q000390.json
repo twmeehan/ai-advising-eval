@@ -257,9 +257,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made the 9-credit threshold optional because the question already concedes it. Kept the grader-work exclusion and the final-term exception required.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Full-time status requires a 9-credit load",
+     "Hourly grader work is not among the listed credit types that count toward the 9 credits",
+     "A 6-credit load is below full-time unless the student is in their final term with all degree course requirements met"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000390",
@@ -300,7 +317,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -324,10 +341,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change; the final-term exception is kept required because it could flip the full-time status for this asker, and the 9-credit rule is needed to answer the question",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Asked whether hourly grader work can make up the other 3 credits so that a domestic MS student taking 6 graduate credits counts as full-time."
+  "asked": "Asked whether hourly grader work can make up the other 3 credits so that a domestic MS student taking 6 graduate credits counts as full-time.",
+  "by": "arbiter (after checker)",
+  "why": "Made the 9-credit threshold optional because the question already concedes it. Kept the grader-work exclusion and the final-term exception required.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

@@ -5,6 +5,7 @@
   "The student needs six more coursework credits to reach 30.",
   "Both additional courses must be eligible ECE graduate courses to reach 21 residency credits.",
   "At least one additional course must be a Computer Engineering restricted elective to reach four.",
+  "An MS Technical Paper replaces the thesis.",
   "The MS Technical Paper requires approval from three ECE graduate faculty members, including the advisor."
  ],
  "evidence": [
@@ -203,9 +204,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 1 to optional because the question already gives two remaining three-credit courses. Split point 4 so the replacement requirement (MS Technical Paper) is required and the approval detail, which was not asked, is optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The student needs six more coursework credits to reach 30.",
+     "Both additional courses must be eligible ECE graduate courses to reach 21 residency credits.",
+     "At least one additional course must be a Computer Engineering restricted elective to reach four.",
+     "The MS Technical Paper requires approval from three ECE graduate faculty members, including the advisor."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000580",
@@ -248,10 +268,11 @@
   }
  },
  "key_point_roles": [
+  "optional",
   "required",
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Switching from MS thesis to non-thesis option",
@@ -275,10 +296,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "After switching to non-thesis, what must my two remaining three-credit courses cover (reaching 30 coursework credits, 21 ECE residency credits, and four restricted electives), and what written requirement replaces the thesis?"
+  "asked": "After switching to non-thesis, what must my two remaining three-credit courses cover (reaching 30 coursework credits, 21 ECE residency credits, and four restricted electives), and what written requirement replaces the thesis?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 1 to optional because the question already gives two remaining three-credit courses. Split point 4 so the replacement requirement (MS Technical Paper) is required and the approval detail, which was not asked, is optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

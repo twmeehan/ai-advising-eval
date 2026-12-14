@@ -224,9 +224,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:39:34"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made pre-approval optional. The study-relatedness rule alone gives the 'no' verdict, and pre-approval is next-step advice.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The internship must be related to the student's area of study, so payroll duties do not qualify for credit.",
+     "A for-credit internship must be pre-approved by the ECE Graduate Program Office before it starts."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001010",
@@ -266,7 +281,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS for-credit internship eligibility",
@@ -287,10 +302,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change; the study-relatedness rule gives the verdict, and the pre-approval requirement is a condition showing the earlier approval does not carry over to the changed role.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Can she still earn MS internship credit for a payroll role that replaced the approved wireless-testing role, with the same employer, dates, and hours, given she is in the Communications specialization?"
+  "asked": "Can she still earn MS internship credit for a payroll role that replaced the approved wireless-testing role, with the same employer, dates, and hours, given she is in the Communications specialization?",
+  "by": "arbiter (after checker)",
+  "why": "Made pre-approval optional. The study-relatedness rule alone gives the 'no' verdict, and pre-approval is next-step advice.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

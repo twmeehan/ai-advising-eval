@@ -2,8 +2,10 @@
  "question": "My approved for-credit internship ends on Friday, August 13, 2027. What's the latest date I can turn in my internship report, and by when do my faculty supervisor's assessment and my employer's appraisal have to reach the Graduate Program Office?",
  "answer": "Your internship report is due by Friday, August 27, 2027, two weeks after the internship ends. The faculty assessment and the employer appraisal must both reach the ECE Graduate Program Office by Friday, September 10, 2027, four weeks after the internship ends.",
  "key_points": [
-  "Report due by August 27, 2027 (within two weeks of completing the internship)",
-  "Faculty assessment and employer appraisal due to the ECE Graduate Program Office by September 10, 2027 (within four weeks of completing the internship)"
+  "Report due by August 27, 2027",
+  "The report is due within two weeks of completing the internship",
+  "Faculty assessment and employer appraisal due to the ECE Graduate Program Office by September 10, 2027",
+  "The faculty assessment and employer appraisal are due within four weeks of completing the internship"
  ],
  "evidence": [
   {
@@ -256,9 +258,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:51:05"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split each point: the two dates stay required as the direct answers, and the two-week and four-week rules behind them are optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Report due by August 27, 2027 (within two weeks of completing the internship)",
+     "Faculty assessment and employer appraisal due to the ECE Graduate Program Office by September 10, 2027 (within four weeks of completing the internship)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000119",
@@ -317,13 +334,16 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional",
+  "required",
+  "optional"
  ],
  "key_check": {
-  "by": "checker",
-  "why": "no change. Each point is a direct date answer to one part of the question.",
-  "changed": false,
-  "at": "2026-12-14T02:37:56",
-  "asked": "What is the latest date to submit my internship report, and the latest date for the faculty assessment and employer appraisal to reach the Graduate Program Office, given the internship ends August 13, 2027?"
+  "asked": "What is the latest date to submit my internship report, and the latest date for the faculty assessment and employer appraisal to reach the Graduate Program Office, given the internship ends August 13, 2027?",
+  "by": "arbiter (after checker)",
+  "why": "Split each point: the two dates stay required as the direct answers, and the two-week and four-week rules behind them are optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

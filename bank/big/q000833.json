@@ -2,7 +2,8 @@
  "question": "I started my second PhD year without a research advisor and signed up for Special Problems with Professor Lee. Professor Patel has since agreed to be my PhD research advisor, but Professor Lee is still supervising the course. Who should I work with to write this year's IDP?",
  "answer": "Work with Professor Patel, your research advisor, because each PhD student develops the IDP with their advisor.",
  "key_points": [
-  "Professor Patel is the IDP collaborator because Patel is now the student's research advisor."
+  "Professor Patel is the IDP collaborator.",
+  "Patel is the IDP collaborator because Patel is now the student's research advisor, and each PhD student develops the IDP with their advisor."
  ],
  "evidence": [
   {
@@ -197,9 +198,22 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:59:48"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the point. The direct answer (Patel) stays required. The 'because' reasoning was not asked, so it becomes optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Professor Patel is the IDP collaborator because Patel is now the student's research advisor."
+    ],
+    "key_point_roles": [
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000833",
@@ -238,7 +252,8 @@
   }
  },
  "key_point_roles": [
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "PhD Individual Development Plan (IDP)",
@@ -259,10 +274,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change. The point is the direct answer to who the collaborator is, so it stays required.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Who should I work with to write this year's IDP, given that Professor Patel is now my research advisor and Professor Lee still supervises my Special Problems course?"
+  "asked": "Who should I work with to write this year's IDP, given that Professor Patel is now my research advisor and Professor Lee still supervises my Special Problems course?",
+  "by": "arbiter (after checker)",
+  "why": "Split the point. The direct answer (Patel) stays required. The 'because' reasoning was not asked, so it becomes optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

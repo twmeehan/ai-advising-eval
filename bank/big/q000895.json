@@ -425,9 +425,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:38:25"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 3 optional: the question only asks whether the prerequisites are complete, and points 1-2 already give that answer (no, because the math slot is unmet). The replacement course and its grade are the next step.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The four completed courses satisfy the core requirement at a 3.80 GPA (minimum 3.75).",
+     "332:509 is not on the C.3 mathematics elective list, so it cannot satisfy the math requirement.",
+     "A separate course from the C.3 mathematics elective list is required, with a grade of B+ or higher."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000895",
@@ -469,7 +486,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "SIP PhD qualifying exam coursework prerequisites",
@@ -490,10 +507,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change. The core satisfaction, the reason 332:509 fails the math slot, and the B+ separate-course requirement each determine the answer for this asker.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Having completed 332:521, 332:525, 332:541 and 332:509 with a 3.80 GPA, and having entered 332:509 for both the fourth core slot and the math slot, has the student completed the standard SIP coursework prerequisites?"
+  "asked": "Having completed 332:521, 332:525, 332:541 and 332:509 with a 3.80 GPA, and having entered 332:509 for both the fourth core slot and the math slot, has the student completed the standard SIP coursework prerequisites?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 3 optional: the question only asks whether the prerequisites are complete, and points 1-2 already give that answer (no, because the math slot is unmet). The replacement course and its grade are the next step.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

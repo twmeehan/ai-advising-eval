@@ -241,9 +241,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made points 2 and 3 optional. The 9-credit rule is the working behind the required number, and the asker already stated that coursework remains, so the exception does not change the answer.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The student needs to register for three more credits (nine total).",
+     "Full-time status requires a 9-credit load.",
+     "The final-term exception does not apply because coursework remains."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000665",
@@ -284,8 +301,8 @@
  },
  "key_point_roles": [
   "required",
-  "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "label": {
   "category": "Full-time status credit load",
@@ -307,10 +324,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change: the number, the 9-credit full-time threshold that produces it, and the final-term exception check that could change it are all needed for this asker.",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "How many more credits must the student register for this spring to stay full-time, given that another semester of coursework remains after spring?"
+  "asked": "How many more credits must the student register for this spring to stay full-time, given that another semester of coursework remains after spring?",
+  "by": "arbiter (after checker)",
+  "why": "Made points 2 and 3 optional. The 9-credit rule is the working behind the required number, and the asker already stated that coursework remains, so the exception does not change the answer.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

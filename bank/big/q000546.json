@@ -136,9 +136,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made the graduation deadline optional: the asker asked about the professor's time, and the days-to-read point already answers that.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Identify the originating course by number and name and name its instructor.",
+     "State that the instructor reviewed the paper and agreed to approve it.",
+     "Include the graduation approval deadline for the paper.",
+     "State how many days the reader has to read the paper and suggest revisions."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000546",
@@ -180,7 +199,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -202,10 +221,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. Each required point covers a separate item the question asks to be included together (origin, review status, deadline, reader's review time).",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Beyond the title and one-sentence summary, what should the email to a prospective second reader say about the project's originating course and instructor, its review and approval status, and the approval deadline and review time the reader would have?"
+  "asked": "Beyond the title and one-sentence summary, what should the email to a prospective second reader say about the project's originating course and instructor, its review and approval status, and the approval deadline and review time the reader would have?",
+  "by": "arbiter (after checker)",
+  "why": "Made the graduation deadline optional: the asker asked about the professor's time, and the days-to-read point already answers that.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

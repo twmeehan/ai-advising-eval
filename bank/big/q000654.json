@@ -2,7 +2,8 @@
  "question": "I’m planning my Machine Learning MS and want to pick all four Machine Learning certificate courses from my specialization schedule. My MS cores are 332:509, 332:515, and 332:530, and my restricted electives are 332:531, 332:532, and 332:533. If I want to include both 332:509 and 332:532 in the certificate, which four should I pick? Does 332:509 count as List A because it’s an MS core?",
  "answer": "Pick 332:509 and 332:532 from certificate List B, and 332:515 and 332:530 from certificate List A. Convex Optimization (332:509) is an MS core and counts as List B for the certificate. That selection meets the certificate’s four-course requirement, with at least two from List A and at most two from List B.",
  "key_points": [
-  "332:509 is an MS core and a certificate List B course.",
+  "332:509 is an MS core.",
+  "332:509 is a certificate List B course.",
   "332:532 fills the second certificate List B slot.",
   "332:515 and 332:530 fill the two certificate List A slots.",
   "The certificate requires four courses with at least two from List A and at most two from List B."
@@ -209,8 +210,8 @@
   },
   {
    "event": "key points",
-   "why": "checker: Changed point 4 (the four-course rule requiring two from List A and at most two from List B) to optional. Points 2 and 3 already imply the 2+2 split, so point 4 restates them. Point 1 answers the List A question by placing 332:509 in List B.",
-   "at": "2026-12-14T02:37:57",
+   "why": "arbiter (after checker): Split point 1: the MS-core fact is stated in the question, so it is optional, and placing 509 in List B is the direct answer, so it stays required. Made the four-course rule optional because the required 2+2 selection already covers it.",
+   "at": "2026-12-14T02:49:48",
    "before": {
     "key_points": [
      "332:509 is an MS core and a certificate List B course.",
@@ -227,7 +228,7 @@
    }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000654",
@@ -271,6 +272,7 @@
   }
  },
  "key_point_roles": [
+  "optional",
   "required",
   "required",
   "required",
@@ -296,10 +298,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "Changed point 4 (the four-course rule requiring two from List A and at most two from List B) to optional. Points 2 and 3 already imply the 2+2 split, so point 4 restates them. Point 1 answers the List A question by placing 332:509 in List B.",
+  "asked": "Which four Machine Learning certificate courses should the student choose if including 332:509 and 332:532, and does 332:509 count as List A because it is an MS core?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1: the MS-core fact is stated in the question, so it is optional, and placing 509 in List B is the direct answer, so it stays required. Made the four-course rule optional because the required 2+2 selection already covers it.",
   "changed": true,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Which four Machine Learning certificate courses should the student choose if including 332:509 and 332:532, and does 332:509 count as List A because it is an MS core?"
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

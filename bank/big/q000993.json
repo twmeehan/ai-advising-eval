@@ -149,9 +149,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 2: point 1 already covers the outside member, and the question concedes Zoom participation.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The thesis requires approval from the advisor and every other current committee member.",
+     "The approved outside member's approval is required even when they participate virtually."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000993",
@@ -193,7 +208,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS thesis committee approval",
@@ -213,10 +228,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. Both points are needed for the verdict: all members must approve, and the outside member's approval counts even remotely.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Can the student proceed with graduation paperwork if the three ECE committee members approve the thesis but the approved outside member, participating by Zoom, withholds approval?"
+  "asked": "Can the student proceed with graduation paperwork if the three ECE committee members approve the thesis but the approved outside member, participating by Zoom, withholds approval?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 2: point 1 already covers the outside member, and the question concedes Zoom participation.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

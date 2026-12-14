@@ -136,9 +136,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T01:11:12"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the 9-credit definition to optional because it is the working behind the required 3-credit answer. The two parts of the question stay required.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Colloquium 16:332:699 is 0 credit and adds nothing to the load",
+     "Full-time study is defined as 9 credits",
+     "The student needs 3 more credits (6 + 3 = 9)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000439",
@@ -179,7 +196,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -205,10 +222,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change: each point answers one part of the question (colloquium adds nothing, full-time is 9, 3 more credits needed)",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Does registering for the 0-credit 332:699 Colloquium help a domestic non-final-term MS student without an assistantship count as full-time, and how many more credits are needed?"
+  "asked": "Does registering for the 0-credit 332:699 Colloquium help a domestic non-final-term MS student without an assistantship count as full-time, and how many more credits are needed?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the 9-credit definition to optional because it is the working behind the required 3-credit answer. The two parts of the question stay required.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

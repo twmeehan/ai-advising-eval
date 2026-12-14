@@ -181,8 +181,8 @@
   },
   {
    "event": "key points",
-   "why": "checker: Changed the nine-credit prerequisite point to optional. The question itself states the nine Rutgers credits and their grades, so a response that omits the prerequisite check still gives the correct count of three. The prerequisite is not a condition that flips the answer for this asker.",
-   "at": "2026-12-14T02:37:59",
+   "why": "arbiter (after checker): Demoted the lab exclusion, since 'three of four' already implies it. Demoted the prerequisite, since it restates facts given in the question.",
+   "at": "2026-12-14T02:49:48",
    "before": {
     "key_points": [
      "The three lecture credits are eligible for transfer consideration.",
@@ -197,7 +197,7 @@
    }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001206",
@@ -240,7 +240,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -262,10 +262,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "Changed the nine-credit prerequisite point to optional. The question itself states the nine Rutgers credits and their grades, so a response that omits the prerequisite check still gives the correct count of three. The prerequisite is not a condition that flips the answer for this asker.",
+  "asked": "Of the four credits from the other university (a three-credit lecture and a one-credit separately transcripted lab, both A grades), how many are eligible for transfer consideration, given nine prior Rutgers graduate credits at B or higher?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the lab exclusion, since 'three of four' already implies it. Demoted the prerequisite, since it restates facts given in the question.",
   "changed": true,
-  "at": "2026-12-14T02:37:59",
-  "asked": "Of the four credits from the other university (a three-credit lecture and a one-credit separately transcripted lab, both A grades), how many are eligible for transfer consideration, given nine prior Rutgers graduate credits at B or higher?"
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

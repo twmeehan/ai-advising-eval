@@ -165,9 +165,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:53:36"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the two procedural steps to optional. Saying an approved RCL is also needed fully answers 'is that all I need to do'; how to get the RCL was not asked.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Yes, 6 credits is allowed in the qual exam semester and/or the preceding semester",
+     "International students under 9 credits need an approved Reduced Credit Load (RCL)",
+     "Submit the ECE RCL Request Form to the ECE Graduate Director first",
+     "Then apply for the RCL through Rutgers Global"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000282",
@@ -210,8 +229,8 @@
  "key_point_roles": [
   "required",
   "required",
-  "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "label": {
   "category": "Reduced credit load for international students",
@@ -232,10 +251,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. The question asks what else the student needs to do, so the RCL requirement and both procedural steps are direct parts of the answer.",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Is it correct that the department lets an F-1 PhD student register for only 6 credits in the qualifying exam semester, and is registering for 6 credits all they need to do?"
+  "asked": "Is it correct that the department lets an F-1 PhD student register for only 6 credits in the qualifying exam semester, and is registering for 6 credits all they need to do?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the two procedural steps to optional. Saying an approved RCL is also needed fully answers 'is that all I need to do'; how to get the RCL was not asked.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

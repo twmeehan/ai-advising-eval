@@ -297,9 +297,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 2 optional because the question already states the nine B-or-higher credits and the asker meets that condition. Points 1 and 3 answer the two questions asked.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "All 24 credits can be considered because the PhD transfer cap is 24 graduate course credits from another institution.",
+     "Nine Rutgers graduate credits with grades of B or higher satisfy the threshold to request transfer.",
+     "The ECE Graduate Program Office gives initial approval, and the School of Graduate Studies gives final approval."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000509",
@@ -339,7 +356,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -361,10 +378,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change; the 24-credit cap is the basis for the answer, the nine-credit B-or-higher threshold is a condition that determines eligibility for this asker, and the approval chain was asked",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Can all 24 transfer credits from another institution be considered for transfer into the Rutgers ECE PhD, and who approves the transfer?"
+  "asked": "Can all 24 transfer credits from another institution be considered for transfer into the Rutgers ECE PhD, and who approves the transfer?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 2 optional because the question already states the nine B-or-higher credits and the asker meets that condition. Points 1 and 3 answer the two questions asked.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

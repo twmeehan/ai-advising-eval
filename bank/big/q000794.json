@@ -138,9 +138,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:15"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Kept only the yes verdict required. The remedial-credit rule and the 9-credit threshold are the working behind it: a 'yes' already implies the remedial credits count, and the asker did not ask why.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The proposed schedule meets the full-time minimum.",
+     "Undergraduate remedial English credits count toward full-time enrollment.",
+     "The full-time minimum is 9 credits."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000794",
@@ -185,8 +202,8 @@
  },
  "key_point_roles": [
   "required",
-  "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "label": {
   "category": "Full-time enrollment status",
@@ -207,10 +224,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change; the 9-credit minimum and the remedial-credit rule are both needed to support the yes verdict",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Does registering for a 3-credit undergraduate remedial English course plus two 3-credit graduate courses this fall give full-time status for an incoming international MS student?"
+  "asked": "Does registering for a 3-credit undergraduate remedial English course plus two 3-credit graduate courses this fall give full-time status for an incoming international MS student?",
+  "by": "arbiter (after checker)",
+  "why": "Kept only the yes verdict required. The remedial-credit rule and the 9-credit threshold are the working behind it: a 'yes' already implies the remedial credits count, and the asker did not ask why.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

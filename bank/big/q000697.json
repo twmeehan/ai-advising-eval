@@ -153,9 +153,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:48:03"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 1 optional. Points 2 and 3 already give the verdict and the specific reason, so the general rule is not needed.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The final-term exception requires all course requirements to have been met.",
+     "332:351 remains a required course for this student despite completion of the degree credits and residency minimum.",
+     "The student cannot use the final-term exception."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000697",
@@ -198,7 +215,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -221,10 +238,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "If 332:351 Programming Methodology II is my only course next term, can I use the final-term exception to the nine-credit load as a full-time SE MS student who has met the 30 credits and residency minimum?"
+  "asked": "If 332:351 Programming Methodology II is my only course next term, can I use the final-term exception to the nine-credit load as a full-time SE MS student who has met the 30 credits and residency minimum?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 1 optional. Points 2 and 3 already give the verdict and the specific reason, so the general rule is not needed.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

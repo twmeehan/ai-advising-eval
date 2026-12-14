@@ -196,9 +196,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:46:41"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 2 to optional: the question asks only whether they can apply, point 1 gives that verdict for a non-enrolled applicant, and the eligibility rule is the reason, which was not asked",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "No, you cannot apply as a non-Rutgers student",
+     "The Socially Cognizant Robotics certificate is only for current Rutgers graduate students"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000249",
@@ -238,7 +253,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Graduate certificate eligibility",
@@ -258,10 +273,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change; the second point gives the eligibility condition that determines the answer for a non-enrolled applicant, so it is not a mere restatement of the first.",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Whether a non-Rutgers robotics engineer can apply directly to the Socially Cognizant Robotics graduate certificate."
+  "asked": "Whether a non-Rutgers robotics engineer can apply directly to the Socially Cognizant Robotics graduate certificate.",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 2 to optional: the question asks only whether they can apply, point 1 gives that verdict for a non-enrolled applicant, and the eligibility rule is the reason, which was not asked",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

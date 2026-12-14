@@ -4,7 +4,8 @@
  "key_points": [
   "The 3.61 cumulative GPA clears the overall PhD threshold of 3.5.",
   "The four qualifying cores alone must average at least 3.75, so 3.72 falls short.",
-  "The mathematics A meets the separate B+ minimum and cannot raise the qualifying core GPA."
+  "The mathematics A cannot raise the qualifying core GPA.",
+  "The mathematics A meets the separate B+ minimum."
  ],
  "evidence": [
   {
@@ -165,8 +166,8 @@
   },
   {
    "event": "key points",
-   "why": "arbiter (after checker): Demoted the 3.61 point because the overall threshold wasn't asked. Demoted the math point because the cores-alone point already gives the 'no' answer and its reason.",
-   "at": "2026-12-14T02:38:42",
+   "why": "arbiter (after checker): Demoted the cumulative-threshold point (a neighbouring threshold not asked about). Split the math point so 'cannot raise the core GPA' stays required and the B+ minimum detail becomes optional.",
+   "at": "2026-12-14T02:49:48",
    "before": {
     "key_points": [
      "The 3.61 cumulative GPA clears the overall PhD threshold of 3.5.",
@@ -181,7 +182,7 @@
    }
   }
  ],
- "updated": "2026-12-14T02:38:42",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001187",
@@ -223,6 +224,7 @@
  "key_point_roles": [
   "optional",
   "required",
+  "required",
   "optional"
  ],
  "label": {
@@ -249,9 +251,9 @@
  "key_check": {
   "asked": "Can the asker use the five-course average of 3.78 to schedule the qualifying exam, given a cumulative GPA of 3.61, a four-core average of 3.72, and an A in the math elective?",
   "by": "arbiter (after checker)",
-  "why": "Demoted the 3.61 point because the overall threshold wasn't asked. Demoted the math point because the cores-alone point already gives the 'no' answer and its reason.",
+  "why": "Demoted the cumulative-threshold point (a neighbouring threshold not asked about). Split the math point so 'cannot raise the core GPA' stays required and the B+ minimum detail becomes optional.",
   "changed": true,
-  "at": "2026-12-14T02:38:42",
+  "at": "2026-12-14T02:49:48",
   "escalated": "checker"
  }
 }

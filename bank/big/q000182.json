@@ -2,7 +2,8 @@
  "question": "I got an A on my final project report in an ECE grad course. Does that mean my instructor will accept it as my technical paper exactly as written?",
  "answer": "Not necessarily. A good grade doesn't automatically make the report a technical paper. Ask your instructor whether the report can be adapted to meet the technical paper requirement and what additions or changes are needed. Instructors may request modifications to the original report before endorsing it as a technical paper.",
  "key_points": [
-  "No automatic acceptance; the student must consult the instructor about whether the report can be adapted",
+  "No automatic acceptance; a good grade does not by itself make the report a technical paper",
+  "The student must consult the instructor about whether the report can be adapted",
   "The instructor may require additions or modifications before endorsing it as a technical paper"
  ],
  "evidence": [
@@ -133,8 +134,8 @@
   },
   {
    "event": "key points",
-   "why": "checker: Demoted the second point to optional: 'instructor may require modifications' restates the first required point's 'not automatic, consult instructor about adapting it', which already gives the verdict.",
-   "at": "2026-12-14T02:37:56",
+   "why": "arbiter (after checker): Split the verdict from the advice to consult the instructor (unasked next step); demoted the modifications point because it restates the 'not necessarily' verdict.",
+   "at": "2026-12-14T02:49:48",
    "before": {
     "key_points": [
      "No automatic acceptance; the student must consult the instructor about whether the report can be adapted",
@@ -147,7 +148,7 @@
    }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000182",
@@ -206,13 +207,15 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "optional"
  ],
  "key_check": {
-  "by": "checker",
-  "why": "Demoted the second point to optional: 'instructor may require modifications' restates the first required point's 'not automatic, consult instructor about adapting it', which already gives the verdict.",
+  "asked": "Does an A on the final project report mean the instructor will accept it as the technical paper exactly as written?",
+  "by": "arbiter (after checker)",
+  "why": "Split the verdict from the advice to consult the instructor (unasked next step); demoted the modifications point because it restates the 'not necessarily' verdict.",
   "changed": true,
-  "at": "2026-12-14T02:37:56",
-  "asked": "Does an A on the final project report mean the instructor will accept it as the technical paper exactly as written?"
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

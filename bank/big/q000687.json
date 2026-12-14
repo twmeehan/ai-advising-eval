@@ -243,9 +243,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the 36-credit minimum to optional because it is the working behind the required 6-credit shortfall. The GA exclusion stays required because the asker's hope depends on it.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The PhD requires at least 36 graduate coursework credits.",
+     "GA appointment credits cannot be applied toward the graduate coursework minimum.",
+     "The student is 6 graduate coursework credits short."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000687",
@@ -290,7 +307,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -316,10 +333,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "How many graduate coursework credits is the PhD student still short, given their hope that the six E-prefix GA appointment credits would reduce the shortfall?"
+  "asked": "How many graduate coursework credits is the PhD student still short, given their hope that the six E-prefix GA appointment credits would reduce the shortfall?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the 36-credit minimum to optional because it is the working behind the required 6-credit shortfall. The GA exclusion stays required because the asker's hope depends on it.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

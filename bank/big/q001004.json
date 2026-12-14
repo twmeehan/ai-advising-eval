@@ -167,9 +167,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made the substitution-request/office point optional because it covers process and who approves. Pre-enrollment approval is the direct answer to whether she can skip advance approval.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "One transferred core allows an additional restricted elective in the qualifying course mix.",
+     "Using the unlisted course requires a justified substitution request to the ECE Graduate Program Office.",
+     "The student should secure approval before enrolling."
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001004",
@@ -211,7 +228,7 @@
  },
  "key_point_roles": [
   "optional",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -234,10 +251,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change; the substitution request and the pre-enrollment approval are both direct answers to whether she can skip advance approval.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Does the transfer-credit exception let her enroll in an unlisted Rutgers ECE lecture now and file the substitution later, skipping advance approval?"
+  "asked": "Does the transfer-credit exception let her enroll in an unlisted Rutgers ECE lecture now and file the substitution later, skipping advance approval?",
+  "by": "arbiter (after checker)",
+  "why": "Made the substitution-request/office point optional because it covers process and who approves. Pre-enrollment approval is the direct answer to whether she can skip advance approval.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

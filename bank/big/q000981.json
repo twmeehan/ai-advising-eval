@@ -4,7 +4,8 @@
  "key_points": [
   "The four listed A courses meet the 3.75 qualifying core GPA requirement without 332:561.",
   "The B+ in 642:550 meets the qualifying math requirement.",
-  "The omitted C+ still counts toward the separate academic-standing tally, whose automatic probation trigger is two grades of C+ or below.",
+  "The omitted C+ still counts toward the separate academic-standing tally.",
+  "The automatic probation trigger in that tally is two grades of C+ or below.",
   "The cumulative GPA of 3.55 does not trigger probation under the 3.5 cutoff."
  ],
  "evidence": [
@@ -295,8 +296,8 @@
   },
   {
    "event": "key points",
-   "why": "checker: Demoted the GPA point. The 3.55 GPA is a fact the question states, and the probation verdict's core is that the C+ still counts and one C+ is below the trigger. The first three points answer the two parts of the question directly.",
-   "at": "2026-12-14T02:37:58",
+   "why": "arbiter (after checker): Split point 3 so 'the C+ still counts' stays required and the two-grade trigger is optional; demoted the GPA point. The asker asked only whether omitting the course stops the C+ from counting, not whether they are on probation.",
+   "at": "2026-12-14T02:49:48",
    "before": {
     "key_points": [
      "The four listed A courses meet the 3.75 qualifying core GPA requirement without 332:561.",
@@ -313,7 +314,7 @@
    }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000981",
@@ -358,6 +359,7 @@
   "required",
   "required",
   "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -382,10 +384,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "Demoted the GPA point. The 3.55 GPA is a fact the question states, and the probation verdict's core is that the C+ still counts and one C+ is below the trigger. The first three points answer the two parts of the question directly.",
+  "asked": "Whether the four A courses and the B+ math course can be listed for qualifying, and whether leaving off the C+ course keeps that C+ from counting toward academic probation.",
+  "by": "arbiter (after checker)",
+  "why": "Split point 3 so 'the C+ still counts' stays required and the two-grade trigger is optional; demoted the GPA point. The asker asked only whether omitting the course stops the C+ from counting, not whether they are on probation.",
   "changed": true,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Whether the four A courses and the B+ math course can be listed for qualifying, and whether leaving off the C+ course keeps that C+ from counting toward academic probation."
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

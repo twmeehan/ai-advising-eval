@@ -180,9 +180,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 2 optional. The question asks only which course works, point 1 answers that, and the reason 640:411 fails is unasked working.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "642:550 preserves the qualifying math slot in both areas.",
+     "640:411 is listed for Signal and Information Processing but falls below Computer Engineering's 500-level minimum.",
+     "B+ meets the qualifying math grade floor in both areas."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001149",
@@ -223,7 +240,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -246,10 +263,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change: point 2 states the condition that excludes 640:411 after the switch, which limits the answer for this asker, so it stays required.",
-  "changed": false,
-  "at": "2026-12-14T02:37:59",
-  "asked": "Which of 640:411 and 642:550 would still fill the PhD student's qualifying math slot after switching from Signal and Information Processing to Computer Engineering, without a substitution?"
+  "asked": "Which of 640:411 and 642:550 would still fill the PhD student's qualifying math slot after switching from Signal and Information Processing to Computer Engineering, without a substitution?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 2 optional. The question asks only which course works, point 1 answers that, and the reason 640:411 fails is unasked working.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

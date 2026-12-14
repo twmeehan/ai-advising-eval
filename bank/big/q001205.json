@@ -221,9 +221,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:48:58"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the content-requirement point to optional. The question asked whether the document qualifies and when the report is due, and the verdict and deadline answer both.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The manager’s team summary does not satisfy the student’s technical report requirement.",
+     "The report must cover the student’s experience, accomplishments, and academic and professional growth.",
+     "The student submits the report to the faculty member supervising the internship credits.",
+     "The report is due within two weeks of internship completion."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001205",
@@ -267,7 +286,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional",
   "required"
  ],
@@ -291,10 +310,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:59",
-  "asked": "Can the manager's 3,200-word team project summary serve as the student's internship technical report, and when is that report due?"
+  "asked": "Can the manager's 3,200-word team project summary serve as the student's internship technical report, and when is that report due?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the content-requirement point to optional. The question asked whether the document qualifies and when the report is due, and the verdict and deadline answer both.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

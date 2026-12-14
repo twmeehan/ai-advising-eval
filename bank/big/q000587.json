@@ -138,9 +138,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 2 to optional: the question already names Design Methods as the course being replaced, and point 1 gives the verdict.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Virtual Reality Technology does not substitute for a course in the specified certificate sequence.",
+     "332:595 Design Methods in Socially Cognizant Robotics is the required course the student is missing."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000587",
@@ -181,7 +196,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Socially cognizant robotics certificate courses",
@@ -205,10 +220,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. The first point is the verdict. The second point is the reason the substitution fails, because Design Methods is the required course in the certificate sequence.",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Can Virtual Reality Technology, a Machine Learning MS restricted elective, replace Design Methods in the Socially Cognizant Robotics certificate?"
+  "asked": "Can Virtual Reality Technology, a Machine Learning MS restricted elective, replace Design Methods in the Socially Cognizant Robotics certificate?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 2 to optional: the question already names Design Methods as the course being replaced, and point 1 gives the verdict.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

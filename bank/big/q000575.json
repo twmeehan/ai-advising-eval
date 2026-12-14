@@ -272,8 +272,8 @@
   },
   {
    "event": "key points",
-   "why": "checker: Demoted the 'only one of 198:512 and 332:573 can receive credit' point to optional, since the required zero-credit point already states that 332:573 adds nothing while 198:512 is counted. Kept the 332:566 three-credit point as required. The residency minimum stays optional.",
-   "at": "2026-12-14T02:37:57",
+   "why": "arbiter (after checker): Demoted point 2 to optional: the question asks which course fills the gap, not why, and point 1 already gives the zero-credit verdict for 332:573.",
+   "at": "2026-12-14T02:49:48",
    "before": {
     "key_points": [
      "332:573 adds zero residency credits while 198:512 is counted.",
@@ -290,7 +290,7 @@
    }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000575",
@@ -361,10 +361,11 @@
   "at": "2026-12-13T18:27:39"
  },
  "key_check": {
-  "by": "checker",
-  "why": "Demoted the 'only one of 198:512 and 332:573 can receive credit' point to optional, since the required zero-credit point already states that 332:573 adds nothing while 198:512 is counted. Kept the 332:566 three-credit point as required. The residency minimum stays optional.",
+  "asked": "Would taking 332:573 fill a three-credit residency gap in the Software Engineering thesis track when 198:512 is already credited, or would taking 332:566 fill it?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 2 to optional: the question asks which course fills the gap, not why, and point 1 already gives the zero-credit verdict for 332:573.",
   "changed": true,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Would taking 332:573 fill a three-credit residency gap in the Software Engineering thesis track when 198:512 is already credited, or would taking 332:566 fill it?"
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

@@ -136,9 +136,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:15"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 1: it only confirms the asker's own premise that the credits add up to nine. The 'no' rests entirely on the research-credit rule.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The TA appointment and lecture credits satisfy the nine-credit full-time load.",
+     "A post-qualifying PhD student must register for at least one research credit each semester until degree completion."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000782",
@@ -180,7 +195,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -204,10 +219,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. The first point answers the load question; the second is the condition that flips the answer for this asker.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Can a post-qualifying PhD student with six TA-appointment credits and three lecture credits skip dissertation research credits for next fall, given that those credits total nine?"
+  "asked": "Can a post-qualifying PhD student with six TA-appointment credits and three lecture credits skip dissertation research credits for next fall, given that those credits total nine?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 1: it only confirms the asker's own premise that the credits add up to nine. The 'no' rests entirely on the research-credit rule.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

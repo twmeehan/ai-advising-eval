@@ -3,7 +3,8 @@
  "answer": "No. The start term you choose must be one where all BS requirements are complete and the BS degree is obtained before the MS program starts. You can't be formally recognized as an MS student until the BS degree is earned. Choose a later term, though you may take graduate courses meanwhile with Graduate Program Office permission.",
  "key_points": [
   "The BS degree must be obtained before the start of the MS program",
-  "Students are not formally recognized as MS students until the BS degree is earned, so choose a later start term"
+  "Students are not formally recognized as MS students until the BS degree is earned",
+  "So the student should choose a later start term (spring cannot be selected)"
  ],
  "evidence": [
   {
@@ -133,9 +134,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 2: the 'choose a later term' verdict, which is the direct answer, stays required; the restated recognition rule becomes optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The BS degree must be obtained before the start of the MS program",
+     "Students are not formally recognized as MS students until the BS degree is earned, so choose a later start term"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000401",
@@ -175,6 +191,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -196,10 +213,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Can I choose spring as my MS start term when my BS degree is not conferred until after spring semester starts?"
+  "asked": "Can I choose spring as my MS start term when my BS degree is not conferred until after spring semester starts?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 2: the 'choose a later term' verdict, which is the direct answer, stays required; the restated recognition rule becomes optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

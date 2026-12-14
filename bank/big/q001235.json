@@ -149,9 +149,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:48:58"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 1 to optional because the question's 'if' already grants the combined-application waiver; point 2 answers the question.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "At a 3.45 GPA, the combined BS/MS application requires zero recommendation letters.",
+     "The regular MS application requires three letters even for this BS/MS applicant."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001235",
@@ -192,7 +207,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -216,10 +231,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:59",
-  "asked": "For a 3.45 GPA senior submitting both the combined BS/MS and regular ECE MS applications, does the combined application's recommendation-letter waiver also cover the regular MS application?"
+  "asked": "For a 3.45 GPA senior submitting both the combined BS/MS and regular ECE MS applications, does the combined application's recommendation-letter waiver also cover the regular MS application?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 1 to optional because the question's 'if' already grants the combined-application waiver; point 2 answers the question.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

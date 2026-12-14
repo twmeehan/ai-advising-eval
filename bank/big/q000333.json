@@ -2,7 +2,8 @@
  "question": "I'm applying to the ECE MS from Brazil, and Portuguese is my first language. I scored really well on the GRE. Can I send my GRE scores instead of taking an English test like the TOEFL?",
  "answer": "No. The GRE isn't mandatory and doesn't substitute for English proficiency scores. Applicants whose primary language isn't English must submit TOEFL, IELTS, or DET scores. The handbook's only exception is based on prior study ('three years of undergraduate studies or... a master's degree taught in English'), not test scores. To request it, you first apply and then contact the ECE Graduate Program Coordinator.",
  "key_points": [
-  "The GRE cannot substitute for the English proficiency requirement (it is not mandatory at all)",
+  "The GRE cannot substitute for the English proficiency requirement",
+  "The GRE is not mandatory at all",
   "Applicants whose primary language is not English must submit TOEFL, IELTS, or DET scores unless granted an exception"
  ],
  "evidence": [
@@ -231,9 +232,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T23:23:33"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the first point: the direct answer stays required and the unasked fact that the GRE is not mandatory is optional.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The GRE cannot substitute for the English proficiency requirement (it is not mandatory at all)",
+     "Applicants whose primary language is not English must submit TOEFL, IELTS, or DET scores unless granted an exception"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000333",
@@ -272,6 +288,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -294,10 +311,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Can a non-native English speaker from Brazil send GRE scores instead of an English proficiency test such as the TOEFL?"
+  "asked": "Can a non-native English speaker from Brazil send GRE scores instead of an English proficiency test such as the TOEFL?",
+  "by": "arbiter (after checker)",
+  "why": "Split the first point: the direct answer stays required and the unasked fact that the GRE is not mandatory is optional.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

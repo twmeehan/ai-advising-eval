@@ -253,9 +253,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 1 optional because the question already states the each-semester requirement. Points 2 and 3 answer which codes count and whether 602 is one of them.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Post-qualifying PhD students must register for at least one research credit each semester until degree completion.",
+     "The handbook identifies graduate research credits as 16:332:701 and 16:332:702.",
+     "16:332:602 is Special Problems, listed separately, and is not one of the research codes."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:57",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000522",
@@ -299,7 +316,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -323,10 +340,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "no change; each required point answers one part of the question (the requirement, the code list, and whether 602 is included).",
-  "changed": false,
-  "at": "2026-12-14T02:37:57",
-  "asked": "Whether post-qualifying PhD students must register for a research credit each semester, which course codes the handbook identifies as research credits, and whether 16:332:602 is one of them."
+  "asked": "Whether post-qualifying PhD students must register for a research credit each semester, which course codes the handbook identifies as research credits, and whether 16:332:602 is one of them.",
+  "by": "arbiter (after checker)",
+  "why": "Made point 1 optional because the question already states the each-semester requirement. Points 2 and 3 answer which codes count and whether 602 is one of them.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

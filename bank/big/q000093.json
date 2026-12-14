@@ -2,8 +2,10 @@
  "question": "PhD student here. So far I have 42 credits of graduate coursework and 18 credits of 16:332:701/702 dissertation research. What is the minimum number of additional credits I need to reach the PhD credit requirement, and what type do they have to be?",
  "answer": "12 more credits. At least 6 of them must be dissertation research (701/702), because 24 research credits are required. The other 6 can be either coursework or research, because the PhD needs 72 credits in total (36+ coursework, 24 research, 12 flexible).",
  "key_points": [
-  "Minimum of 12 additional credits (72 − 60)",
-  "At least 6 of these must be dissertation research (701/702) to reach 24",
+  "Minimum of 12 additional credits",
+  "The 12 comes from the 72-credit total minus the 60 already earned (72 − 60)",
+  "At least 6 of these must be dissertation research (701/702)",
+  "Those 6 research credits are needed to reach the 24 research credits required",
   "The remaining 6 can be either coursework or research"
  ],
  "evidence": [
@@ -162,9 +164,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:37:39"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split out the working ((72 − 60) and 'to reach 24') as optional. The number and the type breakdown stay required.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "Minimum of 12 additional credits (72 − 60)",
+     "At least 6 of these must be dissertation research (701/702) to reach 24",
+     "The remaining 6 can be either coursework or research"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:56",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000093",
@@ -223,14 +242,17 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
+  "optional",
   "required"
  ],
  "key_check": {
-  "by": "checker",
-  "why": "No change. The 12-credit number, the 6-credit research minimum, and the statement that the other 6 can be either type together answer the two parts of the type question.",
-  "changed": false,
-  "at": "2026-12-14T02:37:56",
-  "asked": "What is the minimum number of additional credits I need to reach the PhD credit requirement, given 42 coursework and 18 dissertation credits, and what type must they be?"
+  "asked": "What is the minimum number of additional credits I need to reach the PhD credit requirement, given 42 coursework and 18 dissertation credits, and what type must they be?",
+  "by": "arbiter (after checker)",
+  "why": "Split out the working ((72 − 60) and 'to reach 24') as optional. The number and the type breakdown stay required.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

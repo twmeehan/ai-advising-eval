@@ -3,7 +3,8 @@
  "answer": "No. Only your three ECE cores count toward ECE residency (9 credits), because the non-ECE restricted electives don't. One robotics course (an ECE 332 course) plus the outside statistics course would bring you to only 12 of the 15 required credits. Both final 3-credit courses must therefore be Rutgers ECE graduate courses (16:332:5xx or 6xx).",
  "key_points": [
   "Only the three ECE cores count toward residency, giving 9 credits.",
-  "One robotics course plus the outside statistics course would reach only 12 of the 15 required residency credits.",
+  "No: one robotics course plus the outside statistics course would not satisfy the 15-credit ECE residency requirement.",
+  "That combination would reach only 12 of the 15 required residency credits.",
   "Both remaining 3-credit courses must be ECE 332:5xx/6xx courses."
  ],
  "evidence": [
@@ -292,8 +293,8 @@
   },
   {
    "event": "key points",
-   "why": "checker: Changed the third point (both remaining courses must be ECE 332 5xx/6xx) to optional. It states what would work instead, which was not asked, and the 'No' is fully supported by the 9-credit and 12-of-15 points.",
-   "at": "2026-12-14T02:37:59",
+   "why": "arbiter (after checker): Split point 2 so the verdict and the residency shortfall that causes it are required, with the 12-of-15 figure optional. Made point 1 optional because it is the working behind the number. Made point 3 optional because it says what would work instead, which was not asked.",
+   "at": "2026-12-14T02:49:48",
    "before": {
     "key_points": [
      "Only the three ECE cores count toward residency, giving 9 credits.",
@@ -308,7 +309,7 @@
    }
   }
  ],
- "updated": "2026-12-14T02:37:59",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001225",
@@ -351,8 +352,9 @@
   }
  },
  "key_point_roles": [
+  "optional",
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -377,10 +379,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "Changed the third point (both remaining courses must be ECE 332 5xx/6xx) to optional. It states what would work instead, which was not asked, and the 'No' is fully supported by the 9-credit and 12-of-15 points.",
+  "asked": "Can the last six MS coursework credits for a Signal and Information Processing thesis student be one robotics ECE course plus an in-person outside statistics graduate elective?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 2 so the verdict and the residency shortfall that causes it are required, with the 12-of-15 figure optional. Made point 1 optional because it is the working behind the number. Made point 3 optional because it says what would work instead, which was not asked.",
   "changed": true,
-  "at": "2026-12-14T02:37:59",
-  "asked": "Can the last six MS coursework credits for a Signal and Information Processing thesis student be one robotics ECE course plus an in-person outside statistics graduate elective?"
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

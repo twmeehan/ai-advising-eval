@@ -168,9 +168,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:54:21"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the no-credit point to optional; it is the reasoning, and the fall-load and residency points already answer both parts of the question.",
+   "at": "2026-12-14T02:49:48",
+   "before": {
+    "key_points": [
+     "The N-prefix course carries no credit.",
+     "The fall load remains 6 credits, short of the 9-credit full-time threshold.",
+     "ECE residency remains at 12 credits, short of the 15-credit thesis-option requirement."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q000761",
@@ -212,7 +229,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -238,10 +255,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "No change. The no-credit fact is the condition that flips the expected answer for this asker, so it stays required. The fall load and residency figures are the direct answers to each part.",
-  "changed": false,
-  "at": "2026-12-14T02:37:58",
-  "asked": "Will the N-prefix course bring the student to full-time status for the fall and complete the 15-credit ECE residency requirement for the thesis option?"
+  "asked": "Will the N-prefix course bring the student to full-time status for the fall and complete the 15-credit ECE residency requirement for the thesis option?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the no-credit point to optional; it is the reasoning, and the fall-load and residency points already answer both parts of the question.",
+  "changed": true,
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }

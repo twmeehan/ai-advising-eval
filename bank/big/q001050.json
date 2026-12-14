@@ -417,8 +417,8 @@
   },
   {
    "event": "key points",
-   "why": "checker: Changed the resulting-set counts point to optional: it restates the validity conditions already given in the removal and replacement points. The removal and replacement points stay required because removing the wrong course or adding an unlisted one gives an invalid set.",
-   "at": "2026-12-14T02:37:58",
+   "why": "arbiter (after checker): Made the 2A/2B count optional because it is the working behind a valid swap; the removal and replacement points stay required because each accepts any valid choice and together they define the swap that was asked for.",
+   "at": "2026-12-14T02:49:48",
    "before": {
     "key_points": [
      "One swap is necessary and sufficient.",
@@ -435,7 +435,7 @@
    }
   }
  ],
- "updated": "2026-12-14T02:37:58",
+ "updated": "2026-12-14T02:49:48",
  "reviews": {
   "solver": {
    "id": "q001050",
@@ -503,10 +503,11 @@
   "for_reviewer": ""
  },
  "key_check": {
-  "by": "checker",
-  "why": "Changed the resulting-set counts point to optional: it restates the validity conditions already given in the removal and replacement points. The removal and replacement points stay required because removing the wrong course or adding an unlisted one gives an invalid set.",
+  "asked": "What is the minimum number of courses to swap in the proposed Cybersecurity certificate set, and what is one swap that yields a valid four-course set from the specialization's lists?",
+  "by": "arbiter (after checker)",
+  "why": "Made the 2A/2B count optional because it is the working behind a valid swap; the removal and replacement points stay required because each accepts any valid choice and together they define the swap that was asked for.",
   "changed": true,
-  "at": "2026-12-14T02:37:58",
-  "asked": "What is the minimum number of courses to swap in the proposed Cybersecurity certificate set, and what is one swap that yields a valid four-course set from the specialization's lists?"
+  "at": "2026-12-14T02:49:48",
+  "escalated": "checker"
  }
 }
