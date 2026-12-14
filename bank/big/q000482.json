@@ -149,9 +149,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:15:51"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the pointer to the 'MS with Thesis Graduation Paperwork' section to optional because a referral was not asked for. Kept the 'handbook does not specify what to submit' point as required since it is the direct answer. Demoted the Step 1/Step 2 remaining point to optional as it is an already-known fact.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Step 1 and Step 2 of the graduation paperwork remain after defense and thesis approval.",
+     "The handbook does not specify what to submit in each step.",
+     "The instructions are in the “MS with Thesis Graduation Paperwork” section of the “ECE Graduate Program Paperwork” document."
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:15:51",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000482",
@@ -192,7 +209,7 @@
  "key_point_roles": [
   "optional",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS thesis graduation paperwork",
@@ -211,5 +228,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the pointer to the 'MS with Thesis Graduation Paperwork' section to optional because a referral was not asked for. Kept the 'handbook does not specify what to submit' point as required since it is the direct answer. Demoted the Step 1/Step 2 remaining point to optional as it is an already-known fact.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Asked what specifically to submit in each of the two post-defense graduation paperwork steps."
  }
 }

@@ -3,7 +3,8 @@
  "answer": "The proposal must follow the Rutgers School of Graduate Studies (SGS) style guidelines for PhD dissertations. You must send it to your committee members and the ECE Graduate Program Office no less than two weeks before the proposal defense.",
  "key_points": [
   "The proposal must follow the Rutgers School of Graduate Studies style guidelines for PhD dissertations.",
-  "The proposal must reach the committee members (and the ECE Graduate Program Office) no less than two weeks before the proposal defense."
+  "The proposal must reach the committee members no less than two weeks before the proposal defense.",
+  "The proposal must also be sent to the ECE Graduate Program Office no less than two weeks before the proposal defense."
  ],
  "evidence": [
   {
@@ -423,9 +424,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:15:51"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 2: the two-week deadline for the committee stays required because it was asked; sending it to the ECE Graduate Program Office is optional because the asker did not ask about it.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The proposal must follow the Rutgers School of Graduate Studies style guidelines for PhD dissertations.",
+     "The proposal must reach the committee members (and the ECE Graduate Program Office) no less than two weeks before the proposal defense."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:15:51",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000456",
@@ -466,7 +482,8 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "PhD proposal document requirements",
@@ -485,5 +502,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "What formatting standard must the formal PhD proposal follow, and how far ahead of the proposal defense must it be sent to the committee?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 2: the two-week deadline for the committee stays required because it was asked; sending it to the ECE Graduate Program Office is optional because the asker did not ask about it.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

@@ -4,7 +4,8 @@
  "key_points": [
   "The ECE OPT confirmation does not cover reduced enrollment.",
   "The one-credit fall enrollment requires Reduced Credit Load approval.",
-  "Email the ECE RCL Request Form with all required signatures to the ECE Graduate Director.",
+  "Email the ECE RCL Request Form to the ECE Graduate Director.",
+  "The ECE RCL Request Form must include all required signatures.",
   "After the Director confirms the RCL request, apply for RCL through Rutgers Global."
  ],
  "evidence": [
@@ -184,9 +185,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the signature detail out of point 3 and made it optional. Kept the Rutgers Global application required because the asker asked what else must be submitted, and that application is part of getting the needed RCL approval.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The ECE OPT confirmation does not cover reduced enrollment.",
+     "The one-credit fall enrollment requires Reduced Credit Load approval.",
+     "Email the ECE RCL Request Form with all required signatures to the ECE Graduate Director.",
+     "After the Director confirms the RCL request, apply for RCL through Rutgers Global."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:41:49",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000691",
@@ -231,6 +251,7 @@
   "required",
   "required",
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -252,5 +273,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does the ECE Graduate Director's OPT confirmation also cover my one-credit fall enrollment, or is there another form I need to send?",
+  "by": "arbiter (after checker)",
+  "why": "Split the signature detail out of point 3 and made it optional. Kept the Rutgers Global application required because the asker asked what else must be submitted, and that application is part of getting the needed RCL approval.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

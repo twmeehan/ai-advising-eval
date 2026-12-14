@@ -324,9 +324,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:40:56"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed the Rutgers Global referral point from required to optional; it is advice nobody asked for, and the 'no rule' answer is the direct answer.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The handbook gives no signing-date or recency rule for CPT letters.",
+     "Final CPT approval lies with Rutgers Global, so the student should check its CPT guidelines or a Rutgers Global advisor."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:40:56",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001033",
@@ -365,7 +380,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "CPT authorization for F-1 students",
@@ -384,5 +399,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "changed the Rutgers Global referral point from required to optional; it is advice nobody asked for, and the 'no rule' answer is the direct answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Is there a handbook rule on how recently CPT support letters must be signed?"
  }
 }

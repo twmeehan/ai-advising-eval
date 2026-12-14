@@ -2,7 +2,8 @@
  "question": "I'm an F-1 PhD student with a full-time TA appointment this spring. Rutgers Global approved my medical reduced credit load, but my registration still doesn't show my TA appointment. My department is reviewing renewals soon. Do I still need to register for the appointment, and which course and prefix should I use?",
  "answer": "Yes. TA holders must register for their appointment, and failing to register can jeopardize renewal. For a full-time TA, register for 6 credits per term of 16:332:877 with the \"E\" prefix.",
  "key_points": [
-  "Yes, the TA appointment must still be registered; neglecting it may jeopardize renewal.",
+  "Yes, the TA appointment must still be registered.",
+  "Neglecting to register the appointment may jeopardize renewal.",
   "A full-time TA registers for 6 credits per term of 16:332:877.",
   "Appointment registration uses the \"E\" credit prefix."
  ],
@@ -351,9 +352,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:40:16"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 1. The direct 'yes' stays required. The renewal-jeopardy consequence is now optional because it was not asked.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Yes, the TA appointment must still be registered; neglecting it may jeopardize renewal.",
+     "A full-time TA registers for 6 credits per term of 16:332:877.",
+     "Appointment registration uses the \"E\" credit prefix."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:40:16",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000951",
@@ -397,6 +415,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
   "required"
  ],
@@ -416,5 +435,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does an F-1 PhD student with a full-time spring TA appointment still need to register the appointment despite a reduced load approval, and which course, credit load and prefix should be used?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1. The direct 'yes' stays required. The renewal-jeopardy consequence is now optional because it was not asked.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

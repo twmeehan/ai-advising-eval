@@ -513,9 +513,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:27:28"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted point 2 to optional. It restates the 'No' through list membership and adds that the A is irrelevant, which the question already implies. A bare 'No' fully answers the asker.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "No, 642:581 does not count as the math elective for the Machine Learning specialization",
+     "642:581 is not on the Machine Learning Restricted Mathematics Elective list, so the A is irrelevant"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000050",
@@ -583,6 +598,13 @@
  },
  "key_point_roles": [
   "required",
-  "required"
- ]
+  "optional"
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted point 2 to optional. It restates the 'No' through list membership and adds that the A is irrelevant, which the question already implies. A bare 'No' fully answers the asker.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "Whether the student's A in 642:581 Graph Theory, taken last spring, lets it count as the one math elective for the qualifying-exam coursework in the Machine Learning PhD specialization."
+ }
 }

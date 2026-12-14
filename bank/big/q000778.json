@@ -3,6 +3,7 @@
  "answer": "You need an approved Reduced Credit Load for spring. Send the signed ECE RCL Request Form to the ECE Graduate Director for review. After the Director confirms, apply for the spring RCL through Rutgers Global.",
  "key_points": [
   "The fall RCL approval does not cover spring enrollment below nine credits.",
+  "The student needs a new approved Reduced Credit Load for spring.",
   "The signed ECE RCL Request Form goes to the ECE Graduate Director first.",
   "The student applies through Rutgers Global after the Director confirms."
  ],
@@ -181,9 +182,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:15"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Added a required point, taken from the reference answer, that a new spring RCL is needed, which directly answers 'do I need to file'; demoted the form-routing and process steps to optional because the asker did not ask how to file.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The fall RCL approval does not cover spring enrollment below nine credits.",
+     "The signed ECE RCL Request Form goes to the ECE Graduate Director first.",
+     "The student applies through Rutgers Global after the Director confirms."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:15",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000778",
@@ -228,7 +246,8 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "label": {
   "category": "International student reduced credit load",
@@ -247,5 +266,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "After a fall reduced credit load approval, does the student need a new approval for spring enrollment below nine credits, and if so, what must they file?",
+  "by": "arbiter (after checker)",
+  "why": "Added a required point, taken from the reference answer, that a new spring RCL is needed, which directly answers 'do I need to file'; demoted the form-routing and process steps to optional because the asker did not ask how to file.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

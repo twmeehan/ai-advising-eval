@@ -2,7 +2,8 @@
  "question": "I want to sit in on a grad course not for credit, just to learn the material. Do I still have to take the final exam, and what kind of grade will I get?",
  "answer": "No final exam is required. Students taking a course not for credit must complete all assignments except the final exam. You will be graded \"S\" (satisfactory) or \"U\" (unsatisfactory).",
  "key_points": [
-  "No final exam is required (all assignments except the final exam must be completed)",
+  "No final exam is required",
+  "All assignments except the final exam must be completed",
   "Graded S (satisfactory) or U (unsatisfactory)"
  ],
  "evidence": [
@@ -197,9 +198,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:53:36"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the first point: 'no final exam' answers the question and stays required; the duty to complete other assignments was not asked, so it is optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "No final exam is required (all assignments except the final exam must be completed)",
+     "Graded S (satisfactory) or U (unsatisfactory)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:53:36",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000280",
@@ -239,6 +255,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -258,5 +275,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does a student taking a grad course not for credit still have to take the final exam, and what kind of grade will they receive?",
+  "by": "arbiter (after checker)",
+  "why": "Split the first point: 'no final exam' answers the question and stays required; the duty to complete other assignments was not asked, so it is optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

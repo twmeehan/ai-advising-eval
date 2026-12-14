@@ -197,9 +197,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:53:36"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the second point to optional: it restates the first required point, and its PhD co-advising parenthetical is a neighbouring rule.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Yes, an Associate Member can be the sole MS thesis advisor",
+     "Associate Members can directly advise MS theses (the co-advising limit applies only to PhD theses)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:53:36",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000295",
@@ -239,7 +254,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Graduate faculty advising privileges",
@@ -258,5 +273,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the second point to optional: it restates the first required point, and its PhD co-advising parenthetical is a neighbouring rule.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can an Associate Member of the ECE graduate faculty serve as my sole MS thesis advisor without a co-advisor?"
  }
 }

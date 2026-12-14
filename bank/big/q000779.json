@@ -150,9 +150,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:15"
+  },
+  {
+   "event": "key points",
+   "why": "checker: demoted point 2 (student develops five-course plan with PhD advisor) to optional as a next step not asked about; kept point 3 required because the separate Graduate Program Office approval before enrolling is a condition that limits the answer for an asker about to register",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The MS approval does not authorize the PhD qualifying plan.",
+     "The student develops a five-course qualifying plan with the PhD research advisor.",
+     "The Graduate Program Office must approve the PhD plan before enrollment in courses as qualifying-exam prerequisites."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:15",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000779",
@@ -193,7 +210,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -216,5 +233,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "demoted point 2 (student develops five-course plan with PhD advisor) to optional as a next step not asked about; kept point 3 required because the separate Graduate Program Office approval before enrolling is a condition that limits the answer for an asker about to register",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can the student rely on the Graduate Program Office's approval of the MS cross-cutting plan as the PhD qualifying-exam course plan, given they are about to register for remaining courses?"
  }
 }

@@ -153,9 +153,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:57:45"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted 'form goes to the ECE Graduate Program Office for approval' to optional because it is about where the form goes and what happens next, which was not asked. Kept 'can file before May because MS requirements are complete' as required since it is the direct answer.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The student can file before the May conferral because the MS requirements are complete.",
+     "A 3.6 cumulative GPA meets the 3.5 minimum.",
+     "The Rutgers ECE faculty advisor commitment meets the advising requirement.",
+     "The change-of-status form goes to the ECE Graduate Program Office for approval."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:57:45",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000821",
@@ -197,7 +216,7 @@
   "required",
   "optional",
   "optional",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS to PhD continuation (change of status)",
@@ -217,5 +236,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted 'form goes to the ECE Graduate Program Office for approval' to optional because it is about where the form goes and what happens next, which was not asked. Kept 'can file before May because MS requirements are complete' as required since it is the direct answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can the student submit the internal PhD change-of-status form now, after completing the MS requirements in March and before the May degree conferral?"
  }
 }

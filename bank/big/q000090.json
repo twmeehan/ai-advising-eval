@@ -199,9 +199,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:37:39"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the first point to optional: it is not required. The second point stays required because the 'no MS in Networking' answer already covers the question. Hmm",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "An MS specialization in Networking is not available",
+     "Networking (and Computational Sensing) is offered only at the PhD level"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000090",
@@ -257,7 +272,14 @@
   "for_reviewer": ""
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required"
- ]
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the first point to optional: it is not required. The second point stays required because the 'no MS in Networking' answer already covers the question. Hmm",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "Can the applicant pursue an MS in Networking as their ECE master's specialization?"
+ }
 }

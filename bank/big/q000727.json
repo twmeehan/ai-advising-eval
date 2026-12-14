@@ -147,9 +147,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:54:21"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Promoted point 3 to required because it is the only answer to 'who can confirm'. Point 2 stays optional because the question already says the program admits in spring.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The handbook does not specify whether an existing fall offer can be deferred to spring without reapplying.",
+     "The program admits students for both fall and spring.",
+     "The ECE Graduate Program Coordinator and the ECE Graduate Director are the contacts for questions the handbook does not cover."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:54:21",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000727",
@@ -190,7 +207,7 @@
  "key_point_roles": [
   "required",
   "optional",
-  "optional"
+  "required"
  ],
  "label": {
   "category": "MS admission deferral and handbook coverage gaps",
@@ -209,5 +226,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Can an existing fall admission offer be moved to spring without a new application, and who can confirm this?",
+  "by": "arbiter (after checker)",
+  "why": "Promoted point 3 to required because it is the only answer to 'who can confirm'. Point 2 stays optional because the question already says the program admits in spring.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

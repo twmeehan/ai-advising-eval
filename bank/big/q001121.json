@@ -5,7 +5,8 @@
   "332:534 counts as a Computer Engineering core.",
   "642:550 counts as the restricted mathematics elective with the B+ earned.",
   "None of 332:580, 332:581, 332:583, or 332:586 fills a Computer Engineering qualifying slot.",
-  "The minimum remaining is two cores and one restricted elective, with a 3.75 combined GPA across those courses and 332:534."
+  "The minimum remaining is two Computer Engineering cores and one restricted elective.",
+  "A 3.75 combined GPA is required across the remaining courses and 332:534."
  ],
  "evidence": [
   {
@@ -187,9 +188,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 4. The minimum course count is the direct answer and stays required. The GPA condition goes beyond 'what is the minimum I still need to take', so it is optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "332:534 counts as a Computer Engineering core.",
+     "642:550 counts as the restricted mathematics elective with the B+ earned.",
+     "None of 332:580, 332:581, 332:583, or 332:586 fills a Computer Engineering qualifying slot.",
+     "The minimum remaining is two cores and one restricted elective, with a 3.75 combined GPA across those courses and 332:534."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:41:19",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q001121",
@@ -233,7 +253,8 @@
   "required",
   "required",
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "PhD qualifier change of specialization to Computer Engineering",
@@ -252,5 +273,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Which completed courses (332:580, 332:581, 332:583, 332:586, 332:534, and 642:550) can be kept for the Computer Engineering qualifier, and what is the minimum the student still needs to take?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 4. The minimum course count is the direct answer and stays required. The GPA condition goes beyond 'what is the minimum I still need to take', so it is optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

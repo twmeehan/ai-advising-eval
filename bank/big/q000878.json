@@ -155,9 +155,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:31:31"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the GPA point (3.75 across four core/restricted electives) and the math elective B+ point to optional. The question asks only about timing of coursework relative to the load and the exam, so these grade requirements answer a question that was not asked. The required timing points remain.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The six-credit exception applies in the semester immediately before the planned exam even with prerequisites still in progress.",
+     "All qualifying coursework must be completed before taking the exam.",
+     "The combined GPA across the four core or restricted elective courses must be at least 3.75.",
+     "The math elective requires at least a B+."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:31:31",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000878",
@@ -200,8 +219,8 @@
  "key_point_roles": [
   "required",
   "required",
-  "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam eligibility and prep credit load",
@@ -221,5 +240,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the GPA point (3.75 across four core/restricted electives) and the math elective B+ point to optional. The question asks only about timing of coursework relative to the load and the exam, so these grade requirements answer a question that was not asked. The required timing points remain.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Must the last core course and math elective be finished before using the six-credit preparation load this fall, or only before sitting for the March qualifying exam?"
  }
 }

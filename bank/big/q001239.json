@@ -344,9 +344,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:50:07"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the primary-reader point to optional: it is a rule about course-project MS technical papers, a neighbouring topic the asker did not ask about. The advisor answer is already covered by the first required point.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "The course instructor is not automatically the thesis advisor; the student chooses the advisor.",
+     "The thesis committee is formed in consultation with the ECE Graduate Director.",
+     "The course-instructor primary-reader rule concerns course-project MS technical papers, not theses."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:50:07",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001239",
@@ -390,7 +407,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS thesis advisor selection and committee formation",
@@ -410,5 +427,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the primary-reader point to optional: it is a rule about course-project MS technical papers, a neighbouring topic the asker did not ask about. The advisor answer is already covered by the first required point.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "Must the student choose the circuits instructor as thesis advisor because of the primary-reader rule, and who helps form the thesis committee?"
  }
 }

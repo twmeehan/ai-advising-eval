@@ -164,9 +164,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the B+ grade point to optional: the question asks whether either course fills the math slot and where each belongs, and the grade threshold is a condition of the separate elective that was not asked. Subject code and level kept required because they are the criteria that determine whether either course qualifies.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "635:503 belongs in the core category.",
+     "750:601 belongs in the restricted elective category.",
+     "A separate restricted mathematics elective must have subject code 640, 642, or 960 and be at the 500 level or above.",
+     "The mathematics elective requires a grade of B+ or higher."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:36:55",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000936",
@@ -207,7 +226,7 @@
   "required",
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Electronic Devices, Circuits and Systems PhD qualifying coursework",
@@ -226,5 +245,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the B+ grade point to optional: the question asks whether either course fills the math slot and where each belongs, and the grade threshold is a condition of the separate elective that was not asked. Subject code and level kept required because they are the criteria that determine whether either course qualifies.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Would either Theory of Solid-State Materials (635:503) or Solid State Physics I (750:601) fill the mathematics slot in the Electronic Devices, Circuits and Systems PhD qualifying coursework, and which category does each course belong to?"
  }
 }

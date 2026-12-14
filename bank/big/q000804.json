@@ -148,9 +148,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:15"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Promoted point 3 to required because it answers the signing part of the question; demoted point 2 to optional because the question already concedes that a fourth seat is needed and the advisor is already on the committee.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "An invited SGS observer does not fill a committee seat by attending.",
+     "The proposal committee must have at least four members, including the advisor.",
+     "The proposal committee signs the Doctoral Dissertation Proposal Presentation Form."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:15",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000804",
@@ -191,8 +208,8 @@
  },
  "key_point_roles": [
   "required",
-  "required",
-  "optional"
+  "optional",
+  "required"
  ],
  "label": {
   "category": "PhD proposal committee composition and signing",
@@ -211,5 +228,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Can an SGS faculty member who is attending as a guest count as the fourth committee seat for my proposal and sign the presentation form without being added to the committee?",
+  "by": "arbiter (after checker)",
+  "why": "Promoted point 3 to required because it answers the signing part of the question; demoted point 2 to optional because the question already concedes that a fourth seat is needed and the advisor is already on the committee.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

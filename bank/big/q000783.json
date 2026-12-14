@@ -2,7 +2,8 @@
  "question": "I'm an ECE MS student doing a for-credit summer internship registered as three Special Problems credits. My internship ends Friday, and my employer asked who needs their appraisal. Where do my internship report, my faculty supervisor's assessment, and the employer's appraisal go, and what are the deadlines for each?",
  "answer": "Submit your internship report (at least 3,000 words) to the faculty member supervising your internship credits within two weeks of finishing. Your supervisor's assessment and your employer's appraisal both go to the ECE Graduate Program Office. Both are due within four weeks of the internship's end.",
  "key_points": [
-  "The internship report (at least 3,000 words) goes to the faculty supervising the internship credits within two weeks of completion.",
+  "The internship report goes to the faculty supervising the internship credits within two weeks of completion.",
+  "The internship report must be at least 3,000 words.",
   "The faculty supervisor's assessment goes to the ECE Graduate Program Office within four weeks of completion.",
   "The employer's appraisal goes to the ECE Graduate Program Office within four weeks of completion."
  ],
@@ -295,9 +296,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:56:33"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 1 so the report's destination and deadline stay required and the 3,000-word minimum, which was not asked, becomes optional; the other points are unchanged.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The internship report (at least 3,000 words) goes to the faculty supervising the internship credits within two weeks of completion.",
+     "The faculty supervisor's assessment goes to the ECE Graduate Program Office within four weeks of completion.",
+     "The employer's appraisal goes to the ECE Graduate Program Office within four weeks of completion."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:56:33",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000783",
@@ -337,6 +355,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
   "required"
  ],
@@ -357,5 +376,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Where do the internship report, the faculty supervisor's assessment, and the employer's appraisal each go, and what is the deadline for each?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1 so the report's destination and deadline stay required and the 3,000-word minimum, which was not asked, becomes optional; the other points are unchanged.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

@@ -136,9 +136,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:53:35"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 to optional: 'proposal drafted after advancing to candidacy' restates the required point 1 (proposal comes after the qual/candidacy), so it is a second statement of the same thing.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "No, the proposal comes after the qualifying exam",
+     "The proposal is drafted after advancing to PhD candidacy",
+     "Candidacy requires passing the qualifying exam and submitting the PhD Candidacy Form"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:53:35",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000274",
@@ -181,7 +198,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -203,5 +220,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 to optional: 'proposal drafted after advancing to candidacy' restates the required point 1 (proposal comes after the qual/candidacy), so it is a second statement of the same thing.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "As a second-year PhD student who has not taken the qualifying exam, can I defend my PhD proposal before passing the qual and take the qual afterward?"
  }
 }

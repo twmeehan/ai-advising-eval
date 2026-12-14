@@ -4,7 +4,8 @@
  "key_points": [
   "A PhD GPA below 3.5 automatically triggers academic probation.",
   "The advisor's confirmation satisfies the research-progress criterion for GA reappointment.",
-  "The letter alone is not sufficient: GA reappointment also requires satisfactory academic progress, which the handbook does not define further."
+  "The letter alone is not sufficient: GA reappointment also requires satisfactory academic progress.",
+  "The handbook does not define satisfactory academic progress further."
  ],
  "evidence": [
   {
@@ -246,9 +247,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:50"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 3 so the direct answer (the letter is insufficient and satisfactory academic progress is also required) stays required and the handbook-definition detail becomes optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "A PhD GPA below 3.5 automatically triggers academic probation.",
+     "The advisor's confirmation satisfies the research-progress criterion for GA reappointment.",
+     "The letter alone is not sufficient: GA reappointment also requires satisfactory academic progress, which the handbook does not define further."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:50",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000800",
@@ -291,7 +309,8 @@
  "key_point_roles": [
   "required",
   "optional",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "PhD GPA probation and GA reappointment criteria",
@@ -311,5 +330,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does my PhD GPA of 3.42 automatically put me on academic probation, and is my advisor's letter alone enough to meet the GA reappointment criteria?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 3 so the direct answer (the letter is insufficient and satisfactory academic progress is also required) stays required and the handbook-definition detail becomes optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

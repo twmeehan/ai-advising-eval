@@ -155,9 +155,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed 'TA credits excluded from the 72-credit total' to optional: it is the working behind the 66-credit figure, which stays required and answers the shortfall question. No escalation needed.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The 6 TA appointment credits and 3 research credits satisfy the 9-credit full-time load.",
+     "The TA appointment credits are excluded from the 72-credit degree total.",
+     "The degree audit shows 66 qualifying credits, leaving a 6-credit shortfall.",
+     "All 6 remaining credits may be earned through dissertation research."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:41:49",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000688",
@@ -201,7 +220,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -222,5 +241,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed 'TA credits excluded from the 72-credit total' to optional: it is the working behind the 66-credit figure, which stays required and answers the shortfall question. No escalation needed.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Is the advisee full-time this fall, and if the degree audit still shows a shortfall, can she make it up entirely with dissertation research?"
  }
 }

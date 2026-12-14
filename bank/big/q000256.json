@@ -3,7 +3,8 @@
  "answer": "You need 12 more ECE residency credits, and none of your remaining courses can come from outside ECE. Non-thesis students need at least 21 residency credits from 16:332:5xx/6xx courses. Your three 332 cores give 9, and the three outside-department electives give 0. That is 18 of your 30 credits, leaving 12 credits (4 courses), so all four must be 16:332:5xx/6xx courses.",
  "key_points": [
   "Non-thesis students need at least 21 ECE residency credits (16:332:5xx/6xx)",
-  "Current residency credits are 9, so 12 more are needed",
+  "Current residency credits are 9",
+  "12 more ECE residency credits are needed",
   "With only 12 of the 30 credits left, all 4 remaining courses must be 16:332 graduate courses (none from outside ECE)"
  ],
  "evidence": [
@@ -280,9 +281,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:53:35"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): split point 2: the answer of 12 more credits stays required; the 9-credit working becomes optional",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Non-thesis students need at least 21 ECE residency credits (16:332:5xx/6xx)",
+     "Current residency credits are 9, so 12 more are needed",
+     "With only 12 of the 30 credits left, all 4 remaining courses must be 16:332 graduate courses (none from outside ECE)"
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:53:35",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000256",
@@ -325,6 +343,7 @@
  },
  "key_point_roles": [
   "optional",
+  "optional",
   "required",
   "required"
  ],
@@ -347,5 +366,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "How many more ECE residency credits does a non-thesis ML MS student with the listed 30 required credits need, and can any of the remaining courses come from outside ECE?",
+  "by": "arbiter (after checker)",
+  "why": "split point 2: the answer of 12 more credits stays required; the 9-credit working becomes optional",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

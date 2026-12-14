@@ -201,9 +201,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:38:25"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted point 2 (where the application is submitted) to optional. It describes what happens next, not the direct answer; the required Application for Readmission answers the question.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The student must file an Application for Readmission.",
+     "The application is submitted to the ECE Graduate Program Office for approval."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:38:25",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000971",
@@ -243,7 +258,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Readmission after lapse in registration",
@@ -261,5 +276,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted point 2 (where the application is submitted) to optional. It describes what happens next, not the direct answer; the required Application for Readmission answers the question.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Does a student who took two semesters off from the Rutgers ECE MS without registering or filing leave paperwork need to file anything before returning to classes?"
  }
 }

@@ -3,7 +3,8 @@
  "answer": "The handbook does not specify when an unpaid off-campus placement requires work authorization. Ask a Rutgers Global advisor. Rutgers Global handles immigration matters and has final approval for practical training.",
  "key_points": [
   "The handbook does not specify when an unpaid off-campus placement requires work authorization.",
-  "Rutgers Global is the office to consult and has final approval for practical training."
+  "Rutgers Global is the office to consult.",
+  "Rutgers Global has final approval for practical training."
  ],
  "evidence": [
   {
@@ -150,9 +151,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:48:03"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 2: consulting Rutgers Global answers 'who can confirm' and stays required. Its final-approval role for practical training was not asked, so it is now optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The handbook does not specify when an unpaid off-campus placement requires work authorization.",
+     "Rutgers Global is the office to consult and has final approval for practical training."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:48:03",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000699",
@@ -195,7 +211,8 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "International student work authorization (CPT/OPT)",
@@ -215,5 +232,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does being unpaid settle whether my off-campus summer placement needs work authorization as an F-1 student, and who at Rutgers can confirm?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 2: consulting Rutgers Global answers 'who can confirm' and stays required. Its final-approval role for practical training was not asked, so it is now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

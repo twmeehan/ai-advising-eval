@@ -151,9 +151,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:51:05"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 (registration as 16:332:601/602 Special Problems) to optional. The question asks how many credits can count, and the answer of 3 is complete without knowing the registration course numbers. Points 1 and 3 remain required because they give the number and the cap that limits it.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "Answer: 3 more internship credits can count",
+     "Internship credits are registered as 16:332:601/602 Special Problems",
+     "A maximum of 6 Special Problems credits can apply to the MS degree (3 already used)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000118",
@@ -216,7 +233,14 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
- ]
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 (registration as 16:332:601/602 Special Problems) to optional. The question asks how many credits can count, and the answer of 3 is complete without knowing the registration course numbers. Points 1 and 3 remain required because they give the number and the cap that limits it.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "How many more internship credits can count toward my non-thesis MS, given 3 credits of 332:601 Special Problems already used and two 3-credit summer internships proposed?"
+ }
 }

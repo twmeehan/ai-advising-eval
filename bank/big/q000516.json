@@ -166,9 +166,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the Matriculation Continued form name to optional, since the question asks whether the student can apply, not which form. Demoted the routing to the GPO for approval to optional, since the question asks what to file, not who approves it. The eligibility condition and the readmission requirement remain required.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "An MS student with coursework remaining can apply for Matriculation Continued for a temporary break due to extraordinary circumstances.",
+     "The student applies using the Matriculation Continued Application form.",
+     "Two missed semesters of registration require an Application for Readmission.",
+     "The Application for Readmission goes to the ECE Graduate Program Office for approval."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:29:33",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000516",
@@ -209,9 +228,9 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
-  "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Matriculation Continued and readmission",
@@ -230,5 +249,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the Matriculation Continued form name to optional, since the question asks whether the student can apply, not which form. Demoted the routing to the GPO for approval to optional, since the question asks what to file, not who approves it. The eligibility condition and the readmission requirement remain required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can a part-time non-thesis MS student with coursework remaining apply to stay enrolled during a temporary break for extraordinary circumstances, and what must be filed to return after two missed semesters of registration?"
  }
 }

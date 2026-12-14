@@ -158,9 +158,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:54:21"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed point 2 to optional: the MS elective listing is a neighbouring-topic rule that restates the verdict for 650:512 already covered by point 3; point 3 keeps the direct reason for ineligibility",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "650:505 is a listed Systems and Controls PhD qualifying core.",
+     "The MS restricted elective listing for 650:512 does not make it a PhD qualifying core.",
+     "650:512 is ineligible as an unlisted substitution because substitutions must be Rutgers ECE courses."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:54:21",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000767",
@@ -205,7 +222,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -227,5 +244,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "changed point 2 to optional: the MS elective listing is a neighbouring-topic rule that restates the verdict for 650:512 already covered by point 3; point 3 keeps the direct reason for ineligibility",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Whether 650:505 and 650:512 can each count as a PhD qualifying core for a Systems and Controls PhD student, given that 650:512 appears on the MS elective list."
  }
 }

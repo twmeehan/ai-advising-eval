@@ -4,7 +4,8 @@
  "key_points": [
   "Yes, a graduate-level course taken as an undergraduate is transferable if it was not used for BS degree requirements",
   "This can be verified through Degree Navigator",
-  "Save a copy of the Degree Navigator page within three semesters after BS graduation (to avoid record deletion)"
+  "Save a copy of the Degree Navigator page within three semesters after BS graduation",
+  "Saving the page avoids losing it when the record is deleted"
  ],
  "evidence": [
   {
@@ -278,9 +279,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the Save point. What to save and the three-semester deadline stay required because the deadline limits the answer for an asker who has already graduated. The record-deletion reason was not asked, so it is now optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Yes, a graduate-level course taken as an undergraduate is transferable if it was not used for BS degree requirements",
+     "This can be verified through Degree Navigator",
+     "Save a copy of the Degree Navigator page within three semesters after BS graduation (to avoid record deletion)"
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T00:01:12",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000394",
@@ -325,7 +343,8 @@
  "key_point_roles": [
   "required",
   "optional",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "Transfer of graduate courses taken during undergraduate studies (BS/MS)",
@@ -345,5 +364,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Asked whether a graduate-level ECE course taken as a senior and not used for BS requirements can transfer to the MS, and whether anything should be saved.",
+  "by": "arbiter (after checker)",
+  "why": "Split the Save point. What to save and the three-semester deadline stay required because the deadline limits the answer for an asker who has already graduated. The record-deletion reason was not asked, so it is now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

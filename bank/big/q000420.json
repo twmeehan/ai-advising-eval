@@ -217,9 +217,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:45:13"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Promoted the direct verdict (does not count) to required. Demoted the rule to optional, because the question asks only whether the course counts and the verdict point already gives the reason.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "ECE residency credits must be Rutgers ECE department graduate courses (16:332:5xx or 6xx)",
+     "A Princeton exchange course is not a Rutgers ECE course, so it does not count toward residency"
+    ],
+    "key_point_roles": [
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T00:45:13",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000420",
@@ -257,8 +272,8 @@
   }
  },
  "key_point_roles": [
-  "required",
-  "optional"
+  "optional",
+  "required"
  ],
  "label": {
   "category": "MS residency credits",
@@ -277,5 +292,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "As a non-thesis MS student, would a graduate EE course taken at Princeton through the Rutgers-Princeton exchange count toward my 21 ECE residency credits?",
+  "by": "arbiter (after checker)",
+  "why": "Promoted the direct verdict (does not count) to required. Demoted the rule to optional, because the question asks only whether the course counts and the verdict point already gives the reason.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

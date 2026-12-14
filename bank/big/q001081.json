@@ -154,9 +154,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the second point (For-credit MS internships are registered as Special Problems) to optional: it is the mechanism behind the number, not the answer asked for. The 6-credit limit including the 4 already applied is the condition that limits the answer for this asker, so it stays required.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "At most 2 internship credits can apply to the MS.",
+     "For-credit MS internships are registered as Special Problems.",
+     "The MS limit of 6 Special Problems credits includes the 4 already applied."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:41:19",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001081",
@@ -197,7 +214,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -220,5 +237,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the second point (For-credit MS internships are registered as Special Problems) to optional: it is the mechanism behind the number, not the answer asked for. The 6-credit limit including the 4 already applied is the condition that limits the answer for this asker, so it stays required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "The most credit a for-credit summer internship could add to a part-time-to-full-time switched non-thesis MS, given 4 Special Problems credits already applied and the 6-credit limit."
  }
 }

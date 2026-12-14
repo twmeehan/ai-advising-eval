@@ -151,9 +151,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 1 (9-credit full-time load) to optional. It is the working behind the 'at most 3 credits' figure, which is itself required, so omitting it does not leave the asker with a wrong or incomplete answer.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "The normal full-time load is 9 credits.",
+     "The 12-credit non-degree cap leaves at most 3 credits for the second semester.",
+     "Applying for degree status requires 12 completed graduate credits with at least a B in each course."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:46:01",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001135",
@@ -194,7 +211,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -217,5 +234,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 1 (9-credit full-time load) to optional. It is the working behind the 'at most 3 credits' figure, which is itself required, so omitting it does not leave the asker with a wrong or incomplete answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "Is it possible to take the normal full-time load in the first semester and stay full-time in the second semester of the non-degree bridge, and what grades are needed to apply for degree status after the second term?"
  }
 }

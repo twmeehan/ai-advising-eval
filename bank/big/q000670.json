@@ -278,9 +278,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 4 required because it directly answers whether the overall MS GPA must recover. Made point 2 optional because the question already says the courses are approved and did not ask about course rules. Kept the 3.0 certificate-GPA rule required because it is the GPA rule that actually governs the question.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The student can submit the Certificate Program Application now.",
+     "Three List A courses plus one List B course (12 credits) satisfy the Cybersecurity course rules.",
+     "The 3.25 combined GPA in the certificate courses meets the 3.0 minimum.",
+     "The handbook does not condition the certificate application on the overall MS GPA."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:41:49",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000670",
@@ -324,9 +343,9 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
-  "required",
-  "optional"
+  "required"
  ],
  "label": {
   "category": "Cybersecurity certificate application eligibility",
@@ -346,5 +365,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Can the student submit the Cybersecurity certificate application now with 12 credits (three List A, one List B, 3.25 combined GPA) despite an overall MS GPA of 2.95, or must the overall MS GPA recover first?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 4 required because it directly answers whether the overall MS GPA must recover. Made point 2 optional because the question already says the courses are approved and did not ask about course rules. Kept the 3.0 certificate-GPA rule required because it is the GPA rule that actually governs the question.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

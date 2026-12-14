@@ -176,9 +176,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:31:31"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the Mathematics (640) subject-wide option point to optional: it concerns a different subject from the asker's 711 section, so omitting it does not make the answer on the 711 section wrong or incomplete.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The listed 711:685 elective is specific to Convex Analysis and Optimization.",
+     "The broad Mathematics option applies to subject 640.",
+     "The proposed 711 section is ineligible as a substitution because substitutions must be Rutgers ECE courses.",
+     "Substitution approval must be secured before enrollment."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:31:31",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000914",
@@ -221,7 +240,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "optional"
  ],
@@ -243,5 +262,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the Mathematics (640) subject-wide option point to optional: it concerns a different subject from the asker's 711 section, so omitting it does not make the answer on the 711 section wrong or incomplete.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can the 711:685 Stochastic Scheduling section count under the shared Convex Analysis and Optimization course number, or can it be approved by petition as a substitution?"
  }
 }

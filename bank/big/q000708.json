@@ -161,9 +161,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:48:43"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 to optional because the rule that the 3.5 applies to Rutgers ECE MS-to-PhD continuation is a neighbouring rule the asker did not ask about.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The direct PhD admission requirements specify no numerical GPA cutoff.",
+     "The 3.5 minimum applies to continuation from the Rutgers ECE MS to the ECE PhD."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:48:43",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000708",
@@ -203,7 +218,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD admission GPA requirements",
@@ -223,5 +238,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 to optional because the rule that the 3.5 applies to Rutgers ECE MS-to-PhD continuation is a neighbouring rule the asker did not ask about.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Is the 3.5 GPA minimum a published cutoff for an applicant with a 3.42 applied mathematics master's applying directly to the Rutgers ECE PhD from another university?"
  }
 }

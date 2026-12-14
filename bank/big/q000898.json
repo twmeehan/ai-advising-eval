@@ -5,7 +5,8 @@
   "One missed semester requires an Application for Readmission submitted to the ECE Graduate Program Office for approval.",
   "A six-credit fall load for a J-1 student requires Reduced Credit Load approval.",
   "The signed ECE RCL Request Form goes to the ECE Graduate Director by email.",
-  "After the director confirms the first step, the student applies through Rutgers Global."
+  "The student applies for Reduced Credit Load approval through Rutgers Global.",
+  "The Rutgers Global application comes after the director confirms the first step."
  ],
  "evidence": [
   {
@@ -197,9 +198,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:31:31"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 4: the Rutgers Global destination stays required as part of 'where do I send them'; the sequencing condition was not asked, so it is now optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "One missed semester requires an Application for Readmission submitted to the ECE Graduate Program Office for approval.",
+     "A six-credit fall load for a J-1 student requires Reduced Credit Load approval.",
+     "The signed ECE RCL Request Form goes to the ECE Graduate Director by email.",
+     "After the director confirms the first step, the student applies through Rutgers Global."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:31:31",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000898",
@@ -245,7 +265,8 @@
   "required",
   "required",
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "Readmission and reduced credit load for international students",
@@ -265,5 +286,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "For a J-1 master's student returning after a missed spring semester for medical reasons who wants a six-credit fall load, which forms are needed for readmission and the medical reduced load, and where should they be sent?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 4: the Rutgers Global destination stays required as part of 'where do I send them'; the sequencing condition was not asked, so it is now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

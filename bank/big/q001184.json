@@ -120,9 +120,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the 'end of third PhD year' point to optional: the year 2028–29 is the required number, and the deadline rule is only the working behind it.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "The last academic year is 2028–29.",
+     "The exam deadline is the end of the third year of the PhD program."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:46:01",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001184",
@@ -165,7 +180,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam deadline",
@@ -186,5 +201,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the 'end of third PhD year' point to optional: the year 2028–29 is the required number, and the deadline rule is only the working behind it.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "What is the last academic year in which the asker can take the first PhD qualifying exam, given entry into the PhD program in fall 2026?"
  }
 }

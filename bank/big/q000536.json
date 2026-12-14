@@ -324,9 +324,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 (advisor and all other members must approve) to optional: it restates the reason already covered by point 1's verdict, and the asker did not ask which rule applies. Points 1 and 3 stay required because the verdict and the PhD one-dissent contrast flip the answer for this asker.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The MS thesis is not approved while one member withholds approval.",
+     "MS thesis approval requires the advisor and all other committee members.",
+     "The PhD one-dissent rule does not apply to an MS thesis."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:29:33",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000536",
@@ -367,7 +384,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -388,5 +405,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 (advisor and all other members must approve) to optional: it restates the reason already covered by point 1's verdict, and the asker did not ask which rule applies. Points 1 and 3 stay required because the verdict and the PhD one-dissent contrast flip the answer for this asker.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can the student's MS thesis be treated as approved now, when one of three committee members is withholding approval, given that a PhD defense allowed one dissent?"
  }
 }

@@ -137,9 +137,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 from required to optional: the requirement to address all Incompletes before registration resumes is a next step the asker did not ask about; point 1 already answers the registration question.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "The research credit cannot be registered while the Incomplete block is active.",
+     "All Incompletes must be addressed before registration resumes.",
+     "Post-qualifying students are ineligible for Matriculation Continued.",
+     "Post-qualifying students must register for at least one research credit each semester until degree completion."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:46:01",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001153",
@@ -179,7 +198,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "optional"
  ],
@@ -200,5 +219,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 from required to optional: the requirement to address all Incompletes before registration resumes is a next step the asker did not ask about; point 1 already answers the registration question.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "Can the PhD candidate register for her required research credit while the Incomplete block is active, and can she use Matriculation Continued in the meantime?"
  }
 }

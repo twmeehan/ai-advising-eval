@@ -164,9 +164,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:53:36"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the form-to-Director and Rutgers Global steps to optional: they describe who approves and what happens next, which was not asked. The asked-for approval is the approved RCL, which stays required.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "ECE allows fewer than 9 credits in the final term once all course requirements are met",
+     "As an international student, an approved Reduced Credit Load (RCL) is still required",
+     "Submit the ECE RCL Request Form to the ECE Graduate Director first",
+     "After the Director confirms, apply for the RCL through Rutgers Global"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:53:36",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000290",
@@ -208,8 +227,8 @@
  "key_point_roles": [
   "required",
   "required",
-  "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "label": {
   "category": "Reduced credit load final semester international",
@@ -228,5 +247,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the form-to-Director and Rutgers Global steps to optional: they describe who approves and what happens next, which was not asked. The asked-for approval is the approved RCL, which stays required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Is it allowed to register for only 3 credits in my final semester as an F-1 MS student who has met all course requirements, and what approval do I need?"
  }
 }

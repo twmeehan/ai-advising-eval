@@ -184,9 +184,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed point 2 to optional: the six-year cutoff is a neighbouring credit-transfer rule, and the student explicitly is not requesting transfer; the no-age-limit verdict in point 1 answers the question",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The handbook gives no age limit for certificate coursework.",
+     "The six-year cutoff is a credit transfer rule.",
+     "The handbook refers students to the Rutgers ECE Graduate Certificate Programs website for more certificate information."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:44:54",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000562",
@@ -229,7 +246,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -251,5 +268,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "changed point 2 to optional: the six-year cutoff is a neighbouring credit-transfer rule, and the student explicitly is not requesting transfer; the no-age-limit verdict in point 1 answers the question",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "What is the maximum age of coursework accepted for the Socially Cognizant Robotics certificate, given the student is not requesting transfer credit and a labmate cited a six-year cutoff?"
  }
 }

@@ -153,9 +153,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:59:04"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 3 to optional: the petition's rationale describes how to apply, not the approval the asker asked about, which is covered by point 2.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The recognized graduate-level equivalent qualifies for certificate List A.",
+     "The unlisted course requires Graduate Program Office approval to count as an MS core substitution.",
+     "The petition must explain the rationale for the substitution."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:59:04",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000629",
@@ -198,7 +215,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Machine Learning MS core substitution and certificate equivalents",
@@ -219,5 +236,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 3 to optional: the petition's rationale describes how to apply, not the approval the asker asked about, which is covered by point 2.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can the unlisted graduate course that is recognized as equivalent to Machine Learning for Engineers count toward certificate List A, and what approval is needed to use it as an MS core substitution?"
  }
 }

@@ -197,9 +197,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the Rutgers Global application step to optional because it describes what happens after the asked first step; the other three points answer the question directly",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Academic Training does not substitute for Reduced Credit Load approval.",
+     "Reduced Credit Load approval is required for fall enrollment below nine credits even after formal coursework is complete.",
+     "Email the completed, signed ECE RCL Request Form to the ECE Graduate Director first.",
+     "Apply through Rutgers Global after the Director confirms."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:41:19",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001108",
@@ -243,7 +262,7 @@
   "required",
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "International student reduced credit load for J-1 PhD students",
@@ -265,5 +284,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the Rutgers Global application step to optional because it describes what happens after the asked first step; the other three points answer the question directly",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Does the student's pre-completion Academic Training cover a three-credit fall enrollment, and if separate approval is needed, what should be submitted first?"
  }
 }

@@ -286,9 +286,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:30:13"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the Machine Vision core-count point and the Graph Theory SIP-math point to optional. Each is the working behind a course choice; the required verdict points (960:593 fills the ML math slot, 332:525 fills the fourth SIP core slot) carry the answer. Not escalated, though the ineligibility clauses in the two verdict points are judgment calls.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Machine Vision completes the four Machine Learning cores.",
+     "960:593 fills the Machine Learning math slot, for which Graph Theory is ineligible.",
+     "332:525 fills the fourth Signal and Information Processing core slot, for which Machine Vision is ineligible.",
+     "Graph Theory at B+ satisfies the Signal and Information Processing math requirement."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:30:13",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000854",
@@ -330,10 +349,10 @@
   }
  },
  "key_point_roles": [
+  "optional",
   "required",
   "required",
-  "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam specialization coursework (Appendix C)",
@@ -354,5 +373,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the Machine Vision core-count point and the Graph Theory SIP-math point to optional. Each is the working behind a course choice; the required verdict points (960:593 fills the ML math slot, 332:525 fills the fourth SIP core slot) carry the answer. Not escalated, though the ineligibility clauses in the two verdict points are judgment calls.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Which specialization does each candidate course (960:593 or 332:525) complete for Machine Learning and for Signal and Information Processing, given her completed courses and an assumed A?"
  }
 }

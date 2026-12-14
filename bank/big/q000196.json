@@ -143,9 +143,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:57:05"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the Fall 2019 exclusion point and the Spring 2023 exclusion point to optional. The required point already states that only the Fall 2022 course is eligible, which gives the verdict on all three courses. The two exclusion reasons are the working behind that verdict and the question does not ask why. Moderate confidence in this demotion; no escalation.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "Only the Fall 2022 course is eligible",
+     "The Fall 2019 course is excluded because it was taken more than six years before the request",
+     "The Spring 2023 course is excluded because online courses are not transferable"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000196",
@@ -201,7 +218,14 @@
  },
  "key_point_roles": [
   "required",
-  "required",
-  "required"
- ]
+  "optional",
+  "optional"
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the Fall 2019 exclusion point and the Spring 2023 exclusion point to optional. The required point already states that only the Fall 2022 course is eligible, which gives the verdict on all three courses. The two exclusion reasons are the working behind that verdict and the question does not ask why. Moderate confidence in this demotion; no escalation.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "Which of three listed graduate ECE courses (Fall 2019 in person, Fall 2022 in person, Spring 2023 online) can be transferred in a December 2026 request."
+ }
 }

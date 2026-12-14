@@ -199,9 +199,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:59:04"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the third point (GPO approval before the internship starts) to optional. The job is ineligible for credit whatever approval it has, so this procedural rule is not needed to answer whether the existing approvals can be used. The first two points carry the answer.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The Director and Dean’s permission covers outside employment.",
+     "The unrelated job is ineligible for internship credit because the placement must relate to the student’s area of study.",
+     "A for-credit internship requires ECE Graduate Program Office approval before it starts."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:59:04",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000622",
@@ -246,7 +263,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS internship credit vs outside employment",
@@ -267,5 +284,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the third point (GPO approval before the internship starts) to optional. The job is ineligible for credit whatever approval it has, so this procedural rule is not needed to answer whether the existing approvals can be used. The first two points carry the answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can the Director's and Dean's permission for a full-time, unrelated summer job be used to claim MS internship credit?"
  }
 }

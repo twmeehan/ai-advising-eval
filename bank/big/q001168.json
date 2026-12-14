@@ -230,9 +230,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:48:58"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the 16:198:512 point to optional. It describes the rejected alternative, and the required point that 16:332:573 reaches the 15-credit minimum already answers which course to take.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "16:332:573 fills the Software Engineering MS core slot.",
+     "16:332:573 raises ECE residency from 12 to the 15-credit thesis minimum.",
+     "16:198:512 contributes no ECE residency credits."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:48:58",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001168",
@@ -273,7 +290,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS Software Engineering core and thesis residency credits",
@@ -292,5 +309,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the 16:198:512 point to optional. It describes the rejected alternative, and the required point that 16:332:573 reaches the 15-credit minimum already answers which course to take.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "Which of 16:332:573 or 16:198:512 should a Software Engineering thesis MS student take to fill the remaining core slot and meet the thesis residency minimum?"
  }
 }

@@ -167,9 +167,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:59:04"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the non-degree status and course criteria to optional: both explain the 'no' answer but were not asked, and the question already names the degree-program criterion. The direct answers (no substitute; check SGS) stay required.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The handbook specifies no certificate-based substitute.",
+     "Certificate-only enrollment is non-degree.",
+     "The Princeton course must be fundamental to the student’s degree program and unavailable at Rutgers.",
+     "The School of Graduate Studies is the source for exchange details and forms."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:59:04",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000637",
@@ -211,8 +230,8 @@
  },
  "key_point_roles": [
   "required",
-  "required",
-  "required",
+  "optional",
+  "optional",
   "required"
  ],
  "label": {
@@ -234,5 +253,13 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does the Rutgers–Princeton exchange allow certificate relevance to replace degree-program relevance for a certificate-only student, and where can the exchange details be checked?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the non-degree status and course criteria to optional: both explain the 'no' answer but were not asked, and the question already names the degree-program criterion. The direct answers (no substitute; check SGS) stay required.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

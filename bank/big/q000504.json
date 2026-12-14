@@ -249,9 +249,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "checker: demoted the 701/702 source-course point to optional because the asker asked how many credits are short, not which courses can supply them; it is a neighbouring rule",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The planned schedule meets the nine-credit full-time threshold.",
+     "The student still needs three dissertation research credits.",
+     "Dissertation research credits must come from 16:332:701 or 16:332:702."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:29:33",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000504",
@@ -294,7 +311,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD full-time status and dissertation research credits",
@@ -316,5 +333,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "demoted the 701/702 source-course point to optional because the asker asked how many credits are short, not which courses can supply them; it is a neighbouring rule",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Will the planned fall schedule (six GA credits plus one three-credit lecture) give full-time status, and how many dissertation research credits will the student still be short at the end of the term?"
  }
 }

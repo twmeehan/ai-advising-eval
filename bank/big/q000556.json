@@ -423,9 +423,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed point 3 to optional: it restates the reason for the contrast already covered by required point 1 (drop 534, not 531)",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Drop 332:534 (not 531) to add 332:530.",
+     "The resulting plan has cores 509, 515, and 530 and restricted electives 521, 531, and 532.",
+     "Dropping 332:531 would leave only two MS restricted electives."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:44:54",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000556",
@@ -466,7 +483,7 @@
  "key_point_roles": [
   "required",
   "optional",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS Machine Learning specialization course requirements",
@@ -485,5 +502,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "changed point 3 to optional: it restates the reason for the contrast already covered by required point 1 (drop 534, not 531)",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Which course should be dropped, 332:534 or 332:531, to add 332:530 while still meeting the MS core and restricted elective minimums?"
  }
 }

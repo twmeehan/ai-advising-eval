@@ -5,7 +5,8 @@
   "The timely failed first attempt satisfies the end-of-third-year attempt deadline.",
   "The second attempt must be within one year of the first.",
   "The signed PhD Candidacy Form goes to SGS only after a pass.",
-  "The student reports at least three initial shared committee members to ECE within one year of passing."
+  "The one-year period for reporting initial committee members runs from passing the qualifying exam.",
+  "The student reports at least three initial shared committee members to the ECE Graduate Program."
  ],
  "evidence": [
   {
@@ -312,9 +313,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 2 because the question already states the scheduling; split point 4 so that the clock-from-passing answer is required and the member count and recipient detail are optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The timely failed first attempt satisfies the end-of-third-year attempt deadline.",
+     "The second attempt must be within one year of the first.",
+     "The signed PhD Candidacy Form goes to SGS only after a pass.",
+     "The student reports at least three initial shared committee members to ECE within one year of passing."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:36:55",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000891",
@@ -359,9 +379,10 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam timeline and candidacy",
@@ -384,5 +405,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "At the end-of-year meeting, should the advisor flag the advisee for missing the qualifying deadline, tell her to submit the candidacy form, or start the one-year clock for reporting her initial committee members, given a failed March attempt and a second attempt scheduled within a year?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 2 because the question already states the scheduling; split point 4 so that the clock-from-passing answer is required and the member count and recipient detail are optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

@@ -352,9 +352,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the second point (no CE List A course on the ML qualifying core list) to optional, because it is the working behind the 'sole overlap' claim already covered by the third point. The first point stays required because the two-List-A, one-List-B structure is the condition that limits the answer to one course.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "An exactly three-course MS core plan needs two List A courses and one List B course.",
+     "No Computer Engineering List A course appears on the Machine Learning qualifying core list.",
+     "332:509 is the sole overlap and fills the List B slot."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:46:01",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001058",
@@ -397,7 +414,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -418,5 +435,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the second point (no CE List A course on the ML qualifying core list) to optional, because it is the working behind the 'sole overlap' claim already covered by the third point. The first point stays required because the two-List-A, one-List-B structure is the condition that limits the answer to one course.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Which single course, from a three-course MS core plan that still meets the MS core requirements, gives the most overlap with the Machine Learning PhD qualifying core list (excluding the mathematics electives), and how much overlap can the three courses have?"
  }
 }

@@ -414,9 +414,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:43:57"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the resulting-set counts point to optional: it restates the validity conditions already given in the removal and replacement points. The removal and replacement points stay required because removing the wrong course or adding an unlisted one gives an invalid set.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "One swap is necessary and sufficient.",
+     "The swap removes one of 332:542, 332:557, or 332:561.",
+     "The replacement is one of 332:506, 332:514, or 332:558, the Cybersecurity List A courses that appear on the SIP lists.",
+     "The resulting set has two certificate List A courses and two List B courses."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:43:57",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001050",
@@ -462,7 +481,7 @@
   "required",
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Cybersecurity certificate course selection (SIP MS)",
@@ -482,5 +501,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the resulting-set counts point to optional: it restates the validity conditions already given in the removal and replacement points. The removal and replacement points stay required because removing the wrong course or adding an unlisted one gives an invalid set.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "What is the minimum number of courses to swap in the proposed Cybersecurity certificate set, and what is one swap that yields a valid four-course set from the specialization's lists?"
  }
 }

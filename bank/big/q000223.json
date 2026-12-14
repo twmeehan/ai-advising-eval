@@ -195,9 +195,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:46:41"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made the PhD-only reason optional because it was not asked. Point 1 already answers both parts: no, so an MS applicant must pick another area. I added no Appendix B point.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "An MS in Computational Sensing is not available",
+     "Computational Sensing is offered only as a PhD specialization"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:46:41",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000223",
@@ -239,7 +254,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Degree specialization availability by degree level",
@@ -259,5 +274,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Can I apply for an MS with a Computational Sensing specialization, or do I have to pick a different specialization?",
+  "by": "arbiter (after checker)",
+  "why": "Made the PhD-only reason optional because it was not asked. Point 1 already answers both parts: no, so an MS applicant must pick another area. I added no Appendix B point.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

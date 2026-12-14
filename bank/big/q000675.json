@@ -150,9 +150,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the 'March 22 window starts after the deadline' point to optional. The window date is stated in the question, and the comparison is a restatement of the deadline point. Kept the deadline and both summer and fall 2027 options as required.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The retake deadline is March 18, 2028.",
+     "The March 22, 2028 window starts after the deadline.",
+     "A summer 2027 oral exam is an option.",
+     "The fall 2027 oral exam window is an option."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:41:49",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000675",
@@ -193,7 +212,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -214,5 +233,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the 'March 22 window starts after the deadline' point to optional. The window date is stated in the question, and the comparison is a restatement of the deadline point. Kept the deadline and both summer and fall 2027 options as required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "What is her retake deadline for the first failed PhD qualifying exam, and which earlier exam options are available besides the March 22, 2028 spring window?"
  }
 }

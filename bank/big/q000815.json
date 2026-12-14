@@ -155,9 +155,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:57:45"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted point 3 because the question already concedes the job is directly related; promoted point 4 because it is the direct answer for the J-1 route.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "CPT requires collaboration among the student, advisor, and employer.",
+     "The CPT project must be integral to the student's thesis, technical paper, or dissertation.",
+     "J-1 Academic Training is tied to a specific job directly related to the student's field.",
+     "The handbook gives no parallel collaborative-project requirement for Academic Training."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:57:45",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000815",
@@ -200,8 +219,8 @@
  "key_point_roles": [
   "required",
   "required",
-  "required",
-  "optional"
+  "optional",
+  "required"
  ],
  "label": {
   "category": "CPT vs J-1 Academic Training requirements",
@@ -222,5 +241,13 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does ECE require an integral collaborative project with the employer for both the F-1 CPT route and the J-1 Academic Training route, for a job directly related to each student's field but not tied to their degree work?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted point 3 because the question already concedes the job is directly related; promoted point 4 because it is the direct answer for the J-1 route.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

@@ -162,9 +162,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the 3.61 point because the overall threshold wasn't asked. Demoted the math point because the cores-alone point already gives the 'no' answer and its reason.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The 3.61 cumulative GPA clears the overall PhD threshold of 3.5.",
+     "The four qualifying cores alone must average at least 3.75, so 3.72 falls short.",
+     "The mathematics A meets the separate B+ minimum and cannot raise the qualifying core GPA."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:46:01",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q001187",
@@ -204,9 +221,9 @@
   }
  },
  "key_point_roles": [
+  "optional",
   "required",
-  "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam eligibility GPA",
@@ -228,5 +245,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Can the asker use the five-course average of 3.78 to schedule the qualifying exam, given a cumulative GPA of 3.61, a four-core average of 3.72, and an A in the math elective?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the 3.61 point because the overall threshold wasn't asked. Demoted the math point because the cores-alone point already gives the 'no' answer and its reason.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

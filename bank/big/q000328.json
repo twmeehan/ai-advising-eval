@@ -242,9 +242,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T23:23:33"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed the Academic Standing Committee review point from required to optional: the question asks only whether dismissal is automatic, and the review is what happens next, which was not asked. 'Dismissal is not automatic' remains the direct answer, so one required point stays. Borderline, but I am reasonably confident in this marking.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Dismissal is not automatic",
+     "Two continuous semesters on probation trigger an Academic Standing Committee review of the student's continuation",
+     "The outcome may be a recommendation for dismissal"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T23:23:33",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000328",
@@ -283,7 +300,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -303,5 +320,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "changed the Academic Standing Committee review point from required to optional: the question asks only whether dismissal is automatic, and the review is what happens next, which was not asked. 'Dismissal is not automatic' remains the direct answer, so one required point stays. Borderline, but I am reasonably confident in this marking.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Am I automatically dismissed from my MS program after two continuous semesters on academic probation with my GPA still under 3.0?"
  }
 }

@@ -190,9 +190,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:31:31"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the six-credits-remaining point to optional. It is the working behind the number two, which is the required point; the number itself is stated by the required point.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The six completed specialization courses leave six credits within the thesis coursework plan.",
+     "The three robotics certificate courses are outside the standard Computer Engineering core and restricted elective lists.",
+     "Only two three-credit certificate courses fit within the 24 coursework credits."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:31:31",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000861",
@@ -236,7 +253,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "optional",
   "required"
  ],
@@ -260,5 +277,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the six-credits-remaining point to optional. It is the working behind the number two, which is the required point; the number itself is stated by the required point.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Without a substitution, how many of the three three-credit Socially Cognizant Robotics certificate courses fit within her 24 coursework credits, given her six completed specialization courses?"
  }
 }

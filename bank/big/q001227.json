@@ -398,9 +398,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:50:41"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the second point (332:525 is both a List B course and a CS core) to optional. It repeats a specific case already covered by the 'any two work' point, which requires all four to qualify. The 960:565 point stays required because the B+ grade condition affects the answer.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "Any two of 332:509, 332:514, 332:525 and 332:532 work (all six pairs).",
+     "332:525 is both a certificate List B course and a Computational Sensing core.",
+     "960:565 qualifies as the math elective through the 960:5xx wildcard with a B+ or higher."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:50:41",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001227",
@@ -443,7 +460,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -464,5 +481,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the second point (332:525 is both a List B course and a CS core) to optional. It repeats a specific case already covered by the 'any two work' point, which requires all four to qualify. The 960:565 point stays required because the B+ grade condition affects the answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "Which pairs of 332:509, 332:514, 332:525 and 332:532 can be taken as certificate classes that double as qualifying cores, and does 960:565 satisfy the math slot?"
  }
 }

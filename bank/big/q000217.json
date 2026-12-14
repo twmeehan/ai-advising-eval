@@ -241,9 +241,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:46:40"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the explanation of what 3.75 applies to (combined GPA of four qualifying-exam courses) to optional. The direct answer is that the overall requirement is 3.5, and the question asks only whether 3.75 is the overall figure. The explanation is a neighbouring rule.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "The overall PhD GPA requirement is 3.5",
+     "3.75 applies only to the combined GPA of the four core/restricted-elective qualifying-exam courses"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:46:40",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000217",
@@ -285,7 +300,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD GPA requirements",
@@ -306,5 +321,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the explanation of what 3.75 applies to (combined GPA of four qualifying-exam courses) to optional. The direct answer is that the overall requirement is 3.5, and the question asks only whether 3.75 is the overall figure. The explanation is a neighbouring rule.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "Is 3.75 the overall GPA I must maintain as an ECE PhD student?"
  }
 }

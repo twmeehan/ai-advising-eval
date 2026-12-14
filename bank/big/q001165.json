@@ -365,9 +365,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:48:58"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed point 2 (332:443 does not count) to optional. Listing exactly three courses already excludes 332:443, so the point repeats point 1 and the reason is not asked. Points 3 and 4 are kept: point 4 gives the specific fourth-core condition that flips the answer for her.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "Exactly three count: 332:530, 332:514, and 332:531.",
+     "332:443 does not count because it is not on the PhD Machine Learning core list.",
+     "No: the qualifying course requirement must already be fulfilled at the time of the MS thesis defense.",
+     "A fourth qualifying core must be completed before defending."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:48:58",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001165",
@@ -410,7 +429,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -434,5 +453,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "changed point 2 (332:443 does not count) to optional. Listing exactly three courses already excludes 332:443, so the point repeats point 1 and the reason is not asked. Points 3 and 4 are kept: point 4 gives the specific fourth-core condition that flips the answer for her.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "Asked how many of four listed ECE courses count as PhD qualifying cores, and whether she can defend her MS thesis before completing another qualifying core and still use the defense as the qualifying exam."
  }
 }

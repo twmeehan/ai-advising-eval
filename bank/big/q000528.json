@@ -385,9 +385,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 3 (the RCL submission and Rutgers Global process) to optional. It describes how to obtain the approval, which the asker did not ask about. Points 1 and 2 directly answer the status and approval questions.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Matriculation Continued status is available to MS students who have completed course requirements but not the technical paper.",
+     "Enrolling below 9 credits as an F-1 student requires an approved Reduced Credit Load.",
+     "The RCL process is to send the ECE RCL Request Form to the ECE Graduate Director, then apply through Rutgers Global."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:29:33",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000528",
@@ -429,7 +446,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Matriculation Continued and reduced credit load",
@@ -449,5 +466,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 3 (the RCL submission and Rutgers Global process) to optional. It describes how to obtain the approval, which the asker did not ask about. Points 1 and 2 directly answer the status and approval questions.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "What enrollment status does ECE make available for an F-1 non-thesis ECE MS student who has finished coursework but is still revising the technical paper and will enroll in fewer than 9 credits, and what extra approval is needed as an F-1 student?"
  }
 }

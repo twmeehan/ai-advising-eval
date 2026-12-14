@@ -166,9 +166,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:57:45"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted 'two-F trigger is not met' to optional because it only restates the contrast already implied by 'one F triggers probation'. Kept the one-F probation point and the U-does-not-count-as-F point as required, since the U rule decides which trigger applies.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "One F automatically triggers probation.",
+     "A U in an N-prefix course does not count as an F.",
+     "The two-F trigger for committee review for possible dismissal is not met."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:57:45",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000817",
@@ -212,7 +229,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS academic standing: F grades and probation/dismissal",
@@ -234,5 +251,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted 'two-F trigger is not met' to optional because it only restates the contrast already implied by 'one F triggers probation'. Kept the one-F probation point and the U-does-not-count-as-F point as required, since the U rule decides which trigger applies.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Given one F and a U in an N-prefix course, with cumulative GPA 3.3, does the student hit the one-F probation trigger or the two-F dismissal review trigger?"
  }
 }

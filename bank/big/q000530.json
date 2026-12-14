@@ -134,9 +134,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 (the one-year period runs from passing the qualifying exam) to optional. It is the working behind the required date, which is itself stated in point 1. A response giving March 20, 2028 is correct without it.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The notification deadline is March 20, 2028.",
+     "The one-year period runs from passing the qualifying exam."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:29:33",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000530",
@@ -177,7 +192,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD committee selection deadline",
@@ -198,5 +213,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 (the one-year period runs from passing the qualifying exam) to optional. It is the working behind the required date, which is itself stated in point 1. A response giving March 20, 2028 is correct without it.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "What is the due date for notifying ECE of the initial proposal and dissertation committee members, given the qualifying exam passed March 20, 2027 and the candidacy form was submitted June 10, 2027?"
  }
 }

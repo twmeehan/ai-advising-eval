@@ -213,9 +213,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the four-semester total to optional because it is only the working behind the number three, which is the required answer. The formal enrollment and attendance point was already optional and is unchanged.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Three more semesters of colloquium are required.",
+     "The requirement is four semesters of 16:332:699.",
+     "Each counted semester requires formal enrollment and the specified minimum attendance."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:44:54",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000570",
@@ -255,7 +272,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -274,5 +291,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the four-semester total to optional because it is only the working behind the number three, which is the required answer. The formal enrollment and attendance point was already optional and is unchanged.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "After a first semester enrolled in 16:332:699 with credit earned, how many more semesters of colloquium does the PhD student need?"
  }
 }

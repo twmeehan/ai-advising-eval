@@ -153,9 +153,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the collaboration rule (point 2) and the employer-letter consistency rule (point 4) to optional. They describe the wider CPT requirements, not the question of whether the professor can substitute for the advisor. Kept the direct 'no' (point 1) and the advisor letter's required content (point 3).",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Supervising Special Problems credits does not let the professor stand in for the thesis advisor on the CPT request.",
+     "The student, thesis advisor, and employer must collaborate on a project integral to the thesis.",
+     "The thesis advisor’s letter must define the topic and confirm its centrality to the thesis.",
+     "The employer’s letter must describe duties consistent with the thesis advisor’s letter."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:41:19",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001085",
@@ -197,9 +216,9 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
-  "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "CPT for thesis MS students",
@@ -220,5 +239,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the collaboration rule (point 2) and the employer-letter consistency rule (point 4) to optional. They describe the wider CPT requirements, not the question of whether the professor can substitute for the advisor. Kept the direct 'no' (point 1) and the advisor letter's required content (point 3).",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can the professor who supervises the Special Problems credits write the letter that covers the thesis advisor part of the CPT request, given the thesis advisor is not involved in the project?"
  }
 }

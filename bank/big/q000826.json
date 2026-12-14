@@ -149,9 +149,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:57:45"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 (the minimum is 9 credits) to optional because it is the working behind the number in point 3 (3 more credits), which is the required direct answer. Point 1 was already optional.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The 3 approved Special Problems internship credits count toward the post-transition coursework minimum.",
+     "The BS/MS post-transition minimum is 9 graduate course credits.",
+     "The student needs 3 more graduate course credits."
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:57:45",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000826",
@@ -191,7 +208,7 @@
  },
  "key_point_roles": [
   "optional",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -213,5 +230,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 (the minimum is 9 credits) to optional because it is the working behind the number in point 3 (3 more credits), which is the required direct answer. Point 1 was already optional.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "After a BS/MS transition with 3 approved internship credits and 3 post-transition core credits, how many more graduate course credits does the student need to meet the post-transition minimum?"
  }
 }

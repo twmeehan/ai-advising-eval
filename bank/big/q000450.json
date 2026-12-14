@@ -238,9 +238,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:15:51"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the Rutgers Global point to optional: it is a step that follows the Director's confirmation, while the question asks only where to file, which the Director submission answers.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Waiting for a mandatory course unavailable this semester is a listed basis to apply.",
+     "Postponing an optional elective is not among the listed RCL circumstances.",
+     "The signed ECE RCL Request Form goes to the ECE Graduate Director for review.",
+     "The student applies through Rutgers Global after receiving the Director's confirmation."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:15:51",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000450",
@@ -282,7 +301,7 @@
   "required",
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Reduced credit load (RCL) for international students",
@@ -301,5 +320,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the Rutgers Global point to optional: it is a step that follows the Director's confirmation, while the question asks only where to file, which the Director submission answers.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Which of the student's two reasons (an unavailable required course or postponing an optional elective) is a listed circumstance for a reduced credit load, and where should the request be filed?"
  }
 }

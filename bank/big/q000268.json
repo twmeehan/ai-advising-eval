@@ -147,9 +147,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:53:35"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the 'N' prefix registration point from required to optional: the asker asked about pass/fail and the final exam, not how to register, so that is a what-happens-next detail. Pass/fail denial and the final-exam answer remain required.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Pass/Fail is not allowed",
+     "Register not-for-credit using the \"N\" prefix",
+     "Complete all assignments except the final exam",
+     "Graded S or U"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:53:35",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000268",
@@ -189,7 +208,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "optional"
  ],
@@ -210,5 +229,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the 'N' prefix registration point from required to optional: the asker asked about pass/fail and the final exam, not how to register, so that is a what-happens-next detail. Pass/fail denial and the final-exam answer remain required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can an ECE graduate student take 332:560 Computer Graphics pass/fail, and would they still have to take the final exam?"
  }
 }

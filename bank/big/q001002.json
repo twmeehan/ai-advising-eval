@@ -134,9 +134,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the first point to optional because the asker already states the nine credits at B or higher; the threshold status is not what was asked, and the per-course rule answers the question.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Nine Rutgers graduate credits with grades of B or higher satisfy the local threshold.",
+     "Each incoming course must independently have a grade of B or higher.",
+     "Only the A course is eligible for consideration."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:36:55",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001002",
@@ -176,7 +193,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -197,5 +214,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the first point to optional because the asker already states the nine credits at B or higher; the threshold status is not what was asked, and the per-course rule answers the question.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can two three-credit transfer courses be submitted as a six-credit block, with the A course lifting the B-minus course above the cutoff, given the student's nine Rutgers credits at B or higher?"
  }
 }

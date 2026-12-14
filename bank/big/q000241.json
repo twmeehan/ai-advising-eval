@@ -4,7 +4,8 @@
  "key_points": [
   "No, the prerequisites are not yet complete",
   "650:504 and 332:505 are equivalent; credit is given for only one",
-  "You need one more S&C core course (collective core GPA of at least 3.75)",
+  "You need one more S&C core course",
+  "The collective core GPA must be at least 3.75",
   "642:527 with an A satisfies the math elective"
  ],
  "evidence": [
@@ -181,9 +182,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:46:41"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): split point 3: one more core course stays required; the 3.75 GPA threshold becomes optional because it was not asked and all-A grades do not affect the answer",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "No, the prerequisites are not yet complete",
+     "650:504 and 332:505 are equivalent; credit is given for only one",
+     "You need one more S&C core course (collective core GPA of at least 3.75)",
+     "642:527 with an A satisfies the math elective"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:46:41",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000241",
@@ -223,6 +243,7 @@
   "required",
   "required",
   "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -242,5 +263,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Given my A's in four S&C core courses and in 642:527, am I done with the qualifying-exam prerequisites?",
+  "by": "arbiter (after checker)",
+  "why": "split point 3: one more core course stays required; the 3.75 GPA threshold becomes optional because it was not asked and all-A grades do not affect the answer",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

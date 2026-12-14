@@ -144,9 +144,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:51:05"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 3 to optional because the required Graduate Admissions route is a next step the asker did not ask about; point 2 is the direct 'not eligible via the ECE office' answer and stays required.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "Readmission through the ECE Graduate Program Office covers only students who missed one or two semesters",
+     "Having missed more than two semesters, the student is not eligible for reinstatement via the ECE office",
+     "The student must file a new Application for Admission through the Graduate Admissions Office"
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000127",
@@ -203,6 +220,13 @@
  "key_point_roles": [
   "optional",
   "required",
-  "required"
- ]
+  "optional"
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 3 to optional because the required Graduate Admissions route is a next step the asker did not ask about; point 2 is the direct 'not eligible via the ECE office' answer and stays required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "Whether a student who has been unregistered for three semesters can file a readmission application with the ECE grad office to return next term."
+ }
 }

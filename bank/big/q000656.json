@@ -150,9 +150,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the mandatory E-prefix registration point to optional: the student already concedes the omission, so the rule is a premise rather than the answer. Kept the renewal-risk point required as the direct answer; the performance-criteria point was already optional.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Satisfactory academic progress and excellent ratings from both the instructor and students meet the TA performance criteria.",
+     "TA appointment registration with the E prefix is mandatory.",
+     "Missing the registration may jeopardize renewal, with no automatic denial specified."
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:41:49",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000656",
@@ -193,7 +210,7 @@
  },
  "key_point_roles": [
   "optional",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -213,5 +230,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the mandatory E-prefix registration point to optional: the student already concedes the omission, so the rule is a premise rather than the answer. Kept the renewal-risk point required as the direct answer; the performance-criteria point was already optional.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can an unregistered E-prefix TA appointment still affect renewal for a student who meets the satisfactory-progress and excellent-rating performance criteria?"
  }
 }

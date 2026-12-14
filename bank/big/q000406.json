@@ -2,7 +2,8 @@
  "question": "I'm a senior at Rutgers–New Brunswick with a 3.4 GPA. I'm skipping the 5-year BS/MS application and applying through the regular MS application like everyone else. Since 3.2–3.7 GPAs don't need recommendation letters for BS/MS, can I skip the letters and the personal statement too?",
  "answer": "No. Through the regular MS route you must submit transcripts, a personal statement, a CV, and three letters of recommendation. The GPA-based letter rules and the waived personal statement apply only to the streamlined BS/MS application.",
  "key_points": [
-  "Standard MS applicants must submit a personal statement and three letters of recommendation (plus a CV and transcripts)",
+  "Standard MS applicants must submit a personal statement and three letters of recommendation",
+  "Standard MS applicants must also submit a CV and transcripts",
   "The GPA-based letter exemption and waived personal statement apply only to the BS/MS application"
  ],
  "evidence": [
@@ -240,9 +241,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:04:47"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 1. The personal statement and letters (the direct answer) stay required, while the CV and transcripts were not asked, so they are now optional. The BS/MS-only rule stays required because the question asks whether that rule applies to this asker.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Standard MS applicants must submit a personal statement and three letters of recommendation (plus a CV and transcripts)",
+     "The GPA-based letter exemption and waived personal statement apply only to the BS/MS application"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T00:04:47",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000406",
@@ -284,6 +300,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -303,5 +320,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "If I apply through the regular MS application instead of the BS/MS, can I skip the recommendation letters and personal statement because my 3.4 GPA falls in the BS/MS letter-waiver range?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1. The personal statement and letters (the direct answer) stay required, while the CV and transcripts were not asked, so they are now optional. The BS/MS-only rule stays required because the question asks whether that rule applies to this asker.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

@@ -151,9 +151,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T03:04:10"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 (three-member minimum including the advisor as chair) to optional. It is the working behind the number, and point 3 states the number, one additional member, directly.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "An Affiliate Member may co-advise an MS thesis.",
+     "The minimum thesis committee size is three, including the thesis advisor as chair.",
+     "The student needs one additional Full or Associate Member of the ECE Graduate Faculty."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T03:04:10",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000646",
@@ -195,7 +212,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -217,5 +234,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 (three-member minimum including the advisor as chair) to optional. It is the working behind the number, and point 3 states the number, one additional member, directly.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can an Affiliate Member formally co-advise an MS thesis, and how many more committee members does the student need beyond the advisor and the Associate Member?"
  }
 }

@@ -130,9 +130,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:57:05"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the second point to optional: 'instructor may require modifications' restates the first required point's 'not automatic, consult instructor about adapting it', which already gives the verdict.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "No automatic acceptance; the student must consult the instructor about whether the report can be adapted",
+     "The instructor may require additions or modifications before endorsing it as a technical paper"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000182",
@@ -191,6 +206,13 @@
  },
  "key_point_roles": [
   "required",
-  "required"
- ]
+  "optional"
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the second point to optional: 'instructor may require modifications' restates the first required point's 'not automatic, consult instructor about adapting it', which already gives the verdict.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "Does an A on the final project report mean the instructor will accept it as the technical paper exactly as written?"
+ }
 }

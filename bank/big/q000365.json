@@ -2,9 +2,11 @@
  "question": "I started my PhD in the fall and I'm on track to finish my fifth and last qualifying-exam prerequisite course at the very end of my fifth semester. Is finishing that late okay, and does it give me extra time to take the qualifying exam?",
  "answer": "Finishing at the end of the fifth semester is allowed; that is the latest permitted, and the ideal is within three semesters. It does not extend the exam deadline: you must still take the qualifying exam no later than the end of your third year (taking it within two years is only recommended).",
  "key_points": [
-  "Prerequisites should ideally be done within the first three semesters but no later than the end of the fifth semester",
+  "Prerequisites must be completed no later than the end of the fifth semester",
+  "Prerequisites should ideally be done within the first three semesters",
   "Completing them at the end of the fifth semester is therefore allowed",
-  "The qualifying exam must still be taken no later than the end of the third year (recommended within two years)"
+  "The qualifying exam must still be taken no later than the end of the third year",
+  "Taking the qualifying exam within two years is recommended"
  ],
  "evidence": [
   {
@@ -139,9 +141,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): split points 1 and 3 so the permitted limit and the exam deadline stay required, and the unasked 'ideal' and 'recommended' timings become optional",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Prerequisites should ideally be done within the first three semesters but no later than the end of the fifth semester",
+     "Completing them at the end of the fifth semester is therefore allowed",
+     "The qualifying exam must still be taken no later than the end of the third year (recommended within two years)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T00:01:12",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000365",
@@ -183,8 +202,10 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam prerequisites and timeline",
@@ -206,5 +227,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Is finishing the fifth and last qualifying-exam prerequisite at the end of the fifth semester acceptable, and does it extend the time allowed to take the qualifying exam?",
+  "by": "arbiter (after checker)",
+  "why": "split points 1 and 3 so the permitted limit and the exam deadline stay required, and the unasked 'ideal' and 'recommended' timings become optional",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

@@ -2,7 +2,8 @@
  "question": "I'm a J-1 student in the non-thesis MS program, and my Academic Training is already approved for a full-time, 12-week summer placement in my specialization. I've completed two full-time semesters, have a 3.4 GPA and no Incompletes, and have room for three general elective credits. A faculty member has agreed to supervise. My start date is a month away. What separate approval and registration do I need to earn the three credits?",
  "answer": "First, submit the For-Credit Internship Application to the ECE Graduate Program Office. It must be approved before the placement starts, and processing takes about three weeks, so submit now. Second, before registering, submit a Special Problems Application to the same office for approval. Then register for three credits of 16:332:601 or 16:332:602 (Special Problems) under the faculty member who agreed to supervise.",
  "key_points": [
-  "Submit the For-Credit Internship Application to the ECE Graduate Program Office and get approval before the placement begins (allow three weeks).",
+  "Submit the For-Credit Internship Application to the ECE Graduate Program Office and get approval before the placement begins.",
+  "Allow about three weeks for the For-Credit Internship Application to be processed.",
   "Submit a Special Problems Application to the ECE Graduate Program Office for approval before registering.",
   "Register for three credits of 16:332:601 or 16:332:602 under the supervising faculty member."
  ],
@@ -301,9 +302,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the processing-time detail out of the first point and made it optional; the three approval and registration steps stay required.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Submit the For-Credit Internship Application to the ECE Graduate Program Office and get approval before the placement begins (allow three weeks).",
+     "Submit a Special Problems Application to the ECE Graduate Program Office for approval before registering.",
+     "Register for three credits of 16:332:601 or 16:332:602 under the supervising faculty member."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:41:49",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000655",
@@ -346,6 +364,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
   "required"
  ],
@@ -368,5 +387,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Given an approved full-time 12-week summer placement, a faculty supervisor, and a start date a month away, what separate approval and registration does a J-1 non-thesis MS student need to earn three credits for the placement?",
+  "by": "arbiter (after checker)",
+  "why": "Split the processing-time detail out of the first point and made it optional; the three approval and registration steps stay required.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

@@ -118,9 +118,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:41:49"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the qualifying-degree field and transcript requirement to optional: the question asks only whether experience satisfies the bachelor's requirement, and the 'no' answer is correct without the field rule.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The technician's experience and associate degree do not satisfy the bachelor's degree requirement.",
+     "The qualifying bachelor's degree must be in electrical engineering, computer engineering, or a similar program and be accompanied by relevant transcripts."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:41:49",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000658",
@@ -161,7 +176,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "ECE MS regular admission requirements",
@@ -180,5 +195,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the qualifying-degree field and transcript requirement to optional: the question asks only whether experience satisfies the bachelor's requirement, and the 'no' answer is correct without the field rule.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Does a technician's work experience plus an associate degree satisfy the bachelor's degree requirement for regular ECE MS admission?"
  }
 }

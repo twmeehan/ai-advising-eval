@@ -3,7 +3,8 @@
  "answer": "No. After a failed thesis defense, you can switch to the non-thesis option only if your committee recommends it. If it does, you need six more coursework credits, because the non-thesis option requires 30 coursework credits and your thesis research credits are not coursework. You also need an approved MS Technical Paper.",
  "key_points": [
   "The post-failure switch requires the thesis committee’s recommendation.",
-  "The student needs six additional coursework credits because the non-thesis option requires 30 coursework credits.",
+  "The student needs six additional coursework credits.",
+  "The non-thesis option requires 30 coursework credits, and thesis research credits do not count as coursework.",
   "The student must complete an approved MS Technical Paper."
  ],
  "evidence": [
@@ -356,9 +357,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:56:33"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 2: the six-credit number is the direct answer and stays required; the working behind it is now optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The post-failure switch requires the thesis committee’s recommendation.",
+     "The student needs six additional coursework credits because the non-thesis option requires 30 coursework credits.",
+     "The student must complete an approved MS Technical Paper."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:56:33",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000758",
@@ -407,6 +425,7 @@
  "key_point_roles": [
   "required",
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -429,5 +448,13 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Can the student switch to the non-thesis option on their own, and if the committee recommends it, how many more coursework credits and whether a technical paper are needed?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 2: the six-credit number is the direct answer and stays required; the working behind it is now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

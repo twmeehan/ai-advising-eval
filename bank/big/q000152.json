@@ -133,9 +133,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:57:05"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 (137:541 counts only in in-person section) to optional: it restates point 1 (online section does not count), so the 'No' answer is complete without it",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "No, the online section does not count",
+     "137:541 counts only in its in-person section",
+     "Online courses outside the ECE department are not eligible for MS course requirements"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000152",
@@ -193,7 +210,14 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
- ]
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 (137:541 counts only in in-person section) to optional: it restates point 1 (online section does not count), so the 'No' answer is complete without it",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "Can the online section of 137:541 Enterprise Software Architecture count as a List B restricted elective for my Software Engineering MS?"
+ }
 }

@@ -204,9 +204,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:59:04"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the second point to optional. The question already states that the student has finished one semester, so it is a conceded fact. The required point on transferred credits answers the question.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Transferred credits do not count as completed semesters in the ECE department for CPT.",
+     "The student has completed only one of the two required departmental semesters."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:59:04",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000613",
@@ -248,7 +263,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "F-1 Curricular Practical Training eligibility",
@@ -266,5 +281,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the second point to optional. The question already states that the student has finished one semester, so it is a conceded fact. The required point on transferred credits answers the question.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can transferred master's credits satisfy the two-semester departmental requirement for CPT, given that the student has just finished one semester at Rutgers?"
  }
 }

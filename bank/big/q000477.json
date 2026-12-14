@@ -116,9 +116,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:15:51"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the Graduate Office announcement point to optional: who announces the defense is procedural and was not asked. Kept the open-to-public requirement as required because it is the condition that makes the answer 'no'.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The ECE Graduate Office must announce the defense.",
+     "The defense must be open to the public."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:15:51",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000477",
@@ -156,7 +171,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -175,5 +190,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the Graduate Office announcement point to optional: who announces the defense is procedural and was not asked. Kept the open-to-public requirement as required because it is the condition that makes the answer 'no'.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Asked whether an MS thesis defense can be scheduled as a committee-only internal presentation instead of an official announced defense."
  }
 }

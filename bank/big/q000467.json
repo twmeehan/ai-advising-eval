@@ -493,9 +493,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:15:51"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the referral to the Graduate Program Coordinator or Director to optional. The question asks about a minimum review period, and the referral is advice nobody asked for. The first point is the direct answer.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The handbook does not specify a minimum review period for technical paper readers.",
+     "Questions the handbook does not cover should go to the ECE Graduate Program Coordinator (or the ECE Graduate Director)."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:15:51",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000467",
@@ -538,7 +553,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS technical paper readers",
@@ -559,5 +574,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the referral to the Graduate Program Coordinator or Director to optional. The question asks about a minimum review period, and the referral is advice nobody asked for. The first point is the direct answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Is there a required minimum number of days I must give the two additional readers to review my approved MS technical paper?"
  }
 }

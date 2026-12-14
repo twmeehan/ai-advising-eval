@@ -133,9 +133,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 3 required because it is the direct 'no' answer. Made point 1 optional: the asker already says the work is on the dissertation topic, and the integral requirement is not the one that fails. Point 2 stays required as the requirement that is not met.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The collaborative CPT project must be integral to the dissertation.",
+     "PhD CPT activities must be incorporated into the dissertation.",
+     "Private advisor review cannot cure the contractual bar on incorporation."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:36:55",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000997",
@@ -174,9 +191,9 @@
   }
  },
  "key_point_roles": [
+  "optional",
   "required",
-  "required",
-  "optional"
+  "required"
  ],
  "label": {
   "category": "CPT project requirement for PhD students",
@@ -195,5 +212,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does private advisor review of a collaborative CPT placement satisfy ECE's project requirement when the contract bars incorporating placement work into the dissertation?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 3 required because it is the direct 'no' answer. Made point 1 optional: the asker already says the work is on the dissertation topic, and the integral requirement is not the one that fails. Point 2 stays required as the requirement that is not met.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

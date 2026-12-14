@@ -2,7 +2,8 @@
  "question": "My PhD dissertation defense is set for Tuesday, April 20, 2027. What's the latest date I can send the full dissertation to my committee and submit the scheduling form, and by when does the defense have to be publicly announced?",
  "answer": "March 30, 2027 is the latest date for both the dissertation and the form. The complete, SGS-formatted dissertation must go to your committee and the ECE Graduate Program Office, and the PhD Dissertation Defense Scheduling Application to the Graduate Program Office, at least three weeks before the defense. The defense must be publicly announced at least one week ahead, so by April 13, 2027.",
  "key_points": [
-  "Complete dissertation to the committee and the ECE Graduate Program Office by March 30, 2027",
+  "Complete dissertation to the committee by March 30, 2027",
+  "The complete dissertation also goes to the ECE Graduate Program Office",
   "Scheduling application to the Graduate Program Office by March 30, 2027",
   "Public announcement by April 13, 2027"
  ],
@@ -147,9 +148,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:51:05"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the committee deadline, which is required, from the extra ECE Graduate Program Office recipient, which was not asked and is now optional. The other dates stay required.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Complete dissertation to the committee and the ECE Graduate Program Office by March 30, 2027",
+     "Scheduling application to the Graduate Program Office by March 30, 2027",
+     "Public announcement by April 13, 2027"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000137",
@@ -208,7 +226,16 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
   "required"
- ]
+ ],
+ "key_check": {
+  "asked": "What is the latest date to send the full dissertation to the committee and submit the scheduling form for an April 20, 2027 defense, and by when must the defense be publicly announced?",
+  "by": "arbiter (after checker)",
+  "why": "Split the committee deadline, which is required, from the extra ECE Graduate Program Office recipient, which was not asked and is now optional. The other dates stay required.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
+ }
 }

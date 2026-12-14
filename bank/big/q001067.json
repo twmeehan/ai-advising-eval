@@ -391,9 +391,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:47:48"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the 9-credit total to optional: it is the working behind the required 'three credits outside the 30' answer, not a direct answer to the question.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The fixed 24 credits leave six credits for general electives.",
+     "The robotics certificate requires all three courses, 9 credits in total.",
+     "Three certificate credits fall outside the 30-credit MS plan.",
+     "None of 332:640, 332:590 or 332:595 is on the Software Engineering restricted elective lists."
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:47:48",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001067",
@@ -439,7 +458,7 @@
  },
  "key_point_roles": [
   "optional",
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -463,5 +482,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the 9-credit total to optional: it is the working behind the required 'three credits outside the 30' answer, not a direct answer to the question.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "How many certificate credits cannot fit within the 30-credit plan, and is any robotics course on the Software Engineering restricted elective lists?"
  }
 }

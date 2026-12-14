@@ -3,7 +3,8 @@
  "answer": "Three ECE graduate faculty members must approve it, including your advisor. For a course-project paper, the 332:530 instructor serves as primary reader and approves it first. Appendix E.2 says the instructor 'must' be the primary reader; Section 3.4 says 'typically'. After that approval, you engage two additional ECE graduate faculty reviewers. The handbook doesn't say how your advisor fits in if they aren't the instructor.",
  "key_points": [
   "Three ECE graduate faculty members must approve the paper, including the student's advisor",
-  "The course instructor serves as primary reader and approves first (Appendix E.2 says 'must'; Section 3.4 says 'typically')",
+  "The course instructor serves as primary reader and approves first",
+  "Appendix E.2 says the instructor 'must' be primary reader; Section 3.4 says 'typically'",
   "Two additional ECE graduate faculty reviewers are engaged after the primary reader approves"
  ],
  "evidence": [
@@ -361,9 +362,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:46:41"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): split point 2: instructor-first order stays required; the handbook citation discrepancy becomes optional because it was not asked",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Three ECE graduate faculty members must approve the paper, including the student's advisor",
+     "The course instructor serves as primary reader and approves first (Appendix E.2 says 'must'; Section 3.4 says 'typically')",
+     "Two additional ECE graduate faculty reviewers are engaged after the primary reader approves"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:46:41",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000253",
@@ -409,6 +427,7 @@
  "key_point_roles": [
   "required",
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -429,5 +448,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Who must approve the technical paper converted from a non-thesis 332:530 course project, and in what order they approve it.",
+  "by": "arbiter (after checker)",
+  "why": "split point 2: instructor-first order stays required; the handbook citation discrepancy becomes optional because it was not asked",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

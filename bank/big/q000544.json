@@ -4,7 +4,8 @@
  "key_points": [
   "The one-year window starts when the student passes the qualifying exam, not when the candidacy form is filed.",
   "The three December members, including the advisor, automatically carry over.",
-  "The fourth member, added after the one-year window, does not automatically carry over and may be kept or changed."
+  "The fourth member, added after the one-year window, does not automatically carry over.",
+  "The fourth member may be kept or changed."
  ],
  "evidence": [
   {
@@ -244,9 +245,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 3: 'does not automatically carry over' stays required; 'may be kept or changed' is optional because it was not asked. Points 1 and 2 are unchanged, and point 1 stays required because it corrects the asker's wrong premise.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The one-year window starts when the student passes the qualifying exam, not when the candidacy form is filed.",
+     "The three December members, including the advisor, automatically carry over.",
+     "The fourth member, added after the one-year window, does not automatically carry over and may be kept or changed."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:44:54",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000544",
@@ -290,7 +308,8 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "PhD dissertation committee formation timeline",
@@ -309,5 +328,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Do all four committee members automatically carry over to the dissertation committee, given a one-year window measured from when the candidacy form was filed?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 3: 'does not automatically carry over' stays required; 'may be kept or changed' is optional because it was not asked. Points 1 and 2 are unchanged, and point 1 stays required because it corrects the asker's wrong premise.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

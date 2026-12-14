@@ -164,9 +164,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:15"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the step that the form goes to the ECE Graduate Director: it describes routing, which was not asked. Required point 4 already states the answer to the filing question (apply only after the Director confirms).",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Pre-completion OPT is the applicable route.",
+     "Pre-completion OPT is limited to part-time work while school is in session and mandatory coursework is unfinished.",
+     "The signed ECE OPT Request Form goes to the ECE Graduate Director for review.",
+     "The student applies through Rutgers Global after the Director confirms the ECE step."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:15",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000801",
@@ -208,7 +227,7 @@
  "key_point_roles": [
   "required",
   "optional",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -228,5 +247,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the step that the form goes to the ECE Graduate Director: it describes routing, which was not asked. Required point 4 already states the answer to the filing question (apply only after the Director confirms).",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Which type of OPT should I apply for given my part-time March offer, and can I file with Rutgers Global while my signed ECE request is still under review?"
  }
 }

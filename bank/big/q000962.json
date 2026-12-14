@@ -167,9 +167,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 3 (Academic Standing Committee reviews for possible dismissal) to optional. The question already names the dismissal review, so the identity of the reviewing body is not what was asked. Point 2 carries the direct verdict.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "A second qualifying exam attempt must occur within one year of the first.",
+     "The retake window does not postpone the end-of-third-year review for insufficient research progress.",
+     "The Academic Standing Committee reviews the student's case for possible dismissal."
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:36:55",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000962",
@@ -214,7 +231,7 @@
  "key_point_roles": [
   "optional",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam retake timing and academic standing review",
@@ -234,5 +251,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 3 (Academic Standing Committee reviews for possible dismissal) to optional. The question already names the dismissal review, so the identity of the reviewing body is not what was asked. Point 2 carries the direct verdict.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Does the time allowed to retake the first qualifying exam postpone the end-of-third-year dismissal review for insufficient research progress until after the second attempt?"
  }
 }

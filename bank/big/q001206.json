@@ -178,9 +178,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the nine-credit prerequisite point to optional. The question itself states the nine Rutgers credits and their grades, so a response that omits the prerequisite check still gives the correct count of three. The prerequisite is not a condition that flips the answer for this asker.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "The three lecture credits are eligible for transfer consideration.",
+     "The separately credited lab is non-transferable.",
+     "Nine Rutgers graduate credits with grades of B or higher satisfy the prerequisite to request transfer."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:46:01",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001206",
@@ -224,7 +241,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS transfer credit eligibility",
@@ -243,5 +260,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the nine-credit prerequisite point to optional. The question itself states the nine Rutgers credits and their grades, so a response that omits the prerequisite check still gives the correct count of three. The prerequisite is not a condition that flips the answer for this asker.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "Of the four credits from the other university (a three-credit lecture and a one-credit separately transcripted lab, both A grades), how many are eligible for transfer consideration, given nine prior Rutgers graduate credits at B or higher?"
  }
 }

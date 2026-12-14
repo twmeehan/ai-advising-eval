@@ -153,9 +153,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 to optional: it gives the working behind the 18-credit figure, which point 3 states as required. The 21-credit requirement and the 3-credit shortfall are still required, so the verdict is complete without it.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The non-thesis option requires at least 21 ECE residency credits",
+     "Only 16:332 graduate courses count toward residency, so 650:505 and the 640/711 courses do not",
+     "The plan has six 332 courses = 18 credits, so it is 3 credits short"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T00:01:12",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000400",
@@ -197,7 +214,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -218,5 +235,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 to optional: it gives the working behind the 18-credit figure, which point 3 states as required. The 21-credit requirement and the 3-credit shortfall are still required, so the verdict is complete without it.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "How many ECE residency credits does the Systems and Controls non-thesis plan total, and is that enough?"
  }
 }

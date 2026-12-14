@@ -220,9 +220,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:50"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the point that the full-time internship is a separate condition: the question already states the internship is full-time, and required point 1 gives the answer (part-time enrollment disqualifies).",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "A part-time MS student fails the full-time enrollment requirement for internship credit.",
+     "The internship being full-time is a separate condition and does not make up for part-time enrollment."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:50",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000805",
@@ -266,7 +281,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS for-credit internship eligibility",
@@ -285,5 +300,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the point that the full-time internship is a separate condition: the question already states the internship is full-time, and required point 1 gives the answer (part-time enrollment disqualifies).",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can I, as a part-time MS student with a 3.6 GPA and no Incompletes, qualify for credit for a 12-week full-time summer internship?"
  }
 }

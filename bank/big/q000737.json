@@ -230,9 +230,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:50"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the second point to optional: the first required point gives the direct yes, and the note that the advisor is not required to supervise is a neighbouring rule that restates the same answer.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "A different Rutgers faculty member who agrees can supervise the internship credits.",
+     "The thesis advisor is the typical supervisor but is not required to supervise the internship credits."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:50",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000737",
@@ -277,7 +292,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS internship credit supervision",
@@ -297,5 +312,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the second point to optional: the first required point gives the direct yes, and the note that the advisor is not required to supervise is a neighbouring rule that restates the same answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can another Rutgers professor supervise the internship Special Problems credits while the thesis advisor continues supervising the thesis?"
  }
 }

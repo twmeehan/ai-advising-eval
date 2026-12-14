@@ -154,9 +154,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Key point 1 (seven-year limit) is already conceded in the question, which refers to 'year seven', so I demoted it to optional. Key points 2 (no certificate exception) and 3 (ASC review triggered) answer the question directly and stay required.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The full-time direct-entry PhD time limit is seven years.",
+     "Pursuing the certificate alongside the PhD does not provide an exception to the time limit.",
+     "Exceeding the limit triggers Academic Standing Committee review."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:36:55",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000930",
@@ -198,7 +215,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -221,5 +238,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Key point 1 (seven-year limit) is already conceded in the question, which refers to 'year seven', so I demoted it to optional. Key points 2 (no certificate exception) and 3 (ASC review triggered) answer the question directly and stay required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Does working on the Socially Cognizant Robotics certificate allow a full-time direct-entry ECE PhD student to go past year seven without Academic Standing Committee review?"
  }
 }

@@ -4,7 +4,8 @@
  "key_points": [
   "The ECE Graduate Office must announce the new defense.",
   "The new defense must be open to the public.",
-  "Every committee member and the ECE Graduate Program Office must receive the revised final draft with all figures and references.",
+  "Every committee member and the ECE Graduate Program Office must receive the revised final draft.",
+  "The revised final draft must include all figures and references.",
   "The draft must reach those recipients at least three weeks before the new defense."
  ],
  "evidence": [
@@ -151,9 +152,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Kept the two direct answers required: a new announcement is needed, and the draft goes to every committee member and the GPO. Split the figures/references detail out of point 3 as optional. Made the public-defense rule and the three-week deadline optional because neither was asked.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The ECE Graduate Office must announce the new defense.",
+     "The new defense must be open to the public.",
+     "Every committee member and the ECE Graduate Program Office must receive the revised final draft with all figures and references.",
+     "The draft must reach those recipients at least three weeks before the new defense."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:36:55",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000969",
@@ -195,9 +215,10 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
-  "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "label": {
   "category": "MS thesis defense retake procedure",
@@ -216,5 +237,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Can the student rely on the original defense announcement and send the revised final draft only to the advisor?",
+  "by": "arbiter (after checker)",
+  "why": "Kept the two direct answers required: a new announcement is needed, and the draft goes to every committee member and the GPO. Split the figures/references detail out of point 3 as optional. Made the public-defense rule and the three-week deadline optional because neither was asked.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

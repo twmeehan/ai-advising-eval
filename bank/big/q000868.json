@@ -167,9 +167,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:31:31"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted 'Registration requires an official GA appointment letter' to optional because the question already presupposes the letter as the condition for registering; the remaining required points give the bar on GA support, the course, and the credit/prefix.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The unresolved IN bars GA support during the grade-resolution semester.",
+     "Registration requires an official GA appointment letter.",
+     "16:332:866 is the full-time GA appointment course.",
+     "Full-time GA registration is 6 credits with the E prefix."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:31:31",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000868",
@@ -211,7 +230,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -232,5 +251,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted 'Registration requires an official GA appointment letter' to optional because the question already presupposes the letter as the condition for registering; the remaining required points give the bar on GA support, the course, and the credit/prefix.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can a student with an unresolved fall Incomplete accept a full-time GA position starting midway through spring, and once the IN is cleared and the official appointment letter is received, what should she register for?"
  }
 }

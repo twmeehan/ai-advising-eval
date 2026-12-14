@@ -289,9 +289,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:50:41"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the third point (both remaining courses must be ECE 332 5xx/6xx) to optional. It states what would work instead, which was not asked, and the 'No' is fully supported by the 9-credit and 12-of-15 points.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "Only the three ECE cores count toward residency, giving 9 credits.",
+     "One robotics course plus the outside statistics course would reach only 12 of the 15 required residency credits.",
+     "Both remaining 3-credit courses must be ECE 332:5xx/6xx courses."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:50:41",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001225",
@@ -336,7 +353,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS residency credit requirement with non-ECE courses",
@@ -358,5 +375,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the third point (both remaining courses must be ECE 332 5xx/6xx) to optional. It states what would work instead, which was not asked, and the 'No' is fully supported by the 9-credit and 12-of-15 points.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "Can the last six MS coursework credits for a Signal and Information Processing thesis student be one robotics ECE course plus an in-person outside statistics graduate elective?"
  }
 }

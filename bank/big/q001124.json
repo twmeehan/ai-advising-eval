@@ -3,7 +3,8 @@
  "answer": "The List A overlap is 332:507, 332:514, 332:530, and 332:543. The List B overlap is 332:544 and Machine Vision. Your restricted elective list prints Machine Vision as 322:561, while the certificate lists it as 332:561. The certificate's four courses must include at least two from List A and at most two from List B.",
  "key_points": [
   "The Computer Engineering restricted electives on certificate List A are 332:507, 332:514, 332:530, and 332:543.",
-  "The ones on certificate List B are 332:544 and Machine Vision (332:561, printed 322:561 in the CompE list).",
+  "The ones on certificate List B are 332:544 and Machine Vision.",
+  "Machine Vision is listed as 332:561 on the certificate but printed as 322:561 in the CompE restricted elective list.",
   "The certificate requires at least two List A courses and at most two List B courses."
  ],
  "evidence": [
@@ -320,9 +321,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:47:48"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the List B point. The overlap courses are the direct answer and stay required. The unasked course-number discrepancy becomes optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The Computer Engineering restricted electives on certificate List A are 332:507, 332:514, 332:530, and 332:543.",
+     "The ones on certificate List B are 332:544 and Machine Vision (332:561, printed 322:561 in the CompE list).",
+     "The certificate requires at least two List A courses and at most two List B courses."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:47:48",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q001124",
@@ -366,6 +384,7 @@
  "key_point_roles": [
   "required",
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -386,5 +405,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Which Computer Engineering restricted electives appear on Cybersecurity certificate List A, which appear on List B, and what List A/List B mix must a four-course certificate set include?",
+  "by": "arbiter (after checker)",
+  "why": "Split the List B point. The overlap courses are the direct answer and stay required. The unasked course-number discrepancy becomes optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

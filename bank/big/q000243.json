@@ -157,9 +157,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:46:41"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted point 2 (Computational Sensing is PhD-only) to optional because it restates point 1 and is not needed for a complete 'No'.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "No, Computational Sensing is not available as an MS specialization",
+     "Only PhD degrees are offered in Computational Sensing (and Networking)",
+     "MS students must choose one of the MS specialization areas listed for the MS program"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:46:41",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000243",
@@ -205,7 +222,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -227,5 +244,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted point 2 (Computational Sensing is PhD-only) to optional because it restates point 1 and is not needed for a complete 'No'.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can I list Computational Sensing as my MS specialization area on the ECE master's application?"
  }
 }

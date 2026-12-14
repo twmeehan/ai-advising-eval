@@ -4,7 +4,8 @@
  "key_points": [
   "The handbook does not specify whether an N-prefix S satisfies the remedial requirement.",
   "N-prefix enrollment carries no credit and uses S/U grades.",
-  "Enrollment in the remedial course requires ECE Graduate Director approval; questions not covered by the handbook may go to the Graduate Program Coordinator or Graduate Director."
+  "Enrollment in the remedial course requires ECE Graduate Director approval.",
+  "Questions not covered by the handbook may go to the Graduate Program Coordinator or Graduate Director."
  ],
  "evidence": [
   {
@@ -263,9 +264,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:47:48"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 3: who to ask about uncovered questions (Coordinator/Director) answers the 'who can confirm' part, so it is now required; the enrollment-approval rule stays optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The handbook does not specify whether an N-prefix S satisfies the remedial requirement.",
+     "N-prefix enrollment carries no credit and uses S/U grades.",
+     "Enrollment in the remedial course requires ECE Graduate Director approval; questions not covered by the handbook may go to the Graduate Program Coordinator or Graduate Director."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:47:48",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q001148",
@@ -311,7 +329,8 @@
  "key_point_roles": [
   "required",
   "optional",
-  "optional"
+  "optional",
+  "required"
  ],
  "label": {
   "category": "Remedial courses and N-prefix enrollment",
@@ -334,5 +353,13 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Would an S grade in the N-prefix 332:252 Programming Methodology I satisfy the Software Engineering MS remedial requirement, and who can confirm this before the student registers?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 3: who to ask about uncovered questions (Coordinator/Director) answers the 'who can confirm' part, so it is now required; the enrollment-approval rule stays optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

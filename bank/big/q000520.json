@@ -259,9 +259,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted key point 2 (Department Chair makes the final decision) to optional: it names who decides instead, which was not asked, and points 1 and 3 answer the question. Required points remain.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Faculty members cannot independently select TAs.",
+     "The Department Chair makes the final TA hiring and assignment decision.",
+     "The student should not register for the TA appointment until an official TA appointment letter is issued."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:29:33",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000520",
@@ -301,7 +318,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -321,5 +338,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted key point 2 (Department Chair makes the final decision) to optional: it names who decides instead, which was not asked, and points 1 and 3 answer the question. Required points remain.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can the professor personally appoint a PhD student as a TA for next term, and can the student register for that appointment before the official TA letter is issued?"
  }
 }

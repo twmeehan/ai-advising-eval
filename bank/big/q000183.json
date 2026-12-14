@@ -148,9 +148,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:57:05"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the registration-course point (16:332:601/602) to optional: the asker asked how many credits count, and '3 credits' is correct without naming the course code. Kept the 6-credit cap with 3 already used as required because it limits the answer for this asker.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "Answer: 3 credits",
+     "Internship credit is registered as 16:332:601/602 Special Problems",
+     "Special Problems credits are capped at 6 for the MS, and 3 are already used"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000183",
@@ -210,7 +227,14 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
- ]
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the registration-course point (16:332:601/602) to optional: the asker asked how many credits count, and '3 credits' is correct without naming the course code. Kept the 6-credit cap with 3 already used as required because it limits the answer for this asker.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "As a non-thesis MS student with 3 Special Problems credits already on record, how many credits of an approved summer internship can still count toward the MS, assuming general elective room?"
+ }
 }

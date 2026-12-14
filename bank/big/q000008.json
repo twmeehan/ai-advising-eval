@@ -392,9 +392,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:04:18"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed point 3 (residency credits must be 16:332:5xx/6xx graduate courses) to optional: it is the rule behind the residency verdict, not a direct answer to either part asked; the direct answers are in points 1 and 2",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "Must obtain ECE Graduate Program Office approval before enrolling in an undergraduate course",
+     "640:411 does not count toward ECE residency credits",
+     "Residency credits must be Rutgers ECE graduate courses (16:332:5xx or 16:332:6xx)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000008",
@@ -465,6 +482,13 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
- ]
+  "optional"
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "changed point 3 (residency credits must be 16:332:5xx/6xx graduate courses) to optional: it is the rule behind the residency verdict, not a direct answer to either part asked; the direct answers are in points 1 and 2",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "Do I need approval before enrolling in undergraduate course 640:411, and would it count toward my ECE residency credits?"
+ }
 }

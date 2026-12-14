@@ -167,9 +167,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:59:04"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 4 to optional: once point 3 establishes the 9-credit full-time total, the no-reduced-load conclusion is a restatement of that point.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The part-time TA registration code is 16:332:878.",
+     "The TA appointment uses the E credit prefix.",
+     "All three credit categories count toward the 9-credit full-time load.",
+     "A reduced credit load approval is unnecessary at 9 credits."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:59:04",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000634",
@@ -213,7 +232,7 @@
   "required",
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Assistantship registration and full-time credit load",
@@ -234,5 +253,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 4 to optional: once point 3 establishes the 9-credit full-time total, the no-reduced-load conclusion is a restatement of that point.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "How should the F-1 student register for the part-time TA appointment, and will the 3 TA, 3 graduate, and 3 remedial credits reach full-time status without a reduced credit load?"
  }
 }

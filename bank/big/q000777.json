@@ -133,9 +133,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:15"
+  },
+  {
+   "event": "key points",
+   "why": "checker: demoted point 2 (block remains until IDP fulfilled) to optional: it restates the 'no' verdict already given by point 1, which says the committee sign-off cannot substitute for IDP approval",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Committee sign-off on a research update cannot substitute for annual IDP approval.",
+     "The registration block can remain until the IDP requirement is fulfilled."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:15",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000777",
@@ -175,7 +190,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD annual IDP requirement and registration block",
@@ -194,5 +209,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "demoted point 2 (block remains until IDP fulfilled) to optional: it restates the 'no' verdict already given by point 1, which says the committee sign-off cannot substitute for IDP approval",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Does the dissertation committee's confirmation that research is on track clear a registration block caused by an unapproved annual IDP?"
  }
 }

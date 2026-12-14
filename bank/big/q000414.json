@@ -2,7 +2,8 @@
  "question": "I'm a non-thesis MS student on a Graduate Assistantship funded by a professor's grant, but I don't have a research project of my own. The reappointment rules say my research advisor has to confirm my research is advancing. How do I meet that, or am I exempt as a non-thesis student?",
  "answer": "The handbook doesn't say. It requires GAs to have a research advisor who confirms their research is advancing and doesn't exempt non-thesis students, but it never explains how a non-thesis GA without a research project satisfies this. Ask the ECE Graduate Director (or the ECE Graduate Program Coordinator).",
  "key_points": [
-  "GA reappointment requires satisfactory progress and a research advisor who confirms the research is advancing, with no stated exemption for non-thesis MS students",
+  "GA reappointment requires a research advisor who confirms the research is advancing, with no stated exemption for non-thesis MS students",
+  "GA reappointment also requires satisfactory progress",
   "The handbook does not explain how a non-thesis GA with no research project meets this condition",
   "Ask the ECE Graduate Director (or the ECE Graduate Program Coordinator)"
  ],
@@ -268,9 +269,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:45:13"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 1: the advisor-confirmation rule with no exemption stays required; the satisfactory-progress requirement, which was not asked, is now optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "GA reappointment requires satisfactory progress and a research advisor who confirms the research is advancing, with no stated exemption for non-thesis MS students",
+     "The handbook does not explain how a non-thesis GA with no research project meets this condition",
+     "Ask the ECE Graduate Director (or the ECE Graduate Program Coordinator)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T00:45:13",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000414",
@@ -308,6 +326,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
   "optional"
  ],
@@ -331,5 +350,13 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "As a non-thesis MS GA with no research project of my own, how do I meet the requirement that my research advisor confirm my research is advancing, or am I exempt as a non-thesis student?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1: the advisor-confirmation rule with no exemption stays required; the satisfactory-progress requirement, which was not asked, is now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

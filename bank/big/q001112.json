@@ -269,9 +269,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:46:01"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the handbook-silence point because the question already states it. Promoted both contacts to required because together they are the reference's direct answer to 'who in ECE can I take that question to'.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The student should not assume a formal part-time course rotation exists.",
+     "The handbook does not specify whether there is a formal part-time course rotation.",
+     "The ECE Graduate Program Coordinator is an appropriate contact.",
+     "The ECE Graduate Director is an appropriate contact."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:46:01",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q001112",
@@ -313,9 +332,9 @@
  },
  "key_point_roles": [
   "required",
-  "required",
   "optional",
-  "optional"
+  "required",
+  "required"
  ],
  "label": {
   "category": "Handbook silence: part-time course rotation",
@@ -335,5 +354,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Can the student assume ECE offers a formal part-time course rotation, and who in ECE should the student ask about it?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the handbook-silence point because the question already states it. Promoted both contacts to required because together they are the reference's direct answer to 'who in ECE can I take that question to'.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

@@ -131,9 +131,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:51:05"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 3 to optional because the math-course eligibility rule is a neighbouring rule the asker did not ask about; the 4-course/12-credit cap and the 'two more' answer stay required.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "Up to four ECE online courses, up to 12 credits, can count toward the MS",
+     "Two more ECE online courses can count",
+     "The online math-department course is not eligible to satisfy MS course requirements"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000131",
@@ -191,6 +208,13 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
- ]
+  "optional"
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 3 to optional because the math-course eligibility rule is a neighbouring rule the asker did not ask about; the 4-course/12-credit cap and the 'two more' answer stay required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "How many more ECE online courses can count toward the MS given two completed ECE online courses and one online math course."
+ }
 }

@@ -265,9 +265,28 @@
    "event": "final",
    "why": "human review",
    "at": "2026-12-13T19:50:23"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 (3.00 meets the MS 3.0 minimum, which is not a TA criterion) to optional, because the asked-about cutoff is answered by point 1 and point 2 only corrects the asker's own premise.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The handbook gives no numerical TA GPA cutoff for regular MS students.",
+     "A 3.00 meets the MS 3.0 minimum, which is an academic-standing rule rather than a TA criterion.",
+     "TA eligibility is described only qualitatively, as requiring outstanding grades (plus full-time status and English proficiency).",
+     "Questions the handbook does not cover can go to the ECE Graduate Program Coordinator or the ECE Graduate Director."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:50:23",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000920",
@@ -313,7 +332,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional",
   "optional"
  ],
@@ -345,5 +364,12 @@
   "decision": "approve",
   "note": "",
   "at": "2026-12-13T19:50:23"
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 (3.00 meets the MS 3.0 minimum, which is not a TA criterion) to optional, because the asked-about cutoff is answered by point 1 and point 2 only corrects the asker's own premise.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Is there a published numerical TA GPA cutoff for regular MS students that the asker can compare a 3.00 against?"
  }
 }

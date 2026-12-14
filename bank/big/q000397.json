@@ -356,9 +356,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 to optional: it restates point 1 (the handbook does not settle the question) and adds only a warning against an unsupported conclusion from the transfer rules. The 'does not state' point already gives the asker a complete answer.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The handbook does not state whether MS thesis research credits count toward the PhD's 24 dissertation credits",
+     "Does not conclude, based on the transfer-of-credit rules, that the credits do or do not count",
+     "Directs the student to the ECE Graduate Program Office / Graduate Director to confirm"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T00:01:12",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000397",
@@ -401,7 +418,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -424,5 +441,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 to optional: it restates point 1 (the handbook does not settle the question) and adds only a warning against an unsupported conclusion from the transfer rules. The 'does not state' point already gives the asker a complete answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Do the 6 MS thesis research credits (16:332:701/702) count toward the 24 dissertation research credits required for the ECE PhD after continuing from the MS?"
  }
 }

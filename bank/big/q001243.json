@@ -174,9 +174,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:48:58"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the GPA composition point and the transferred-core exclusion point to optional: both describe the working behind the 3.75 figure, which is itself the required point. The number and the threshold checks remain required.",
+   "at": "2026-12-14T02:37:59",
+   "before": {
+    "key_points": [
+     "The GPA uses the two Rutgers cores and two restricted electives.",
+     "The transferred core grade is excluded.",
+     "The calculated GPA is 3.75, which meets the threshold.",
+     "The B+ meets the separate mathematics grade requirement."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:48:58",
+ "updated": "2026-12-14T02:37:59",
  "reviews": {
   "solver": {
    "id": "q001243",
@@ -218,8 +237,8 @@
   }
  },
  "key_point_roles": [
-  "required",
-  "required",
+  "optional",
+  "optional",
   "required",
   "required"
  ],
@@ -240,5 +259,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the GPA composition point and the transferred-core exclusion point to optional: both describe the working behind the 3.75 figure, which is itself the required point. The number and the threshold checks remain required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:59",
+  "asked": "What is the qualifying coursework GPA from the specified courses with the transferred core excluded, and does it meet both the GPA and mathematics grade requirements?"
  }
 }

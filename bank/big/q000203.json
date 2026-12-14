@@ -139,9 +139,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T21:23:55"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed point 2 from required to optional: 'Networking is offered only as a PhD specialization' restates point 1 (not available for MS), so it is a second statement of the same answer.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "Networking is not available as an MS specialization",
+     "Networking is offered only as a PhD specialization",
+     "MS applicants must specify at least one of the MS specialization areas instead"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000203",
@@ -204,7 +221,14 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
- ]
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "changed point 2 from required to optional: 'Networking is offered only as a PhD specialization' restates point 1 (not available for MS), so it is a second statement of the same answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "Can a student applying to the ECE master's program list Networking as their MS specialization area?"
+ }
 }

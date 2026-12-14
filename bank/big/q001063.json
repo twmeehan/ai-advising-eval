@@ -368,9 +368,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:48:57"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the 30-credit degree rule to optional, because it is a neighbouring rule rather than the answer to whether the RCL approval or paperwork satisfies the core requirement; the first point already gives the direct 'no'.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Neither the RCL approval nor on-time paperwork satisfies the outstanding core course requirement.",
+     "The non-thesis MS requires 30 coursework credits, including the specialization's required core courses."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:48:57",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001063",
@@ -418,7 +433,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Non-thesis MS requirements vs reduced course load",
@@ -439,5 +454,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the 30-credit degree rule to optional, because it is a neighbouring rule rather than the answer to whether the RCL approval or paperwork satisfies the core requirement; the first point already gives the direct 'no'.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Does the Rutgers Global-approved reduced course load, or the on-time graduation paperwork, count as satisfying the outstanding core course requirement for the non-thesis ECE MS?"
  }
 }

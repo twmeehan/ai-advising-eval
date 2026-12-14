@@ -237,9 +237,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:59:04"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 to optional: naming 701/702 says which courses to take, which was not asked, since the asker wanted a count. Kept point 3 required because the 601/602 credits not counting is the condition that changes the answer.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The student needs six more dissertation research credits.",
+     "The 24-credit minimum is fulfilled through 16:332:701 and 16:332:702.",
+     "16:332:601 and 16:332:602 credits do not count toward the dissertation research minimum."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:59:04",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000626",
@@ -281,7 +298,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -302,5 +319,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 to optional: naming 701/702 says which courses to take, which was not asked, since the asker wanted a count. Kept point 3 required because the 601/602 credits not counting is the condition that changes the answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "How many more dissertation research credits does the student need, given that the earlier six-credit project became part of the dissertation?"
  }
 }

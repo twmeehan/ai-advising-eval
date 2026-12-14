@@ -234,9 +234,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:27:28"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the second point from required to optional. The 30-credit answer is the number asked for. The 72-credit total is the working behind that number, and the number is already a required point, so omitting the working does not make the answer wrong or incomplete.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "30 research credits",
+     "PhD requires a minimum of 72 total credits"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000032",
@@ -294,6 +309,13 @@
  },
  "key_point_roles": [
   "required",
-  "required"
- ]
+  "optional"
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the second point from required to optional. The 30-credit answer is the number asked for. The 72-credit total is the working behind that number, and the number is already a required point, so omitting the working does not make the answer wrong or incomplete.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "The minimum number of dissertation research credits (701/702) needed to meet the PhD credit requirement, given 42 completed graduate credits and no research credits yet."
+ }
 }

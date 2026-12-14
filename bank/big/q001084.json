@@ -204,9 +204,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the residency point (The remedial course does not count toward ECE residency) to optional: residency credit was not asked; the question asks only how to handle the missing course. The remaining points answer the count and the handling (completing 332:252 with Graduate Director approval).",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The cross-listed Topics course leaves two Software Engineering core courses to complete despite carrying no transfer credit.",
+     "The student must complete 332:252 Programming Methodology I.",
+     "Enrollment in the remedial course requires the Graduate Director’s approval.",
+     "The remedial course does not count toward ECE residency."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:41:19",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001084",
@@ -249,7 +268,7 @@
   "required",
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "BS/MS Software Engineering core and remedial courses",
@@ -269,5 +288,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the residency point (The remedial course does not count toward ECE residency) to optional: residency credit was not asked; the question asks only how to handle the missing course. The remaining points answer the count and the handling (completing 332:252 with Graduate Director approval).",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "How many more Software Engineering core courses to put on the BS/MS student's checklist given that the cross-listed 14:332:493 Topics course does not transfer, and how to handle the missing Programming Methodology I."
  }
 }

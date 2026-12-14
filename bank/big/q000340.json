@@ -2,7 +2,8 @@
  "question": "I'm a non-thesis MS student doing a for-credit summer internship that ends on August 15. What's the latest date I can submit my internship report, and who do I submit it to?",
  "answer": "The latest date is August 29, because the report is due within two weeks of completing the internship. Submit it to the faculty member supervising your internship credits.",
  "key_points": [
-  "Due by August 29 (within two weeks of completing the internship)",
+  "Due by August 29",
+  "The report is due within two weeks of completing the internship",
   "Submitted to the faculty member supervising the internship credits"
  ],
  "evidence": [
@@ -198,9 +199,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T23:23:33"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the date (required) from the two-week rule behind it, which is now optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Due by August 29 (within two weeks of completing the internship)",
+     "Submitted to the faculty member supervising the internship credits"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T23:23:33",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000340",
@@ -239,6 +255,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -257,5 +274,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "What is the latest date to submit the internship report for a for-credit internship ending August 15, and who receives it?",
+  "by": "arbiter (after checker)",
+  "why": "Split the date (required) from the two-week rule behind it, which is now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

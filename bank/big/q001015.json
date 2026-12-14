@@ -239,9 +239,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:40:16"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the third point to optional: the question already states that the student will formally enroll and meet the attendance requirement, so the restatement adds nothing asked.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Part-time students are subject to the same degree requirements as full-time students.",
+     "PhD students must complete four semesters of 16:332:699, and the handbook imposes no consecutiveness requirement on them.",
+     "Each counted semester requires formal enrollment and the minimum attendance required on the Canvas site."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:40:16",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001015",
@@ -282,7 +299,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD colloquium requirement (16:332:699)",
@@ -301,5 +318,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the third point to optional: the question already states that the student will formally enroll and meet the attendance requirement, so the restatement adds nothing asked.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Will four non-consecutive semesters of formal enrollment and required attendance in 16:332:699 satisfy the PhD colloquium requirement for a part-time ECE PhD student?"
  }
 }

@@ -147,9 +147,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:57:45"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted '332:584 appears only on the PhD qualifying-exam list' to optional because the direct answer (332:591 is on both) already implies that 332:584 is not on both. Kept the 332:591 point as required.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "332:591 Opto-Electronics I is a listed restricted elective for both the EDCS MS and the EDCS PhD qualifying exam.",
+     "332:584 Semiconductor Devices II is listed as a restricted elective only for the EDCS PhD qualifying exam."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:57:45",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000819",
@@ -189,7 +204,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "EDCS restricted electives: MS vs PhD qualifying exam lists",
@@ -208,5 +223,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted '332:584 appears only on the PhD qualifying-exam list' to optional because the direct answer (332:591 is on both) already implies that 332:584 is not on both. Kept the 332:591 point as required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Of 332:584 Semiconductor Devices II and 332:591 Opto-Electronics I, which is listed as a restricted elective on both the EDCS MS and EDCS PhD qualifying-exam checklists?"
  }
 }

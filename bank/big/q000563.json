@@ -316,9 +316,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed point 3 to optional: the question already concedes a separate qualifying-exam math slot ('the qualifying-exam math slot', 'PhD math slot'), so restating it is a fact the question already states; points 1, 2 and 4 answer the asked parts",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "750:501 is an MS restricted elective.",
+     "750:501 is a PhD qualifying-exam restricted elective.",
+     "The PhD qualifying exam requires a separate restricted mathematics elective.",
+     "642:550 with a B+ satisfies the PhD qualifying-exam mathematics elective requirement."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:44:54",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000563",
@@ -361,7 +380,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -383,5 +402,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "changed point 3 to optional: the question already concedes a separate qualifying-exam math slot ('the qualifying-exam math slot', 'PhD math slot'), so restating it is a fact the question already states; points 1, 2 and 4 answer the asked parts",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Where does Quantum Mechanics I (750:501) belong on the MS and PhD Electronic Devices, Circuits and Systems checklists, and can 642:550 fill the PhD math slot with a B+?"
  }
 }

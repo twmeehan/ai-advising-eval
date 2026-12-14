@@ -152,9 +152,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:57:45"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted 'The certificate requires 12 credits' to optional because it is the working behind the required '3 credits short' number. Kept 'N-prefix course earns zero credits even with an S' as required because it is the condition that stops the S course from reducing the shortfall.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The student still needs 3 certificate credits.",
+     "The Machine Learning certificate requires 12 credits.",
+     "The N-prefix course earns zero credits even with an S."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:57:45",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000816",
@@ -197,7 +214,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -219,5 +236,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted 'The certificate requires 12 credits' to optional because it is the working behind the required '3 credits short' number. Kept 'N-prefix course earns zero credits even with an S' as required because it is the condition that stops the S course from reducing the shortfall.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "How many more certificate credits does the student still need, given nine credits from three listed courses (two from List A, one from List B) and an S in an N-prefix List B course?"
  }
 }

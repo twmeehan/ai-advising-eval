@@ -286,9 +286,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the 12-credit external transfer limit to optional: the asker has zero transferred credits, so the cap does not flip the yes answer to the question asked. The submission eligibility and both decision-maker points stay required.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The course can be submitted for transfer consideration under the MS external-transfer policy.",
+     "It counts toward the 12-credit external transfer limit for MS students.",
+     "The ECE Graduate Program Office handles initial approval.",
+     "The School of Graduate Studies makes the final approval decision."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:36:55",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000916",
@@ -329,7 +348,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -350,5 +369,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the 12-credit external transfer limit to optional: the asker has zero transferred credits, so the cap does not flip the yes answer to the question asked. The submission eligibility and both decision-maker points stay required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can a three-credit graduate ECE course taken at another university be submitted for transfer into my MS program, and who makes the final decision?"
  }
 }

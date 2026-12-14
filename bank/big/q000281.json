@@ -133,9 +133,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:53:36"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the 24-credit minimum from required to optional. The answer of 27 follows from 72 minus 45 regardless of the 24-credit floor, so the floor only checks the result and does not change the answer. The 72-credit total is working behind the number and was already optional.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Answer: 27 research credits",
+     "PhD requires a minimum of 72 total credits",
+     "At least 24 credits must be dissertation research (701/702)"
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:53:36",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000281",
@@ -176,7 +193,7 @@
  "key_point_roles": [
   "required",
   "optional",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD degree credit requirements",
@@ -195,5 +212,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the 24-credit minimum from required to optional. The answer of 27 follows from 72 minus 45 regardless of the 24-credit floor, so the floor only checks the result and does not change the answer. The 72-credit total is working behind the number and was already optional.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "With 45 graduate coursework credits, what is the minimum number of 16:332:701/702 dissertation research credits needed to reach the PhD degree credit total?"
  }
 }

@@ -147,9 +147,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:53:35"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the 701/702 thesis-research point from required to optional: it is only the working behind the 9-credit answer, and the question already frames the 24 coursework credits as separate from thesis credits. The 3-course/9-credit answer and the 15 ECE residency credit condition remain required.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "At most 3 outside courses (9 credits)",
+     "Thesis option requires at least 15 ECE residency credits (16:332:5xx/6xx)",
+     "The 6 credits of 701/702 thesis research do not count toward residency"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:53:35",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000271",
@@ -190,7 +207,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS thesis option ECE residency credits",
@@ -209,5 +226,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the 701/702 thesis-research point from required to optional: it is only the working behind the 9-credit answer, and the question already frames the 24 coursework credits as separate from thesis credits. The 3-course/9-credit answer and the 15 ECE residency credit condition remain required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "On the MS thesis track with 24 coursework credits in 3-credit courses, how many courses can come from outside the ECE department?"
  }
 }

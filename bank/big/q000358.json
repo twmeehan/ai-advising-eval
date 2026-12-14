@@ -3,7 +3,8 @@
  "answer": "You should still apply: applicants with record inconsistencies from severe hardship or forced displacement are encouraged to apply. Detail the situation in your personal statement and provide evidence, ideally through your letters of recommendation, of your capacity to excel in the PhD program. The handbook uses 'personal statement' here, although the required PhD document is listed as a statement of purpose.",
  "key_points": [
   "Applicants with record inconsistencies due to extenuating circumstances such as forced displacement are encouraged to apply",
-  "Explain the situation in the personal statement (the handbook's term here; the PhD application lists a statement of purpose)",
+  "Explain the situation in the personal statement",
+  "'Personal statement' is the handbook's term here; the PhD application lists a statement of purpose",
   "Provide evidence of capacity to excel, ideally through the recommendation letters"
  ],
  "evidence": [
@@ -207,9 +208,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): split point 2 so 'where to explain' stays required and the unasked terminology note becomes optional",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Applicants with record inconsistencies due to extenuating circumstances such as forced displacement are encouraged to apply",
+     "Explain the situation in the personal statement (the handbook's term here; the PhD application lists a statement of purpose)",
+     "Provide evidence of capacity to excel, ideally through the recommendation letters"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T00:01:12",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000358",
@@ -250,6 +268,7 @@
  "key_point_roles": [
   "required",
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -268,5 +287,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Should the student still apply to the PhD after grade drops caused by forced displacement, and if so, where should the situation be explained and what evidence should be provided?",
+  "by": "arbiter (after checker)",
+  "why": "split point 2 so 'where to explain' stays required and the unasked terminology note becomes optional",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

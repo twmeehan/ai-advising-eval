@@ -156,9 +156,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T22:46:41"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted point 2 (listing the other SIP 642 options) to optional: it was not asked, and 'No' is a complete answer without it.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "No, 642:527 does not count as an SIP math elective",
+     "The SIP list's 642 options are only 642:550 and 642:581"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:46:41",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000240",
@@ -201,7 +216,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD qualifying exam math elective lists by specialization",
@@ -224,5 +239,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted point 2 (listing the other SIP 642 options) to optional: it was not asked, and 'No' is a complete answer without it.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can 642:527 Methods of Applied Mathematics I be used as the math elective for the SIP qualifying exam?"
  }
 }

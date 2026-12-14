@@ -314,9 +314,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 (the GA reappointment criteria) to optional. Point 1 gives the direct answer that the reviews do not apply to GAs. The reappointment criteria are extra detail about what the handbook does say for GAs.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The first-semester and annual end-of-spring reviews are specified only for TAs and Fellows, not GAs.",
+     "For GAs the handbook gives only reappointment criteria and no assistantship-specific review schedule."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:29:33",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000531",
@@ -355,7 +370,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Assistantship reviews and reappointment",
@@ -375,5 +390,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 (the GA reappointment criteria) to optional. Point 1 gives the direct answer that the reviews do not apply to GAs. The reappointment criteria are extra detail about what the handbook does say for GAs.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Does the ECE handbook specify the same first-semester and annual end-of-spring assistantship reviews for a GA as it does for TAs, and if not, what does it say for GAs?"
  }
 }

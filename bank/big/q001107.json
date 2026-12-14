@@ -116,9 +116,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:41:19"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Demoted the written-form point because the asker asked about grounds, not form. The grounds point stays required: stating that the grounds are an unfair process directly answers the question, and any claim that score disagreement suffices would contradict it.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The grounds for appeal to the SGS Dean are perceived unfairness in the program's decision-making process.",
+     "The appeal must be in writing."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:41:19",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q001107",
@@ -157,7 +172,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Grade appeals to the SGS Dean",
@@ -175,5 +190,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Is disagreement with the instructor's exam score enough to support an appeal to the SGS Dean, and what grounds would the student need to state?",
+  "by": "arbiter (after checker)",
+  "why": "Demoted the written-form point because the asker asked about grounds, not form. The grounds point stays required: stating that the grounds are an unfair process directly answers the question, and any claim that score disagreement suffices would contradict it.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

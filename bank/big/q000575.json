@@ -269,9 +269,28 @@
    "event": "final",
    "why": "human review",
    "at": "2026-12-13T18:27:39"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the 'only one of 198:512 and 332:573 can receive credit' point to optional, since the required zero-credit point already states that 332:573 adds nothing while 198:512 is counted. Kept the 332:566 three-credit point as required. The residency minimum stays optional.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "332:573 adds zero residency credits while 198:512 is counted.",
+     "Only one of 198:512 and 332:573 can receive credit.",
+     "332:566 adds three ECE residency credits.",
+     "The thesis residency minimum is 15 credits."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:27:39",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000575",
@@ -312,7 +331,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "optional"
  ],
@@ -340,5 +359,12 @@
   "decision": "approve",
   "note": "",
   "at": "2026-12-13T18:27:39"
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the 'only one of 198:512 and 332:573 can receive credit' point to optional, since the required zero-credit point already states that 332:573 adds nothing while 198:512 is counted. Kept the 332:566 three-credit point as required. The residency minimum stays optional.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Would taking 332:573 fill a three-credit residency gap in the Software Engineering thesis track when 198:512 is already credited, or would taking 332:566 fill it?"
  }
 }

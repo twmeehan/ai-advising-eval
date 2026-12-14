@@ -293,9 +293,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:39:34"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the form point to optional: the asker wants the enrollment status, not the form used to apply, and the status point already answers that. Other points unchanged; the October month and the reader-approval condition both limit the answer.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The student can apply for Matriculation Continued.",
+     "The application uses the Matriculation Continued Application form.",
+     "October is the earliest next degree month.",
+     "The final reader’s approval must be secured before the October paperwork deadline."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:39:34",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000987",
@@ -337,7 +356,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -360,5 +379,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the form point to optional: the asker wants the enrollment status, not the form used to apply, and the status point already answers that. Other points unchanged; the October month and the reader-approval condition both limit the answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "What enrollment status can a non-thesis MS student with all coursework done and two of three paper approvals apply for while waiting for the third reader, and what is the earliest degree month they can aim for if the last approval arrives in time?"
  }
 }

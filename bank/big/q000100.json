@@ -2,7 +2,8 @@
  "question": "In my Rutgers ECE MS in Cybersecurity, 332:530 Intro to Deep Learning was one of my restricted electives. Now I'm a PhD student, still in Cybersecurity. On the PhD qualifying-exam course list for Cybersecurity, is 332:530 a core course or an elective?",
  "answer": "It is a Core course. The Cybersecurity PhD qualifying-exam list (Appendix C.9) includes 332:530 Introduction to Deep Learning among its Core courses, even though the MS Cybersecurity list (Appendix B.8) has it only as a Restricted Elective.",
  "key_points": [
-  "332:530 is a Core course on the Cybersecurity PhD qualifying-exam list, unlike its Restricted Elective status on the MS list"
+  "332:530 is a Core course on the Cybersecurity PhD qualifying-exam list",
+  "On the MS Cybersecurity list, 332:530 is only a Restricted Elective"
  ],
  "evidence": [
   {
@@ -352,9 +353,22 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:39:44"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split the direct answer (Core on the PhD list) from the MS Restricted Elective contrast. The question already states the MS status, so that part is optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "332:530 is a Core course on the Cybersecurity PhD qualifying-exam list, unlike its Restricted Elective status on the MS list"
+    ],
+    "key_point_roles": [
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000100",
@@ -415,6 +429,15 @@
   "for_reviewer": ""
  },
  "key_point_roles": [
-  "required"
- ]
+  "required",
+  "optional"
+ ],
+ "key_check": {
+  "asked": "On the Cybersecurity PhD qualifying-exam course list, is 332:530 Intro to Deep Learning a core course or an elective?",
+  "by": "arbiter (after checker)",
+  "why": "Split the direct answer (Core on the PhD list) from the MS Restricted Elective contrast. The question already states the MS status, so that part is optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
+ }
 }

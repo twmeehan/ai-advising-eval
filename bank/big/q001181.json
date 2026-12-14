@@ -2,7 +2,8 @@
  "question": "My PhD student passed her dissertation defense in September, but she still needs to complete the final dissertation submission in the fall and will miss October conferral. She thinks the successful defense ended her research registration obligation. What is the minimum research registration for her fall semester, and which conferral can she target next if she completes the final dissertation submission by the paperwork deadline for the January degree date?",
  "answer": "She must register for at least one research credit in the fall. Post-qualifying PhD students must register for a minimum of one research credit each semester until degree completion, and passing the defense does not complete the degree. January is the next degree date after October, provided she meets the January paperwork deadlines.",
  "key_points": [
-  "She must register for at least one research credit in the fall because her degree is not yet complete.",
+  "She must register for at least one research credit in the fall.",
+  "This is because her degree is not yet complete.",
   "January is the next conferral date after October, contingent on meeting the January paperwork deadlines."
  ],
  "evidence": [
@@ -240,9 +241,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:48:58"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 1: the minimum-registration answer stays required; the reason clause was not asked and is now optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "She must register for at least one research credit in the fall because her degree is not yet complete.",
+     "January is the next conferral date after October, contingent on meeting the January paperwork deadlines."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:48:58",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q001181",
@@ -283,6 +299,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -303,5 +320,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "What is the minimum research registration required for my PhD student's fall semester after passing her September defense, and which conferral can she target next if she meets the January paperwork deadline?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1: the minimum-registration answer stays required; the reason clause was not asked and is now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

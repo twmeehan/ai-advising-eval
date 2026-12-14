@@ -236,9 +236,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:40:16"
+  },
+  {
+   "event": "key points",
+   "why": "checker: changed the copies point (ECE Graduate Director, other members, student) from required to optional; it goes beyond the 'to whom' asked, which is the recipient (Dean), and omitting copies is not materially incomplete.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The defense passes because the advisor approves and all but one member approve.",
+     "The dissenter must write a letter outlining the reasons for disapproval, sent to the Dean of the School of Graduate Studies.",
+     "Copies go to the ECE Graduate Director, the other committee members, and the student."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:40:16",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001031",
@@ -278,7 +295,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD dissertation defense approval and dissenting letter",
@@ -296,5 +313,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "changed the copies point (ECE Graduate Director, other members, student) from required to optional; it goes beyond the 'to whom' asked, which is the recipient (Dean), and omitting copies is not materially incomplete.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Does the defense pass with four of five committee members approving (including the advisor), and what letter must the dissenter send and to whom?"
  }
 }

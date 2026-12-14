@@ -136,9 +136,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:15:51"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the three-member notice-content point to optional: it is a rule about what the notice must contain, not the deadline or fourth-member timing asked, and the asker already states three members.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The notification deadline is October 27, 2027.",
+     "The notice to the ECE Graduate Program must identify at least three initial members.",
+     "A fourth member may be added after the initial notification deadline and before the proposal defense."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:15:51",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000458",
@@ -179,7 +196,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -201,5 +218,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the three-member notice-content point to optional: it is a rule about what the notice must contain, not the deadline or fourth-member timing asked, and the asker already states three members.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "What is the latest date to notify the ECE Graduate Program about the first three committee members, and can a fourth member be added after that date?"
  }
 }

@@ -128,9 +128,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:51:05"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 3 to optional because it names who approves the form, which was not asked; the two required steps are what the asker needs to do before registering.",
+   "at": "2026-12-14T02:37:56",
+   "before": {
+    "key_points": [
+     "Arrange supervision with a Rutgers faculty member first",
+     "Submit a completed Special Problems Application form before registering",
+     "The form goes to the ECE Graduate Program Office for approval"
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:37:56",
  "reviews": {
   "solver": {
    "id": "q000130",
@@ -185,6 +202,13 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
- ]
+  "optional"
+ ],
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 3 to optional because it names who approves the form, which was not asked; the two required steps are what the asker needs to do before registering.",
+  "changed": true,
+  "at": "2026-12-14T02:37:56",
+  "asked": "What the student must do before registering for an independent 332:601 Special Problems course not tied to an internship."
+ }
 }

@@ -151,9 +151,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the 3.7 GPA point from required to optional. The GPA is a fact the question states and does not change whether the three-low-grade rule triggers review. The one-C/C+ degree-credit rule is a neighbouring rule and was already optional.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Three grades of C+ or below require committee review for possible dismissal.",
+     "Only one C or C+ may count toward the PhD degree.",
+     "Excluding two courses from the degree plan does not prevent the review.",
+     "A 3.7 GPA does not prevent review under the low-grade rule."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:44:54",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000588",
@@ -195,7 +214,7 @@
   "required",
   "optional",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Academic Standing Committee review for low grades (PhD)",
@@ -214,5 +233,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the 3.7 GPA point from required to optional. The GPA is a fact the question states and does not change whether the three-low-grade rule triggers review. The one-C/C+ degree-credit rule is a neighbouring rule and was already optional.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Does excluding two of the three low-grade courses from the degree plan, with a 3.7 GPA, keep the record from Academic Standing Committee review for possible dismissal?"
  }
 }

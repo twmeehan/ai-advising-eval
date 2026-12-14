@@ -402,9 +402,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T23:49:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Upgraded the restricted-elective and general-elective points to required because together they name the course set the question asks for.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The minimum is one general elective slot.",
+     "None of the three fixed cores (332:580, 332:581, 332:583) is on the Cybersecurity certificate lists.",
+     "The restricted elective overlaps are 332:558 and 332:565 (List A) and 332:557 (List B).",
+     "The single general elective can be any other List A or List B certificate course, since List B would then total at most two."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "optional",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T23:49:55",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q001238",
@@ -450,8 +469,8 @@
  "key_point_roles": [
   "required",
   "optional",
-  "optional",
-  "optional"
+  "required",
+  "required"
  ],
  "label": {
   "category": "Cybersecurity certificate overlap with EDCS thesis MS coursework",
@@ -472,5 +491,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "What is the fewest general elective slots the Cybersecurity certificate would take if all three restricted elective picks can change, and which set of courses achieves that?",
+  "by": "arbiter (after checker)",
+  "why": "Upgraded the restricted-elective and general-elective points to required because together they name the course set the question asks for.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

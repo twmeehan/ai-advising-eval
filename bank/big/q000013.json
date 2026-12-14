@@ -3,7 +3,8 @@
  "answer": "You need a screenshot from your Degree Navigator showing the credits as \"unused,\" submitted with your transfer request. There is a time limit: save a copy of your Degree Navigator page within three semesters after graduating from the BS program, or the record may be deleted.",
  "key_points": [
   "Provide a Degree Navigator screenshot showing the credits as unused",
-  "Save the Degree Navigator page within three semesters after BS graduation, or the record may be deleted"
+  "There is a time limit: save the Degree Navigator page within three semesters after BS graduation",
+  "Otherwise the Degree Navigator record may be deleted"
  ],
  "evidence": [
   {
@@ -226,9 +227,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:18:27"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 2: the three-semester time limit (asked) stays required; the deletion consequence (not asked) is now optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Provide a Degree Navigator screenshot showing the credits as unused",
+     "Save the Degree Navigator page within three semesters after BS graduation, or the record may be deleted"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000013",
@@ -288,6 +304,15 @@
  },
  "key_point_roles": [
   "required",
-  "required"
- ]
+  "required",
+  "optional"
+ ],
+ "key_check": {
+  "asked": "What proof is needed that a graduate course's credits are unused so they can transfer to the MS, and whether there is a time limit for obtaining that proof.",
+  "by": "arbiter (after checker)",
+  "why": "Split point 2: the three-semester time limit (asked) stays required; the deletion consequence (not asked) is now optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
+ }
 }

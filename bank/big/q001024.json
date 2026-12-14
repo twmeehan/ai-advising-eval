@@ -2,7 +2,8 @@
  "question": "I’m planning my three restricted electives for the Computer Engineering thesis MS. I might pursue a Networking PhD later and want to prioritize courses that appear on both lists. What’s the largest number of Networking qualifying-exam core courses these three electives could line up with? I’m checking the course lists before deciding what to take.",
  "answer": "Three. With only three restricted electives, at most three can line up with the Networking core courses, and enough overlap exists to reach that. Four CE restricted electives are also Networking cores: 332:530, 332:543, 332:544 and 332:568. Any three of them give the maximum.",
  "key_points": [
-  "The maximum is three, capped by taking only three restricted electives.",
+  "The maximum is three.",
+  "The maximum is capped by taking only three restricted electives.",
   "Three is achievable because 332:530, 332:543, 332:544 and 332:568 are on both lists; any three work."
  ],
  "evidence": [
@@ -332,9 +333,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:40:16"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): kept the number required; the working behind it (the cap and the specific overlapping courses) is now optional",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The maximum is three, capped by taking only three restricted electives.",
+     "Three is achievable because 332:530, 332:543, 332:544 and 332:568 are on both lists; any three work."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:40:16",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q001024",
@@ -375,7 +391,8 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional",
+  "optional"
  ],
  "label": {
   "category": "CE thesis MS restricted electives vs Networking PhD qualifying exam cores",
@@ -395,5 +412,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "What is the largest number of Networking qualifying-exam core courses that three CE restricted electives could match?",
+  "by": "arbiter (after checker)",
+  "why": "kept the number required; the working behind it (the cap and the specific overlapping courses) is now optional",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

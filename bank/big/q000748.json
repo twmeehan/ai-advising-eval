@@ -318,9 +318,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:50"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the ECE Graduate Program Office approval-before-start point to optional. The question asks for processing times and the final approving office, not who approves the internship or what happens next.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Training processing generally takes 10–15 working days.",
+     "The for-credit internship approval process needs about 3 weeks.",
+     "The ECE Graduate Program Office must approve the for-credit internship before it starts.",
+     "Rutgers Global gives final CPT approval."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:50",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000748",
@@ -367,7 +386,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -391,5 +410,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the ECE Graduate Program Office approval-before-start point to optional. The question asks for processing times and the final approving office, not who approves the internship or what happens next.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "What processing times should the student plan for a summer for-credit CPT (2-credit Special Problems internship), and which office gives final CPT approval?"
  }
 }

@@ -305,9 +305,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:40:16"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the contact referral to optional as advice nobody asked for; kept the one-week timing required because with ten days left the deadline limits what this asker must do.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The handbook specifies no required public announcement channel.",
+     "The public announcement must occur at least one week before the defense.",
+     "The ECE Graduate Program Coordinator (ECEGradProgram@soe.rutgers.edu) or the ECE Graduate Director is the contact for the unspecified channel."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:40:16",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q001001",
@@ -352,7 +369,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "PhD dissertation defense announcement",
@@ -374,5 +391,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the contact referral to optional as advice nobody asked for; kept the one-week timing required because with ten days left the deadline limits what this asker must do.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Does the program specify where the public announcement of the defense must appear, given that the committee and lab were informed and the defense is ten days away?"
  }
 }

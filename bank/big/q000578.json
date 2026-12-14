@@ -152,9 +152,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:44:54"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the GPA-below-3.5 probation point to optional because the question already states the 3.42 GPA and the probation. Good academic standing stays required as the direct basis for the answer.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Good academic standing is required for OPT.",
+     "A PhD GPA below 3.5 triggers academic probation.",
+     "Having no Incompletes satisfies only the separate Incomplete-grade condition."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:44:54",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000578",
@@ -197,7 +214,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "optional"
  ],
  "label": {
@@ -218,5 +235,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the GPA-below-3.5 probation point to optional because the question already states the 3.42 GPA and the probation. Good academic standing stays required as the direct basis for the answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Am I eligible for pre-completion OPT while on academic probation, with a 3.42 GPA, a part-time research-related offer next spring, required courses still in progress, and no Incompletes?"
  }
 }

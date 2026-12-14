@@ -4,7 +4,8 @@
  "key_points": [
   "An outstanding IN makes the student ineligible for fellowship support during the resolution window.",
   "The IN must be resolved within one semester following the original semester.",
-  "If the window is missed, the student must request conversion to PIN through the ECE Graduate Program Office."
+  "If the window is missed, the student must request conversion to PIN.",
+  "The PIN conversion request goes through the ECE Graduate Program Office."
  ],
  "evidence": [
   {
@@ -147,9 +148,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:36:55"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 3. The PIN request stays required because it answers 'what do I have to request'. The office to send it to is now optional because the asker did not ask where.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "An outstanding IN makes the student ineligible for fellowship support during the resolution window.",
+     "The IN must be resolved within one semester following the original semester.",
+     "If the window is missed, the student must request conversion to PIN through the ECE Graduate Program Office."
+    ],
+    "key_point_roles": [
+     "required",
+     "optional",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:36:55",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000940",
@@ -190,7 +208,8 @@
  "key_point_roles": [
   "required",
   "optional",
-  "required"
+  "required",
+  "optional"
  ],
  "label": {
   "category": "Incomplete grades and fellowship eligibility",
@@ -208,5 +227,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does an outstanding IN during the resolution window keep an ECE fellowship student eligible for fellowship support, and what must the student request if the window is missed?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 3. The PIN request stays required because it answers 'what do I have to request'. The office to send it to is now optional because the asker did not ask where.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

@@ -198,9 +198,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:54:21"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made the probation consequence required because the question directly asks whether waiting triggers probation; the referral stays optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "The handbook does not specify whether a medical Reduced Credit Load changes the qualifying deadline.",
+     "The standard first-attempt deadline is the end of the third year.",
+     "Missing the standard deadline triggers academic probation.",
+     "The ECE Graduate Director is an appropriate contact for the unresolved academic deadline question."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:54:21",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000753",
@@ -244,7 +263,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "optional",
+  "required",
   "optional"
  ],
  "label": {
@@ -269,5 +288,13 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Does medical Reduced Credit Load approval move the first-attempt qualifying deadline, or would waiting until next semester trigger academic probation under the normal timeline?",
+  "by": "arbiter (after checker)",
+  "why": "Made the probation consequence required because the question directly asks whether waiting triggers probation; the referral stays optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

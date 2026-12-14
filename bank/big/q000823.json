@@ -247,9 +247,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:58:39"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted 'new ML substitution approval is needed from the GPO' to optional because the question asks what the exam application must show, not who approves or what happens next. Demoted 'secured before enrolling' to optional because timing was not asked. Kept the letter-does-not-authorize point and the exam-application-content point as required.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The Systems and Controls approval letter does not by itself authorize the substitution for Machine Learning.",
+     "A new Machine Learning substitution approval is needed from the ECE Graduate Program Office.",
+     "That approval should be secured before enrolling in the course.",
+     "The exam application must indicate Machine Learning and outline how its coursework prerequisites were met."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:58:39",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000823",
@@ -294,8 +313,8 @@
  },
  "key_point_roles": [
   "required",
-  "required",
-  "required",
+  "optional",
+  "optional",
   "required"
  ],
  "label": {
@@ -319,5 +338,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted 'new ML substitution approval is needed from the GPO' to optional because the question asks what the exam application must show, not who approves or what happens next. Demoted 'secured before enrolling' to optional because timing was not asked. Kept the letter-does-not-authorize point and the exam-application-content point as required.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can the student use the Systems and Controls substitution letter to count an ECE Advanced Topics course toward the Machine Learning qualifying exam, and what must the exam application show?"
  }
 }

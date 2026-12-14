@@ -191,9 +191,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:38:25"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the satisfactory academic progress point to optional: the question itself concedes that progress is satisfactory. Kept the verdict and the advisor-confirmation condition required because that condition is what makes the answer no.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "No, the GA does not meet the reappointment criteria in this scenario.",
+     "GA reappointment requires satisfactory academic progress in the graduate program.",
+     "GA reappointment also requires a research advisor who confirms the student's research is advancing appropriately."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:38:25",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000942",
@@ -234,7 +251,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -253,5 +270,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the satisfactory academic progress point to optional: the question itself concedes that progress is satisfactory. Kept the verdict and the advisor-confirmation condition required because that condition is what makes the answer no.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Does a GA funded on a grant still meet the handbook's reappointment criteria when coursework grades and academic progress are satisfactory but the research advisor does not confirm appropriate research advancement?"
  }
 }

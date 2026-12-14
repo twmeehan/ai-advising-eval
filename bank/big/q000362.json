@@ -227,9 +227,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T00:01:12"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the letter-grade point to optional. The question asks only whether pass/fail is allowed, and 'No, graduate students cannot take Pass/Fail' fully answers it. The letter-grade fact is extra detail the asker did not ask for. One required point remains.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "Graduate students cannot take courses Pass/Fail",
+     "Special Problems courses are assigned a standard letter grade"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T00:01:12",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000362",
@@ -270,7 +285,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "Grading policy for Special Problems",
@@ -289,5 +304,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the letter-grade point to optional. The question asks only whether pass/fail is allowed, and 'No, graduate students cannot take Pass/Fail' fully answers it. The letter-grade fact is extra detail the asker did not ask for. One required point remains.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Can a graduate student register for a Special Problems independent study pass/fail to protect their GPA?"
  }
 }

@@ -4,7 +4,7 @@
  "key_points": [
   "332:501 is both a certificate List B course and an MS restricted elective.",
   "The three certificate List A courses on the MS restricted-elective list are 332:514, 332:530, and 332:543.",
-  "The certificate permits a four-course split of three from List A and one from List B."
+  "Yes: the certificate permits a four-course split of three from List A and one from List B."
  ],
  "evidence": [
   {
@@ -181,9 +181,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:31:31"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Made point 3 required and added the 'Yes' from the reference answer to it, because it is the direct answer to 'can I finish with exactly one List B course'. Without it, no required point stated the verdict.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "332:501 is both a certificate List B course and an MS restricted elective.",
+     "The three certificate List A courses on the MS restricted-elective list are 332:514, 332:530, and 332:543.",
+     "The certificate permits a four-course split of three from List A and one from List B."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:31:31",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000921",
@@ -226,7 +243,7 @@
  "key_point_roles": [
   "required",
   "required",
-  "optional"
+  "required"
  ],
  "label": {
   "category": "Cybersecurity certificate and MS electives",
@@ -246,5 +263,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "Can the asker finish the Cybersecurity certificate with exactly one List B course (332:501) and three restricted electives, and which three electives are they?",
+  "by": "arbiter (after checker)",
+  "why": "Made point 3 required and added the 'Yes' from the reference answer to it, because it is the direct answer to 'can I finish with exactly one List B course'. Without it, no required point stated the verdict.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

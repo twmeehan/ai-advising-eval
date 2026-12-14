@@ -2,7 +2,8 @@
  "question": "I've completed 332:515 Reinforcement Learning for Engineers and 332:561 Machine Vision toward the Machine Learning certificate. How many more courses do I need, and how many of those can be List B courses?",
  "answer": "You need 2 more courses, and both may be List B courses. The Machine Learning certificate requires 12 credits, which is 4 courses. You have already met the minimum of two List A courses with 332:515 and 332:561, and the cap on List B is two courses.",
  "key_points": [
-  "2 more courses are needed (certificate is 12 credits / 4 courses)",
+  "2 more courses are needed",
+  "The certificate is 12 credits / 4 courses",
   "Both remaining courses may be from List B (maximum of two List B courses)"
  ],
  "evidence": [
@@ -298,9 +299,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:18:27"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 1: the count of 2 courses stays required; the 12-credit/4-course working is now optional. Point 2 is unchanged because it is the direct answer to the List B question.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "2 more courses are needed (certificate is 12 credits / 4 courses)",
+     "Both remaining courses may be from List B (maximum of two List B courses)"
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000019",
@@ -358,6 +374,15 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required"
- ]
+ ],
+ "key_check": {
+  "asked": "How many more courses are needed for the Machine Learning certificate after completing 332:515 and 332:561, and how many of those remaining courses can be List B?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1: the count of 2 courses stays required; the 12-credit/4-course working is now optional. Point 2 is unchanged because it is the direct answer to the List B question.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
+ }
 }

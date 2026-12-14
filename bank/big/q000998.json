@@ -2,7 +2,8 @@
  "question": "I passed my PhD qualifying exam and already gave ECE the names of my three initial proposal and dissertation committee members. What do I still have to do to become an official PhD candidate: which form, whose signatures, and where does it go?",
  "answer": "Submit the SGS PhD Candidacy Form, also called the Doctoral Qualifying Examination Form, to the School of Graduate Studies. The second page must be signed by all qualifying examination committee members, including the ECE Graduate Director.",
  "key_points": [
-  "Submit the PhD Candidacy Form, also called the Doctoral Qualifying Examination Form.",
+  "Submit the SGS PhD Candidacy Form.",
+  "The PhD Candidacy Form is also called the Doctoral Qualifying Examination Form.",
   "All qualifying examination committee members, including the ECE Graduate Director, must sign the second page.",
   "Submit the signed form to the School of Graduate Studies."
  ],
@@ -235,9 +236,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T19:39:34"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 1: the form name is the direct answer and stays required. The alias was not asked for, so it is now a separate optional point.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "Submit the PhD Candidacy Form, also called the Doctoral Qualifying Examination Form.",
+     "All qualifying examination committee members, including the ECE Graduate Director, must sign the second page.",
+     "Submit the signed form to the School of Graduate Studies."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T19:39:34",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000998",
@@ -277,6 +295,7 @@
  },
  "key_point_roles": [
   "required",
+  "optional",
   "required",
   "required"
  ],
@@ -297,5 +316,13 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "asked": "After passing the qualifying exam and naming committee members, which form must be submitted to become an official PhD candidate, whose signatures does it require, and where is it submitted?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 1: the form name is the direct answer and stays required. The alias was not asked for, so it is now a separate optional point.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
  }
 }

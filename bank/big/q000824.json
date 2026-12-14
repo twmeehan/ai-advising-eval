@@ -166,9 +166,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:57:45"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed point 2 (registration block persists until IDP is fulfilled) to optional because the question already concedes the block exists. Point 3 (failure to register can jeopardize renewal) remains the required direct answer.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The student meets the GA reappointment criteria for academic and research progress.",
+     "The registration block can persist until the IDP requirement is fulfilled.",
+     "Failure to register for the GA appointment can jeopardize renewal."
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:57:45",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000824",
@@ -209,7 +226,7 @@
  },
  "key_point_roles": [
   "optional",
-  "required",
+  "optional",
   "required"
  ],
  "label": {
@@ -232,5 +249,12 @@
   ],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed point 2 (registration block persists until IDP is fulfilled) to optional because the question already concedes the block exists. Point 3 (failure to register can jeopardize renewal) remains the required direct answer.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Given that her academic and research progress are satisfactory but her annual IDP approval is pending and blocking GA registration, could her GA renewal still be at risk?"
  }
 }

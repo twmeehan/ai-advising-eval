@@ -164,9 +164,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:48:43"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Changed the 21-credit minimum to optional because it is the working behind the shortfall number, which is already covered by the required 'still needs 3 credits' point; the N-prefix zero-credit point stays required because it flips the count",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "The non-thesis ECE residency minimum is 21 credits.",
+     "The N-prefix enrollment contributes zero residency credits.",
+     "The student still needs 3 residency credits."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:48:43",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000714",
@@ -206,7 +223,7 @@
   }
  },
  "key_point_roles": [
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -228,5 +245,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Changed the 21-credit minimum to optional because it is the working behind the shortfall number, which is already covered by the required 'still needs 3 credits' point; the N-prefix zero-credit point stays required because it flips the count",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Given 18 ECE residency credits on a non-thesis MS audit and an S in a 3-credit course registered under the N prefix, how many ECE residency credits is the student still short?"
  }
 }

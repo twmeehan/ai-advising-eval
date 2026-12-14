@@ -240,9 +240,24 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T02:29:33"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted key point 2 (approach only a select group with relevant expertise) to optional: it is advice nobody asked for. Required point 1 gives the verdict on prohibition versus guidance.",
+   "at": "2026-12-14T02:37:57",
+   "before": {
+    "key_points": [
+     "The handbook strongly discourages mass reviewer emails but states no formal prohibition or penalty.",
+     "The handbook says it is essential to approach only a select group of faculty with relevant expertise."
+    ],
+    "key_point_roles": [
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T02:29:33",
+ "updated": "2026-12-14T02:37:57",
  "reviews": {
   "solver": {
    "id": "q000524",
@@ -285,7 +300,7 @@
  },
  "key_point_roles": [
   "required",
-  "required"
+  "optional"
  ],
  "label": {
   "category": "MS technical paper reader requests",
@@ -303,5 +318,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted key point 2 (approach only a select group with relevant expertise) to optional: it is advice nobody asked for. Required point 1 gives the verdict on prohibition versus guidance.",
+  "changed": true,
+  "at": "2026-12-14T02:37:57",
+  "asked": "Whether emailing the entire ECE graduate faculty for MS paper readers is formally prohibited or only advised against by the program."
  }
 }

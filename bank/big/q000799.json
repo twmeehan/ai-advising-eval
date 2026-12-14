@@ -171,9 +171,28 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-13T18:55:15"
+  },
+  {
+   "event": "key points",
+   "why": "checker: Demoted the 198-coded List B zero-credit point to optional: it is the working behind the residency totals, which are already stated as required points 3 and 4. Point 1 stays required because the one-credit rule limits the answer to 'can either fill the slot'.",
+   "at": "2026-12-14T02:37:58",
+   "before": {
+    "key_points": [
+     "Either equivalent course can fill the final core slot, with credit given for only one.",
+     "The three 198-coded List B electives contribute zero ECE residency credits.",
+     "The 332:573 plan reaches the 21-credit residency minimum.",
+     "The 198:512 plan yields 18 residency credits."
+    ],
+    "key_point_roles": [
+     "required",
+     "required",
+     "required",
+     "required"
+    ]
+   }
   }
  ],
- "updated": "2026-12-13T18:55:15",
+ "updated": "2026-12-14T02:37:58",
  "reviews": {
   "solver": {
    "id": "q000799",
@@ -215,7 +234,7 @@
  },
  "key_point_roles": [
   "required",
-  "required",
+  "optional",
   "required",
   "required"
  ],
@@ -237,5 +256,12 @@
   "problems": [],
   "verdict": "pass",
   "for_reviewer": ""
+ },
+ "key_check": {
+  "by": "checker",
+  "why": "Demoted the 198-coded List B zero-credit point to optional: it is the working behind the residency totals, which are already stated as required points 3 and 4. Point 1 stays required because the one-credit rule limits the answer to 'can either fill the slot'.",
+  "changed": true,
+  "at": "2026-12-14T02:37:58",
+  "asked": "Can either 332:573 or 198:512 fill my last core slot, and what would my ECE residency total be with each choice?"
  }
 }

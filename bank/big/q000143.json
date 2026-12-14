@@ -4,7 +4,8 @@
  "key_points": [
   "New TAs are reviewed after their first semester",
   "An MS-thesis TA should have a research advisor by the end of the first semester",
-  "The two-year rule is a PhD academic-probation rule, not the TA deadline"
+  "The two-year deadline is not the deadline that applies to an MS-thesis TA",
+  "The two-year rule is the PhD academic-probation rule"
  ],
  "evidence": [
   {
@@ -151,9 +152,26 @@
    "event": "final",
    "why": "passed the final audit",
    "at": "2026-12-12T20:51:05"
+  },
+  {
+   "event": "key points",
+   "why": "arbiter (after checker): Split point 3 so the direct 'no, it doesn't apply' verdict is required and the unasked PhD-probation explanation stays optional.",
+   "at": "2026-12-14T02:38:42",
+   "before": {
+    "key_points": [
+     "New TAs are reviewed after their first semester",
+     "An MS-thesis TA should have a research advisor by the end of the first semester",
+     "The two-year rule is a PhD academic-probation rule, not the TA deadline"
+    ],
+    "key_point_roles": [
+     "optional",
+     "required",
+     "optional"
+    ]
+   }
   }
  ],
- "updated": "2026-12-12T22:22:10",
+ "updated": "2026-12-14T02:38:42",
  "reviews": {
   "solver": {
    "id": "q000143",
@@ -217,6 +235,15 @@
  "key_point_roles": [
   "optional",
   "required",
+  "required",
   "optional"
- ]
+ ],
+ "key_check": {
+  "asked": "Does the friend's two-year research-advisor deadline apply to me as an MS-thesis student starting a new TA appointment?",
+  "by": "arbiter (after checker)",
+  "why": "Split point 3 so the direct 'no, it doesn't apply' verdict is required and the unasked PhD-probation explanation stays optional.",
+  "changed": true,
+  "at": "2026-12-14T02:38:42",
+  "escalated": "checker"
+ }
 }
