@@ -94,22 +94,30 @@ among hard questions alone. The manifest records the filter.
 
 ## Grading a system
 
-`pipeline/evaluate.py` grades a system's responses against a published benchmark. It is only the grading:
-getting questions into a system and responses out is done elsewhere, and handed over as a JSONL file with
-one `{"id": ..., "response": ...}` per line.
+`pipeline/evaluate.py` is the grading plumbing. A script hands it a function that answers one question
+(`evaluate.run(benchmark, ask, out_dir)`), and it walks the whole benchmark, saves every answer, and grades
+them. A file of answers collected some other way works too:
 
-```bash
-.venv/bin/python -m pipeline.evaluate --benchmark benchmark/v1/benchmark.jsonl --responses my_system.jsonl
-```
+    python -m pipeline.evaluate --benchmark benchmark/<name>/benchmark.jsonl --responses answers.jsonl
 
-Two small graders, Luna (`gpt-6-luna` through Codex) and Haiku, judge each response independently and say
-pass, fail or raise. Both pass is a pass and both fail is a fail. If they disagree, or either raises, the
-response goes to Opus, whose verdict is final. A response passes when it states every required key point
-and contradicts nothing in the reference answer; optional key points never decide the verdict.
+Two small graders, Luna (through Codex) and Haiku, judge each response independently against the reference
+answer and key points. If they agree, that is the verdict. If they disagree, or either one raises it, Opus
+decides and its verdict is final. Two scores are kept apart:
 
-Results go to `runs/eval/<name>/`: `graded.jsonl` with every grader's verdict and reason, and `report.json`
-with the pass rate overall and by type and difficulty, how many responses went to Opus and why, and how
-often Opus agreed with each grader. `--fake` runs it with stand-in graders and no model calls.
+- **Accuracy**: every required key point is stated and nothing contradicts the reference.
+- **Completeness**: accurate, and every key point is stated, the optional ones too.
+
+The output folder holds `responses.jsonl` (the answers), `graded.jsonl` and `graded.csv` (each answer with
+every grader's verdict and reasons and which key points it covered) and `report.json` (both scores, overall
+and by type and difficulty). Runs resume where they stopped.
+
+`scripts/evaluate_set11.py` does this for the set 11 RAG backend in the ai-advising repo:
+
+    pip install -r scripts/requirements-set11.txt
+    python scripts/evaluate_set11.py --benchmark benchmark/<name>/benchmark.jsonl
+
+It also records what set 11 retrieved and reports accuracy by whether the evidence was found. `--limit N`
+runs the first N questions, `--answers-only` stops before grading.
 
 ## Run it
 

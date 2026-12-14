@@ -1,31 +1,45 @@
-"""Grade an advising system's responses against a published benchmark.
+"""Grade an advising system against a published benchmark.
 
-This is only the grading. Getting the questions into a system and its responses out is done elsewhere; this
-script takes the result as a JSONL file with one {"id": ..., "response": ...} object per line, where id is a
-question id from the benchmark.
+This is the grading plumbing. Two ways in:
 
-    python -m pipeline.evaluate --benchmark benchmark/v1/benchmark.jsonl --responses my_system.jsonl
+1. A hook. Any script can hand over a function that answers one question, and this module walks the whole
+   benchmark, saves every answer, then grades them:
+
+       from pipeline import evaluate
+       evaluate.run(benchmark_path, ask, out_dir)        # ask(question_record) -> answer text, or a dict
+                                                         # with "response" plus anything else worth keeping
+
+2. A file of answers already collected, one {"id": ..., "response": ...} object per line:
+
+       python -m pipeline.evaluate --benchmark benchmark/<name>/benchmark.jsonl --responses answers.jsonl
 
 How a response is graded
-  1. Two small graders, Luna (through Codex) and Haiku, each see the question, the response, the reference
-     answer and the key points, without seeing each other. Each says pass, fail or raise.
-  2. Both pass -> pass. Both fail -> fail. They disagree, or either one raises (or gives no answer) -> the
-     response goes to Opus, whose verdict is final.
-A response passes when it states every required key point and contradicts nothing in the reference.
-Optional key points never decide the verdict.
+  Two small graders, Luna (through Codex) and Haiku, each see the question, the response, the reference
+  answer and the key points, without seeing each other. Each says pass, fail or raise, and marks every key
+  point as covered or not. Both pass -> pass. Both fail -> fail. They disagree, or either one raises (or
+  gives no answer) -> the response goes to Opus, whose verdict is final.
 
-Results go to runs/eval/<name>/: graded.jsonl (one line per question, with every grader's verdict and
-reason) and report.json. Agent replies are cached there, so an interrupted run resumes where it stopped.
+Two scores, kept apart
+  accuracy      the verdict above: every REQUIRED key point is stated and nothing contradicts the reference.
+  completeness  accurate, and every key point is stated, the optional ones too. A key point counts as
+                covered when Opus says so (if Opus decided) or when both small graders say so.
+
+Everything is saved in the output folder: responses.jsonl (the system's answers), graded.jsonl (one line per
+question with the answer, the reference, each grader's verdict and reasons, and which key points were
+covered), graded.csv (the same at a glance) and report.json (accuracy and completeness, overall and by type
+and difficulty). Agent replies are cached there, so an interrupted run resumes where it stopped.
 """
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import re
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from typing import Callable
 
 from . import prompts as P
 from .common import ROOT, AgentError, Agents
@@ -38,26 +52,22 @@ CONCURRENCY = 8
 
 
 def load(path: Path) -> list[dict]:
-    return [json.loads(l) for l in path.read_text().splitlines() if l.strip()]
+    return [json.loads(l) for l in Path(path).read_text().splitlines() if l.strip()]
 
 
 def chunks(xs: list, n: int) -> list[list]:
     return [xs[i:i + n] for i in range(0, len(xs), n)]
 
 
-def key_points(q: dict) -> tuple[list[str], list[str]]:
-    """(required, optional) key points of a benchmark question. Untagged key points count as required."""
-    req, opt = [], []
-    for k in q["key_points"]:
-        text, role = (k["text"], k.get("role", "required")) if isinstance(k, dict) else (k, "required")
-        (opt if role == "optional" else req).append(text)
-    return req, opt
+def key_points(q: dict) -> list[dict]:
+    """A benchmark question's key points as [{"text", "role"}]; untagged ones count as required."""
+    return [{"text": k["text"], "role": k.get("role", "required")} if isinstance(k, dict) else {"text": k, "role": "required"}
+            for k in q["key_points"]]
 
 
 def view(q: dict, response: str, extra: dict | None = None) -> str:
-    req, opt = key_points(q)
     return json.dumps({"id": q["id"], "question": q["question"], "reference_answer": q["answer"],
-                       "required_key_points": req, "optional_key_points": opt, "response": response,
+                       "key_points": [f"({k['role']}) {k['text']}" for k in key_points(q)], "response": response,
                        **(extra or {})}, ensure_ascii=False, indent=1)
 
 
@@ -65,22 +75,58 @@ class FakeGraders:
     """Stand-in graders for testing the plumbing: verdicts come from a hash of the id, no model calls."""
     def call_json(self, role: str, prompt: str, system: str = ""):
         out = []
-        for i in re.findall(r'^ "id": "([^"]+)"', prompt, re.M):       # view() puts each item's id on its own line
+        items = prompt.split("ITEMS", 1)[1]
+        for m in re.finditer(r'^ "id": "([^"]+)"', items, re.M):       # view() puts each item's id on its own line
+            i = m.group(1)
+            n = len(re.findall(r'^  "\((?:required|optional)\) ', items[m.end():].split('"response"', 1)[0], re.M))
             h = int(hashlib.sha256((role + i).encode()).hexdigest(), 16) % 10
             v = ("pass" if h < 5 else "fail") if role == "senior" else ("pass" if h < 6 else "fail" if h < 9 else "raise")
-            out.append({"id": i, "required_covered": [v == "pass"], "contradiction": None, "verdict": v, "why": f"[demo] {role}"})
+            out.append({"id": i, "covered": [v == "pass" and (k + h) % 4 != 0 or k == 0 and v == "pass" for k in range(n)],
+                        "contradiction": None, "verdict": v, "why": f"[demo] {role}"})
         return out
 
+
+# ---------------------------------------------------------------------------------- collecting answers
+
+def collect(bench: list[dict], ask: Callable[[dict], object], out_dir: Path, log=print) -> dict[str, str]:
+    """Walk the whole benchmark through `ask` and save each answer as it arrives (responses.jsonl).
+    `ask` gets the question record and returns the answer text, or a dict with "response" and any extra
+    fields to keep. Questions already answered in an earlier, interrupted run are not asked again."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    path = out_dir / "responses.jsonl"
+    done = {r["id"]: r for r in load(path)} if path.exists() else {}
+    with open(path, "a") as f:
+        for n, q in enumerate(bench, 1):
+            if q["id"] in done and not done[q["id"]].get("error"):
+                continue
+            try:
+                r = ask(q)
+                rec = {"id": q["id"], **(r if isinstance(r, dict) else {"response": str(r)})}
+            except Exception as e:           # one failed question must not lose the rest of the run
+                rec = {"id": q["id"], "response": "", "error": f"{type(e).__name__}: {e}"[:500]}
+            done[q["id"]] = rec
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            f.flush()
+            log(f"[{n}/{len(bench)}] {q['id']} " + (f"ERROR {rec['error']}" if rec.get("error") else f"{len(str(rec.get('response', '')))} chars"))
+    # keep only the latest record per question, in benchmark order
+    path.write_text("".join(json.dumps(done[q["id"]], ensure_ascii=False) + "\n" for q in bench if q["id"] in done))
+    return {i: str(r.get("response", "")) for i, r in done.items()}
+
+
+# ---------------------------------------------------------------------------------- grading
 
 def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: bool = False, log=print) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     agents = FakeGraders() if fake else Agents(out_dir, {**GRADERS, "senior": SENIOR})
     pool = ThreadPoolExecutor(CONCURRENCY)
-    qs = {q["id"]: q for q in bench}
+    kps = {q["id"]: key_points(q) for q in bench}
     todo = [q for q in bench if str(responses.get(q["id"], "")).strip()]
-    ok = lambda r, allowed: isinstance(r, dict) and r.get("verdict") in allowed
 
-    def run(role: str, template: str, items: list[tuple[dict, str]], size: int, allowed: tuple) -> dict[str, dict]:
+    def ok(r, allowed) -> bool:        # a usable answer: a verdict, and one covered/not for every key point
+        return (isinstance(r, dict) and r.get("verdict") in allowed and r.get("id") in kps and isinstance(r.get("covered"), list)
+                and len(r["covered"]) == len(kps[r["id"]]) and all(isinstance(c, bool) for c in r["covered"]))
+
+    def ask_graders(role: str, template: str, items: list[tuple[dict, str]], size: int, allowed: tuple) -> dict[str, dict]:
         def work(batch):
             try:
                 out = agents.call_json(role, template.format(items="\n\n".join(text for _, text in batch)), P.GRADER_SYSTEM)
@@ -88,19 +134,19 @@ def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: boo
                 log(f"  ! {role} call failed: {e}")
                 return {}
             ids = {q["id"] for q, _ in batch}
-            return {r["id"]: r for r in out if ok(r, allowed) and r.get("id") in ids} if isinstance(out, list) else {}
+            return {r["id"]: r for r in out if ok(r, allowed) and r["id"] in ids} if isinstance(out, list) else {}
         res: dict[str, dict] = {}
         for r in pool.map(work, chunks(items, size)):
             res.update(r)
         missing = [it for it in items if it[0]["id"] not in res]
         if missing and size > 1:              # ask again, one at a time, for anything skipped or malformed
-            res.update(run(role, template + "\n\n(Reminder: one object per item, every field filled in.)", missing, 1, allowed))
+            res.update(ask_graders(role, template + "\n\n(Reminder: one object per item, every field filled in, one true/false per key point.)", missing, 1, allowed))
         return res
 
     # ---- the two small graders, independently and at the same time
     first = [(q, view(q, responses[q["id"]])) for q in todo]
     log(f"grading {len(todo)} responses with {' and '.join(GRADERS)}")
-    futs = {name: pool.submit(run, name, P.GRADER, first, PER_CALL, ("pass", "fail", "raise")) for name in GRADERS}
+    futs = {name: pool.submit(ask_graders, name, P.GRADER, first, PER_CALL, ("pass", "fail", "raise")) for name in GRADERS}
     small = {name: f.result() for name, f in futs.items()}
 
     # ---- anything not unanimous goes to the senior grader
@@ -116,48 +162,103 @@ def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: boo
     senior: dict[str, dict] = {}
     if up:
         log(f"{len(up)} of {len(todo)} go to {SENIOR}")
-        brief = lambda r: {k: r.get(k) for k in ("verdict", "why", "contradiction")} if r else None
-        senior = run("senior", P.GRADER_SENIOR, [(q, view(q, responses[q["id"]], {
+        brief = lambda r: {k: r.get(k) for k in ("verdict", "why", "contradiction", "covered")} if r else None
+        senior = ask_graders("senior", P.GRADER_SENIOR, [(q, view(q, responses[q["id"]], {
             "grader_verdicts": {n: brief(small[n].get(q["id"])) for n in GRADERS}})) for q in up], PER_SENIOR_CALL, ("pass", "fail"))
     pool.shutdown(wait=False)
 
-    # ---- results
+    # ---- one row per question
     rows = []
     for q in bench:
-        i = q["id"]
-        row = {"id": i, "question_type": q.get("question_type"), "difficulty": q.get("difficulty"),
-               "response": responses.get(i, ""), **{n: small[n].get(i) for n in GRADERS}, "senior": senior.get(i),
-               "escalated": reasons.get(i)}
+        i, kp = q["id"], kps[q["id"]]
+        gs = {n: small[n].get(i) for n in GRADERS}
+        row = {"id": i, "question_type": q.get("question_type"), "difficulty": q.get("difficulty"), "question": q["question"],
+               "reference_answer": q["answer"], "response": responses.get(i, ""), "escalated": reasons.get(i)}
+        covered = None
         if i not in reasons:
-            row.update(verdict="fail", decided_by="no response")
+            row.update(accuracy="fail", decided_by="no response", why="the system gave no response")
         elif reasons[i]:
-            row.update(verdict=senior[i]["verdict"], decided_by=SENIOR) if i in senior else row.update(verdict="ungraded", decided_by="nobody")
+            s = senior.get(i)
+            row.update(accuracy=s["verdict"], decided_by=SENIOR, why=s.get("why"), contradiction=s.get("contradiction")) if s else \
+                row.update(accuracy="ungraded", decided_by="nobody", why="no grader returned a usable verdict")
+            covered = s["covered"] if s else None
         else:
-            row.update(verdict=small[next(iter(GRADERS))][i]["verdict"], decided_by="graders")
+            a = gs[next(iter(GRADERS))]
+            row.update(accuracy=a["verdict"], decided_by="graders", why=" / ".join(f"{n}: {g.get('why', '')}" for n, g in gs.items()),
+                       contradiction=next((g.get("contradiction") for g in gs.values() if g.get("contradiction")), None))
+            covered = [all(g["covered"][k] for g in gs.values()) for k in range(len(kp))]     # both must say so
+            row["coverage_disagreements"] = sum(len({g["covered"][k] for g in gs.values()}) > 1 for k in range(len(kp)))
+        row["key_points"] = [{**k, "covered": covered[n] if covered else None,
+                              **{g: (gs[g]["covered"][n] if gs[g] else None) for g in GRADERS},
+                              **({SENIOR: senior[i]["covered"][n]} if i in senior else {})} for n, k in enumerate(kp)]
+        row["complete"] = None if row["accuracy"] == "ungraded" else bool(row["accuracy"] == "pass" and covered and all(covered))
+        row["required_covered"] = None if covered is None else f"{sum(c for c, k in zip(covered, kp) if k['role'] == 'required')}/{sum(k['role'] == 'required' for k in kp)}"
+        row["optional_covered"] = None if covered is None else f"{sum(c for c, k in zip(covered, kp) if k['role'] == 'optional')}/{sum(k['role'] == 'optional' for k in kp)}"
+        row.update(graders=gs, senior=senior.get(i))
         rows.append(row)
     (out_dir / "graded.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
+    with open(out_dir / "graded.csv", "w", newline="") as f:
+        w = csv.writer(f)
+        cols = ["id", "question_type", "difficulty", "accuracy", "complete", "decided_by", "required_covered", "optional_covered",
+                "contradiction", "why", "question", "response", "reference_answer"]
+        w.writerow(cols)
+        w.writerows([[r.get(c) for c in cols] for r in rows])
 
-    graded = [r for r in rows if r["verdict"] != "ungraded"]
-    rate = lambda rs: round(sum(r["verdict"] == "pass" for r in rs) / len(rs), 4) if rs else None
-    def split(field):
-        groups = defaultdict(list)
-        for r in graded:
-            groups[r[field]].append(r)
-        return {k: {"questions": len(v), "pass": sum(r["verdict"] == "pass" for r in v), "pass_rate": rate(v)} for k, v in sorted(groups.items(), key=lambda kv: str(kv[0]))}
+    # ---- the two scores, kept apart
+    graded = [r for r in rows if r["accuracy"] != "ungraded"]
+    def score(hit) -> dict:
+        def part(rs):
+            return {"questions": len(rs), "count": sum(map(hit, rs)), "rate": round(sum(map(hit, rs)) / len(rs), 4) if rs else None}
+        def split(field):
+            groups = defaultdict(list)
+            for r in graded:
+                groups[r[field]].append(r)
+            return {str(k): part(v) for k, v in sorted(groups.items(), key=lambda kv: str(kv[0]))}
+        return {**part(graded), "by_type": split("question_type"), "by_difficulty": split("difficulty")}
     esc = [r for r in rows if r["escalated"] and r["senior"]]
-    agree = lambda n: sum((r[n] or {}).get("verdict") == r["verdict"] for r in esc)
+    opt = [k for r in graded for k in r["key_points"] if k["role"] == "optional" and k["covered"] is not None]
+    req = [k for r in graded for k in r["key_points"] if k["role"] == "required" and k["covered"] is not None]
     report = {
-        "questions": len(bench), "pass": sum(r["verdict"] == "pass" for r in rows), "fail": sum(r["verdict"] == "fail" for r in rows),
-        "ungraded": len(rows) - len(graded), "no_response": sum(r["decided_by"] == "no response" for r in rows),
-        "pass_rate": rate(graded), "by_type": split("question_type"), "by_difficulty": split("difficulty"),
-        "graders": dict(GRADERS), "senior": SENIOR, "sent_to_senior": len(up),
-        "sent_to_senior_rate": round(len(up) / len(todo), 4) if todo else None,
-        "why_sent": dict(Counter(reasons[q["id"]] for q in up)),
-        "senior_agreed_with": {n: agree(n) for n in GRADERS},
-        "small_grader_verdicts": {n: dict(Counter((small[n].get(q["id"]) or {}).get("verdict", "no answer") for q in todo)) for n in GRADERS},
+        "questions": len(bench), "graded": len(graded), "ungraded": len(rows) - len(graded),
+        "no_response": sum(r["decided_by"] == "no response" for r in rows),
+        "accuracy": {"means": "every required key point stated and nothing contradicts the reference", **score(lambda r: r["accuracy"] == "pass")},
+        "completeness": {"means": "accurate, and every key point stated, optional ones included", **score(lambda r: bool(r["complete"])),
+                         "required_points_covered": f"{sum(k['covered'] for k in req)}/{len(req)}",
+                         "optional_points_covered": f"{sum(k['covered'] for k in opt)}/{len(opt)}",
+                         "questions_where_graders_split_on_a_point": sum(bool(r.get("coverage_disagreements")) for r in rows)},
+        "grading": {"graders": dict(GRADERS), "senior": SENIOR, "sent_to_senior": len(up),
+                    "sent_to_senior_rate": round(len(up) / len(todo), 4) if todo else None,
+                    "why_sent": dict(Counter(reasons[q["id"]] for q in up)),
+                    "senior_agreed_with": {n: sum((r["graders"][n] or {}).get("verdict") == r["accuracy"] for r in esc) for n in GRADERS},
+                    "small_grader_verdicts": {n: dict(Counter((small[n].get(q["id"]) or {}).get("verdict", "no answer") for q in todo)) for n in GRADERS}},
     }
     (out_dir / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))
     return report
+
+
+def summary(rep: dict, out_dir: Path) -> str:
+    pct = lambda x: "n/a" if x is None else f"{100 * x:.1f}%"
+    a, c, g = rep["accuracy"], rep["completeness"], rep["grading"]
+    lines = [f"Accuracy:     {a['count']} of {a['questions']} ({pct(a['rate'])})  required points covered, nothing contradicted",
+             f"Completeness: {c['count']} of {c['questions']} ({pct(c['rate'])})  accurate and every optional point covered too",
+             "Accuracy by type: " + ", ".join(f"{k} {v['count']}/{v['questions']}" for k, v in a["by_type"].items()),
+             "Accuracy by difficulty: " + ", ".join(f"{k} {v['count']}/{v['questions']}" for k, v in a["by_difficulty"].items()),
+             f"Optional key points covered: {c['optional_points_covered']}",
+             f"Sent to {g['senior']}: {g['sent_to_senior']} ({pct(g['sent_to_senior_rate'])}) {g['why_sent']}; it agreed with "
+             + ", ".join(f"{n} {k}" for n, k in g["senior_agreed_with"].items())]
+    if rep["no_response"] or rep["ungraded"]:
+        lines.append(f"No response: {rep['no_response']} (counted as not accurate). Could not be graded: {rep['ungraded']} (left out).")
+    return "\n".join(lines + [f"Everything is saved in {out_dir}"])
+
+
+def run(benchmark: Path | str, ask: Callable[[dict], object], out_dir: Path | str, limit: int | None = None,
+        fake_graders: bool = False, log=print) -> dict:
+    """The hook: answer every benchmark question with `ask`, save the answers, grade them, save the scores."""
+    bench, out_dir = load(Path(benchmark))[:limit], Path(out_dir)
+    responses = collect(bench, ask, out_dir, log)
+    rep = grade(bench, responses, out_dir, fake=fake_graders, log=log)
+    log("\n" + summary(rep, out_dir))
+    return rep
 
 
 def main() -> None:
@@ -169,22 +270,15 @@ def main() -> None:
     a = ap.parse_args()
     path = lambda s: Path(s) if Path(s).is_absolute() else ROOT / s
     bench = load(path(a.benchmark))
-    raw = load(path(a.responses))
-    responses = {str(r["id"]): str(r.get("response", r.get("answer", r.get("output", "")))) for r in raw if "id" in r}
+    responses = {str(r["id"]): str(r.get("response", r.get("answer", r.get("output", "")))) for r in load(path(a.responses)) if "id" in r}
     unknown = sorted(set(responses) - {q["id"] for q in bench})
     if unknown:
         print(f"note: {len(unknown)} response id(s) are not in the benchmark and are ignored, e.g. {unknown[:3]}")
     out_dir = path(a.out) if a.out else ROOT / "runs/eval" / (Path(a.responses).stem + ("_demo" if a.fake else ""))
-    rep = grade(bench, responses, out_dir, fake=a.fake)
-    pct = lambda x: "n/a" if x is None else f"{100 * x:.1f}%"
-    print(f"\n{rep['pass']} of {rep['questions']} passed ({pct(rep['pass_rate'])}); {rep['fail']} failed"
-          + (f", of which {rep['no_response']} had no response" if rep["no_response"] else "")
-          + (f"; {rep['ungraded']} could not be graded" if rep["ungraded"] else ""))
-    for name, part in (("By type", rep["by_type"]), ("By difficulty", rep["by_difficulty"])):
-        print(f"{name}: " + ", ".join(f"{k} {v['pass']}/{v['questions']}" for k, v in part.items()))
-    print(f"Sent to {rep['senior']}: {rep['sent_to_senior']} ({pct(rep['sent_to_senior_rate'])}) {rep['why_sent']}; "
-          f"it agreed with " + ", ".join(f"{n} {c}" for n, c in rep["senior_agreed_with"].items()))
-    print(f"Details: {out_dir}/graded.jsonl and report.json")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "responses.jsonl").write_text("".join(json.dumps({"id": q["id"], "response": responses[q["id"]]}, ensure_ascii=False) + "\n"
+                                                     for q in bench if q["id"] in responses))
+    print("\n" + summary(grade(bench, responses, out_dir, fake=a.fake), out_dir))
 
 
 if __name__ == "__main__":

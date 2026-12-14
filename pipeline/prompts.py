@@ -436,6 +436,8 @@ _GRADING_RULES = """How to judge a response
   invented rule.
 - Key points marked "optional" never decide the verdict. A response may leave them out. It still must not
   contradict them.
+- Separately from the verdict, say for EVERY key point, required and optional alike, whether the response
+  states it. This is recorded on its own (as completeness) and does not change pass or fail.
 - Extra detail that the reference does not mention is fine, unless it conflicts with the reference.
 - A response that hedges between the right answer and a wrong one has not stated the key point.
 - If the reference says the document does not specify something, the response must say so too; a confident
@@ -455,7 +457,7 @@ ITEMS
 {items}
 
 Output: a JSON array with one object per item, inside <json></json> tags and nothing else after it:
-[{{"id": "...", "required_covered": [true or false for each REQUIRED key point, in the order given],
+[{{"id": "...", "covered": [true or false for EACH key point, in the order given, required and optional alike],
    "contradiction": "what the response says that conflicts with the reference, or null",
    "verdict": "pass" | "fail" | "raise", "why": "one short sentence"}}]"""
 
@@ -471,6 +473,6 @@ ITEMS
 {items}
 
 Output: a JSON array with one object per item, inside <json></json> tags and nothing else after it:
-[{{"id": "...", "required_covered": [true or false for each REQUIRED key point, in the order given],
+[{{"id": "...", "covered": [true or false for EACH key point, in the order given, required and optional alike],
    "contradiction": "what the response says that conflicts with the reference, or null",
    "verdict": "pass" | "fail", "why": "one or two short sentences, including which grader was right if they disagreed"}}]"""
