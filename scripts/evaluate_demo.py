@@ -7,7 +7,8 @@ grader in pipeline/evaluate.py (Luna and Haiku, Opus when they do not agree).
     python scripts/evaluate_demo.py --benchmark benchmark/handbook-recall-hard-100/benchmark.jsonl
 
 The site sits behind a ChatGPT sign-in and identifies you by a session cookie, so the script needs that
-cookie. Sign in to the site in a browser, open its developer tools (Network tab), click the /api/ask
+cookie. The site allows 5 questions a minute, so the script spaces its requests 13 seconds apart
+(--per-minute changes that) and waits a minute if it is told to slow down. Sign in to the site in a browser, open its developer tools (Network tab), click the /api/ask
 request, copy the value of its "Cookie" request header and save it as the only content of
 .demo_session in the repo root (Git ignores that file). When the session expires the script stops with
 a message, and a later run picks up where it left off once the file is refreshed.
@@ -74,7 +75,7 @@ def main() -> None:
     ap.add_argument("--out", help="results folder (default: runs/eval/demo_<benchmark name>)")
     ap.add_argument("--limit", type=int, help="only the first N questions")
     ap.add_argument("--timeout", type=int, default=150, help="seconds to wait for one answer")
-    ap.add_argument("--pause", type=float, default=0, help="seconds to wait between questions")
+    ap.add_argument("--per-minute", type=float, default=5, help="the site's rate limit: at most this many questions a minute (default 5)")
     ap.add_argument("--answers-only", action="store_true", help="collect the demo's answers and stop before grading")
     ap.add_argument("--fake-graders", action="store_true", help="stand-in graders, no model calls (to test the plumbing)")
     a = ap.parse_args()
@@ -85,24 +86,31 @@ def main() -> None:
     out.mkdir(parents=True, exist_ok=True)
     cookie = read_cookie(Path(a.session))
     url = a.site.rstrip("/") + "/api/ask"
-    seen = {}
+    gap = 60.0 / a.per_minute + 1      # seconds between the starts of two requests, with a second to spare
+    seen, last = {}, [0.0]
+
+    def send(body: dict) -> tuple[int, str]:
+        wait = last[0] + gap - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        last[0] = time.time()
+        try:
+            return post(url, cookie, body, a.timeout)
+        except (urllib.error.URLError, TimeoutError) as e:
+            return 0, f"{type(e).__name__}: {e}"
 
     def ask(q: dict) -> dict:
         """The hook the grader calls for each question: the demo's answer plus what it cited."""
-        if a.pause:
-            time.sleep(a.pause)
-        t0 = time.time()
-        for attempt in (1, 2):
-            try:
-                status, text = post(url, cookie, {"question": q["question"], "history": []}, a.timeout)
-            except (urllib.error.URLError, TimeoutError) as e:
-                status, text = 0, f"{type(e).__name__}: {e}"
+        for attempt in (1, 2, 3):
+            status, text = send({"question": q["question"], "history": []})
+            secs = round(time.time() - last[0], 1)
+            if status == 429:            # over the rate limit anyway: sit out a full minute, then try again
+                time.sleep(60)
+                continue
             if status in (401, 403):     # every later question would fail the same way: stop, keep what is saved
                 sys.exit(f"the demo refused the session (HTTP {status}). Sign in again, refresh {a.session}, and rerun to resume.")
-            if status == 200 or attempt == 2:
+            if status == 200 or attempt == 3:
                 break
-            time.sleep(5)
-        secs = round(time.time() - t0, 1)
         if status != 200:
             return {"response": "", "status": f"http {status}", "total_seconds": secs, "error": f"HTTP {status}: {text[:300]}"}
         d = json.loads(text)
