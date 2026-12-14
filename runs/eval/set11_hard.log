@@ -1,0 +1,112 @@
+set 11 (gpt-oss:20b) on 100 questions from handbook-recall-hard-100 -> /Users/timothy/Repos/ai-advising-eval/runs/eval/set11_gpt-oss-20b_handbook-recall-hard-100
+[1/100] q000080 839 chars
+[2/100] q000095 2326 chars
+[3/100] q000099 1038 chars
+[4/100] q000129 421 chars
+[5/100] q000134 1503 chars
+[6/100] q000136 1450 chars
+[7/100] q000187 781 chars
+[8/100] q000241 962 chars
+[9/100] q000247 1063 chars
+[10/100] q000256 875 chars
+[11/100] q000258 936 chars
+[12/100] q000277 1478 chars
+[13/100] q000393 818 chars
+[14/100] q000414 1339 chars
+[15/100] q000428 2130 chars
+[16/100] q000469 1246 chars
+[17/100] q000472 1598 chars
+[18/100] q000495 746 chars
+[19/100] q000503 1130 chars
+[20/100] q000523 986 chars
+[21/100] q000528 1270 chars
+[22/100] q000535 1647 chars
+[23/100] q000544 944 chars
+[24/100] q000550 2253 chars
+[25/100] q000580 1341 chars
+[26/100] q000589 537 chars
+[27/100] q000590 744 chars
+[28/100] q000592 1063 chars
+[29/100] q000595 1759 chars
+[30/100] q000602 975 chars
+[31/100] q000603 739 chars
+[32/100] q000614 1176 chars
+[33/100] q000629 2282 chars
+[34/100] q000646 874 chars
+[35/100] q000654 1118 chars
+[36/100] q000669 1239 chars
+[37/100] q000675 1502 chars
+[38/100] q000682 919 chars
+[39/100] q000688 1258 chars
+[40/100] q000696 1686 chars
+[41/100] q000710 729 chars
+[42/100] q000722 3272 chars
+[43/100] q000726 2584 chars
+[44/100] q000731 1095 chars
+[45/100] q000735 770 chars
+[46/100] q000755 2414 chars
+[47/100] q000762 1594 chars
+[48/100] q000763 301 chars
+[49/100] q000771 562 chars
+[50/100] q000789 1572 chars
+[51/100] q000792 1840 chars
+[52/100] q000799 1340 chars
+[53/100] q000806 1256 chars
+[54/100] q000815 1077 chars
+[55/100] q000839 1033 chars
+[56/100] q000847 781 chars
+[57/100] q000857 1136 chars
+[58/100] q000869 2102 chars
+[59/100] q000872 2018 chars
+[60/100] q000880 1305 chars
+[61/100] q000914 1865 chars
+[62/100] q000926 1282 chars
+[63/100] q000939 2520 chars
+[64/100] q000945 1281 chars
+[65/100] q000947 1059 chars
+[66/100] q000952 1925 chars
+[67/100] q000959 1624 chars
+[68/100] q000962 2423 chars
+[69/100] q000968 738 chars
+[70/100] q000980 1112 chars
+[71/100] q000981 1358 chars
+[72/100] q000990 491 chars
+[73/100] q001000 1198 chars
+[74/100] q001013 612 chars
+[75/100] q001014 1192 chars
+[76/100] q001018 1646 chars
+[77/100] q001034 551 chars
+[78/100] q001044 1652 chars
+[79/100] q001058 841 chars
+[80/100] q001064 2971 chars
+[81/100] q001071 1184 chars
+[82/100] q001084 880 chars
+[83/100] q001088 798 chars
+[84/100] q001098 1339 chars
+[85/100] q001103 1902 chars
+[86/100] q001111 531 chars
+[87/100] q001128 2467 chars
+[88/100] q001129 2489 chars
+[89/100] q001144 1877 chars
+[90/100] q001151 728 chars
+[91/100] q001153 950 chars
+[92/100] q001173 772 chars
+[93/100] q001175 1636 chars
+[94/100] q001180 932 chars
+[95/100] q001183 1355 chars
+[96/100] q001198 845 chars
+[97/100] q001204 1083 chars
+[98/100] q001211 1291 chars
+[99/100] q001238 443 chars
+[100/100] q001243 787 chars
+grading 100 responses with luna and haiku
+11 of 100 go to opus
+
+Accuracy:     22 of 100 (22.0%)  required points covered, nothing contradicted
+Completeness: 16 of 100 (16.0%)  accurate and every optional point covered too
+Accuracy by type: multi_hop 9/43, numeric 2/18, procedural 1/5, scenario 9/24, unanswerable 1/10
+Accuracy by difficulty: hard 22/100
+Optional key points covered: 26/66
+Sent to opus: 11 (11.0%) {'graders disagreed': 4, 'raised by a grader': 7}; it agreed with luna 2, haiku 4
+Everything is saved in /Users/timothy/Repos/ai-advising-eval/runs/eval/set11_gpt-oss-20b_handbook-recall-hard-100
+By retrieval: all evidence retrieved 13/33 accurate, none retrieved 0/2 accurate, some retrieved 9/65 accurate

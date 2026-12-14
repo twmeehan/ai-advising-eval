@@ -1,0 +1,180 @@
+{
+ "questions": 750,
+ "graded": 750,
+ "ungraded": 0,
+ "no_response": 0,
+ "accuracy": {
+  "means": "every required key point stated and nothing contradicts the reference",
+  "questions": 750,
+  "count": 436,
+  "rate": 0.5813,
+  "by_type": {
+   "direct": {
+    "questions": 95,
+    "count": 75,
+    "rate": 0.7895
+   },
+   "multi_hop": {
+    "questions": 110,
+    "count": 52,
+    "rate": 0.4727
+   },
+   "numeric": {
+    "questions": 68,
+    "count": 30,
+    "rate": 0.4412
+   },
+   "procedural": {
+    "questions": 68,
+    "count": 41,
+    "rate": 0.6029
+   },
+   "scenario": {
+    "questions": 312,
+    "count": 199,
+    "rate": 0.6378
+   },
+   "unanswerable": {
+    "questions": 97,
+    "count": 39,
+    "rate": 0.4021
+   }
+  },
+  "by_difficulty": {
+   "easy": {
+    "questions": 250,
+    "count": 190,
+    "rate": 0.76
+   },
+   "hard": {
+    "questions": 90,
+    "count": 20,
+    "rate": 0.2222
+   },
+   "medium": {
+    "questions": 410,
+    "count": 226,
+    "rate": 0.5512
+   }
+  }
+ },
+ "completeness": {
+  "means": "accurate, and every key point stated, optional ones included",
+  "questions": 750,
+  "count": 324,
+  "rate": 0.432,
+  "by_type": {
+   "direct": {
+    "questions": 95,
+    "count": 66,
+    "rate": 0.6947
+   },
+   "multi_hop": {
+    "questions": 110,
+    "count": 32,
+    "rate": 0.2909
+   },
+   "numeric": {
+    "questions": 68,
+    "count": 24,
+    "rate": 0.3529
+   },
+   "procedural": {
+    "questions": 68,
+    "count": 37,
+    "rate": 0.5441
+   },
+   "scenario": {
+    "questions": 312,
+    "count": 156,
+    "rate": 0.5
+   },
+   "unanswerable": {
+    "questions": 97,
+    "count": 9,
+    "rate": 0.0928
+   }
+  },
+  "by_difficulty": {
+   "easy": {
+    "questions": 250,
+    "count": 159,
+    "rate": 0.636
+   },
+   "hard": {
+    "questions": 90,
+    "count": 9,
+    "rate": 0.1
+   },
+   "medium": {
+    "questions": 410,
+    "count": 156,
+    "rate": 0.3805
+   }
+  },
+  "required_points_covered": "1092/1479",
+  "optional_points_covered": "341/666",
+  "questions_where_graders_split_on_a_point": 153
+ },
+ "grading": {
+  "graders": {
+   "luna": "codex:gpt-6-luna",
+   "haiku": "haiku"
+  },
+  "senior": "opus",
+  "sent_to_senior": 88,
+  "sent_to_senior_rate": 0.1173,
+  "why_sent": {
+   "graders disagreed": 41,
+   "raised by a grader": 44,
+   "a grader passed it but noted a contradiction": 3
+  },
+  "senior_agreed_with": {
+   "luna": 50,
+   "haiku": 28
+  },
+  "small_grader_verdicts": {
+   "luna": {
+    "pass": 457,
+    "fail": 292,
+    "raise": 1
+   },
+   "haiku": {
+    "pass": 439,
+    "fail": 268,
+    "raise": 43
+   }
+  }
+ },
+ "system": {
+  "system": "set11",
+  "backend": "/Users/timothy/Repos/ai-advising/backend/set11",
+  "llm_model": "gpt-oss:20b",
+  "embedding_model": "bge-m3",
+  "top_k": 5,
+  "section_index_top_k": 2,
+  "num_ctx": 16384,
+  "chunk_size": 2000,
+  "chunk_overlap": 100,
+  "benchmark": "/Users/timothy/Repos/ai-advising-eval/benchmark/handbook-recall-full-750/benchmark.jsonl",
+  "limit": null
+ },
+ "retrieval": {
+  "all evidence retrieved": {
+   "questions": 407,
+   "accurate": 301,
+   "complete": 247
+  },
+  "none retrieved": {
+   "questions": 60,
+   "accurate": 29,
+   "complete": 15
+  },
+  "some retrieved": {
+   "questions": 283,
+   "accurate": 106,
+   "complete": 62
+  }
+ },
+ "seconds_per_question": 20.9
+}
