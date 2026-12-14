@@ -163,7 +163,9 @@ def make_handler(app: App, port: int):
             if path == "/api/publish/preview":
                 try:
                     qs = parse_qs(urlparse(self.path).query)
-                    return self.send(200, app.publisher.preview(float(qs["t"][0]), float(qs["g"][0]), max(1, int(qs["n"][0]))))
+                    flt = {"difficulty": [x for x in qs.get("d", [""])[0].split(",") if x],
+                           "question_type": [x for x in qs.get("ty", [""])[0].split(",") if x]}
+                    return self.send(200, app.publisher.preview(float(qs["t"][0]), float(qs["g"][0]), max(1, int(qs["n"][0])), flt))
                 except (KeyError, ValueError, OSError) as e:
                     return self.send(200, {"error": f"could not score similarity (is Ollama running?): {e}"})
             if path == "/api/publish/candidates":
@@ -208,7 +210,7 @@ def make_handler(app: App, port: int):
                 if path == "/api/publish/draft":
                     return self.send(200, app.publisher.start(
                         max(0.3, min(float(body["threshold"]), 1.0)), max(0.3, min(float(body["group_threshold"]), 1.0)),
-                        max(1, min(int(body["per_group"]), 20))))
+                        max(1, min(int(body["per_group"]), 20)), body.get("filter")))
                 if path == "/api/publish/select":
                     return self.send(200, app.publisher.select([str(x) for x in body["selected"]]))
                 if path == "/api/publish/swap":

@@ -88,6 +88,10 @@ no cost, so those seats show $0 in the usage figures. The
 handbook sits in a shared system prompt so it is prompt-cached. Models per seat are at the top of
 `pipeline/flow.py`; all agent instructions are in `pipeline/prompts.py`.
 
+The Publish tab can limit the pool before any of this: chips for difficulty (easy, medium, hard) and question
+type restrict which final-bank questions are considered, so a hard-only benchmark is thinned and grouped
+among hard questions alone. The manifest records the filter.
+
 ## Grading a system
 
 `pipeline/evaluate.py` grades a system's responses against a published benchmark. It is only the grading:

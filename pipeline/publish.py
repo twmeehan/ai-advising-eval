@@ -110,8 +110,17 @@ class Publisher:
         self._matrix = None        # (key, final, ids, m)
 
     # ------------------------------------------------------------------ similarity
-    def matrix(self):
-        final = {it["id"]: it for it in self.bank.final_items() if it.get("label")}
+    @staticmethod
+    def clean_filter(f: dict | None) -> dict:
+        """{"difficulty": [...], "question_type": [...]}; an empty or missing list means no limit on it."""
+        f = f or {}
+        return {k: sorted({str(x) for x in (f.get(k) or [])}) for k in ("difficulty", "question_type")}
+
+    def matrix(self, flt: dict | None = None):
+        """Labelled final-bank questions (only those the filter lets through) and their similarity matrix."""
+        flt = self.clean_filter(flt)
+        final = {it["id"]: it for it in self.bank.final_items() if it.get("label")
+                 and all(not flt[k] or it.get(k) in flt[k] for k in flt)}
         ids = sorted(final)
         key = tuple(ids)
         if self._matrix and self._matrix[0] == key:
@@ -125,9 +134,11 @@ class Publisher:
         self._matrix = (key, final, ids, sim._dots(vecs, vecs))
         return self._matrix[1:]
 
-    def preview(self, t: float, group_t: float, per_group: int) -> dict:
+    def preview(self, t: float, group_t: float, per_group: int, flt: dict | None = None) -> dict:
         """What the scores alone would do at these settings (before either agent has a say)."""
-        final, ids, m = self.matrix()
+        final, ids, m = self.matrix(flt)
+        if not ids:
+            return {"questions": 0, "set_aside": 0, "groups": 0, "groups_multi": 0, "largest": 0, "remaining_min": 0, "remaining_max": 0}
         gone = {a for a, _, _ in thin(ids, m, t)}
         groups = cluster([i for i, q in enumerate(ids) if q not in gone], m, group_t)
         return {"questions": len(ids), "set_aside": len(gone), "groups": len(groups),
@@ -158,15 +169,16 @@ class Publisher:
     def _save(self, d: dict) -> None:
         write_atomic(self.path, json.dumps(d, ensure_ascii=False))
 
-    def start(self, t: float, group_t: float, per_group: int) -> dict:
+    def start(self, t: float, group_t: float, per_group: int, flt: dict | None = None) -> dict:
         with self._lock:
             if self._thread and self._thread.is_alive():
                 raise ValueError("a review is already running")
-            final, ids, m = self.matrix()
+            flt = self.clean_filter(flt)
+            final, ids, m = self.matrix(flt)
             if len(ids) < 2:
-                raise ValueError("the final bank needs at least two labelled questions")
+                raise ValueError("fewer than two labelled questions in the final bank match these filters")
             aside = thin(ids, m, t)
-            d = {"version": DRAFT_VERSION, "threshold": t, "group_threshold": group_t, "per_group": per_group,
+            d = {"version": DRAFT_VERSION, "threshold": t, "group_threshold": group_t, "per_group": per_group, "filter": flt,
                  "created": now(), "status": "reviewing", "stage": "checking the set-aside pairs", "error": None,
                  "review": None, "items": {q: {"state": "remaining", "selected": True} for q in ids}}
             for a, b, s in aside:
@@ -453,7 +465,8 @@ class Publisher:
             vals, rv = list(d["items"].values()), d.get("review") or {}
             manifest = {
                 "version": f"v{n}", "published": now(), "questions": len(recs), "path": str(out),
-                "final_bank_size": len(vals), "similarity_threshold": d["threshold"],
+                "filter": d.get("filter") or self.clean_filter(None), "questions_matching_filter": len(vals),
+                "final_bank_size": len(final), "similarity_threshold": d["threshold"],
                 "group_threshold": d["group_threshold"], "kept_per_group": d["per_group"],
                 "set_aside_by_cutoff": sum(it.get("by") == "cutoff" and it["state"] == "set_aside" for it in vals),
                 "put_back_by_reviewer": len(rv.get("restored", [])),

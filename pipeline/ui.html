@@ -248,6 +248,10 @@ function paint(){
 }
 
 // ---- tabs ---------------------------------------------------------------------------------------
+const PUB_DIFF = ["easy","medium","hard"], PUB_TYPE = ["direct","scenario","multi_hop","procedural","numeric","unanswerable"];
+let pubDiff = new Set(), pubType = new Set();   // empty = no limit
+const pubFilter = () => ({difficulty: [...pubDiff], question_type: [...pubType]});
+const filterText = f => { const d = (f||{}).difficulty||[], t = (f||{}).question_type||[]; return !d.length && !t.length ? "all questions" : [d.length ? d.join(" + ") + " only" : "", t.length ? t.map(x => x.replace("_"," ")).join(" + ") + " only" : ""].filter(Boolean).join(", "); };
 let pub = {}, pubLoaded = false, pubT = 0.90, pubG = 0.77, pubN = 2, pubSort = "group", ideaRounds = [], sim = {}, simT = 0.90, tabsHtml = "", tab = "review", filter = "all", query = "", big = [], fin = [], queue = [];
 function paintTabs(){
   const c = S.counts, total = Object.values(c).reduce((a,b)=>a+b,0);
@@ -344,17 +348,21 @@ function renderActivity(){
 
 // ---- publish --------------------------------------------------------------------------------------
 async function pubPreview(){
-  const r = await api(`/api/publish/preview?t=${pubT}&g=${pubG}&n=${pubN}`);
+  const r = await api(`/api/publish/preview?t=${pubT}&g=${pubG}&n=${pubN}&d=${[...pubDiff].join(",")}&ty=${[...pubType].join(",")}`);
   if ($("#pubPrev")) $("#pubPrev").textContent = r.error ? r.error :
-    `By the scores alone: ${r.set_aside} of ${r.questions} set aside by the cutoff · ${r.groups} groups (largest ${r.largest}), ${r.groups_multi} with two or more for the reviewer · between ${r.remaining_min} and ${r.remaining_max} would remain`;
+    `By the scores alone (${filterText(pubFilter())}): ${r.set_aside} of ${r.questions} set aside by the cutoff · ${r.groups} groups (largest ${r.largest}), ${r.groups_multi} with two or more for the reviewer · between ${r.remaining_min} and ${r.remaining_max} would remain`;
 }
 function renderPublish(){
   const d = pub.draft, q = Object.fromEntries(fin.map(x => [x.id, x]));
-  const past = (pub.published||[]).length ? `<div class="lbl" style="margin:18px 4px 8px">Published benchmarks</div><div class="tablewrap"><table><thead><tr><th>Version</th><th>Published</th><th>Questions</th><th>Cutoff</th><th>Folder</th></tr></thead><tbody>${
-    pub.published.slice().reverse().map(m => `<tr style="cursor:default"><td><b>${esc(m.version)}</b></td><td class="mono">${esc((m.published||"").replace("T"," ").slice(0,16))}</td><td>${m.questions}</td><td>${m.similarity_threshold.toFixed(2)}</td><td class="mono">${esc(m.path)}</td></tr>`).join("")}</tbody></table></div>` : "";
+  const past = (pub.published||[]).length ? `<div class="lbl" style="margin:18px 4px 8px">Published benchmarks</div><div class="tablewrap"><table><thead><tr><th>Version</th><th>Published</th><th>Questions</th><th>Pool</th><th>Cutoff</th><th>Folder</th></tr></thead><tbody>${
+    pub.published.slice().reverse().map(m => `<tr style="cursor:default"><td><b>${esc(m.version)}</b></td><td class="mono">${esc((m.published||"").replace("T"," ").slice(0,16))}</td><td>${m.questions}</td><td>${esc(filterText(m.filter))}</td><td>${m.similarity_threshold.toFixed(2)}</td><td class="mono">${esc(m.path)}</td></tr>`).join("")}</tbody></table></div>` : "";
   const sl = (id, label, min, max, step, val, show) => `<div class="bar" style="margin:8px 0 0"><span style="width:440px">${label}</span>
       <input id="${id}" type="range" min="${min}" max="${max}" step="${step}" value="${val}" style="width:240px"><b id="${id}V" style="font-variant-numeric:tabular-nums">${show}</b></div>`;
-  const step1 = `<div class="box" style="margin-bottom:12px"><div class="lbl">Step 1 · Thin out similar questions</div>
+  const chipRow = (label, all, on, cls) => `<div class="bar" style="margin:8px 0 0"><span style="width:440px">${label}</span>
+      <button class="chip pubf${on.size ? "" : " sel"}" data-k="${cls}" data-v="">All</button>${all.map(v => `<button class="chip pubf${on.has(v) ? " sel" : ""}" data-k="${cls}" data-v="${v}">${v.replace("_"," ")}</button>`).join("")}</div>`;
+  const step1 = `<div class="box" style="margin-bottom:12px"><div class="lbl">Step 1 · Choose the pool and thin out similar questions</div>
+      ${chipRow("Difficulty: publish only questions rated", PUB_DIFF, pubDiff, "d")}
+      ${chipRow("Type: publish only questions of type", PUB_TYPE, pubType, "t")}
       ${sl("pubT", "Hard cutoff: set aside one of any pair scoring at least", 0.6, 1, 0.01, pubT, pubT.toFixed(2))}
       ${sl("pubG", "Grouping: put questions in the same group at", 0.5, 0.95, 0.01, pubG, pubG.toFixed(2))}
       ${sl("pubN", "Keep at most this many questions per group (the reviewer decides how many)", 1, 6, 1, pubN, pubN)}
@@ -398,7 +406,7 @@ function renderPublish(){
     const shownOut = pubSort === "group" ? out.filter(id => it(id).by === "cutoff") : out;
     body = (d.status === "error" ? `<div class="box flag" style="margin-bottom:12px">Part of the review failed: ${esc(d.error||"")} Where the agent gave no answer, the scores decided.</div>` : "") +
       `<div class="box" style="margin-bottom:12px"><div class="lbl">Step 2 · Choose the questions</div>
-        <div style="margin-top:6px">Cutoff ${d.threshold.toFixed(2)}, grouping ${d.group_threshold.toFixed(2)}, at most ${d.per_group} per group: ${ids.length} in the final bank · ${out.filter(id => it(id).by==="cutoff").length} set aside by the cutoff · ${rv.restored.length} put back by the reviewer · ${rv.groups ?? "?"} groups, ${rv.groups_trimmed ?? "?"} reviewed · ${rv.set_aside.length} set aside within groups · <b>${rem.length} remaining</b></div>
+        <div style="margin-top:6px">Pool: <b>${esc(filterText(d.filter))}</b>. Cutoff ${d.threshold.toFixed(2)}, grouping ${d.group_threshold.toFixed(2)}, at most ${d.per_group} per group: ${ids.length} in the pool · ${out.filter(id => it(id).by==="cutoff").length} set aside by the cutoff · ${rv.restored.length} put back by the reviewer · ${rv.groups ?? "?"} groups, ${rv.groups_trimmed ?? "?"} reviewed · ${rv.set_aside.length} set aside within groups · <b>${rem.length} remaining</b></div>
         <div class="bar" style="margin:10px 0 0"><span>Tick the</span><input id="pubY" type="number" min="1" max="${rem.length}" value="${Math.min(rem.length, 100)}" style="width:80px;background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 8px"><span>most unique</span><button class="btn" id="pubTop">Apply</button>
           <button class="btn" id="pubAll">Tick all remaining</button><button class="btn" id="pubNone">Untick all</button>
           <span style="margin-left:10px">View</span><button class="btn" id="pubSortBtn">${pubSort === "group" ? "groups" : "most unique first"}</button><span class="spacer"></span>
@@ -411,10 +419,13 @@ function renderPublish(){
   $("#view").innerHTML = step1 + body + past;
   const slide = (id, set, fmt) => $("#"+id).oninput = e => { set(parseFloat(e.target.value)); $("#"+id+"V").textContent = fmt(parseFloat(e.target.value)); clearTimeout(window._pp); window._pp = setTimeout(pubPreview, 250); };
   slide("pubT", v => pubT = v, v => v.toFixed(2)); slide("pubG", v => pubG = v, v => v.toFixed(2)); slide("pubN", v => pubN = v, v => v);
+  document.querySelectorAll(".pubf").forEach(b => b.onclick = () => { const set = b.dataset.k === "d" ? pubDiff : pubType;
+    if (!b.dataset.v) set.clear(); else set.has(b.dataset.v) ? set.delete(b.dataset.v) : set.add(b.dataset.v);
+    renderPublish(); });
   pubPreview();
   $("#pubGo").onclick = async () => {
-    if (!S.demo && !confirm(`Apply cutoff ${pubT.toFixed(2)}, grouping ${pubG.toFixed(2)}, at most ${pubN} per group, and run the Sonnet similarity review? This uses your Claude usage${d ? " and replaces the current draft and its ticks" : ""}.`)) return;
-    const r = await api("/api/publish/draft", {threshold: pubT, group_threshold: pubG, per_group: pubN});
+    if (!S.demo && !confirm(`Pool: ${filterText(pubFilter())}.\nApply cutoff ${pubT.toFixed(2)}, grouping ${pubG.toFixed(2)}, at most ${pubN} per group, and run the Sonnet similarity review? This uses your Claude usage${d ? " and replaces the current draft and its ticks" : ""}.`)) return;
+    const r = await api("/api/publish/draft", {threshold: pubT, group_threshold: pubG, per_group: pubN, filter: pubFilter()});
     if (r.error) return alert(r.error);
     pubLoaded = false; refresh();
   };
