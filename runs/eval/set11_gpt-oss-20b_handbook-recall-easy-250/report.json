@@ -1,0 +1,158 @@
+{
+ "questions": 250,
+ "graded": 250,
+ "ungraded": 0,
+ "no_response": 0,
+ "accuracy": {
+  "means": "every required key point stated and nothing contradicts the reference",
+  "questions": 250,
+  "count": 204,
+  "rate": 0.816,
+  "by_type": {
+   "direct": {
+    "questions": 85,
+    "count": 75,
+    "rate": 0.8824
+   },
+   "multi_hop": {
+    "questions": 2,
+    "count": 2,
+    "rate": 1.0
+   },
+   "numeric": {
+    "questions": 16,
+    "count": 12,
+    "rate": 0.75
+   },
+   "procedural": {
+    "questions": 25,
+    "count": 21,
+    "rate": 0.84
+   },
+   "scenario": {
+    "questions": 104,
+    "count": 81,
+    "rate": 0.7788
+   },
+   "unanswerable": {
+    "questions": 18,
+    "count": 13,
+    "rate": 0.7222
+   }
+  },
+  "by_difficulty": {
+   "easy": {
+    "questions": 250,
+    "count": 204,
+    "rate": 0.816
+   }
+  }
+ },
+ "completeness": {
+  "means": "accurate, and every key point stated, optional ones included",
+  "questions": 250,
+  "count": 164,
+  "rate": 0.656,
+  "by_type": {
+   "direct": {
+    "questions": 85,
+    "count": 64,
+    "rate": 0.7529
+   },
+   "multi_hop": {
+    "questions": 2,
+    "count": 2,
+    "rate": 1.0
+   },
+   "numeric": {
+    "questions": 16,
+    "count": 11,
+    "rate": 0.6875
+   },
+   "procedural": {
+    "questions": 25,
+    "count": 20,
+    "rate": 0.8
+   },
+   "scenario": {
+    "questions": 104,
+    "count": 64,
+    "rate": 0.6154
+   },
+   "unanswerable": {
+    "questions": 18,
+    "count": 3,
+    "rate": 0.1667
+   }
+  },
+  "by_difficulty": {
+   "easy": {
+    "questions": 250,
+    "count": 164,
+    "rate": 0.656
+   }
+  },
+  "required_points_covered": "390/438",
+  "optional_points_covered": "107/168",
+  "questions_where_graders_split_on_a_point": 27
+ },
+ "grading": {
+  "graders": {
+   "luna": "codex:gpt-6-luna",
+   "haiku": "haiku"
+  },
+  "senior": "opus",
+  "sent_to_senior": 21,
+  "sent_to_senior_rate": 0.084,
+  "why_sent": {
+   "graders disagreed": 13,
+   "raised by a grader": 8
+  },
+  "senior_agreed_with": {
+   "luna": 9,
+   "haiku": 10
+  },
+  "small_grader_verdicts": {
+   "luna": {
+    "pass": 212,
+    "fail": 38
+   },
+   "haiku": {
+    "pass": 203,
+    "fail": 39,
+    "raise": 8
+   }
+  }
+ },
+ "system": {
+  "system": "set11",
+  "backend": "/Users/timothy/Repos/ai-advising/backend/set11",
+  "llm_model": "gpt-oss:20b",
+  "embedding_model": "bge-m3",
+  "top_k": 5,
+  "section_index_top_k": 2,
+  "num_ctx": 16384,
+  "chunk_size": 2000,
+  "chunk_overlap": 100,
+  "benchmark": "/Users/timothy/Repos/ai-advising-eval/benchmark/handbook-recall-easy-250/benchmark.jsonl",
+  "limit": null
+ },
+ "retrieval": {
+  "all evidence retrieved": {
+   "questions": 176,
+   "accurate": 154,
+   "complete": 131
+  },
+  "none retrieved": {
+   "questions": 22,
+   "accurate": 14,
+   "complete": 10
+  },
+  "some retrieved": {
+   "questions": 52,
+   "accurate": 36,
+   "complete": 23
+  }
+ },
+ "seconds_per_question": 20.4
+}
