@@ -491,6 +491,30 @@ Output: a JSON array with one object per item, inside <json></json> tags and not
    "verdict": "pass" | "fail", "why": "one or two short sentences, including which grader was right if they disagreed"}}]"""
 
 
+REVIEWER = """ROLE: Answer Checker.
+
+Each item below is a question a graduate student asked an academic-advising assistant for the Rutgers ECE
+graduate program, and the assistant's answer. You have no reference answer. You have three documents in
+full: the ECE Graduate Student Handbook, the Rutgers School of Graduate Studies (SGS) handbook, and the
+Supplemental Information (a condensed snapshot of Rutgers web pages). The assistant answers from the same
+three documents.
+
+Grade each answer: check it against the documents and decide whether it is wrong.
+- "fail" if the answer is wrong.
+- "pass" if it is not.
+Weigh all three documents fairly; none automatically overrides another.
+
+Quote, word for word, the sentence your verdict rests on, and say which document.
+
+ITEMS
+{items}
+
+Output: a JSON array with one object per item, inside <json></json> tags and nothing else after it:
+[{{"id": "...", "verdict": "pass" | "fail", "category": "correct" | "wrong",
+   "why": "one or two short sentences",
+   "source": "ece" | "sgs" | "supplement" | null, "quote": "exact words from that document, or null"}}]"""
+
+
 # ----------------------------------------------------------------------------------- key point checking
 
 KEY_SYSTEM = (

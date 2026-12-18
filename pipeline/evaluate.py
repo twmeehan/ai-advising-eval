@@ -19,10 +19,21 @@ How a response is graded
   point as covered or not. Both pass -> pass. Both fail -> fail. They disagree, or either one raises (or
   gives no answer) -> the response goes to Opus, whose verdict is final.
 
-Two scores, kept apart
-  accuracy      the verdict above: every REQUIRED key point is stated and nothing contradicts the reference.
+Then a blind check: every response graded not accurate goes to an Opus checker that sees only the question
+and the response, never the reference answer, key points or the graders' reasons. With the ECE handbook, the
+Rutgers School of Graduate Studies (SGS) handbook and the Supplemental Information (the same sources the demo
+answers from) in full, weighing all three fairly, it grades whether the response is
+wrong: fail if it is, pass if it is not. It cites the handbook sentence its verdict rests on;
+the quote is checked and recorded, but does not change the verdict. The checker never touches a pass, and
+never changes the graders' verdict: its result is a separate score.
+
+Three scores, kept apart
+  accuracy      the graders' verdict: every REQUIRED key point is stated and nothing contradicts the reference.
+  accuracy_after_review
+                accuracy, plus the failures the blind checker judged not wrong. This is the headline score.
   completeness  accurate, and every key point is stated, the optional ones too. A key point counts as
-                covered when Opus says so (if Opus decided) or when both small graders say so.
+                covered when Opus says so (if Opus decided) or when both small graders say so. Not changed
+                by the review.
 
 Everything is saved in the output folder: responses.jsonl (the system's answers), graded.jsonl (one line per
 question with the answer, the reference, each grader's verdict and reasons, and which key points were
@@ -42,13 +53,47 @@ from pathlib import Path
 from typing import Callable
 
 from . import prompts as P
-from .common import ROOT, AgentError, Agents
+from .common import DATA, HANDBOOK_TEXT, ROOT, AgentError, Agents, norm
 
 GRADERS = {"luna": "codex:gpt-6-luna", "haiku": "haiku"}     # the two small graders, by name
 SENIOR = "opus"                                               # settles anything they do not agree on
 PER_CALL = 8            # responses per small-grader call
 PER_SENIOR_CALL = 4     # responses per Opus call
 CONCURRENCY = 8
+REVIEWER = "opus"       # appeals: rechecks failures against the ECE and SGS handbooks
+PER_REVIEW_CALL = 4
+PASS_CATS, FAIL_CATS = ("correct",), ("wrong",)
+
+SGS_PATH = DATA / "sgs_handbook.txt"      # made by: scripts/extract_handbook.py SGS-Handbook.pdf sgs_handbook
+SUPPLEMENT_PATH = DATA / "supplement.txt" # the demo's Supplemental Information (web snapshots, 2026-12-02), copied as is
+_SOURCES: dict[str, str] = {}
+
+
+def sources() -> dict[str, str]:
+    """The documents the checker reads: both handbooks and the supplement."""
+    if not _SOURCES and SGS_PATH.exists() and SUPPLEMENT_PATH.exists():
+        _SOURCES.update(ece=HANDBOOK_TEXT, sgs=SGS_PATH.read_text(), supplement=SUPPLEMENT_PATH.read_text())
+    return _SOURCES
+
+
+def reviewer_system() -> str:
+    s = sources()
+    return ("You check the answers of an AI academic-advising assistant serving the Rutgers ECE graduate "
+            "program. Three documents follow in full. `[[PAGE n]]` markers give the page number of the text after them.\n\n"
+            "<ece_handbook>\n2026 ECE Graduate Student Handbook (the department's own rules)\n" + s["ece"] + "\n</ece_handbook>\n\n"
+            "<sgs_handbook>\nRutgers School of Graduate Studies Handbook (university-wide rules)\n" + s["sgs"] + "\n</sgs_handbook>\n\n"
+            "<supplement>\nSupplemental Information: a condensed snapshot of four Rutgers web pages (program office, admissions, "
+            "forms, SGS FAQ), retrieved 2026-12-02\n" + s["supplement"] + "\n</supplement>\n\n"
+            "Follow the task instructions in the user message exactly and reply in the requested format.")
+
+
+def quote_found(source: str | None, quote: str | None) -> bool:
+    """True when `quote` appears word for word (ignoring case, spacing and punctuation) in that handbook."""
+    text = sources().get(source or "")
+    q = norm(quote or "")
+    if not text or len(q) < 20:
+        return False
+    return q in norm(re.sub(r"\[\[PAGE \d+\]\]", " ", text))
 
 
 def load(path: Path) -> list[dict]:
@@ -80,6 +125,11 @@ class FakeGraders:
             i = m.group(1)
             n = len(re.findall(r'^  "\((?:required|optional)\) ', items[m.end():].split('"response"', 1)[0], re.M))
             h = int(hashlib.sha256((role + i).encode()).hexdigest(), 16) % 10
+            if role == "reviewer":     # passes about 4 in 10; one in 10 cites a quote that is not in the handbook
+                v = "pass" if h < 4 else "fail"
+                out.append({"id": i, "verdict": v, "category": "correct" if v == "pass" else FAIL_CATS[h % len(FAIL_CATS)], "why": f"[demo] {role}",
+                            "source": "ece", "quote": "a sentence that is not in any handbook at all" if h == 3 else HANDBOOK_TEXT[300:420]})
+                continue
             v = ("pass" if h < 5 else "fail") if role == "senior" else ("pass" if h < 6 else "fail" if h < 9 else "raise")
             out.append({"id": i, "covered": [v == "pass" and (k + h) % 4 != 0 or k == 0 and v == "pass" for k in range(n)],
                         "contradiction": None, "verdict": v, "why": f"[demo] {role}"})
@@ -96,9 +146,10 @@ def collect(bench: list[dict], ask: Callable[[dict], object], out_dir: Path, log
     path = out_dir / "responses.jsonl"
     done = {r["id"]: r for r in load(path)} if path.exists() else {}
     with open(path, "a") as f:
-        for n, q in enumerate(bench, 1):
-            if q["id"] in done and not done[q["id"]].get("error"):
-                continue
+        numbered = list(enumerate(bench, 1))
+        # questions never asked go first; ones that errored earlier are re-asked after them
+        todo = [(n, q) for n, q in numbered if q["id"] not in done] + [(n, q) for n, q in numbered if done.get(q["id"], {}).get("error")]
+        for n, q in todo:
             try:
                 r = ask(q)
                 rec = {"id": q["id"], **(r if isinstance(r, dict) else {"response": str(r)})}
@@ -115,9 +166,13 @@ def collect(bench: list[dict], ask: Callable[[dict], object], out_dir: Path, log
 
 # ---------------------------------------------------------------------------------- grading
 
-def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: bool = False, log=print) -> dict:
+def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: bool = False, log=print, review: bool = True) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
-    agents = FakeGraders() if fake else Agents(out_dir, {**GRADERS, "senior": SENIOR})
+    if review and not sources():
+        log(f"note: {SGS_PATH.relative_to(ROOT)} or {SUPPLEMENT_PATH.relative_to(ROOT)} is missing, so failures are not reviewed "
+            "(make the first with: scripts/extract_handbook.py SGS-Handbook.pdf sgs_handbook)")
+        review = False
+    agents = FakeGraders() if fake else Agents(out_dir, {**GRADERS, "senior": SENIOR, "reviewer": REVIEWER})
     pool = ThreadPoolExecutor(CONCURRENCY)
     kps = {q["id"]: key_points(q) for q in bench}
     todo = [q for q in bench if str(responses.get(q["id"], "")).strip()]
@@ -167,7 +222,6 @@ def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: boo
         brief = lambda r: {k: r.get(k) for k in ("verdict", "why", "contradiction", "covered")} if r else None
         senior = ask_graders("senior", P.GRADER_SENIOR, [(q, view(q, responses[q["id"]], {
             "grader_verdicts": {n: brief(small[n].get(q["id"])) for n in GRADERS}})) for q in up], PER_SENIOR_CALL, ("pass", "fail"))
-    pool.shutdown(wait=False)
 
     # ---- one row per question
     rows = []
@@ -199,13 +253,48 @@ def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: boo
         row["optional_covered"] = None if covered is None else f"{sum(c for c, k in zip(covered, kp) if k['role'] == 'optional')}/{sum(k['role'] == 'optional' for k in kp)}"
         row.update(graders=gs, senior=senior.get(i))
         rows.append(row)
+
+    # ---- appeal: the reviewer rechecks every failure against both handbooks
+    appeals: dict[str, dict] = {}
+    failed = [r for r in rows if r["accuracy"] == "fail" and r["decided_by"] != "no response"]
+    if review and failed:
+        log(f"{len(failed)} not-accurate responses go to {REVIEWER} for a blind check (question and response only) against the ECE and SGS handbooks and the supplement")
+        system, qs = reviewer_system(), {q["id"]: q for q in bench}
+        def usable(o) -> bool:
+            return (isinstance(o, dict) and o.get("verdict") in ("pass", "fail")
+                    and o.get("category") in (PASS_CATS if o.get("verdict") == "pass" else FAIL_CATS))
+        def item(r) -> str:          # blind: the question and the response only
+            return json.dumps({"id": r["id"], "question": qs[r["id"]]["question"], "response": r["response"]}, ensure_ascii=False, indent=1)
+        def work(batch, reminder=""):
+            try:
+                out = agents.call_json("reviewer", P.REVIEWER.format(items="\n\n".join(item(r) for r in batch)) + reminder, system)
+            except AgentError as e:
+                log(f"  ! reviewer call failed: {e}")
+                return {}
+            ids = {r["id"] for r in batch}
+            return {o["id"]: o for o in out if usable(o) and o.get("id") in ids} if isinstance(out, list) else {}
+        batches = chunks(failed, PER_REVIEW_CALL)
+        appeals.update(work(batches[0]))        # one call first, so the rest read both handbooks from the prompt cache
+        for res in pool.map(work, batches[1:]):
+            appeals.update(res)
+        missing = [r for r in failed if r["id"] not in appeals]
+        for res in pool.map(lambda r: work([r], "\n\n(Reminder: one object per item, every field filled in.)"), missing):
+            appeals.update(res)
+        for a in appeals.values():
+            a["quote_found"] = quote_found(a.get("source"), a.get("quote")) if a.get("quote") else None   # recorded, not enforced
+            a["counted"] = a["verdict"] == "pass"
+    pool.shutdown(wait=False)
+    for r in rows:
+        a = appeals.get(r["id"])
+        r["review"] = a
+        r["accuracy_after_review"] = "pass" if (a and a["counted"]) else r["accuracy"]
     (out_dir / "graded.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
     with open(out_dir / "graded.csv", "w", newline="") as f:
         w = csv.writer(f)
-        cols = ["id", "question_type", "difficulty", "accuracy", "complete", "decided_by", "required_covered", "optional_covered",
-                "contradiction", "why", "question", "response", "reference_answer"]
+        cols = ["id", "question_type", "difficulty", "accuracy", "accuracy_after_review", "review_category", "complete", "decided_by",
+                "required_covered", "optional_covered", "contradiction", "why", "review_why", "question", "response", "reference_answer"]
         w.writerow(cols)
-        w.writerows([[r.get(c) for c in cols] for r in rows])
+        w.writerows([[r.get(c) if not c.startswith("review_") else (r["review"] or {}).get(c[7:]) for c in cols] for r in rows])
 
     # ---- the two scores, kept apart
     graded = [r for r in rows if r["accuracy"] != "ungraded"]
@@ -225,6 +314,14 @@ def grade(bench: list[dict], responses: dict[str, str], out_dir: Path, fake: boo
         "questions": len(bench), "graded": len(graded), "ungraded": len(rows) - len(graded),
         "no_response": sum(r["decided_by"] == "no response" for r in rows),
         "accuracy": {"means": "every required key point stated and nothing contradicts the reference", **score(lambda r: r["accuracy"] == "pass")},
+        **({"accuracy_after_review": {
+            "means": "graders' passes, plus failures a blind Opus check (question and response only, both handbooks and the supplement) passed",
+            **score(lambda r: r["accuracy_after_review"] == "pass"),
+            "reviewer": REVIEWER, "failures_reviewed": len(failed), "reviewed_ok": len(appeals),
+            "overturned": sum(a["counted"] for a in appeals.values()),
+            "quotes_not_found": sum(a["quote_found"] is False for a in appeals.values()),
+            "categories": dict(Counter(a["category"] for a in appeals.values())),
+            "overturned_by_category": dict(Counter(a["category"] for a in appeals.values() if a["counted"]))}} if appeals else {}),
         "completeness": {"means": "accurate, and every key point stated, optional ones included", **score(lambda r: bool(r["complete"])),
                          "required_points_covered": f"{sum(k['covered'] for k in req)}/{len(req)}",
                          "optional_points_covered": f"{sum(k['covered'] for k in opt)}/{len(opt)}",
@@ -249,17 +346,22 @@ def summary(rep: dict, out_dir: Path) -> str:
              f"Optional key points covered: {c['optional_points_covered']}",
              f"Sent to {g['senior']}: {g['sent_to_senior']} ({pct(g['sent_to_senior_rate'])}) {g['why_sent']}; it agreed with "
              + ", ".join(f"{n} {k}" for n, k in g["senior_agreed_with"].items())]
+    if rep.get("accuracy_after_review"):
+        v = rep["accuracy_after_review"]
+        lines.insert(2, f"After review: {v['count']} of {v['questions']} ({pct(v['rate'])})  {v['reviewer']} passed {v['overturned']} of "
+                        f"{v['failures_reviewed']} failures (blind check); {v['quotes_not_found']} cited quotes not found in the handbook. "
+                        f"Verdicts: {v['categories']}")
     if rep["no_response"] or rep["ungraded"]:
         lines.append(f"No response: {rep['no_response']} (counted as not accurate). Could not be graded: {rep['ungraded']} (left out).")
     return "\n".join(lines + [f"Everything is saved in {out_dir}"])
 
 
 def run(benchmark: Path | str, ask: Callable[[dict], object], out_dir: Path | str, limit: int | None = None,
-        fake_graders: bool = False, log=print) -> dict:
+        fake_graders: bool = False, log=print, review: bool = True) -> dict:
     """The hook: answer every benchmark question with `ask`, save the answers, grade them, save the scores."""
     bench, out_dir = load(Path(benchmark))[:limit], Path(out_dir)
     responses = collect(bench, ask, out_dir, log)
-    rep = grade(bench, responses, out_dir, fake=fake_graders, log=log)
+    rep = grade(bench, responses, out_dir, fake=fake_graders, log=log, review=review)
     log("\n" + summary(rep, out_dir))
     return rep
 
@@ -270,6 +372,7 @@ def main() -> None:
     ap.add_argument("--responses", required=True, help='JSONL, one {"id": ..., "response": ...} per line')
     ap.add_argument("--out", help="results folder (default: runs/eval/<responses file name>)")
     ap.add_argument("--fake", action="store_true", help="stand-in graders, no model calls (to test the plumbing)")
+    ap.add_argument("--no-review", action="store_true", help="skip the Opus review of failures")
     a = ap.parse_args()
     path = lambda s: Path(s) if Path(s).is_absolute() else ROOT / s
     bench = load(path(a.benchmark))
@@ -281,7 +384,7 @@ def main() -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "responses.jsonl").write_text("".join(json.dumps({"id": q["id"], "response": responses[q["id"]]}, ensure_ascii=False) + "\n"
                                                      for q in bench if q["id"] in responses))
-    print("\n" + summary(grade(bench, responses, out_dir, fake=a.fake), out_dir))
+    print("\n" + summary(grade(bench, responses, out_dir, fake=a.fake, review=not a.no_review), out_dir))
 
 
 if __name__ == "__main__":

@@ -37,7 +37,7 @@ td.c{text-align:center;width:64px}.y{color:var(--ok);font-weight:700}.n{color:va
 .muted{color:var(--muted)}.empty{padding:40px;color:var(--muted)}
 </style></head><body>
 <header><h1>__TITLE__</h1><div class="stats" id="stats"></div>
-<div class="bar"><select id="fv"><option value="">All verdicts</option><option value="pass">Accurate</option><option value="fail">Not accurate</option><option value="complete">Complete</option><option value="incomplete">Accurate but not complete</option></select>
+<div class="bar"><select id="fv"><option value="">All verdicts</option><option value="pass">Accurate</option><option value="fail">Not accurate</option><option value="complete">Complete</option><option value="incomplete">Accurate but not complete</option><option value="overturned">Passed by the blind check</option><option value="upheld">Failed by the blind check</option></select>
 <select id="ft"><option value="">All types</option></select><select id="fd"><option value="">Decided by anyone</option></select>
 <input id="fs" placeholder="Search questions, answers, reasons, ids"><span class="muted" id="count"></span></div></header>
 <main><div id="list"></div><div id="detail"><div class="empty">Pick a question on the left. Arrow keys move up and down.</div></div></main>
@@ -46,6 +46,7 @@ const D = __DATA__;
 const $ = s => document.querySelector(s), esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const rep = D.report, R = D.rows, pct = x => x == null ? "n/a" : (100 * x).toFixed(0) + "%";
 $("#stats").innerHTML = `<span>Accuracy <b>${rep.accuracy.count}/${rep.accuracy.questions} (${pct(rep.accuracy.rate)})</b></span>
+ ${rep.accuracy_after_review ? `<span>After review <b>${rep.accuracy_after_review.count}/${rep.accuracy_after_review.questions} (${pct(rep.accuracy_after_review.rate)})</b> · ${rep.accuracy_after_review.overturned} passed by blind check</span>` : ""}
  <span>Completeness <b>${rep.completeness.count}/${rep.completeness.questions} (${pct(rep.completeness.rate)})</b></span>
  <span>Sent to ${esc(rep.grading.senior)} <b>${rep.grading.sent_to_senior}</b></span>
  ${rep.system ? `<span>System <b>${esc(rep.system.system)} · ${esc(rep.system.llm_model)}</b></span>` : ""}`;
@@ -57,13 +58,14 @@ const tag = (v, text) => `<span class="tag ${esc(v)}">${esc(text ?? v)}</span>`;
 const mark = v => v === true ? '<span class="y">✓</span>' : v === false ? '<span class="n">✕</span>' : '<span class="muted">–</span>';
 function filter() {
   const v = $("#fv").value, t = $("#ft").value, d = $("#fd").value, s = $("#fs").value.toLowerCase();
-  shown = R.filter(r => (!v || (v === "complete" ? r.complete : v === "incomplete" ? r.accuracy === "pass" && !r.complete : r.accuracy === v))
+  shown = R.filter(r => (!v || (v === "complete" ? r.complete : v === "incomplete" ? r.accuracy === "pass" && !r.complete
+      : v === "overturned" ? r.review && r.review.counted : v === "upheld" ? r.review && !r.review.counted : r.accuracy === v))
     && (!t || r.question_type === t) && (!d || r.decided_by === d)
     && (!s || [r.id, r.question, r.response, r.reference_answer, r.why, r.contradiction].join(" ").toLowerCase().includes(s)));
   $("#count").textContent = `${shown.length} of ${R.length}`;
   $("#list").innerHTML = shown.map(r => `<div class="row${r.id === cur ? " sel" : ""}" data-id="${esc(r.id)}">
     ${tag(r.accuracy, r.accuracy === "pass" ? "accurate" : r.accuracy === "fail" ? "not accurate" : r.accuracy)}${r.complete ? tag("pass", "complete") : ""}
-    <span class="tag">${esc(r.question_type)}</span>${r.escalated ? `<span class="tag raise">${esc(D.senior)}</span>` : ""}<span class="muted">${esc(r.id)}</span>
+    ${r.review && r.review.counted ? tag("pass", "blind check: pass") : ""}<span class="tag">${esc(r.question_type)}</span>${r.escalated ? `<span class="tag raise">${esc(D.senior)}</span>` : ""}<span class="muted">${esc(r.id)}</span>
     <div class="q">${esc(r.question)}</div></div>`).join("") || '<div class="empty">Nothing matches.</div>';
   document.querySelectorAll(".row").forEach(e => e.onclick = () => show(e.dataset.id));
 }
@@ -83,6 +85,9 @@ function show(id) {
    <table><tr><th>Key point</th><th>Role</th>${who.map(g => `<th class="c">${esc(g)}</th>`).join("")}<th class="c">Counted</th></tr>
    ${r.key_points.map(k => `<tr><td>${esc(k.text)}</td><td>${esc(k.role)}</td>${who.map(g => `<td class="c">${mark(k[g])}</td>`).join("")}<td class="c">${mark(k.covered)}</td></tr>`).join("")}</table>
    <h2>Graders</h2>${verdicts ? `<table><tr><th>Grader</th><th>Verdict</th><th>Reason</th></tr>${verdicts}</table>` : `<div class="box">${esc(r.why)}</div>`}
+   ${r.review ? `<h2>Blind check · ${esc(rep.accuracy_after_review ? rep.accuracy_after_review.reviewer : "")} saw only the question and the response, with the ECE and SGS handbooks and the supplement</h2>
+     <div class="box">${tag(r.review.counted ? "pass" : "fail", r.review.counted ? "pass: counts as accurate after review" : "fail: still not accurate")}
+     <span class="tag">${esc(r.review.category)}</span>\n${esc(r.review.why)}${r.review.quote ? `\n\n<b>${esc({ece: "ECE handbook", sgs: "SGS handbook", supplement: "Supplemental Information"}[r.review.source] || "Source")}${r.review.quote_found === false ? " (quote NOT found)" : ""}:</b> “${esc(r.review.quote)}”` : ""}</div>` : ""}
    ${x.chunks ? `<h2>Retrieval · ${x.evidence_retrieved}/${x.evidence_quotes} evidence quotes found · ${x.total_seconds ? x.total_seconds.toFixed(0) + " s" : ""}</h2>
      ${x.chunks.map(c => `<details><summary>Chunk ${esc(c.rank)} · ${esc((c.metadata || {}).section || (c.metadata || {}).source || c.id)} · distance ${c.distance == null ? "" : c.distance.toFixed(3)}</summary><div class="box">${esc(c.text)}</div></details>`).join("")}` : ""}`;
   $("#detail").scrollTop = 0;

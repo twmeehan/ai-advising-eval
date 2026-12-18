@@ -78,6 +78,7 @@ def main() -> None:
     ap.add_argument("--per-minute", type=float, default=5, help="the site's rate limit: at most this many questions a minute (default 5)")
     ap.add_argument("--answers-only", action="store_true", help="collect the demo's answers and stop before grading")
     ap.add_argument("--fake-graders", action="store_true", help="stand-in graders, no model calls (to test the plumbing)")
+    ap.add_argument("--no-review", action="store_true", help="skip the Opus review of failures against the ECE and SGS handbooks")
     a = ap.parse_args()
 
     bench_path = Path(a.benchmark) if Path(a.benchmark).is_absolute() else ROOT / a.benchmark
@@ -142,7 +143,7 @@ def main() -> None:
         print(f"answers saved in {out / 'responses.jsonl'}; not graded")
         return
 
-    rep = evaluate.grade(bench, responses, out, fake=a.fake_graders)
+    rep = evaluate.grade(bench, responses, out, fake=a.fake_graders, review=not a.no_review)
 
     # accuracy by whether the demo cited the handbook pages the evidence is on
     rows = evaluate.load(out / "graded.jsonl")

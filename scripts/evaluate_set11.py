@@ -52,6 +52,7 @@ def main() -> None:
     ap.add_argument("--limit", type=int, help="only the first N questions")
     ap.add_argument("--answers-only", action="store_true", help="collect set 11's answers and stop before grading")
     ap.add_argument("--fake-graders", action="store_true", help="stand-in graders, no model calls (to test the plumbing)")
+    ap.add_argument("--no-review", action="store_true", help="skip the Opus review of failures against the ECE and SGS handbooks")
     a = ap.parse_args()
 
     bench_path = Path(a.benchmark) if Path(a.benchmark).is_absolute() else ROOT / a.benchmark
@@ -107,7 +108,7 @@ def main() -> None:
         print(f"answers saved in {out / 'responses.jsonl'}; not graded")
         return
 
-    rep = evaluate.grade(bench, responses, out, fake=a.fake_graders)
+    rep = evaluate.grade(bench, responses, out, fake=a.fake_graders, review=not a.no_review)
 
     # how much of a miss is retrieval: accuracy by whether the evidence quotes were in the retrieved chunks
     rows = evaluate.load(out / "graded.jsonl")
